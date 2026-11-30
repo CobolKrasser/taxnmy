@@ -19,7 +19,10 @@ concurrency:
 jobs:
   lint:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # 30 minutes: a change to the rules lints the whole dataset (30,000+ products), which no longer
+    # fits in 15 (PR 102, 108, 109). The repo is public, so the minutes cost the account nothing
+    # (Fred, 30 November 2026).
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
         with:
