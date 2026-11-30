@@ -5,4 +5,7 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+identifiers:
+- ordernumber: 6ES7142-6BH00-0AB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2017/icsa-17-129-02.json
 aliases: []

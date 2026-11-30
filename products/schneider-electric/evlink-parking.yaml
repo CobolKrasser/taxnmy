@@ -5,5 +5,12 @@ kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
+identifiers:
+- ordernumber: EVF2
+  source: https://www.se.com/.well-known/csaf/2021/sevd-2021-348-02.json
+- ordernumber: EVP2PE
+  source: https://www.se.com/.well-known/csaf/2021/sevd-2021-348-02.json
+- ordernumber: EVW2
+  source: https://www.se.com/.well-known/csaf/2021/sevd-2021-348-02.json
 aliases:
 - schneider-electric-software/evlink-parking

@@ -5,5 +5,10 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+identifiers:
+- ordernumber: 6GK5202-2BB00-2BA3
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6GK5202-2BB10-2BA3
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-434797.json
 aliases:
 - siemens/scalance-x202-2-irt

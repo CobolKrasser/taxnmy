@@ -5,4 +5,7 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+identifiers:
+- ordernumber: 6GT2811-6AA10-2AA0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-159-13.json
 aliases: []

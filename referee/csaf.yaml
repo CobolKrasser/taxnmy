@@ -40,3 +40,8 @@ team_words: [psirt, productcert, product security]
 # Parts of a path whose directories and feeds the round does not read: VEX documents (csaf_vex) give the
 # status of a vulnerability per product, tens of thousands of them, for the products the advisories name.
 skip_paths: [/vex/]
+
+# The coordinators whose advisories reissue those of the manufacturer, with the manufacturer's own numbers
+# (TAX-69, limit 3): an order number they name counts as given by the manufacturer. An order number that
+# only another coordinator names does not (tools/ordernumbers.py).
+reissues: ['https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json']

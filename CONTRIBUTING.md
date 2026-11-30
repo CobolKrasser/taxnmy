@@ -65,6 +65,8 @@ identifiers:                         # optional; each code with its own source
     source: https://fwupd.org/lvfs/devices/com.example.device.firmware
   - endoflife: example
     source: https://endoflife.date/example
+  - ordernumber: 6GK5308-2FM10-2AA3
+    source: https://example.com/csaf/ssa-000000.json
 aliases: []
 ```
 
@@ -73,7 +75,9 @@ aliases: []
 - When the publisher publishes no versions but says itself that the product gets updates (TP1), write
   `versions:` with `published: false` and `updates:`, the page where the publisher says so, instead of
   `source`. A file holds one of the two forms.
-- Each identifier holds exactly one code (`cpe`, `purl`, `gtin`, `winget`, `homebrew`, `lvfs` or `endoflife`) and a `source`.
+- Each identifier holds exactly one code (`cpe`, `purl`, `gtin`, `winget`, `homebrew`, `lvfs`, `endoflife` or `ordernumber`) and a `source`.
+- An `ordernumber` is one number of the manufacturer itself, never a pattern such as `BMXP34*` and never
+  a serial number.
 - A GTIN is written in quotes, so leading zeros are kept.
 - A product has no parent field. Software does not need to name the operating system it runs on.
 
