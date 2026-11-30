@@ -5,5 +5,14 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2NET.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2NET.firmware
+identifiers:
+- lvfs: 533b2fa2-90be-4e2b-942f-f9b6950e310f
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2NRN.firmware
+- lvfs: 84b80435-53b7-4fc0-aa78-d225a59be53f
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2NRM.firmware
+- lvfs: 9d97f767-ea06-474f-9141-7e2430d97fc1
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2NET.firmware
+- lvfs: ebf05843-2e63-4d7f-9b5e-b2368afdec72
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2NETXXP.firmware
 aliases:
 - lenovo/thinkpad-p73

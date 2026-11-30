@@ -26,6 +26,10 @@ G_SHARED = "44444444-4444-5444-8444-444444444444"
 G_DOCK = "55555555-5555-5555-8555-555555555555"
 G_OTHER = "66666666-6666-5666-8666-666666666666"
 G_SLATE = "77777777-7777-5777-8777-777777777777"
+G_BIOS = "88888888-8888-5888-8888-888888888888"
+G_TAKEN = "99999999-9999-5999-8999-999999999999"
+G_LOOSE = "aaaaaaaa-aaaa-5aaa-8aaa-aaaaaaaaaaaa"
+G_TWO = "bbbbbbbb-bbbb-5bbb-8bbb-bbbbbbbbbbbb"
 
 
 def component(ident, *guids, kind="flashed"):
@@ -42,7 +46,15 @@ METADATA = gzip.compress(("<?xml version='1.0'?><components origin='lvfs'>" + ""
     component("com.acme.pad.firmware", G_OTHER, kind="runtime"),     # not a GUID the device reports as flashed
     component("com.acme.other.firmware", "not-a-guid"),
     component("com.acme.slate.firmware", G_SLATE),                   # one id, the source of two products
+    component("com.acme.book9.firmware", G_BIOS),
+    component("com.acme.book9.bios.firmware", G_BIOS, G_TAKEN, G_LOOSE),  # an id the round took into Book 9
+    component("com.acme.parts.firmware", G_LOOSE),                   # an id of no product
+    component("com.acme.dock.usb.firmware", G_TWO),                  # taken into two products
 ]) + "</components>").encode())
+
+# The ids the LVFS round took into a product other than the one of their source page (TAX-23, tools/lvfs.py).
+TAKEN = {"com.acme.book9.bios.firmware": {"acme/book-9"},
+         "com.acme.dock.usb.firmware": {"acme/dock", "zed/dock"}}
 
 DUMP = {"result": [
     {"name": "rocket", "category": "app"},
@@ -96,35 +108,87 @@ class ReferencesTest(unittest.TestCase):
         return [(i[kind], i["source"]) for i in self.read(rel).get("identifiers") or [] if kind in i]
 
     def run_round(self, write=True):
-        return references.run(self.root, self.tmp / "out", METADATA, DUMP, write=write, lv=LV, eol=EOL)
+        return references.run(self.root, self.tmp / "out", METADATA, DUMP, write=write, lv=LV, eol=EOL, taken=TAKEN)
 
     def test_a_product_of_lvfs_carries_every_guid_of_its_id(self):
         """Criterion 2: the GUIDs of its id, in lower case, each with the page of LVFS of its id as source; the
-        GUIDs of a product it took in as an alias (TAX-66) as well."""
+        GUIDs of a product it took in as an alias (TAX-66) and of an id the round took into it (TAX-23) as well."""
         self.run_round()
         page = PAGE.format(id="com.acme.book9.firmware")
-        self.assertEqual(self.codes("products/acme/book-9.yaml", "lvfs"),
-                         [(G_BOOK, page), (G_BOOK2, page), (G_OLD, PAGE.format(id="com.acme.book9.old.firmware"))])
+        self.assertEqual(sorted(self.codes("products/acme/book-9.yaml", "lvfs")),
+                         [(G_BOOK, page), (G_OLD, PAGE.format(id="com.acme.book9.old.firmware")), (G_BIOS, page),
+                          (G_TAKEN, PAGE.format(id="com.acme.book9.bios.firmware")), (G_BOOK2, page)])
         self.assertEqual(self.codes("products/acme/pad.yaml", "lvfs"), [], "only a GUID the device reports as flashed")
         self.assertEqual(self.codes("products/acme/gone.yaml", "lvfs"), [], "an id LVFS no longer names")
         self.assertEqual(self.codes("products/acme/elsewhere.yaml", "lvfs"), [], "not a product of LVFS")
 
-    def test_a_guid_at_more_than_one_id_goes_onto_no_product_and_is_listed(self):
-        """Criterion 2: G_SHARED is named at two ids: on neither product, and on the list of the story."""
+    def test_a_guid_whose_ids_belong_to_two_products_goes_onto_no_product_and_is_listed(self):
+        """Criterion 2 (12535): G_SHARED is named at the ids of two products, G_TWO at an id the round took into
+        two products: on neither product, and on the list of the story."""
         got = self.run_round()
         self.assertEqual(self.codes("products/acme/dock.yaml", "lvfs"), [(G_DOCK, PAGE.format(id="com.acme.dock.firmware"))])
         self.assertEqual(self.codes("products/zed/dock.yaml", "lvfs"), [])
-        self.assertEqual(got["shared"], {G_SHARED: ["com.acme.dock.firmware", "com.zed.dock.firmware"]})
+        self.assertEqual(got["shared"][G_SHARED], ["com.acme.dock.firmware", "com.zed.dock.firmware"])
+        self.assertEqual({g: k for g, k in got["several"].items() if g in (G_SHARED, G_TWO)},
+                         {G_SHARED: ["acme/dock", "zed/dock"], G_TWO: ["acme/dock", "zed/dock"]})
         listed = {(k, g) for k, v in got["withheld"].items() for g, _ in v}
-        self.assertEqual(listed, {("acme/dock", G_SHARED), ("zed/dock", G_SHARED)})
-        self.assertIn(f"| zed/dock | {G_SHARED} | com.acme.dock.firmware, com.zed.dock.firmware |", got["report"])
+        self.assertTrue({("acme/dock", G_SHARED), ("zed/dock", G_SHARED), ("zed/dock", G_TWO)} <= listed)
+        self.assertIn(f"| {G_SHARED} | acme/dock, zed/dock |", got["report"])
+
+    def test_a_guid_at_more_than_one_id_of_one_product_goes_onto_it(self):
+        """Criterion 2 (12535): G_BIOS is named at two ids, both of Book 9: it goes onto Book 9, with the page
+        of its source id; G_TAKEN, only at the id the round took in, with the page of that id."""
+        got = self.run_round()
+        self.assertEqual(got["shared"][G_BIOS], ["com.acme.book9.bios.firmware", "com.acme.book9.firmware"])
+        codes = dict(self.codes("products/acme/book-9.yaml", "lvfs"))
+        self.assertEqual(codes[G_BIOS], PAGE.format(id="com.acme.book9.firmware"))
+        self.assertEqual(codes[G_TAKEN], PAGE.format(id="com.acme.book9.bios.firmware"))
+        self.assertNotIn(G_BIOS, got["several"])
+
+    def test_a_guid_with_an_id_of_no_product_goes_onto_no_product_and_is_listed(self):
+        """Criterion 2 (12535): not all ids of G_LOOSE belong to Book 9; one belongs to no product."""
+        got = self.run_round()
+        self.assertNotIn(G_LOOSE, dict(self.codes("products/acme/book-9.yaml", "lvfs")))
+        self.assertEqual(got["partly"], {G_LOOSE: ("acme/book-9", ["com.acme.parts.firmware"])})
+        self.assertIn(f"| {G_LOOSE} | acme/book-9 | com.acme.parts.firmware |", got["report"])
+
+    def test_a_guid_a_product_carries_stays_and_is_listed_when_the_rule_would_not_give_it(self):
+        """The round only adds (criterion 4): a GUID the dataset has stays, also when its id now belongs to two
+        products; it is listed as kept, and goes onto no other product."""
+        self.write("products/zed/dock.yaml", product("zed/dock", PAGE.format(id="com.zed.dock.firmware"),
+                                                     identifiers=f"identifiers:\n- lvfs: {G_TWO}\n  source: https://x.example/\n"
+                                                                 f"- lvfs: {G_DOCK}\n  source: https://x.example/\n"))
+        got = self.run_round()
+        self.assertEqual(self.codes("products/zed/dock.yaml", "lvfs"), [(G_TWO, "https://x.example/"), (G_DOCK, "https://x.example/")])
+        self.assertEqual(self.codes("products/acme/dock.yaml", "lvfs"), [], "G_DOCK is on zed/dock already")
+        self.assertEqual(got["kept"], {G_TWO: ["zed/dock"], G_DOCK: ["zed/dock"]})
+        self.assertEqual(got["several"][G_DOCK], ["acme/dock", "zed/dock"])
+
+    def test_the_ids_of_a_product_come_from_the_lvfs_round(self):
+        """Without `taken` the round asks tools/lvfs.py which product each id goes into: a second component with
+        the name of Book 9 (the same key) is an id of Book 9."""
+        meta = gzip.compress(("<?xml version='1.0'?><components origin='lvfs'>"
+                              "<component type='firmware'><id>com.acme.book9.firmware</id><name>Book 9</name>"
+                              "<developer_name>Acme</developer_name><categories><category>X-System</category></categories>"
+                              f"<provides><firmware type='flashed'>{G_BOOK}</firmware></provides></component>"
+                              "<component type='firmware'><id>com.acme.book9.bios.firmware</id><name>Book 9</name>"
+                              "<developer_name>Acme</developer_name><categories><category>X-System</category></categories>"
+                              f"<provides><firmware type='flashed'>{G_TAKEN}</firmware></provides></component>"
+                              "</components>").encode())
+        lv = {**LV, "devices": ["X-System"]}
+        self.assertEqual(references.members(meta, self.root, lv),
+                         {"com.acme.book9.firmware": {"acme/book-9"}, "com.acme.book9.bios.firmware": {"acme/book-9"}})
+        references.run(self.root, self.tmp / "out", meta, None, write=True, lv=lv)
+        self.assertEqual(dict(self.codes("products/acme/book-9.yaml", "lvfs")),
+                         {G_BOOK: PAGE.format(id="com.acme.book9.firmware"),
+                          G_TAKEN: PAGE.format(id="com.acme.book9.bios.firmware")})
 
     def test_a_guid_that_would_go_onto_more_than_one_product_goes_onto_none_and_is_listed(self):
         """TAX-68, comment 12535: one id is the source of two products, so its GUID points to neither."""
         got = self.run_round()
         self.assertEqual(self.codes("products/acme/slate-1.yaml", "lvfs"), [])
         self.assertEqual(self.codes("products/acme/slate-2.yaml", "lvfs"), [])
-        self.assertEqual(got["several"], {G_SLATE: ["acme/slate-1", "acme/slate-2"]})
+        self.assertEqual(got["several"][G_SLATE], ["acme/slate-1", "acme/slate-2"])
         self.assertEqual(got["counts"]["lvfs products with a guid"], 2, "book-9 and acme/dock")
         self.assertIn(f"| {G_SLATE} | acme/slate-1, acme/slate-2 |", got["report"])
         self.assertEqual(self.codes("products/acme/dock.yaml", "lvfs"), [(G_DOCK, PAGE.format(id="com.acme.dock.firmware"))],

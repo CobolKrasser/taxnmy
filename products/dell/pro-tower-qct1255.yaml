@@ -5,6 +5,13 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.dell.uefi8882d275.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi8882d275.firmware
+identifiers:
+- lvfs: 72aaa44b-328b-4e08-b38b-7055291f044d
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi72aaa44b.firmware
+- lvfs: 8882d275-cfb3-42da-9015-0bb5ccdfe6cc
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi8882d275.firmware
+- lvfs: f33f748e-258b-4281-bd33-649f37108414
+  source: https://fwupd.org/lvfs/devices/com.dell.uefif33f748e.firmware_2.1.2
 aliases:
 - dell/pro-micro-qcm1255
 - dell/pro-slim-qcs1255

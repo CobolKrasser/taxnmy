@@ -5,4 +5,11 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.M3F.BIOS.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.M3F.BIOS.firmware
+identifiers:
+- lvfs: 633b29f8-7b7a-4ebb-8f59-a0de7ca571f8
+  source: https://fwupd.org/lvfs/devices/com.lenovo.M3F.MECORP.firmware
+- lvfs: bef07234-3b45-4d09-b882-b92c514e717a
+  source: https://fwupd.org/lvfs/devices/com.lenovo.M3F.MECONS.firmware
+- lvfs: eed54281-1c11-4358-bf5a-f64995fbf11b
+  source: https://fwupd.org/lvfs/devices/com.lenovo.M3F.Retimer.firmware
 aliases: []

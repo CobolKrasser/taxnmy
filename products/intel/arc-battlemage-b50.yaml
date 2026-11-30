@@ -5,4 +5,21 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
+identifiers:
+- lvfs: 0c368909-cf04-582d-a3f1-633cee05a2ba
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwdata.firmware
+- lvfs: 2ed103ab-1ef4-577e-be9e-2b3071d9de6d
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
+- lvfs: 4c90bcf4-af0c-53cc-b459-ca0c3158cb00
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwdata.firmware
+- lvfs: 50f25ec7-8993-5f49-878f-eb81f90a8767
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.intel.ibc.opromcode.firmware
+- lvfs: 57e40ed0-ab71-54be-8eac-6106bb8f5704
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
+- lvfs: e74e2f8a-ec9d-5b85-bd63-bae4b2473070
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.intel.ibc.opromdata.firmware
+- lvfs: eb15b8fb-c2e9-5668-99ef-7b749b4cd89a
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.intel.ibc.opromcode.firmware
+- lvfs: ebf06010-7c93-5ef0-b73b-6febcb7a95fe
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.intel.ibc.opromdata.firmware
 aliases: []

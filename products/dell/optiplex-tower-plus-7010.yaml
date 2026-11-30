@@ -5,6 +5,9 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.dell.uefi5b31a4ce.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi5b31a4ce.firmware
+identifiers:
+- lvfs: 5b31a4ce-e65a-4c06-bad4-75092605e26b
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi5b31a4ce.firmware
 aliases:
 - dell/optiplex-micro-plus-7010
 - dell/optiplex-sff-plus-7010

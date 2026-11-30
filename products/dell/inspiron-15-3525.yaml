@@ -5,5 +5,10 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.dell.uefi98f80ec8.firmware.LCN
 versions:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi98f80ec8.firmware.LCN
+identifiers:
+- lvfs: 98f80ec8-edc7-4568-a8d6-a37e86fe0946
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi98f80ec8.firmware.LCN
+- lvfs: d33633bd-1e14-40aa-ad34-f645b8c8b82b
+  source: https://fwupd.org/lvfs/devices/com.dell.uefid33633bd.firmware
 aliases:
 - dell/vostro-3525

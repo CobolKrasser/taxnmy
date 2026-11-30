@@ -1,20 +1,23 @@
 #!/usr/bin/env python3
 """Two kinds of reference read in once (TAX-68): the GUID of LVFS and the page name of endoflife.
 
-A product of LVFS (its `source` is the page of LVFS for one id) carries every GUID that LVFS names at that
-id: the GUID a device reports to fwupd itself (`<provides><firmware type="flashed">`). A product that took in
-another product of LVFS as an alias (`folded` in referee/lvfs.yaml) carries the GUIDs of that id as well. A
-GUID that LVFS names at more than one id points to no single product: it goes onto no product and is listed. So
-does a GUID that would go onto more than one product, as when one id is the source of several products (TAX-68,
-comment 12535).
-The source of a GUID is the page of LVFS for its id.
+A product of LVFS (its `source` is the page of LVFS for one id) carries a GUID that a device reports to fwupd
+itself (`<provides><firmware type="flashed">`) when every id at which LVFS names that GUID belongs to that one
+product (criterion 2 as revised in TAX-68, comment 12535). The ids of a product are the id in its source, the
+id of a product it took in as an alias (`folded` in referee/lvfs.yaml, TAX-66), and every id that the LVFS
+round took into it (tools/lvfs.py: the same key, the firmware of the device its name names, a row of models;
+TAX-23 and TAX-62). A GUID whose ids belong to more than one product, or to an id that is the source of more
+than one product, points to no single product: it goes onto none and is listed. So does a GUID with an id that
+belongs to no product. The source of a GUID is the page of LVFS for its id (the source id of the product, when
+LVFS names the GUID there).
 
 A product of endoflife (its `source` is a page of endoflife) carries the name of that page, when the page is
 one product: its category is not a line of devices (`lines` in referee/endoflife.yaml). A page of a line
 names many models and so no product. The source of the name is the page.
 
 The round only adds: an identifier the file has stays as it is, and so do key, aliases and every other
-field. It fetches nothing; it reads the files a maintainer gives it.
+field. A GUID a product carries already stays, also when the rule would no longer give it; such a GUID is
+listed. It fetches nothing; it reads the files a maintainer gives it.
 
     python tools/references.py --metadata firmware.xml.zst --dump full.json --out OUT [--write]
 """
@@ -97,42 +100,90 @@ def _pattern(template: str, group: str) -> re.Pattern:
     return re.compile("^" + re.escape(head) + "(?P<v>[^/?#]+)" + re.escape(tail) + "$")
 
 
-def plan(root: Path, by_id: dict[str, set] | None, pages: set | None, lv: dict | None = None) -> dict:
-    """What each product gets. {"add": {file: (identifiers, text)}, "withheld": {key: [(guid, ids)]},
-    "several": {guid: [keys]}, counts}. A GUID that would go onto more than one product (an id that is the
-    source of several products) points to no single product either: it goes onto none and is listed."""
+def members(metadata: bytes, root: Path, lv: dict) -> dict[str, set]:
+    """id -> the products the LVFS round takes it into, as tools/lvfs.py decides on the dataset as it is."""
+    items, products, _, _ = lvfs.plan(lvfs.components(metadata), root, lv)
+    is_lvfs = _pattern(lv["page"], "id")
+    out: dict[str, set] = defaultdict(set)
+    for i in items:
+        m = is_lvfs.match(i.address)
+        if m and i.product and i.outcome in ("in-tax", "taken-in"):
+            out[m.group("v")].add(i.product)
+    return dict(out)
+
+
+def plan(root: Path, by_id: dict[str, set] | None, pages: set | None, lv: dict | None = None,
+         taken: dict[str, set] | None = None) -> dict:
+    """What each product gets. `taken`: id -> the products the LVFS round took it into (`members`).
+    {"add": {file: (identifiers, text)}, "withheld": {key: [(guid, ids)]}, "several": {guid: [keys]},
+    "partly": {guid: (key, ids without a product)}, "kept": {guid: [keys]}, "shared", counts}."""
     lv = lv or lvfs.load_list()
     page_lvfs = lv["page"]
     is_lvfs = _pattern(page_lvfs, "id")
     is_eol = _pattern(endoflife.PAGE, "slug")
     folded = lv.get("folded") or {}
     many = shared(by_id) if by_id is not None else {}
-    add: dict[str, list] = {}
-    withheld: dict[str, list] = defaultdict(list)
     counts = defaultdict(int)
-    planned = []
-    owners: dict[str, set] = defaultdict(set)  # GUID -> the products that carry it or would get it
+    files = []
+    owners: dict[str, set] = defaultdict(set)  # id -> the products it belongs to
+    source_id: dict[str, str] = {}  # key -> the id in its source
+    carried: dict[str, set] = defaultdict(set)  # GUID -> the products that carry it already
     for f in sorted((root / "products").glob("*/*.yaml")):
         text = f.read_text(encoding="utf-8")
         data = yaml.safe_load(text) or {}
         have = {(k, str(v)) for i in data.get("identifiers") or [] for k, v in i.items() if k != "source"}
         for k, v in have:
             if k == "lvfs":
-                owners[v].add(data["key"])
+                carried[v].add(data["key"])
+        m = is_lvfs.match(str(data.get("source", "")))
+        if m and by_id is not None:
+            source_id[data["key"]] = m.group("v")
+            owners[m.group("v")].add(data["key"])
+            for alias in data.get("aliases") or []:
+                if alias in folded:
+                    owners[folded[alias]].add(data["key"])
+        files.append((f, text, data, have))
+    for ident, keys in (taken or {}).items():
+        owners[ident].update(k for k in keys if k in source_id)
+    ids_of: dict[str, set] = defaultdict(set)
+    for ident, gs in (by_id or {}).items():
+        for g in gs:
+            ids_of[g].add(ident)
+    gets: dict[str, list] = defaultdict(list)  # key -> [(guid, id of its source)]
+    several: dict[str, list] = {}
+    partly: dict[str, tuple] = {}
+    for g, ids in sorted(ids_of.items()):
+        keys = set().union(*(owners.get(i, set()) for i in ids))
+        if not keys:
+            continue  # at no product of TAX
+        if len(keys) > 1:
+            several[g] = sorted(keys)
+            continue
+        key = keys.pop()
+        loose = sorted(i for i in ids if not owners.get(i))
+        if loose:
+            partly[g] = (key, loose)
+            continue
+        if carried.get(g, {key}) != {key}:
+            several[g] = sorted(carried[g] | {key})
+            continue
+        gets[key].append((g, source_id[key] if source_id[key] in ids else sorted(ids)[0]))
+    withheld: dict[str, list] = defaultdict(list)
+    for g, keys in several.items():
+        for k in keys:
+            withheld[k].append((g, sorted(ids_of[g])))
+    for g, (k, _) in partly.items():
+        withheld[k].append((g, sorted(ids_of[g])))
+    kept = {g: sorted(k) for g, k in sorted(carried.items()) if g in several or g in partly or len(k) > 1}
+    add: dict[str, list] = {}
+    for f, text, data, have in files:
         new = []
         source = str(data.get("source", ""))
-        m = is_lvfs.match(source)
-        of_lvfs = bool(m and by_id is not None)
-        if of_lvfs:
+        if data.get("key") in source_id:
             counts["lvfs products"] += 1
-            ids = [m.group("v")] + [i for a, i in folded.items() if a in (data.get("aliases") or [])]
-            for ident in dict.fromkeys(ids):
-                for g in sorted(by_id.get(ident, ())):
-                    if g in many:
-                        withheld[data["key"]].append((g, many[g]))
-                    elif ("lvfs", g) not in have and g not in {x["lvfs"] for x in new}:
-                        new.append({"lvfs": g, "source": page_lvfs.format(id=ident)})
-                        owners[g].add(data["key"])
+            new = [{"lvfs": g, "source": page_lvfs.format(id=i)} for g, i in sorted(gets.get(data["key"], []))
+                   if ("lvfs", g) not in have]
+            counts["lvfs products with a guid"] += bool(new) or any(k == "lvfs" for k, _ in have)
         m = is_eol.match(source)
         if m and pages is not None:
             counts["endoflife products"] += 1
@@ -141,12 +192,6 @@ def plan(root: Path, by_id: dict[str, set] | None, pages: set | None, lv: dict |
                 counts["endoflife products of a page that is one product"] += 1
                 if ("endoflife", slug) not in have:
                     new.append({"endoflife": slug, "source": source})
-        planned.append((f, text, data, new, of_lvfs))
-    several = {g: sorted(k) for g, k in sorted(owners.items()) if len(k) > 1}
-    for f, text, data, new, of_lvfs in planned:
-        new = [i for i in new if i.get("lvfs") not in several]
-        if of_lvfs:
-            counts["lvfs products with a guid"] += any("lvfs" in i for i in new)
         if new:
             after = insert(text, new)
             want = {**data, "identifiers": [*(data.get("identifiers") or []), *new]}
@@ -154,7 +199,9 @@ def plan(root: Path, by_id: dict[str, set] | None, pages: set | None, lv: dict |
             if yaml.safe_load(after) != want or removed not in ([], ["- identifiers: []"]):
                 raise SystemExit(f"{f}: the identifiers cannot be added without changing the file; it is left to a person")
             add[f.relative_to(root).as_posix()] = (new, after)
-    return {"add": add, "withheld": dict(withheld), "several": several, "shared": many, "counts": dict(counts)}
+    counts["ids taken in by the round"] = sum(1 for i, k in owners.items() if any(source_id.get(x) != i for x in k))
+    return {"add": add, "withheld": dict(withheld), "several": several, "partly": partly, "kept": kept,
+            "shared": many, "counts": dict(counts)}
 
 
 def report(result: dict) -> str:
@@ -166,30 +213,41 @@ def report(result: dict) -> str:
            f"{len(result['add']):,} products get a reference. No identifier is changed or taken out.", "",
            "| what | count |", "| --- | ---: |",
            f"| products of LVFS | {c.get('lvfs products', 0):,} |",
-           f"| of which with at least one GUID | {c.get('lvfs products with a guid', 0):,} |",
+           f"| of which with at least one GUID (after the round) | {c.get('lvfs products with a guid', 0):,} |",
+           f"| ids the LVFS round took into a product other than the one of their source page | {c.get('ids taken in by the round', 0):,} |",
            f"| GUIDs added | {n_lvfs:,} |",
            f"| GUIDs LVFS names at more than one id (all of LVFS) | {len(result['shared']):,} |",
-           f"| of which at a product of TAX, withheld | {len({g for v in result['withheld'].values() for g, _ in v}):,} |",
-           f"| GUIDs of one id that would go onto more than one product, withheld | {len(result['several']):,} |",
+           f"| GUIDs whose ids belong to more than one product, withheld | {len(result['several']):,} |",
+           f"| GUIDs with an id that belongs to no product, withheld | {len(result['partly']):,} |",
+           f"| GUIDs carried already that the rule would not give, kept | {len(result['kept']):,} |",
            f"| products of endoflife | {c.get('endoflife products', 0):,} |",
            f"| of which of a page that is one product | {c.get('endoflife products of a page that is one product', 0):,} |",
            f"| page names added | {n_eol:,} |", ""]
-    if result["withheld"]:
-        out += ["### GUIDs withheld: LVFS names them at more than one id", "", "| product | GUID | ids |", "| --- | --- | --- |"]
-        out += [f"| {k} | {g} | {', '.join(ids)} |" for k, v in sorted(result["withheld"].items()) for g, ids in v]
-        out += [""]
     if result["several"]:
-        out += ["### GUIDs withheld: they would go onto more than one product", "", "| GUID | products |", "| --- | --- |"]
+        out += ["### GUIDs withheld: their ids belong to more than one product", "", "| GUID | products |", "| --- | --- |"]
         out += [f"| {g} | {', '.join(keys)} |" for g, keys in result["several"].items()]
+        out += [""]
+    if result["partly"]:
+        out += ["### GUIDs withheld: an id of the GUID belongs to no product", "",
+                "| GUID | product | ids without a product |", "| --- | --- | --- |"]
+        out += [f"| {g} | {k} | {', '.join(ids)} |" for g, (k, ids) in result["partly"].items()]
+        out += [""]
+    if result["kept"]:
+        out += ["### GUIDs a product carries already that the rule would not give (kept: the round only adds)", "",
+                "| GUID | products |", "| --- | --- |"]
+        out += [f"| {g} | {', '.join(keys)} |" for g, keys in result["kept"].items()]
     return "\n".join(out) + "\n"
 
 
 def run(root: Path, out: Path, metadata: bytes | None, dump: dict | None, write: bool = False,
-        lv: dict | None = None, eol: dict | None = None) -> dict:
-    """`lv` and `eol`: the lists of referee/lvfs.yaml and referee/endoflife.yaml (for a test)."""
+        lv: dict | None = None, eol: dict | None = None, taken: dict | None = None) -> dict:
+    """`lv` and `eol`: the lists of referee/lvfs.yaml and referee/endoflife.yaml (for a test). `taken`: the
+    ids the LVFS round took into a product (`members`); without it the round works it out from the metadata."""
     by_id = guids(metadata) if metadata is not None else None
     pages = single_pages(dump, eol or endoflife.load_list()) if dump is not None else None
-    result = plan(root, by_id, pages, lv)
+    lv = lv or lvfs.load_list()
+    taken = members(metadata, root, lv) if metadata is not None and taken is None else taken
+    result = plan(root, by_id, pages, lv, taken)
     out.mkdir(parents=True, exist_ok=True)
     target = root if write else out / "data"
     for rel, (_, text) in result["add"].items():
@@ -197,8 +255,10 @@ def run(root: Path, out: Path, metadata: bytes | None, dump: dict | None, write:
         (target / rel).write_text(text, encoding="utf-8")
     text = report(result)
     (out / "report.md").write_text(text, encoding="utf-8")
-    (out / "withheld.json").write_text(json.dumps({"at more than one id": result["withheld"],
-                                                   "onto more than one product": result["several"]}, indent=1) + "\n",
+    (out / "withheld.json").write_text(json.dumps({"by product": result["withheld"],
+                                                   "ids of more than one product": result["several"],
+                                                   "an id of no product": result["partly"],
+                                                   "kept": result["kept"]}, indent=1) + "\n",
                                       encoding="utf-8")
     result["report"] = text
     return result
