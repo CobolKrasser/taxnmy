@@ -274,6 +274,25 @@ class LintTest(unittest.TestCase):
         found = self._two_with(ident, ident)
         self.assertEqual({(f.rule, f.level) for f in found}, {("TK4", "signal")})
 
+    def test_ordernumber_is_one_number_not_a_pattern(self):
+        """TAX-69: an order number of the manufacturer passes; a pattern, an empty value or a value that is not
+        one number is refused."""
+        good = "".join(f"  - ordernumber: '{v}'\n    source: https://example.org/{i}\n" for i, v in enumerate(
+            ("6GK5308-2FM10-2AA3", "1077860", "852-1813/000-001", "i80015-5.0", "EH4e", "47xi", "P442")))
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace("identifiers: []\n", "identifiers:\n" + good))
+        self.assertEqual(self.errors(), [])
+        for bad in ("BMXP34*", "P?4*G*L", "140CPU65xx0", "AP44xx", "Px36", "BMEx58xxxxx", "", " ", "BMX NOC 0401",
+                    "BMXNOE0100 (H)", "CX9200 series", "SoMove", "AB-", "-AB1", "A" * 64 + "1"):
+            with self.subTest(bad=bad):
+                self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+                    "identifiers: []", f"identifiers:\n  - ordernumber: '{bad}'\n    source: https://example.org/a"))
+                self.assertOnly("TE1", 9, contains="identifiers/0")
+
+    def test_s3_ordernumber_on_another_product_is_a_signal(self):
+        found = self._two_with("  - ordernumber: 6GK5308-2FM10-2AA3\n    source: https://example.org/a\n",
+                               "  - ordernumber: 6gk5308-2fm10-2aa3\n    source: https://example.org/b\n")
+        self.assertEqual({(f.rule, f.level) for f in found}, {("TK4", "signal")})
+
     def test_s3_gtin_is_a_signal(self):
         found = self._two_with("  - gtin: \"4711174724857\"\n    source: https://example.org/a\n",
                                "  - gtin: \"04711174724857\"\n    source: https://example.org/b\n")
