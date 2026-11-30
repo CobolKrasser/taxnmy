@@ -5,4 +5,11 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+identifiers:
+- ordernumber: 8EM1310-5CG14-1GA1
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
+- ordernumber: 8EM1314-5CG14-2FA2
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
+- ordernumber: 8EM1315-5HG14-1GA2
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
 aliases: []

@@ -5,5 +5,8 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+identifiers:
+- ordernumber: 6ES7141-6BG00-0BB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-915282.json
 aliases:
 - siemens/simatic-et200ecopn-di-8x24vdc-m12-l
