@@ -14,7 +14,7 @@ The three limits of the product owner (TAX-69, comments 12540 and 12547):
    names at two products of TAX, or that another product of TAX already carries, goes onto none and is
    listed, with the products it was at.
 2. A pattern is no number. A value with a wildcard (`BMXP34*`, `P?4*G*L`) or a lower-case x in the place
-   of a character (`AP44xx`, `140CPU65xx0`) names a range and is left out. So is a value that is not one
+   of a character, beside a digit or a capital (`AP44xx`, `140CPU65xx0`, `47xi`) names a range and is left out. So is a value that is not one
    number: with spaces or brackets (`BMXNOE0100 (H)`, `CX9200 series`) or without a digit (a name, such as
    `SoMove`). The form is that of the schema (`ordernumber`); the values left out are listed.
 3. Only the number the manufacturer gives itself: from an advisory of an address with the role `vendor` in
@@ -62,7 +62,7 @@ def why_not(value: str, pattern: re.Pattern) -> str:
     """Why a value is no order number, or "" when it is one (limit 2)."""
     if pattern.search(value) and len(value) <= 64:
         return ""
-    if "*" in value or "?" in value or re.search(r"(?<![a-wyz])x+(?![a-wyz])", value):
+    if "*" in value or "?" in value or re.search(r"(?<![a-wyz])x+(?![a-wyz])|[0-9]x|x[0-9]", value):
         return "a pattern"
     if not re.search(r"\d", value):
         return "no digit: a name, not a number"

@@ -48,7 +48,7 @@ DOCS = [
         branch("Switch X1 (AB1-0001)", model=["AB1-0001"]),          # the number also in the name, as Siemens does
         branch("Switch X1 (AB1-0002)", model=["AB1-0002"]),          # a second model of the same product
         branch("Card 9", model=["NC-9"]),                            # a part, at two products
-        branch("Gateway", model=["GW-1*", "GW 2 series", "GWxx3", "GateSoft"], skus=["GW-4"]),
+        branch("Gateway", model=["GW-1*", "GW 2 series", "GWxx3", "GW5xi", "GateSoft"], skus=["GW-4"]),
         branch("Panel 5", serial=["SN-555"], below=[
             {"category": "product_version", "name": "1.0",
              "product": {"name": "Panel 5 1.0", "product_id": "p5",
@@ -133,7 +133,7 @@ class OrderNumbersTest(unittest.TestCase):
         got = self.run_round()
         self.assertEqual(self.numbers("acme/gateway"), [("GW-4", "https://acme.example/csaf/a-1.json")])
         self.assertEqual({v: x["reason"] for v, x in got["left_out"].items() if v.startswith(("GW", "Gate"))}, {
-            "GW-1*": "a pattern", "GWxx3": "a pattern", "GW 2 series": "not one number (spaces, brackets or other signs)",
+            "GW-1*": "a pattern", "GWxx3": "a pattern", "GW5xi": "a pattern", "GW 2 series": "not one number (spaces, brackets or other signs)",
             "GateSoft": "no digit: a name, not a number"})
 
     def test_limit_3_no_serial_number_and_no_number_only_another_coordinator_names(self):

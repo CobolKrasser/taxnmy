@@ -159,10 +159,10 @@
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
         },
         "ordernumber": {
-          "description": "The number under which the manufacturer sells this device, as the manufacturer gives it itself (a model number or SKU in its own advisory), such as 6GK5308-2FM10-2AA3. One number, not a range: no wildcard (* or ?), no lower-case x in the place of a character, no spaces or brackets, and at least one digit. Not a serial number.",
+          "description": "The number under which the manufacturer sells this device, as the manufacturer gives it itself (a model number or SKU in its own advisory), such as 6GK5308-2FM10-2AA3. One number, not a range: no wildcard (* or ?), no lower-case x in the place of a character (beside a digit or a capital, as in AP44xx or 47xi), no spaces or brackets, and at least one digit. Not a serial number.",
           "type": "string",
           "maxLength": 64,
-          "pattern": "^(?=[^0-9]*[0-9])(?!.*(?<![a-wyz])x+(?![a-wyz]))[A-Za-z0-9]+([./_+-][A-Za-z0-9]+)*$"
+          "pattern": "^(?=[^0-9]*[0-9])(?!.*((?<![a-wyz])x+(?![a-wyz])|[0-9]x|x[0-9]))[A-Za-z0-9]+([./_+-][A-Za-z0-9]+)*$"
         },
         "source": { "$ref": "#/$defs/url" }
       }

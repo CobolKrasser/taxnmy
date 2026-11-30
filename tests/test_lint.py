@@ -278,10 +278,10 @@ class LintTest(unittest.TestCase):
         """TAX-69: an order number of the manufacturer passes; a pattern, an empty value or a value that is not
         one number is refused."""
         good = "".join(f"  - ordernumber: '{v}'\n    source: https://example.org/{i}\n" for i, v in enumerate(
-            ("6GK5308-2FM10-2AA3", "1077860", "852-1813/000-001", "i80015-5.0", "EH4e", "47xi", "P442")))
+            ("6GK5308-2FM10-2AA3", "1077860", "852-1813/000-001", "i80015-5.0", "EH4e", "P442")))
         self.write("products/synology/ds224-plus.yaml", PRODUCT.replace("identifiers: []\n", "identifiers:\n" + good))
         self.assertEqual(self.errors(), [])
-        for bad in ("BMXP34*", "P?4*G*L", "140CPU65xx0", "AP44xx", "Px36", "BMEx58xxxxx", "", " ", "BMX NOC 0401",
+        for bad in ("BMXP34*", "P?4*G*L", "140CPU65xx0", "AP44xx", "Px36", "BMEx58xxxxx", "47xi", "57xi", "", " ", "BMX NOC 0401",
                     "BMXNOE0100 (H)", "CX9200 series", "SoMove", "AB-", "-AB1", "A" * 64 + "1"):
             with self.subTest(bad=bad):
                 self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(

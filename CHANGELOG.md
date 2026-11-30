@@ -18,7 +18,7 @@ The version follows [Semantic Versioning](https://semver.org/):
   advisory, or in the reissue by CISA), such as `6GK5308-2FM10-2AA3`. It has a `source`, like every
   identifier. A serial number is no order number.
 - The schema refuses a value that is a pattern (a wildcard `*` or `?`, or a lower-case `x` in the place
-  of a character, such as `BMXP34*` or `AP44xx`), an empty value, and a value that is not one number
+  of a character beside a digit or a capital, such as `BMXP34*`, `AP44xx` or `47xi`), an empty value, and a value that is not one number
   (spaces, brackets, or no digit).
 - An order number is on the product, never on an alias. The same order number on two products is a
   signal (TK4), as for every identifier.
