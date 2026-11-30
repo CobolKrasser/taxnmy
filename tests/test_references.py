@@ -216,7 +216,10 @@ class ReferencesTest(unittest.TestCase):
                              {k: v for k, v in old_d.items() if k != "identifiers"}, p)
             self.assertEqual(new_d.get("identifiers", [])[:len(old_d.get("identifiers") or [])], old_d.get("identifiers") or [], p)
         self.assertEqual(self.read("products/zed/dock.yaml")["archived"], {"source": "https://zed.example/end"})
-        self.assertEqual([f for f in lint.lint(self.root, REPO / "schema") if f.level == "error"], [])
+        # zed/os has `identifiers` twice, as products/dbt-labs/dbt-core.yaml had on main: the round adds to
+        # the last and leaves the first; the lint rejects the duplicate key (TAX-68), and nothing else.
+        self.assertEqual([(f.file, f.line, f.rule) for f in lint.lint(self.root, REPO / "schema") if f.level == "error"],
+                         [("products/zed/os.yaml", 9, "TE1")])
 
     def test_a_second_round_adds_nothing(self):
         self.run_round()

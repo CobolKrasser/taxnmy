@@ -94,7 +94,25 @@ def parse(rel: str, text: str, findings: list, lines: bool = True) -> Record | N
     if not isinstance(data, dict):
         findings.append(Finding(rel, 1, "TE1", "the file must hold a mapping of fields"))
         return None
+    for path, first, line in _duplicates(node):
+        findings.append(Finding(rel, line, "TE1", f"{'/'.join(map(str, path))}: the key stands twice (first on line {first}); "
+                                                  "a reader keeps only the last, so the first is lost"))
     return Record(rel, data, _line_map(node) if node is not None else {})
+
+
+def _duplicates(node, path=()):
+    """(path, line of the first, line of the second) of every key that stands twice in one mapping (TAX-68).
+    YAML wants the keys of a mapping to differ; PyYAML reads such a file without a word and keeps the last."""
+    if isinstance(node, yaml.MappingNode):
+        seen: dict = {}
+        for k, v in node.value:
+            if k.value in seen:
+                yield path + (k.value,), seen[k.value], k.start_mark.line + 1
+            seen.setdefault(k.value, k.start_mark.line + 1)
+            yield from _duplicates(v, path + (k.value,))
+    elif isinstance(node, yaml.SequenceNode):
+        for i, v in enumerate(node.value):
+            yield from _duplicates(v, path + (i,))
 
 
 # What a field that takes one of several forms needs, in words: the schema's own message ("is not valid
