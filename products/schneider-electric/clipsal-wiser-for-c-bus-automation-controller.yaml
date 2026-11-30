@@ -5,4 +5,8 @@ kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: 5500SHAC
+  source: https://www.se.com/.well-known/csaf/2022/sevd-2022-165-06.json
+aliases:
+- schneider-electric/clipsal-wiser-for-c-bus-automation-controller-5500shac

@@ -5,4 +5,8 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: 6GK5766-1GE00-3DB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-080-07.json
+aliases:
+- siemens/scalance-wum766-1-usa

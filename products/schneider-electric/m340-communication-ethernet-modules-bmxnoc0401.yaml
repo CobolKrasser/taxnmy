@@ -5,6 +5,9 @@ kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
+identifiers:
+- ordernumber: BMXNOC0401
+  source: https://www.se.com/.well-known/csaf/2020/sevd-2020-287-01.json
 aliases:
 - schneider-electric/m340-communication-ethernet-modules-bmx-noc-0401
 - schneider-electric-software/m340-communication-ethernet-modules-bmx-noc-0401

@@ -5,4 +5,8 @@ kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: BMXNOR0200H
+  source: https://www.se.com/.well-known/csaf/2018/sevd-2018-081-01.json
+aliases:
+- schneider-electric/modicon-x80-bmxnor0200h-rtu-module

@@ -5,4 +5,8 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: 6ES7514-2VN03-0AB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-054046.json
+aliases:
+- siemens/simatic-s7-1500-cpu-1514spt-2-pn

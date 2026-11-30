@@ -10,4 +10,7 @@ identifiers:
   source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
 - ordernumber: 6AG1215-1BG40-5XB0
   source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
-aliases: []
+- ordernumber: 6AG1215-1BG40-2XB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+aliases:
+- siemens/siplus-s7-1200-cpu-1215c-ac-dc-rly

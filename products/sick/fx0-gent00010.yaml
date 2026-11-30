@@ -5,4 +5,8 @@ kind: device
 source: https://www.sick.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: '1121596'
+  source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0001.json
+aliases:
+- sick/fx0-gent00010-flexisoft-eip-gw-c
