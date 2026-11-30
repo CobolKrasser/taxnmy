@@ -5,4 +5,8 @@ kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: P139
+  source: https://www.se.com/.well-known/csaf/2026/sevd-2026-132-02.json
+aliases:
+- schneider-electric/easergy-micom-p139-version

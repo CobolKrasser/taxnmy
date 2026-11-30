@@ -5,4 +5,8 @@ kind: device
 source: https://www.sick.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: '1044074'
+  source: https://www.sick.com/.well-known/csaf/white/2019/sca-2019-0002.json
+aliases:
+- sick/fx0-gpnt00000-flexisoft-pnet-gatew

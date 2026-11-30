@@ -5,4 +5,8 @@ kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: TSXETY4103
+  source: https://www.se.com/.well-known/csaf/2020/sevd-2020-287-01.json
+aliases:
+- schneider-electric/premium-offers-tsxety4103

@@ -5,4 +5,12 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: 6ES7510-1SJ00-0AB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+- ordernumber: 6ES7510-1SJ01-0AB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-054046.json
+- ordernumber: 6ES7510-1SK03-0AB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-054046.json
+aliases:
+- siemens/simatic-s7-1500-cpu-1510sp-f-1-pn
