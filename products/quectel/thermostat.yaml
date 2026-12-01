@@ -1,0 +1,15 @@
+key: quectel/thermostat
+publisher: quectel
+name: Thermostat
+kind: device
+source: https://on.dcl.csa-iot.org/dcl/model/models/5136/12296
+versions:
+  source: https://on.dcl.csa-iot.org/dcl/model/versions/5136/65288
+identifiers:
+- matter: 1410:3008
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5136/12296
+- matter: 1410:3208
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5136/12808
+- matter: 1410:FF08
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5136/65288
+aliases: []
