@@ -99,13 +99,19 @@ page where the publisher says so. When the publisher later publishes the version
 both with `versions.source`. How a product is updated (over the air, by the driver, at a dealer) is not
 recorded.
 
+A device that the first fill took in from a fill source that names no versions of it carries the note
+that its updates are assumed (rule 6 of the fill, TAX-74): `versions.assumed: true`, with
+`versions.listed`, the page of the fill source that lists it. Its updates are assumed, not confirmed.
+When a source of the versions is found, a change replaces both with `versions.source`. Only the first
+fill by the maintainer sets the note; see TP1 in [REQUIREMENTS.md](REQUIREMENTS.md).
+
 ### Identifiers
 
 Existing codes are identifiers of a product, each with a source of its own (TK4): purl (without
 version and qualifiers), winget package identifier, Homebrew token, CPE (vendor and product), GTIN,
 the GUID a device reports itself to fwupd as LVFS names it (`lvfs`), and the name of the page of
 endoflife.date that describes this one product (`endoflife`). A page of endoflife.date that lists
-the models of a line of devices names no product, so its name is no identifier. The order number of the manufacturer (`ordernumber`) is the number under which the manufacturer sells a device, as it gives it itself in its CSAF advisory; a pattern such as `BMXP34*` names a range and is no order number. An identifier that is already on another product is a signal: the proposal goes to the
+the models of a line of devices names no product, so its name is no identifier. The order number of the manufacturer (`ordernumber`) is the number under which the manufacturer sells a device, as it gives it itself in its CSAF advisory; a pattern such as `BMXP34*` names a range and is no order number. The vendor ID and product ID of a Matter device, as the Distributed Compliance Ledger of the CSA names it, in hexadecimal (`matter`, such as `117C:8E07`), name one model. An identifier that is already on another product is a signal: the proposal goes to the
 referee, which checks with TP3 whether it is a product of its own.
 
 ### Aliases
@@ -177,6 +183,8 @@ Anthropic Python SDK (`requirements-referee.txt`); see [referee/README.md](refer
 
 The data (`products/`, `publishers/`) is licensed under [CC BY 4.0](LICENSE). Data from
 endoflife.date is used under its MIT licence, with attribution, and data from Open EV Data under
-the CDLA-Permissive-2.0; see [NOTICE](NOTICE).
+the CDLA-Permissive-2.0. The names of devices from the Matter ledger of the CSA, Zigbee2MQTT,
+OpenWrt, LineageOS and the Connect IQ list of Garmin are taken as facts, with the page of the source
+on every product; see [NOTICE](NOTICE) for each source and its terms.
 
 The code (`schema/`, `tools/`, `tests/`) is licensed under the [MIT licence](LICENSE-CODE).
