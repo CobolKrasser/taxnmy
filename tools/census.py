@@ -40,6 +40,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import keyrule  # noqa: E402
 from guard import owner  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -113,6 +114,7 @@ class Tax:
 
     def __init__(self, root: Path = ROOT):
         self.publishers: dict[str, dict] = {}
+        self.by_key: dict[str, str] = {}                         # key or alias -> key (TK3)
         self.by_name: dict[str, str] = {}
         self.by_domain: dict[str, str] = {}
         self.products: dict[str, set[str]] = defaultdict(set)   # publisher -> folded names and aliases
@@ -123,6 +125,8 @@ class Tax:
             p = yaml.safe_load(f.read_text()) or {}
             key = p.get("key") or f.stem
             self.publishers[key] = p
+            for k in [key, *(p.get("aliases") or [])]:
+                self.by_key.setdefault(k, key)
             for n in [key, p.get("name", "")] + list(p.get("aliases") or []):
                 for folded in (fold(n), fold_company(n)):
                     if folded:
@@ -151,7 +155,20 @@ class Tax:
                 if "winget" in ident:
                     self.winget.add(str(ident["winget"]).lower())
 
+    def key_of(self, part: str) -> str | None:
+        """The key of the publisher whose key or alias is `part` (TK3: an earlier name stays an alias)."""
+        return self.by_key.get(part)
+
     def publisher(self, names=(), domains=()) -> str | None:
+        """The publisher a source names: first by the key its name gives, on key and alias (TAX-72), so that
+        a legal name that became an alias finds its publisher; then by the folded name; then by domain."""
+        for n in names:
+            try:
+                found = self.key_of(keyrule.publisher_part(n))
+            except keyrule.KeyRuleError:
+                found = None
+            if found:
+                return found
         for n in names:
             for folded in (fold(n), fold_company(n)):
                 if folded and folded in self.by_name:

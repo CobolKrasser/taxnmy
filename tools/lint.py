@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), and where a second source stands (TV4).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal).
 
 Usage: python tools/lint.py [ROOT] [--changed FILE]
 
@@ -32,6 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import address  # noqa: E402
 import guard  # noqa: E402
 import keyrule  # noqa: E402
+import sites  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
 LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # libyaml when it is there: the same result, faster
@@ -182,6 +183,42 @@ def check_publisher(rec: Record, findings: list) -> None:
     wrong = guard.second_source_place(rec.data)
     if wrong:
         findings.append(Finding(rec.file, rec.line("second_source"), "TV4", wrong))
+
+
+# TP5: a sentence of law in a publisher name, not a name the publisher uses for itself (TAX-72). Generic: the
+# words of a copyright line or of a legal relation, no brand (TG4).
+LEGAL_SENTENCE = re.compile(
+    r"\bor its (?:subsidiaries|affiliates)\b|\bcopyright\b|\(c\)|©|\ball rights reserved\b|\bd\.?\s?b\.?\s?a\b\.?"
+    r"|\bformerly\b|\ba (?:subsidiary|part) of\b|\boperating as\b|\band/or\b|#\s*null\b"
+    r"|^\s*(?:19|20)\d\d(?:\s*-\s*(?:19|20)\d\d)?\s*,?\s+\w",  # a year in front, as in a copyright line
+    re.I)
+
+
+WINGET_PAGE = sites.value("fillers")["winget"].split("{")[0]  # where winget describes a package (TG4)
+
+
+def check_publisher_name(rec: Record, winget_heads: set, findings: list) -> None:
+    """TP5 (TAX-72), a signal: a person judges whether the publisher carries the name it uses itself.
+    The name holds a sentence of law; or the publisher comes from winget (its source is the page of a
+    package) and its key starts with the first part of a winget id of one of its products and is longer
+    (the key of a legal name, where the id names the brand)."""
+    key, name = rec.data["key"], rec.data["name"]
+    hit = LEGAL_SENTENCE.search(name)
+    if hit:
+        findings.append(Finding(rec.file, rec.line("name"), "TP5",
+                                f"name {name!r} holds {hit.group(0)!r}, a sentence of law and not a name the "
+                                "publisher uses itself; a person judges the name", "signal"))
+    for head in sorted(winget_heads) if str(rec.data.get("source", "")).startswith(WINGET_PAGE) else []:
+        try:
+            part = keyrule.publisher_part(head)
+        except keyrule.KeyRuleError:
+            continue
+        if key != part and key.startswith(part + "-"):
+            findings.append(Finding(rec.file, rec.line("key"), "TP5",
+                                    f"key {key!r} starts with {part!r}, the first part of the winget id of its product, and "
+                                    f"is longer; a person judges whether the publisher uses the name {head!r} itself, "
+                                    "with this key as an alias", "signal"))
+            break
 
 
 def check_product(rec: Record, publishers: set, findings: list) -> None:
@@ -426,10 +463,18 @@ class Dataset:
         publishers = [rec for rel, rec in sorted(records.items()) if kind_of(rel) == "publisher"]
         products = [rec for rel, rec in sorted(records.items()) if kind_of(rel) == "product"]
         known = {rec.data["key"] for rec in publishers}
+        heads: dict[str, set] = {}  # publisher -> the first parts of the winget ids of its products
+        if report is not None:
+            for rec in products:
+                for ident in rec.data.get("identifiers", []):
+                    if "winget" in ident:
+                        heads.setdefault(rec.data["publisher"], set()).add(str(ident["winget"]).split(".")[0])
         for rec in publishers:
             if wanted(rec.file):
                 check_publisher(rec, findings)
                 check_addresses(rec, findings)
+                if report is not None:  # a new or changed publisher; the dataset as a whole has been judged (TAX-72)
+                    check_publisher_name(rec, heads.get(rec.data["key"], set()), findings)
         for rec in products:
             if wanted(rec.file):
                 check_product(rec, known, findings)

@@ -78,6 +78,15 @@ The publisher (TP5) has a file of its own. A publisher file may list its machine
 with the page of the publisher that names it. A second source, when there is one, is recorded in
 `second_source` (TV4).
 
+The key of a publisher is the name it uses itself, such as a brand, and not the name of its legal
+entity or a line of copyright; those become an alias (TK3). A round that brings a publisher from a
+source looks it up first on key and alias, so that a legal name that is an alias leads to the
+publisher and makes no second one. The lint gives a signal (TP5) on a new or changed publisher whose
+name holds a sentence of law ("or its subsidiaries", "Copyright (c)", "d.b.a.", "formerly", a year in
+front), or that comes from winget and whose key starts with the first part of the winget id of its
+product and is longer. A
+signal asks a person for a judgement; it does not reject.
+
 ### Versions
 
 A product file names the source of its versions (`versions.source`). How a version is built up is
