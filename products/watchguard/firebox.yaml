@@ -1,0 +1,13 @@
+key: watchguard/firebox
+publisher: watchguard
+name: Firebox
+kind: device
+source: https://www.watchguard.com/wgrd-products/firewalls
+versions:
+  source: https://www.watchguard.com/wgrd-help/documentation/release-notes/fireware
+aliases:
+- watchguard-technologies/firebox
+- watchguard-technologies/watchguard-firebox
+identifiers:
+- cpe: cpe:2.3:a:watchguard:firebox
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json

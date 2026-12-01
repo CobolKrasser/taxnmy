@@ -1,0 +1,14 @@
+key: barracuda/email-security-gateway
+publisher: barracuda
+name: Barracuda Email Security Gateway
+kind: device
+source: https://www.barracuda.com/products/email-protection/email-security-gateway
+versions:
+  source: https://documentation.campus.barracuda.com/wiki/spaces/BSFv51/pages/6684682/Release+Notes
+aliases:
+- barracuda-networks/barracuda-email-security-gateway
+- barracuda/barracuda-email-security-gateway
+- barracuda-networks/email-security-gateway
+identifiers:
+- cpe: cpe:2.3:a:barracuda:email_security_gateway
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json

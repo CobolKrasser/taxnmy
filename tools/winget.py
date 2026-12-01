@@ -15,8 +15,9 @@ reason (TR9):
     later      outside the scope of the round (`--scope known`: only publishers TAX knows)
 
 A publisher TAX knows keeps its key and its source. Which publisher that is, is decided as in the
-count: by its name or the domain of its PublisherUrl, compared character by character after folding
-(tools/census.py, Tax). A publisher TAX does not know yet comes in as the manifest writes it. Another
+count: first by the key its name gives, on key and alias (TAX-72: a legal name that became an alias
+leads to the publisher), then by its name or the domain of its PublisherUrl, compared character by
+character after folding (tools/census.py, Tax). A publisher TAX does not know yet comes in as the manifest writes it. Another
 domain, a lookalike (TV3), the id prefix (TV2) and the limit per submitter (TV8) stop no package; the
 lint reports a lookalike as a signal. The rules name no brand and no product (TG4).
 
@@ -180,7 +181,7 @@ def plan(packages: list[Package], root: Path = ROOT, scope: str = "all") -> tupl
                 written = keyrule.publisher_part(p.publisher)
             except keyrule.KeyRuleError:
                 written = ""
-            known = written if written in tax.publishers else None
+            known = tax.key_of(written)  # on key and alias (TAX-72)
         if scope == "known" and not known:
             _set(p, "later", "a publisher TAX does not know yet")
             continue

@@ -1,0 +1,14 @@
+key: wacom/intuos-bt-m
+publisher: wacom
+name: Intuos BT M
+kind: device
+source: https://fwupd.org/lvfs/devices/com.wacom.CTL-6100WL.main-r2.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTL-6100WL.main-r2.firmware
+identifiers:
+- lvfs: 75818833-f4f8-5a18-95b9-9e5b50aacccb
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTL-6100WL.main-r2.firmware
+- lvfs: a8a4e568-3ff2-568d-92bd-7c868efdaade
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTL-6100WL.bluetooth-id6.firmware
+aliases:
+- wacom-technology/intuos-bt-m

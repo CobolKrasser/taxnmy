@@ -64,6 +64,47 @@ class LintTest(unittest.TestCase):
                    .replace("aliases: []", "aliases:\n- synology/synology-ds224-plus"))
         self.assertEqual(self.errors(), [])
 
+    def test_tp5_a_sentence_of_law_in_a_publisher_name_is_a_signal(self):
+        """TAX-72, criterion 8: a new publisher whose name is a copyright line or a legal relation gets a
+        signal on its name; a signal asks for a judgement and does not fail."""
+        for name, key, words in (("Garmin Ltd or its subsidiaries", "garmin-ltd-or-its-subsidiaries", "or its subsidiaries"),
+                                 ("Copyright (c) 2024 Kirill Zhukov", "copyright-c-2024-kirill-zhukov", "Copyright"),
+                                 ("2021 Chris Dziemborowicz, 2024-2025 Ivan Ivon", "2021-chris-dziemborowicz-2024-2025-ivan-ivon", "2021"),
+                                 ("Axosoft, LLC DBA GitKraken", "axosoft-llc-dba-gitkraken", "DBA")):
+            rel = f"publishers/{key}.yaml"
+            self.write(rel, f"key: {key}\nname: {name}\nsource: https://example.com/\naliases: []\n")
+            found = [f for f in lint.lint(self.root, REPO / "schema", {rel}) if f.rule == "TP5"]
+            self.assertEqual([(f.level, f.line) for f in found], [("signal", 2)], name)
+            self.assertIn(words, found[0].message)
+            self.assertEqual([f for f in lint.lint(self.root, REPO / "schema") if f.rule == "TP5"], [],
+                             "the whole dataset has been judged: no signal")
+            (self.root / rel).unlink()
+        for name in ("Synology Inc.", "Copyleft Labs", "DBAtools", "Formal Systems", "Studio 2024"):  # no sentence of law
+            self.assertIsNone(lint.LEGAL_SENTENCE.search(name), name)
+
+    def test_tp5_a_key_longer_than_its_winget_id_is_a_signal(self):
+        """TAX-72, criterion 8: a new publisher whose key starts with the first part of the winget id of its
+        product and is longer gets a signal; the key of that first part itself does not."""
+        winget = "identifiers:\n- winget: Synology.ChatClient\n  source: https://winget.example/\n"
+        page = "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Synology/ChatClient"
+        self.write("publishers/synology-systems.yaml", PUBLISHER.replace("key: synology", "key: synology-systems")
+                   .replace("Synology Inc.", "Synology Systems, Inc.").replace("https://www.synology.com/en-global/company", page))
+        self.write("products/synology-systems/chat-client.yaml",
+                   PRODUCT.replace("synology/ds224-plus", "synology-systems/chat-client").replace("publisher: synology", "publisher: synology-systems")
+                   .replace("name: DS224+", "name: Chat Client").replace("identifiers: []\n", winget))
+        found = [f for f in lint.lint(self.root, REPO / "schema", {"publishers/synology-systems.yaml"}) if f.rule == "TP5"]
+        self.assertEqual([(f.level, f.line) for f in found], [("signal", 1)], found)
+        self.assertIn("'synology'", found[0].message)
+        self.write("publishers/synology-systems.yaml", PUBLISHER.replace("key: synology", "key: synology-systems")
+                   .replace("Synology Inc.", "Synology Systems, Inc."))
+        self.assertEqual([f for f in lint.lint(self.root, REPO / "schema", {"publishers/synology-systems.yaml"}) if f.rule == "TP5"], [],
+                         "a publisher on its own site, not from winget: a name of its own (a subsidiary)")
+        self.write("products/synology/chat-client.yaml",
+                   PRODUCT.replace("ds224-plus", "chat-client").replace("name: DS224+", "name: Chat Client")
+                   .replace("identifiers: []\n", winget.replace("ChatClient", "Chat")))
+        self.assertEqual([f for f in lint.lint(self.root, REPO / "schema", {"publishers/synology.yaml"}) if f.rule == "TP5"], [],
+                         "the key is the first part of the winget id")
+
     def test_the_lint_counts_the_lookalike_pairs(self):
         """TAX-56: how many names look alike is a count in the output, each pair once, without a limit."""
         self.write("publishers/synoloqy.yaml", PUBLISHER.replace("synology", "synoloqy").replace("Synology", "Synoloqy"))

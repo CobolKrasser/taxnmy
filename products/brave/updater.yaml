@@ -1,0 +1,13 @@
+key: brave/updater
+publisher: brave
+name: Brave Updater
+kind: software
+source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/BraveUpdater
+versions:
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/BraveUpdater
+identifiers:
+- winget: Brave.BraveUpdater
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/BraveUpdater
+aliases:
+- brave-software/brave-updater
+- brave/brave-updater

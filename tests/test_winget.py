@@ -175,6 +175,55 @@ class WingetTest(unittest.TestCase):
         self.assertEqual(len(outcomes), len(PACKAGES))
 
 
+class AliasTest(unittest.TestCase):
+    """TAX-72, criterion 7: a round looks a publisher up on key and alias first. Three legal names from the
+    decision list of TAX-72, whose keys are aliases after the build, come out at the brand name and make no
+    second publisher."""
+
+    LEGAL = [("Acronis.CyberProtect", "Acronis International GmbH", "Cyber Protect", "acronis", "Acronis", "acronis-international"),
+             ("QNAP.Qfinder", "QNAP Systems, Inc.", "Qfinder Pro", "qnap", "QNAP", "qnap-systems"),
+             ("Garmin.Express", "Garmin Ltd or its subsidiaries", "Garmin Express", "garmin", "Garmin", "garmin-ltd-or-its-subsidiaries")]
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp)
+        self.root = self.tmp / "data"
+        shutil.copytree(REPO / "schema", self.root / "schema")
+        for _, _, _, key, name, alias in self.LEGAL:
+            write(self.root, f"publishers/{key}.yaml",
+                  f"key: {key}\nname: {name}\nsource: https://{key}.example/\naliases:\n- {alias}\n")
+        files = {}
+        for ident, publisher, name, *_ in self.LEGAL:
+            files.update(manifest(ident, publisher, name))
+        buf = io.BytesIO()
+        with tarfile.open(fileobj=buf, mode="w:gz") as tar:
+            for rel, text in files.items():
+                info = tarfile.TarInfo("winget-pkgs-master/" + rel)
+                info.size = len(text.encode())
+                tar.addfile(info, io.BytesIO(text.encode()))
+        self.dump = self.tmp / "winget.tar.gz"
+        self.dump.write_bytes(buf.getvalue())
+
+    def test_a_legal_name_finds_its_publisher_by_alias(self):
+        got = winget.run(self.dump, self.tmp / "out", self.root)
+        self.assertEqual(got["publishers"], {}, "no second publisher")
+        by = {p.id: p.product for p in got["packages"]}
+        self.assertEqual(by, {"Acronis.CyberProtect": "acronis/cyber-protect", "QNAP.Qfinder": "qnap/qfinder-pro",
+                              "Garmin.Express": "garmin/express"})
+
+    def test_the_key_its_name_gives_comes_before_a_folded_name(self):
+        import census
+        # "Garmin Labs" without the words that only say it is a company folds to "garmin", and its file comes
+        # first: by the folded name alone, "Garmin Ltd" would land there.
+        write(self.root, "publishers/garmin-labs.yaml",
+              "key: garmin-labs\nname: Garmin Labs\nsource: https://labs.example/\naliases: []\n")
+        tax = census.Tax(self.root)
+        self.assertEqual(tax.publisher(["Garmin Ltd"]), "garmin")
+        for _, publisher, _, key, _, alias in self.LEGAL:
+            self.assertEqual(tax.key_of(alias), key)
+            self.assertEqual(tax.publisher([publisher]), key, publisher)
+
+
 class BaseNameTest(unittest.TestCase):
     def test_versions_and_variants_leave_the_name(self):
         cases = {("Tool 2024", "A.Tool.2024"): "Tool", ("Kit 3.1", "A.Kit.3"): "Kit", ("Pro v7", "A.Pro"): "Pro",

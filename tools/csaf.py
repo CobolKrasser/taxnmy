@@ -304,7 +304,7 @@ class Tax:
             part = keyrule.publisher_part(vendor)
         except keyrule.KeyRuleError:
             return None
-        return part if part in self.census.publishers else None
+        return self.census.key_of(part)  # on key and alias (TAX-72)
 
     def has(self, key: str, name: str, codes: list[str]) -> str:
         for k in (key, keyrule.long_form(key, name)):

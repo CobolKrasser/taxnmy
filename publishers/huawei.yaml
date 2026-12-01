@@ -1,5 +1,11 @@
 key: huawei
 name: Huawei
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/Huawei/AudioAssistantTool
+machine_sources:
+- url: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  format: csaf-provider
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - huawei-technologies
+- huawei-device
+- huawei-software-technologies

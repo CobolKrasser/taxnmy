@@ -1,0 +1,26 @@
+key: wacom/one
+publisher: wacom
+name: One
+kind: device
+source: https://fwupd.org/lvfs/devices/com.wacom.CTC4110WL.main.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTC4110WL.main.firmware
+identifiers:
+- lvfs: 6233dc1f-c5d3-5b07-be69-c7a21b277281
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTC4110WL.main.firmware
+- lvfs: b36d4aa2-e5c9-5239-8109-63bc8248ade0
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTC4110WL.main.firmware
+- lvfs: 3360a57c-dac9-5b4e-baf2-154912668af6
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTC6110WL.bluetooth.firmware
+- lvfs: 355e91ff-932a-579a-b132-610450adbba6
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTC6110WL.main.firmware
+- lvfs: 5f5db6d3-77b3-593c-b30f-2696656fbc30
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTC4110WL.bluetooth.firmware
+- lvfs: 8cdc521b-48d9-5dd4-a639-5f5279ca4bce
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTC6110WL.bluetooth.firmware
+- lvfs: 9d9c0cac-73b8-5672-bf14-76c612df3fce
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTC4110WL.bluetooth.firmware
+- lvfs: b9d0f601-d36b-5159-8877-053371dd8867
+  source: https://fwupd.org/lvfs/devices/com.wacom.CTC6110WL.main.firmware
+aliases:
+- wacom-technology/one

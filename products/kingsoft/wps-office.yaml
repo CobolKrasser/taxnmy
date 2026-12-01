@@ -10,4 +10,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Kingsoft/WPSOffice/CN
 - winget: Kingsoft.WPSOffice.x64
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Kingsoft/WPSOffice/x64
-aliases: []
+- winget: Kingsoft.WPSOffice
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Kingsoft/WPSOffice
+aliases:
+- kingsoft-office-software/wps-office
