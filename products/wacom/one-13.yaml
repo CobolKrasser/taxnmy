@@ -1,0 +1,14 @@
+key: wacom/one-13
+publisher: wacom
+name: One 13
+kind: device
+source: https://fwupd.org/lvfs/devices/com.wacom.titan.wac.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.wacom.titan.wac.firmware
+identifiers:
+- lvfs: 4359dfc7-84fb-5906-8d8a-1c4079044873
+  source: https://fwupd.org/lvfs/devices/com.wacom.titan.wac.firmware
+- lvfs: 1ced8162-6bec-55ce-bad0-7c1b53d6f7a0
+  source: https://fwupd.org/lvfs/devices/com.wacom.titan.touch.firmware
+aliases:
+- wacom-technology/one-13

@@ -1,0 +1,13 @@
+key: veeam/one
+publisher: veeam
+name: Veeam ONE
+kind: software
+source: https://www.veeam.com/product-lifecycle.html
+versions:
+  source: https://www.veeam.com/product-lifecycle.html
+identifiers:
+- cpe: cpe:2.3:a:veeam:one
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:veeam:one&resultsPerPage=1
+aliases:
+- veeam-software/veeam-one
+- veeam/veeam-one

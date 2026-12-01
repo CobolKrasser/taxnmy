@@ -1,0 +1,12 @@
+key: qnap/hdp-pc-agent
+publisher: qnap
+name: HDP PC Agent
+kind: software
+source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/q/QNAP/NetBakPCAgent
+versions:
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/q/QNAP/NetBakPCAgent
+identifiers:
+- winget: QNAP.NetBakPCAgent
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/q/QNAP/NetBakPCAgent
+aliases:
+- qnap-systems/hdp-pc-agent

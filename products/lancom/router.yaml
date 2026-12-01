@@ -1,0 +1,14 @@
+key: lancom/router
+publisher: lancom
+name: LANCOM Router
+kind: device
+source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:h:lancom:router
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+aliases:
+- lancom-systems/lancom-router
+- lancom/lancom-router
+- lancom-systems/router

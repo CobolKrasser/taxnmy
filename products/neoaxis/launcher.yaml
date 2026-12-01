@@ -1,0 +1,13 @@
+key: neoaxis/launcher
+publisher: neoaxis
+name: NeoAxis Launcher
+kind: software
+source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/NeoAxis/Engine
+versions:
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/NeoAxis/Engine
+identifiers:
+- winget: NeoAxis.Engine
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/NeoAxis/Engine
+aliases:
+- neoaxis-group/neoaxis-launcher
+- neoaxis/neoaxis-launcher

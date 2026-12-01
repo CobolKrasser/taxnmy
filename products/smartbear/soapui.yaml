@@ -1,0 +1,16 @@
+key: smartbear/soapui
+publisher: smartbear
+name: SmartBear SoapUI
+kind: software
+source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:a:smartbear:soapui
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- winget: SmartBear.SoapUI
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SmartBear/SoapUI
+aliases:
+- smartbear-software/smartbear-soapui
+- smartbear/smartbear-soapui
+- smartbear-software/soapui

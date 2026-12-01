@@ -1,0 +1,12 @@
+key: mitel/sip-phone
+publisher: mitel
+name: SIP Phone
+kind: device
+source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:h:mitel:sip_phone
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+aliases:
+- mitel-networks/sip-phone
