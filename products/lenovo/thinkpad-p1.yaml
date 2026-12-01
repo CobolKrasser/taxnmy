@@ -5,5 +5,10 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2ERM.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2ERM.firmware
+identifiers:
+- lvfs: 4226a48a-8c1e-4f66-8f54-7e5dc33dcba9
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2ERM.firmware
+- lvfs: b49ed72d-e186-4fa6-9761-3242da3c3be9
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2CRNP1X1.firmware
 aliases:
 - lenovo/thinkpad-x1-extreme

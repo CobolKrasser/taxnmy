@@ -5,6 +5,11 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2YET.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2YET.firmware
+identifiers:
+- lvfs: 9919e9c4-09eb-47e2-be78-f596b7b22a3e
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR34SGXXW.VproNew.firmware
+- lvfs: c7af4459-777d-428e-bf63-1b974aee7d73
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR34SGXXW.NonVproNew.firmware
 aliases:
 - lenovo/thinkpad-l14p-gen-6
 - lenovo/thinkpad-e16-gen-3-intel

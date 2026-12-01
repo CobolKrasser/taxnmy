@@ -5,5 +5,14 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN27ET.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN27ET.firmware
+identifiers:
+- lvfs: 52dd29cd-24b9-4d60-8a45-e72670901924
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN27ET.firmware
+- lvfs: 72e9217b-717e-4908-b428-fe4df390177b
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN27RN.firmware
+- lvfs: 85155057-bc0c-487e-963c-91ad71221ae1
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN27ETxxP.firmware
+- lvfs: ae82a157-cc81-419a-88e4-a983a76075db
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN27RG.firmware
 aliases:
 - lenovo/thinkpad-p52s

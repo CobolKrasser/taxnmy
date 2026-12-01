@@ -5,5 +5,12 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0QET.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0QET.firmware
+identifiers:
+- lvfs: 9de55de6-0a81-48fc-a6c9-0e13b38bdc94
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0QMF.firmware
+- lvfs: da66b651-7492-4323-bdd1-42d957dc11a9
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0QMV.firmware
+- lvfs: f0fad8e6-0d0c-4743-8ffd-16e0918c998e
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0QET.firmware
 aliases:
 - lenovo/thinkpad-l580

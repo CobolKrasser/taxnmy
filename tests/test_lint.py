@@ -153,6 +153,24 @@ class LintTest(unittest.TestCase):
         self.write("products/synology/ds224-plus.yaml", PRODUCT.replace("identifiers: []", "identifiers:\n  - gtin: \"4711174724857\""))
         self.assertOnly("TE1", 9, contains="identifiers/0")
 
+    def test_s1_duplicate_key_fails(self):
+        """TAX-68, comment 12535: `identifiers: []` and then the list. A reader keeps the last and the lint
+        saw nothing; now the second key is an error, on its own line."""
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            "identifiers: []\n", "identifiers: []\nidentifiers:\n  - gtin: \"4711174724857\"\n    source: https://www.synology.com/\n"))
+        self.assertOnly("TE1", 9, contains="identifiers: the key stands twice (first on line 8)")
+
+    def test_s1_duplicate_key_in_a_nested_mapping_fails(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            "versions:\n  source: https://www.synology.com/en-global/releaseNote/DSM\n",
+            "versions:\n  source: https://www.synology.com/en-global/releaseNote/DSM\n  source: https://www.synology.com/\n"))
+        self.assertOnly("TE1", 8, contains="versions/source: the key stands twice")
+
+    def test_s1_duplicate_key_in_a_publisher_fails(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT)
+        self.write("publishers/synology.yaml", PUBLISHER + "aliases: []\n")
+        self.assertOnly("TE1", 5, file="publishers/synology.yaml", contains="aliases: the key stands twice")
+
     def test_s1_unknown_kind(self):
         self.write("products/synology/ds224-plus.yaml", PRODUCT.replace("kind: device", "kind: hardware"))
         self.assertOnly("TE1", 4, contains="'hardware' is not one of")

@@ -5,5 +5,8 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.dell.uefib9870160.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.dell.uefib9870160.firmware
+identifiers:
+- lvfs: b9870160-dd98-4ab8-a855-a3e8e5e30978
+  source: https://fwupd.org/lvfs/devices/com.dell.uefib9870160.firmware
 aliases:
 - dell/precision-7760
