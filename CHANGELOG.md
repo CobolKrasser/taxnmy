@@ -11,6 +11,24 @@ The version follows [Semantic Versioning](https://semver.org/):
   a new kind;
 - **patch**: a change that does not change which files are valid, such as a description.
 
+## 4.0.0 — 2026-12-01
+
+- Product: `versions` takes a third form (rule 6 of the fill, TAX-74): `assumed: true` with `listed`,
+  the page of the fill source that lists the device. A device that the first fill takes in from a
+  fill source that names no versions of it, but of a kind that lets one assume it gets updates (the
+  Matter ledger, Zigbee2MQTT, OpenWrt, LineageOS, the Connect IQ list of Garmin), carries it: its
+  updates are assumed and not yet confirmed. A reader sees it without opening a source.
+- A product without a source of the versions is valid only with that note and its page; the lint
+  refuses a product with neither. The note goes when a source of the versions is found: an ordinary
+  change replaces `assumed` and `listed` with `source`. The lint refuses a product that carries both.
+- Only a device carries the note (`kind: device`); the lint refuses it on another kind.
+- Product: a new kind of identifier (TAX-74). `matter`: the vendor ID and the product ID of a Matter
+  device, as the Distributed Compliance Ledger of the CSA names it, in hexadecimal, such as
+  `117C:8E07`. It has a `source`, like every identifier. The same number on two products is a signal
+  (TK4), as for every identifier.
+- Major: every existing file stays valid and unchanged, but a reader that reads `versions.source` or
+  `versions.published` now also meets `versions.assumed`.
+
 ## 3.2.0 — 2026-11-30
 
 - Product: a new kind of identifier (TAX-69). `ordernumber`: the number under which the manufacturer
