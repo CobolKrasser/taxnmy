@@ -62,3 +62,37 @@ NO DATA PROVIDER SHALL HAVE ANY LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, 
 5.3. "Data Recipient" means any person who receives Data directly or indirectly from a Data Provider and agrees to the terms of this agreement.
 
 5.4. "Results" means any outcome obtained by computational analysis of Data, including for example machine learning models and models' insights.
+
+
+=======================================================================
+
+Devices of the first fill (TAX-74, 1 December 2026). From each of the
+sources below TAXNMY takes only facts: the name of the manufacturer, the
+name of the model, whether the source names a version of it, and for the
+Matter ledger the vendor ID and product ID. No text, no descriptions and
+no images are taken. Every product names the page of its source.
+
+- Matter Distributed Compliance Ledger (DCL) of the Connectivity Standards
+  Alliance, https://on.dcl.csa-iot.org/ : read through its public REST
+  interface, which anyone can read. The ledger names no licence for its
+  data.
+
+- Zigbee2MQTT, the package zigbee-herdsman-converters 26.139.0
+  (https://github.com/Koenkk/zigbee-herdsman-converters), with the device
+  pages of https://www.zigbee2mqtt.io/ . The package is licensed under the
+  MIT License; its copyright notice is in the LICENSE file of the package.
+
+- OpenWrt Table of Hardware, https://openwrt.org/toh.json . The OpenWrt
+  wiki names no licence that could be read for this file; only the file
+  was read, not the pages of the wiki.
+
+- LineageOS wiki, the device data of https://github.com/LineageOS/lineage_wiki
+  (https://wiki.lineageos.org/devices/). The wiki is licensed under
+  CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). TAXNMY
+  takes from it only the names of devices: the manufacturer and the name of
+  the model.
+
+- Garmin, the list of Connect IQ compatible devices,
+  https://developer.garmin.com/connect-iq/compatible-devices/ . The page
+  names no licence; only the names of the models were taken.
+

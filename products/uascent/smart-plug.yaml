@@ -1,0 +1,14 @@
+key: uascent/smart-plug
+publisher: uascent
+name: Smart Plug
+kind: device
+source: https://on.dcl.csa-iot.org/dcl/model/models/5120/1040
+versions:
+  source: https://on.dcl.csa-iot.org/dcl/model/versions/5120/1040
+identifiers:
+- matter: 1400:0410
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5120/1040
+- matter: 1400:03EA
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5120/1002
+aliases:
+- uascent/smartplug

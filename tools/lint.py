@@ -121,21 +121,34 @@ def _duplicates(node, path=()):
 ONE_OF = {
     "versions": "needs `source`, the page where the versions are published, or, when the publisher publishes no "
                 "versions (TP1, TAX-67), `published: false` with `updates`, the page where the publisher says "
-                "itself that the product gets updates; nothing else",
+                "itself that the product gets updates, or, for a device of the first fill (rule 6 of the fill, "
+                "TAX-74), `assumed: true` with `listed`, the page of the fill source that lists it; nothing else",
 }
+
+# TAX-74, criterion 4: a source of the versions ends the note that the updates are assumed.
+BOTH = ("carries both a source of the versions and the note that its updates are assumed (rule 6 of the fill, "
+        "TAX-74); with a source of the versions the note goes: keep `source`, remove `assumed` and `listed`")
+
+
+def _one_of(where: str, rec: Record) -> str:
+    if where == "versions":
+        versions = rec.data.get("versions")
+        if isinstance(versions, dict) and "source" in versions and ("assumed" in versions or "listed" in versions):
+            return BOTH
+    return ONE_OF.get(where)
 
 
 def check_schema(rec: Record, validator, findings: list) -> bool:
     errors = sorted(validator.iter_errors(rec.data), key=lambda e: list(map(str, e.absolute_path)))
     for err in errors:
         where = "/".join(map(str, err.absolute_path))
-        message = ONE_OF.get(where, err.message) if err.validator == "oneOf" else err.message
+        message = (_one_of(where, rec) or err.message) if err.validator == "oneOf" else err.message
         msg = f"{where}: {message}" if where else message
         findings.append(Finding(rec.file, rec.line(*err.absolute_path), "TE1", msg))
     return not errors
 
 
-URL_FIELDS = {"source", "url", "second_source", "updates"}  # the fields that hold a URL, wherever they are
+URL_FIELDS = {"source", "url", "second_source", "updates", "listed"}  # the fields that hold a URL, wherever they are
 
 
 def _urls(node, path=()):
@@ -223,6 +236,10 @@ def check_publisher_name(rec: Record, winget_heads: set, findings: list) -> None
 
 def check_product(rec: Record, publishers: set, findings: list) -> None:
     key, name, publisher = rec.data["key"], rec.data["name"], rec.data["publisher"]
+    if rec.data["versions"].get("assumed") and rec.data["kind"] != "device":
+        findings.append(Finding(rec.file, rec.line("versions", "assumed"), "TP1",
+                                f"kind {rec.data['kind']!r}: only a device can carry the note that its updates are "
+                                "assumed (rule 6 of the fill, TAX-74)"))
     problems = keyrule.key_problems(key)
     if "@" in key:
         problems.append(f"key {key!r} must not hold a version")
@@ -322,7 +339,7 @@ def check_unique_all(records: list, kind: str, findings: list, wanted) -> None:
     codes: dict[tuple, list] = {}
     for rec in records:
         for i, ident in enumerate(rec.data.get("identifiers", [])):
-            for field, norm in (("purl", _norm_purl), ("cpe", _norm_cpe), ("gtin", _norm_gtin), ("winget", str.lower), ("homebrew", str.lower), ("lvfs", str.lower), ("endoflife", str), ("ordernumber", str.upper)):
+            for field, norm in (("purl", _norm_purl), ("cpe", _norm_cpe), ("gtin", _norm_gtin), ("winget", str.lower), ("homebrew", str.lower), ("lvfs", str.lower), ("endoflife", str), ("ordernumber", str.upper), ("matter", str.upper)):
                 if field in ident:
                     codes.setdefault((field, norm(ident[field])), []).append((rec, ("identifiers", i, field)))
     for (field, value), hits in sorted(codes.items()):

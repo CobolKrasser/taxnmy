@@ -38,6 +38,15 @@ a **person**, a **measurement**, or the **set-up** of the repository and its wor
 
 TP6 is decided but not yet in force; see below.
 
+*On TP1.* For the first fill by the maintainer, rule 6 of the fill applies (decision of the
+product owner, 1 December 2026, TAX-73): *if a fill source names no versions, the first fill takes
+a device in all the same when the kind of source lets one assume that it gets updates. The product
+carries visibly that the updates are assumed and not yet confirmed. If TAXNMY later finds a source
+that names the versions, that note goes.* The note is `versions.assumed` with the page of the fill
+source (`versions.listed`), on a device only. The rule holds only for the first fill by the
+maintainer; a proposal from outside falls under TP1 as it stands, and the text of TP1 does not
+change.
+
 *On TP10.* Archived means the publisher has ended the product: it gets no more updates. The
 proposal gives a page of the publisher, on its domain, that shows the end (`archived`), and the
 same way a page that shows updates again (`resumed`). Code checks the domain; the AI says whether

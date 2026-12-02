@@ -190,6 +190,48 @@ class LintTest(unittest.TestCase):
             self.WITH_VERSIONS, "versions:\n  published: false\n  updates: https://192.168.1.10/updates\n"))
         self.assertOnly("TE1", 8, contains="versions/updates")
 
+    # Rule 6 of the fill, TAX-74: a device of the first fill whose fill source names no versions
+    ASSUMED = "versions:\n  assumed: true\n  listed: https://www.example-fill.org/devices/ds224-plus\n"
+
+    def test_fill6_assumed_device_passes(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(self.WITH_VERSIONS, self.ASSUMED))
+        self.assertEqual(self.run_lint(), [])
+
+    def test_fill6_neither_source_nor_note_fails(self):
+        """Criterion 3: without a source of the versions a product needs the note and its page."""
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(self.WITH_VERSIONS, "versions:\n  assumed: true\n"))
+        self.assertOnly("TE1", 6, contains="`assumed: true` with `listed`")
+
+    def test_fill6_listed_needs_the_note(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, "versions:\n  listed: https://www.example-fill.org/devices/ds224-plus\n"))
+        self.assertOnly("TE1", 6, contains="needs `source`")
+
+    def test_fill6_assumed_false_is_not_a_form(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, "versions:\n  assumed: false\n  listed: https://www.example-fill.org/devices/ds224-plus\n"))
+        self.assertOnly("TE1", 6, contains="needs `source`")
+
+    def test_fill6_source_and_note_together_fail(self):
+        """Criterion 4: a source of the versions ends the note; a file does not hold both."""
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, self.WITH_VERSIONS + "  assumed: true\n  listed: https://www.example-fill.org/devices/ds224-plus\n"))
+        self.assertOnly("TE1", 6, contains="carries both a source of the versions and the note")
+
+    def test_fill6_note_and_published_false_together_fail(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, self.NO_VERSIONS + "  assumed: true\n  listed: https://www.example-fill.org/devices/ds224-plus\n"))
+        self.assertOnly("TE1", 6, contains="needs `source`")
+
+    def test_fill6_only_a_device(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(self.WITH_VERSIONS, self.ASSUMED).replace("kind: device", "kind: software"))
+        self.assertOnly("TP1", 7, contains="only a device")
+
+    def test_fill6_listed_is_checked_as_an_address(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, "versions:\n  assumed: true\n  listed: https://localhost/devices\n"))
+        self.assertOnly("TE1", 8, contains="versions/listed")
+
     def test_s1_identifier_without_source(self):
         self.write("products/synology/ds224-plus.yaml", PRODUCT.replace("identifiers: []", "identifiers:\n  - gtin: \"4711174724857\""))
         self.assertOnly("TE1", 9, contains="identifiers/0")
@@ -350,6 +392,22 @@ class LintTest(unittest.TestCase):
     def test_s3_ordernumber_on_another_product_is_a_signal(self):
         found = self._two_with("  - ordernumber: 6GK5308-2FM10-2AA3\n    source: https://example.org/a\n",
                                "  - ordernumber: 6gk5308-2fm10-2aa3\n    source: https://example.org/b\n")
+        self.assertEqual({(f.rule, f.level) for f in found}, {("TK4", "signal")})
+
+    def test_matter_is_vendor_and_product_in_hex(self):
+        """TAX-74: the vendor ID and product ID of the DCL, four hex digits each, upper case."""
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace("identifiers: []\n",
+                   "identifiers:\n  - matter: 117C:8E07\n    source: https://on.dcl.csa-iot.org/dcl/model/models/4476/36871\n"))
+        self.assertEqual(self.errors(), [])
+        for bad in ("117c:8e07", "4476:36871", "117C8E07", "117C:8E0", "0x117C:0x8E07", "117C:8E07:01"):
+            with self.subTest(bad=bad):
+                self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+                    "identifiers: []", f"identifiers:\n  - matter: '{bad}'\n    source: https://example.org/a"))
+                self.assertOnly("TE1", 9, contains="identifiers/0")
+
+    def test_s3_matter_on_another_product_is_a_signal(self):
+        found = self._two_with("  - matter: 117C:8E07\n    source: https://example.org/a\n",
+                               "  - matter: 117C:8E07\n    source: https://example.org/b\n")
         self.assertEqual({(f.rule, f.level) for f in found}, {("TK4", "signal")})
 
     def test_s3_gtin_is_a_signal(self):
