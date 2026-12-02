@@ -19,9 +19,10 @@ concurrency:
 jobs:
   lint:
     runs-on: ubuntu-latest
-    # At most twice what the whole dataset takes (TAX-76): the lookalikes (TV3) are found through an
-    # index, so the time follows the number of names, not its square.
-    timeout-minutes: 5
+    # The job took 2.5 minutes for 53,436 files (TAX-76): the lookalikes (TV3) are found through an
+    # index, so the time follows the number of names, not its square. 10 leaves room for a slow
+    # runner and for growth.
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
         with:
@@ -40,11 +41,12 @@ jobs:
           # On a pull request: findings only on its own data files, compared with the whole dataset (TAX-16).
           # A deleted data file can break only a product whose publisher file is gone (TE1): those products
           # are linted too, not the whole dataset.
-          # A rename counts as a deletion and an addition. The whole dataset when the rules themselves change.
+          # A rename counts as a deletion and an addition. The whole dataset when the rules themselves change:
+          # the schema, or tools/lint.py or a module it loads.
           # On main: always the whole dataset.
           if [ -n "$BASE" ]; then
             git diff --no-renames --name-only --diff-filter=AM "$BASE"...HEAD > changed.txt
-            if git diff --name-only "$BASE"...HEAD | grep -qE '^(schema/|tools/lint\.py|tools/keyrule\.py)'; then
+            if git diff --name-only "$BASE"...HEAD | grep -qE '^(schema/|tools/(lint|address|guard|keyrule|sites)\.py$)'; then
               echo "The rules changed: the whole dataset."
               python tools/lint.py
             else
