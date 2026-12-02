@@ -7,6 +7,8 @@
 # python tools/pr_referee.py settle <product key> stays|proposal (collision), keep|fix|remove (audit)
 # A maintainer takes a product out (TK3, TG13): rule remove, subject the key, with its name, publisher
 # and sources. Written with: python tools/pr_referee.py remove <product key> --reason "..." --by <who>
+# Two publishers of a similar name that are different parties: rule namesake, decision different, subject the
+# key of the other publisher. It records that the pair is no duplicate; it holds no proposal.
 # Every decision is kept; a later one on the same subject stands next to it, and the last one counts.
 version: 1
 decisions:
@@ -25,3 +27,56 @@ decisions:
   path: products/microsoft/windows-server-r2.yaml
   sources:
   - https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- publisher: hive
+  rule: namesake
+  subject: software-hive
+  decision: different
+  date: '2026-12-01'
+  reason: 'TAX-74, comment 12643: the smart home of Hive, not the maker of a program for the PC. Two publishers of a similar
+    name, no duplicate.'
+  by: the analyst
+- publisher: shift
+  rule: namesake
+  subject: shift-technologies
+  decision: different
+  date: '2026-12-01'
+  reason: 'TAX-74, comment 12643: the phones of SHIFT, not the browser Shift. Two publishers of a similar name, no duplicate.'
+  by: the analyst
+- publisher: nice
+  rule: namesake
+  subject: nice-software
+  decision: different
+  date: '2026-12-01'
+  reason: 'TAX-74, comment 12643: the maker of gate and door automation, not NICE Software. Two publishers of a similar name,
+    no duplicate.'
+  by: the analyst
+- publisher: soda
+  rule: namesake
+  subject: soda-team
+  decision: different
+  date: '2026-12-01'
+  reason: 'TAX-74, comment 12643: another party than the team of SODA for SPARC. Two publishers of a similar name, no duplicate.'
+  by: the analyst
+- publisher: wisdom
+  rule: namesake
+  subject: wisdom-software
+  decision: different
+  date: '2026-12-01'
+  reason: 'TAX-74, comment 12643: another party than Wisdom-Software. Two publishers of a similar name, no duplicate.'
+  by: the analyst
+- publisher: acme-systems
+  rule: namesake
+  subject: acme
+  decision: different
+  date: '2026-12-01'
+  reason: 'TAX-74, comment 12643: the Italian maker of boards, not ACME of the Matter ledger. Two publishers of a similar
+    name, no duplicate.'
+  by: the analyst
+- publisher: sparx
+  rule: namesake
+  subject: sparx-systems
+  decision: different
+  date: '2026-12-02'
+  reason: 'TAX-75, comment 12647: the phones of SparX, not the maker of Enterprise Architect. Two publishers of a similar
+    name, no duplicate.'
+  by: the analyst

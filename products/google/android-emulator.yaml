@@ -1,0 +1,9 @@
+key: google/android-emulator
+publisher: google
+name: Google Android Emulator
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases: []

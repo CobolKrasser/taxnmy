@@ -184,7 +184,7 @@ Anthropic Python SDK (`requirements-referee.txt`); see [referee/README.md](refer
 The data (`products/`, `publishers/`) is licensed under [CC BY 4.0](LICENSE). Data from
 endoflife.date is used under its MIT licence, with attribution, and data from Open EV Data under
 the CDLA-Permissive-2.0. The names of devices from the Matter ledger of the CSA, Zigbee2MQTT,
-OpenWrt, LineageOS and the Connect IQ list of Garmin are taken as facts, with the page of the source
-on every product; see [NOTICE](NOTICE) for each source and its terms.
+OpenWrt, LineageOS, the Connect IQ list of Garmin and the list of supported devices of Google Play
+(read on 1 December 2026) are taken as facts, with the page of the source on every product; see [NOTICE](NOTICE) for each source and its terms.
 
 The code (`schema/`, `tools/`, `tests/`) is licensed under the [MIT licence](LICENSE-CODE).
