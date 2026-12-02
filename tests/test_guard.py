@@ -1,10 +1,13 @@
 """Protection against intent (TAX-31): TV1-TV5 in tools/guard.py, the lint, the harness and the PR mode."""
 
 import json
+import random
 import shutil
 import sys
 import tempfile
+import types
 import unittest
+import unittest.mock
 from pathlib import Path
 
 import yaml
@@ -67,6 +70,40 @@ class LookalikeTest(unittest.TestCase):
         """How many pairs the data holds is a count in the output of the lint (TAX-56); this checks the code."""
         found = guard.pairs(["jruby", "ruby", "synology", "microsoft", "valkey", "valve"])
         self.assertEqual(found, [("jruby", "ruby", "1 character apart")])
+
+    def test_the_index_finds_what_comparing_every_pair_finds(self):
+        """TAX-76: the index leaves out only pairs that are not near. Values one or two edits apart in
+        every way `near` knows, around the lengths where the number of edits changes."""
+        rng = random.Random(76)
+        values = {"a.b", "a-b", "rnicrosoft", "microsoft", "rnrnrnrn-vv", "mmmm-w"}
+        for word in ("abc", "abcd", "abcdefg", "abcdefgh", "abcdefghij", "ds-124-plus", "ab-cdefgh-x1", "site.com/abcdefgh"):
+            for _ in range(60):
+                text = word
+                for _ in range(rng.randint(0, 3)):
+                    i, ch = rng.randrange(len(text)), rng.choice("abl1o0-./")
+                    text = rng.choice((text[:i] + ch + text[i:], text[:i] + text[i + 1:], text[:i] + ch + text[i + 1:],
+                                       text[:i] + text[i + 1:i + 2] + text[i:i + 1] + text[i + 2:])) or "a"
+                values.add(text)
+        index = guard.Index(values)
+        found = {v: index.lookalikes(v) for v in values}
+        self.assertEqual(found, {v: guard.lookalikes(v, values) for v in values})
+        self.assertGreater(sum(map(len, found.values())), 500, "the list holds lookalikes to find")
+
+    def test_the_lint_gives_the_same_signals_with_the_index_and_without(self):
+        """TAX-76: many new files are compared through the index, a few without it: the same findings."""
+        files = {}
+        for i in range(30):
+            pub = f"synology{chr(97 + i % 26)}{'' if i < 26 else 'x'}"
+            files[f"publishers/{pub}.yaml"] = publisher_text(pub, pub, f"https://www.{pub}.com/")
+            files[f"products/synology/ds124-{pub}.yaml"] = product_text("synology", f"ds124-{pub}", pub, f"https://{pub}.com/a", f"https://{pub}.com/b")
+        data = lint.Dataset(DATA, REPO / "schema")
+        for report in (None, set(files)):
+            with self.subTest(report=report is not None):
+                fast = data.check(report=report, overrides=files)
+                with unittest.mock.patch.object(guard, "Index", lambda values: types.SimpleNamespace(
+                        lookalikes=lambda v: guard.lookalikes(v, values))):
+                    self.assertEqual(fast, data.check(report=report, overrides=files))
+                self.assertGreater(sum(f.rule == "TV3" for f in fast), 30)
 
     def test_the_lint_signals_a_lookalike_publisher_product_and_domain(self):
         data = lint.Dataset(DATA, REPO / "schema")

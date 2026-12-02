@@ -19,10 +19,9 @@ concurrency:
 jobs:
   lint:
     runs-on: ubuntu-latest
-    # 30 minutes: a change to the rules lints the whole dataset (30,000+ products), which no longer
-    # fits in 15 (PR 102, 108, 109). The repo is public, so the minutes cost the account nothing
-    # (Fred, 30 November 2026).
-    timeout-minutes: 30
+    # At most twice what the whole dataset takes (TAX-76): the lookalikes (TV3) are found through an
+    # index, so the time follows the number of names, not its square.
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
         with:
@@ -40,7 +39,7 @@ jobs:
         run: |
           # On a pull request: findings only on its own data files, compared with the whole dataset (TAX-16).
           # A deleted data file can break only a product whose publisher file is gone (TE1): those products
-          # are linted too, not the whole dataset, which takes over 10 minutes for the lookalikes (TV3) alone.
+          # are linted too, not the whole dataset.
           # A rename counts as a deletion and an addition. The whole dataset when the rules themselves change.
           # On main: always the whole dataset.
           if [ -n "$BASE" ]; then
