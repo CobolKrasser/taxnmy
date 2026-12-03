@@ -25,6 +25,10 @@ TABLE = [
     (("The PHP Group", "PHP"), "the-php-group/php"),
     (("Synology", "DS224+", "7.2.1-69057 Update 5"), "synology/ds224-plus@7.2.1-69057-update-5"),
     (("Acme B.V.", "Baz", "2.149 (Build 602)"), "acme/baz@2.149-build-602"),
+    (("Intel", "Thunderbolt™ Share"), "intel/thunderbolt-share"),
+    (("Garmin", "tactix® 7"), "garmin/tactix-7"),
+    (("Siemens", "PSS(R)E"), "siemens/pss-e"),
+    (("Oracle", "Java(TM) SE Development Kit"), "oracle/java-se-development-kit"),
 ]
 
 
@@ -77,6 +81,19 @@ class RuleTest(unittest.TestCase):
 
     def test_version_keeps_dot_plus_underscore(self):
         self.assertEqual(keyrule.version_part("1.0.0+build_7"), "1.0.0+build_7")
+
+    def test_a_trademark_sign_is_no_part_of_a_name(self):
+        """TAX-86: ™ does not become "tm"; the sign, written or spelled out, is dropped from a name."""
+        self.assertEqual(keyrule.make_key("Intel", "Thunderbolt™ Share"), keyrule.make_key("Intel", "Thunderbolt Share"))
+        self.assertEqual(keyrule.make_key("Siemens", "PSS®E"), keyrule.make_key("Siemens", "PSS E"))
+        for name, bare in (("Intel® oneAPI Toolkit", "Intel oneAPI Toolkit"), ("NetOptimizer™", "NetOptimizer"),
+                           ("PSS®E", "PSS E"), ("PSS(R)SINCAL", "PSS SINCAL"), ("ABB Ability™ OPTIMAX®", "ABB Ability OPTIMAX"),
+                           ("Java(TM) SE", "Java SE"), ("TI-College™ Plus", "TI-College Plus"), ("Model (Rev 2)", "Model (Rev 2)"),
+                           ("Sensor (R2)", "Sensor (R2)")):
+            with self.subTest(name=name):
+                self.assertEqual(keyrule.without_trademark(name), bare)
+                self.assertEqual(keyrule.trademark_signs(bare), [])
+        self.assertEqual(keyrule.publisher_part("NOAA Science On a Sphere®"), "noaa-science-on-a-sphere")
 
     def test_non_latin_is_rejected(self):
         for name in ("阿里旺旺", "360极速浏览器"):

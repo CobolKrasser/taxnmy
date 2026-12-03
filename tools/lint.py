@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86).
 
 Usage: python tools/lint.py [ROOT] [--changed FILE]
 
@@ -210,8 +210,18 @@ def _s2(rec, findings, path, problems):
         findings.append(Finding(rec.file, rec.line(*path), "TK2", p))
 
 
+def check_trademark(rec: Record, findings: list) -> None:
+    """TK2 (TAX-86): a trademark sign (™, ®, "(TM)", "(R)") is no part of a name, nor of the key made from it."""
+    name = rec.data["name"]
+    signs = keyrule.trademark_signs(name)
+    if signs:
+        _s2(rec, findings, ("name",), [f"name {name!r} holds the trademark sign {', '.join(dict.fromkeys(signs))}; "
+                                       f"a trademark sign is no part of a name: {keyrule.without_trademark(name)!r} (TAX-86)"])
+
+
 def check_publisher(rec: Record, findings: list) -> None:
     key, name = rec.data["key"], rec.data["name"]
+    check_trademark(rec, findings)
     problems = keyrule.part_problems(key, "publisher key")
     _s2(rec, findings, ("key",), problems)
     try:
@@ -306,6 +316,7 @@ def check_regions(rec: Record, publishers: dict, findings: list) -> None:
 
 def check_product(rec: Record, publishers: set, findings: list) -> None:
     key, name, publisher = rec.data["key"], rec.data["name"], rec.data["publisher"]
+    check_trademark(rec, findings)
     if rec.data["versions"].get("assumed") and rec.data["kind"] != "device":
         findings.append(Finding(rec.file, rec.line("versions", "assumed"), "TP1",
                                 f"kind {rec.data['kind']!r}: only a device can carry the note that its updates are "

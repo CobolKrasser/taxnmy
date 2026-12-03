@@ -55,6 +55,11 @@ Examples:
 | Miele & Cie. KG, Dialogoven DO 7860 | `miele/dialogoven-do-7860` |
 | Synology, DS224+, 7.2.1-69057 Update 5 | `synology/ds224-plus@7.2.1-69057-update-5` |
 
+A trademark sign (`™`, `®`, or spelled out as `(TM)` or `(R)`) is no part of a name: a name is written
+without it (`Thunderbolt Share`, not `Thunderbolt™ Share`), and the lint reports a name that holds one.
+The writing rule reads a sign as a space, so it never becomes `tm` in a key: `Thunderbolt™ Share` by
+Intel becomes `intel/thunderbolt-share`.
+
 Names use the Latin script. Names in other scripts are not accepted at this stage.
 
 ### Products

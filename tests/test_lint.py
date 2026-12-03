@@ -65,6 +65,16 @@ class LintTest(unittest.TestCase):
                    .replace("aliases: []", "aliases:\n- synology/synology-ds224-plus"))
         self.assertEqual(self.errors(), [])
 
+    def test_a_trademark_sign_in_a_name_fails(self):
+        """TAX-86, criterion 3: a name with ™, ® or "(TM)" fails on TK2, also when the key follows the rule."""
+        for name in ("DS224+™", "DS224+®", "DS224+ (TM)", "DS224+(R)"):
+            with self.subTest(name=name):
+                self.write("products/synology/ds224-plus.yaml", PRODUCT.replace("name: DS224+", f"name: {name}"))
+                self.assertOnly("TK2", 3, contains="trademark sign")
+        self.write("products/synology/ds224-plus.yaml", PRODUCT)
+        self.write("publishers/synology.yaml", PUBLISHER.replace("name: Synology", "name: Synology®"))
+        self.assertOnly("TK2", 2, "publishers/synology.yaml", "trademark sign")
+
     def test_tp5_a_sentence_of_law_in_a_publisher_name_is_a_signal(self):
         """TAX-72, criterion 8: a new publisher whose name is a copyright line or a legal relation gets a
         signal on its name; a signal asks for a judgement and does not fail."""

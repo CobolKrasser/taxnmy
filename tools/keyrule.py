@@ -11,6 +11,10 @@ product carries another brand (TK2); the steps call the first part the publisher
    (TAX-54: "adobe/adobe-acrobat" becomes "adobe/acrobat"). When nothing is left, the part stays as it
    is ("dapr/dapr"). The long form can be an alias of the product.
 
+A trademark sign (™, ®, or spelled out as "(TM)" or "(R)") is no part of a name (TAX-86). Before step 1
+it becomes a space, so step 3 makes it a dash: "Thunderbolt™ Share" becomes "thunderbolt-share", not
+"thunderbolttm-share", and "PSS®E" stays "pss-e".
+
 Only the Latin script is accepted. The rule holds no knowledge of brands or
 products (TG4): the only list is one of legal forms.
 """
@@ -63,13 +67,37 @@ _LEGAL_FORM_AT_END = re.compile(
 _LEGAL_FORM_AT_END_ANY_CASE = re.compile(_LEGAL_FORM_AT_END.pattern, re.I)
 
 
+# TAX-86: a trademark sign is no part of a name, written as a sign or spelled out. Without it, NFKD would
+# turn "™" into the letters "TM".
+TRADEMARK = re.compile(r"[™®]|\((?:TM|R)\)", re.I)
+
+
+def trademark_signs(name: str) -> list[str]:
+    """The trademark signs in a name, as written (TAX-86)."""
+    return TRADEMARK.findall(name)
+
+
+def without_trademark(name: str) -> str:
+    """The name without its trademark signs (TAX-86): "Intel® oneAPI Toolkit" becomes "Intel oneAPI Toolkit".
+    A sign between two letters or digits becomes a space, as the writing rule reads it: "PSS®E" becomes "PSS E"."""
+    if not TRADEMARK.search(name):
+        return name
+    text = TRADEMARK.sub(lambda m: " " if _between_words(m) else "", name)
+    return re.sub(r"\s{2,}", " ", text).strip()
+
+
+def _between_words(match: re.Match) -> bool:
+    text, start, end = match.string, match.start(), match.end()
+    return 0 < start and end < len(text) and text[start - 1].isalnum() and text[end].isalnum()
+
+
 class KeyRuleError(ValueError):
     """A name that cannot become a key part."""
 
 
 def fold(text: str) -> str:
-    """Step 1: plain Latin letters, lower case."""
-    text = text.translate(_LATIN_EXTRA)
+    """Step 1: plain Latin letters, lower case; a trademark sign becomes a space (TAX-86)."""
+    text = TRADEMARK.sub(" ", text).translate(_LATIN_EXTRA)
     text = unicodedata.normalize("NFKD", text)
     text = "".join(ch for ch in text if not unicodedata.combining(ch))
     return text.lower()
