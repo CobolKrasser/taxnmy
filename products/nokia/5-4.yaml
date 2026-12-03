@@ -1,9 +1,12 @@
 key: nokia/5-4
-publisher: nokia
+publisher: hmd-global
+brand: nokia
 name: Nokia 5.4
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- hmd-global/nokia-5-4
+- nokia/nokia-5-4

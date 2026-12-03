@@ -1,9 +1,12 @@
 key: realme/5
-publisher: realme
+publisher: oppo
+brand: realme
 name: realme 5
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- oppo/realme-5
+- realme/realme-5

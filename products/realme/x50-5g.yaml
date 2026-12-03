@@ -1,9 +1,12 @@
 key: realme/x50-5g
-publisher: realme
+publisher: oppo
+brand: realme
 name: realme X50 5G
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- oppo/realme-x50-5g
+- realme/realme-x50-5g

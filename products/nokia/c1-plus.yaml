@@ -1,9 +1,12 @@
 key: nokia/c1-plus
-publisher: nokia
+publisher: hmd-global
+brand: nokia
 name: Nokia C1 Plus
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- hmd-global/nokia-c1-plus
+- nokia/nokia-c1-plus

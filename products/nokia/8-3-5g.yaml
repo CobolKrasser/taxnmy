@@ -1,9 +1,12 @@
 key: nokia/8-3-5g
-publisher: nokia
+publisher: hmd-global
+brand: nokia
 name: Nokia 8.3 5G
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- hmd-global/nokia-8-3-5g
+- nokia/nokia-8-3-5g

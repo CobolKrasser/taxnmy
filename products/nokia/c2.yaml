@@ -1,9 +1,12 @@
 key: nokia/c2
-publisher: nokia
+publisher: hmd-global
+brand: nokia
 name: Nokia C2
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- hmd-global/nokia-c2
+- nokia/nokia-c2

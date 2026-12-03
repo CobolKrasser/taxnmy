@@ -1,9 +1,12 @@
 key: nokia/g50
-publisher: nokia
+publisher: hmd-global
+brand: nokia
 name: Nokia G50
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- hmd-global/nokia-g50
+- nokia/nokia-g50

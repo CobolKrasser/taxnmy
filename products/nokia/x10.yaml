@@ -1,9 +1,12 @@
 key: nokia/x10
-publisher: nokia
+publisher: hmd-global
+brand: nokia
 name: Nokia X10
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- hmd-global/nokia-x10
+- nokia/nokia-x10
