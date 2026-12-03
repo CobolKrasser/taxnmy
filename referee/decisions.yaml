@@ -83,3 +83,717 @@ decisions:
   reason: 'On the proposal of the analyst (TAX-75, comment 12647): the phones of SparX, not the maker of Enterprise Architect.
     Two publishers of a similar name, no duplicate.'
   by: the maintainer
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/acw02-zb
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: ACW02-ZB
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/acw02-zb.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/ACW02-ZB.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/airwick-nrf52840
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: AirWick_nRF52840
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/airwick-nrf52840.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/AirWick_nRF52840.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/b-parasite
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: b-parasite
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/b-parasite.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/b-parasite.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/cc2530-router
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: CC2530.ROUTER
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/cc2530-router.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/CC2530.ROUTER.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/cc2538-router-v1
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: CC2538.ROUTER.V1
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/cc2538-router-v1.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/CC2538.ROUTER.V1.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/cc2538-router-v2
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: CC2538.ROUTER.V2
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/cc2538-router-v2.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/CC2538.ROUTER.V2.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/dnckatsd001
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: DNCKATSD001
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/dnckatsd001.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/DNCKATSD001.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/dnckatsw001
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: DNCKATSW001
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/dnckatsw001.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/DNCKATSW001.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/dnckatsw002
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: DNCKATSW002
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/dnckatsw002.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/DNCKATSW002.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/dnckatsw003
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: DNCKATSW003
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/dnckatsw003.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/DNCKATSW003.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/dnckatsw004
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: DNCKATSW004
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/dnckatsw004.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/DNCKATSW004.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/efr32mg21-router-1
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: EFR32MG21.Router.1
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/efr32mg21-router-1.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/EFR32MG21.Router.1.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/efr32mg21-router-2
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: EFR32MG21.Router.2
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/efr32mg21-router-2.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/EFR32MG21.Router.2.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/lywsd03mmc
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: LYWSD03MMC
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/lywsd03mmc.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/LYWSD03MMC.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/m5nanoc6
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: m5NanoC6
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/m5nanoc6.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/m5NanoC6.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/micasagascounter
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: MiCASAGasCounter
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/micasagascounter.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/MiCASAGasCounter.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/ptvo-counter-2ch
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: ptvo_counter_2ch
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/ptvo-counter-2ch.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/ptvo_counter_2ch.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/ptvo-switch
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: ptvo.switch
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/ptvo-switch.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/ptvo.switch.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/ti-router
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: ti.router
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/ti-router.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/ti.router.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/tlsr-diy-zr01-light-cct
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: TLSR-DIY-ZR01-LIGHT-CCT
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/tlsr-diy-zr01-light-cct.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/TLSR-DIY-ZR01-LIGHT-CCT.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/zeeflora
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: ZeeFlora
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/zeeflora.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/ZeeFlora.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/zigup
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: ZigUP
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/zigup.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/ZigUP.html
+- publisher: custom-devices-diy
+  rule: remove
+  subject: custom-devices-diy/zwallremote0
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Custom devices (DiY)" is
+    a heading of Zigbee2MQTT for firmware that people build themselves, not a party that publishes updates (TP5). The publisher
+    record goes with its last product.'
+  by: the PO, as maintainer
+  name: ZWallRemote0
+  removed_publisher: custom-devices-diy
+  path: products/custom-devices-diy/zwallremote0.yaml
+  sources:
+  - https://www.zigbee2mqtt.io/devices/ZWallRemote0.html
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/a5-v11
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: A5-V11
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/a5-v11.yaml
+  sources:
+  - https://openwrt.org/toh/unbranded/a5-v11
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/am335x-evaluation-module
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: AM335x evaluation module
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/am335x-evaluation-module.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_am335x_evaluation_module
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/atheros-db120
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Atheros DB120
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/atheros-db120.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_atheros_db120
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/atheros-pb44
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Atheros PB44
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/atheros-pb44.yaml
+  sources:
+  - https://openwrt.org/toh/evaluation.boards/pb44
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/easy80920
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: EASY80920
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/easy80920.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_easy80920
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/freescale-p1020ewlan
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Freescale P1020EWLAN
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/freescale-p1020ewlan.yaml
+  sources:
+  - https://openwrt.org/toh/freescale/p1020ewlan
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/mediatek-ap-mt7621a-v60-evb
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Mediatek AP-MT7621A-V60 EVB
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/mediatek-ap-mt7621a-v60-evb.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_mediatek_ap-mt7621a-v60_evb
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/mediatek-mt7622-rfb1
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: MediaTek MT7622 RFB1
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/mediatek-mt7622-rfb1.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_mediatek_mt7622_rfb1
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/mediatek-mt7628an-eval-board
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: MediaTek MT7628AN Eval Board
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/mediatek-mt7628an-eval-board.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_mediatek_mt7628an_eval_board
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/mediatek-mt7629-rfb
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: MediaTek MT7629 RFB
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/mediatek-mt7629-rfb.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_mediatek_mt7629_rfb
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/minnowboard-max
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Minnowboard Max
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/minnowboard-max.yaml
+  sources:
+  - https://openwrt.org/toh/minnowboard/minnowboard-max
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/mt7986a-rfb
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: MT7986A RFB
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/mt7986a-rfb.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_mt7986a_rfb
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/mt7986b-rfb
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: MT7986B RFB
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/mt7986b-rfb.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_mt7986b_rfb
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/mt7988a-rfb
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: MT7988A RFB
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/mt7988a-rfb.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_mt7988a_rfb
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/mtk3943-reference-board-mt7981b-plus-mt7976c
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: MTK3943 Reference Board (MT7981B+MT7976C)
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/mtk3943-reference-board-mt7981b-plus-mt7976c.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_mtk3943_reference_board_mt7981b_mt7976c
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/p2020rdb
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: P2020RDB
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/p2020rdb.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/nxp/nxp_p2020rdb
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/qualcomm-ap143
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Qualcomm AP143
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/qualcomm-ap143.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_qualcomm_ap143_16m
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/qualcomm-ap148
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Qualcomm AP148
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/qualcomm-ap148.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_qualcomm_ap148
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/qualcomm-ap161
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Qualcomm AP161
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/qualcomm-ap161.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_qualcomm_ap161
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/qualcomm-db149
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Qualcomm DB149
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/qualcomm-db149.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_qualcomm_db149
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/ralink-mt7620a-evaluation-board
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Ralink MT7620A evaluation board
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/ralink-mt7620a-evaluation-board.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_ralink_mt7620a_evaluation_board
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/ralink-mt7620a-plus-mt7530-evaluation-board
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Ralink MT7620a + MT7530 evaluation board
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/ralink-mt7620a-plus-mt7530-evaluation-board.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_ralink_mt7620a_mt7530_evaluation_board
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/ralink-mt7620a-plus-mt7610e-evaluation-board
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Ralink MT7620a + MT7610e evaluation board
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/ralink-mt7620a-plus-mt7610e-evaluation-board.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_ralink_mt7620a_mt7610e_evaluation_board
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/ralink-mt7620a-v22sg-high-power-evaluation-board
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Ralink MT7620a V22SG High Power evaluation board
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/ralink-mt7620a-v22sg-high-power-evaluation-board.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/evaluation_boards/unbranded_boards:evaluation_boards_unbranded_boards_ralink_mt7620a_v22sg_high_power_evaluation_board
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/ralink-v11st-fe
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: Ralink V11ST-FE
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/ralink-v11st-fe.yaml
+  sources:
+  - https://openwrt.org/toh/ralink/v11st-fe
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/wr512-3gn
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: WR512 3GN
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/wr512-3gn.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/other/other_wr512_3gn
+- publisher: evaluation-boards-unbranded-boards
+  rule: remove
+  subject: evaluation-boards-unbranded-boards/xdx-rn502j
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): "Evaluation boards / unbranded
+    boards" is a heading of the table of hardware of OpenWrt, not a party that publishes updates (TP5). The board has no publisher
+    that TAX can name; the publisher record goes with its last product.'
+  by: the PO, as maintainer
+  name: XDX-RN502J
+  removed_publisher: evaluation-boards-unbranded-boards
+  path: products/evaluation-boards-unbranded-boards/xdx-rn502j.yaml
+  sources:
+  - https://openwrt.org/toh/widemac/sl-r7205
+- publisher: vmware
+  rule: remove
+  subject: vmware/x86-64-virtual-machine
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-78, on the decision of the PO in TAX-74 (comment 12682, on the proposal in 12681): a virtual machine is no
+    device of VMware. The source is the page of OpenWrt for its own image for an x86/64 virtual machine; VMware publishes
+    no updates for it.'
+  by: the PO, as maintainer
+  name: VMware x86/64 virtual machine
+  removed_publisher: vmware
+  path: products/vmware/x86-64-virtual-machine.yaml
+  sources:
+  - https://openwrt.org/toh/hwdata/other/other_vmware_x86_virtual_machine_2015_latest
