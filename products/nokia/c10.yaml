@@ -5,8 +5,9 @@ name: Nokia C10
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
-  assumed: true
-  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  source: https://endoflife.date/nokia
 aliases:
 - hmd-global/nokia-c10
 - nokia/nokia-c10
+archived:
+  source: https://endoflife.date/nokia

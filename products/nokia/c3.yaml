@@ -5,8 +5,9 @@ name: Nokia C3
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
-  assumed: true
-  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  source: https://endoflife.date/nokia
 aliases:
 - hmd-global/nokia-c3
 - nokia/nokia-c3
+archived:
+  source: https://endoflife.date/nokia

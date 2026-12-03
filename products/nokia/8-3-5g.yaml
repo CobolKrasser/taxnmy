@@ -5,8 +5,9 @@ name: Nokia 8.3 5G
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
-  assumed: true
-  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  source: https://endoflife.date/nokia
 aliases:
 - hmd-global/nokia-8-3-5g
 - nokia/nokia-8-3-5g
+archived:
+  source: https://endoflife.date/nokia

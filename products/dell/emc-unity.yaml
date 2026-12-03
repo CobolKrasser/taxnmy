@@ -1,6 +1,5 @@
-key: emc/unity
+key: dell/emc-unity
 publisher: dell
-brand: emc
 name: EMC Unity
 kind: device
 source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
@@ -10,5 +9,5 @@ identifiers:
 - cpe: cpe:2.3:h:dell:emc_unity
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
-- dell/emc-unity
 - emc/emc-unity
+- emc/unity
