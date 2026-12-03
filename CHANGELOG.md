@@ -23,6 +23,12 @@ The version follows [Semantic Versioning](https://semver.org/):
   publisher (or of the brand), the same region twice, and a region next to updates assumed.
 - Minor: every existing file stays valid and unchanged; no file carries a region yet.
 
+## 4.1.1 — 2026-12-03
+
+- Publisher: the description of `name` follows TP5, which now says "without its legal form"
+  (TAX-85): `Synology`, not `Synology Inc.`. The lint gives a signal on a new or changed publisher
+  whose name ends in a legal form. Patch: which files are valid does not change.
+
 ## 4.1.0 — 2026-12-03
 
 - Product: a new optional field `brand` (TAX-81): the key of the brand a product is sold under, where

@@ -36,7 +36,7 @@ Both files are checked against the JSON schemas in `schema/`. Field names are in
 
 ```yaml
 key: synology
-name: Synology Inc.                  # the name as the publisher writes it
+name: Synology                       # the name by TP5: Synology, not Synology Inc.
 source: https://www.synology.com/    # where the publisher uses this name
 aliases: []
 ```

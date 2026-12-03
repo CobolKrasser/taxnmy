@@ -14,7 +14,7 @@
       "minLength": 1
     },
     "name": {
-      "description": "The Latin name the publisher uses itself, as the source writes it. Plain text: at most 100 characters, no control characters and no < or > (TAX-34).",
+      "description": "The name of the publisher by TP5, such as Synology (not Synology Inc.). Plain text: at most 100 characters, no control characters and no < or > (TAX-34).",
       "$ref": "#/$defs/name"
     },
     "source": {

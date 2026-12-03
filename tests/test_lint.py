@@ -9,11 +9,12 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / "tools"))
+import keyrule  # noqa: E402
 import lint  # noqa: E402
 
 PUBLISHER = """\
 key: synology
-name: Synology Inc.
+name: Synology
 source: https://www.synology.com/en-global/company
 aliases: []
 """
@@ -82,13 +83,27 @@ class LintTest(unittest.TestCase):
         for name in ("Synology Inc.", "Copyleft Labs", "DBAtools", "Formal Systems", "Studio 2024"):  # no sentence of law
             self.assertIsNone(lint.LEGAL_SENTENCE.search(name), name)
 
+    def test_tp5_a_legal_form_at_the_end_of_a_publisher_name_is_a_signal(self):
+        """TAX-85, criterion 3: a new publisher "Example Inc." gets a signal on its name, with the name without
+        its legal form; "Example" gets none, and neither does the whole dataset."""
+        rel = "publishers/example.yaml"
+        for name, signals in (("Example Inc.", 1), ("Example GmbH & Co. KG", 1), ("Example", 0), ("Example Company Store", 0)):
+            self.write(rel, f"key: {keyrule.publisher_part(name)}\nname: {name}\nsource: https://example.com/\naliases: []\n")
+            if signals:
+                self.assertEqual(keyrule.publisher_part(name), "example")
+            found = [f for f in lint.lint(self.root, REPO / "schema", {rel}) if f.rule == "TP5"]
+            self.assertEqual([(f.level, f.line) for f in found], [("signal", 2)] * signals, (name, found))
+            if signals:
+                self.assertIn("'Example'", found[0].message)
+            (self.root / rel).unlink()
+
     def test_tp5_a_key_longer_than_its_winget_id_is_a_signal(self):
         """TAX-72, criterion 8: a new publisher whose key starts with the first part of the winget id of its
         product and is longer gets a signal; the key of that first part itself does not."""
         winget = "identifiers:\n- winget: Synology.ChatClient\n  source: https://winget.example/\n"
         page = "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Synology/ChatClient"
         self.write("publishers/synology-systems.yaml", PUBLISHER.replace("key: synology", "key: synology-systems")
-                   .replace("Synology Inc.", "Synology Systems, Inc.").replace("https://www.synology.com/en-global/company", page))
+                   .replace("name: Synology\n", "name: Synology Systems\n").replace("https://www.synology.com/en-global/company", page))
         self.write("products/synology-systems/chat-client.yaml",
                    PRODUCT.replace("synology/ds224-plus", "synology-systems/chat-client").replace("publisher: synology", "publisher: synology-systems")
                    .replace("name: DS224+", "name: Chat Client").replace("identifiers: []\n", winget))
@@ -96,7 +111,7 @@ class LintTest(unittest.TestCase):
         self.assertEqual([(f.level, f.line) for f in found], [("signal", 1)], found)
         self.assertIn("'synology'", found[0].message)
         self.write("publishers/synology-systems.yaml", PUBLISHER.replace("key: synology", "key: synology-systems")
-                   .replace("Synology Inc.", "Synology Systems, Inc."))
+                   .replace("name: Synology\n", "name: Synology Systems\n"))
         self.assertEqual([f for f in lint.lint(self.root, REPO / "schema", {"publishers/synology-systems.yaml"}) if f.rule == "TP5"], [],
                          "a publisher on its own site, not from winget: a name of its own (a subsidiary)")
         self.write("products/synology/chat-client.yaml",
@@ -386,7 +401,7 @@ class LintTest(unittest.TestCase):
         self.assertOnly("TK2", 1, file="products/synology/other.yaml", contains="does not match the file name")
 
     def test_s2_publisher_key_follows_name(self):
-        self.write("publishers/synology.yaml", PUBLISHER.replace("name: Synology Inc.", "name: Synology Europe"))
+        self.write("publishers/synology.yaml", PUBLISHER.replace("name: Synology\n", "name: Synology Europe\n"))
         self.assertOnly("TK2", 1, file="publishers/synology.yaml", contains="expected 'synology-europe'")
 
     # TK3
@@ -527,7 +542,7 @@ class LintTest(unittest.TestCase):
         self.assertIn("synology/diskstation-ds224-plus", [f for f in found if f.file.endswith("diskstation.yaml")][0].message)
 
     def test_s3_other_order_needs_the_same_publisher(self):
-        self.write("publishers/acme.yaml", PUBLISHER.replace("synology", "acme").replace("Synology Inc.", "Acme"))
+        self.write("publishers/acme.yaml", PUBLISHER.replace("synology", "acme").replace("name: Synology\n", "name: Acme\n"))
         self._product("rugged-5430", "Rugged 5430")
         self.write("products/acme/5430-rugged.yaml",
                    PRODUCT.replace("synology/ds224-plus", "acme/5430-rugged").replace("publisher: synology", "publisher: acme").replace("name: DS224+", "name: 5430 Rugged"))

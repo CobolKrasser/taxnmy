@@ -1,0 +1,22 @@
+key: philips/smart-plug
+publisher: signify
+brand: philips
+name: Philips Smart Plug
+kind: device
+source: https://on.dcl.csa-iot.org/dcl/model/models/4107/8486
+versions:
+  source: https://on.dcl.csa-iot.org/dcl/model/versions/4107/8486
+identifiers:
+- matter: 100B:2126
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4107/8486
+- matter: 100B:2311
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4107/8977
+- matter: 100B:2319
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4107/8985
+- matter: 100B:242E
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4107/9262
+- matter: 100B:242F
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4107/9263
+aliases:
+- signify/philips-smart-plug
+- philips/philips-smart-plug

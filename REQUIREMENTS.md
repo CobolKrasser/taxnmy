@@ -30,7 +30,7 @@ a **person**, a **measurement**, or the **set-up** of the repository and its wor
 | TP2 | A product has one kind: device, operating system or software. | code |
 | TP3 | A product gets a key of its own if it has an update stream of its own, or can be affected by a vulnerability on its own. Otherwise it is a variant of an existing product. | AI; code checks the quote |
 | TP4 | A version is the text a source publishes about this product. Within a product a version is unique. Firmware is the version of a device. | AI |
-| TP5 | The publisher is whoever publishes the updates, under a name in the Latin script that the publisher uses itself. | code where it can, otherwise AI |
+| TP5 | The publisher is whoever publishes the updates, under a name in the Latin script that the publisher uses itself, without its legal form. | code where it can, otherwise AI |
 | TP7 | The AI models of a provider are together one product, with the model names as versions. | AI |
 | TP8 | A product has no required parent. | code |
 | TP9 | TAXNMY records only this about a product: the names, the kind, the sources and the identifiers. No instances, specifications, prices or composition. | code |
