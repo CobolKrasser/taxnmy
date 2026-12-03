@@ -7,6 +7,8 @@
 # python tools/pr_referee.py settle <product key> stays|proposal (collision), keep|fix|remove (audit)
 # A maintainer takes a product out (TK3, TG13): rule remove, subject the key, with its name, publisher
 # and sources. Written with: python tools/pr_referee.py remove <product key> --reason "..." --by <who>
+# A maintainer takes an alias out of a product (TK3, TG13): rule alias, decision remove, subject the alias, with the
+# product it leaves (product) and the product it names now (now), if any.
 # Two publishers of a similar name that are different parties: rule namesake, decision different, subject the
 # key of the other publisher. It records that the pair is no duplicate; it holds no proposal.
 # Every decision is kept; a later one on the same subject stands next to it, and the last one counts.
@@ -797,3 +799,1100 @@ decisions:
   path: products/vmware/x86-64-virtual-machine.yaml
   sources:
   - https://openwrt.org/toh/hwdata/other/other_vmware_x86_virtual_machine_2015_latest
+- publisher: amazon
+  rule: alias
+  subject: amazon/fire-hd-8-2024
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): amazon/fire-hd-8-2024
+    named ''Fire HD 8 (2022)'' as an alias of amazon/fire-hd-8-2022, while the wiki of LineageOS (https://wiki.lineageos.org/devices/raspite/variant3/)
+    names it as another model, ''Fire HD 8 (2024)''. It is now the key of its own product (criterion 4). The alias leaves
+    amazon/fire-hd-8-2022.'
+  by: the PO, as maintainer
+  product: amazon/fire-hd-8-2022
+  now: amazon/fire-hd-8-2024
+- publisher: amazon
+  rule: alias
+  subject: amazon/fire-hd-8-plus-2022
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): amazon/fire-hd-8-plus-2022
+    named ''Fire HD 8 (2022)'' as an alias of amazon/fire-hd-8-2022, while the wiki of LineageOS (https://wiki.lineageos.org/devices/raspite/variant2/)
+    names it as another model, ''Fire HD 8 Plus (2022)''. It is now the key of its own product (criterion 4). The alias leaves
+    amazon/fire-hd-8-2022.'
+  by: the PO, as maintainer
+  product: amazon/fire-hd-8-2022
+  now: amazon/fire-hd-8-plus-2022
+- publisher: asus
+  rule: alias
+  subject: asus/zenfone-2-selfie-1080p
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): asus/zenfone-2-selfie-1080p
+    named ''Zenfone 2 Laser (1080p)'' as an alias of asus/zenfone-2-laser-1080p, while the wiki of LineageOS (https://wiki.lineageos.org/devices/Z00T/variant2/)
+    names it as another model, ''Zenfone 2 Selfie (1080p)''. It is now the key of its own product (criterion 4). The alias
+    leaves asus/zenfone-2-laser-1080p.'
+  by: the PO, as maintainer
+  product: asus/zenfone-2-laser-1080p
+  now: asus/zenfone-2-selfie-1080p
+- publisher: bq
+  rule: alias
+  subject: bq/aquaris-e5s
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): bq/aquaris-e5s
+    named ''Aquaris E5 4G'' as an alias of bq/aquaris-e5-4g, while the wiki of LineageOS (https://wiki.lineageos.org/devices/vegetalte/variant2/)
+    names it as another model, ''Aquaris E5s''. It is now the key of its own product (criterion 4). The alias leaves bq/aquaris-e5-4g.'
+  by: the PO, as maintainer
+  product: bq/aquaris-e5-4g
+  now: bq/aquaris-e5s
+- publisher: droidlogic
+  rule: alias
+  subject: droidlogic/developer-kit-s905x4-b-k
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): droidlogic/developer-kit-s905x4-b-k
+    named ''ADT-4/4+/4 (Low Ram)'' as an alias of droidlogic/adt-4-4-plus-4-low-ram, while the wiki of LineageOS (https://wiki.lineageos.org/devices/ohm/variant1/)
+    names it as another model, ''Developer Kit (S905X4-B/K)''. It is now the key of its own product (criterion 4). The alias
+    leaves droidlogic/adt-4-4-plus-4-low-ram.'
+  by: the PO, as maintainer
+  product: droidlogic/adt-4-4-plus-4-low-ram
+  now: droidlogic/developer-kit-s905x4-b-k
+- publisher: huawei
+  rule: alias
+  subject: huawei/honor-4x
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): huawei/honor-4x
+    named ''Honor 4'' as an alias of huawei/honor-4, while the wiki of LineageOS (https://wiki.lineageos.org/devices/cherry/variant2/)
+    names it as another model, ''Honor 4X''. It is now the key of its own product (criterion 4). The alias leaves huawei/honor-4.'
+  by: the PO, as maintainer
+  product: huawei/honor-4
+  now: huawei/honor-4x
+- publisher: leeco
+  rule: alias
+  subject: leeco/le-pro3-elite
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): leeco/le-pro3-elite
+    named ''Le Pro3'' as an alias of leeco/le-pro3, while the wiki of LineageOS (https://wiki.lineageos.org/devices/zl1/variant2/)
+    names it as another model, ''Le Pro3 Elite''. It is now the key of its own product (criterion 4). The alias leaves leeco/le-pro3.'
+  by: the PO, as maintainer
+  product: leeco/le-pro3
+  now: leeco/le-pro3-elite
+- publisher: lenovo
+  rule: alias
+  subject: lenovo/vibe-k5-plus
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): lenovo/vibe-k5-plus
+    named ''Vibe K5'' as an alias of lenovo/vibe-k5, while the wiki of LineageOS (https://wiki.lineageos.org/devices/A6020/variant2/)
+    names it as another model, ''Vibe K5 Plus''. It is now the key of its own product (criterion 4). The alias leaves lenovo/vibe-k5.'
+  by: the PO, as maintainer
+  product: lenovo/vibe-k5
+  now: lenovo/vibe-k5-plus
+- publisher: lg
+  rule: alias
+  subject: lg/g7-plus-thinq
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): lg/g7-plus-thinq
+    named ''G7 ThinQ (G710AWM/EM/EMW)'' as an alias of lg/g7-thinq-g710awm-em-emw, while the wiki of LineageOS (https://wiki.lineageos.org/devices/judyln/variant2/)
+    names it as another model, ''G7+ ThinQ''. It is now the key of its own product (criterion 4). The alias leaves lg/g7-thinq-g710awm-em-emw.'
+  by: the PO, as maintainer
+  product: lg/g7-thinq-g710awm-em-emw
+  now: lg/g7-plus-thinq
+- publisher: lg
+  rule: alias
+  subject: lg/v50s-thinq
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): lg/v50s-thinq
+    named ''G8X ThinQ (G850EM/EMW)'' as an alias of lg/g8x-thinq-g850em-emw, while the wiki of LineageOS (https://wiki.lineageos.org/devices/mh2lm/variant3/)
+    names it as another model, ''V50S ThinQ''. It is now the key of its own product (criterion 4). The alias leaves lg/g8x-thinq-g850em-emw.'
+  by: the PO, as maintainer
+  product: lg/g8x-thinq-g850em-emw
+  now: lg/v50s-thinq
+- publisher: motorola
+  rule: alias
+  subject: motorola/droid-razr-maxx-cdma
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/droid-razr-maxx-cdma
+    named ''DROID RAZR (CDMA)'' as an alias of motorola/droid-razr-cdma, while the wiki of LineageOS (https://wiki.lineageos.org/devices/spyder/variant2/)
+    names it as another model, ''DROID RAZR MAXX (CDMA)''. It is now the key of its own product (criterion 4). The alias leaves
+    motorola/droid-razr-cdma.'
+  by: the PO, as maintainer
+  product: motorola/droid-razr-cdma
+  now: motorola/droid-razr-maxx-cdma
+- publisher: motorola
+  rule: alias
+  subject: motorola/droid-razr-maxx-gsm
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/droid-razr-maxx-gsm
+    named ''DROID RAZR (GSM)'' as an alias of motorola/droid-razr-gsm, while the wiki of LineageOS (https://wiki.lineageos.org/devices/umts_spyder/variant2/)
+    names it as another model, ''DROID RAZR MAXX (GSM)''. It is now the key of its own product (criterion 4). The alias leaves
+    motorola/droid-razr-gsm.'
+  by: the PO, as maintainer
+  product: motorola/droid-razr-gsm
+  now: motorola/droid-razr-maxx-gsm
+- publisher: motorola
+  rule: alias
+  subject: motorola/moto-one-5g
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/moto-one-5g
+    named ''moto g 5G plus'' as an alias of motorola/moto-g-5g-plus, while the wiki of LineageOS (https://wiki.lineageos.org/devices/nairo/variant2/)
+    names it as another model, ''moto one 5G''. It is now the key of its own product (criterion 4). The alias leaves motorola/moto-g-5g-plus.'
+  by: the PO, as maintainer
+  product: motorola/moto-g-5g-plus
+  now: motorola/moto-one-5g
+- publisher: motorola
+  rule: alias
+  subject: motorola/one-5g
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/one-5g
+    names the model ''moto one 5G'' (https://wiki.lineageos.org/devices/nairo/variant2/), not ''moto g 5G plus''. It moves
+    from motorola/moto-g-5g-plus to motorola/moto-one-5g.'
+  by: the PO, as maintainer
+  product: motorola/moto-g-5g-plus
+  now: motorola/moto-one-5g
+- publisher: motorola
+  rule: alias
+  subject: motorola/one-5g-uw
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/one-5g-uw
+    names the model ''moto one 5G'' (https://wiki.lineageos.org/devices/nairo/variant2/), not ''moto g 5G plus''. It moves
+    from motorola/moto-g-5g-plus to motorola/moto-one-5g.'
+  by: the PO, as maintainer
+  product: motorola/moto-g-5g-plus
+  now: motorola/moto-one-5g
+- publisher: motorola
+  rule: alias
+  subject: motorola/moto-one-5g-ace
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/moto-one-5g-ace
+    named ''moto g 5G'' as an alias of motorola/moto-g-5g, while the wiki of LineageOS (https://wiki.lineageos.org/devices/kiev/variant2/)
+    names it as another model, ''moto one 5G ace''. It is now the key of its own product (criterion 4). The alias leaves motorola/moto-g-5g.'
+  by: the PO, as maintainer
+  product: motorola/moto-g-5g
+  now: motorola/moto-one-5g-ace
+- publisher: motorola
+  rule: alias
+  subject: motorola/one-5g-ace
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/one-5g-ace
+    names the model ''moto one 5G ace'' (https://wiki.lineageos.org/devices/kiev/variant2/), not ''moto g 5G''. It moves from
+    motorola/moto-g-5g to motorola/moto-one-5g-ace.'
+  by: the PO, as maintainer
+  product: motorola/moto-g-5g
+  now: motorola/moto-one-5g-ace
+- publisher: motorola
+  rule: alias
+  subject: motorola/moto-g10-power
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/moto-g10-power
+    named ''moto g10'' as an alias of motorola/moto-g10, while the wiki of LineageOS (https://wiki.lineageos.org/devices/capri/variant2/)
+    names it as another model, ''moto g10 power''. It is now the key of its own product (criterion 4). The alias leaves motorola/moto-g10.'
+  by: the PO, as maintainer
+  product: motorola/moto-g10
+  now: motorola/moto-g10-power
+- publisher: motorola
+  rule: alias
+  subject: motorola/moto-g9-play
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/moto-g9-play
+    named ''moto g9'' as an alias of motorola/moto-g9, while the wiki of LineageOS (https://wiki.lineageos.org/devices/guamp/variant1/)
+    names it as another model, ''moto g9 play''. It is now the key of its own product (criterion 4). The alias leaves motorola/moto-g9.'
+  by: the PO, as maintainer
+  product: motorola/moto-g9
+  now: motorola/moto-g9-play
+- publisher: motorola
+  rule: alias
+  subject: motorola/moto-g-9-play
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/moto-g-9-play
+    names the model ''moto g9 play'' (https://wiki.lineageos.org/devices/guamp/variant1/), not ''moto g9''. It moves from
+    motorola/moto-g9 to motorola/moto-g9-play.'
+  by: the PO, as maintainer
+  product: motorola/moto-g9
+  now: motorola/moto-g9-play
+- publisher: motorola
+  rule: alias
+  subject: motorola/moto-z2-force
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/moto-z2-force
+    named ''moto z (2018)'' as an alias of motorola/moto-z-2018, while the wiki of LineageOS (https://wiki.lineageos.org/devices/nash/variant1/)
+    names it as another model, ''moto z2 force''. It is now the key of its own product (criterion 4). The alias leaves motorola/moto-z-2018.'
+  by: the PO, as maintainer
+  product: motorola/moto-z-2018
+  now: motorola/moto-z2-force
+- publisher: motorola
+  rule: alias
+  subject: motorola/moto-z-2-force
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/moto-z-2-force
+    names the model ''moto z2 force'' (https://wiki.lineageos.org/devices/nash/variant1/), not ''moto z (2018)''. It moves
+    from motorola/moto-z-2018 to motorola/moto-z2-force.'
+  by: the PO, as maintainer
+  product: motorola/moto-z-2018
+  now: motorola/moto-z2-force
+- publisher: motorola
+  rule: alias
+  subject: motorola/p50
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): motorola/p50
+    named ''one vision'' as an alias of motorola/one-vision, while the wiki of LineageOS (https://wiki.lineageos.org/devices/kane/variant2/)
+    names it as another model, ''p50''. It is now the key of its own product (criterion 4). The alias leaves motorola/one-vision.'
+  by: the PO, as maintainer
+  product: motorola/one-vision
+  now: motorola/p50
+- publisher: nintendo
+  rule: alias
+  subject: nintendo/switch-oled-android-tv
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nintendo/switch-oled-android-tv
+    names the model ''Switch OLED'' (https://wiki.lineageos.org/devices/nx/variant4/), not ''Switch Lite [Android TV]''. It
+    moves from nintendo/switch-lite-android-tv to nintendo/switch-oled.'
+  by: the PO, as maintainer
+  product: nintendo/switch-lite-android-tv
+  now: nintendo/switch-oled
+- publisher: nintendo
+  rule: alias
+  subject: nintendo/switch-v1-android-tv
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nintendo/switch-v1-android-tv
+    names the model ''Switch v1'' (https://wiki.lineageos.org/devices/nx/variant1/), not ''Switch Lite [Android TV]''. It
+    moves from nintendo/switch-lite-android-tv to nintendo/switch-v1.'
+  by: the PO, as maintainer
+  product: nintendo/switch-lite-android-tv
+  now: nintendo/switch-v1
+- publisher: nintendo
+  rule: alias
+  subject: nintendo/switch-v2-android-tv
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nintendo/switch-v2-android-tv
+    names the model ''Switch v2'' (https://wiki.lineageos.org/devices/nx/variant2/), not ''Switch Lite [Android TV]''. It
+    moves from nintendo/switch-lite-android-tv to nintendo/switch-v2.'
+  by: the PO, as maintainer
+  product: nintendo/switch-lite-android-tv
+  now: nintendo/switch-v2
+- publisher: nintendo
+  rule: alias
+  subject: nintendo/switch-oled-tablet
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nintendo/switch-oled-tablet
+    names the model ''Switch OLED'' (https://wiki.lineageos.org/devices/nx/variant4/), not ''Switch Lite [Tablet]''. It moves
+    from nintendo/switch-lite-tablet to nintendo/switch-oled.'
+  by: the PO, as maintainer
+  product: nintendo/switch-lite-tablet
+  now: nintendo/switch-oled
+- publisher: nintendo
+  rule: alias
+  subject: nintendo/switch-v1-tablet
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nintendo/switch-v1-tablet
+    names the model ''Switch v1'' (https://wiki.lineageos.org/devices/nx/variant1/), not ''Switch Lite [Tablet]''. It moves
+    from nintendo/switch-lite-tablet to nintendo/switch-v1.'
+  by: the PO, as maintainer
+  product: nintendo/switch-lite-tablet
+  now: nintendo/switch-v1
+- publisher: nintendo
+  rule: alias
+  subject: nintendo/switch-v2-tablet
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nintendo/switch-v2-tablet
+    names the model ''Switch v2'' (https://wiki.lineageos.org/devices/nx/variant2/), not ''Switch Lite [Tablet]''. It moves
+    from nintendo/switch-lite-tablet to nintendo/switch-v2.'
+  by: the PO, as maintainer
+  product: nintendo/switch-lite-tablet
+  now: nintendo/switch-v2
+- publisher: nubia
+  rule: alias
+  subject: nubia/red-magic-5g-lite
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nubia/red-magic-5g-lite
+    named ''Play 5G'' as an alias of nubia/play-5g, while the wiki of LineageOS (https://wiki.lineageos.org/devices/nx651j/variant2/)
+    names it as another model, ''Red Magic 5G Lite''. It is now the key of its own product (criterion 4). The alias leaves
+    nubia/play-5g.'
+  by: the PO, as maintainer
+  product: nubia/play-5g
+  now: nubia/red-magic-5g-lite
+- publisher: nubia
+  rule: alias
+  subject: nubia/red-magic-5s-china
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nubia/red-magic-5s-china
+    names the model ''Red Magic 5S (Global)'' (https://wiki.lineageos.org/devices/nx659j/variant3/), not ''Red Magic 5G (China)''.
+    It moves from nubia/red-magic-5g-china to nubia/red-magic-5s-global.'
+  by: the PO, as maintainer
+  product: nubia/red-magic-5g-china
+  now: nubia/red-magic-5s-global
+- publisher: nubia
+  rule: alias
+  subject: nubia/red-magic-5s-global
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nubia/red-magic-5s-global
+    named ''Red Magic 5G (China)'' as an alias of nubia/red-magic-5g-china, while the wiki of LineageOS (https://wiki.lineageos.org/devices/nx659j/variant3/)
+    names it as another model, ''Red Magic 5S (Global)''. It is now the key of its own product (criterion 4). The alias leaves
+    nubia/red-magic-5g-china.'
+  by: the PO, as maintainer
+  product: nubia/red-magic-5g-china
+  now: nubia/red-magic-5s-global
+- publisher: nvidia
+  rule: alias
+  subject: nvidia/jetson-nano-android-tv
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nvidia/jetson-nano-android-tv
+    names the model ''Jetson Nano'' (https://wiki.lineageos.org/devices/porg/variant1/), not ''Jetson Nano 2GB [Android TV]''.
+    It moves from nvidia/jetson-nano-2gb-android-tv to nvidia/jetson-nano.'
+  by: the PO, as maintainer
+  product: nvidia/jetson-nano-2gb-android-tv
+  now: nvidia/jetson-nano
+- publisher: nvidia
+  rule: alias
+  subject: nvidia/jetson-nano-tablet
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nvidia/jetson-nano-tablet
+    names the model ''Jetson Nano'' (https://wiki.lineageos.org/devices/porg/variant1/), not ''Jetson Nano 2GB [Tablet]''.
+    It moves from nvidia/jetson-nano-2gb-tablet to nvidia/jetson-nano.'
+  by: the PO, as maintainer
+  product: nvidia/jetson-nano-2gb-tablet
+  now: nvidia/jetson-nano
+- publisher: nvidia
+  rule: alias
+  subject: nvidia/shield-tv-2015-2015-pro-2017-2019-pro-android-tv
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nvidia/shield-tv-2015-2015-pro-2017-2019-pro-android-tv
+    names the model ''Shield TV (2015)'' (https://wiki.lineageos.org/devices/foster/variant1/), not ''Jetson TX1 [Android
+    TV]''. It moves from nvidia/jetson-tx1-android-tv to nvidia/shield-tv-2015.'
+  by: the PO, as maintainer
+  product: nvidia/jetson-tx1-android-tv
+  now: nvidia/shield-tv-2015
+- publisher: nvidia
+  rule: alias
+  subject: nvidia/shield-tv-2015-2015-pro-2017-2019-pro-tablet
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nvidia/shield-tv-2015-2015-pro-2017-2019-pro-tablet
+    names the model ''Shield TV (2015)'' (https://wiki.lineageos.org/devices/foster/variant1/), not ''Jetson TX1 [Tablet]''.
+    It moves from nvidia/jetson-tx1-tablet to nvidia/shield-tv-2015.'
+  by: the PO, as maintainer
+  product: nvidia/jetson-tx1-tablet
+  now: nvidia/shield-tv-2015
+- publisher: nvidia
+  rule: alias
+  subject: nvidia/jetson-tx2-android-tv
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nvidia/jetson-tx2-android-tv
+    names the model ''Jetson TX2'' (https://wiki.lineageos.org/devices/quill/variant1/), not ''Jetson TX2 NX [Android TV]''.
+    It moves from nvidia/jetson-tx2-nx-android-tv to nvidia/jetson-tx2.'
+  by: the PO, as maintainer
+  product: nvidia/jetson-tx2-nx-android-tv
+  now: nvidia/jetson-tx2
+- publisher: nvidia
+  rule: alias
+  subject: nvidia/jetson-tx2-tablet
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): nvidia/jetson-tx2-tablet
+    names the model ''Jetson TX2'' (https://wiki.lineageos.org/devices/quill/variant1/), not ''Jetson TX2 NX [Tablet]''. It
+    moves from nvidia/jetson-tx2-nx-tablet to nvidia/jetson-tx2.'
+  by: the PO, as maintainer
+  product: nvidia/jetson-tx2-nx-tablet
+  now: nvidia/jetson-tx2
+- publisher: oneplus
+  rule: alias
+  subject: oneplus/3t
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): oneplus/3t
+    named ''3'' as an alias of oneplus/3, while the wiki of LineageOS (https://wiki.lineageos.org/devices/oneplus3/variant2/)
+    names it as another model, ''3T''. It is now the key of its own product (criterion 4). The alias leaves oneplus/3.'
+  by: the PO, as maintainer
+  product: oneplus/3
+  now: oneplus/3t
+- publisher: oneplus
+  rule: alias
+  subject: oneplus/pad-4
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): oneplus/pad-4
+    named ''Pad 3 Pro'' as an alias of oneplus/pad-3-pro, while the wiki of LineageOS (https://wiki.lineageos.org/devices/iceland/variant2/)
+    names it as another model, ''Pad 4''. It is now the key of its own product (criterion 4). The alias leaves oneplus/pad-3-pro.'
+  by: the PO, as maintainer
+  product: oneplus/pad-3-pro
+  now: oneplus/pad-4
+- publisher: oppo
+  rule: alias
+  subject: oppo/find-7s
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): oppo/find-7s
+    named ''Find 7a'' as an alias of oppo/find-7a, while the wiki of LineageOS (https://wiki.lineageos.org/devices/find7/variant2/)
+    names it as another model, ''Find 7s''. It is now the key of its own product (criterion 4). The alias leaves oppo/find-7a.'
+  by: the PO, as maintainer
+  product: oppo/find-7a
+  now: oppo/find-7s
+- publisher: oppo
+  rule: alias
+  subject: oppo/r5s-international
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): oppo/r5s-international
+    named ''R5 (International)'' as an alias of oppo/r5-international, while the wiki of LineageOS (https://wiki.lineageos.org/devices/r5/variant2/)
+    names it as another model, ''R5s (International)''. It is now the key of its own product (criterion 4). The alias leaves
+    oppo/r5-international.'
+  by: the PO, as maintainer
+  product: oppo/r5-international
+  now: oppo/r5s-international
+- publisher: razer
+  rule: alias
+  subject: razer/edge-wifi
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): razer/edge-wifi
+    named ''Edge 5G'' as an alias of razer/edge-5g, while the wiki of LineageOS (https://wiki.lineageos.org/devices/nicole/variant2/)
+    names it as another model, ''Edge WiFi''. It is now the key of its own product (criterion 4). The alias leaves razer/edge-5g.'
+  by: the PO, as maintainer
+  product: razer/edge-5g
+  now: razer/edge-wifi
+- publisher: samsung
+  rule: alias
+  subject: samsung/galaxy-tab-2-7-0-gsm
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): samsung/galaxy-tab-2-7-0-gsm
+    named ''Galaxy Tab 2 10.1 (GSM)'' as an alias of samsung/galaxy-tab-2-10-1-gsm, while the wiki of LineageOS (https://wiki.lineageos.org/devices/espresso3g/variant1/)
+    names it as another model, ''Galaxy Tab 2 7.0 (GSM)''. It is now the key of its own product (criterion 4). The alias leaves
+    samsung/galaxy-tab-2-10-1-gsm.'
+  by: the PO, as maintainer
+  product: samsung/galaxy-tab-2-10-1-gsm
+  now: samsung/galaxy-tab-2-7-0-gsm
+- publisher: samsung
+  rule: alias
+  subject: samsung/galaxy-tab-2-7-0-wi-fi-wi-fi-plus-ir
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): samsung/galaxy-tab-2-7-0-wi-fi-wi-fi-plus-ir
+    named ''Galaxy Tab 2 10.1 (Wi-Fi / Wi-Fi + IR)'' as an alias of samsung/galaxy-tab-2-10-1-wi-fi-wi-fi-plus-ir, while the
+    wiki of LineageOS (https://wiki.lineageos.org/devices/espressowifi/variant1/) names it as another model, ''Galaxy Tab
+    2 7.0 (Wi-Fi / Wi-Fi + IR)''. It is now the key of its own product (criterion 4). The alias leaves samsung/galaxy-tab-2-10-1-wi-fi-wi-fi-plus-ir.'
+  by: the PO, as maintainer
+  product: samsung/galaxy-tab-2-10-1-wi-fi-wi-fi-plus-ir
+  now: samsung/galaxy-tab-2-7-0-wi-fi-wi-fi-plus-ir
+- publisher: shift
+  rule: alias
+  subject: shift/shiftphone-8-1
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): shift/shiftphone-8-1
+    named ''SHIFTphone 8.0'' as an alias of shift/shiftphone-8-0, while the wiki of LineageOS (https://wiki.lineageos.org/devices/otter/variant2/)
+    names it as another model, ''SHIFTphone 8.1''. It is now the key of its own product (criterion 4). The alias leaves shift/shiftphone-8-0.'
+  by: the PO, as maintainer
+  product: shift/shiftphone-8-0
+  now: shift/shiftphone-8-1
+- publisher: vsmart
+  rule: alias
+  subject: vsmart/joy-3-plus
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): vsmart/joy-3-plus
+    named ''Joy 3'' as an alias of vsmart/joy-3, while the wiki of LineageOS (https://wiki.lineageos.org/devices/casuarina/variant2/)
+    names it as another model, ''Joy 3+''. It is now the key of its own product (criterion 4). The alias leaves vsmart/joy-3.'
+  by: the PO, as maintainer
+  product: vsmart/joy-3
+  now: vsmart/joy-3-plus
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-k50-ultra
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-k50-ultra
+    named ''12T Pro'' as an alias of xiaomi/12t-pro, while the wiki of LineageOS (https://wiki.lineageos.org/devices/diting/variant2/)
+    names it as another model, ''Redmi K50 Ultra''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/12t-pro.'
+  by: the PO, as maintainer
+  product: xiaomi/12t-pro
+  now: xiaomi/redmi-k50-ultra
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/mi-10i-5g
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/mi-10i-5g
+    named ''Mi 10T Lite 5G'' as an alias of xiaomi/mi-10t-lite-5g, while the wiki of LineageOS (https://wiki.lineageos.org/devices/gauguin/variant2/)
+    names it as another model, ''Mi 10i 5G''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/mi-10t-lite-5g.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-10t-lite-5g
+  now: xiaomi/mi-10i-5g
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-9-pro-5g
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-9-pro-5g
+    named ''Mi 10T Lite 5G'' as an alias of xiaomi/mi-10t-lite-5g, while the wiki of LineageOS (https://wiki.lineageos.org/devices/gauguin/variant3/)
+    names it as another model, ''Redmi Note 9 Pro 5G''. It is now the key of its own product (criterion 4). The alias leaves
+    xiaomi/mi-10t-lite-5g.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-10t-lite-5g
+  now: xiaomi/redmi-note-9-pro-5g
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/mi-10t-pro
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/mi-10t-pro
+    named ''Mi 10T'' as an alias of xiaomi/mi-10t, while the wiki of LineageOS (https://wiki.lineageos.org/devices/apollon/variant2/)
+    names it as another model, ''Mi 10T Pro''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/mi-10t.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-10t
+  now: xiaomi/mi-10t-pro
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/mi-11i
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/mi-11i
+    named ''Mi 11X Pro'' as an alias of xiaomi/mi-11x-pro, while the wiki of LineageOS (https://wiki.lineageos.org/devices/haydn/variant1/)
+    names it as another model, ''Mi 11i''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/mi-11x-pro.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-11x-pro
+  now: xiaomi/mi-11i
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-k40-pro
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-k40-pro
+    named ''Mi 11X Pro'' as an alias of xiaomi/mi-11x-pro, while the wiki of LineageOS (https://wiki.lineageos.org/devices/haydn/variant2/)
+    names it as another model, ''Redmi K40 Pro''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/mi-11x-pro.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-11x-pro
+  now: xiaomi/redmi-k40-pro
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-k40-pro-plus
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-k40-pro-plus
+    names the model ''Mi 11i'' (https://wiki.lineageos.org/devices/haydn/variant1/), not ''Mi 11X Pro''. It moves from xiaomi/mi-11x-pro
+    to xiaomi/mi-11i.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-11x-pro
+  now: xiaomi/mi-11i
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/poco-f3
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/poco-f3
+    named ''Mi 11X'' as an alias of xiaomi/mi-11x, while the wiki of LineageOS (https://wiki.lineageos.org/devices/alioth/variant1/)
+    names it as another model, ''POCO F3''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/mi-11x.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-11x
+  now: xiaomi/poco-f3
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-k40
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-k40
+    named ''Mi 11X'' as an alias of xiaomi/mi-11x, while the wiki of LineageOS (https://wiki.lineageos.org/devices/alioth/variant2/)
+    names it as another model, ''Redmi K40''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/mi-11x.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-11x
+  now: xiaomi/redmi-k40
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/mi-4
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/mi-4
+    named ''Mi 3'' as an alias of xiaomi/mi-3, while the wiki of LineageOS (https://wiki.lineageos.org/devices/cancro/variant2/)
+    names it as another model, ''Mi 4''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/mi-3.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-3
+  now: xiaomi/mi-4
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-k20-china
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-k20-china named ''Mi 9T'' as an alias of xiaomi/mi-9t. On
+    the wiki of LineageOS (https://wiki.lineageos.org/devices/davinci/variant2/) it is a region of ''Redmi K20'' (Regio optie
+    A), which TAX has already. It now names xiaomi/redmi-k20.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-9t
+  now: xiaomi/redmi-k20
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-k20-india
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-k20-india named ''Mi 9T'' as an alias of xiaomi/mi-9t. On
+    the wiki of LineageOS (https://wiki.lineageos.org/devices/davinci/variant2/) it is a region of ''Redmi K20'' (Regio optie
+    A), which TAX has already. It now names xiaomi/redmi-k20.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-9t
+  now: xiaomi/redmi-k20
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/mi-note-10
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/mi-note-10
+    named ''Mi CC9 Pro'' as an alias of xiaomi/mi-cc9-pro, while the wiki of LineageOS (https://wiki.lineageos.org/devices/tucana/variant1/)
+    names it as another model, ''Mi Note 10''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/mi-cc9-pro.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-cc9-pro
+  now: xiaomi/mi-note-10
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/mi-note-10-pro
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/mi-note-10-pro
+    named ''Mi CC9 Pro'' as an alias of xiaomi/mi-cc9-pro, while the wiki of LineageOS (https://wiki.lineageos.org/devices/tucana/variant2/)
+    names it as another model, ''Mi Note 10 Pro''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/mi-cc9-pro.'
+  by: the PO, as maintainer
+  product: xiaomi/mi-cc9-pro
+  now: xiaomi/mi-note-10-pro
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-12c-nfc
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-12c-nfc
+    named ''POCO C55'' as an alias of xiaomi/poco-c55, while the wiki of LineageOS (https://wiki.lineageos.org/devices/earth/variant2/)
+    names it as another model, ''Redmi 12C NFC''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/poco-c55.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-c55
+  now: xiaomi/redmi-12c-nfc
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-13c-nfc
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-13c-nfc
+    named ''POCO C65'' as an alias of xiaomi/poco-c65, while the wiki of LineageOS (https://wiki.lineageos.org/devices/gale/variant3/)
+    names it as another model, ''Redmi 13C NFC''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/poco-c65.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-c65
+  now: xiaomi/redmi-13c-nfc
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-k30-pro-zoom-edition
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-k30-pro-zoom-edition
+    named ''POCO F2 Pro'' as an alias of xiaomi/poco-f2-pro, while the wiki of LineageOS (https://wiki.lineageos.org/devices/lmi/variant3/)
+    names it as another model, ''Redmi K30 Pro Zoom Edition''. It is now the key of its own product (criterion 4). The alias
+    leaves xiaomi/poco-f2-pro.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-f2-pro
+  now: xiaomi/redmi-k30-pro-zoom-edition
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-k40s
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-k40s
+    named ''POCO F4'' as an alias of xiaomi/poco-f4, while the wiki of LineageOS (https://wiki.lineageos.org/devices/munch/variant2/)
+    names it as another model, ''Redmi K40S''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/poco-f4.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-f4
+  now: xiaomi/redmi-k40s
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-12-turbo
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-12-turbo
+    named ''POCO F5 (Global)'' as an alias of xiaomi/poco-f5-global, while the wiki of LineageOS (https://wiki.lineageos.org/devices/marble/variant3/)
+    names it as another model, ''Redmi Note 12 Turbo''. It is now the key of its own product (criterion 4). The alias leaves
+    xiaomi/poco-f5-global.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-f5-global
+  now: xiaomi/redmi-note-12-turbo
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-k60
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-k60
+    named ''POCO F5 Pro'' as an alias of xiaomi/poco-f5-pro, while the wiki of LineageOS (https://wiki.lineageos.org/devices/mondrian/variant2/)
+    names it as another model, ''Redmi K60''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/poco-f5-pro.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-f5-pro
+  now: xiaomi/redmi-k60
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-9-pro-global
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-note-9-pro-global named ''POCO M2 Pro'' as an alias of xiaomi/poco-m2-pro.
+    On the wiki of LineageOS (https://wiki.lineageos.org/devices/miatoll/variant3/) it is a region of ''Redmi Note 9 Pro''
+    (Regio optie A), which TAX has already. It now names xiaomi/redmi-note-9-pro.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-m2-pro
+  now: xiaomi/redmi-note-9-pro
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-9-pro-max
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-9-pro-max
+    named ''POCO M2 Pro'' as an alias of xiaomi/poco-m2-pro, while the wiki of LineageOS (https://wiki.lineageos.org/devices/miatoll/variant5/)
+    names it as another model, ''Redmi Note 9 Pro Max''. It is now the key of its own product (criterion 4). The alias leaves
+    xiaomi/poco-m2-pro.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-m2-pro
+  now: xiaomi/redmi-note-9-pro-max
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-10s
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-10s
+    named ''POCO M5s'' as an alias of xiaomi/poco-m5s, while the wiki of LineageOS (https://wiki.lineageos.org/devices/rosemary/variant1/)
+    names it as another model, ''Redmi Note 10S''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/poco-m5s.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-m5s
+  now: xiaomi/redmi-note-10s
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-10s-latin-america
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-10s-latin-america
+    names the model ''Redmi Note 10S'' (https://wiki.lineageos.org/devices/rosemary/variant1/), not ''POCO M5s''. It moves
+    from xiaomi/poco-m5s to xiaomi/redmi-note-10s.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-m5s
+  now: xiaomi/redmi-note-10s
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-10s-nfc
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-10s-nfc
+    named ''POCO M5s'' as an alias of xiaomi/poco-m5s, while the wiki of LineageOS (https://wiki.lineageos.org/devices/rosemary/variant2/)
+    names it as another model, ''Redmi Note 10S NFC''. It is now the key of its own product (criterion 4). The alias leaves
+    xiaomi/poco-m5s.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-m5s
+  now: xiaomi/redmi-note-10s-nfc
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-k50i
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-k50i
+    named ''POCO X4 GT'' as an alias of xiaomi/poco-x4-gt, while the wiki of LineageOS (https://wiki.lineageos.org/devices/xaga/variant4/)
+    names it as another model, ''Redmi K50i''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/poco-x4-gt.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-x4-gt
+  now: xiaomi/redmi-k50i
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-11t-pro
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-11t-pro
+    named ''POCO X4 GT'' as an alias of xiaomi/poco-x4-gt, while the wiki of LineageOS (https://wiki.lineageos.org/devices/xaga/variant2/)
+    names it as another model, ''Redmi Note 11T Pro''. It is now the key of its own product (criterion 4). The alias leaves
+    xiaomi/poco-x4-gt.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-x4-gt
+  now: xiaomi/redmi-note-11t-pro
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-11t-pro-plus
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-11t-pro-plus
+    named ''POCO X4 GT'' as an alias of xiaomi/poco-x4-gt, while the wiki of LineageOS (https://wiki.lineageos.org/devices/xaga/variant3/)
+    names it as another model, ''Redmi Note 11T Pro+''. It is now the key of its own product (criterion 4). The alias leaves
+    xiaomi/poco-x4-gt.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-x4-gt
+  now: xiaomi/redmi-note-11t-pro-plus
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-13-pro-5g
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-13-pro-5g
+    named ''POCO X6 5G'' as an alias of xiaomi/poco-x6-5g, while the wiki of LineageOS (https://wiki.lineageos.org/devices/garnet/variant1/)
+    names it as another model, ''Redmi Note 13 Pro 5G''. It is now the key of its own product (criterion 4). The alias leaves
+    xiaomi/poco-x6-5g.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-x6-5g
+  now: xiaomi/redmi-note-13-pro-5g
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-13-pro-5g-china
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-13-pro-5g-china
+    names the model ''Redmi Note 13 Pro 5G'' (https://wiki.lineageos.org/devices/garnet/variant1/), not ''POCO X6 5G''. It
+    moves from xiaomi/poco-x6-5g to xiaomi/redmi-note-13-pro-5g.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-x6-5g
+  now: xiaomi/redmi-note-13-pro-5g
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-13-pro-5g-india
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-13-pro-5g-india
+    names the model ''Redmi Note 13 Pro 5G'' (https://wiki.lineageos.org/devices/garnet/variant1/), not ''POCO X6 5G''. It
+    moves from xiaomi/poco-x6-5g to xiaomi/redmi-note-13-pro-5g.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-x6-5g
+  now: xiaomi/redmi-note-13-pro-5g
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-3-prime
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-3-prime
+    named ''Redmi 3'' as an alias of xiaomi/redmi-3, while the wiki of LineageOS (https://wiki.lineageos.org/devices/ido/variant2/)
+    names it as another model, ''Redmi 3 Prime''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/redmi-3.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-3
+  now: xiaomi/redmi-3-prime
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-3x
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-3x
+    named ''Redmi 3S'' as an alias of xiaomi/redmi-3s, while the wiki of LineageOS (https://wiki.lineageos.org/devices/Mi8937/variant2/)
+    names it as another model, ''Redmi 3X''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/redmi-3s.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-3s
+  now: xiaomi/redmi-3x
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-4-india
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-4-india named ''Redmi 3S'' as an alias of xiaomi/redmi-3s.
+    On the wiki of LineageOS (https://wiki.lineageos.org/devices/Mi8937/variant3/) it is a region of ''Redmi 4'' (Regio optie
+    A), which TAX has already. It now names xiaomi/redmi-4.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-3s
+  now: xiaomi/redmi-4
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-4x
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-4x named ''Redmi 3S'' as an alias of xiaomi/redmi-3s. On the
+    wiki of LineageOS (https://wiki.lineageos.org/devices/Mi8937/variant4/) it is another model on the wiki, ''Redmi 4X'':
+    a product of its own (criterion 4). It now names xiaomi/redmi-4x.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-3s
+  now: xiaomi/redmi-4x
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-5a-prime
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-5a-prime
+    named ''Redmi 3S'' as an alias of xiaomi/redmi-3s, while the wiki of LineageOS (https://wiki.lineageos.org/devices/Mi8937/variant5/)
+    names it as another model, ''Redmi Note 5A Prime''. It is now the key of its own product (criterion 4). The alias leaves
+    xiaomi/redmi-3s.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-3s
+  now: xiaomi/redmi-note-5a-prime
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-y1-prime
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-y1-prime
+    names the model ''Redmi Note 5A Prime'' (https://wiki.lineageos.org/devices/Mi8937/variant5/), not ''Redmi 3S''. It moves
+    from xiaomi/redmi-3s to xiaomi/redmi-note-5a-prime.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-3s
+  now: xiaomi/redmi-note-5a-prime
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-5a
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-5a
+    named ''Redmi 4A'' as an alias of xiaomi/redmi-4a, while the wiki of LineageOS (https://wiki.lineageos.org/devices/Mi8917/variant2/)
+    names it as another model, ''Redmi 5A''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/redmi-4a.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-4a
+  now: xiaomi/redmi-5a
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-5a-lite
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-5a-lite
+    named ''Redmi 4A'' as an alias of xiaomi/redmi-4a, while the wiki of LineageOS (https://wiki.lineageos.org/devices/Mi8917/variant3/)
+    names it as another model, ''Redmi Note 5A Lite''. It is now the key of its own product (criterion 4). The alias leaves
+    xiaomi/redmi-4a.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-4a
+  now: xiaomi/redmi-note-5a-lite
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-y1-lite
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-y1-lite
+    names the model ''Redmi Note 5A Lite'' (https://wiki.lineageos.org/devices/Mi8917/variant3/), not ''Redmi 4A''. It moves
+    from xiaomi/redmi-4a to xiaomi/redmi-note-5a-lite.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-4a
+  now: xiaomi/redmi-note-5a-lite
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-y3
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-y3
+    named ''Redmi 7'' as an alias of xiaomi/redmi-7, while the wiki of LineageOS (https://wiki.lineageos.org/devices/onclite/variant2/)
+    names it as another model, ''Redmi Y3''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/redmi-7.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-7
+  now: xiaomi/redmi-y3
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-8
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-8
+    named ''Redmi 7A'' as an alias of xiaomi/redmi-7a, while the wiki of LineageOS (https://wiki.lineageos.org/devices/Mi439/variant2/)
+    names it as another model, ''Redmi 8''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/redmi-7a.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-7a
+  now: xiaomi/redmi-8
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-8a
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-8a
+    named ''Redmi 7A'' as an alias of xiaomi/redmi-7a, while the wiki of LineageOS (https://wiki.lineageos.org/devices/Mi439/variant3/)
+    names it as another model, ''Redmi 8A''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/redmi-7a.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-7a
+  now: xiaomi/redmi-8a
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-8a-dual
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-8a-dual
+    named ''Redmi 7A'' as an alias of xiaomi/redmi-7a, while the wiki of LineageOS (https://wiki.lineageos.org/devices/Mi439/variant4/)
+    names it as another model, ''Redmi 8A Dual''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/redmi-7a.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-7a
+  now: xiaomi/redmi-8a-dual
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-10-pro-max-india
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-note-10-pro-max-india named ''Redmi Note 10 Pro'' as an alias
+    of xiaomi/redmi-note-10-pro. On the wiki of LineageOS (https://wiki.lineageos.org/devices/sweet/variant3/) it is a region
+    of ''Redmi Note 10 Pro Max'' (Regio optie A), which TAX has already. It now names xiaomi/redmi-note-10-pro-max.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-note-10-pro
+  now: xiaomi/redmi-note-10-pro-max
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-8t
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-8t
+    named ''Redmi Note 8'' as an alias of xiaomi/redmi-note-8, while the wiki of LineageOS (https://wiki.lineageos.org/devices/ginkgo/variant2/)
+    names it as another model, ''Redmi Note 8T''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/redmi-note-8.'
+  by: the PO, as maintainer
+  product: xiaomi/redmi-note-8
+  now: xiaomi/redmi-note-8t
+- publisher: yu
+  rule: alias
+  subject: yu/yureka-plus
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): yu/yureka-plus
+    named ''Yureka'' as an alias of yu/yureka, while the wiki of LineageOS (https://wiki.lineageos.org/devices/tomato/variant2/)
+    names it as another model, ''Yureka Plus''. It is now the key of its own product (criterion 4). The alias leaves yu/yureka.'
+  by: the PO, as maintainer
+  product: yu/yureka
+  now: yu/yureka-plus
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-9-pro-india
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-note-9-pro-india named ''POCO M2 Pro'' as an alias of xiaomi/poco-m2-pro.
+    On the wiki of LineageOS (https://wiki.lineageos.org/devices/miatoll/variant3/) it is a region of ''Redmi Note 9 Pro''
+    (Regio optie A). It now names xiaomi/redmi-note-9-pro.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-m2-pro
+  now: xiaomi/redmi-note-9-pro
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-9s
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-note-9s named ''POCO M2 Pro'' as an alias of xiaomi/poco-m2-pro.
+    On the wiki of LineageOS (https://wiki.lineageos.org/devices/miatoll/variant2/) it is another model on the wiki, ''Redmi
+    Note 9S'': a product of its own (criterion 4). It now names xiaomi/redmi-note-9s.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-m2-pro
+  now: xiaomi/redmi-note-9s
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-10-lite
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-note-10-lite named ''POCO M2 Pro'' as an alias of xiaomi/poco-m2-pro.
+    On the wiki of LineageOS (https://wiki.lineageos.org/devices/miatoll/variant6/) it is another model on the wiki, ''Redmi
+    Note 10 Lite'': a product of its own (criterion 4). It now names xiaomi/redmi-note-10-lite.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-m2-pro
+  now: xiaomi/redmi-note-10-lite
