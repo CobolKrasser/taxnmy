@@ -34,7 +34,8 @@ the AI. A code that another register gave a product is an **identifier**.
 | firmware | the version of a device. Is not a kind |
 | update stream | the series of versions a publisher publishes for one product |
 | product of its own | a product that meets TP3 |
-| variant | an edition without an update stream of its own: colour, size, region, bundle |
+| variant | an edition without an update stream of its own: colour, size, bundle |
+| region | a regional edition of a model. Is not a product of its own, also when it gets updates of its own; its region and the source of those updates are recorded with the product (TP3). In the schema `versions.regions` |
 | service | software that runs at a provider |
 | managed service | a service in which the consumer chooses and upgrades the version (TP6) |
 | software as a service | a service in which the provider decides the version. Does not belong in TAXNMY |

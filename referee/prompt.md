@@ -39,9 +39,12 @@ Definitions
   a device, an operating system or software (kind: device | operating-system | software).
 - Something is a product of its own if it has its own update stream, or can be affected by a
   vulnerability on its own. Otherwise it is a variant of an existing product.
-- A variant differs only in colour, size, material, region, capacity, bundle, licence or
+- A variant differs only in colour, size, material, capacity, bundle, licence or
   accessories, and receives the same updates as the product it belongs to. A variant is not a
   product of its own.
+- A regional edition of a model (such as EEA, Global or a country) is not a product of its own,
+  also when it gets updates of its own. It is the same product as the model: give the model's
+  key in duplicate_of. Its region is recorded with that product, in versions.regions.
 - The publisher is whoever publishes the updates, under a Latin name it uses itself. A parent
   company, a retailer, a reseller or a packager that only redistributes the updates of someone
   else is not the publisher.

@@ -11,6 +11,18 @@ The version follows [Semantic Versioning](https://semver.org/):
   a new kind;
 - **patch**: a change that does not change which files are valid, such as a description.
 
+## 4.2.0 — 2026-12-03
+
+- Product: a new optional field `versions.regions` (TAX-80): the regions for which the publisher
+  itself says they get updates of their own. Each region has `name`, as the source writes it, and
+  `source`, a page of the publisher on which it says so; one page that names several regions is the
+  source of each of them. A regional edition of a model stays one product (TP3); its region is
+  recorded with it.
+- A region stands next to `versions.source` or `versions.updates`, not next to `assumed: true`. The
+  lint refuses a region without a name or a source, a region whose source is not on a domain of the
+  publisher (or of the brand), the same region twice, and a region next to updates assumed.
+- Minor: every existing file stays valid and unchanged; no file carries a region yet.
+
 ## 4.1.1 — 2026-12-03
 
 - Publisher: the description of `name` follows TP5, which now says "without its legal form"
