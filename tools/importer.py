@@ -459,7 +459,7 @@ def partial_text(o: Outcome) -> str:
 
 
 def publisher_text(key: str, name: str, source: str) -> str:
-    return dump({"key": key, "name": name, "source": source, "aliases": []})
+    return dump({"key": key, "name": keyrule.without_legal_form(name), "source": source, "aliases": []})
 
 
 # --------------------------------------------------------------------------- reading the pages

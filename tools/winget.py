@@ -239,7 +239,7 @@ def with_winget(text: str, members: list) -> str:
 
 
 def publisher_text(key: str, pub: dict) -> str:
-    return yaml.safe_dump({"key": key, "name": pub["name"], "source": pub["page"], "aliases": []},
+    return yaml.safe_dump({"key": key, "name": keyrule.without_legal_form(pub["name"]), "source": pub["page"], "aliases": []},
                           sort_keys=False, allow_unicode=True, width=200)
 
 

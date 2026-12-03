@@ -353,7 +353,7 @@ def plan(rows: list[Row], root: Path = ROOT, data: dict | None = None) -> tuple[
 
 
 def publisher_text(key: str, pub: dict) -> str:
-    return yaml.safe_dump({"key": key, "name": pub["name"], "source": pub["source"], "aliases": []},
+    return yaml.safe_dump({"key": key, "name": keyrule.without_legal_form(pub["name"]), "source": pub["source"], "aliases": []},
                           sort_keys=False, allow_unicode=True, width=200)
 
 
