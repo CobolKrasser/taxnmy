@@ -1,4 +1,5 @@
-"""The writing rule of a TAXNMY key: publisher/product@version.
+"""The writing rule of a TAXNMY key: brand/product@version. The brand is the publisher, unless the
+product carries another brand (TK2); the steps call the first part the publisher part.
 
 1. Accented letters become plain letters, and everything becomes lower case.
 2. "+" becomes "plus", "#" becomes "sharp", "&" becomes "and", "@" becomes "at".
@@ -172,10 +173,10 @@ def part_problems(part: str, what: str) -> list[str]:
 
 
 def key_problems(key: str) -> list[str]:
-    """Why a written key does not have the form publisher/product[@version]."""
+    """Why a written key does not have the form brand/product[@version]."""
     key, _, version = key.partition("@")
     if key.count("/") != 1:
-        return [f"key {key!r} must have the form publisher/product"]
+        return [f"key {key!r} must have the form brand/product"]
     publisher, product = key.split("/")
     problems = part_problems(publisher, "publisher part") + part_problems(product, "product part")
     if version:

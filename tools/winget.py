@@ -293,6 +293,10 @@ def batches(products: dict, publishers: dict, size: int = SIZE, extend: dict | N
     by_pub: dict[str, list[str]] = defaultdict(list)
     for rel in sorted(files):
         pub = rel.split("/")[1].removesuffix(".yaml")
+        if rel.startswith("products/"):  # the folder is the brand; the publisher is the field (TAX-81)
+            key = rel[len("products/"):-len(".yaml")]
+            named = products[key].publisher if key in products else (yaml.safe_load(files[rel]) or {}).get("publisher")
+            pub = named if isinstance(named, str) and named else pub
         by_pub[pub].append(rel)
     out, cur = [], {}
     for pub in sorted(by_pub):

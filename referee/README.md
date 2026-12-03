@@ -9,6 +9,7 @@ harness `tools/referee.py`, within the budget below.
 | `prompt.md` | the system prompt and user message for TP1, TP3, TP5, TK2 and TE1, and how the outcome is computed |
 | `verdict.schema.json` | the JSON the referee answers with (structured output) |
 | `testset/cases.yaml` | 110 proposals with the expected outcome: 44 good (G01–G42, H01–H02), 66 bad |
+| `testset/brand.yaml` | 7 proposals of a product whose brand is not its publisher (TAX-81): 5 good (G81–G85), 2 bad (B81, B82); apart, so that a run of `cases.yaml` does not grow. The workflow `referee-pr-testset` runs it with the input `testset: brand.yaml` |
 | `prompt-group.md`, `group.schema.json` | the prompt and the answer of the grouping per publisher (TAX-26) |
 | `testset/groups.yaml` | 15 publishers of the KEV data, 204 names, each with the class a person gave it |
 | `r13-research.md` | the research into whether an AI can be a source (TE4) |

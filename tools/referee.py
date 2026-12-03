@@ -208,6 +208,7 @@ class Staged:
     machine_sources: list = field(default_factory=list)  # the publisher's machine_sources (URLs), for step 0 on a closed source
     publisher_urls: list = field(default_factory=list)  # every URL in the publisher's file and its other products: step 4 searches their domains
     publisher: dict = field(default_factory=dict)  # the publisher file, proposed or existing: what the gate reads for TP5 and TK2
+    brand: dict = field(default_factory=dict)  # the file of the brand, proposed or existing; the publisher's without `brand` (TAX-81)
     known_publisher: bool = False  # the publisher file is in the data and not part of the proposal (the gate, TP5)
     old: dict = field(default_factory=dict)  # path -> text in the data, for a proposed file that changes an existing one (TV5)
     held: dict = field(default_factory=dict)  # rule -> reason: TV3 and TV5, held for a person by code (tools/guard.py)
@@ -240,6 +241,7 @@ class Stager:
         self.source = data_root
         self.data = lint.Dataset(data_root, REPO / "schema", detailed=set())
         self._owners = None  # rel -> (publisher key, owners of its URLs), built on first use (TV2)
+        self._by_publisher = None  # publisher key -> the products in the data with that `publisher` (TAX-81)
 
     def close(self) -> None:
         pass
@@ -270,14 +272,15 @@ class Stager:
                if rel in self.data.texts and rel not in removed and rel not in context}
         # A file of the context that the proposal changes is an existing one too (the case says so).
         old.update({rel: context[rel] for rel in files if rel in context})
-        findings = publisher_replaced(old, files) + kept_keys(
+        findings = brand_replaced(old, files) + kept_keys(
             old, files, {rel: self.data.texts[rel] for rel in deleted if rel in self.data.texts and rel not in removed}) \
             + archive.faults(old, files) + findings
         self.view = {**removed, **context, **{rel: None for rel in files}}  # the proposal is not part of what exists
         return Staged(files=files, findings=findings, lint_ok=True, lint_seen=lint_summary(findings),
                       existing=self._existing(files, findings), publisher_source=self._publisher_source(files),
                       machine_sources=self._machine_sources(files), publisher_urls=self._publisher_urls(files),
-                      publisher=self._publisher_data(files), known_publisher=bool(self._publisher_file(files)[0]),
+                      publisher=self._publisher_data(files), brand=self._publisher_data(files, "brand"),
+                      known_publisher=bool(self._publisher_file(files)[0]),
                       old=old, held=held_by_code(files, findings, old), identity=self._identity(files))
 
     def _identity(self, files: dict) -> str:
@@ -318,10 +321,21 @@ class Stager:
     def _text(self, rel: str) -> str | None:
         return self.data.text(rel, self.view)
 
-    def _products_of(self, pub: str) -> list[str]:
+    def _products_of(self, pub: str, folder: bool = False) -> list[str]:
+        """The products whose field `publisher` is `pub`, under any brand (TAX-81); with `folder`, also
+        the products whose key starts with `pub`: those under the brand `pub`."""
+        if self._by_publisher is None:
+            self._by_publisher = {}
+            for rel, rec in self.data.records.items():
+                if rel.startswith("products/"):
+                    self._by_publisher.setdefault(rec.data.get("publisher"), []).append(rel)
         prefix = f"products/{pub}/"
-        return [rel for rel in self.data.files("products", self.view)
+        here = [rel for rel in self.data.files("products", self.view)
                 if rel.startswith(prefix) and rel.endswith(".yaml") and "/" not in rel[len(prefix):]]
+        elsewhere = [rel for rel in self._by_publisher.get(pub, []) if not rel.startswith(prefix)
+                     and self._text(rel) is not None]
+        return [rel for rel in here if folder or self._record(rel).get("publisher") == pub] \
+            + [rel for rel in sorted(elsewhere) if self._record(rel).get("publisher") == pub]
 
     def _publisher_file(self, files: dict) -> tuple[str, str]:
         """The existing publisher file of the proposed product, unless the proposal brings it."""
@@ -335,9 +349,11 @@ class Stager:
             return "", ""
         return rel, text
 
-    def _publisher_data(self, files: dict) -> dict:
-        """The publisher file of the proposed product: proposed with it, or existing in the data."""
-        pub = product_file(files)[1].get("publisher")
+    def _publisher_data(self, files: dict, field: str = "publisher") -> dict:
+        """The publisher file of the proposed product: proposed with it, or existing in the data. With
+        `field` "brand": the file of its brand, which is its publisher's when it has no `brand` (TAX-81)."""
+        data = product_file(files)[1]
+        pub = data.get(field) or data.get("publisher")
         if not isinstance(pub, str) or not re.fullmatch(r"[a-z0-9-]+", pub):
             return {}
         rel = f"publishers/{pub}.yaml"
@@ -420,10 +436,11 @@ class Stager:
                     parts.append(f"# {rel}\n{text.rstrip()}")
         proposed = product_file(files)[1]
         own = words_of(str(proposed.get("key", "")).split("/")[-1], str(proposed.get("name", "")))
-        publishers = sorted({_publisher_of(rel, text) for rel, text in files.items() if rel.startswith("products/")} - {""})
+        publishers = sorted({_publisher_of(rel, text, f) for rel, text in files.items() if rel.startswith("products/")
+                             for f in ("publisher", "brand")} - {""})
         for pub in publishers:
             scored = []
-            for rel in self._products_of(pub):
+            for rel in self._products_of(pub, folder=True):
                 data = self._record(rel)
                 key, name = str(data.get("key", "")), str(data.get("name", ""))
                 score = resembles(own, words_of(key.split("/")[-1], name))
@@ -464,15 +481,16 @@ def join_held(items: list[tuple[str, str]]) -> dict:
     return held
 
 
-def publisher_replaced(old: dict, files: dict) -> list:
-    """TV5 (TAX-46): a change that replaces the publisher of an existing product is an error, before
-    any other: the product is proposed again under its publisher."""
+def brand_replaced(old: dict, files: dict) -> list:
+    """TV5 (TAX-46, TAX-81): a change that replaces the brand of an existing product is an error, before
+    any other: the product is proposed again under its brand. The brand of a product without `brand`
+    is its publisher, so replacing that publisher without giving the old one as `brand` replaces it too."""
     out = []
     for rel in sorted(old):
         who, _ = guard.moves(_yaml(old[rel]), _yaml(files.get(rel, "")))
         if who:
-            out.append(lint.Finding(rel, 1, "TV5", f"{who}; a change may not replace the publisher. "
-                                                   "The product may be proposed again under its publisher"))
+            out.append(lint.Finding(rel, 1, "TV5", f"{who}; a change may not replace the brand. "
+                                                   "The product may be proposed again under its brand"))
     return out
 
 
@@ -530,7 +548,9 @@ def replacement_fault(staged: "Staged", fetcher) -> str:
     another domain only if the old source, read now, points there (tools/guard.py `points_to`). Without a reader
     (`fetcher` None) a move is not shown, so it is rejected."""
     for rel in sorted(staged.old):
-        _, shifts = guard.moves(_yaml(staged.old[rel]), _yaml(staged.files.get(rel, "")))  # the publisher: `publisher_replaced`
+        if wrong := publisher_evidence(rel, staged, fetcher):
+            return wrong
+        _, shifts = guard.moves(_yaml(staged.old[rel]), _yaml(staged.files.get(rel, "")))  # the brand: `brand_replaced`
         for label, a, b in shifts:
             src = fetcher.fetch(a, "") if fetcher is not None else None
             if src is None or not (gate.read(src) or moved(src)):
@@ -542,6 +562,31 @@ def replacement_fault(staged: "Staged", fetcher) -> str:
             return (f"{rel}: {label} moves from {guard.owner(a) or guard.host_of(a)} to "
                     f"{(guard.owner(b) or guard.host_of(b)) if b else 'nothing'}, and {why}")
     return ""
+
+
+def publisher_evidence(rel: str, staged: "Staged", fetcher) -> str:
+    """TV5 (TAX-81): a change that replaces only the publisher stands on the evidence of the new
+    publisher: a page on the new publisher's own domain (its `source`, or a URL of the changed file),
+    read now, names the brand as the brand's file writes it. Why it does not, or ''. Whether the page
+    names the brand as its own is for the referee, on TP5; code shows that a page names it."""
+    pub = guard.new_publisher(_yaml(staged.old[rel]), _yaml(staged.files.get(rel, "")))
+    if pub is None:
+        return ""
+    brand = staged.brand.get("name") if staged.publisher.get("key") == pub else None
+    domain = guard.own_domain(staged.publisher) if staged.publisher.get("key") == pub else None
+    head = f"{rel}: the publisher becomes {pub!r}"
+    if not isinstance(brand, str) or not brand.strip():
+        return f"{head}, and the brand has no name to look for"
+    if domain is None:
+        return f"{head}, and its source shows no domain of its own on which a page could name the brand"
+    urls = [staged.publisher.get("source")] + guard.urls_in(_yaml(staged.files.get(rel, "")))
+    pages = [u for u in dict.fromkeys(urls) if isinstance(u, str) and guard.owner(u) == domain]
+    for url in pages if fetcher is not None else []:
+        src = fetcher.fetch(url, "")
+        if gate.read(src) and (not src.final_url or guard.owner(src.final_url) == domain) and gate.appears(brand, src.text):
+            return ""
+    return (f"{head}, and no page on its domain {domain} that was read names the brand {brand!r}"
+            + ("" if fetcher is not None else " (nothing was read)"))
 
 
 def second_source_fault(staged: "Staged", sources: list | None) -> str:
@@ -572,12 +617,13 @@ def held_outcome(outcome: str, rule: str, held: dict) -> tuple[str, str]:
     return outcome, rule
 
 
-def _publisher_of(rel: str, text: str) -> str:
+def _publisher_of(rel: str, text: str, field: str = "publisher") -> str:
+    """The field `publisher` of a product file, or its `brand` (TAX-81); '' when it has none."""
     try:
         data = yaml.safe_load(text)
     except yaml.YAMLError:
         return ""
-    pub = data.get("publisher", "") if isinstance(data, dict) else ""
+    pub = data.get(field, "") if isinstance(data, dict) else ""
     return pub if isinstance(pub, str) and re.fullmatch(r"[a-z0-9-]+", pub) else ""
 
 

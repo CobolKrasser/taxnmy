@@ -27,6 +27,11 @@ on:
         description: "empty: all cases; else case ids, apart by a space (the alias cases of TAX-40: G30 G31 G32 G33 G34 G35 B50 B51 B52 B53 B54; the archive cases of TAX-47: G38 B61 B62 G39 B63; the additions of TAX-48: G40 B64 G41 B65 G42 B66)"
         type: string
         default: ""
+      testset:
+        description: "the test set: cases.yaml (the 110 cases) or brand.yaml (TAX-81: brand and publisher apart, 7 cases)"
+        type: choice
+        options: [cases.yaml, brand.yaml]
+        default: cases.yaml
       footer:
         description: "TAX-43: show the referee the page footer, for TP5 only (on since runs 44903884643, 44907105590, 44908160978); off: without it"
         type: boolean
@@ -59,12 +64,14 @@ jobs:
       - name: Lint, gate and sources (no key)
         env:
           CASES: ${{ inputs.cases }}
+          TESTSET: ${{ inputs.testset || 'cases.yaml' }}
           TAX_FOOTER: ${{ inputs.footer && '1' || '0' }}
         run: |
           set -euo pipefail
           if [[ ! "$CASES" =~ ^([GHB][0-9]{2}( |$))*$ ]]; then echo "cases: ids such as G30 B50, apart by a space"; exit 1; fi
           set -f
-          python tools/pr_referee.py gate --testset ${CASES:+--cases $CASES} --output gated/gated.json
+          if [[ "$TESTSET" != "cases.yaml" && "$TESTSET" != "brand.yaml" ]]; then echo "testset: cases.yaml or brand.yaml"; exit 1; fi
+          python tools/pr_referee.py gate --testset "referee/testset/$TESTSET" ${CASES:+--cases $CASES} --output gated/gated.json
           cat gated/provisional/comment.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v7
         with:

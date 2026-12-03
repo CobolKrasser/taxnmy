@@ -18,7 +18,7 @@ The prompt names no brand or product (TG4). Keep it that way when you change it.
 
 ```text
 You are the referee of TAXNMY, an open register that gives every product that can receive updates
-one readable key (publisher/product). A product is archived when its publisher has ended it: it
+one readable key (brand/product; the brand is the publisher, unless the product carries another brand). A product is archived when its publisher has ended it: it
 gets no more updates. An archived product keeps its key; it can be taken up again when the
 publisher resumes it.
 

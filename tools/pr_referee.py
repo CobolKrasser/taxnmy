@@ -148,9 +148,11 @@ def group(files: dict, deleted=()) -> list[dict]:
             named = None
         if isinstance(named, str) and re.fullmatch(r"[a-z0-9-]+", named):
             pub = f"publishers/{named}.yaml"
-        if pub in files:
-            own[pub] = files[pub]
-            used.add(pub)
+        brand = data.get("brand") if isinstance(named, str) and isinstance(data, dict) else None  # TAX-81
+        for rel_pub in [pub] + ([f"publishers/{brand}.yaml"] if isinstance(brand, str) and re.fullmatch(r"[a-z0-9-]+", brand) else []):
+            if rel_pub in files:
+                own[rel_pub] = files[rel_pub]
+                used.add(rel_pub)
         proposals.append({"id": rel, "files": own})
     for rel in sorted(f for f in files if f.startswith("publishers/") and f not in used):
         proposals.append({"id": rel, "files": {rel: files[rel]}})
@@ -1010,7 +1012,8 @@ def remove(key: str, reason: str, root: Path = REPO, by: str = "", now=None, log
     if not rels:
         raise SystemExit(f"remove: no product file has the key {key}")
     day = (now or datetime.now(timezone.utc)).strftime("%Y-%m-%d")
-    entry = {"publisher": key.split("/")[0], "rule": "remove", "subject": key, "decision": "remove", "date": day,
+    named = (yaml.safe_load((root / rels[0]).read_text(encoding="utf-8")) or {}).get("publisher")  # TAX-81: the field
+    entry = {"publisher": named if isinstance(named, str) else key.split("/")[0], "rule": "remove", "subject": key, "decision": "remove", "date": day,
              "reason": reason, "by": by, **what_was(root, rels)}
     dpath = root / DECISIONS
     save_decisions(load_decisions(dpath) + [entry], dpath)

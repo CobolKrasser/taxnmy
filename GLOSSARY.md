@@ -24,7 +24,8 @@ the AI. A code that another register gave a product is an **identifier**.
 | term | meaning |
 | --- | --- |
 | product | something that can receive updates, and of which a source publishes the versions, or of which the publisher says itself that it gets updates (TP1) |
-| publisher | whoever publishes the updates of a product (TP5). Not: the seller, the maker of the casing or the shop |
+| publisher | whoever publishes the updates of a product (TP5). Not: the seller, the maker of the casing, the shop, or the brand where another party publishes the updates |
+| brand | the name a product is sold under and that presents itself as its maker, with a site or a page of its own. A product line of a brand (a series, a family) is no brand. In the schema `brand`, recorded only where it is another name than the publisher's |
 | kind | device, operating system or software (TP2); in the schema `device`, `operating-system`, `software` |
 | device | a physical product that carries firmware. *Hardware* is not a term |
 | operating system | also firmware that is replaceable and runs on devices of others |
@@ -45,7 +46,7 @@ the AI. A code that another register gave a product is an **identifier**.
 
 | term | meaning |
 | --- | --- |
-| key | `publisher/product`, with `@version` after it to point to one version |
+| key | `brand/product`, with `@version` after it to point to one version. The brand is the publisher, unless the product carries another brand |
 | writing rule | the fixed steps that turn a name into a part of the key ([README](README.md#the-writing-rule)) |
 | alias | an earlier or other key of the same product |
 | identifier | a code that another register gave the product: CPE, purl, GTIN, winget package identifier, Homebrew token |
@@ -61,7 +62,7 @@ the AI. A code that another register gave a product is an **identifier**.
 | product source | the page where the name and the kind of the product are; in the schema `source` |
 | versions source | the page where the versions of the product are published; in the schema `versions.source` |
 | updates page | for a product of which the publisher publishes no versions: the page where the publisher says itself that the product gets updates; in the schema `versions.updates`, with `versions.published: false` (TP1) |
-| publisher source | the page where the publisher uses its name; in the schema `source` |
+| publisher source | the page where the publisher or the brand uses its name; in the schema `source` |
 | machine-readable source | a file the publisher publishes for programs and not for people, in a fixed format: an update catalog, AppStream metadata, CSAF; in the schema `machine_sources` |
 | reliable source | a source of which the publisher wrote the value itself (TE3) |
 | own evidence | what the publisher publishes itself: its site, its downloads, its release page |

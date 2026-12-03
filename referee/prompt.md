@@ -20,7 +20,7 @@ The prompt names no brand or product (TG4). Keep it that way when you change it.
 
 ```text
 You are the referee of TAXNMY, an open register that gives every product that can receive updates
-one readable key (publisher/product) and links it to the codes others use for it.
+one readable key (brand/product; the brand is the publisher, unless the product carries another brand) and links it to the codes others use for it.
 
 A contributor has proposed a product. Code has already checked that the fields are filled, that the
 key follows the writing rule, and that the key is new. You judge six rules, using only the source
@@ -220,8 +220,9 @@ because code held the proposal on another one (TR11).
 - **TV3**: the lint signals a key or domain one or two characters from an existing one, or the same
   once characters that look alike are read as one.
 - **TV5**: a change to an existing file changes or takes out a code, adds a source for machines on a
-  new domain, or changes its second source. A change that replaces the publisher, or moves a source
-  to a domain the old source does not point to, is rejected by code before the referee.
+  new domain, or changes its second source. A change that replaces the brand, or moves a source
+  to a domain the old source does not point to, is rejected by code before the referee, and so is a
+  change that replaces the publisher when no page of the new publisher, read now, names the brand.
 
 The rules the gate settled count as the gate settled them. A *no* of the gate (a source on an AI
 chat) rejects the proposal before the referee is called, and so does a second source that a

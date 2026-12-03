@@ -232,17 +232,21 @@ def product_key(publisher: str, name: str) -> str:
 
 
 def existing_index(data_root: Path) -> dict:
-    """publisher -> {key part of a product key, an alias or a name: the product key} (TV2)."""
+    """publisher -> {key part of a product key, an alias or a name: the product key} (TV2). A product
+    with a `brand` stands under its publisher and under its brand (TAX-81)."""
     out: dict = {}
     for path in sorted((data_root / "products").glob("*/*.yaml")):
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
         key, pub = data.get("key"), data.get("publisher")
         if not isinstance(key, str) or not isinstance(pub, str):
             continue
-        parts = out.setdefault(pub, {})
-        for value in [key, *(data.get("aliases") or [])]:
-            parts.setdefault(str(value).split("/", 1)[-1], key)
-        parts.setdefault(group.part(str(data.get("name", ""))), key)
+        for head in dict.fromkeys([pub, data.get("brand")]):
+            if not isinstance(head, str):
+                continue
+            parts = out.setdefault(head, {})
+            for value in [key, *(data.get("aliases") or [])]:
+                parts.setdefault(str(value).split("/", 1)[-1], key)
+            parts.setdefault(group.part(str(data.get("name", ""))), key)
     return out
 
 
