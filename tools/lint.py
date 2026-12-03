@@ -364,6 +364,13 @@ def check_lookalikes(publishers: list, products: list, findings: list, report: s
     def wanted(rec) -> bool:
         return report is None or rec.file in report
 
+    def finder(values, questions: int):
+        """The lookalikes among `values` of one value: with an index when there are many questions,
+        without one when building it would cost more than it saves (a small pull request)."""
+        if questions < 25:
+            return lambda value: guard.lookalikes(value, values)
+        return guard.Index(values).lookalikes
+
     def note(rec, path, what, value, hits, values):
         for old, why in hits:
             where = ", ".join(sorted(values[old])[:3])
@@ -374,11 +381,12 @@ def check_lookalikes(publishers: list, products: list, findings: list, report: s
     for rec in publishers:
         for v in [rec.data["key"], *rec.data.get("aliases", [])]:
             keys.setdefault(v, set()).add(rec.file)
+    like = finder(keys, sum(map(wanted, publishers)))
     for rec in publishers:
         if wanted(rec):
             key = rec.data["key"]
             note(rec, ("key",), "publisher", key,
-                 guard.lookalikes(key, [v for v, f in keys.items() if existing(f, rec)]), keys)
+                 [(old, why) for old, why in like(key) if existing(keys[old], rec)], keys)
 
     parts: dict[str, dict[str, set]] = {}
     for rec in products:
@@ -386,13 +394,18 @@ def check_lookalikes(publishers: list, products: list, findings: list, report: s
             if v.count("/") == 1:
                 pub, part = v.split("/")
                 parts.setdefault(pub, {}).setdefault(part, set()).add(rec.file)
+    asked: dict[str, list] = {}  # publisher -> its products to report on
     for rec in products:
         if wanted(rec) and rec.data["key"].count("/") == 1:
-            pub, part = rec.data["key"].split("/")
-            same = parts.get(pub, {})
+            asked.setdefault(rec.data["key"].split("/")[0], []).append(rec)
+    for pub, recs in asked.items():  # one publisher at a time: its index is dropped after it
+        same = parts[pub]
+        like = finder(same, len(recs))
+        named = {f"{pub}/{v}": f for v, f in same.items()}
+        for rec in recs:
+            hits = like(rec.data["key"].split("/")[1])
             note(rec, ("key",), "product", rec.data["key"],
-                 [(f"{pub}/{old}", why) for old, why in guard.lookalikes(part, [v for v, f in same.items() if existing(f, rec)])],
-                 {f"{pub}/{v}": f for v, f in same.items()})
+                 [(f"{pub}/{old}", why) for old, why in hits if existing(same[old], rec)], named)
 
     owners: dict[str, set] = {}
     mine: dict[str, set] = {}
@@ -402,14 +415,11 @@ def check_lookalikes(publishers: list, products: list, findings: list, report: s
             owners.setdefault(o, set()).add(rec.file)
     # A domain is new when no other file uses it (outside the pull request, with `report`).
     known = set(owners) if report is None else {o for o, f in owners.items() if f - report}
-    pool = sorted(known)
-    for rec in publishers + products:
-        if not wanted(rec):
-            continue
-        for o in sorted(mine[rec.file]):
-            if (owners[o] == {rec.file}) if report is None else (o not in known):
-                hits = [(old, why) for old, why in guard.lookalikes(o, pool) if existing(owners[old], rec)]
-                note(rec, ("source",), "domain", o, hits, owners)
+    new = [(rec, o) for rec in publishers + products if wanted(rec) for o in sorted(mine[rec.file])
+           if ((owners[o] == {rec.file}) if report is None else (o not in known))]
+    like = finder(known, len(new))
+    for rec, o in new:
+        note(rec, ("source",), "domain", o, [(old, why) for old, why in like(o) if existing(owners[old], rec)], owners)
 
 
 def validators_for(schema_dir: Path) -> dict:
