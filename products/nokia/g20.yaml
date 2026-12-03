@@ -1,9 +1,13 @@
 key: nokia/g20
-publisher: nokia
+publisher: hmd-global
+brand: nokia
 name: Nokia G20
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
-  assumed: true
-  listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+  source: https://endoflife.date/nokia
+aliases:
+- hmd-global/nokia-g20
+- nokia/nokia-g20
+archived:
+  source: https://endoflife.date/nokia

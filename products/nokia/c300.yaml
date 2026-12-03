@@ -1,9 +1,13 @@
 key: nokia/c300
-publisher: nokia
+publisher: hmd-global
+brand: nokia
 name: Nokia C300
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
-  assumed: true
-  listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+  source: https://endoflife.date/nokia
+aliases:
+- hmd-global/nokia-c300
+- nokia/nokia-c300
+archived:
+  source: https://endoflife.date/nokia

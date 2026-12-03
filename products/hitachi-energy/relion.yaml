@@ -1,5 +1,6 @@
 key: hitachi-energy/relion
-publisher: hitachi-energy
+publisher: abb
+brand: hitachi-energy
 name: Relion
 kind: device
 source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
@@ -8,4 +9,10 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:hitachienergy:relion
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+- cpe: cpe:2.3:h:abb:relion
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+aliases:
+- abb/hitachi-energy-relion
+- abb/relion
+- abb/abb-relion
+- hitachi-energy/hitachi-energy-relion
