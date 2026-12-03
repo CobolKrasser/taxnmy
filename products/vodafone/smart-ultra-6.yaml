@@ -1,9 +1,12 @@
 key: vodafone/smart-ultra-6
-publisher: vodafone
+publisher: zte
+brand: vodafone
 name: Smart ultra 6
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- zte/vodafone-smart-ultra-6
+- vodafone/vodafone-smart-ultra-6

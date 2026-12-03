@@ -1,9 +1,12 @@
 key: infinix/smart-7
-publisher: infinix
+publisher: tecno
+brand: infinix
 name: Infinix SMART 7
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- tecno/infinix-smart-7
+- infinix/infinix-smart-7
