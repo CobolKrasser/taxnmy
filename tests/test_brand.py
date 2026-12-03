@@ -174,5 +174,21 @@ class ToolsReadTheFieldTest(Data):
         self.assertEqual(set(groups[0]["files"]), set(files))
 
 
+class BrandTestsetTest(unittest.TestCase):
+    """Criterion 8: the test set of brand.yaml stages as it says, and code settles TP5 only where the
+    versions are on the publisher's domain."""
+
+    def test_the_cases_stage_as_they_say(self):
+        cases = referee.load_cases(REPO / "referee/testset/brand.yaml")
+        self.assertEqual([c.id for c in cases], ["G81", "G82", "G83", "G84", "B81", "B82", "G85"])
+        stager = referee.Stager(referee.TESTSET_DATA)
+        for case in cases:
+            with self.subTest(case=case.id):
+                st = stager.stage(case)
+                self.assertTrue(st.lint_ok, st.lint_seen)
+                self.assertTrue(st.product.get("brand"))
+                self.assertEqual(referee.hold(st, []), {})
+
+
 if __name__ == "__main__":
     unittest.main()

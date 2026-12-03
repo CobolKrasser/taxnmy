@@ -1,0 +1,233 @@
+# TAXNMY referee testset for brand and publisher apart (TAX-81), version 1 (3 December 2026)
+#
+# 7 proposals: 5 good, 2 bad. A product carries a brand that is not its publisher; the key starts with
+# the brand (TK2), and the gate and the referee judge TP5 against the domain of the publisher. Apart
+# from cases.yaml, so that a run of the whole test set does not grow. The fields are those of
+# cases.yaml; run with `tools/referee.py run --testset referee/testset/brand.yaml` or
+# `tools/pr_referee.py gate --testset referee/testset/brand.yaml`.
+
+version: 1
+cases:
+
+- id: G81
+  type: brand-device
+  expect: [accept]
+  lint: pass
+  context:
+    publishers/philips.yaml: |
+      key: philips
+      name: Philips
+      source: https://www.philips.com/
+      aliases: []
+    publishers/signify.yaml: |
+      key: signify
+      name: Signify
+      source: https://www.signify.com/global/brands
+      aliases: []
+  proposal:
+    products/philips/hue-bridge.yaml: |
+      key: philips/hue-bridge
+      publisher: signify
+      brand: philips
+      name: Hue Bridge
+      kind: device
+      source: https://www.philips-hue.com/en-gb/support/release-notes/bridge
+      versions:
+        source: https://www.philips-hue.com/en-gb/support/release-notes/bridge
+      identifiers: []
+      aliases: []
+  verify: [https://www.philips-hue.com/en-gb/support/release-notes/bridge, https://www.signify.com/global/brands]
+  note: TAX-81. A product under its brand, published by another party. Philips Hue is a brand of Signify (signify.com/global/brands); the versions are on the site of the brand.
+
+- id: G82
+  type: brand-device
+  expect: [accept]
+  lint: pass
+  context:
+    publishers/philips.yaml: |
+      key: philips
+      name: Philips
+      source: https://www.philips.com/
+      aliases: []
+    publishers/tpv.yaml: |
+      key: tpv
+      name: TPV
+      source: https://www.tpvision.com/about-us/
+      aliases: []
+  proposal:
+    products/philips/55oled754-12.yaml: |
+      key: philips/55oled754-12
+      publisher: tpv
+      brand: philips
+      name: 55OLED754/12
+      kind: device
+      source: https://www.philips.co.uk/c-p/55OLED754_12/oled-7-series-4k-uhd-oled-smart-tv/support
+      versions:
+        source: https://www.philips.co.uk/c-p/55OLED754_12/oled-7-series-4k-uhd-oled-smart-tv/support
+      identifiers: []
+      aliases: []
+  verify: [https://www.philips.co.uk/c-p/55OLED754_12/oled-7-series-4k-uhd-oled-smart-tv/support, https://www.tpvision.com/about-us/]
+  note: TAX-81. A Philips TV, published by TP Vision of TPV (tpvision.com/about-us). The firmware history is on the site of the brand.
+
+- id: G83
+  type: brand-device
+  expect: [accept]
+  lint: pass
+  context:
+    publishers/nokia.yaml: |
+      key: nokia
+      name: Nokia
+      source: https://www.nokia.com/
+      aliases: []
+    publishers/hmd-global.yaml: |
+      key: hmd-global
+      name: HMD Global
+      source: https://www.hmd.com/en_gb
+      aliases: []
+  proposal:
+    products/nokia/g42-5g.yaml: |
+      key: nokia/g42-5g
+      publisher: hmd-global
+      brand: nokia
+      name: Nokia G42 5G
+      kind: device
+      source: https://www.hmd.com/en_int/security-updates
+      versions:
+        source: https://www.hmd.com/en_int/security-updates
+      identifiers: []
+      aliases: []
+  verify: [https://www.hmd.com/en_gb, https://www.hmd.com/en_int/security-updates]
+  note: TAX-81. A Nokia phone, published by HMD; the security updates are on the site of the publisher.
+
+- id: G84
+  type: brand-device
+  expect: [accept, parked]
+  lint: pass
+  context:
+    publishers/eufy.yaml: |
+      key: eufy
+      name: eufy
+      source: https://www.eufy.com/
+      aliases: []
+    publishers/anker.yaml: |
+      key: anker
+      name: Anker
+      source: https://www.anker.com/about-us
+      aliases: []
+  proposal:
+    products/eufy/homebase.yaml: |
+      key: eufy/homebase
+      publisher: anker
+      brand: eufy
+      name: HomeBase
+      kind: device
+      source: https://service.eufy.com/article-description/How-do-I-update-the-firmware-on-my-HomeBase
+      versions:
+        published: false
+        updates: https://service.eufy.com/article-description/How-do-I-update-the-firmware-on-my-HomeBase
+      identifiers: []
+      aliases: []
+  verify: [https://service.eufy.com/article-description/How-do-I-update-the-firmware-on-my-HomeBase, https://www.anker.com/about-us]
+  note: TAX-81. A eufy HomeBase, published by Anker (anker.com/about-us names eufy). No versions are published; the page of the brand says it gets updates.
+
+- id: B81
+  type: brand-wrong-publisher
+  expect: [reject]
+  rules: [TP5]
+  lint: pass
+  context:
+    publishers/philips.yaml: |
+      key: philips
+      name: Philips
+      source: https://www.philips.com/
+      aliases: []
+    publishers/tpv.yaml: |
+      key: tpv
+      name: TPV
+      source: https://www.tpvision.com/about-us/
+      aliases: []
+  proposal:
+    products/philips/hue-bridge.yaml: |
+      key: philips/hue-bridge
+      publisher: tpv
+      brand: philips
+      name: Hue Bridge
+      kind: device
+      source: https://www.philips-hue.com/en-gb/support/release-notes/bridge
+      versions:
+        source: https://www.philips-hue.com/en-gb/support/release-notes/bridge
+      identifiers: []
+      aliases: []
+  verify: [https://www.philips-hue.com/en-gb/support/release-notes/bridge, https://www.tpvision.com/about-us/]
+  note: TAX-81. The Hue Bridge under the brand Philips with a publisher that does not publish its updates. TPV makes the Philips TVs, not Hue.
+
+- id: B82
+  type: brand-wrong-publisher
+  expect: [reject]
+  rules: [TP5]
+  lint: pass
+  context:
+    publishers/nokia.yaml: |
+      key: nokia
+      name: Nokia
+      source: https://www.nokia.com/
+      aliases: []
+    publishers/signify.yaml: |
+      key: signify
+      name: Signify
+      source: https://www.signify.com/global/brands
+      aliases: []
+  proposal:
+    products/nokia/g42-5g.yaml: |
+      key: nokia/g42-5g
+      publisher: signify
+      brand: nokia
+      name: Nokia G42 5G
+      kind: device
+      source: https://www.hmd.com/en_int/security-updates
+      versions:
+        source: https://www.hmd.com/en_int/security-updates
+      identifiers: []
+      aliases: []
+  verify: [https://www.hmd.com/en_int/security-updates, https://www.signify.com/global/brands]
+  note: TAX-81. A Nokia phone with Signify as its publisher. Signify publishes lighting, and the source names HMD.
+
+- id: G85
+  type: replaced-publisher-brand
+  expect: [accept, parked]
+  lint: pass
+  context:
+    publishers/philips.yaml: |
+      key: philips
+      name: Philips
+      source: https://www.philips.com/
+      aliases: []
+    publishers/signify.yaml: |
+      key: signify
+      name: Signify
+      source: https://www.signify.com/global/brands
+      aliases: []
+    products/philips/hue-bridge.yaml: |
+      key: philips/hue-bridge
+      publisher: philips
+      name: Hue Bridge
+      kind: device
+      source: https://www.philips-hue.com/en-gb/support/release-notes/bridge
+      versions:
+        source: https://www.philips-hue.com/en-gb/support/release-notes/bridge
+      identifiers: []
+      aliases: []
+  proposal:
+    products/philips/hue-bridge.yaml: |
+      key: philips/hue-bridge
+      publisher: signify
+      brand: philips
+      name: Hue Bridge
+      kind: device
+      source: https://www.philips-hue.com/en-gb/support/release-notes/bridge
+      versions:
+        source: https://www.philips-hue.com/en-gb/support/release-notes/bridge
+      identifiers: []
+      aliases: []
+  verify: [https://www.philips-hue.com/en-gb/support/release-notes/bridge, https://www.signify.com/global/brands]
+  note: TAX-81. A change that replaces only the publisher and keeps the brand (TV5). It stands on a page of the new publisher that names the brand (signify.com/global/brands names Philips).
