@@ -193,6 +193,44 @@ def lookalikes(new: str, existing, limit: int = 2) -> list[tuple[str, str]]:
     return sorted(out)
 
 
+def _cut(text: str, most: int) -> set[str]:
+    """The text, and what is left of it after up to `most` characters are taken out."""
+    out = last = {text}
+    for _ in range(most):
+        last = {t[:i] + t[i + 1:] for t in last for i in range(len(t))}
+        out = out | last
+    return out
+
+
+def _traces(text: str) -> set:
+    """What `text` shares with every value it looks like (`near`): each edit of `edits` takes at most
+    one character out of either side, so two values n edits apart are the same text after n
+    characters are taken out of each. One set per way to be near: the skeleton, the whole value, and
+    one word with the other words the same."""
+    out: set = {(0, skeleton(text))}
+    words = SEPARATORS.split(text)
+    out |= {(1, t) for t in _cut(text, min(allowed(len(text)), 1))}
+    for i, word in enumerate(words):
+        rest = (i, *words[:i], *words[i + 1:])
+        out |= {(2, rest, t) for t in _cut(word, allowed(len(word)))}
+    return out
+
+
+class Index:
+    """`lookalikes` for many new values against the same existing ones (TAX-76). `near` decides here
+    too, on the same pairs; the index only leaves out pairs that share no trace, for which `near`
+    answers ''. Finding them takes the number of values, not its square."""
+
+    def __init__(self, existing):
+        self.by_trace: dict = {}
+        for value in existing:
+            for trace in _traces(value):
+                self.by_trace.setdefault(trace, []).append(value)
+
+    def lookalikes(self, new: str) -> list[tuple[str, str]]:
+        return lookalikes(new, {v for trace in _traces(new) for v in self.by_trace.get(trace, ())})
+
+
 def pairs(values) -> list[tuple[str, str, str]]:
     """(a, b, why) for every two of the values that look alike: what the whole dataset holds now."""
     return [(a, b, why) for a, b in combinations(sorted(set(values)), 2) if (why := near(a, b))]
