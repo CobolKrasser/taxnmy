@@ -1,0 +1,11 @@
+key: deertime/e11
+publisher: deertime
+name: E11
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- deertime/e11-eea
+- deertime/e11-us

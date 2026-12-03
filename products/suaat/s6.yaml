@@ -1,0 +1,11 @@
+key: suaat/s6
+publisher: suaat
+name: S6
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- suaat/s6-eea
+- suaat/s6-us

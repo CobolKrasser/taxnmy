@@ -1,0 +1,12 @@
+key: oscal/pad-50-wifi
+publisher: oscal
+name: Pad_50_WiFi
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- oscal/pad-50-wifi-eea
+- oscal/pad-50-wifi-neu
+- oscal/pad-50-wifi-ru

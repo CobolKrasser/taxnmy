@@ -66,7 +66,7 @@ NO DATA PROVIDER SHALL HAVE ANY LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, 
 
 =======================================================================
 
-Devices of the first fill (TAX-74, 1 December 2026). From each of the
+Devices of the first fill (TAX-74 and TAX-75, 1 December 2026). From each of the
 sources below TAXNMY takes only facts: the name of the manufacturer, the
 name of the model, whether the source names a version of it, and for the
 Matter ledger the vendor ID and product ID. No text, no descriptions and
@@ -96,3 +96,9 @@ no images are taken. Every product names the page of its source.
   https://developer.garmin.com/connect-iq/compatible-devices/ . The page
   names no licence; only the names of the models were taken.
 
+- Google Play, the list of supported devices,
+  https://storage.googleapis.com/play_public/supported_devices.csv , read on
+  1 December 2026. The file names no licence. Only the names of the brand
+  and of the model were taken, of the brands with 20 models or more in the
+  list. The list names no versions: every device that comes from it alone
+  carries the note that its updates are assumed.
