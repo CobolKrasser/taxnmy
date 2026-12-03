@@ -105,6 +105,15 @@ that its updates are assumed (rule 6 of the fill, TAX-74): `versions.assumed: tr
 When a source of the versions is found, a change replaces both with `versions.source`. Only the first
 fill by the maintainer sets the note; see TP1 in [REQUIREMENTS.md](REQUIREMENTS.md).
 
+A regional edition of a model is not a product of its own, also when it gets updates of its own
+(TP3, TAX-80). When the publisher itself says that a region gets updates of its own, the product
+records it in `versions.regions`: per region its name as the source writes it (such as EEA or
+Global), and the page of the publisher that says so. One page that names several regions is the
+source of each of them. A region stands only next to `versions.source` or `versions.updates`; with
+updates assumed there is none. The lint refuses a region without a name or a source, a region
+whose source is not on a domain of the publisher (or of the brand the product carries), and a
+region next to updates assumed.
+
 ### Identifiers
 
 Existing codes are identifiers of a product, each with a source of its own (TK4): purl (without

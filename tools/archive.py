@@ -115,9 +115,7 @@ def faults(old: dict, files: dict) -> list:
 
 def domains(publisher: dict) -> set:
     """The domains TAXNMY holds as the publisher's own: of its `source` and its sources for machines."""
-    urls = [publisher.get("source")]
-    urls += [e.get("url") for e in publisher.get("machine_sources") or [] if isinstance(e, dict)]
-    return {o for u in urls if isinstance(u, str) and (o := guard.owner(u))}
+    return lint.publisher_domains(publisher)
 
 
 def place(url: str, publisher: dict) -> tuple[str, str]:

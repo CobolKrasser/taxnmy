@@ -232,6 +232,85 @@ class LintTest(unittest.TestCase):
             self.WITH_VERSIONS, "versions:\n  assumed: true\n  listed: https://localhost/devices\n"))
         self.assertOnly("TE1", 8, contains="versions/listed")
 
+    # TAX-80: a region with updates of its own, recorded with the product (TP3)
+    REGION_PAGE = "https://www.synology.com/en-global/releaseNote/DSM"
+    REGIONS = ("  regions:\n  - name: EEA\n    source: " + REGION_PAGE +
+               "\n  - name: Global\n    source: " + REGION_PAGE + "\n")
+
+    def test_region_next_to_a_source_of_the_versions_passes(self):
+        """Criteria 1 and 2: one page that names two regions is the source of both."""
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(self.WITH_VERSIONS, self.WITH_VERSIONS + self.REGIONS))
+        self.assertEqual(self.run_lint(), [])
+
+    def test_region_next_to_a_page_on_the_updates_passes(self):
+        """Criterion 3: a page of the publisher on its updates (TAX-67) also carries a region."""
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(self.WITH_VERSIONS, self.NO_VERSIONS + self.REGIONS))
+        self.assertEqual(self.run_lint(), [])
+
+    def test_region_without_a_source_fails(self):
+        """Criterion 5: the guard broken, a region without its source."""
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, self.WITH_VERSIONS + "  regions:\n  - name: EEA\n"))
+        self.assertOnly("TE1", 6, contains="region 0 has no `source`")
+
+    def test_region_without_a_name_fails(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, self.WITH_VERSIONS + "  regions:\n  - name: ' '\n    source: " + self.REGION_PAGE + "\n"))
+        self.assertOnly("TE1", 6, contains="region 0 has no `name`")
+
+    def test_regions_empty_fails(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(self.WITH_VERSIONS, self.WITH_VERSIONS + "  regions: []\n"))
+        self.assertOnly("TE1", 6, contains="not a list with at least one region")
+
+    def test_region_with_another_field_fails(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, self.WITH_VERSIONS + "  regions:\n  - name: EEA\n    source: " + self.REGION_PAGE
+            + "\n    version: 7.2\n"))
+        self.assertOnly("TE1", 6, contains="region 0 has `version`")
+
+    def test_region_next_to_updates_assumed_fails(self):
+        """Criteria 3 and 5: the guard broken, a region next to "updates assumed" (TAX-74)."""
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(self.WITH_VERSIONS, self.ASSUMED + self.REGIONS))
+        self.assertOnly("TE1", 6, contains="carries `regions` next to the note that its updates are assumed")
+
+    def test_region_next_to_source_and_assumed_names_the_region(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, self.WITH_VERSIONS + "  assumed: true\n  listed: https://www.example-fill.org/x\n" + self.REGIONS))
+        self.assertOnly("TE1", 6, contains="carries `regions` next to the note")
+
+    def test_region_source_of_a_third_party_fails(self):
+        """Criterion 2: the source of a region is a page of the publisher itself (TE1, TAX-80)."""
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, self.WITH_VERSIONS + "  regions:\n  - name: EEA\n    source: https://www.getdroidtips.com/ds224/\n"))
+        self.assertOnly("TE1", 10, contains="is not on a domain of the publisher (synology.com)")
+
+    def test_region_source_on_the_domain_of_the_brand_passes(self):
+        """TAX-81: a product under a brand of its own; the page of the brand is also the publisher's own word."""
+        self.write("publishers/acme.yaml", "key: acme\nname: Acme\nsource: https://www.acme.com/\naliases: []\n")
+        self.write("products/acme/ds224-plus.yaml", PRODUCT.replace("key: synology/ds224-plus", "key: acme/ds224-plus")
+                   .replace("publisher: synology\n", "publisher: synology\nbrand: acme\n")
+                   .replace(self.WITH_VERSIONS, self.WITH_VERSIONS + "  regions:\n  - name: EEA\n    source: https://www.acme.com/eea\n"))
+        self.assertEqual(self.errors(), [])
+
+    def test_region_of_a_publisher_without_a_domain_of_its_own_fails(self):
+        self.write("publishers/synology.yaml", PUBLISHER.replace(
+            "https://www.synology.com/en-global/company", "https://endoflife.date/synology-dsm"))
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(self.WITH_VERSIONS, self.WITH_VERSIONS + self.REGIONS))
+        found = self.errors()
+        self.assertEqual({(f.rule, f.line) for f in found}, {("TE1", 10), ("TE1", 12)}, found)
+        self.assertIn("holds no domain of the publisher", found[0].message)
+
+    def test_region_twice_fails(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, self.WITH_VERSIONS + self.REGIONS.replace("Global", "eea")))
+        self.assertOnly("TE1", 11, contains="region 'eea' stands twice")
+
+    def test_region_source_is_checked_as_an_address(self):
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+            self.WITH_VERSIONS, self.WITH_VERSIONS + "  regions:\n  - name: EEA\n    source: https://localhost/eea\n"))
+        found = self.errors()
+        self.assertTrue(any("versions/regions/0/source" in f.message for f in found), found)
+
     def test_s1_identifier_without_source(self):
         self.write("products/synology/ds224-plus.yaml", PRODUCT.replace("identifiers: []", "identifiers:\n  - gtin: \"4711174724857\""))
         self.assertOnly("TE1", 9, contains="identifiers/0")

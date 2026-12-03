@@ -122,7 +122,8 @@ ONE_OF = {
     "versions": "needs `source`, the page where the versions are published, or, when the publisher publishes no "
                 "versions (TP1, TAX-67), `published: false` with `updates`, the page where the publisher says "
                 "itself that the product gets updates, or, for a device of the first fill (rule 6 of the fill, "
-                "TAX-74), `assumed: true` with `listed`, the page of the fill source that lists it; nothing else",
+                "TAX-74), `assumed: true` with `listed`, the page of the fill source that lists it; next to `source` or "
+                "`updates`, `regions` (TAX-80); nothing else",
 }
 
 # TAX-74, criterion 4: a source of the versions ends the note that the updates are assumed.
@@ -130,11 +131,42 @@ BOTH = ("carries both a source of the versions and the note that its updates are
         "TAX-74); with a source of the versions the note goes: keep `source`, remove `assumed` and `listed`")
 
 
+# TAX-80, criteria 3 and 5: a region stands only where the publisher itself confirms the updates.
+REGION_ASSUMED = ("carries `regions` next to the note that its updates are assumed (rule 6 of the fill, TAX-74); a "
+                  "region stands only with a source of the versions or a page of the publisher on its updates (TP3, "
+                  "TAX-80): who has the page of the region has the confirmation of the updates")
+REGION_FORM = ("`regions` is a list of regions, each with `name`, the name of the region as its source writes it, "
+               "and `source`, a page of the publisher itself on which it says that the region gets updates of its "
+               "own (TE1, TAX-80); {what}")
+
+
+def _region_problem(regions) -> str:
+    """What is wrong with `regions` in words, or ''."""
+    if not isinstance(regions, list) or not regions:
+        return "it is not a list with at least one region"
+    for i, region in enumerate(regions):
+        if not isinstance(region, dict):
+            return f"region {i} is not a name with a source"
+        missing = [f for f in ("name", "source") if not isinstance(region.get(f), str) or not region[f].strip()]
+        if missing:
+            return f"region {i} has no {' and no '.join(f'`{f}`' for f in missing)}"
+        other = sorted(set(region) - {"name", "source"})
+        if other:
+            return f"region {i} has {', '.join(f'`{f}`' for f in other)}, which a region does not take"
+    return ""
+
+
 def _one_of(where: str, rec: Record) -> str:
     if where == "versions":
         versions = rec.data.get("versions")
+        if isinstance(versions, dict) and "regions" in versions and ("assumed" in versions or "listed" in versions):
+            return REGION_ASSUMED
         if isinstance(versions, dict) and "source" in versions and ("assumed" in versions or "listed" in versions):
             return BOTH
+        if isinstance(versions, dict) and "regions" in versions:
+            what = _region_problem(versions["regions"])
+            if what:
+                return REGION_FORM.format(what=what)
     return ONE_OF.get(where)
 
 
@@ -232,6 +264,39 @@ def check_publisher_name(rec: Record, winget_heads: set, findings: list) -> None
                                     f"is longer; a person judges whether the publisher uses the name {head!r} itself, "
                                     "with this key as an alias", "signal"))
             break
+
+
+def publisher_domains(publisher: dict) -> set:
+    """The domains TAXNMY holds as the publisher's own: of its `source` and its sources for machines."""
+    urls = [publisher.get("source")]
+    urls += [e.get("url") for e in publisher.get("machine_sources") or [] if isinstance(e, dict)]
+    return {o for u in urls if isinstance(u, str) and (o := guard.owner(u))}
+
+
+def check_regions(rec: Record, publishers: dict, findings: list) -> None:
+    """TE1 (TAX-80): the source of a region is a page of the publisher itself, on a domain TAXNMY holds
+    as its own (or as that of the brand the product carries). Two regions do not carry one name.
+    Whether the page says the region gets updates of its own is for the referee (TE1)."""
+    regions = rec.data["versions"].get("regions") or []
+    owners = [rec.data["publisher"]] + ([rec.data["brand"]] if rec.data.get("brand") else [])
+    own = set().union(*(publisher_domains(publishers.get(o) or {}) for o in owners))
+    seen: dict = {}
+    for i, region in enumerate(regions):
+        name, url = region["name"], region["source"]
+        if name.casefold() in seen:
+            findings.append(Finding(rec.file, rec.line("versions", "regions", i, "name"), "TE1",
+                                    f"versions/regions/{i}: region {name!r} stands twice (also region {seen[name.casefold()]})"))
+        seen.setdefault(name.casefold(), i)
+        if not own:
+            findings.append(Finding(rec.file, rec.line("versions", "regions", i, "source"), "TE1",
+                                    f"versions/regions/{i}: TAXNMY holds no domain of the publisher {rec.data['publisher']!r}: "
+                                    "its source is a page of many owners. A region needs a page of the publisher itself "
+                                    "(TAX-80); propose the publisher's own source first"))
+        elif guard.owner(url) not in own:
+            findings.append(Finding(rec.file, rec.line("versions", "regions", i, "source"), "TE1",
+                                    f"versions/regions/{i}: {url} is not on a domain of the publisher "
+                                    f"({', '.join(sorted(own))}); the source of a region is a page of the publisher "
+                                    "itself (TAX-80)"))
 
 
 def check_product(rec: Record, publishers: set, findings: list) -> None:
@@ -496,6 +561,7 @@ class Dataset:
         publishers = [rec for rel, rec in sorted(records.items()) if kind_of(rel) == "publisher"]
         products = [rec for rel, rec in sorted(records.items()) if kind_of(rel) == "product"]
         known = {rec.data["key"] for rec in publishers}
+        by_key = {rec.data["key"]: rec.data for rec in publishers}
         heads: dict[str, set] = {}  # publisher -> the first parts of the winget ids of its products
         if report is not None:
             for rec in products:
@@ -512,6 +578,8 @@ class Dataset:
             if wanted(rec.file):
                 check_product(rec, known, findings)
                 check_addresses(rec, findings)
+                if rec.data["versions"].get("regions"):
+                    check_regions(rec, by_key, findings)
         check_unique(publishers, "publisher", findings, report)
         check_unique(products, "product", findings, report)
         check_lookalikes(publishers, products, findings, report)

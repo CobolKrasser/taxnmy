@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/CobolKrasser/taxnmy/schema/product.schema.json",
   "title": "TAXNMY product",
-  "version": "4.1.0",
+  "version": "4.2.0",
   "description": "One product that can receive updates. Stored as products/<brand>/<product>.yaml; the brand is the publisher, unless the product carries another brand (`brand`). The form of the key (rule TK2) and uniqueness (rule TK3) are checked by tools/lint.py, not by this schema. A product has no parent field: software does not need a parent product.",
   "type": "object",
   "additionalProperties": false,
@@ -36,14 +36,15 @@
       "$ref": "#/$defs/url"
     },
     "versions": {
-      "description": "Where the versions of this product are published (`source`). For a device, the versions are its firmware. A product of which the publisher publishes no versions, but says itself that it gets updates (rule TP1, TAX-67), has instead `published: false` and the page where the publisher says so (`updates`). A device that the first fill took in from a fill source that names no versions of it (rule 6 of the fill, TAX-74) has instead `assumed: true` and the page of the fill source that lists it (`listed`): its updates are assumed, not confirmed. When a source of the versions is found, a change replaces the other form with `source`.",
+      "description": "Where the versions of this product are published (`source`). For a device, the versions are its firmware. A product of which the publisher publishes no versions, but says itself that it gets updates (rule TP1, TAX-67), has instead `published: false` and the page where the publisher says so (`updates`). A device that the first fill took in from a fill source that names no versions of it (rule 6 of the fill, TAX-74) has instead `assumed: true` and the page of the fill source that lists it (`listed`): its updates are assumed, not confirmed. When a source of the versions is found, a change replaces the other form with `source`. Next to `source` or `updates`, `regions` names the regions for which the publisher itself says they get updates of their own (TP3, TAX-80); with updates assumed there is no region.",
       "oneOf": [
         {
           "type": "object",
           "additionalProperties": false,
           "required": ["source"],
           "properties": {
-            "source": { "$ref": "#/$defs/url" }
+            "source": { "$ref": "#/$defs/url" },
+            "regions": { "$ref": "#/$defs/regions" }
           }
         },
         {
@@ -58,7 +59,8 @@
             "updates": {
               "description": "The page of the publisher on which it says itself that the product gets updates.",
               "$ref": "#/$defs/url"
-            }
+            },
+            "regions": { "$ref": "#/$defs/regions" }
           }
         },
         {
@@ -100,6 +102,27 @@
   },
   "not": { "required": ["archived", "resumed"] },
   "$defs": {
+    "regions": {
+      "description": "The regions of this product that get updates of their own (TP3, TAX-80). A regional edition of a model is not a product of its own. Each region carries its name as the source writes it (such as EEA or Global) and a page of the publisher itself on which it says that the region gets updates of its own (TE1). One page that names several regions is the source of each of them.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "source"],
+        "properties": {
+          "name": {
+            "description": "The name of the region as the source writes it.",
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "source": {
+            "description": "A page of the publisher itself on which it says that this region gets updates of its own.",
+            "$ref": "#/$defs/url"
+          }
+        }
+      }
+    },
     "lifecycle": {
       "description": "A page of the publisher, on the publisher's domain, that shows the change.",
       "type": "object",

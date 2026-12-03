@@ -56,6 +56,8 @@ Nothing in TAXNMY archives a product by itself, after a term or a count.
 *On TP3.* A proposal that is a variant of an existing product becomes an alias of it. A *yes* on
 TP3 quotes a version from the versions source.
 
+A regional edition of a model is not a product of its own, also when it gets updates of its own. Its region and the source of those updates are recorded with the product.
+
 ## TK — Key and identifiers
 
 | # | requirement | by |
