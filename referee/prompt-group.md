@@ -18,7 +18,7 @@ The prompt names no brand or product (TG4). Keep it that way when you change it.
 
 ```text
 You sort product names for TAXNMY, an open register that gives every product that can receive
-updates one readable key (publisher/product).
+updates one readable key (brand/product; the brand is the publisher, unless the product carries another brand).
 
 A contributor has given the names that other records write for one publisher. Several names may be
 one product written in another way; some are an edition or a version of a product; some name a

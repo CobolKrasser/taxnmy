@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal).
 
 Usage: python tools/lint.py [ROOT] [--changed FILE]
 
@@ -246,11 +246,17 @@ def check_product(rec: Record, publishers: set, findings: list) -> None:
     _s2(rec, findings, ("key",), problems)
     if publisher not in publishers:
         findings.append(Finding(rec.file, rec.line("publisher"), "TE1", f"publisher {publisher!r} has no file publishers/{publisher}.yaml"))
+    brand = rec.data.get("brand")  # TK2 (TAX-81): the brand is the publisher, unless the product carries another brand
+    if brand is not None and brand not in publishers:
+        findings.append(Finding(rec.file, rec.line("brand"), "TE1", f"brand {brand!r} has no file publishers/{brand}.yaml"))
+    if brand == publisher:
+        _s2(rec, findings, ("brand",), [f"brand {brand!r} is the publisher; `brand` is recorded only where it is another name than the publisher's"])
     if problems:
         return
     pub_part, prod_part = key.split("/")
-    if pub_part != publisher:
-        _s2(rec, findings, ("key",), [f"key {key!r} does not start with the publisher {publisher!r}"])
+    if pub_part != (brand or publisher):
+        what = f"the brand {brand!r}" if brand else f"the publisher {publisher!r}"
+        _s2(rec, findings, ("key",), [f"key {key!r} does not start with {what}"])
     try:
         expected = keyrule.product_part(name, pub_part)
     except keyrule.KeyRuleError as exc:

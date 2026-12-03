@@ -11,8 +11,10 @@ and the AI only ever judges *what* something is (TV2).
     TV4  second source a new publisher is taken in on its own evidence; a second source is optional.
                        One that is given (schema field `second_source`) is not on the publisher's
                        domain and names that domain, or the proposal is wrong
-    TV5  replacement   a change that replaces the publisher of an existing file is rejected; a source
-                       that moves to another domain must be pointed to by the old source (`moves`).
+    TV5  replacement   a change that replaces the brand of an existing file is rejected (`moves`); one
+                       that replaces only the publisher stands on the evidence of the new publisher
+                       (`new_publisher`, TAX-81); a source that moves to another domain must be
+                       pointed to by the old source (`moves`).
                        A code that is changed or taken out, a new domain for machines, or another
                        second source: held for a person (`replaced`)
     TK3  kept          a change keeps the key and every alias of an existing file (`taken_out`)
@@ -309,15 +311,32 @@ def taken_out(old: dict, new: dict) -> list[str]:
     return out
 
 
+def brand_of(product: dict):
+    """The brand of a product (TK2, TAX-81): its field `brand`, or else its publisher."""
+    return product.get("brand") or product.get("publisher")
+
+
+def new_publisher(old: dict, new: dict) -> str | None:
+    """TV5 (TAX-81): the new publisher of a change that replaces the publisher and keeps the brand;
+    None for any other change. It stands on the evidence of the new publisher."""
+    if not isinstance(old, dict) or not isinstance(new, dict) or "publisher" not in old:
+        return None
+    if new.get("publisher") == old.get("publisher") or brand_of(new) != brand_of(old):
+        return None
+    pub = new.get("publisher")
+    return pub if isinstance(pub, str) else None
+
+
 def moves(old: dict, new: dict) -> tuple[str, list[tuple[str, str, str]]]:
-    """TV5 (TAX-46): what a change to an existing file replaces. (the publisher replaced, or ''; and
+    """TV5 (TAX-46): what a change to an existing file replaces. (the brand replaced, or ''; and
     per source that moves to another owner: (label, old URL, new URL)). A URL may change within the
-    same owner (another page of the same site) without a check."""
+    same owner (another page of the same site) without a check. The brand of a product without
+    `brand` is its publisher (TAX-81); a change of the publisher alone is `new_publisher`."""
     if not isinstance(old, dict) or not isinstance(new, dict):
         return "", []
     who = ""
-    if "publisher" in old and new.get("publisher") != old.get("publisher"):
-        who = f"the publisher {old.get('publisher')!r} becomes {new.get('publisher')!r}"
+    if "publisher" in old and brand_of(new) != brand_of(old):
+        who = f"the brand {brand_of(old)!r} becomes {brand_of(new)!r}"
     out = []
     versions = lambda d: d.get("versions") if isinstance(d.get("versions"), dict) else {}  # noqa: E731
     # The page of the versions, or of the updates when the publisher publishes no versions (TP1, TAX-67):

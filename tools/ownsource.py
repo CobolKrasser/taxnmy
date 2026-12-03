@@ -450,7 +450,9 @@ def load_data(root: Path = ROOT):
         pubs[f.stem] = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
     prods: dict[str, list] = {}
     for f in sorted((root / "products").glob("*/*.yaml")):
-        prods.setdefault(f.parent.name, []).append(yaml.safe_load(f.read_text(encoding="utf-8")) or {})
+        data = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+        # The folder is the brand; the publisher is the field (TAX-81).
+        prods.setdefault(data.get("publisher") or f.parent.name, []).append(data)
     return pubs, prods
 
 

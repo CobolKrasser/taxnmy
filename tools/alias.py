@@ -72,21 +72,21 @@ def added(files: dict, old: dict) -> list[str] | None:
 
 
 def foreign(product: dict, aliases: list[str]) -> list[str]:
-    """Point 1, by code (TV2): the aliases that are not under the publisher of the product."""
-    pub = product.get("publisher")
-    return [a for a in aliases if a.split("/")[0] != pub]
+    """Point 1, by code (TV2): the aliases that are not under the publisher or the brand of the product (TAX-81)."""
+    own = {product.get("publisher"), product.get("brand")} - {None}
+    return [a for a in aliases if a.split("/")[0] not in own]
 
 
 def lookalike(aliases: list[str], product: dict, others: dict) -> list[tuple[str, str]]:
     """Point 1, TV3: (rule, reason) per alias that looks like an existing key or alias of another
-    product of the same publisher. `others` is path -> data of the products in TAXNMY."""
-    pub, own = product.get("publisher"), product.get("key")
+    product of the same publisher or brand (TAX-81). `others` is path -> data of the products in TAXNMY."""
+    heads, own = {f"{h}/" for h in (product.get("publisher"), product.get("brand")) if isinstance(h, str)}, product.get("key")
     names: dict[str, str] = {}
     for rel, data in others.items():
         if not isinstance(data, dict) or data.get("key") == own:
             continue
         for v in [data.get("key"), *(data.get("aliases") or [])]:
-            if isinstance(v, str) and v.startswith(f"{pub}/"):
+            if isinstance(v, str) and v.startswith(tuple(heads)):
                 names.setdefault(v, rel)
     out = []
     for a in aliases:

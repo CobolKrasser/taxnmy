@@ -11,6 +11,16 @@ The version follows [Semantic Versioning](https://semver.org/):
   a new kind;
 - **patch**: a change that does not change which files are valid, such as a description.
 
+## 4.1.0 — 2026-12-03
+
+- Product: a new optional field `brand` (TAX-81): the key of the brand a product is sold under, where
+  it is another name than the publisher's. The publisher stays whoever publishes the updates (TP5);
+  the key starts with the brand (TK2). A brand is a file in `publishers/`, like a publisher: there is
+  no second kind of file. The lint refuses a `brand` without a file, a `brand` equal to `publisher`,
+  and a key that does not start with the brand.
+- Minor: every existing file stays valid and unchanged; a product without `brand` has its publisher
+  as its brand.
+
 ## 4.0.0 — 2026-12-01
 
 - Product: `versions` takes a third form (rule 6 of the fill, TAX-74): `assumed: true` with `listed`,

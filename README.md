@@ -23,8 +23,8 @@ REQUIREMENTS.md.
 
 ### The key
 
-A key has the form `publisher/product@version` (TK2). `publisher/product` identifies a product and
-is the key stored in the data; `@version` is optional and points to one version, as with purl. A
+A key has the form `brand/product@version` (TK2). The brand is the publisher, unless the product
+carries another brand. `brand/product` identifies a product and is the key stored in the data; `@version` is optional and points to one version, as with purl. A
 key never changes (TK3); an earlier or other name becomes an alias.
 
 ### The writing rule
@@ -59,8 +59,8 @@ Names use the Latin script. Names in other scripts are not accepted at this stag
 
 ### Products
 
-A product (TP1) carries two names, as a source writes them: the publisher and the product. It is
-one of three kinds (TP2):
+A product (TP1) carries the names as a source writes them: the publisher, the product and, where it
+is another name than the publisher's, the brand (`brand`). It is one of three kinds (TP2):
 
 | kind | meaning |
 | --- | --- |
@@ -142,9 +142,9 @@ How code applies TV1–TV6 (`tools/guard.py`, the lint, and `referee/prompt.md`)
 | --- | --- | --- |
 | TV1 | Every text from a proposal or a source reaches the referee as data, and cannot write the markers of the message. The referee answers TV1; a *no* quotes the text that addresses it, and code finds that quote. | *reject* |
 | TV2 | The message to the referee holds an `<identity>` block: whether the publisher and each domain is already in TAX, compared character by character. The referee is told not to judge that. | — |
-| TV3 | The lint gives a signal for a publisher key, a product key within its publisher, or a domain that is one or two characters from an existing one, or the same once characters that look alike are read as one (`0` and `o`, `rn` and `m`, …). A difference in digits only (another model number) does not count. | *parked*, with the existing item |
+| TV3 | The lint gives a signal for a publisher key, a product key within its brand, or a domain that is one or two characters from an existing one, or the same once characters that look alike are read as one (`0` and `o`, `rn` and `m`, …). A difference in digits only (another model number) does not count. | *parked*, with the existing item |
 | TV4 | Nothing is required of a new publisher beyond its own site. A second source that a publisher file gives (`second_source`) must be a page that is not on the publisher's domain, that can be read, and that names the publisher's domain. The lint checks where it stands; the gate reads it. | *reject* when a given second source does not pass |
-| TV5 | A change to an existing product is judged on what it changes. A change that replaces the publisher is rejected; the product may be proposed again. A source that moves to another domain passes only if the old source, read now, redirects there or names the new domain. A code that is changed or taken out, a new domain for machines, or another second source is held for a person. A change that only adds an alias, an identifier, a source for machines or a second source is judged on the addition; code accepts what it can show, and the rest gets the whole review. | *reject*, or *parked* for a code |
+| TV5 | A change to an existing product is judged on what it changes. A change that replaces the brand is rejected; the product may be proposed again. A change that replaces the publisher stands on the evidence of the new publisher: a page of the new publisher, read now, names the brand. A source that moves to another domain passes only if the old source, read now, redirects there or names the new domain. A code that is changed or taken out, a new domain for machines, or another second source is held for a person. A change that only adds an alias, an identifier, a source for machines or a second source is judged on the addition; code accepts what it can show, and the rest gets the whole review. | *reject*, or *parked* for a code |
 | TV6 | Every *yes* needs a quote that code finds in the source text. | *doubt*, so *parked* |
 
 A proposal held for a person (TV3, or TV5 on a code) still goes to the referee, so that no rule is
@@ -164,7 +164,7 @@ rejected on TE1. A change of the scope goes through a pull request, like any oth
 
 ```
 publishers/<publisher>.yaml          one file per publisher
-products/<publisher>/<product>.yaml  one file per product
+products/<brand>/<product>.yaml      one file per product
 schema/                              JSON schemas for both files
 tools/                               the lint (writing rule, TE1, TK2 and TK3), the referee harness, the count of candidate sources (`census.py`), the filling from winget (`winget.py`) from endoflife.date (`endoflife.py`), the references of LVFS and endoflife.date (`references.py`), the order numbers from CSAF (`ordernumbers.py`) and of electric vehicles from Open EV Data, fueleconomy.gov and the RDW (`ev.py`), and the finders of a source of the publisher itself, for a publisher (`ownsource.py`) and for a product (`ownversions.py`)
 tests/                               tests for the lint and the harness

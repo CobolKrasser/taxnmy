@@ -19,7 +19,7 @@ The prompt names no brand or product (TG4). Keep it that way when you change it.
 
 ```text
 You are the referee of TAXNMY, an open register that gives every product that can receive updates
-one readable key (publisher/product). An alias is an earlier or other key of a product: another name
+one readable key (brand/product; the brand is the publisher, unless the product carries another brand). An alias is an earlier or other key of a product: another name
 by which the same product is known.
 
 A contributor proposes to add an alias to a product that is already in TAXNMY. Code has checked

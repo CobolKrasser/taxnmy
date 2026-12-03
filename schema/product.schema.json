@@ -2,19 +2,24 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/CobolKrasser/taxnmy/schema/product.schema.json",
   "title": "TAXNMY product",
-  "version": "4.0.0",
-  "description": "One product that can receive updates. Stored as products/<publisher>/<product>.yaml. The form of the key (rule TK2) and uniqueness (rule TK3) are checked by tools/lint.py, not by this schema. A product has no parent field: software does not need a parent product.",
+  "version": "4.1.0",
+  "description": "One product that can receive updates. Stored as products/<brand>/<product>.yaml; the brand is the publisher, unless the product carries another brand (`brand`). The form of the key (rule TK2) and uniqueness (rule TK3) are checked by tools/lint.py, not by this schema. A product has no parent field: software does not need a parent product.",
   "type": "object",
   "additionalProperties": false,
   "required": ["key", "publisher", "name", "kind", "source", "versions"],
   "properties": {
     "key": {
-      "description": "publisher/product, written with the writing rule. Never changes and is never reused.",
+      "description": "brand/product, written with the writing rule: the brand is the publisher, unless the product carries another brand (rule TK2). Never changes and is never reused.",
       "type": "string",
       "minLength": 1
     },
     "publisher": {
       "description": "The key of the publisher: whoever publishes the updates. Must match a file in publishers/.",
+      "type": "string",
+      "minLength": 1
+    },
+    "brand": {
+      "description": "The key of the brand: the name a product is sold under and that presents itself as its maker, with a site or a page of its own (TAX-81). Recorded only where it is another name than the publisher's; the key starts with it. Must match a file in publishers/.",
       "type": "string",
       "minLength": 1
     },

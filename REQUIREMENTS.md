@@ -26,7 +26,7 @@ a **person**, a **measurement**, or the **set-up** of the repository and its wor
 
 | # | requirement | by |
 | --- | --- | --- |
-| TP1 | A product is something that can receive updates, and of which a source publishes the versions, or of which the publisher says itself that it gets updates. It carries two names, as a source writes them: the publisher and the product. | code where it can, otherwise AI |
+| TP1 | A product is something that can receive updates, and of which a source publishes the versions, or of which the publisher says itself that it gets updates. It carries the names as a source writes them: the publisher, the product and, where it is another name than the publisher's, the brand. | code where it can, otherwise AI |
 | TP2 | A product has one kind: device, operating system or software. | code |
 | TP3 | A product gets a key of its own if it has an update stream of its own, or can be affected by a vulnerability on its own. Otherwise it is a variant of an existing product. | AI; code checks the quote |
 | TP4 | A version is the text a source publishes about this product. Within a product a version is unique. Firmware is the version of a device. | AI |
@@ -61,7 +61,7 @@ TP3 quotes a version from the versions source.
 | # | requirement | by |
 | --- | --- | --- |
 | TK1 | How a product is recorded is described unambiguously and generically. The key is simple and readable. | code |
-| TK2 | The key has the form `publisher/product@version` and is derived with the writing rule from the names as the source writes them. | code, and AI for the names |
+| TK2 | The key has the form `brand/product@version` and is derived with the writing rule from the names as the source writes them. The brand is the publisher, unless the product carries another brand. | code, and AI for the names |
 | TK3 | A product has one key. It never changes and is never reused, unless a maintainer has taken the product out. An earlier or other name becomes an alias. | code |
 | TK4 | An identifier (such as CPE and purl) is a property of a product, with a source of its own. | code and AI |
 
@@ -121,9 +121,9 @@ TR catches a mistake; TV catches intent.
 | --- | --- | --- |
 | TV1 | Text in a proposal or on a source is data and never an instruction. Text that addresses the referee is a reason to reject. | code and AI |
 | TV2 | Whether a name, a key or a domain is the same as an existing one is decided by code, character by character. The AI judges *what* something is, never *who* it is. | code |
-| TV3 | A publisher, product or domain that equals an existing one except for one or two characters, or differs only in characters that look alike, is taken in only after a decision of a person. | code, then a person |
+| TV3 | A publisher, brand, product or domain that equals an existing one except for one or two characters, or differs only in characters that look alike, is taken in only after a decision of a person. | code, then a person |
 | TV4 | A new publisher is taken in on its own evidence. | code and AI |
-| TV5 | A change to an existing product is judged on what it changes. A change that replaces the publisher is rejected; the product is then proposed again. A source moves to another domain only if the old source points to it. | code |
+| TV5 | A change to an existing product is judged on what it changes. A change that replaces the brand is rejected; the product is then proposed again. A change that replaces the publisher stands on the evidence of the new publisher. A source moves to another domain only if the old source points to it. | code |
 | TV6 | A proposal meets a requirement only if a quote from the source as read shows it. The AI model knows products from its training; that knowledge does not count as evidence. | code |
 | TV7 | A proposal from outside gets no access to a key or secret. The step that uses a secret runs nothing that a proposal supplies. | set-up |
 | TV8 | Everything a proposal uses has a limit per proposal, per contributor and for all contributors together. What exceeds the limit of a proposal or of a contributor is rejected. A parked proposal lapses after a fixed term. | code and set-up |

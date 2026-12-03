@@ -24,7 +24,8 @@ fork is judged by code only; what code cannot settle is parked. How it works:
 ## Structure
 
 - **One file per publisher:** `publishers/<publisher>.yaml`
-- **One file per product:** `products/<publisher>/<product>.yaml`
+- **One file per product:** `products/<brand>/<product>.yaml`. The brand is the publisher, unless
+  the product carries another brand (`brand`).
 
 The file name is the key. `products/synology/ds224-plus.yaml` holds the product
 `synology/ds224-plus`, and `publishers/synology.yaml` holds the publisher `synology`.
@@ -45,6 +46,8 @@ aliases: []
 ```yaml
 key: synology/ds224-plus
 publisher: synology                  # the key of a file in publishers/
+# brand: ...                         # optional: the key of a file in publishers/, only where the
+                                     # product carries another brand than the publisher's; the key starts with it
 name: DS224+                         # the name as the source writes it
 kind: device                         # device | operating-system | software
 source: https://www.synology.com/en-global/products/DS224+
@@ -127,8 +130,9 @@ products/example/bad.yaml:5: TE1: 'kind' is a required property
 - A **TV3 signal** (a key or a domain one or two characters from an existing one, or the same once
   characters that look alike are read as one) does not reject it either, but the proposal is parked
   for a person. So is a change that replaces a code of an existing product (TV5).
-- A change that **replaces the publisher** of an existing product is rejected (TV5); propose the
-  product again. A source moves to another domain only if the old source points there: it
+- A change that **replaces the brand** of an existing product is rejected (TV5); propose the
+  product again. A change that replaces only the publisher stands on the evidence of the new
+  publisher: a page on the new publisher's domain, read now, names the brand. A source moves to another domain only if the old source points there: it
   redirects to the new domain, or its text names it. Otherwise the change is rejected.
 
 ## Changing the schema
