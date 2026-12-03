@@ -4,6 +4,7 @@ name: Redmi K20
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
-  assumed: true
-  listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+  source: https://wiki.lineageos.org/devices/davinci/variant2/
+aliases:
+- xiaomi/redmi-k20-china
+- xiaomi/redmi-k20-india

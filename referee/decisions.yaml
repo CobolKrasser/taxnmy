@@ -1443,24 +1443,25 @@ decisions:
   subject: xiaomi/redmi-k20-china
   decision: remove
   date: '2026-12-03'
-  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-k20-china
-    named ''Mi 9T'' as an alias of xiaomi/mi-9t, while the wiki of LineageOS (https://wiki.lineageos.org/devices/davinci/variant2/)
-    names it as another model, ''Redmi K20 (China)''. It is now the key of its own product (criterion 4). The alias leaves
-    xiaomi/mi-9t.'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-k20-china named ''Mi 9T'' as an alias of xiaomi/mi-9t. On
+    the wiki of LineageOS (https://wiki.lineageos.org/devices/davinci/variant2/) it is a region of ''Redmi K20'' (Regio optie
+    A), which TAX has already. It now names xiaomi/redmi-k20.'
   by: the PO, as maintainer
   product: xiaomi/mi-9t
-  now: xiaomi/redmi-k20-china
+  now: xiaomi/redmi-k20
 - publisher: xiaomi
   rule: alias
   subject: xiaomi/redmi-k20-india
   decision: remove
   date: '2026-12-03'
-  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-k20-india
-    names the model ''Redmi K20 (China)'' (https://wiki.lineageos.org/devices/davinci/variant2/), not ''Mi 9T''. It moves
-    from xiaomi/mi-9t to xiaomi/redmi-k20-china.'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-k20-india named ''Mi 9T'' as an alias of xiaomi/mi-9t. On
+    the wiki of LineageOS (https://wiki.lineageos.org/devices/davinci/variant2/) it is a region of ''Redmi K20'' (Regio optie
+    A), which TAX has already. It now names xiaomi/redmi-k20.'
   by: the PO, as maintainer
   product: xiaomi/mi-9t
-  now: xiaomi/redmi-k20-china
+  now: xiaomi/redmi-k20
 - publisher: xiaomi
   rule: alias
   subject: xiaomi/mi-note-10
@@ -1556,13 +1557,13 @@ decisions:
   subject: xiaomi/redmi-note-9-pro-global
   decision: remove
   date: '2026-12-03'
-  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-9-pro-global
-    named ''POCO M2 Pro'' as an alias of xiaomi/poco-m2-pro, while the wiki of LineageOS (https://wiki.lineageos.org/devices/miatoll/variant3/)
-    names it as another model, ''Redmi Note 9 Pro (Global)''. It is now the key of its own product (criterion 4). The alias
-    leaves xiaomi/poco-m2-pro.'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-note-9-pro-global named ''POCO M2 Pro'' as an alias of xiaomi/poco-m2-pro.
+    On the wiki of LineageOS (https://wiki.lineageos.org/devices/miatoll/variant3/) it is a region of ''Redmi Note 9 Pro''
+    (Regio optie A), which TAX has already. It now names xiaomi/redmi-note-9-pro.'
   by: the PO, as maintainer
   product: xiaomi/poco-m2-pro
-  now: xiaomi/redmi-note-9-pro-global
+  now: xiaomi/redmi-note-9-pro
 - publisher: xiaomi
   rule: alias
   subject: xiaomi/redmi-note-9-pro-max
@@ -1705,23 +1706,25 @@ decisions:
   subject: xiaomi/redmi-4-india
   decision: remove
   date: '2026-12-03'
-  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-4-india
-    named ''Redmi 3S'' as an alias of xiaomi/redmi-3s, while the wiki of LineageOS (https://wiki.lineageos.org/devices/Mi8937/variant3/)
-    names it as another model, ''Redmi 4 (India)''. It is now the key of its own product (criterion 4). The alias leaves xiaomi/redmi-3s.'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-4-india named ''Redmi 3S'' as an alias of xiaomi/redmi-3s.
+    On the wiki of LineageOS (https://wiki.lineageos.org/devices/Mi8937/variant3/) it is a region of ''Redmi 4'' (Regio optie
+    A), which TAX has already. It now names xiaomi/redmi-4.'
   by: the PO, as maintainer
   product: xiaomi/redmi-3s
-  now: xiaomi/redmi-4-india
+  now: xiaomi/redmi-4
 - publisher: xiaomi
   rule: alias
   subject: xiaomi/redmi-4x
   decision: remove
   date: '2026-12-03'
-  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-4x
-    names the model ''Redmi 4 (India)'' (https://wiki.lineageos.org/devices/Mi8937/variant3/), not ''Redmi 3S''. It moves
-    from xiaomi/redmi-3s to xiaomi/redmi-4-india.'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-4x named ''Redmi 3S'' as an alias of xiaomi/redmi-3s. On the
+    wiki of LineageOS (https://wiki.lineageos.org/devices/Mi8937/variant4/) it is another model on the wiki, ''Redmi 4X'':
+    a product of its own (criterion 4). It now names xiaomi/redmi-4x.'
   by: the PO, as maintainer
   product: xiaomi/redmi-3s
-  now: xiaomi/redmi-4-india
+  now: xiaomi/redmi-4x
 - publisher: xiaomi
   rule: alias
   subject: xiaomi/redmi-note-5a-prime
@@ -1828,13 +1831,13 @@ decisions:
   subject: xiaomi/redmi-note-10-pro-max-india
   decision: remove
   date: '2026-12-03'
-  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model): xiaomi/redmi-note-10-pro-max-india
-    named ''Redmi Note 10 Pro'' as an alias of xiaomi/redmi-note-10-pro, while the wiki of LineageOS (https://wiki.lineageos.org/devices/sweet/variant3/)
-    names it as another model, ''Redmi Note 10 Pro Max (India)''. It is now the key of its own product (criterion 4). The
-    alias leaves xiaomi/redmi-note-10-pro.'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-note-10-pro-max-india named ''Redmi Note 10 Pro'' as an alias
+    of xiaomi/redmi-note-10-pro. On the wiki of LineageOS (https://wiki.lineageos.org/devices/sweet/variant3/) it is a region
+    of ''Redmi Note 10 Pro Max'' (Regio optie A), which TAX has already. It now names xiaomi/redmi-note-10-pro-max.'
   by: the PO, as maintainer
   product: xiaomi/redmi-note-10-pro
-  now: xiaomi/redmi-note-10-pro-max-india
+  now: xiaomi/redmi-note-10-pro-max
 - publisher: xiaomi
   rule: alias
   subject: xiaomi/redmi-note-8t
@@ -1857,3 +1860,39 @@ decisions:
   by: the PO, as maintainer
   product: yu/yureka
   now: yu/yureka-plus
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-9-pro-india
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-note-9-pro-india named ''POCO M2 Pro'' as an alias of xiaomi/poco-m2-pro.
+    On the wiki of LineageOS (https://wiki.lineageos.org/devices/miatoll/variant3/) it is a region of ''Redmi Note 9 Pro''
+    (Regio optie A). It now names xiaomi/redmi-note-9-pro.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-m2-pro
+  now: xiaomi/redmi-note-9-pro
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-9s
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-note-9s named ''POCO M2 Pro'' as an alias of xiaomi/poco-m2-pro.
+    On the wiki of LineageOS (https://wiki.lineageos.org/devices/miatoll/variant2/) it is another model on the wiki, ''Redmi
+    Note 9S'': a product of its own (criterion 4). It now names xiaomi/redmi-note-9s.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-m2-pro
+  now: xiaomi/redmi-note-9s
+- publisher: xiaomi
+  rule: alias
+  subject: xiaomi/redmi-note-10-lite
+  decision: remove
+  date: '2026-12-03'
+  reason: 'TAX-79, on the decision of the PO (TAX-74, comment 12682; TAX-75, comment 12669: one product per model) and the
+    review of the analyst (TAX-79, comment 12758): xiaomi/redmi-note-10-lite named ''POCO M2 Pro'' as an alias of xiaomi/poco-m2-pro.
+    On the wiki of LineageOS (https://wiki.lineageos.org/devices/miatoll/variant6/) it is another model on the wiki, ''Redmi
+    Note 10 Lite'': a product of its own (criterion 4). It now names xiaomi/redmi-note-10-lite.'
+  by: the PO, as maintainer
+  product: xiaomi/poco-m2-pro
+  now: xiaomi/redmi-note-10-lite
