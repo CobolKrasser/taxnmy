@@ -231,7 +231,7 @@ def plan(dump: dict, root: Path = ROOT, data: dict | None = None) -> tuple[list[
 
 
 def publisher_text(key: str, pub: dict) -> str:
-    return yaml.safe_dump({"key": key, "name": pub["name"], "source": PAGE.format(slug=pub["page"]), "aliases": []},
+    return yaml.safe_dump({"key": key, "name": keyrule.without_legal_form(pub["name"]), "source": PAGE.format(slug=pub["page"]), "aliases": []},
                           sort_keys=False, allow_unicode=True, width=200)
 
 

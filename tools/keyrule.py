@@ -60,6 +60,7 @@ def _form_regex(form: str) -> str:
 _LEGAL_FORM_AT_END = re.compile(
     r"[\s,]+(?:" + "|".join(_form_regex(f) for f in sorted(_LEGAL_FORMS, key=len, reverse=True)) + r")\.?[\s,.]*$"
 )
+_LEGAL_FORM_AT_END_ANY_CASE = re.compile(_LEGAL_FORM_AT_END.pattern, re.I)
 
 
 class KeyRuleError(ValueError):
@@ -98,6 +99,23 @@ def strip_legal_form(name: str) -> str:
         if shorter == text or not _dashes(shorter):
             return text
         text = shorter
+
+
+def without_legal_form(name: str) -> str:
+    """The name without its legal form at the end, as it is written otherwise (TP5): the same step 4,
+    on the name instead of the key. "Synology Inc." becomes "Synology"; a name that would be left
+    without a letter or digit stays as it is."""
+    text = name.strip()
+    while True:
+        shorter = _LEGAL_FORM_AT_END_ANY_CASE.sub("", text).rstrip(" ,")
+        if shorter == text or not _dashes(fold(shorter)) or shorter.endswith("&"):
+            return text
+        text = shorter
+
+
+def legal_form_words() -> set[str]:
+    """The legal forms that are one word, for code that compares names word by word (tools/census.py)."""
+    return {f for f in _LEGAL_FORMS if re.fullmatch(r"[a-z]+", f)}
 
 
 def _part(text: str) -> str:

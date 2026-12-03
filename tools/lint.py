@@ -211,8 +211,8 @@ WINGET_PAGE = sites.value("fillers")["winget"].split("{")[0]  # where winget des
 
 
 def check_publisher_name(rec: Record, winget_heads: set, findings: list) -> None:
-    """TP5 (TAX-72), a signal: a person judges whether the publisher carries the name it uses itself.
-    The name holds a sentence of law; or the publisher comes from winget (its source is the page of a
+    """TP5 (TAX-72, TAX-85), a signal: a person judges whether the publisher carries the name it uses itself.
+    The name holds a sentence of law; or it ends in a legal form (the list of the writing rule); or the publisher comes from winget (its source is the page of a
     package) and its key starts with the first part of a winget id of one of its products and is longer
     (the key of a legal name, where the id names the brand)."""
     key, name = rec.data["key"], rec.data["name"]
@@ -221,6 +221,11 @@ def check_publisher_name(rec: Record, winget_heads: set, findings: list) -> None
         findings.append(Finding(rec.file, rec.line("name"), "TP5",
                                 f"name {name!r} holds {hit.group(0)!r}, a sentence of law and not a name the "
                                 "publisher uses itself; a person judges the name", "signal"))
+    bare = keyrule.without_legal_form(name)
+    if bare != name:
+        findings.append(Finding(rec.file, rec.line("name"), "TP5",
+                                f"name {name!r} ends in a legal form; the publisher's name is without it ({bare!r}), "
+                                "unless a person judges that the word belongs to the name (TAX-85)", "signal"))
     for head in sorted(winget_heads) if str(rec.data.get("source", "")).startswith(WINGET_PAGE) else []:
         try:
             part = keyrule.publisher_part(head)

@@ -61,11 +61,11 @@ GROUPS = ((1, 20, "small"), (21, 200, "medium"), (201, 10**9, "large"))
 
 # --------------------------------------------------------------------------- names
 
-# Words that say what kind of company a name is, not which one.
-LEGAL = {"inc", "incorporated", "corp", "corporation", "co", "company", "ltd", "limited", "llc", "lp", "plc",
-         "gmbh", "ag", "kg", "se", "sa", "sas", "srl", "spa", "bv", "nv", "ab", "as", "asa", "oy", "oyj",
-         "kk", "pte", "pty", "group", "holdings", "the", "international", "technologies", "technology",
-         "systems", "software", "electronics", "electric", "industries", "networks", "labs", "solutions"}
+# Words that say what kind of company a name is, not which one: the legal forms of the writing rule
+# (tools/keyrule.py, the one list, TAX-85) and words of a trade.
+LEGAL = keyrule.legal_form_words() | {
+    "group", "holdings", "the", "international", "technologies", "technology",
+    "systems", "software", "electronics", "electric", "industries", "networks", "labs", "solutions"}
 
 VERSION_RULES = (
     ("dotted number", re.compile(r"(?<![\w.])[vr]?\d+(?:\.\d+)+[a-z]?(?![\w.])", re.I)),

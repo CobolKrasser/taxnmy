@@ -50,6 +50,24 @@ class RuleTest(unittest.TestCase):
     def test_legal_form_alone_is_kept(self):
         self.assertEqual(keyrule.publisher_part("AG"), "ag")
 
+    def test_name_without_legal_form(self):
+        """TAX-85: the name of a publisher without its legal form, written as it was otherwise; the key
+        of the name does not change."""
+        for name, bare in (("Synology Inc.", "Synology"), ("Box, Inc.", "Box"), ("iA Inc", "iA"),
+                           ("Miele & Cie. KG", "Miele"), ("Hamilton Medical AG", "Hamilton Medical"),
+                           ("Shenzhen Foo Technology Co., Ltd.", "Shenzhen Foo Technology"),
+                           ("Brötje GmbH & Co. KG", "Brötje"), ("Synology", "Synology"), ("AG", "AG"),
+                           ("GOM & Company", "GOM & Company"), ("Company Store", "Company Store")):
+            self.assertEqual(keyrule.without_legal_form(name), bare, name)
+            self.assertEqual(keyrule.publisher_part(bare), keyrule.publisher_part(name), name)
+
+    def test_one_list_of_legal_forms(self):
+        """TAX-85, criterion 5: the census compares names with the legal forms of the writing rule."""
+        import census
+        self.assertLessEqual(keyrule.legal_form_words(), census.LEGAL)
+        self.assertIn("gmbh", keyrule.legal_form_words())
+        self.assertNotIn("e v", keyrule.legal_form_words())
+
     def test_plus_keeps_products_apart(self):
         self.assertNotEqual(keyrule.product_part("AviSynth"), keyrule.product_part("AviSynth+"))
         self.assertNotEqual(keyrule.product_part("RT-AC51U"), keyrule.product_part("RT-AC51U+"))
