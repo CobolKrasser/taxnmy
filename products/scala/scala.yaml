@@ -8,4 +8,7 @@ versions:
 identifiers:
 - cpe: cpe:2.3:a:scala-lang:scala
   source: https://github.com/endoflife-date/endoflife.date/blob/master/products/scala.md
-aliases: []
+- winget: Scala.Scala.2
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Scala/Scala/2
+aliases:
+- lamp-epfl-and-lightbend/scala-programming-language-distribution
