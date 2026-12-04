@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86).
 
 Usage: python tools/lint.py [ROOT] [--changed FILE]
 
@@ -32,6 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import address  # noqa: E402
 import guard  # noqa: E402
 import keyrule  # noqa: E402
+import parents  # noqa: E402
 import sites  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
@@ -279,6 +280,31 @@ def check_publisher_name(rec: Record, winget_heads: set, findings: list) -> None
                                     f"is longer; a person judges whether the publisher uses the name {head!r} itself, "
                                     "with this key as an alias", "signal"))
             break
+
+
+def check_parent(rec: Record, family: "parents.Parents", publishers: set, findings: list) -> None:
+    """TE1: the parent of a publisher is a publisher in TAXNMY, and no publisher comes back to itself
+    through its parents. What the schema cannot see, the lint checks."""
+    key, parent = rec.data["key"], parents.parent_of(rec.data)
+    if parent is None:
+        return
+    if parent not in publishers:
+        findings.append(Finding(rec.file, rec.line("parent", "key"), "TE1",
+                                f"parent {parent!r} has no file publishers/{parent}.yaml; a parent is a publisher in TAXNMY"))
+        return
+    ring = family.cycle(key)
+    if ring:
+        findings.append(Finding(rec.file, rec.line("parent", "key"), "TE1",
+                                f"parent {parent!r} makes a cycle: {' -> '.join(ring + [key])}; "
+                                "a publisher does not come back to itself through its parents"))
+
+
+def check_second_source(rec: Record, findings: list) -> None:
+    """TE1: a product's second source is another page than its source; the two are equal in rank."""
+    second = rec.data.get("second_source")
+    if second is not None and second.rstrip("/") == rec.data["source"].rstrip("/"):
+        findings.append(Finding(rec.file, rec.line("second_source"), "TE1",
+                                f"second_source {second} is the page of `source`; a second source is another page"))
 
 
 def publisher_domains(publisher: dict) -> set:
@@ -584,15 +610,18 @@ class Dataset:
                 for ident in rec.data.get("identifiers", []):
                     if "winget" in ident:
                         heads.setdefault(rec.data["publisher"], set()).add(str(ident["winget"]).split(".")[0])
+        family = parents.Parents({k: p for k, d in by_key.items() if (p := parents.parent_of(d))})
         for rec in publishers:
             if wanted(rec.file):
                 check_publisher(rec, findings)
+                check_parent(rec, family, known, findings)
                 check_addresses(rec, findings)
                 if report is not None:  # a new or changed publisher; the dataset as a whole has been judged (TAX-72)
                     check_publisher_name(rec, heads.get(rec.data["key"], set()), findings)
         for rec in products:
             if wanted(rec.file):
                 check_product(rec, known, findings)
+                check_second_source(rec, findings)
                 check_addresses(rec, findings)
                 if rec.data["versions"].get("regions"):
                     check_regions(rec, by_key, findings)

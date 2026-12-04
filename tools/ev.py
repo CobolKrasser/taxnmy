@@ -49,6 +49,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import keyrule  # noqa: E402
 import lint  # noqa: E402
+import parents  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LIST = ROOT / "referee/ev.yaml"
@@ -302,6 +303,7 @@ class Tax:
             for k in [d.get("key", ""), *(d.get("aliases") or [])]:
                 self.keys.setdefault(k, d.get("key", ""))
         self.publishers = {f.stem for f in (root / "publishers").glob("*.yaml")}
+        self.parents = parents.Parents(parents.read(root))  # a product at a parent and at a part of it is one product
 
 
 def _set(m: Model, outcome: str, reason: str = "", product: str = "") -> None:
@@ -326,7 +328,8 @@ def plan(rows: list[Row], root: Path = ROOT, data: dict | None = None) -> tuple[
             continue
         pub = entry["publisher"]["key"]
         key = f"{pub}/{keyrule.product_part(p['name'], pub)}"
-        for k in [key, keyrule.long_form(key, p["name"])]:
+        long = keyrule.long_form(key, p["name"])
+        for k in [key, long, tax.parents.find(tax.keys, key, long)]:
             if k and k in tax.keys:
                 have = tax.keys[k]
                 alias = f"{pub}/{keyrule.product_part(m.name, pub)}"

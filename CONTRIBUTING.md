@@ -38,6 +38,9 @@ Both files are checked against the JSON schemas in `schema/`. Field names are in
 key: synology
 name: Synology                       # the name by TP5: Synology, not Synology Inc.
 source: https://www.synology.com/    # where the publisher uses this name
+# parent:                            # optional: the publisher this one is a part of
+#   key: ...                         # the key of a file in publishers/
+#   source: https://...              # a page that shows the bond
 aliases: []
 ```
 
@@ -51,6 +54,7 @@ publisher: synology                  # the key of a file in publishers/
 name: DS224+                         # the name as the source writes it
 kind: device                         # device | operating-system | software
 source: https://www.synology.com/en-global/products/DS224+
+# second_source: https://...         # optional: a second page with the name and kind; the first stays
 versions:
   source: https://www.synology.com/en-global/releaseNote/DSM
 identifiers:                         # optional; each code with its own source
@@ -134,6 +138,9 @@ products/example/bad.yaml:5: TE1: 'kind' is a required property
   product again. A change that replaces only the publisher stands on the evidence of the new
   publisher: a page on the new publisher's domain, read now, names the brand. A source moves to another domain only if the old source points there: it
   redirects to the new domain, or its text names it. Otherwise the change is rejected.
+- A change that **adds a second source** to an existing product keeps its `source`: the found page
+  is added as `second_source`, and the source that stands stays. A change that does both is
+  rejected (TV5).
 
 ## Changing the schema
 

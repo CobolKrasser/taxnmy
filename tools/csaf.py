@@ -63,6 +63,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
+import parents  # noqa: E402
 import winget  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -330,6 +331,8 @@ class Tax:
                 if part:
                     self.earlier[(page, part)].add(key)
                 self.earlier[(page, key.split("/", 1)[-1])].add(key)
+        # a product at a parent and at a part of it is one product (schema field `parent`)
+        self.parents = parents.Parents({k: p for k, d in self.census.publishers.items() if (p := parents.parent_of(d))})
         self.by_name: dict[str, set[str]] = defaultdict(set)  # every publisher a form of a name can be
         for pub, p in self.census.publishers.items():
             for n in [pub, p.get("name") or "", *(p.get("aliases") or [])]:
@@ -344,7 +347,7 @@ class Tax:
         found = self.publisher(vendor)
         if found:
             out.add(found)
-        return out
+        return set().union(*(self.parents.related(p) for p in out))  # a parent and its parts: one publisher here
 
     def taken_earlier(self, page: str, name: str, vendor: str) -> str:
         """The product a round took in earlier from this page of the fill source, under this name and a publisher
@@ -368,10 +371,11 @@ class Tax:
         return self.census.key_of(part)  # on key and alias (TAX-72)
 
     def has(self, key: str, name: str, codes: list[str]) -> str:
-        for k in (key, keyrule.long_form(key, name)):
+        long = keyrule.long_form(key, name)
+        for k in (key, long):
             if k and k in self.keys:
                 return self.keys[k]
-        return next((self.codes[c] for c in codes if c in self.codes), "")
+        return next((self.codes[c] for c in codes if c in self.codes), "") or self.parents.find(self.keys, key, long)
 
 
 def _set(item: Item, outcome: str, reason: str = "", product: str = "") -> None:

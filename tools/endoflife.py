@@ -42,6 +42,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
+import parents  # noqa: E402
 import sites  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -120,8 +121,10 @@ class Tax:
         self.keys: dict[str, str] = {}  # key or alias -> key
         self.names: dict[str, str] = {}  # name as a key part (with and without its publisher) -> key
         self.codes: dict[str, str] = {}  # cpe or purl -> key
-        self.publishers = {f.stem: (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("name", f.stem)
-                           for f in (root / "publishers").glob("*.yaml")}
+        files = {f.stem: yaml.safe_load(f.read_text(encoding="utf-8")) or {} for f in (root / "publishers").glob("*.yaml")}
+        self.publishers = {k: d.get("name", k) for k, d in files.items()}
+        # a product at a parent and at a part of it is one product (schema field `parent`)
+        self.parents = parents.Parents({k: p for k, d in files.items() if (p := parents.parent_of(d))})
         res = [re.compile("^" + re.escape(p).replace(re.escape("{slug}"), r"([^/#?]+)") + r"(?:[/#?].*)?$")
                for p in patterns]
         for f in sorted((root / "products").glob("*/*.yaml")):
@@ -152,7 +155,8 @@ class Tax:
             if k and k in self.keys:
                 return self.keys[k]
         found = self.names.get(as_part(name), "")
-        return found if found.startswith(publisher + "/") else ""
+        # the name at a parent or a part of the publisher: one product, which stays where it is (TP5)
+        return found if found.split("/")[0] in self.parents.related(publisher) else ""
 
 
 def as_part(name: str) -> str:

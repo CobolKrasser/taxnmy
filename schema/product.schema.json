@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/CobolKrasser/taxnmy/schema/product.schema.json",
   "title": "TAXNMY product",
-  "version": "4.2.0",
+  "version": "4.3.0",
   "description": "One product that can receive updates. Stored as products/<brand>/<product>.yaml; the brand is the publisher, unless the product carries another brand (`brand`). The form of the key (rule TK2) and uniqueness (rule TK3) are checked by tools/lint.py, not by this schema. A product has no parent field: software does not need a parent product.",
   "type": "object",
   "additionalProperties": false,
@@ -33,6 +33,10 @@
     },
     "source": {
       "description": "The page where the name and kind of the product can be read.",
+      "$ref": "#/$defs/url"
+    },
+    "second_source": {
+      "description": "Optional: a second page where the name and kind of the product can be read, such as the page of the publisher next to the page of the fill source that brought the product in. The two sources are equal: neither ranks above the other. When a source is found later, the source that stands stays and the found one is added here. A product with one source stays valid. tools/lint.py refuses a second source that is the same page as `source`.",
       "$ref": "#/$defs/url"
     },
     "versions": {
