@@ -22,6 +22,11 @@ The kind follows from the advisory (criterion 4), by the first of these rules th
 A product without a kind is set apart, with that reason. Every product gets one outcome with a reason
 (TR9): taken-in, in-tax (TAX has its key, its long form or its CPE or purl) or apart.
 
+A round run again gives the same outcome (TAX-64). The key follows from the vendor and the publishers TAX has
+at that moment, so a publisher added after a run can give the same product another key. A product that names
+the address as a source, has the same name and a publisher the vendor can be (its key, name or an alias has a
+form of the vendor) is the one a round took in earlier: in-tax, under the key it has.
+
 A publisher TAX knows keeps its key and its source (criterion 7); a new one gets the CSAF address as its
 source. Every publisher of a product taken in gets the CSAF address as a source for machines (TE7,
 criterion 8). The addresses are data in referee/csaf.yaml (criterion 9); the code reads per format,
@@ -277,13 +282,34 @@ class Product:
         return yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=200)
 
 
+def _name_part(name: str) -> str:
+    """A name as a key part, for the comparison of names; '' when it gives none."""
+    try:
+        return keyrule.product_part(name)
+    except keyrule.KeyRuleError:
+        return ""
+
+
+def _publisher_names(name: str) -> set[str]:
+    """The forms of a publisher name that a vendor as a source writes it can match (TAX-64)."""
+    out = {census.fold(name), census.fold_company(name)}
+    try:
+        out.add(keyrule.publisher_part(name))
+    except keyrule.KeyRuleError:
+        pass
+    return {n for n in out if n}
+
+
 class Tax:
-    """What TAX has, for the comparison: keys and aliases, CPEs and purls, publishers."""
+    """What TAX has, for the comparison: keys and aliases, CPEs and purls, publishers, and what a round took in
+    earlier from a fill source: the page of the fill source a product names, with its name (TAX-64)."""
 
     def __init__(self, root: Path):
         self.census = census.Tax(root)
         self.keys: dict[str, str] = {}
         self.codes: dict[str, str] = {}
+        self.earlier: dict[tuple[str, str], set[str]] = defaultdict(set)  # (page, name as a key part) -> keys
+        self.owners: dict[str, set[str]] = {}  # key -> its publisher and its brand
         for f in sorted((root / "products").glob("*/*.yaml")):
             d = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
             key = d.get("key", "")
@@ -295,6 +321,41 @@ class Tax:
                     self.codes.setdefault(f"cpe:{v}:{p}".lower(), key)
                 if "purl" in ident:
                     self.codes.setdefault(purl_base(str(ident["purl"])).lower(), key)
+            self.owners[key] = {o for o in (d.get("publisher"), d.get("brand"), key.split("/")[0]) if o}
+            versions = d.get("versions") or {}
+            pages = {d.get("source"), versions.get("source"), versions.get("updates"), versions.get("listed"),
+                     *((i or {}).get("source") for i in d.get("identifiers") or [])}
+            part = _name_part(str(d.get("name") or ""))
+            for page in pages - {None, ""}:
+                if part:
+                    self.earlier[(page, part)].add(key)
+                self.earlier[(page, key.split("/", 1)[-1])].add(key)
+        self.by_name: dict[str, set[str]] = defaultdict(set)  # every publisher a form of a name can be
+        for pub, p in self.census.publishers.items():
+            for n in [pub, p.get("name") or "", *(p.get("aliases") or [])]:
+                for form in _publisher_names(str(n)):
+                    self.by_name[form].add(pub)
+
+    def publishers_of(self, vendor: str) -> set[str]:
+        """Every publisher in TAX that a vendor, as the fill source writes it, can be: the one the round finds
+        now, and each whose key, name or alias has a form of the vendor (TAX-64). A publisher added later does
+        not take this away, so a product taken in under another publisher earlier is still found."""
+        out = set().union(*(self.by_name.get(f, set()) for f in _publisher_names(vendor)))
+        found = self.publisher(vendor)
+        if found:
+            out.add(found)
+        return out
+
+    def taken_earlier(self, page: str, name: str, vendor: str) -> str:
+        """The product a round took in earlier from this page of the fill source, under this name and a publisher
+        the vendor can be (TAX-64): its key, or '' when there is none or more than one."""
+        if not page:
+            return ""
+        pubs = self.publishers_of(vendor)
+        part = _name_part(name)
+        parts = {part} | {keyrule.without_publisher(part, p) for p in pubs}
+        hits = {k for p in parts if p for k in self.earlier.get((page, p), ()) if self.owners.get(k, set()) & pubs}
+        return hits.pop() if len(hits) == 1 else ""
 
     def publisher(self, vendor: str) -> str | None:
         found = self.census.publisher([vendor])
@@ -347,6 +408,8 @@ def several(vendor: str) -> bool:
 
 KINDS = ("device", "operating-system", "software")
 AI_RULE = "R11 the kind an AI run gave (Fred, 23 November 2026)"
+EARLIER = ("TAX has it from this fill source already: a product names the same page, has the same name and a "
+           "publisher the vendor can be (TAX-64): no new file")
 
 
 def read_kinds(path: Path) -> dict[tuple[str, str], str]:
@@ -408,6 +471,11 @@ def plan(docs, root: Path = ROOT, data: dict | None = None, dictionary: dict | N
         if have:
             for item, _, _ in members:
                 _set(item, "in-tax", "TAX has its key, its long form, or its CPE or purl (TK3): no new file", have)
+            continue
+        have = next((k for k in (tax.taken_earlier(i.address, clean, i.vendor) for i, _, _ in members) if k), "")
+        if have:
+            for item, _, _ in members:
+                _set(item, "in-tax", EARLIER, have)
             continue
         kind, rule = kind_of(es, clean, item0.vendor, dictionary)
         given = [kinds[(i.vendor, i.name)] for i, _, _ in members if (i.vendor, i.name) in kinds]
