@@ -105,6 +105,14 @@ class CsafRerun(Rerun, unittest.TestCase):
         self.assertEqual(sorted(got["products"]), ["quill-instruments/camera-z"])
 
 
+    def test_a_publisher_without_a_product_is_no_new_publisher(self):
+        """A publisher whose products the lint set apart gets no file; the report does not count it."""
+        import csaf
+        publishers = {"kept": {"name": "Kept"}, "lone": {"name": "Lone"}}
+        csaf.only_used(publishers, {"kept/a": csaf.Product("kept/a", "kept", "A")})
+        self.assertEqual(sorted(publishers), ["kept"])
+
+
 class LvfsRerun(Rerun, unittest.TestCase):
     CASE = test_lvfs.LvfsTest
     PRESENT = ("zed", "Zed")

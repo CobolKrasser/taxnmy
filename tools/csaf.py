@@ -594,6 +594,14 @@ def guard(products: dict, publishers: dict, addresses: dict, root: Path = ROOT, 
                 _set(item, "apart", reason, key)
 
 
+def only_used(publishers: dict, products: dict) -> None:
+    """Drops a new publisher whose products the lint set apart: it gets no file, so it is no new publisher,
+    and the report does not count it (TAX-64)."""
+    used = {p.publisher for p in products.values()}
+    for pub in [k for k in publishers if k not in used]:
+        del publishers[pub]
+
+
 # --------------------------------------------------------------------------- the dump
 
 def read_dump(dump: Path):
@@ -746,6 +754,7 @@ def run(docs, out: Path, root: Path = ROOT, write: bool = False, data: dict | No
     items, products, publishers, addresses = plan(docs, root, data, dictionary, kinds)
     dropped: list = []
     signals = [f for f in guard(products, publishers, addresses, root, dropped) if f.level == "signal"]
+    only_used(publishers, products)
     files = files_of(products, publishers, addresses, root)
     out.mkdir(parents=True, exist_ok=True)
     target = root if write else out / "data"

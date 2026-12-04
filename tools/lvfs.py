@@ -245,6 +245,7 @@ def run(metadata: bytes, out: Path, root: Path = ROOT, write: bool = False, data
             (root / rel).unlink()
     items, products, publishers, addresses = plan(components(metadata), root, data)
     signals = [f for f in csaf.guard(products, publishers, addresses, root) if f.level == "signal"]
+    csaf.only_used(publishers, products)
     files = csaf.files_of(products, publishers, addresses, root)
     out.mkdir(parents=True, exist_ok=True)
     target = root if write else out / "data"
