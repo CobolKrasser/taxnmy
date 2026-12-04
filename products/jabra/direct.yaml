@@ -8,4 +8,7 @@ versions:
 identifiers:
 - cpe: cpe:2.3:a:jabra:jabra_direct
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+- winget: Jabra.Direct
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/Jabra/Direct
+aliases:
+- gn-audio/jabra-direct

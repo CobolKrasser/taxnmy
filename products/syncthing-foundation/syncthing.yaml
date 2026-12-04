@@ -2,12 +2,10 @@ key: syncthing-foundation/syncthing
 publisher: syncthing-foundation
 name: Syncthing
 kind: software
-source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BillStewart/SyncthingWindowsSetup
+source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Syncthing/Syncthing
 versions:
-  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BillStewart/SyncthingWindowsSetup
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Syncthing/Syncthing
 identifiers:
-- winget: BillStewart.SyncthingWindowsSetup
-  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BillStewart/SyncthingWindowsSetup
 - winget: Syncthing.Syncthing
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Syncthing/Syncthing
 aliases:

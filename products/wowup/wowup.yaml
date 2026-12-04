@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: WowUp.Wowup.Beta
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/WowUp/Wowup/Beta
-aliases: []
+- winget: WowUp.Wowup
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/WowUp/Wowup
+aliases:
+- jliddev/wowup

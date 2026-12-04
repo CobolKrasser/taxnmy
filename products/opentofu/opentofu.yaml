@@ -16,4 +16,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenTofu/Tofu/RC
 - endoflife: opentofu
   source: https://endoflife.date/opentofu
-aliases: []
+- winget: OpenTofu.Tofu.Alpha
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenTofu/Tofu/Alpha
+aliases:
+- the-linux-foundation/opentofu
