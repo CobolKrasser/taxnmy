@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: ConfluentInc.Confluent-CLI
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/ConfluentInc/Confluent-CLI
+- homebrew: confluent-cli
+  source: https://formulae.brew.sh/cask/confluent-cli
 aliases:
 - confluent/confluent-cli

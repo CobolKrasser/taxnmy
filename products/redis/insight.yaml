@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: RedisInsight.RedisInsight
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/RedisInsight/RedisInsight
+- homebrew: redis-insight
+  source: https://formulae.brew.sh/cask/redis-insight
 aliases:
 - redis/redis-insight

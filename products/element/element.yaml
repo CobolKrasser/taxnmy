@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Element.Element
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/Element/Element
+- homebrew: element
+  source: https://formulae.brew.sh/cask/element
+- homebrew: element@nightly
+  source: https://formulae.brew.sh/cask/element@nightly
 aliases: []

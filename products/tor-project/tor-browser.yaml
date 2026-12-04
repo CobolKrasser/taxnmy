@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: TorProject.TorBrowser
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/TorProject/TorBrowser
+- homebrew: tor-browser
+  source: https://formulae.brew.sh/cask/tor-browser
+- homebrew: tor-browser@alpha
+  source: https://formulae.brew.sh/cask/tor-browser@alpha
 aliases: []

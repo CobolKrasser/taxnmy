@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Livebook.Livebook
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/Livebook/Livebook
+- homebrew: livebook
+  source: https://formulae.brew.sh/cask/livebook
+- homebrew: livebook@nightly
+  source: https://formulae.brew.sh/cask/livebook@nightly
 aliases: []

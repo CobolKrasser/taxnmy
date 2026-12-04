@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: TheQtCompanyLtd.QtCreator
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/TheQtCompanyLtd/QtCreator
+- homebrew: qt-creator
+  source: https://formulae.brew.sh/cask/qt-creator
+- homebrew: qt-creator@dev
+  source: https://formulae.brew.sh/cask/qt-creator@dev
 aliases: []

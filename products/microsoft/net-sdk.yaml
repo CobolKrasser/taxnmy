@@ -22,5 +22,11 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/DotNet/SDK/8
 - winget: Microsoft.DotNet.SDK.9
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/DotNet/SDK/9
+- homebrew: dotnet-sdk
+  source: https://formulae.brew.sh/cask/dotnet-sdk
+- homebrew: dotnet-sdk@10
+  source: https://formulae.brew.sh/cask/dotnet-sdk@10
+- homebrew: dotnet-sdk@preview
+  source: https://formulae.brew.sh/cask/dotnet-sdk@preview
 aliases:
 - microsoft/microsoft-net-sdk

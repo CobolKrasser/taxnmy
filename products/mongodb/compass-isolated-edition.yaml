@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: MongoDB.Compass.Isolated
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/MongoDB/Compass/Isolated
+- homebrew: mongodb-compass-isolated-edition
+  source: https://formulae.brew.sh/cask/mongodb-compass-isolated-edition
 aliases:
 - mongodb/mongodb-compass-isolated-edition

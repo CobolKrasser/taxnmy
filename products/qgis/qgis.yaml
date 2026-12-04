@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: OSGeo.QGIS
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OSGeo/QGIS
+- homebrew: qgis
+  source: https://formulae.brew.sh/cask/qgis
+- homebrew: qgis@ltr
+  source: https://formulae.brew.sh/cask/qgis@ltr
 aliases:
 - qgis-org/qgis

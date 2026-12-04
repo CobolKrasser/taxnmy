@@ -10,6 +10,8 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AnyDesk/AnyDesk
 - cpe: cpe:2.3:a:anydesk:anydesk
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- homebrew: anydesk
+  source: https://formulae.brew.sh/cask/anydesk
 aliases:
 - anydesk-software/anydesk
 - anydesk-software/anydesk-anydesk

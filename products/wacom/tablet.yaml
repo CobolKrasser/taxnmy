@@ -8,6 +8,8 @@ versions:
 identifiers:
 - winget: Wacom.WacomTabletDriver
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/Wacom/WacomTabletDriver
+- homebrew: wacom-tablet
+  source: https://formulae.brew.sh/cask/wacom-tablet
 aliases:
 - wacom-technology/wacom-tablet
 - wacom/wacom-tablet

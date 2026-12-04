@@ -8,6 +8,8 @@ versions:
 identifiers:
 - winget: Tableau.Desktop
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tableau/Desktop
+- homebrew: tableau
+  source: https://formulae.brew.sh/cask/tableau
 aliases:
 - tableau-software/tableau-desktop
 - tableau/tableau-desktop

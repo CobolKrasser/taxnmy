@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Plex.PlexMediaServer
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Plex/PlexMediaServer
+- homebrew: plex-media-server
+  source: https://formulae.brew.sh/cask/plex-media-server
 aliases:
 - plex/plex-media-server

@@ -24,5 +24,9 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/DotNet/Runtime/8
 - winget: Microsoft.DotNet.Runtime.9
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/DotNet/Runtime/9
+- homebrew: dotnet-runtime
+  source: https://formulae.brew.sh/cask/dotnet-runtime
+- homebrew: dotnet-runtime@preview
+  source: https://formulae.brew.sh/cask/dotnet-runtime@preview
 aliases:
 - microsoft/microsoft-net-runtime

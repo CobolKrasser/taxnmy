@@ -8,6 +8,10 @@ versions:
 identifiers:
 - winget: Telegram.TelegramDesktop
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Telegram/TelegramDesktop
+- homebrew: telegram-desktop
+  source: https://formulae.brew.sh/cask/telegram-desktop
+- homebrew: telegram-desktop@beta
+  source: https://formulae.brew.sh/cask/telegram-desktop@beta
 aliases:
 - telegram-fz-llc/telegram-desktop
 - telegram/telegram-desktop

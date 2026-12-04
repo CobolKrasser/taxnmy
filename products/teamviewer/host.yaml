@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: TeamViewer.TeamViewer.Host
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/TeamViewer/TeamViewer/Host
+- homebrew: teamviewer-host
+  source: https://formulae.brew.sh/cask/teamviewer-host
 aliases:
 - teamviewer/teamviewer-host

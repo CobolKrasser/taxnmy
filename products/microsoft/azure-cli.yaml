@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Microsoft.AzureCLI
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/AzureCLI
+- homebrew: azure-cli
+  source: https://formulae.brew.sh/cask/azure-cli
 aliases:
 - microsoft/microsoft-azure-cli

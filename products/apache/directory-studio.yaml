@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Apache.DirectoryStudio
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Apache/DirectoryStudio
+- homebrew: apache-directory-studio
+  source: https://formulae.brew.sh/cask/apache-directory-studio
 aliases:
 - the-apache-software-foundation/apache-directory-studio

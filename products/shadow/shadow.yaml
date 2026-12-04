@@ -8,4 +8,10 @@ versions:
 identifiers:
 - winget: Shadow.Shadow
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Shadow/Shadow
+- homebrew: shadow
+  source: https://formulae.brew.sh/cask/shadow
+- homebrew: shadow@beta
+  source: https://formulae.brew.sh/cask/shadow@beta
+- homebrew: taperlabs-shadow
+  source: https://formulae.brew.sh/cask/taperlabs-shadow
 aliases: []

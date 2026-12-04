@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: AdGuard.AdGuard
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AdGuard/AdGuard
+- homebrew: adguard
+  source: https://formulae.brew.sh/cask/adguard
+- homebrew: adguard@nightly
+  source: https://formulae.brew.sh/cask/adguard@nightly
 aliases:
 - adguard-software/adguard

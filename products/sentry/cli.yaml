@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Sentry.sentry-cli
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Sentry/sentry-cli
+- homebrew: sentry-cli
+  source: https://formulae.brew.sh/cask/sentry-cli
 aliases:
 - sentry/sentry-cli

@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: IBM.Cloud.CLI
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/IBM/Cloud/CLI
+- homebrew: ibm-cloud-cli
+  source: https://formulae.brew.sh/cask/ibm-cloud-cli
 aliases:
 - ibm/ibm-cloud-cli
