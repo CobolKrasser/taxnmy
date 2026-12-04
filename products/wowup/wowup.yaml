@@ -8,6 +8,9 @@ versions:
 identifiers:
 - winget: WowUp.Wowup.Beta
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/WowUp/Wowup/Beta
+- winget: WowUp.Wowup
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/WowUp/Wowup
 - homebrew: wowup
   source: https://formulae.brew.sh/cask/wowup
-aliases: []
+aliases:
+- jliddev/wowup

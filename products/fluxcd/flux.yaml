@@ -8,4 +8,9 @@ versions:
 identifiers:
 - winget: FluxCD.Flux
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FluxCD/Flux
-aliases: []
+- cpe: cpe:2.3:a:fluxcd:flux2
+  source: https://github.com/endoflife-date/endoflife.date/blob/master/products/flux.md
+- endoflife: flux
+  source: https://endoflife.date/flux
+aliases:
+- flux/flux
