@@ -127,6 +127,10 @@ def plan(comps: list[dict], root: Path = ROOT, data: dict | None = None):
                     products[same].items.append(item)
                     csaf._set(item, "taken-in", "names the same models as another row: one product (TAX-62)", same)
                     continue
+                earlier = tax.taken_earlier(page, models[0], c["developer"])
+                if earlier:
+                    csaf._set(item, "in-tax", csaf.EARLIER, earlier)
+                    continue
                 owners = {tax.has(k, m, []) for k, m in zip(keys, models)}
                 if len(owners) == 1 and "" not in owners:
                     csaf._set(item, "in-tax", "TAX has its models as one product (TK3): no new file", owners.pop())
@@ -151,6 +155,10 @@ def plan(comps: list[dict], root: Path = ROOT, data: dict | None = None):
         have = tax.has(key, name, [])
         if have:
             csaf._set(item, "in-tax", "TAX has its key or its long form (TK3): no new file", have)
+            continue
+        have = tax.taken_earlier(page, name, c["developer"])
+        if have:
+            csaf._set(item, "in-tax", csaf.EARLIER, have)
             continue
         if key in aliases:
             csaf._set(item, "apart", f"a model of a row of models in the round: {aliases[key]} (TAX-62)")
@@ -237,6 +245,7 @@ def run(metadata: bytes, out: Path, root: Path = ROOT, write: bool = False, data
             (root / rel).unlink()
     items, products, publishers, addresses = plan(components(metadata), root, data)
     signals = [f for f in csaf.guard(products, publishers, addresses, root) if f.level == "signal"]
+    csaf.only_used(publishers, products)
     files = csaf.files_of(products, publishers, addresses, root)
     out.mkdir(parents=True, exist_ok=True)
     target = root if write else out / "data"
