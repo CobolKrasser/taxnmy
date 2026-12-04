@@ -16,7 +16,8 @@ and the AI only ever judges *what* something is (TV2).
                        (`new_publisher`, TAX-81); a source that moves to another domain must be
                        pointed to by the old source (`moves`).
                        A code that is changed or taken out, a new domain for machines, or another
-                       second source: held for a person (`replaced`)
+                       second source: held for a person (`replaced`). A change that adds a
+                       second source to a product keeps its source (`source_kept`)
     TK3  kept          a change keeps the key and every alias of an existing file (`taken_out`)
 
 Code here holds a list of characters that look alike. It names no site, brand or product (TG4);
@@ -356,6 +357,19 @@ def moves(old: dict, new: dict) -> tuple[str, list[tuple[str, str, str]]]:
             if c in i and isinstance(a, str) and a != b and _owners([a]) != _owners([b]):
                 out.append((f"the source of {c} {i[c]!r}", a, b if isinstance(b, str) else ""))
     return who, out
+
+
+def source_kept(old: dict, new: dict) -> str:
+    """TV5: a change that gives an existing product a second source keeps the source that stands; the
+    found source is added, it does not take the place of the other. Why the change does not, or ''."""
+    if not isinstance(old, dict) or not isinstance(new, dict) or "publisher" not in old:
+        return ""
+    if new.get("second_source") in (None, old.get("second_source")):
+        return ""
+    if new.get("source") != old.get("source"):
+        return (f"source {old.get('source')} becomes {new.get('source')} while a second source is added; "
+                "the source that stands stays, and a found source is added as `second_source`")
+    return ""
 
 
 def points_to(old_text: str, final_url: str, new_url: str) -> bool:

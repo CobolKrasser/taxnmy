@@ -11,6 +11,23 @@ The version follows [Semantic Versioning](https://semver.org/):
   a new kind;
 - **patch**: a change that does not change which files are valid, such as a description.
 
+## 4.3.0 — 2026-12-04
+
+- Publisher: a new optional field `parent`: the publisher of which this publisher is a part, such
+  as the company that bought it. It holds `key`, the key of a publisher in TAXNMY, and `source`, a
+  page that shows the bond (TE1). One parent at most. The parent records no list of its parts; that
+  list follows from the field. The lint refuses a parent without a file in `publishers/`, and a cycle
+  (a publisher that comes back to itself through its parents).
+- The field records the bond and nothing more. A product stays with the publisher that publishes its
+  updates (TP5). A fill round does not take a product at the parent and a product at a part of it for
+  one product: a brand can carry devices of its own under the same short name as its parent's.
+- Product: a new optional field `second_source`: a second page where the name and kind of the
+  product can be read, such as the page of the publisher next to the page of the fill source. The
+  two sources are equal; neither ranks above the other. When a source is found, the source that
+  stands stays and the found one is added. The lint refuses a second source that is the same page as
+  `source`; a change that adds a second source and replaces `source` is rejected (TV5).
+- Minor: every existing file stays valid and unchanged; no file carries either field yet.
+
 ## 4.2.0 — 2026-12-03
 
 - Product: a new optional field `versions.regions` (TAX-80): the regions for which the publisher

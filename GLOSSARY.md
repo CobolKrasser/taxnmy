@@ -40,7 +40,8 @@ the AI. A code that another register gave a product is an **identifier**.
 | managed service | a service in which the consumer chooses and upgrades the version (TP6) |
 | software as a service | a service in which the provider decides the version. Does not belong in TAXNMY |
 | provider | whoever offers a service or an AI model; in TAXNMY its publisher |
-| parent | the product another product runs on. TAXNMY does not record it (TP8) |
+| parent | of a product: the product another product runs on. TAXNMY does not record it (TP8). Of a publisher: see *parent publisher* |
+| parent publisher | the publisher of which a publisher is a part, such as the company that bought it. Recorded at the part, with a source; the parent records no list of its parts. It records the bond only: the product stays with the publisher that publishes its updates (TP5), and a product at the parent and one at a part are not one product because of it. In the schema `parent` of a publisher |
 | instance | one unit of a product, with a serial number. TAXNMY does not record it |
 
 ## 3. The key and the identifiers
@@ -60,14 +61,14 @@ the AI. A code that another register gave a product is an **identifier**.
 | --- | --- |
 | source | a web address where a value can be read |
 | provenance | the source with a value |
-| product source | the page where the name and the kind of the product are; in the schema `source` |
+| product source | the page where the name and the kind of the product are; in the schema `source`, and a second such page in `second_source`. The two are equal: neither ranks above the other |
 | versions source | the page where the versions of the product are published; in the schema `versions.source` |
 | updates page | for a product of which the publisher publishes no versions: the page where the publisher says itself that the product gets updates; in the schema `versions.updates`, with `versions.published: false` (TP1) |
 | publisher source | the page where the publisher or the brand uses its name; in the schema `source` |
 | machine-readable source | a file the publisher publishes for programs and not for people, in a fixed format: an update catalog, AppStream metadata, CSAF; in the schema `machine_sources` |
 | reliable source | a source of which the publisher wrote the value itself (TE3) |
 | own evidence | what the publisher publishes itself: its site, its downloads, its release page |
-| second source | a place the publisher does not control alone and that points to the same domain: where consumers get the product, or a public project. Adds to the trust; not a condition (TV4). In the schema `second_source` |
+| second source | of a product: a second product source (see there). Of a publisher: a place the publisher does not control alone and that points to the same domain: where consumers get the product, or a public project. Adds to the trust; not a condition (TV4). In the schema `second_source` |
 | third-party dataset | a collection about products that the publisher does not write itself: winget, Homebrew, the CPE dictionary, CVE, endoflife.date |
 | candidate source | a third-party dataset that supplies names of possible products. Proves nothing |
 | finder | a third-party dataset or an AI that points to a page of the publisher. The evidence is the page |

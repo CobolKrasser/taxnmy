@@ -272,7 +272,7 @@ class Stager:
                if rel in self.data.texts and rel not in removed and rel not in context}
         # A file of the context that the proposal changes is an existing one too (the case says so).
         old.update({rel: context[rel] for rel in files if rel in context})
-        findings = brand_replaced(old, files) + kept_keys(
+        findings = brand_replaced(old, files) + sources_kept(old, files) + kept_keys(
             old, files, {rel: self.data.texts[rel] for rel in deleted if rel in self.data.texts and rel not in removed}) \
             + archive.faults(old, files) + findings
         self.view = {**removed, **context, **{rel: None for rel in files}}  # the proposal is not part of what exists
@@ -494,6 +494,17 @@ def brand_replaced(old: dict, files: dict) -> list:
     return out
 
 
+def sources_kept(old: dict, files: dict) -> list:
+    """TV5: a change that adds a second source to an existing product keeps the source that stands
+    (tools/guard.py `source_kept`). The two sources are equal; the found one is added."""
+    out = []
+    for rel in sorted(old):
+        why = guard.source_kept(_yaml(old[rel]), _yaml(files.get(rel, "")))
+        if why:
+            out.append(lint.Finding(rel, 1, "TV5", why))
+    return out
+
+
 def kept_keys(old: dict, files: dict, deleted: dict) -> list:
     """TK3 (TAX-45): a key stays with its product and an alias stays with its key. A deleted or
     renamed data file (`deleted`: path -> its text in the data), or a change that takes a key or an
@@ -643,11 +654,13 @@ def lint_matches(expected: str, findings: list) -> bool:
 # --------------------------------------------------------------------------- sources
 
 def case_urls(staged: "Staged") -> list[str]:
-    """The URLs to fetch for a case: the sources of the proposed files and of the publisher file."""
+    """The URLs to fetch for a case: the sources of the proposed files and of the publisher file, and
+    the second source of a proposed publisher or product."""
     urls = urls_of(staged.files)
     if staged.publisher_source and staged.publisher_source not in urls:
         urls.append(staged.publisher_source)
-    for _, data in proposed_publishers(staged):
+    product = product_file(staged.files)[1]
+    for data in [d for _, d in proposed_publishers(staged)] + [product]:
         second = data.get("second_source")
         if isinstance(second, str) and second.startswith(("http://", "https://")) and second not in urls:
             urls.append(second)

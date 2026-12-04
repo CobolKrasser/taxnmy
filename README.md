@@ -77,12 +77,43 @@ is another name than the publisher's, the brand (`brand`). It is one of three ki
 When something gets a key of its own is TP3; a router sold in an EU and a US edition with the same
 firmware is one product with two GTINs.
 
+A product names the page where its name and kind can be read in `source`, and may name a second
+such page in `second_source`. A product that came in through a fill source carries the page of the
+fill source as its source; when the page of the publisher is found later, the normal way (through
+the referee), it is added as the second source, and the page of the fill source stays. The two
+fields mean the same: each is a page where the name and kind of the product can be read. Neither
+ranks above the other, and neither says who wrote the page. A product with one source is valid. The
+lint refuses a second source that is the same page as `source`, and checks both addresses as it
+checks every source; a change that adds a second source and also replaces `source` is rejected
+(TV5).
+
 ### Publishers
 
 The publisher (TP5) has a file of its own. A publisher file may list its machine-readable sources
 (`machine_sources`, TE7): an update catalog, AppStream metadata or CSAF provider metadata, each
 with the page of the publisher that names it. A second source, when there is one, is recorded in
 `second_source` (TV4).
+
+A publisher that is a part of another publisher in TAXNMY, such as a company that another bought,
+may record that parent in `parent`: the key of the parent (`parent.key`) and a page that shows the
+bond (`parent.source`, TE1). A publisher has one parent at most, and the field is optional: a
+publisher without it is valid. What the field means and what it does not:
+
+- It says *of whom* a publisher is a part. The parent records no list of its parts: that list
+  follows from the field, so the bond stands in one place.
+- It records the bond and nothing more. A product stays with the publisher that publishes its
+  updates (TP5); the parent does not take it over.
+- It does not make two products one. A fill round does not take a product at the parent and a
+  product at a part of it for the same product because their keys end alike: a brand can carry
+  devices of its own under the same short name as its parent's. Whether two such products are one
+  is judged per product, as for any proposal (TP3).
+- It is not an alias. A part of a company without a publisher file of its own in TAXNMY, a team or an
+  earlier name, is an alias of the publisher (TK3).
+- It is not the parent of a product: a product has no parent (TP8).
+
+The lint refuses a parent that has no file in `publishers/`, and a cycle: a publisher that comes
+back to itself through its parents. TAXNMY fills the field where a fill round or a proposal needs it,
+not for every publisher at once.
 
 The name of a publisher follows TP5: `Synology`, not `Synology Inc.` or the name of its legal
 entity or a line of copyright; those become an alias (TK3). Its key is that name with the writing
