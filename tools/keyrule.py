@@ -46,25 +46,40 @@ _LEGAL_FORMS = [
     "oy", "oyj", "ab", "as", "a/s", "aps", "asa",
     "kk", "k k", "pty", "pte", "pvt", "bhd", "sdn",
     "& co", "& cie", "and co", "und co",
+    # TAX-88: forms the list missed.
+    "d.o.o", "sp. z o.o", "fzco", "ug (haftungsbeschrankt)", "ug (haftungsbeschränkt)",
+    "co ltd", "co, ltd", "co limited", "co, limited",
 ]
+
+# TAX-88: "Company" and "Co." are words of a name, not a legal form such as Inc., Ltd or GmbH. The name keeps
+# them ("Oxide Computer Company"); the key still drops them, so no key changes. A compound form that holds
+# them ("Co., Ltd.", "& Co.") stays a legal form, also in the name.
+_NAME_WORDS = {"co", "company"}
 
 
 def _form_regex(form: str) -> str:
+    """A dot in the form is required ("d.o.o", so that "Scooby Doo" keeps its name); elsewhere dots are optional."""
     parts = []
-    for ch in form:
+    for i, ch in enumerate(form):
         if ch == " ":
             parts.append(r"[\s.]*")
         elif ch == "&":
             parts.append(r"&\s*")
+        elif ch == ".":
+            parts.append(r"\.\s*")
+        elif form[i + 1:i + 2] == ".":
+            parts.append(re.escape(ch))
         else:
             parts.append(re.escape(ch) + r"\.?")
     return "".join(parts)
 
 
-_LEGAL_FORM_AT_END = re.compile(
-    r"[\s,]+(?:" + "|".join(_form_regex(f) for f in sorted(_LEGAL_FORMS, key=len, reverse=True)) + r")\.?[\s,.]*$"
-)
-_LEGAL_FORM_AT_END_ANY_CASE = re.compile(_LEGAL_FORM_AT_END.pattern, re.I)
+def _at_end(forms: list[str]) -> str:
+    return r"[\s,]+(?:" + "|".join(_form_regex(f) for f in sorted(forms, key=len, reverse=True)) + r")\.?[\s,.]*$"
+
+
+_LEGAL_FORM_AT_END = re.compile(_at_end(_LEGAL_FORMS))
+_LEGAL_FORM_IN_NAME_AT_END = re.compile(_at_end([f for f in _LEGAL_FORMS if f not in _NAME_WORDS]), re.I)
 
 
 # TAX-86: a trademark sign is no part of a name, written as a sign or spelled out. Without it, NFKD would
@@ -132,11 +147,12 @@ def strip_legal_form(name: str) -> str:
 def without_legal_form(name: str) -> str:
     """The name without its legal form at the end, as it is written otherwise (TP5): the same step 4,
     on the name instead of the key. "Synology Inc." becomes "Synology"; a name that would be left
-    without a letter or digit stays as it is."""
+    without a letter or digit stays as it is. "Company" and "Co." stay: words of the name (TAX-88)."""
     text = name.strip()
     while True:
-        shorter = _LEGAL_FORM_AT_END_ANY_CASE.sub("", text).rstrip(" ,")
-        if shorter == text or not _dashes(fold(shorter)) or shorter.endswith("&"):
+        shorter, found = _LEGAL_FORM_IN_NAME_AT_END.subn("", text)
+        shorter = shorter.rstrip(" ,-")  # "EMOJI - FZCO" becomes "EMOJI"
+        if not found or not _dashes(fold(shorter)) or shorter.endswith("&"):
             return text
         text = shorter
 

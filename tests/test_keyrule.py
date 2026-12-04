@@ -65,6 +65,25 @@ class RuleTest(unittest.TestCase):
             self.assertEqual(keyrule.without_legal_form(name), bare, name)
             self.assertEqual(keyrule.publisher_part(bare), keyrule.publisher_part(name), name)
 
+    def test_name_keeps_company(self):
+        """TAX-88, criterion 1: "Company" and "Co." are words of the name, not a legal form; the key still drops
+        them, so no key changes. A compound form with "Co." stays a legal form."""
+        for name, bare in (("Oxide Computer Company", "Oxide Computer Company"), ("Rabbit Company LLC", "Rabbit Company"),
+                           ("DEVALL COMPANY Co., Ltd.", "DEVALL COMPANY"), ("Foo Co.", "Foo Co."),
+                           ("Beijing Foo Technology Co.Ltd.", "Beijing Foo Technology"), ("Lok & Co.", "Lok")):
+            self.assertEqual(keyrule.without_legal_form(name), bare, name)
+            self.assertEqual(keyrule.publisher_part(bare), keyrule.publisher_part(name), name)
+        self.assertEqual(keyrule.publisher_part("Oxide Computer Company"), "oxide-computer")
+
+    def test_forms_the_list_missed(self):
+        """TAX-88, criterion 4: d.o.o., Sp. z o.o., FZCO and UG (haftungsbeschränkt) are legal forms."""
+        for name, bare, part in (("APREL Tehnologija d.o.o.", "APREL Tehnologija", "aprel-tehnologija"),
+                                 ("TEL-STER Sp. z o. o.", "TEL-STER", "tel-ster"), ("Fintecom Sp. z o.o.", "Fintecom", "fintecom"),
+                                 ("EMOJI - FZCO", "EMOJI", "emoji"), ("XPipe UG (haftungsbeschränkt)", "XPipe", "xpipe"),
+                                 ("Scooby Doo", "Scooby Doo", "scooby-doo")):  # the dots of d.o.o. are required
+            self.assertEqual(keyrule.without_legal_form(name), bare, name)
+            self.assertEqual(keyrule.publisher_part(name), part, name)
+
     def test_one_list_of_legal_forms(self):
         """TAX-85, criterion 5: the census compares names with the legal forms of the writing rule."""
         import census
