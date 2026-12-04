@@ -5,5 +5,8 @@ kind: software
 source: https://www.xwiki.org/xwiki/bin/view/ReleaseNotes/
 versions:
   source: https://www.xwiki.org/xwiki/bin/view/ReleaseNotes/
+identifiers:
+- cpe: cpe:2.3:a:xwiki:xwiki
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:xwiki:xwiki&resultsPerPage=1
 aliases:
 - xwiki/xwiki-platform

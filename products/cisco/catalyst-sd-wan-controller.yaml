@@ -5,5 +5,8 @@ kind: software
 source: https://www.cisco.com/c/en/us/support/routers/sd-wan/series.html
 versions:
   source: https://www.cisco.com/c/en/us/support/routers/sd-wan/products-release-notes-list.html
+identifiers:
+- cpe: cpe:2.3:o:cisco:sd-wan_firmware
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:cisco:sd-wan_firmware&resultsPerPage=1
 aliases:
 - cisco/cisco-catalyst-sd-wan-controller

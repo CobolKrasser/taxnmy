@@ -5,5 +5,8 @@ kind: software
 source: https://www.gnu.org/software/libc/
 versions:
   source: https://ftp.gnu.org/gnu/libc/
+identifiers:
+- cpe: cpe:2.3:a:gnu:glibc
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:gnu:glibc&resultsPerPage=1
 aliases:
 - gnu/gnu-c-library

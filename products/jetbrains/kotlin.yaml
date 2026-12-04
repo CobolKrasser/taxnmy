@@ -8,4 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:a:jetbrains:kotlin
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:jetbrains:kotlin&resultsPerPage=1
+- purl: pkg:maven/org.jetbrains.kotlin/kotlin-stdlib
+  source: https://endoflife.date/kotlin
+- purl: pkg:github/JetBrains/kotlin
+  source: https://endoflife.date/kotlin
 aliases: []

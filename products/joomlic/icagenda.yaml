@@ -5,5 +5,8 @@ kind: software
 source: https://www.icagenda.com/
 versions:
   source: https://www.icagenda.com/docs/changelog
+identifiers:
+- cpe: cpe:2.3:a:joomlic:icagenda
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:joomlic:icagenda&resultsPerPage=1
 aliases:
 - joomlic/icagenda-extension-for-joomla

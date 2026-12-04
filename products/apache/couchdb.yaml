@@ -14,5 +14,7 @@ identifiers:
   source: https://endoflife.date/apache-couchdb
 - homebrew: apache-couchdb
   source: https://formulae.brew.sh/cask/apache-couchdb
+- purl: pkg:docker/apache/couchdb
+  source: https://endoflife.date/apache-couchdb
 aliases:
 - the-apache-software-foundation/apache-couchdb

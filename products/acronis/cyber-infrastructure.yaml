@@ -5,6 +5,9 @@ kind: software
 source: https://www.acronis.com/en/products/cyber-infrastructure/
 versions:
   source: https://dl.acronis.com/u/vstorage/relnotes.html
+identifiers:
+- cpe: cpe:2.3:a:acronis:cyber_infrastructure
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:acronis:cyber_infrastructure&resultsPerPage=1
 aliases:
 - acronis-international/cyber-infrastructure-aci
 - acronis-international/acronis-cyber-infrastructure

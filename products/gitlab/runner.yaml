@@ -14,5 +14,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Gitlab/Runner
 - endoflife: gitlab-runner
   source: https://endoflife.date/gitlab-runner
+- purl: pkg:docker/gitlab/gitlab-runner
+  source: https://endoflife.date/gitlab-runner
 aliases:
 - gitlab/gitlab-runner

@@ -5,6 +5,9 @@ kind: software
 source: https://www.balbooa.com/joomla-forms
 versions:
   source: https://www.balbooa.com/blog/forms
+identifiers:
+- cpe: cpe:2.3:a:balbooa:forms
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:balbooa:forms&resultsPerPage=1
 aliases:
 - balbooa/balbooa-joomla-forms-builder
 - balbooa/balbooa-com-balbooa-forms-extension-for-joomla

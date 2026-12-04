@@ -10,4 +10,6 @@ identifiers:
   source: https://github.com/endoflife-date/endoflife.date/blob/master/products/dependency-track.md
 - endoflife: dependency-track
   source: https://endoflife.date/dependency-track
+- cpe: cpe:2.3:a:dependencytrack:dependency-track
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:dependencytrack:dependency-track&resultsPerPage=1
 aliases: []

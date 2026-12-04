@@ -5,4 +5,7 @@ kind: software
 source: https://www.solarwinds.com/web-help-desk
 versions:
   source: https://documentation.solarwinds.com/en/success_center/whd/content/release_notes/release_notes_overview.htm
+identifiers:
+- cpe: cpe:2.3:a:solarwinds:web_help_desk
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:solarwinds:web_help_desk&resultsPerPage=1
 aliases: []

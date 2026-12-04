@@ -10,6 +10,8 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 - winget: Apache.OpenOffice
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Apache/OpenOffice
+- cpe: cpe:2.3:a:apache:open_office
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:apache:open_office&resultsPerPage=1
 aliases:
 - apache/apache-openoffice
 - the-apache-software-foundation/openoffice

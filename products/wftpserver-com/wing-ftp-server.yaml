@@ -5,4 +5,7 @@ kind: software
 source: https://www.wftpserver.com/
 versions:
   source: https://www.wftpserver.com/serverhistory.htm
+identifiers:
+- cpe: cpe:2.3:a:wftpserver:wing_ftp_server
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:wftpserver:wing_ftp_server&resultsPerPage=1
 aliases: []
