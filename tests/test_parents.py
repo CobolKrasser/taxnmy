@@ -135,32 +135,16 @@ class ParentLintTest(Data):
 
 
 class ParentsTest(unittest.TestCase):
-    def test_related_holds_the_parents_and_the_parts_and_not_the_siblings(self):
-        fam = parents.Parents({"vm": "bc", "ca": "bc", "bc": "top", "esx": "vm"})
-        self.assertEqual(fam.related("vm"), {"vm", "bc", "top", "esx"})
-        self.assertEqual(fam.related("bc"), {"bc", "top", "vm", "ca", "esx"})
-        self.assertEqual(fam.related("alone"), {"alone"})
-
-    def test_same_keys_at_the_parent_and_at_the_part(self):
-        fam = parents.Parents({"vmware": "broadcom"})
-        self.assertIn("vmware/esxi", fam.same_keys("broadcom/vmware-esxi"))
-        self.assertIn("vmware/esxi", fam.same_keys("broadcom/esxi"))
-        self.assertIn("broadcom/vmware-esxi", fam.same_keys("vmware/esxi"))
-        self.assertEqual(fam.same_keys("other/esxi"), [])
-        self.assertEqual(fam.find({"vmware/esxi": "vmware/esxi"}, "broadcom/vmware-esxi"), "vmware/esxi")
-        self.assertEqual(fam.find({"vmware/esxi": "vmware/esxi"}, "cisco/esxi", None), "")
-
-    def test_a_cycle_does_not_hang(self):
-        fam = parents.Parents({"a": "b", "b": "a"})
-        self.assertEqual(fam.ancestors("a"), ["b"])
-        self.assertEqual(fam.related("a"), {"a", "b"})
-        self.assertEqual(fam.cycle("a"), ["a", "b"])
+    def test_a_cycle_is_found_and_does_not_hang(self):
+        self.assertEqual(parents.Parents({"a": "b", "b": "a"}).cycle("a"), ["a", "b"])
+        self.assertEqual(parents.Parents({"a": "a"}).cycle("a"), ["a"])
         self.assertEqual(parents.Parents({"a": "b", "b": "c", "c": "b"}).cycle("a"), [])
+        self.assertEqual(parents.Parents({"a": "b"}).cycle("a"), [])
 
 
 # --------------------------------------------------------------------------- a fill round
 
-def move(root: Path, to: str, keys, rename: str = "") -> list[str]:
+def move(root: Path, to: str, keys) -> list[str]:
     """Move the products with these keys to the publisher `to`, as if TAX held them there, without their
     identifiers and aliases: what the round finds of one is then only its key. The keys at `to`, in order."""
     moved = []
@@ -168,7 +152,7 @@ def move(root: Path, to: str, keys, rename: str = "") -> list[str]:
         d = yaml.safe_load(f.read_text(encoding="utf-8"))
         if d.get("key") not in keys or d.get("brand"):
             continue
-        part = rename + d["key"].split("/", 1)[1]
+        part = d["key"].split("/", 1)[1]
         d.update(key=f"{to}/{part}", publisher=to)
         d.pop("identifiers", None)
         d.pop("aliases", None)
@@ -187,17 +171,17 @@ def set_parent(root: Path, key: str, parent: str) -> None:
     path.write_text(yaml.safe_dump(d, sort_keys=False, allow_unicode=True), encoding="utf-8")
 
 
-class Family:
-    """A round treats a product at a parent and at a part of it as one product, and leaves it where it is (TP5).
+class NoMerge:
+    """The parent records the bond and nothing more: a round does not take a product at the parent and a
+    product at a part of it for one product. A brand of a parent can carry devices of its own under the
+    same short name as the parent's.
 
     The first run takes products in under the publisher the round finds. Then the products move to another
-    publisher, bound to it by `parent`: a part of it (`PART`), or its parent (`PARENT`). The second run, which
-    proposes the same keys at the first publisher, must bring nothing and change nothing. Without the bond it
-    brings the products again: that shows the bond does the work."""
+    publisher, bound to it by `parent`: as its part, or as its parent. The second run proposes the same
+    keys at the first publisher: it takes them in again, and leaves the files at the other publisher as
+    they are."""
 
     CASE: type = None
-    NEWS = ("products",)
-    EXTENDS = False  # the round adds a code it finds to the product in TAX (winget): the file changes, not its place
 
     def setUp(self):
         self.case = self.CASE("run_round")
@@ -208,86 +192,55 @@ class Family:
     def run_round(self):
         return self.case.run_round(write=True)[0]
 
-    def new_of(self, got):
-        return {k: got[k] for k in self.NEWS if got.get(k)}
-
-    def assertKept(self, before: dict, keys: list):
-        """No file comes or goes, and each product stays with its publisher (TP5)."""
-        after = snapshot(self.root)
-        if self.EXTENDS:
-            self.assertEqual(sorted(after), sorted(before))
-        else:
-            self.assertEqual(after, before)
-        for key in keys:
-            data = yaml.safe_load((self.root / "products" / f"{key}.yaml").read_text(encoding="utf-8"))
-            self.assertEqual((data["key"], data["publisher"]), (key, key.split("/")[0]))
-
-    def first(self):
-        got = self.run_round()
-        self.assertTrue(got["products"], "the first run must take something in, or the test proves nothing")
-        pubs = sorted({k.split("/")[0] for k in got["products"]})
-        return got, pubs
-
-    def moved_to(self, other: str, bond: bool, other_is_part: bool, rename: str = "") -> tuple[dict, dict, list]:
+    def moved_to(self, other: str, other_is_part: bool) -> tuple[dict, dict, list]:
         """Each publisher of the first run gets a publisher of its own (`other` + its key), bound to it as its
         part or as its parent, and its products move there."""
-        got, pubs = self.first()
+        got = self.run_round()
+        self.assertTrue(got["products"], "the first run must take something in, or the test proves nothing")
         keys = []
-        for pub in pubs:
+        for pub in sorted({k.split("/")[0] for k in got["products"]}):
             to = f"{other}-{pub}"
             add_publisher(self.root, to, to.capitalize())
             if not (self.root / "publishers" / f"{pub}.yaml").is_file():
                 add_publisher(self.root, pub, pub.capitalize())
-            if bond:
-                set_parent(self.root, *((to, pub) if other_is_part else (pub, to)))
-            keys += move(self.root, to, {k for k in got["products"] if k.split("/")[0] == pub}, rename)
+            set_parent(self.root, *((to, pub) if other_is_part else (pub, to)))
+            keys += move(self.root, to, {k for k in got["products"] if k.split("/")[0] == pub})
         self.assertTrue(keys)
         before = snapshot(self.root)
         return self.run_round(), before, keys
 
-    def test_a_product_at_a_part_is_the_product_the_round_proposes_at_the_parent(self):
-        second, before, keys = self.moved_to("zpart", bond=True, other_is_part=True)
-        self.assertEqual(self.new_of(second), {})
-        self.assertKept(before, keys)
+    def check(self, other_is_part: bool):
+        second, before, keys = self.moved_to("zpart" if other_is_part else "zparent", other_is_part)
+        self.assertTrue(second["products"], "a round merges nothing on the bond")
+        self.assertFalse(set(second["products"]) & set(keys))
+        after = snapshot(self.root)
+        moved = {f"products/{k}.yaml" for k in keys}
+        self.assertEqual({r: after.get(r) for r in moved}, {r: before[r] for r in moved})
 
-    def test_a_product_at_the_parent_is_the_product_the_round_proposes_at_a_part(self):
-        second, before, keys = self.moved_to("zparent", bond=True, other_is_part=False)
-        self.assertEqual(self.new_of(second), {})
-        self.assertKept(before, keys)
+    def test_a_product_at_a_part_is_not_the_product_the_round_proposes_at_the_parent(self):
+        self.check(other_is_part=True)
 
-    def test_without_the_bond_the_round_takes_the_product_in_again(self):
-        second, _, _ = self.moved_to("zpart", bond=False, other_is_part=True)
-        self.assertTrue(second["products"])
+    def test_a_product_at_the_parent_is_not_the_product_the_round_proposes_at_a_part(self):
+        self.check(other_is_part=False)
 
 
-class CsafFamily(Family, unittest.TestCase):
+class CsafNoMerge(NoMerge, unittest.TestCase):
     CASE = test_csaf.CsafTest
 
-    def test_a_product_at_a_part_under_another_key_is_found_by_its_page_and_name(self):
-        """What a round took in earlier from a page of the fill source counts for every publisher the vendor
-        can be, its parent and its parts included."""
-        second, before, keys = self.moved_to("zpart", bond=True, other_is_part=True, rename="kept-")
-        self.assertEqual(self.new_of(second), {})
-        self.assertKept(before, keys)
-        found = {i.product for i in second["items"] if i.outcome == "in-tax"}
-        self.assertTrue(set(keys) <= found, set(keys) - found)
 
-
-class LvfsFamily(Family, unittest.TestCase):
+class LvfsNoMerge(NoMerge, unittest.TestCase):
     CASE = test_lvfs.LvfsTest
 
 
-class WingetFamily(Family, unittest.TestCase):
+class WingetNoMerge(NoMerge, unittest.TestCase):
     CASE = test_winget.WingetTest
-    NEWS = ("products", "publishers")
-    EXTENDS = True
 
 
-class EndOfLifeFamily(Family, unittest.TestCase):
+class EndOfLifeNoMerge(NoMerge, unittest.TestCase):
     CASE = test_endoflife.EndOfLifeTest
 
 
-class EvFamily(Family, unittest.TestCase):
+class EvNoMerge(NoMerge, unittest.TestCase):
     CASE = test_ev.EvTest
 
 

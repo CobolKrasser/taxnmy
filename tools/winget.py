@@ -45,7 +45,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
-import parents  # noqa: E402
 import sites  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -140,7 +139,6 @@ def plan(packages: list[Package], root: Path = ROOT, scope: str = "all") -> tupl
     (TAX-19, the PO, 22 November 2026): a domain, a lookalike (TV3), the id prefix (TV2) and the limit per
     submitter (TV8) stop no package."""
     tax = census.Tax(root)
-    family = parents.Parents({k: p for k, d in tax.publishers.items() if (p := parents.parent_of(d))})
     winget_on = {}
     owner_of = {}  # a key or alias in TAX -> the key of its product
     for f in sorted((root / "products").glob("*/*.yaml")):
@@ -210,13 +208,6 @@ def plan(packages: list[Package], root: Path = ROOT, scope: str = "all") -> tupl
         if words(key) in words_in_tax:
             in_tax(p, "its key has the words of a key in TAX, in another order (TK3): the product gets the winget id",
                    words_in_tax[words(key)])
-            continue
-        # a key or alias at a parent or a part of the publisher, also with its words in another order: one
-        # product, which stays at the publisher that publishes its updates (TP5)
-        same = next((words_in_tax[w] for k in family.same_keys(key) if (w := words(k)) in words_in_tax), "")
-        if same:
-            in_tax(p, "its key, or its words in another order, is a key or alias in TAX at a parent or a part of "
-                      "its publisher (TK3): one product; the product gets the winget id", same)
             continue
         key = by_words.setdefault(words(key), key)  # the same words in another order: one product
         if not known:

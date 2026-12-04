@@ -41,7 +41,7 @@ the AI. A code that another register gave a product is an **identifier**.
 | software as a service | a service in which the provider decides the version. Does not belong in TAXNMY |
 | provider | whoever offers a service or an AI model; in TAXNMY its publisher |
 | parent | of a product: the product another product runs on. TAXNMY does not record it (TP8). Of a publisher: see *parent publisher* |
-| parent publisher | the publisher of which a publisher is a part, such as the company that bought it. Recorded at the part, with a source; the parent records no list of its parts. The product stays with the publisher that publishes its updates (TP5). In the schema `parent` of a publisher |
+| parent publisher | the publisher of which a publisher is a part, such as the company that bought it. Recorded at the part, with a source; the parent records no list of its parts. It records the bond only: the product stays with the publisher that publishes its updates (TP5), and a product at the parent and one at a part are not one product because of it. In the schema `parent` of a publisher |
 | instance | one unit of a product, with a serial number. TAXNMY does not record it |
 
 ## 3. The key and the identifiers

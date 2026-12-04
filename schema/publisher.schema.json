@@ -50,7 +50,7 @@
       "$ref": "#/$defs/url"
     },
     "parent": {
-      "description": "Optional: the publisher of which this publisher is a part, such as the company that bought it. `key` is the key of a publisher in TAXNMY; `source` is a page that shows the bond (TE1). One parent at most; a publisher records no list of the publishers that are part of it: that list follows from this field. A product stays with the publisher that publishes its updates (TP5), not with its parent. tools/lint.py refuses a parent without a file in publishers/ and a cycle: a publisher that comes back to itself through its parents.",
+      "description": "Optional: the publisher of which this publisher is a part, such as the company that bought it. `key` is the key of a publisher in TAXNMY; `source` is a page that shows the bond (TE1). One parent at most; a publisher records no list of the publishers that are part of it: that list follows from this field. The field records the bond and nothing more: a product stays with the publisher that publishes its updates (TP5), and a product at the parent and a product at a part of it are not one product because of it. tools/lint.py refuses a parent without a file in publishers/ and a cycle: a publisher that comes back to itself through its parents.",
       "type": "object",
       "additionalProperties": false,
       "required": ["key", "source"],

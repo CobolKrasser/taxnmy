@@ -101,10 +101,12 @@ publisher without it is valid. What the field means and what it does not:
 
 - It says *of whom* a publisher is a part. The parent records no list of its parts: that list
   follows from the field, so the bond stands in one place.
-- A product stays with the publisher that publishes its updates (TP5). The parent does not take the
-  product over, and a product at a part of the parent is not recorded a second time at the parent.
-  A fill round that proposes a product at the parent finds it at the part, and the other way round:
-  for the round it is one product.
+- It records the bond and nothing more. A product stays with the publisher that publishes its
+  updates (TP5); the parent does not take it over.
+- It does not make two products one. A fill round does not take a product at the parent and a
+  product at a part of it for the same product because their keys end alike: a brand can carry
+  devices of its own under the same short name as its parent's. Whether two such products are one
+  is judged per product, as for any proposal (TP3).
 - It is not an alias. A part of a company without a publisher file of its own in TAXNMY, a team or an
   earlier name, is an alias of the publisher (TK3).
 - It is not the parent of a product: a product has no parent (TP8).
