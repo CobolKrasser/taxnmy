@@ -37,8 +37,9 @@ Every part of a key is derived from the name as the source writes it:
    becomes `and`, and `@` becomes `at`.
 3. Every other character, including a space, becomes `-`. A run of dashes becomes one dash, and a
    dash at the start or end is dropped.
-4. **Publisher only:** a legal form at the end is dropped (`Inc.`, `GmbH`, `B.V.`, `& Cie. KG`, …).
-   `Synology Inc.` and `Synology` are one publisher. The legal form is dropped before step 2.
+4. **Publisher only:** a legal form at the end is dropped (`Inc.`, `GmbH`, `B.V.`, `& Cie. KG`, `d.o.o.`,
+   …). `Synology Inc.` and `Synology` are one publisher. The legal form is dropped before step 2.
+   The key also drops `Company` and `Co.`; the name keeps them (TAX-88).
 5. **Version only:** spaces become `-`; `.`, `+` and `_` stay. Step 2 does not apply.
 6. **Product only:** when the product part starts with the whole publisher part, those words are
    dropped: `Adobe Acrobat` by Adobe becomes `adobe/acrobat`. When nothing is left, the part stays
@@ -88,7 +89,8 @@ entity or a line of copyright; those become an alias (TK3). Its key is that name
 rule. A round that brings a publisher from a source looks it up first on key and alias, so that a
 legal name that is an alias leads to the publisher and makes no second one. The lint gives a signal
 (TP5) on a new or changed publisher whose name holds a sentence of law ("or its subsidiaries",
-"Copyright (c)", "d.b.a.", "formerly", a year in front), whose name ends in a legal form of step 4,
+"Copyright (c)", "d.b.a.", "formerly", a year in front), whose name ends in a legal form of step 4
+(not on `Company` or `Co.`, words of the name: `Oxide Computer Company`),
 or that comes from winget and whose key starts with the first part of the winget id of its product
 and is longer. A signal asks a person for a judgement; it does not reject.
 

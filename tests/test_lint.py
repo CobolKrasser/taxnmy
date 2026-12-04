@@ -107,6 +107,20 @@ class LintTest(unittest.TestCase):
                 self.assertIn("'Example'", found[0].message)
             (self.root / rel).unlink()
 
+    def test_tp5_the_forms_the_list_missed_and_company(self):
+        """TAX-88, criterion 4: a legal form the list missed (d.o.o., Sp. z o.o., FZCO, UG (haftungsbeschränkt))
+        gives the signal of TAX-85; criterion 1: a name on "Company" gives none."""
+        rel = "publishers/example.yaml"
+        for name, signals in (("Example d.o.o.", 1), ("Example Sp. z o.o.", 1), ("Example - FZCO", 1),
+                              ("Example UG (haftungsbeschränkt)", 1), ("Example Company", 0), ("Example Co.", 0)):
+            self.write(rel, f"key: example\nname: {name}\nsource: https://example.com/\naliases: []\n")
+            self.assertEqual(keyrule.publisher_part(name), "example", name)
+            found = [f for f in lint.lint(self.root, REPO / "schema", {rel}) if f.rule == "TP5"]
+            self.assertEqual([(f.level, f.line) for f in found], [("signal", 2)] * signals, (name, found))
+            if signals:
+                self.assertIn("'Example'", found[0].message)
+            (self.root / rel).unlink()
+
     def test_tp5_a_key_longer_than_its_winget_id_is_a_signal(self):
         """TAX-72, criterion 8: a new publisher whose key starts with the first part of the winget id of its
         product and is longer gets a signal; the key of that first part itself does not."""
