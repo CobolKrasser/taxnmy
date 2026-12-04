@@ -177,6 +177,20 @@ class HomebrewTest(unittest.TestCase):
         self.assertEqual(by["bolt"].outcome, "apart")
         self.assertIn("https", by["bolt"].reason)
 
+    def test_a_new_publisher_also_takes_the_casks_on_its_domain(self):
+        """What a second round would place by the domain of a new publisher, the first round places too."""
+        path = self.found([
+            {"homepage": "https://zed.example/", "status": "found", "publisher": "Zed Labs", "quote": "© Zed Labs"},
+            {"homepage": "https://zed.example/a-ink", "status": "not found", "reason": "no line"},
+        ])
+        casks = [cask("a-ink", "Ink", "https://zed.example/a-ink"), cask("pad", "Pad", "https://zed.example/")]
+        self.casks.write_text(json.dumps(casks))
+        got = homebrew.run(self.casks, self.tmp / "out", self.root, found=path, write=True)
+        by = {c.token: c for c in got["casks"]}
+        self.assertEqual((by["a-ink"].outcome, by["a-ink"].product), ("taken-in", "zed-labs/ink"))
+        again = homebrew.run(self.casks, self.tmp / "out", self.root, found=path, write=True)
+        self.assertEqual((again["products"], again["extend"], again["publishers"]), ({}, {}, {}))
+
     def test_a_found_name_close_to_a_key_in_tax(self):
         """A key in TAX without the words of the file is the same publisher; a key that only begins
         like one in TAX makes no new publisher: one or two is a check by hand."""

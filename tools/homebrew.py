@@ -292,6 +292,52 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
         prod.members.append(c)
         _set(c, "taken-in", "", key)
 
+    def from_found(c: Cask, owner: str) -> None:
+        """The cask whose domain no publisher in TAX has: the publisher its homepage names, or one this
+        round makes on the same domain."""
+        row = (found_on or {}).get(c.homepage)
+        if (row is None or row["status"] != "found") and new_on.get(owner):
+            place(c, min(new_on[owner]), "the publisher of its domain")  # the first key, as census.Tax takes it
+            return
+        if row is None:
+            _set(c, "later", "the domain of its homepage is the domain of no publisher in TAX")
+            return
+        if row["status"] == "not found":
+            own = row.get("reason") if row.get("reason") in CHECKS else ""
+            _set(c, "apart", "its homepage names no publisher" + (f": {own}" if own else ""))
+            return
+        if row["status"] != "found":
+            _set(c, "apart", f"its homepage: {row['status']}" + (f" ({row['reason']})" if row.get("reason") else ""))
+            return
+        name = publisher_name(row["publisher"], words)
+        pub = known.tax.publisher([name, row["publisher"]])
+        if pub is None:
+            try:
+                pub = keyrule.publisher_part(name)
+            except keyrule.KeyRuleError:
+                _set(c, "apart", "the publisher its homepage names is outside the Latin script, so no key (TK2)")
+                return
+            if pub not in known.tax.publishers and pub not in publishers:
+                same = without_words.get(pub, [])
+                near = [k for k in known.tax.publishers if pub.startswith(k + "-") or k.startswith(pub + "-")]
+                if len(same) == 1:
+                    pub = same[0]
+                elif same or near:
+                    _set(c, "apart", "the key of the publisher its homepage names is close to a key in TAX, so one "
+                                     f"publisher or two is a check by hand: {pub}, {', '.join(sorted(same or near)[:3])}")
+                    return
+            if pub not in known.tax.publishers and pub not in publishers:
+                if not c.homepage.startswith("https://"):
+                    _set(c, "apart", "its homepage is no https address, so it is no source of a new publisher (TE1)")
+                    return
+                publishers[pub] = {"name": keyrule.without_legal_form(name) or name, "page": c.homepage}
+                new_on[owner].add(pub)
+        c.publisher = pub
+        place(c, pub, "the publisher its homepage names")
+
+    waiting: list = []  # casks whose domain no publisher in TAX has, with the owner of that domain
+    new_on: dict[str, set] = defaultdict(set)  # the owner of a domain -> new publishers with their page on it
+
     for c in casks:
         if c.token in on:
             _set(c, "in-tax", "its token is on a product in TAX", on[c.token])
@@ -313,41 +359,10 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
         if pub is not None:
             place(c, pub, "the publisher of its domain")
             continue
-        row = (found_on or {}).get(c.homepage)
-        if row is None:
-            _set(c, "later", "the domain of its homepage is the domain of no publisher in TAX")
-            continue
-        if row["status"] == "not found":
-            own = row.get("reason") if row.get("reason") in CHECKS else ""
-            _set(c, "apart", "its homepage names no publisher" + (f": {own}" if own else ""))
-            continue
-        if row["status"] != "found":
-            _set(c, "apart", f"its homepage: {row['status']}" + (f" ({row['reason']})" if row.get("reason") else ""))
-            continue
-        name = publisher_name(row["publisher"], words)
-        pub = known.tax.publisher([name, row["publisher"]])
-        if pub is None:
-            try:
-                pub = keyrule.publisher_part(name)
-            except keyrule.KeyRuleError:
-                _set(c, "apart", "the publisher its homepage names is outside the Latin script, so no key (TK2)")
-                continue
-            if pub not in known.tax.publishers and pub not in publishers:
-                same = without_words.get(pub, [])
-                near = [k for k in known.tax.publishers if pub.startswith(k + "-") or k.startswith(pub + "-")]
-                if len(same) == 1:
-                    pub = same[0]
-                elif same or near:
-                    _set(c, "apart", "the key of the publisher its homepage names is close to a key in TAX, so one "
-                                     f"publisher or two is a check by hand: {pub}, {', '.join(sorted(same or near)[:3])}")
-                    continue
-            if pub not in known.tax.publishers and pub not in publishers:
-                if not c.homepage.startswith("https://"):
-                    _set(c, "apart", "its homepage is no https address, so it is no source of a new publisher (TE1)")
-                    continue
-                publishers[pub] = {"name": keyrule.without_legal_form(name) or name, "page": c.homepage}
-        c.publisher = pub
-        place(c, pub, "the publisher its homepage names")
+        waiting.append((c, owner))
+    found_first = lambda co: ((found_on or {}).get(co[0].homepage, {}).get("status") != "found", co[0].token)
+    for c, owner in sorted(waiting, key=found_first):  # first the casks that make a publisher
+        from_found(c, owner)
     by_token = {c.token: c for c in casks}
     for c in variants:
         first = by_token[c.base]
