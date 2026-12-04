@@ -1,11 +1,13 @@
-key: my-company-legal-name/netfox-detective
-publisher: my-company-legal-name
+key: brno-university-of-technology/netfox-detective
+publisher: brno-university-of-technology
 name: Netfox.Detective
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BUT/NetfoxDetective
+second_source: https://netfox.fit.vutbr.cz/Download.en.html
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BUT/NetfoxDetective
 identifiers:
 - winget: BUT.NetfoxDetective
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BUT/NetfoxDetective
-aliases: []
+aliases:
+- my-company-legal-name/netfox-detective
