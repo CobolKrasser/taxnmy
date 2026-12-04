@@ -1896,3 +1896,15 @@ decisions:
   by: the PO, as maintainer
   product: xiaomi/poco-m2-pro
   now: xiaomi/redmi-note-10-lite
+- publisher: google
+  rule: remove
+  subject: google/play-games-on-pc
+  decision: remove
+  date: '2026-12-04'
+  reason: An environment to run Android games on a PC, no device.
+  by: the PO, as maintainer
+  name: Google Play Games on PC
+  removed_publisher: google
+  path: products/google/play-games-on-pc.yaml
+  sources:
+  - https://storage.googleapis.com/play_public/supported_devices.csv
