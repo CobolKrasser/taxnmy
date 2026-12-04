@@ -1,0 +1,24 @@
+key: lifx/switch
+publisher: feit-electric
+brand: lifx
+name: LIFX Switch
+kind: device
+source: https://on.dcl.csa-iot.org/dcl/model/models/5155/115
+versions:
+  source: https://on.dcl.csa-iot.org/dcl/model/versions/5155/115
+identifiers:
+- matter: 1423:0073
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5155/115
+- matter: 1423:0074
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5155/116
+- matter: 1423:00E3
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5155/227
+- matter: 1423:00E4
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5155/228
+- matter: 1423:0168
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5155/360
+- matter: 1423:0059
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5155/89
+aliases:
+- feit-electric/lifx-switch
+- lifx/lifx-switch
