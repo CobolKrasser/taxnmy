@@ -177,6 +177,23 @@ class HomebrewTest(unittest.TestCase):
         self.assertEqual(by["bolt"].outcome, "apart")
         self.assertIn("https", by["bolt"].reason)
 
+    def test_a_found_name_close_to_a_key_in_tax(self):
+        """A key in TAX without the words of the file is the same publisher; a key that only begins
+        like one in TAX makes no new publisher: one or two is a check by hand."""
+        write(self.root, "publishers/zed-team.yaml", "key: zed-team\nname: Zed Team\nsource: https://team.example/zed\naliases: []\n")
+        path = self.found([
+            {"homepage": "https://zed.example/", "status": "found", "publisher": "Zed", "quote": "© Zed"},
+            {"homepage": "https://acme.example/saw", "status": "found", "publisher": "Acme Europe", "quote": "© Acme Europe"},
+        ])
+        casks = [cask("pad", "Pad", "https://zed.example/"), cask("saw", "Saw", "https://acme.example/saw")]
+        self.casks.write_text(json.dumps(casks))
+        got = homebrew.run(self.casks, self.tmp / "out", self.root, found=path)
+        by = {c.token: c for c in got["casks"]}
+        self.assertEqual((by["pad"].outcome, by["pad"].product), ("taken-in", "zed-team/pad"))
+        self.assertEqual(by["saw"].outcome, "apart")
+        self.assertIn("check by hand", by["saw"].reason)
+        self.assertEqual(got["publishers"], {})
+
     def test_the_quote_must_stand_on_the_page(self):
         page = "Home  Pricing\n© 2026   Zed Labs Ltd. All rights reserved."
         ok = homebrew.check({"homepage": "h", "publisher": "Zed Labs Ltd.", "quote": "© 2026 Zed Labs Ltd."}, page)
@@ -192,6 +209,7 @@ class HomebrewTest(unittest.TestCase):
         words = homebrew.load_words()
         self.assertEqual(homebrew.publisher_name("The Rocket Developers", words), "Rocket")
         self.assertEqual(homebrew.publisher_name("Rocket.org", words), "Rocket")
+        self.assertEqual(homebrew.publisher_name("Rocket Inc. and/or its affiliates", words), "Rocket Inc.")
         self.assertEqual(homebrew.publisher_name("Team", words), "Team", "a name that is only such a word stays")
         self.assertEqual(homebrew.publisher_name("Rocket Team", {}), "Rocket Team", "no words, no change")
 

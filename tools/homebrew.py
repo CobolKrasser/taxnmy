@@ -258,6 +258,13 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
     variants = []
     tokens = {c.token for c in casks}
     publishers: dict[str, dict] = {}  # new publishers: key -> {name, page}
+    words = load_words() if words is None else words
+    drop = {w.lower() for w in words.get("words") or []}
+    without_words: dict[str, list] = defaultdict(list)  # a key in TAX without the words of the file: "rocket-team" is "rocket"
+    for k in known.tax.publishers:
+        bare = "-".join(t for t in k.split("-") if t not in drop)
+        if bare and bare != k:
+            without_words[bare].append(k)
 
     def place(c: Cask, pub: str, whose: str) -> None:
         """The cask at publisher `pub`: the one product of it with its name, else a new product."""
@@ -325,6 +332,15 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
             except keyrule.KeyRuleError:
                 _set(c, "apart", "the publisher its homepage names is outside the Latin script, so no key (TK2)")
                 continue
+            if pub not in known.tax.publishers and pub not in publishers:
+                same = without_words.get(pub, [])
+                near = [k for k in known.tax.publishers if pub.startswith(k + "-") or k.startswith(pub + "-")]
+                if len(same) == 1:
+                    pub = same[0]
+                elif same or near:
+                    _set(c, "apart", "the key of the publisher its homepage names is close to a key in TAX, so one "
+                                     f"publisher or two is a check by hand: {pub}, {', '.join(sorted(same or near)[:3])}")
+                    continue
             if pub not in known.tax.publishers and pub not in publishers:
                 if not c.homepage.startswith("https://"):
                     _set(c, "apart", "its homepage is no https address, so it is no source of a new publisher (TE1)")
@@ -416,7 +432,7 @@ def guard(products: dict, extend: dict, root: Path = ROOT, data: lint.Dataset | 
 
 def report(casks: list[Cask], products: dict, extend: dict, source: str, publishers: dict | None = None) -> str:
     by = Counter(c.outcome for c in casks)
-    reasons = Counter(winget.kind_of(re.sub(r": [a-z0-9-]+/[a-z0-9-]+(, [a-z0-9-]+/[a-z0-9-]+)*$", ": …", c.reason))
+    reasons = Counter(winget.kind_of(re.sub(r": [a-z0-9-]+(/[a-z0-9-]+)?(, [a-z0-9-]+(/[a-z0-9-]+)?)*$", ": …", c.reason))
                       for c in casks if c.reason)
     total = len(casks)
     lines = [f"## Homebrew casks as a filler ({source})", "",
