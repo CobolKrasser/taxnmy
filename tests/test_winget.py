@@ -175,6 +175,21 @@ class WingetTest(unittest.TestCase):
         self.assertEqual(len(outcomes), len(PACKAGES))
 
 
+    def test_the_apart_list(self):
+        self.run_round()
+        lines = (self.tmp / "out/apart.csv").read_text(encoding="utf-8").splitlines()
+        self.assertEqual(lines[0], "winget_id,outcome,reason,product,publisher,name,page")
+        self.assertEqual(sorted(line.split(",")[0] for line in lines[1:]), ["Han.Zi", "Mail.Only"])
+        self.assertTrue(all(line.split(",")[2] for line in lines[1:]), "every line has its reason")
+
+    def test_the_apart_list_holds_what_is_left_for_later(self):
+        got, _ = self.run_round(scope="known")
+        lines = (self.tmp / "out/apart.csv").read_text(encoding="utf-8").splitlines()[1:]
+        later = [p.id for p in got["packages"] if p.outcome == "later"]
+        self.assertTrue(later)
+        self.assertTrue(set(later) <= {line.split(",")[0] for line in lines})
+
+
 class AliasTest(unittest.TestCase):
     """TAX-72, criterion 7: a round looks a publisher up on key and alias first. Three legal names from the
     decision list of TAX-72, whose keys are aliases after the build, come out at the brand name and make no

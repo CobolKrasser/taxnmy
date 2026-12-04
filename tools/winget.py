@@ -26,12 +26,14 @@ lint reports a lookalike as a signal. The rules name no brand and no product (TG
 
 Without --write the files go to OUT/data. --batch N writes only the Nth batch of at most --size files
 (2,000 by default; a publisher and its products stay in one batch). OUT/outcomes.json holds every
-package with its outcome; OUT/report.md the count per outcome and per reason.
+package with its outcome; OUT/report.md the count per outcome and per reason; OUT/apart.csv every package the
+round does not place (apart or later), with its reason: the work by hand that is left.
 """
 
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import re
 import sys
@@ -354,6 +356,11 @@ def run(dump: Path, out: Path, root: Path = ROOT, scope: str = "all", write: boo
     (out / "report.md").write_text(text, encoding="utf-8")
     (out / "outcomes.json").write_text(json.dumps([{k: v for k, v in asdict(p).items()} for p in packages],
                                                   indent=0, ensure_ascii=False) + "\n", encoding="utf-8")
+    with (out / "apart.csv").open("w", newline="", encoding="utf-8") as f:  # for referee/import/
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["winget_id", "outcome", "reason", "product", "publisher", "name", "page"])
+        w.writerows([p.id, p.outcome, p.reason, p.product, p.publisher, p.name, p.page]
+                    for p in packages if p.outcome in ("apart", "later"))
     (out / "batches.json").write_text(json.dumps([sorted(b) for b in parts], indent=0) + "\n", encoding="utf-8")
     return {"packages": packages, "products": products, "publishers": publishers, "extend": extend,
             "batches": parts, "report": text}
