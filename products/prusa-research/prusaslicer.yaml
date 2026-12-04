@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Prusa3D.PrusaSlicer
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Prusa3D/PrusaSlicer
+- homebrew: prusaslicer
+  source: https://formulae.brew.sh/cask/prusaslicer
+- homebrew: prusaslicer@preview
+  source: https://formulae.brew.sh/cask/prusaslicer@preview
 aliases: []

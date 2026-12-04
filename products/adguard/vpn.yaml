@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: AdGuard.AdGuardVPN
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AdGuard/AdGuardVPN
+- homebrew: adguard-vpn
+  source: https://formulae.brew.sh/cask/adguard-vpn
+- homebrew: adguard-vpn@nightly
+  source: https://formulae.brew.sh/cask/adguard-vpn@nightly
 aliases:
 - adguard-software/adguard-vpn
