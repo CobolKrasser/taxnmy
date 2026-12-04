@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Unity.CLI
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/Unity/CLI
+- homebrew: unity-cli
+  source: https://formulae.brew.sh/cask/unity-cli
 aliases:
 - unity/unity-cli

@@ -10,6 +10,8 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tenable/Nessus
 - cpe: cpe:2.3:a:tenable:nessus
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- homebrew: nessus
+  source: https://formulae.brew.sh/cask/nessus
 aliases:
 - tenable/tenable-nessus
 - tenable-security/nessus

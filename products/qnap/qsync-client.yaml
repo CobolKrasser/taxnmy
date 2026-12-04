@@ -8,6 +8,8 @@ versions:
 identifiers:
 - winget: QNAP.Qsync
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/q/QNAP/Qsync
+- homebrew: qsync-client
+  source: https://formulae.brew.sh/cask/qsync-client
 aliases:
 - qnap-systems/qnap-qsync-client
 - qnap/qnap-qsync-client

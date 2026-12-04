@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Neo4j.Neo4jDesktop
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/Neo4j/Neo4jDesktop
+- homebrew: neo4j-desktop
+  source: https://formulae.brew.sh/cask/neo4j-desktop
 aliases:
 - neo4j/neo4j-desktop

@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: EclipseFoundation.Eclipse.PHP
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EclipseFoundation/Eclipse/PHP
+- homebrew: eclipse-php
+  source: https://formulae.brew.sh/cask/eclipse-php
 aliases:
 - eclipse-foundation/eclipse-ide-for-php-developers

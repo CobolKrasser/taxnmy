@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: Bambulab.Bambustudio
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bambulab/Bambustudio
+- homebrew: bambu-studio
+  source: https://formulae.brew.sh/cask/bambu-studio
+- homebrew: bambu-studio@beta
+  source: https://formulae.brew.sh/cask/bambu-studio@beta
 aliases:
 - bambulab/bambu-studio

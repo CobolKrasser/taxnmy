@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: NoMachine.NoMachine.EnterpriseClient
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/NoMachine/NoMachine/EnterpriseClient
+- homebrew: nomachine-enterprise-client
+  source: https://formulae.brew.sh/cask/nomachine-enterprise-client
 aliases:
 - nomachine/nomachine-enterprise-client

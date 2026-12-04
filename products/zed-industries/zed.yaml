@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: ZedIndustries.Zed
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/z/ZedIndustries/Zed
+- homebrew: zed
+  source: https://formulae.brew.sh/cask/zed
+- homebrew: zed@preview
+  source: https://formulae.brew.sh/cask/zed@preview
 aliases: []

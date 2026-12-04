@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: ente-io.auth-desktop
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/ente-io/auth-desktop
+- homebrew: ente-auth
+  source: https://formulae.brew.sh/cask/ente-auth
 aliases:
 - ente-io/ente-auth

@@ -8,6 +8,10 @@ versions:
 identifiers:
 - winget: OpenShot.OpenShot
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenShot/OpenShot
+- homebrew: openshot-video-editor
+  source: https://formulae.brew.sh/cask/openshot-video-editor
+- homebrew: openshot-video-editor@daily
+  source: https://formulae.brew.sh/cask/openshot-video-editor@daily
 aliases:
 - openshot-studios/openshot-video-editor
 - openshot/openshot-video-editor

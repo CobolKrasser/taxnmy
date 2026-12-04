@@ -8,6 +8,8 @@ versions:
 identifiers:
 - winget: Tableau.Public
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tableau/Public
+- homebrew: tableau-public
+  source: https://formulae.brew.sh/cask/tableau-public
 aliases:
 - tableau-software/tableau-public
 - tableau/tableau-public

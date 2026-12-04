@@ -8,5 +8,11 @@ versions:
 identifiers:
 - winget: Brave.Brave
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/Brave
+- homebrew: brave-browser
+  source: https://formulae.brew.sh/cask/brave-browser
+- homebrew: brave-browser@beta
+  source: https://formulae.brew.sh/cask/brave-browser@beta
+- homebrew: brave-browser@nightly
+  source: https://formulae.brew.sh/cask/brave-browser@nightly
 aliases:
 - brave-software/brave

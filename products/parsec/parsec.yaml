@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Parsec.Parsec
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Parsec/Parsec
+- homebrew: parsec
+  source: https://formulae.brew.sh/cask/parsec
 aliases:
 - parsec-cloud/parsec

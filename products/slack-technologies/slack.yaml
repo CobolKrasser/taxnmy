@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: SlackTechnologies.Slack
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SlackTechnologies/Slack
+- homebrew: slack
+  source: https://formulae.brew.sh/cask/slack
+- homebrew: slack@beta
+  source: https://formulae.brew.sh/cask/slack@beta
 aliases: []

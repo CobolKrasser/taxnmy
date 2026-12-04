@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: CrashPlan.CrashPlan
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CrashPlan/CrashPlan
+- homebrew: crashplan
+  source: https://formulae.brew.sh/cask/crashplan
 aliases:
 - crashplan-group/crashplan

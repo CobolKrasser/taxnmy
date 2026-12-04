@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: EclipseFoundation.Eclipse.Java
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EclipseFoundation/Eclipse/Java
+- homebrew: eclipse-java
+  source: https://formulae.brew.sh/cask/eclipse-java
 aliases:
 - eclipse-foundation/eclipse-ide-for-java-developers

@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: EclipseFoundation.Eclipse.Inst
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EclipseFoundation/Eclipse/Inst
+- homebrew: eclipse-installer
+  source: https://formulae.brew.sh/cask/eclipse-installer
 aliases:
 - eclipse-foundation/eclipse-installer

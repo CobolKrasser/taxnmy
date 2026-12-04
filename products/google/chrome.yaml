@@ -16,4 +16,10 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Chrome/EXE
 - endoflife: chrome
   source: https://endoflife.date/chrome
+- homebrew: google-chrome@beta
+  source: https://formulae.brew.sh/cask/google-chrome@beta
+- homebrew: google-chrome@canary
+  source: https://formulae.brew.sh/cask/google-chrome@canary
+- homebrew: google-chrome@dev
+  source: https://formulae.brew.sh/cask/google-chrome@dev
 aliases: []

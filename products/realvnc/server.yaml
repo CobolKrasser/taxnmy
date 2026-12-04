@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: RealVNC.VNCServer
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/RealVNC/VNCServer
+- homebrew: vnc-server
+  source: https://formulae.brew.sh/cask/vnc-server
 aliases:
 - realvnc/realvnc-server

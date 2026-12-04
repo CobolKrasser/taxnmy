@@ -8,5 +8,13 @@ versions:
 identifiers:
 - winget: Microsoft.Edge
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Edge
+- homebrew: microsoft-edge
+  source: https://formulae.brew.sh/cask/microsoft-edge
+- homebrew: microsoft-edge@beta
+  source: https://formulae.brew.sh/cask/microsoft-edge@beta
+- homebrew: microsoft-edge@canary
+  source: https://formulae.brew.sh/cask/microsoft-edge@canary
+- homebrew: microsoft-edge@dev
+  source: https://formulae.brew.sh/cask/microsoft-edge@dev
 aliases:
 - microsoft/microsoft-edge

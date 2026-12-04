@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Figma.Figma
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Figma/Figma
+- homebrew: figma
+  source: https://formulae.brew.sh/cask/figma
+- homebrew: figma@beta
+  source: https://formulae.brew.sh/cask/figma@beta
 aliases: []
