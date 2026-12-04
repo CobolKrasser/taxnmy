@@ -8,4 +8,7 @@ versions:
 identifiers:
 - cpe: cpe:2.3:a:claris:filemaker
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+- homebrew: filemaker-pro
+  source: https://formulae.brew.sh/cask/filemaker-pro
+aliases:
+- claris/filemaker-pro
