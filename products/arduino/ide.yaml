@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: ArduinoSA.IDE.stable
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/ArduinoSA/IDE/stable
+- homebrew: arduino-ide
+  source: https://formulae.brew.sh/cask/arduino-ide
+- homebrew: arduino-ide@nightly
+  source: https://formulae.brew.sh/cask/arduino-ide@nightly
 aliases:
 - arduino/arduino-ide

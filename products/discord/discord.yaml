@@ -12,4 +12,12 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Discord/Discord/arm64
 - winget: Discord.Discord.x86
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Discord/Discord/x86
+- homebrew: discord
+  source: https://formulae.brew.sh/cask/discord
+- homebrew: discord@canary
+  source: https://formulae.brew.sh/cask/discord@canary
+- homebrew: discord@development
+  source: https://formulae.brew.sh/cask/discord@development
+- homebrew: discord@ptb
+  source: https://formulae.brew.sh/cask/discord@ptb
 aliases: []

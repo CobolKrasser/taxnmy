@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: DYMO.DYMOConnect
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DYMO/DYMOConnect
+- homebrew: dymo-connect
+  source: https://formulae.brew.sh/cask/dymo-connect
 aliases:
 - dymo/dymo-connect

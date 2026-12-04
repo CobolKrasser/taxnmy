@@ -14,4 +14,8 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/Julialang/Julia
 - winget: Julialang.Juliaup
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/Julialang/Juliaup
+- homebrew: julia-app@lts
+  source: https://formulae.brew.sh/cask/julia-app@lts
+- homebrew: julia-app@nightly
+  source: https://formulae.brew.sh/cask/julia-app@nightly
 aliases: []

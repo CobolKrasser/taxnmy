@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: Unity.UnityHub
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/Unity/UnityHub
+- homebrew: unity-hub
+  source: https://formulae.brew.sh/cask/unity-hub
+- homebrew: unity-hub@beta
+  source: https://formulae.brew.sh/cask/unity-hub@beta
 aliases:
 - unity/unity-hub

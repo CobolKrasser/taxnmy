@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: MongoDB.Compass.Full
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/MongoDB/Compass/Full
+- homebrew: mongodb-compass
+  source: https://formulae.brew.sh/cask/mongodb-compass
+- homebrew: mongodb-compass@beta
+  source: https://formulae.brew.sh/cask/mongodb-compass@beta
 aliases:
 - mongodb/mongodb-compass

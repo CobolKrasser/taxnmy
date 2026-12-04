@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Nvidia.GeForceNow
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/Nvidia/GeForceNow
+- homebrew: nvidia-geforce-now
+  source: https://formulae.brew.sh/cask/nvidia-geforce-now
 aliases:
 - nvidia/nvidia-geforce-now

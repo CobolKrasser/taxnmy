@@ -214,5 +214,13 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Firefox/zh-CN
 - winget: Mozilla.Firefox.zh-TW
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Firefox/zh-TW
+- homebrew: firefox@beta
+  source: https://formulae.brew.sh/cask/firefox@beta
+- homebrew: firefox@developer-edition
+  source: https://formulae.brew.sh/cask/firefox@developer-edition
+- homebrew: firefox@esr
+  source: https://formulae.brew.sh/cask/firefox@esr
+- homebrew: firefox@nightly
+  source: https://formulae.brew.sh/cask/firefox@nightly
 aliases:
 - mozilla/mozilla-firefox

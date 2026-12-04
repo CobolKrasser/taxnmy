@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Termius.Termius
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Termius/Termius
+- homebrew: termius
+  source: https://formulae.brew.sh/cask/termius
+- homebrew: termius@beta
+  source: https://formulae.brew.sh/cask/termius@beta
 aliases: []

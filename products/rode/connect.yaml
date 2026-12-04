@@ -8,6 +8,8 @@ versions:
 identifiers:
 - winget: RODE.Rode-Connect
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/RODE/Rode-Connect
+- homebrew: rode-connect
+  source: https://formulae.brew.sh/cask/rode-connect
 aliases:
 - rode-microphones/rode-connect
 - rode/rode-connect

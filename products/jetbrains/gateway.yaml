@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: JetBrains.Gateway
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JetBrains/Gateway
+- homebrew: jetbrains-gateway
+  source: https://formulae.brew.sh/cask/jetbrains-gateway
 aliases:
 - jetbrains/jetbrains-gateway

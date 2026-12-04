@@ -10,5 +10,9 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/Vivaldi/Vivaldi
 - winget: Vivaldi.Vivaldi.Snapshot
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/Vivaldi/Vivaldi/Snapshot
+- homebrew: vivaldi
+  source: https://formulae.brew.sh/cask/vivaldi
+- homebrew: vivaldi@snapshot
+  source: https://formulae.brew.sh/cask/vivaldi@snapshot
 aliases:
 - vivaldi-technologies/vivaldi

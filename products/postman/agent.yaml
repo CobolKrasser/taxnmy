@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Postman.PostmanAgent
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Postman/PostmanAgent
+- homebrew: postman-agent
+  source: https://formulae.brew.sh/cask/postman-agent
 aliases:
 - postman/postman-agent

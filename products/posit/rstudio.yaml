@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: Posit.RStudio
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Posit/RStudio
+- homebrew: rstudio
+  source: https://formulae.brew.sh/cask/rstudio
+- homebrew: rstudio@daily
+  source: https://formulae.brew.sh/cask/rstudio@daily
 aliases:
 - posit-software/rstudio

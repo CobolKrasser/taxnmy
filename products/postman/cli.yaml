@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Postman.Postman.CLI
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Postman/Postman/CLI
+- homebrew: postman-cli
+  source: https://formulae.brew.sh/cask/postman-cli
 aliases:
 - postman/postman-cli

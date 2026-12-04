@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: EclipseFoundation.Eclipse.DSL
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EclipseFoundation/Eclipse/DSL
+- homebrew: eclipse-dsl
+  source: https://formulae.brew.sh/cask/eclipse-dsl
 aliases:
 - eclipse-foundation/eclipse-ide-for-java-and-dsl-developers

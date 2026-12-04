@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Yubico.Authenticator
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/y/Yubico/Authenticator
+- homebrew: yubico-authenticator
+  source: https://formulae.brew.sh/cask/yubico-authenticator
 aliases:
 - yubico/yubico-authenticator

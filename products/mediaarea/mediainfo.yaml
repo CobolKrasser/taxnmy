@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: MediaArea.MediaInfo.GUI
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/MediaArea/MediaInfo/GUI
+- homebrew: mediainfo
+  source: https://formulae.brew.sh/cask/mediainfo
 aliases:
 - mediaarea-net/mediainfo

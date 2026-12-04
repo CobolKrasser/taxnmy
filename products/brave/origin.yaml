@@ -8,6 +8,12 @@ versions:
 identifiers:
 - winget: Brave.BraveOrigin
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brave/BraveOrigin
+- homebrew: brave-origin
+  source: https://formulae.brew.sh/cask/brave-origin
+- homebrew: brave-origin@beta
+  source: https://formulae.brew.sh/cask/brave-origin@beta
+- homebrew: brave-origin@nightly
+  source: https://formulae.brew.sh/cask/brave-origin@nightly
 aliases:
 - brave-software/brave-origin
 - brave/brave-origin

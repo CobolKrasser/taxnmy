@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Dropbox.Dropbox
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Dropbox/Dropbox
+- homebrew: dropbox
+  source: https://formulae.brew.sh/cask/dropbox
+- homebrew: dropbox@beta
+  source: https://formulae.brew.sh/cask/dropbox@beta
 aliases: []
