@@ -60,6 +60,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PAGE = sites.value("fillers")["homebrew"]  # where Homebrew describes a cask (referee/sites.yaml, TG4)
 FONT = "font-"
 WORDS = Path(__file__).resolve().parent / "prompts/homebrew-publisher.yaml"  # what a publisher's name sheds
+TWO = re.compile(r"\s(and|&)\s", re.I)  # "Ann and Bob": two parties, or one name with "and" in it
 QUOTE_MISSING, NAME_MISSING = "the quote does not stand on the page", "the name does not stand in the quote"
 CHECKS = (QUOTE_MISSING, NAME_MISSING)  # the reasons of `check`, as against what a reader wrote
 FIELDS = ["homepage", "status", "publisher", "quote", "reason"]  # the file of what was found per homepage
@@ -192,6 +193,7 @@ class Known:
         self.owner_of: dict[str, str] = {}  # a key or alias in TAX -> the key of its product
         self.names: dict[str, dict[str, set]] = defaultdict(lambda: defaultdict(set))
         self.labels: dict[str, set] = defaultdict(set)  # a folded name of a publisher -> its keys
+        self.named: dict[str, set] = defaultdict(set)  # a folded name of a software product -> its keys
         for key, p in self.tax.publishers.items():
             for n in [key, p.get("name", ""), *(p.get("aliases") or [])]:
                 for folded in (census.fold(n), census.fold_company(n)):
@@ -213,6 +215,8 @@ class Known:
                 for folded in (census.fold(n), census.fold(f"{pubname} {n}")):
                     if folded:
                         self.names[pub][folded].add(key)
+                if census.fold(n):
+                    self.named[census.fold(n)].add(key)
 
     def publisher(self, homepage: str) -> tuple[str | None, str]:
         """(the publisher of the domain of the homepage, the owner as the address shows it)."""
@@ -288,6 +292,13 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
         if key in known.owner_of:
             in_tax(c, "its key is a key or alias in TAX (TK3): the product gets the token", known.owner_of[key])
             return
+        folded = {census.fold(n) for n in (name, c.name, part)} - {""}
+        elsewhere = sorted({k for n in folded for k in known.named.get(n, ())} |
+                           {k for k, p in products.items() if folded & {census.fold(p.name), census.fold(k.split("/")[-1])}})
+        elsewhere = [k for k in elsewhere if not k.startswith(pub + "/")]
+        if elsewhere:  # one key per product: which of them it is, is a check by hand
+            _set(c, "apart", "its name stands on a product in TAX already: " + ", ".join(elsewhere[:3]))
+            return
         prod = products.setdefault(key, Product(key=key, publisher=pub, name=name))
         prod.members.append(c)
         _set(c, "taken-in", "", key)
@@ -327,6 +338,9 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
                                      f"publisher or two is a check by hand: {pub}, {', '.join(sorted(same or near)[:3])}")
                     return
             if pub not in known.tax.publishers and pub not in publishers:
+                if TWO.search(name):
+                    _set(c, "apart", "the name its homepage names may be two parties in one: a check by hand")
+                    return
                 if not c.homepage.startswith("https://"):
                     _set(c, "apart", "its homepage is no https address, so it is no source of a new publisher (TE1)")
                     return
@@ -383,6 +397,8 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
             in_tax(c, "a variant of a cask whose product is in TAX (TP3): it gets the token", base)
     for prod in products.values():
         prod.members.sort(key=lambda c: (c.base != c.token, c.token))
+    used = {p.publisher for p in products.values()}
+    publishers = {k: v for k, v in publishers.items() if k in used}  # a new publisher without a new product: none
     return products, dict(extend), publishers
 
 

@@ -175,7 +175,29 @@ class HomebrewTest(unittest.TestCase):
         by = {c.token: c for c in got["casks"]}
         self.assertEqual(got["publishers"]["zed"]["name"], "Zed", "a trademark sign is no part of a name")
         self.assertEqual(by["bolt"].outcome, "apart")
-        self.assertIn("https", by["bolt"].reason)
+        self.assertEqual(by["bolt"].reason,
+                         "its homepage is no https address, so it is no source of a new publisher (TE1)",
+                         "the round itself holds it back, not only the lint after it")
+
+    def test_a_name_on_a_product_of_another_publisher(self):
+        """One key per product: a new product whose name stands on a product of another publisher stays
+        apart, and a new publisher without a new product is not made."""
+        write(self.root, "publishers/bolt.yaml", "key: bolt\nname: Bolt\nsource: https://bolt.example/\naliases: []\n")
+        write(self.root, "products/bolt/pad.yaml", "key: bolt/pad\npublisher: bolt\nname: Pad\nkind: software\n"
+              "source: https://bolt.example/pad\nversions:\n  source: https://bolt.example/pad/notes\naliases: []\n")
+        path = self.found([
+            {"homepage": "https://zed.example/", "status": "found", "publisher": "Zed Labs", "quote": "© Zed Labs"},
+            {"homepage": "https://two.example/", "status": "found", "publisher": "Ann and Bob", "quote": "© Ann and Bob"},
+        ])
+        casks = [cask("pad", "Pad", "https://zed.example/"), cask("quill", "Quill", "https://two.example/")]
+        self.casks.write_text(json.dumps(casks))
+        got = homebrew.run(self.casks, self.tmp / "out", self.root, found=path)
+        by = {c.token: c for c in got["casks"]}
+        self.assertEqual(by["pad"].outcome, "apart")
+        self.assertEqual(by["pad"].reason, "its name stands on a product in TAX already: bolt/pad")
+        self.assertEqual(by["quill"].outcome, "apart")
+        self.assertIn("two parties", by["quill"].reason)
+        self.assertEqual(got["publishers"], {}, "no new publisher without a product")
 
     def test_a_new_publisher_also_takes_the_casks_on_its_domain(self):
         """What a second round would place by the domain of a new publisher, the first round places too."""
