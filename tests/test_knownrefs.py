@@ -97,6 +97,10 @@ ROWS = [
     # a rename whose other name another product carries
     cpe("cpe:2.3:a:oldco:comet2", "Oldco Comet2", ["cpe:2.3:a:acme:comet2"]),
     cpe("cpe:2.3:a:acme:comet2", "Acme Comet2"),
+    # a page that two products came from, named by one CPE: it would go onto both
+    cpe("cpe:2.3:a:acme:vega", "Acme Vega", refs=["https://acme.example/vega"]),
+    # a page of a product that carries another CPE already
+    cpe("cpe:2.3:a:acme:sirius", "Acme Sirius", refs=["https://acme.example/sirius"]),
     # a title equal to a product's name: a proposal only
     cpe("cpe:2.3:a:acme:nebula", "Acme Nebula"),
 ]
@@ -125,6 +129,10 @@ class KnownRefsTest(unittest.TestCase):
         self.write("products/acme/quasar.yaml", product("acme/quasar", "https://acme.example/q"))
         self.write("products/acme/comet2.yaml", product("acme/comet2", "https://acme.example/c2", ids(("cpe", "cpe:2.3:a:acme:comet2"))))
         self.write("products/zed/comet2.yaml", product("zed/comet2", "https://zed.example/c2", ids(("cpe", "cpe:2.3:a:oldco:comet2"))))
+        self.write("products/acme/vega.yaml", product("acme/vega", "https://acme.example/vega"))
+        self.write("products/acme/vega-pro.yaml", product("acme/vega-pro", "https://acme.example/vega"))
+        self.write("products/acme/sirius.yaml", product("acme/sirius", "https://acme.example/sirius",
+                                                        ids(("cpe", "cpe:2.3:a:acme:sirius_old"))))
         self.write("products/acme/nebula.yaml", product("acme/nebula", "https://acme.example/nebula"))
         path = self.tmp / "dict.tar.gz"
         path.write_bytes(dictionary(ROWS))
@@ -194,6 +202,20 @@ class KnownRefsTest(unittest.TestCase):
     def test_dictionary_page_link(self):
         self.assertEqual([i["cpe"] for i in self.added("products/acme/pulsar.yaml")], ["cpe:2.3:a:acme:pulsar"])
         self.assertNotIn("products/acme/quasar.yaml", self.result["add"])
+
+    def test_reference_never_goes_onto_two_products(self):
+        self.assertNotIn("products/acme/vega.yaml", self.result["add"])
+        self.assertNotIn("products/acme/vega-pro.yaml", self.result["add"])
+        self.assertEqual(self.reasons("products/acme/vega.yaml")["cpe:2.3:a:acme:vega"],
+                         "it would go onto more than one product: products/acme/vega-pro.yaml, products/acme/vega.yaml")
+        added = [knownrefs.same(k, v) for new, _ in self.result["add"].values() for i in new
+                 for k, v in i.items() if k != "source"]
+        self.assertEqual(len(added), len(set(added)))
+
+    def test_page_adds_no_cpe_to_a_product_with_another(self):
+        self.assertNotIn("products/acme/sirius.yaml", self.result["add"])
+        self.assertEqual(self.reasons("products/acme/sirius.yaml")["cpe:2.3:a:acme:sirius"],
+                         "the product carries another CPE")
 
     def test_name_alone_is_a_proposal(self):
         self.assertNotIn("products/acme/nebula.yaml", self.result["add"])
