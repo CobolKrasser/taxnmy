@@ -193,7 +193,7 @@ class Known:
         self.owner_of: dict[str, str] = {}  # a key or alias in TAX -> the key of its product
         self.names: dict[str, dict[str, set]] = defaultdict(lambda: defaultdict(set))
         self.labels: dict[str, set] = defaultdict(set)  # a folded name of a publisher -> its keys
-        self.named: dict[str, set] = defaultdict(set)  # a folded name of a software product -> its keys
+        self.named: dict[str, set] = defaultdict(set)  # a folded name of any product -> its keys
         for key, p in self.tax.publishers.items():
             for n in [key, p.get("name", ""), *(p.get("aliases") or [])]:
                 for folded in (census.fold(n), census.fold_company(n)):
@@ -207,6 +207,9 @@ class Known:
             for ident in d.get("identifiers") or []:
                 if "homebrew" in ident:
                     self.homebrew[str(ident["homebrew"])] = key
+            for n in [d.get("name", ""), key.split("/")[-1], *[a.split("/")[-1] for a in d.get("aliases") or []]]:
+                if census.fold(n):
+                    self.named[census.fold(n)].add(key)
             if d.get("kind") != "software":
                 continue
             pub = d.get("publisher") or f.parent.name
@@ -215,8 +218,6 @@ class Known:
                 for folded in (census.fold(n), census.fold(f"{pubname} {n}")):
                     if folded:
                         self.names[pub][folded].add(key)
-                if census.fold(n):
-                    self.named[census.fold(n)].add(key)
 
     def publisher(self, homepage: str) -> tuple[str | None, str]:
         """(the publisher of the domain of the homepage, the owner as the address shows it)."""
