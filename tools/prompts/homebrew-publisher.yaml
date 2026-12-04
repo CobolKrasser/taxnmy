@@ -1,0 +1,6 @@
+# What tools/homebrew.py takes away from the name of a publisher that a homepage gives, before it looks
+# for that publisher in TAX on key and alias, and before it makes the key of a new one. A name that is
+# only one of these words stays as it is.
+words: [Team, Developers, contributors]   # a group of people, not a name: "The Rocket Developers"
+endings: [.org]                           # a site, not a name: "Rocket.org"
+leading: [The]                            # what is left of "The Rocket Developers" without the words

@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
 """Homebrew casks as a filler: the casks of `cask.json` become products in TAX, or a reference on a
-product TAX has, in one round, with no AI call. A cask names no publisher. Only a cask whose homepage
-lies on the domain of a publisher TAX knows is placed; the publisher is then that one.
+product TAX has, in one round, with no AI call. A cask names no publisher. A cask whose homepage lies
+on the domain of a publisher TAX knows goes to that publisher. For any other cask the publisher comes
+from the found file (--found): per homepage the name a reader took from the page, with a quote of
+the page that shows it (tools/prompts/homebrew-publisher.md). `check` keeps a name only when its quote
+stands on the page and the name stands in the quote; the file keeps what was found, so that a second
+round reads no page and asks no one. That name is first looked up in TAX on key and alias, without the
+words of tools/prompts/homebrew-publisher.yaml ("The Rocket Developers" is Rocket); a name TAX does not
+know becomes a new publisher with the homepage as its source.
 
 Which casks the round reads: the living ones. A font (`font-…`) is no software, and a cask that is
 deprecated or disabled gets no updates; they are left out and not counted.
@@ -12,17 +18,18 @@ Per cask one outcome with a reason (TR9):
                that product gets the token as a `homebrew` identifier and changes no further
     taken-in   it becomes a product of the publisher of its domain, or part of one: a variant of a
                cask (`@beta`, `@nightly`, a language) is the product of the cask it is a variant of
-    apart      its homepage lies on a site with many owners, so the domain names no publisher; more
-               than one product of the publisher fits its name; no key can be made from it (TK2);
-               or the lint finds an error in its file
-    later      the domain of its homepage is the domain of no publisher in TAX: the publisher is
-               still to be found
+    apart      its homepage lies on a site with many owners, so the domain names no publisher; the
+               found file names no publisher for its homepage (not found, unreadable, forbidden by
+               robots.txt, refused); more than one product of the publisher fits its name; no key
+               can be made from it (TK2); or the lint finds an error in its file
+    later      the domain of its homepage is the domain of no publisher in TAX, and the found file
+               has no row for its homepage
 
 The page of the cask (`fillers.homebrew` in referee/sites.yaml) is the source of a new product and
 of its versions. The rules name no brand and no product (TG4).
 
     python tools/homebrew.py --casks cask.json --out OUT
-    python tools/homebrew.py --casks cask.json --out OUT --write
+    python tools/homebrew.py --casks cask.json --found FOUND.csv --out OUT --write
 
 Without --write the files go to OUT/data. OUT/outcomes.json holds every cask with its outcome;
 OUT/report.md the count per outcome and per reason; OUT/apart.csv every cask the round does not
@@ -52,6 +59,10 @@ import winget  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 PAGE = sites.value("fillers")["homebrew"]  # where Homebrew describes a cask (referee/sites.yaml, TG4)
 FONT = "font-"
+WORDS = Path(__file__).resolve().parent / "prompts/homebrew-publisher.yaml"  # what a publisher's name sheds
+QUOTE_MISSING, NAME_MISSING = "the quote does not stand on the page", "the name does not stand in the quote"
+CHECKS = (QUOTE_MISSING, NAME_MISSING)  # the reasons of `check`, as against what a reader wrote
+FIELDS = ["homepage", "status", "publisher", "quote", "reason"]  # the file of what was found per homepage
 
 
 @dataclass
@@ -111,6 +122,60 @@ def base_name(name: str) -> str:
     out = re.sub(r"\s*[(\[][^)\]]*[)\]]\s*$", "", name).strip()
     out = winget.base_name(out or name, "")
     return out or name
+
+
+def load_words(path: Path = WORDS) -> dict:
+    return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+
+
+def publisher_name(name: str, words: dict | None = None) -> str:
+    """The name a page gives, without the words that only say it is a group of people or a site
+    (`words` in tools/prompts/homebrew-publisher.yaml): "The Rocket Developers" is "Rocket"."""
+    words = load_words() if words is None else words
+    out = keyrule.without_trademark(winget.without_email(name or "")).strip()
+    for end in words.get("endings") or []:
+        if out.lower().endswith(end.lower()) and len(out) > len(end):
+            out = out[: -len(end)].strip()
+    drop = {w.lower() for w in words.get("words") or []}
+    kept = [w for w in out.split() if w.lower() not in drop]
+    lead = {w.lower() for w in words.get("leading") or []}
+    if len(kept) > 1 and kept[0].lower() in lead:
+        kept = kept[1:]
+    return " ".join(kept).strip(" ,;:-") or out
+
+
+def _plain(text: str) -> str:
+    return re.sub(r"\s+", " ", text or "").strip()
+
+
+def check(answer: dict, text: str) -> dict:
+    """A row of the found file for one homepage from a reader's answer and the text of the page. The
+    quote must stand in the text, and the name in the quote; else the publisher counts as not found."""
+    row = {"homepage": answer.get("homepage", ""), "status": "not found", "publisher": "", "quote": "",
+           "reason": answer.get("reason") or ""}
+    name, quote = (answer.get("publisher") or "").strip(), (answer.get("quote") or "").strip()
+    if not name:
+        return row
+    row.update(publisher=name, quote=quote)
+    if not quote or _plain(quote) not in _plain(text):
+        row.update(status="not found", reason=QUOTE_MISSING)
+    elif census.fold(name) not in census.fold(quote):
+        row.update(status="not found", reason=NAME_MISSING)
+    else:
+        row.update(status="found", reason="")
+    return row
+
+
+def read_found(path: Path) -> dict[str, dict]:
+    with path.open(encoding="utf-8", newline="") as f:
+        return {r["homepage"]: r for r in csv.DictReader(f)}
+
+
+def write_found(path: Path, rows: list[dict]) -> None:
+    with path.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, FIELDS, lineterminator="\n")
+        w.writeheader()
+        w.writerows(sorted(({k: r.get(k, "") for k in FIELDS} for r in rows), key=lambda r: r["homepage"]))
 
 
 def _set(c: Cask, outcome: str, reason: str = "", product: str = "") -> None:
@@ -173,9 +238,12 @@ class Known:
         return found
 
 
-def plan(casks: list[Cask], root: Path = ROOT) -> tuple[dict, dict]:
-    """(products by key, products in TAX by key: the casks whose token they get). Every cask gets its
-    outcome here or in `guard` (the lint)."""
+def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
+         words: dict | None = None) -> tuple[dict, dict, dict]:
+    """(products by key, products in TAX by key: the casks whose token they get, new publishers by key:
+    {name, page}). Every cask gets its outcome here or in `guard` (the lint). `found_on` holds per
+    homepage what a reader found on it (`read_found`); without it a cask whose domain no publisher has
+    waits."""
     known = Known(root)
     products: dict[str, Product] = {}
     extend: dict[str, list] = defaultdict(list)
@@ -189,6 +257,34 @@ def plan(casks: list[Cask], root: Path = ROOT) -> tuple[dict, dict]:
 
     variants = []
     tokens = {c.token for c in casks}
+    publishers: dict[str, dict] = {}  # new publishers: key -> {name, page}
+
+    def place(c: Cask, pub: str, whose: str) -> None:
+        """The cask at publisher `pub`: the one product of it with its name, else a new product."""
+        name = base_name(c.name)
+        found = known.products(pub, [name, c.name, c.base])
+        if len(found) == 1:
+            in_tax(c, f"the one product of {whose} with its name: it gets the token", next(iter(found)))
+            return
+        if found:
+            _set(c, "apart", f"{len(found)} products of {whose} have its name: " + ", ".join(sorted(found)))
+            return
+        try:
+            part = keyrule.product_part(name, pub)
+        except keyrule.KeyRuleError:
+            _set(c, "apart", "a name outside the Latin script, so no key (TK2)")
+            return
+        key = f"{pub}/{part}"
+        long = keyrule.long_form(key, name)
+        if key not in known.owner_of and long in known.owner_of:
+            key = long
+        if key in known.owner_of:
+            in_tax(c, "its key is a key or alias in TAX (TK3): the product gets the token", known.owner_of[key])
+            return
+        prod = products.setdefault(key, Product(key=key, publisher=pub, name=name))
+        prod.members.append(c)
+        _set(c, "taken-in", "", key)
+
     for c in casks:
         if c.token in on:
             _set(c, "in-tax", "its token is on a product in TAX", on[c.token])
@@ -204,35 +300,38 @@ def plan(casks: list[Cask], root: Path = ROOT) -> tuple[dict, dict]:
                 in_tax(c, "the one product with its name of the publisher that the domain names: it gets the token",
                        next(iter(found)))
                 continue
+        if pub is None and (not owner or "/" in owner):
+            _set(c, "apart", "its homepage lies on a site with many owners: the domain names no publisher")
+            continue
+        if pub is not None:
+            place(c, pub, "the publisher of its domain")
+            continue
+        row = (found_on or {}).get(c.homepage)
+        if row is None:
+            _set(c, "later", "the domain of its homepage is the domain of no publisher in TAX")
+            continue
+        if row["status"] == "not found":
+            own = row.get("reason") if row.get("reason") in CHECKS else ""
+            _set(c, "apart", "its homepage names no publisher" + (f": {own}" if own else ""))
+            continue
+        if row["status"] != "found":
+            _set(c, "apart", f"its homepage: {row['status']}" + (f" ({row['reason']})" if row.get("reason") else ""))
+            continue
+        name = publisher_name(row["publisher"], words)
+        pub = known.tax.publisher([name, row["publisher"]])
         if pub is None:
-            if not owner or "/" in owner:
-                _set(c, "apart", "its homepage lies on a site with many owners: the domain names no publisher")
-            else:
-                _set(c, "later", "the domain of its homepage is the domain of no publisher in TAX")
-            continue
-        name = base_name(c.name) if c.base == c.token else base_name(re.sub(r"@.*$", "", c.name))
-        found = known.products(pub, [name, c.name, c.base])
-        if len(found) == 1:
-            in_tax(c, "the one product of the publisher of its domain with its name: it gets the token", next(iter(found)))
-            continue
-        if found:
-            _set(c, "apart", f"{len(found)} products of the publisher of its domain have its name: " + ", ".join(sorted(found)))
-            continue
-        try:
-            part = keyrule.product_part(name, pub)
-        except keyrule.KeyRuleError:
-            _set(c, "apart", "a name outside the Latin script, so no key (TK2)")
-            continue
-        key = f"{pub}/{part}"
-        long = keyrule.long_form(key, name)
-        if key not in known.owner_of and long in known.owner_of:
-            key = long
-        if key in known.owner_of:
-            in_tax(c, "its key is a key or alias in TAX (TK3): the product gets the token", known.owner_of[key])
-            continue
-        prod = products.setdefault(key, Product(key=key, publisher=pub, name=name))
-        prod.members.append(c)
-        _set(c, "taken-in", "", key)
+            try:
+                pub = keyrule.publisher_part(name)
+            except keyrule.KeyRuleError:
+                _set(c, "apart", "the publisher its homepage names is outside the Latin script, so no key (TK2)")
+                continue
+            if pub not in known.tax.publishers and pub not in publishers:
+                if not c.homepage.startswith("https://"):
+                    _set(c, "apart", "its homepage is no https address, so it is no source of a new publisher (TE1)")
+                    continue
+                publishers[pub] = {"name": keyrule.without_legal_form(name) or name, "page": c.homepage}
+        c.publisher = pub
+        place(c, pub, "the publisher its homepage names")
     by_token = {c.token: c for c in casks}
     for c in variants:
         first = by_token[c.base]
@@ -253,7 +352,7 @@ def plan(casks: list[Cask], root: Path = ROOT) -> tuple[dict, dict]:
             in_tax(c, "a variant of a cask whose product is in TAX (TP3): it gets the token", base)
     for prod in products.values():
         prod.members.sort(key=lambda c: (c.base != c.token, c.token))
-    return products, dict(extend)
+    return products, dict(extend), publishers
 
 
 def with_homebrew(text: str, members: list) -> str:
@@ -271,42 +370,59 @@ def with_homebrew(text: str, members: list) -> str:
     return "".join(lines[:end] + ["identifiers:\n"] + entries + lines[end:])
 
 
-def files_of(products: dict, extend: dict, root: Path = ROOT) -> dict[str, str]:
-    files = {f"products/{k}.yaml": p.text() for k, p in products.items()}
+def publisher_text(key: str, pub: dict) -> str:
+    return yaml.safe_dump({"key": key, "name": pub["name"], "source": pub["page"], "aliases": []},
+                          sort_keys=False, allow_unicode=True, width=200)
+
+
+def files_of(products: dict, extend: dict, root: Path = ROOT, publishers: dict | None = None) -> dict[str, str]:
+    files = {f"publishers/{k}.yaml": publisher_text(k, v) for k, v in (publishers or {}).items()}
+    files.update({f"products/{k}.yaml": p.text() for k, p in products.items()})
     for key, members in extend.items():
         rel = f"products/{key}.yaml"
         files[rel] = with_homebrew((root / rel).read_text(encoding="utf-8"), members)
     return files
 
 
-def guard(products: dict, extend: dict, root: Path = ROOT, data: lint.Dataset | None = None) -> list:
+def guard(products: dict, extend: dict, root: Path = ROOT, data: lint.Dataset | None = None,
+          publishers: dict | None = None) -> list:
     """The lint on everything the round writes, against TAX. Only an error stops a file: its casks are
-    set apart with that finding. Repeated until the lint finds no error."""
+    set apart with that finding, and so is every product of a publisher whose file has one. Repeated
+    until the lint finds no error."""
     data = data or lint.Dataset(root, detailed=set())
+    publishers = publishers if publishers is not None else {}
     apart = []
     while True:
-        files = files_of(products, extend, root)
+        files = files_of(products, extend, root, publishers)
         hit: dict[str, lint.Finding] = {}
         for f in data.check(report=set(files), overrides=files):
             if f.level != "signal":
                 hit.setdefault(f.file, f)
         if not hit:
             return apart
-        for rel, f in sorted(hit.items()):
+        for rel, f in sorted(hit.items(), key=lambda kv: (not kv[0].startswith("publishers/"), kv[0])):
             apart.append(f)
+            if rel.startswith("publishers/"):
+                pub = rel[len("publishers/"):-len(".yaml")]
+                publishers.pop(pub, None)
+                for key in [k for k, p in products.items() if p.publisher == pub]:
+                    for c in products.pop(key).members:
+                        _set(c, "apart", f"its publisher: {f.rule}: {f.message}", key)
+                continue
             key = rel[len("products/"):-len(".yaml")]
             for c in products.pop(key, Product(key, "", "")).members + extend.pop(key, []):
                 _set(c, "apart", f"{f.rule}: {f.message}", key)
 
 
-def report(casks: list[Cask], products: dict, extend: dict, source: str) -> str:
+def report(casks: list[Cask], products: dict, extend: dict, source: str, publishers: dict | None = None) -> str:
     by = Counter(c.outcome for c in casks)
     reasons = Counter(winget.kind_of(re.sub(r": [a-z0-9-]+/[a-z0-9-]+(, [a-z0-9-]+/[a-z0-9-]+)*$", ": …", c.reason))
                       for c in casks if c.reason)
     total = len(casks)
     lines = [f"## Homebrew casks as a filler ({source})", "",
              f"{total:,} living casks (no font, nothing deprecated or disabled). {len(products):,} new products; "
-             f"{len(extend):,} products in TAX get a token. No AI call.", "",
+             f"{len(extend):,} products in TAX get a token; {len(publishers or {}):,} new publishers. "
+             "No AI call: a publisher not known by domain comes from the found file.", "",
              "| outcome | casks | share |", "| --- | ---: | ---: |"]
     for o in ("taken-in", "in-tax", "apart", "later"):
         lines.append(f"| {o} | {by[o]:,} | {by[o] / total:.1%} |" if total else f"| {o} | 0 | |")
@@ -315,17 +431,19 @@ def report(casks: list[Cask], products: dict, extend: dict, source: str) -> str:
     return "\n".join(lines) + "\n"
 
 
-def run(casks_path: Path, out: Path, root: Path = ROOT, write: bool = False) -> dict:
+def run(casks_path: Path, out: Path, root: Path = ROOT, write: bool = False, found: Path | None = None,
+        words: dict | None = None) -> dict:
     casks = read(casks_path)
-    products, extend = plan(casks, root)
-    guard(products, extend, root)
-    files = files_of(products, extend, root)
+    products, extend, publishers = plan(casks, root, read_found(found) if found else None,
+                                        load_words() if words is None else words)
+    guard(products, extend, root, publishers=publishers)
+    files = files_of(products, extend, root, publishers)
     out.mkdir(parents=True, exist_ok=True)
     target = root if write else out / "data"
     for rel, text in files.items():
         (target / rel).parent.mkdir(parents=True, exist_ok=True)
         (target / rel).write_text(text, encoding="utf-8")
-    text = report(casks, products, extend, casks_path.name)
+    text = report(casks, products, extend, casks_path.name, publishers)
     (out / "report.md").write_text(text, encoding="utf-8")
     (out / "outcomes.json").write_text(json.dumps([asdict(c) for c in casks], indent=0, ensure_ascii=False) + "\n",
                                        encoding="utf-8")
@@ -334,7 +452,8 @@ def run(casks_path: Path, out: Path, root: Path = ROOT, write: bool = False) -> 
         w.writerow(["token", "outcome", "reason", "product", "name", "homepage", "page"])
         w.writerows([c.token, c.outcome, c.reason, c.product, c.name, c.homepage, c.page]
                     for c in casks if c.outcome in ("apart", "later"))
-    return {"casks": casks, "products": products, "extend": extend, "files": files, "report": text}
+    return {"casks": casks, "products": products, "extend": extend, "publishers": publishers, "files": files,
+            "report": text}
 
 
 def main(argv=None) -> int:
@@ -343,8 +462,9 @@ def main(argv=None) -> int:
     p.add_argument("--out", required=True)
     p.add_argument("--root", default=str(ROOT))
     p.add_argument("--write", action="store_true", help="write into the dataset (else OUT/data)")
+    p.add_argument("--found", help="per homepage the publisher a reader found, with its quote (CSV)")
     a = p.parse_args(argv)
-    got = run(Path(a.casks), Path(a.out), Path(a.root), a.write)
+    got = run(Path(a.casks), Path(a.out), Path(a.root), a.write, Path(a.found) if a.found else None)
     print(got["report"], end="")
     return 0
 

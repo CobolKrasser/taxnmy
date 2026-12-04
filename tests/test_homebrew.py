@@ -35,6 +35,7 @@ CASKS = [
     cask("anvil", "Anvil", "https://www.acme.example/anvil"),        # the domain names a publisher with this product
     cask("anvil@beta", "Anvil", "https://www.acme.example/anvil"),   # its variant
     cask("saw", "Saw", "https://acme.example/saw"),                   # the domain names a publisher, the product is not there
+    cask("drill2", "Drill", "https://acme.example/drill"),           # the domain names a publisher with two such products
     cask("pad", "Pad", "https://zed.example/"),                        # a domain TAX does not know
     cask("pad@beta", "Pad", "https://zed.example/"),                   # a variant of a cask that waits
     cask("pen", "Pen", "https://github.com/someone/pen"),              # a site with many owners
@@ -89,6 +90,7 @@ class HomebrewTest(unittest.TestCase):
         self.assertEqual(outcome["anvil"], ("in-tax", "acme/anvil"))
         self.assertEqual(outcome["anvil@beta"], ("in-tax", "acme/anvil"))
         self.assertEqual(outcome["saw"][0], "later", "a name of a domain alone makes no product")
+        self.assertEqual(outcome["drill2"][0], "later", "two products fit: no product is chosen")
         self.assertEqual(outcome["pad"][0], "later")
         self.assertEqual(outcome["pad@beta"][0], "later")
         self.assertEqual(outcome["pen"][0], "apart")
@@ -127,7 +129,71 @@ class HomebrewTest(unittest.TestCase):
         self.run_round()
         rows = (self.tmp / "out/apart.csv").read_text().splitlines()
         self.assertEqual(rows[0].split(",")[:3], ["token", "outcome", "reason"])
-        self.assertEqual(sorted(r.split(",")[0] for r in rows[1:]), ["drill", "pad", "pad@beta", "pen", "saw", "zi"])
+        self.assertEqual(sorted(r.split(",")[0] for r in rows[1:]), ["drill", "drill2", "pad", "pad@beta", "pen", "saw", "zi"])
+
+    def test_only_one_fitting_product_gets_the_token(self):
+        """With two products of the publisher that fit, the round links neither: the cask stays apart."""
+        _, by = self.run_round()
+        self.assertEqual(by["drill"].outcome, "apart")
+        self.assertIn("2 products", by["drill"].reason)
+        for key in ("acme/drill", "acme/power-drill"):
+            text = (self.root / f"products/{key}.yaml").read_text()
+            self.assertNotIn("homebrew", text, key)
+
+    def found(self, rows):
+        path = self.tmp / "found.csv"
+        homebrew.write_found(path, rows)
+        return path
+
+    def test_a_publisher_found_on_the_homepage(self):
+        path = self.found([
+            {"homepage": "https://zed.example/", "status": "found", "publisher": "The Zed Labs Developers",
+             "quote": "© 2026 The Zed Labs Developers"},
+            {"homepage": "https://acme.example/saw", "status": "found", "publisher": "Acme Team", "quote": "by Acme Team"},
+            {"homepage": "https://acme.example/drill", "status": "not found", "reason": "no copyright line"},
+        ])
+        got = homebrew.run(self.casks, self.tmp / "out", self.root, found=path)
+        by = {c.token: c for c in got["casks"]}
+        self.assertEqual((by["pad"].outcome, by["pad"].product), ("taken-in", "zed-labs/pad"))
+        self.assertEqual((by["pad@beta"].outcome, by["pad@beta"].product), ("taken-in", "zed-labs/pad"))
+        self.assertEqual(got["publishers"], {"zed-labs": {"name": "Zed Labs", "page": "https://zed.example/"}},
+                         "the name without the words of the file; the homepage is the source")
+        self.assertEqual((by["saw"].outcome, by["saw"].product), ("taken-in", "acme/saw"),
+                         "a name TAX knows on key or alias is that publisher, not a new one")
+        self.assertEqual(by["drill2"].outcome, "apart")
+        self.assertEqual(by["drill2"].reason, "its homepage names no publisher",
+                         "what a reader wrote stays in the found file, not in the reason")
+
+    def test_a_new_publisher_needs_a_name_without_sign_and_an_https_page(self):
+        path = self.found([
+            {"homepage": "https://zed.example/", "status": "found", "publisher": "Zed®", "quote": "© Zed®"},
+            {"homepage": "http://bolt.example/", "status": "found", "publisher": "Bolt", "quote": "by Bolt"},
+        ])
+        casks = [cask("pad", "Pad", "https://zed.example/"), cask("bolt", "Bolt", "http://bolt.example/")]
+        self.casks.write_text(json.dumps(casks))
+        got = homebrew.run(self.casks, self.tmp / "out", self.root, found=path)
+        by = {c.token: c for c in got["casks"]}
+        self.assertEqual(got["publishers"]["zed"]["name"], "Zed", "a trademark sign is no part of a name")
+        self.assertEqual(by["bolt"].outcome, "apart")
+        self.assertIn("https", by["bolt"].reason)
+
+    def test_the_quote_must_stand_on_the_page(self):
+        page = "Home  Pricing\n© 2026   Zed Labs Ltd. All rights reserved."
+        ok = homebrew.check({"homepage": "h", "publisher": "Zed Labs Ltd.", "quote": "© 2026 Zed Labs Ltd."}, page)
+        self.assertEqual(ok["status"], "found", "spaces are compared as one")
+        made_up = homebrew.check({"homepage": "h", "publisher": "Zed Inc.", "quote": "© Zed Inc."}, page)
+        self.assertEqual(made_up["status"], "not found")
+        other = homebrew.check({"homepage": "h", "publisher": "Acme", "quote": "© 2026 Zed Labs Ltd."}, page)
+        self.assertEqual(other["status"], "not found", "the name must stand in the quote")
+        none = homebrew.check({"homepage": "h", "publisher": None, "quote": None, "reason": "no line"}, page)
+        self.assertEqual((none["status"], none["reason"]), ("not found", "no line"))
+
+    def test_the_words_of_a_name_come_from_the_file(self):
+        words = homebrew.load_words()
+        self.assertEqual(homebrew.publisher_name("The Rocket Developers", words), "Rocket")
+        self.assertEqual(homebrew.publisher_name("Rocket.org", words), "Rocket")
+        self.assertEqual(homebrew.publisher_name("Team", words), "Team", "a name that is only such a word stays")
+        self.assertEqual(homebrew.publisher_name("Rocket Team", {}), "Rocket Team", "no words, no change")
 
     def test_the_code_names_no_site(self):
         code = (REPO / "tools/homebrew.py").read_text()
