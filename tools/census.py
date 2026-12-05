@@ -76,7 +76,7 @@ VERSION_RULES = (
 RANGE_RULES = (
     ("range word", re.compile(r"\b(?:series|family|families|multiple|various|products|models|devices|line[- ]?up|all)\b", re.I)),
     ("wildcard", re.compile(r"(?:\b[\w-]*\d[\w-]*x{1,3}\b|\*|\bx{2,}\b)", re.I)),
-    ("list", re.compile(r",|;| / | & |\band\b|\bor\b", re.I)),
+    ("list", re.compile(r",|;|，|、|；| / | & |\band\b|\bor\b", re.I)),
 )
 
 
