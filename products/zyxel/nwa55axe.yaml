@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/zyxel/nwa55axe
 versions:
   source: https://openwrt.org/toh/zyxel/nwa55axe
+identifiers:
+- cpe: cpe:2.3:h:zyxel:nwa55axe
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nwa55axe&resultsPerPage=1
 aliases: []

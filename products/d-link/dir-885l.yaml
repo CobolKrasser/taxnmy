@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/d-link/dir-885l
 versions:
   source: https://openwrt.org/toh/d-link/dir-885l
+identifiers:
+- cpe: cpe:2.3:h:dlink:dir-885l
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dir-885l&resultsPerPage=1
 aliases: []

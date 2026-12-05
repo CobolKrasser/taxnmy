@@ -5,6 +5,9 @@ kind: device
 source: https://wiki.lineageos.org/devices/quill/variant1/
 versions:
   source: https://wiki.lineageos.org/devices/quill/variant1/
+identifiers:
+- cpe: cpe:2.3:h:nvidia:jetson_tx2
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:nvidia:jetson_tx2&resultsPerPage=1
 aliases:
 - nvidia/jetson-tx2-android-tv
 - nvidia/jetson-tx2-tablet

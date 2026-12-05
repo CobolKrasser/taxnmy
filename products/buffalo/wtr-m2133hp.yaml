@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/buffalo/buffalo_wtr-m2133hp
 versions:
   source: https://openwrt.org/toh/hwdata/buffalo/buffalo_wtr-m2133hp
+identifiers:
+- cpe: cpe:2.3:h:buffalo:wtr-m2133hp
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:buffalo:wtr-m2133hp&resultsPerPage=1
 aliases: []

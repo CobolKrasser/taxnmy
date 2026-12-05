@@ -5,7 +5,9 @@ kind: device
 source: https://endoflife.date/iphone
 versions:
   source: https://endoflife.date/iphone
-identifiers: []
+identifiers:
+- cpe: cpe:2.3:h:apple:iphone_8
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_8&resultsPerPage=1
 aliases: []
 archived:
   source: https://endoflife.date/iphone

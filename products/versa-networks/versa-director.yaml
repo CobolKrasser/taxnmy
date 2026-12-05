@@ -5,4 +5,7 @@ kind: software
 source: https://docs.versa-networks.com/Management_and_Orchestration/Versa_Director
 versions:
   source: https://docs.versa-networks.com/Special:AuthenticationProviders?returntotitle=Getting_Started%2FRelease_Notes
+identifiers:
+- cpe: cpe:2.3:a:versa-networks:versa_director
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:versa-networks:versa_director&resultsPerPage=1
 aliases: []

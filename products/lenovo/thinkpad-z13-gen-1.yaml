@@ -16,5 +16,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3GDK.firmware
 - lvfs: ce5cfa7d-0ce2-4974-b866-a367f9e85481
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3GET.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_z13_gen_1
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_z13_gen_1&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-z16-gen-1

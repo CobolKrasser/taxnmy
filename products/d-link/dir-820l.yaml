@@ -5,4 +5,7 @@ kind: device
 source: https://legacy.us.dlink.com/pages/product.aspx?id=00c2150966b046b58ba95d8ae3a8f73d
 versions:
   source: https://legacyfiles.us.dlink.com/DIR-820L/
+identifiers:
+- cpe: cpe:2.3:h:dlink:dir-820l
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dir-820l&resultsPerPage=1
 aliases: []

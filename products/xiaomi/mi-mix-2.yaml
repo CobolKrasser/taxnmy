@@ -5,5 +5,8 @@ kind: device
 source: https://wiki.lineageos.org/devices/chiron/
 versions:
   source: https://wiki.lineageos.org/devices/chiron/
+identifiers:
+- cpe: cpe:2.3:h:mi:mi_mix_2
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:mi_mix_2&resultsPerPage=1
 aliases:
 - xiaomi/mix-2

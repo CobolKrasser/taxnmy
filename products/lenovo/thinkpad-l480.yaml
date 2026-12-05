@@ -12,5 +12,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0QMV.firmware
 - lvfs: f0fad8e6-0d0c-4743-8ffd-16e0918c998e
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0QET.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_l480
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_l480&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-l580

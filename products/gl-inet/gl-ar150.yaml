@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/gl.inet/gl-ar150
 versions:
   source: https://openwrt.org/toh/gl.inet/gl-ar150
+identifiers:
+- cpe: cpe:2.3:h:gl-inet:gl-ar150
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gl-inet:gl-ar150&resultsPerPage=1
 aliases: []

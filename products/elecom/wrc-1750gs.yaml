@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/elecom/elecom_wrc-1750gs
 versions:
   source: https://openwrt.org/toh/hwdata/elecom/elecom_wrc-1750gs
+identifiers:
+- cpe: cpe:2.3:h:elecom:wrc-1750gs
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:elecom:wrc-1750gs&resultsPerPage=1
 aliases: []

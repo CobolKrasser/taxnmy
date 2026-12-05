@@ -12,5 +12,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/argoproj/argocd
 - endoflife: argo-cd
   source: https://endoflife.date/argo-cd
+- cpe: cpe:2.3:a:argoproj:argo_cd
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:argoproj:argo_cd&resultsPerPage=1
 aliases:
 - argo-project/argocd

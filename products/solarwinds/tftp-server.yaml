@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: SolarWinds.SolarWindsTFTPServer
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SolarWinds/SolarWindsTFTPServer
+- cpe: cpe:2.3:a:solarwinds:tftp_server
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:solarwinds:tftp_server&resultsPerPage=1
 aliases:
 - solarwinds/solarwinds-tftp-server

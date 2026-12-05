@@ -5,5 +5,8 @@ kind: device
 source: https://www.fxc.jp/products/wireless/ae1021_ae1021pe/
 versions:
   source: https://www.fxc.jp/firmware/
+identifiers:
+- cpe: cpe:2.3:h:fxc:ae1021
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:fxc:ae1021&resultsPerPage=1
 aliases:
 - fxc/ae1021pe

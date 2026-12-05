@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1800hp
 versions:
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1800hp
+identifiers:
+- cpe: cpe:2.3:h:nec:aterm_wg1800hp
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:nec:aterm_wg1800hp&resultsPerPage=1
 aliases: []

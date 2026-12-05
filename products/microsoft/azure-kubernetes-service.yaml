@@ -5,5 +5,7 @@ kind: software
 source: https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions
 versions:
   source: https://learn.microsoft.com/en-us/azure/aks/supported-kubernetes-versions
-identifiers: []
+identifiers:
+- cpe: cpe:2.3:a:microsoft:azure_kubernetes_service
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:microsoft:azure_kubernetes_service&resultsPerPage=1
 aliases: []

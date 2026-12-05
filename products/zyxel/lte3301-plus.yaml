@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/zyxel/zyxel_lte3301-plus
 versions:
   source: https://openwrt.org/toh/hwdata/zyxel/zyxel_lte3301-plus
+identifiers:
+- cpe: cpe:2.3:h:zyxel:lte3301-plus
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:lte3301-plus&resultsPerPage=1
 aliases: []

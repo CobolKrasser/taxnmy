@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: 4e1c5927-e848-47af-aaa6-565f6fce997d
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3EET.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_p15v_gen_3
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_p15v_gen_3&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-t15p-gen-3

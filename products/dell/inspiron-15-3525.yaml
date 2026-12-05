@@ -10,5 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi98f80ec8.firmware.LCN
 - lvfs: d33633bd-1e14-40aa-ad34-f645b8c8b82b
   source: https://fwupd.org/lvfs/devices/com.dell.uefid33633bd.firmware
+- cpe: cpe:2.3:h:dell:inspiron_15_3525
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:inspiron_15_3525&resultsPerPage=1
 aliases:
 - dell/vostro-3525

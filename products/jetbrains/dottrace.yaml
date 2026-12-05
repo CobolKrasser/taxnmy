@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: JetBrains.dotTrace
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JetBrains/dotTrace
+- cpe: cpe:2.3:a:jetbrains:dottrace
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:jetbrains:dottrace&resultsPerPage=1
 aliases:
 - jetbrains/jetbrains-dottrace

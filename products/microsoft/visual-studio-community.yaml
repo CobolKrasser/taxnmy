@@ -10,4 +10,6 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VisualStudio/2022/Community
 - winget: Microsoft.VisualStudio.Community
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VisualStudio/Community
+- cpe: cpe:2.3:a:microsoft:visual_studio_community
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:microsoft:visual_studio_community&resultsPerPage=1
 aliases: []

@@ -7,6 +7,9 @@ source: https://wiki.lineageos.org/devices/whyred/
 versions:
   assumed: true
   listed: https://wiki.lineageos.org/devices/whyred/
+identifiers:
+- cpe: cpe:2.3:h:mi:redmi_note_5_pro
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:redmi_note_5_pro&resultsPerPage=1
 aliases:
 - xiaomi/redmi-note-5
 - xiaomi/redmi-note-5-pro

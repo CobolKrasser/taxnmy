@@ -10,5 +10,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Azure/StorageExplorer
 - homebrew: microsoft-azure-storage-explorer
   source: https://formulae.brew.sh/cask/microsoft-azure-storage-explorer
+- cpe: cpe:2.3:a:microsoft:azure_storage_explorer
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:microsoft:azure_storage_explorer&resultsPerPage=1
 aliases:
 - microsoft/microsoft-azure-storage-explorer

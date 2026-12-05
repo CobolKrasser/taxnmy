@@ -5,5 +5,8 @@ kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:h:schneider-electric:modicon_quantum
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:modicon_quantum&resultsPerPage=1
 aliases:
 - schneider-electric-software/modicon-quantum

@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/d-link/d-link_dir-3040_a1
 versions:
   source: https://openwrt.org/toh/hwdata/d-link/d-link_dir-3040_a1
+identifiers:
+- cpe: cpe:2.3:h:dlink:dir-3040
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dir-3040&resultsPerPage=1
 aliases: []

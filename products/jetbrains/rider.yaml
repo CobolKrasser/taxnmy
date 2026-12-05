@@ -12,5 +12,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JetBrains/Rider/EAP
 - homebrew: rider
   source: https://formulae.brew.sh/cask/rider
+- cpe: cpe:2.3:a:jetbrains:rider
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:jetbrains:rider&resultsPerPage=1
 aliases:
 - jetbrains/jetbrains-rider

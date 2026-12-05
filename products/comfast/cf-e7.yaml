@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/comfast/comfast_cf-e7
 versions:
   source: https://openwrt.org/toh/hwdata/comfast/comfast_cf-e7
+identifiers:
+- cpe: cpe:2.3:h:comfast:cf-e7
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:comfast:cf-e7&resultsPerPage=1
 aliases: []

@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/tp-link/tl-wr802n
 versions:
   source: https://openwrt.org/toh/tp-link/tl-wr802n_v4
+identifiers:
+- cpe: cpe:2.3:h:tp-link:tl-wr802n
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:tl-wr802n&resultsPerPage=1
 aliases: []

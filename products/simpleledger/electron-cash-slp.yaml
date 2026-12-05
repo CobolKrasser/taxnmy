@@ -8,6 +8,8 @@ versions:
 identifiers:
 - winget: SimpleLedger.ElectronCashSLP
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SimpleLedger/ElectronCashSLP
+- cpe: cpe:2.3:a:simpleledger:electron-cash-slp
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:simpleledger:electron-cash-slp&resultsPerPage=1
 aliases:
 - electron-cash/electron-cash-slp
 - electron-cash/slp

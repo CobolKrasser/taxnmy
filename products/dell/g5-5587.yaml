@@ -10,6 +10,8 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefie6aaeec2.firmware
 - lvfs: 0b3f0603-7908-41a2-9424-772cb7adee76
   source: https://fwupd.org/lvfs/devices/com.dell.uefi0b3f0603.firmware
+- cpe: cpe:2.3:h:dell:g5_5587
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:g5_5587&resultsPerPage=1
 aliases:
 - dell/g7-7588
 - dell/vostro-7580

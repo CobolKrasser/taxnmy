@@ -8,6 +8,8 @@ versions:
 identifiers:
 - lvfs: 7f981d65-75a1-4a7e-abad-fe43ff251839
   source: https://fwupd.org/lvfs/devices/com.dell.uefi7f981d65.firmware
+- cpe: cpe:2.3:h:dell:latitude_7330
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_7330&resultsPerPage=1
 aliases:
 - dell/latitude-7430
 - dell/latitude-7530

@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: b422e9db-bc3e-47df-bbec-cdbbf0380d73
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP520_P520c.firmware
+- cpe: cpe:2.3:h:lenovo:thinkstation_p520
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p520&resultsPerPage=1
 aliases:
 - lenovo/thinkstation-p520c

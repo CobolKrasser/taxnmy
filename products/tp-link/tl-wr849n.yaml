@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr849n_v4.0_br
 versions:
   source: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr849n_v4.0_br
+identifiers:
+- cpe: cpe:2.3:h:tp-link:tl-wr849n
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:tl-wr849n&resultsPerPage=1
 aliases: []

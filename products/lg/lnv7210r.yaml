@@ -6,6 +6,9 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:h:lg:lnv7210r
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lg:lnv7210r&resultsPerPage=1
 aliases:
 - lg-innotek/lg-lnv7210r
 - lg/lg-lnv7210r

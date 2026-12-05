@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/zyxel/nwa1123-ac
 versions:
   source: https://openwrt.org/toh/zyxel/nwa1123-ac
+identifiers:
+- cpe: cpe:2.3:h:zyxel:nwa1123-ac
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nwa1123-ac&resultsPerPage=1
 aliases: []

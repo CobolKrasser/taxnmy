@@ -10,4 +10,6 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GnuPG/Gpg4win
 - winget: GnuPG.Gpg4win.Beta
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GnuPG/Gpg4win/Beta
+- cpe: cpe:2.3:a:gpg4win:gpg4win
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:gpg4win:gpg4win&resultsPerPage=1
 aliases: []

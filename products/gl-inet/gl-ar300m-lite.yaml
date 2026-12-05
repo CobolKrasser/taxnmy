@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/gl.inet/gl-ar300m_lite
 versions:
   source: https://openwrt.org/toh/gl.inet/gl-ar300m_lite
+identifiers:
+- cpe: cpe:2.3:h:gl-inet:gl-ar300m-lite
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gl-inet:gl-ar300m-lite&resultsPerPage=1
 aliases: []

@@ -8,4 +8,6 @@ versions:
 identifiers:
 - lvfs: 7dd2b461-e454-40c0-98cc-21ce74ee0dda
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP920.firmware
+- cpe: cpe:2.3:h:lenovo:thinkstation_p920
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p920&resultsPerPage=1
 aliases: []

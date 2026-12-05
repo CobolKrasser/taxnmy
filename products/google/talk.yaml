@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Google.Talk
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Talk
+- cpe: cpe:2.3:a:google:talk
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:google:talk&resultsPerPage=1
 aliases:
 - google/google-talk

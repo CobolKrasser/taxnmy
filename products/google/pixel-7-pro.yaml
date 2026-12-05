@@ -5,5 +5,7 @@ kind: device
 source: https://endoflife.date/pixel
 versions:
   source: https://endoflife.date/pixel
-identifiers: []
+identifiers:
+- cpe: cpe:2.3:h:google:pixel_7_pro
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:google:pixel_7_pro&resultsPerPage=1
 aliases: []

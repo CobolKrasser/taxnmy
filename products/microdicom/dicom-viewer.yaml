@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: MicroDicom.DICOMViewer
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/MicroDicom/DICOMViewer
+- cpe: cpe:2.3:a:microdicom:dicom_viewer
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:microdicom:dicom_viewer&resultsPerPage=1
 aliases:
 - microdicom/microdicom-dicom-viewer

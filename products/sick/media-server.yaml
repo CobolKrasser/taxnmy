@@ -5,4 +5,7 @@ kind: software
 source: https://www.sick.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:a:sick:media_server
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:sick:media_server&resultsPerPage=1
 aliases: []

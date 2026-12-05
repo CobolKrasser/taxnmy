@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/netgear/wnr3500l
 versions:
   source: https://openwrt.org/toh/netgear/wnr3500l
+identifiers:
+- cpe: cpe:2.3:h:netgear:wnr3500l
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:wnr3500l&resultsPerPage=1
 aliases: []

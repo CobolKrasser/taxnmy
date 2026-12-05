@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/netgear/srr60
 versions:
   source: https://openwrt.org/toh/netgear/srr60
+identifiers:
+- cpe: cpe:2.3:h:netgear:srr60
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:srr60&resultsPerPage=1
 aliases: []

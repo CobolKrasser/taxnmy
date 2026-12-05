@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/iomega/iconnect
 versions:
   source: https://openwrt.org/toh/iomega/iconnect
+identifiers:
+- cpe: cpe:2.3:h:iomega:iconnect
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:iomega:iconnect&resultsPerPage=1
 aliases: []
