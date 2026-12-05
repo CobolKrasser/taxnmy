@@ -8,4 +8,6 @@ versions:
 identifiers:
 - winget: Microsoft.WindowsAdminCenter
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/WindowsAdminCenter
+- cpe: cpe:2.3:a:microsoft:windows_admin_center
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:microsoft:windows_admin_center&resultsPerPage=1
 aliases: []

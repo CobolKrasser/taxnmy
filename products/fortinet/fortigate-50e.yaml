@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/fortinet/fortinet_fortigate_50e
 versions:
   source: https://openwrt.org/toh/fortinet/fortinet_fortigate_50e
+identifiers:
+- cpe: cpe:2.3:h:fortinet:fortigate_50e
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:fortinet:fortigate_50e&resultsPerPage=1
 aliases: []

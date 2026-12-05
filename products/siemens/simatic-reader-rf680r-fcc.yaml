@@ -8,4 +8,6 @@ versions:
 identifiers:
 - ordernumber: 6GT2811-6AA10-1AA0
   source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-159-13.json
+- cpe: cpe:2.3:h:siemens:simatic_reader_rf680r_fcc
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_reader_rf680r_fcc&resultsPerPage=1
 aliases: []

@@ -12,5 +12,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN25RG.Consumer.firmware
 - lvfs: 99e3fcfb-842a-4c54-8f0e-d55c80e626a3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN25RG.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_x1_yoga_3rd
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x1_yoga_3rd&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-x1yoga3rd

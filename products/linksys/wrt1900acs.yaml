@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/linksys/wrt1900acs
 versions:
   source: https://openwrt.org/toh/linksys/wrt1900acs
+identifiers:
+- cpe: cpe:2.3:h:linksys:wrt1900acs
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:linksys:wrt1900acs&resultsPerPage=1
 aliases: []

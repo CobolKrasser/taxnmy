@@ -8,4 +8,6 @@ versions:
 identifiers:
 - ordernumber: PAS600
   source: https://www.se.com/.well-known/csaf/2026/sevd-2026-132-04.json
+- cpe: cpe:2.3:h:schneider-electric:ecostruxure_panel_server_pas600
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:ecostruxure_panel_server_pas600&resultsPerPage=1
 aliases: []

@@ -10,5 +10,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/GoogleDrive
 - homebrew: google-drive
   source: https://formulae.brew.sh/cask/google-drive
+- cpe: cpe:2.3:a:google:google_drive
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:google:google_drive&resultsPerPage=1
 aliases:
 - google/google-drive

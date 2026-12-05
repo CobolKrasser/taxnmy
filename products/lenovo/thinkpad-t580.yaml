@@ -14,5 +14,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN27ETxxP.firmware
 - lvfs: ae82a157-cc81-419a-88e4-a983a76075db
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN27RG.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_t580
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t580&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-p52s

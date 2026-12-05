@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/i-o_data/i-o_data_wn-ac1167dgr
 versions:
   source: https://openwrt.org/toh/hwdata/i-o_data/i-o_data_wn-ac1167dgr
+identifiers:
+- cpe: cpe:2.3:h:iodata:wn-ac1167dgr
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:iodata:wn-ac1167dgr&resultsPerPage=1
 aliases: []

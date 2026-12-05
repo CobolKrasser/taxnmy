@@ -10,4 +10,6 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mailbird/Mailbird
 - homebrew: mailbird
   source: https://formulae.brew.sh/cask/mailbird
+- cpe: cpe:2.3:a:getmailbird:mailbird
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:getmailbird:mailbird&resultsPerPage=1
 aliases: []

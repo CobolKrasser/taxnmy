@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: GNU.Emacs
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GNU/Emacs
+- cpe: cpe:2.3:a:gnu:emacs
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:gnu:emacs&resultsPerPage=1
 aliases:
 - gnu/gnu-emacs

@@ -10,5 +10,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JetBrains/Gateway
 - homebrew: jetbrains-gateway
   source: https://formulae.brew.sh/cask/jetbrains-gateway
+- cpe: cpe:2.3:a:jetbrains:gateway
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:jetbrains:gateway&resultsPerPage=1
 aliases:
 - jetbrains/jetbrains-gateway

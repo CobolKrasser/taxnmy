@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/kpn/kpn_experia-wifi
 versions:
   source: https://openwrt.org/toh/hwdata/kpn/kpn_experia-wifi
+identifiers:
+- cpe: cpe:2.3:h:kpn:experia_wifi
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:kpn:experia_wifi&resultsPerPage=1
 aliases: []

@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: f9241bf7-b0a8-4f8b-a224-a7dfbf35cb35
   source: https://fwupd.org/lvfs/devices/com.dell.uefif9241bf7.firmware
+- cpe: cpe:2.3:h:dell:xps_17_9710
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_17_9710&resultsPerPage=1
 aliases:
 - dell/precision-5760

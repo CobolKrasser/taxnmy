@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/d-link/d-link_dsl-2750b_b1_eu
 versions:
   source: https://openwrt.org/toh/hwdata/d-link/d-link_dsl-2750b_b1_eu
+identifiers:
+- cpe: cpe:2.3:h:dlink:dsl-2750b
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dsl-2750b&resultsPerPage=1
 aliases: []

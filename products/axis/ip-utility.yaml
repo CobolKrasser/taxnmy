@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: AXIS.AxisIPUtility
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AXIS/AxisIPUtility
+- cpe: cpe:2.3:a:axis:ip_utility
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:axis:ip_utility&resultsPerPage=1
 aliases:
 - axis-communications/axis-ip-utility

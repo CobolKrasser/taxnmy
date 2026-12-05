@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/i-o_data/wn-ac1600dgr
 versions:
   source: https://openwrt.org/toh/i-o_data/wn-ac1600dgr
+identifiers:
+- cpe: cpe:2.3:h:iodata:wn-ac1600dgr
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:iodata:wn-ac1600dgr&resultsPerPage=1
 aliases: []

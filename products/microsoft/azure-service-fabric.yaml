@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Microsoft.ServiceFabricRuntime
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/ServiceFabricRuntime
+- cpe: cpe:2.3:a:microsoft:azure_service_fabric
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:microsoft:azure_service_fabric&resultsPerPage=1
 aliases:
 - microsoft/microsoft-azure-service-fabric

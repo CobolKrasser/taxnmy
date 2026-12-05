@@ -6,6 +6,9 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
+identifiers:
+- cpe: cpe:2.3:h:lg:q60
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lg:q60&resultsPerPage=1
 aliases:
 - lg/x6-2019
 - lg/lm-x525

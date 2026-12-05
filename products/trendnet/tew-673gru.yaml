@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/trendnet/tew-673gru
 versions:
   source: https://openwrt.org/toh/trendnet/tew-673gru
+identifiers:
+- cpe: cpe:2.3:h:trendnet:tew-673gru
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:trendnet:tew-673gru&resultsPerPage=1
 aliases: []

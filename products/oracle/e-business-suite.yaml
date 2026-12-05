@@ -5,5 +5,8 @@ kind: software
 source: https://www.oracle.com/applications/ebusiness/
 versions:
   source: https://www.oracle.com/applications/ebusiness/
+identifiers:
+- cpe: cpe:2.3:a:oracle:e-business_suite
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:oracle:e-business_suite&resultsPerPage=1
 aliases:
 - oracle/oracle-e-business-suite

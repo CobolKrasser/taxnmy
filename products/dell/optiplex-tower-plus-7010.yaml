@@ -8,6 +8,8 @@ versions:
 identifiers:
 - lvfs: 5b31a4ce-e65a-4c06-bad4-75092605e26b
   source: https://fwupd.org/lvfs/devices/com.dell.uefi5b31a4ce.firmware
+- cpe: cpe:2.3:h:dell:optiplex_tower_plus_7010
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_tower_plus_7010&resultsPerPage=1
 aliases:
 - dell/optiplex-micro-plus-7010
 - dell/optiplex-sff-plus-7010

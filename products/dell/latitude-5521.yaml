@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: 9a5fa06d-540d-47e6-82d5-23925be4a00d
   source: https://fwupd.org/lvfs/devices/com.dell.uefi9a5fa06d.firmware
+- cpe: cpe:2.3:h:dell:latitude_5521
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5521&resultsPerPage=1
 aliases:
 - dell/precision-3561

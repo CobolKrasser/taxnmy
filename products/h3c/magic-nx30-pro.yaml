@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/h3c/magic_nx30_pro
 versions:
   source: https://openwrt.org/toh/h3c/magic_nx30_pro
+identifiers:
+- cpe: cpe:2.3:h:h3c:magic_nx30_pro
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:h3c:magic_nx30_pro&resultsPerPage=1
 aliases: []

@@ -8,6 +8,8 @@ versions:
 identifiers:
 - lvfs: f40156b6-6c8c-4e72-91b0-ba272435792a
   source: https://fwupd.org/lvfs/devices/com.dell.uefif40156b6.firmware
+- cpe: cpe:2.3:h:dell:inspiron_5401
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:inspiron_5401&resultsPerPage=1
 aliases:
 - dell/inspiron-5501
 - dell/vostro-5401

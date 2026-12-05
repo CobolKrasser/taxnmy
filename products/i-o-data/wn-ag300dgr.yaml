@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/i-o_data/i-o_data_wn-ag300dgr
 versions:
   source: https://openwrt.org/toh/hwdata/i-o_data/i-o_data_wn-ag300dgr
+identifiers:
+- cpe: cpe:2.3:h:iodata:wn-ag300dgr
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:iodata:wn-ag300dgr&resultsPerPage=1
 aliases: []

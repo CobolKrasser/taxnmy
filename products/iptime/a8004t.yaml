@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/iptime/a8004t
 versions:
   source: https://openwrt.org/toh/iptime/a8004t
+identifiers:
+- cpe: cpe:2.3:h:iptime:a8004t
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:iptime:a8004t&resultsPerPage=1
 aliases: []

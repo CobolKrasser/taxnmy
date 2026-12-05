@@ -8,4 +8,6 @@ versions:
 identifiers:
 - winget: Google.Picasa
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Picasa
+- cpe: cpe:2.3:a:google:picasa
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:google:picasa&resultsPerPage=1
 aliases: []

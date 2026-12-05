@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: b9870160-dd98-4ab8-a855-a3e8e5e30978
   source: https://fwupd.org/lvfs/devices/com.dell.uefib9870160.firmware
+- cpe: cpe:2.3:h:dell:precision_7560
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_7560&resultsPerPage=1
 aliases:
 - dell/precision-7760

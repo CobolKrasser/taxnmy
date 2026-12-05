@@ -10,4 +10,6 @@ identifiers:
   source: https://cert-portal.siemens.com/productcert/csaf/ssa-712929.json
 - ordernumber: 6ES7515-2RN03-0AB0
   source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-222-07.json
+- cpe: cpe:2.3:h:siemens:simatic_s7-1500_cpu_1515r-2_pn
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-1500_cpu_1515r-2_pn&resultsPerPage=1
 aliases: []

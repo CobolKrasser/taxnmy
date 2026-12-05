@@ -8,4 +8,6 @@ versions:
 identifiers:
 - ordernumber: '1040571'
   source: https://www.sick.com/.well-known/csaf/white/2019/sca-2019-0001.json
+- cpe: cpe:2.3:h:sick:msc800
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:msc800&resultsPerPage=1
 aliases: []

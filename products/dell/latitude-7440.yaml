@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: 3e06aaf0-61c3-4893-be91-fd068c084149
   source: https://fwupd.org/lvfs/devices/com.dell.uefi3e06aaf0.firmware
+- cpe: cpe:2.3:h:dell:latitude_7440
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_7440&resultsPerPage=1
 aliases:
 - dell/latitude-7640

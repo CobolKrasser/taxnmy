@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/iptime/iptime_a1004ns
 versions:
   source: https://openwrt.org/toh/hwdata/iptime/iptime_a1004ns
+identifiers:
+- cpe: cpe:2.3:h:iptime:a1004ns
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:iptime:a1004ns&resultsPerPage=1
 aliases: []

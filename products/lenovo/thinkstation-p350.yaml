@@ -12,4 +12,6 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.P350.ME.firmware
 - lvfs: a47b7a6b-8f51-4fd2-9676-2a1b495df6cd
   source: https://fwupd.org/lvfs/devices/com.lenovo.P350.TPM.firmware
+- cpe: cpe:2.3:h:lenovo:thinkstation_p350
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p350&resultsPerPage=1
 aliases: []

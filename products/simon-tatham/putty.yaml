@@ -8,5 +8,11 @@ versions:
 identifiers:
 - winget: PuTTY.PuTTY
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/PuTTY/PuTTY
+- cpe: cpe:2.3:a:putty:putty
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:putty:putty&resultsPerPage=1
+- cpe: cpe:2.3:a:simon_tatham:putty
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:simon_tatham:putty&resultsPerPage=1
+- cpe: cpe:2.3:a:greenend:putty
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:greenend:putty&resultsPerPage=1
 aliases:
 - putty/putty

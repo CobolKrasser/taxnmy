@@ -5,5 +5,8 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.dell.uefi3b49e317.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi3b49e317.firmware
+identifiers:
+- cpe: cpe:2.3:h:dell:inspiron_15_3515
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:inspiron_15_3515&resultsPerPage=1
 aliases:
 - dell/vostro-3515

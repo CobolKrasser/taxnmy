@@ -5,5 +5,8 @@ kind: software
 source: https://www.adobe.com/acrobat.html
 versions:
   source: https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/index.html
+identifiers:
+- cpe: cpe:2.3:a:adobe:acrobat
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:adobe:acrobat&resultsPerPage=1
 aliases:
 - adobe/adobe-acrobat
