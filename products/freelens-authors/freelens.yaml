@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Freelensapp.Freelens
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Freelensapp/Freelens
+- homebrew: freelens
+  source: https://formulae.brew.sh/cask/freelens
+- homebrew: freelens@nightly
+  source: https://formulae.brew.sh/cask/freelens@nightly
 aliases: []

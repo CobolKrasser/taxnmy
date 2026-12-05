@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: ONLYOFFICE.DesktopEditors
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/ONLYOFFICE/DesktopEditors
-aliases: []
+- homebrew: onlyoffice
+  source: https://formulae.brew.sh/cask/onlyoffice
+aliases:
+- ascensio-system-sia/onlyoffice

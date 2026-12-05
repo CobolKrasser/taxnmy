@@ -5,4 +5,7 @@ kind: software
 source: https://skia.org/
 versions:
   source: https://skia.googlesource.com/skia/+/main/RELEASE_NOTES.md
+identifiers:
+- cpe: cpe:2.3:a:google:skia
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:google:skia&resultsPerPage=1
 aliases: []

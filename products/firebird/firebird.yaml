@@ -14,5 +14,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FirebirdProject/Firebird/4
 - winget: FirebirdProject.Firebird.5
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FirebirdProject/Firebird/5
+- cpe: cpe:2.3:a:firebirdsql:firebird
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:firebirdsql:firebird&resultsPerPage=1
 aliases:
 - firebird-project/firebird

@@ -62,5 +62,19 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/IBM/Semeru/8/JDK
 - winget: IBM.Semeru.8.JRE
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/IBM/Semeru/8/JRE
+- homebrew: semeru-jdk-open
+  source: https://formulae.brew.sh/cask/semeru-jdk-open
+- homebrew: semeru-jdk-open@11
+  source: https://formulae.brew.sh/cask/semeru-jdk-open@11
+- homebrew: semeru-jdk-open@17
+  source: https://formulae.brew.sh/cask/semeru-jdk-open@17
+- homebrew: semeru-jdk-open@21
+  source: https://formulae.brew.sh/cask/semeru-jdk-open@21
+- homebrew: semeru-jdk-open@25
+  source: https://formulae.brew.sh/cask/semeru-jdk-open@25
+- homebrew: semeru-jdk-open@8
+  source: https://formulae.brew.sh/cask/semeru-jdk-open@8
 aliases:
 - ibm/ibm-semeru-runtime-open-edition
+- ibm/semeru-runtime-jdk-open-edition
+- ibm/ibm-semeru-runtime-jdk-open-edition

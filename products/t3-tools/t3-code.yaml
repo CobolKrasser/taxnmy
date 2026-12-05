@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: T3Tools.T3Code
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/T3Tools/T3Code
+- homebrew: t3-code
+  source: https://formulae.brew.sh/cask/t3-code
+- homebrew: t3-code@nightly
+  source: https://formulae.brew.sh/cask/t3-code@nightly
 aliases: []

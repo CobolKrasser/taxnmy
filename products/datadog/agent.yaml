@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Datadog.Agent
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Datadog/Agent
+- homebrew: datadog-agent
+  source: https://formulae.brew.sh/cask/datadog-agent
 aliases:
 - datadog/datadog-agent

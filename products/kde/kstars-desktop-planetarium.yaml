@@ -10,4 +10,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/KStars
 - winget: KDE.KStars.AppX
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/KStars/AppX
-aliases: []
+- homebrew: kstars
+  source: https://formulae.brew.sh/cask/kstars
+aliases:
+- kde/kstars

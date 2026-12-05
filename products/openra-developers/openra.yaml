@@ -10,4 +10,8 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenRA/OpenRA/Playtest
 - winget: OpenRA.OpenRA.Release
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenRA/OpenRA/Release
+- homebrew: openra
+  source: https://formulae.brew.sh/cask/openra
+- homebrew: openra@playtest
+  source: https://formulae.brew.sh/cask/openra@playtest
 aliases: []

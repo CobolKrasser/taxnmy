@@ -14,4 +14,8 @@ identifiers:
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:openbao:openbao&resultsPerPage=1
 - winget: OpenBao.OpenBao
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenBao/OpenBao
+- purl: pkg:docker/openbao/openbao
+  source: https://endoflife.date/openbao
+- purl: pkg:docker/openbao/openbao-ubi
+  source: https://endoflife.date/openbao
 aliases: []

@@ -8,4 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:a:nixos:nix
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:nixos:nix&resultsPerPage=1
+- purl: pkg:docker/nixos/nix
+  source: https://endoflife.date/nix
+- purl: pkg:github/NixOS/nix
+  source: https://endoflife.date/nix
 aliases: []

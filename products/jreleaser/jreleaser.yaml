@@ -20,4 +20,10 @@ identifiers:
   source: https://github.com/endoflife-date/endoflife.date/blob/master/products/jreleaser.md
 - winget: JReleaser.jreleaser
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JReleaser/jreleaser
+- purl: pkg:docker/jreleaser/jreleaser-alpine
+  source: https://endoflife.date/jreleaser
+- purl: pkg:docker/jreleaser/jreleaser-slim
+  source: https://endoflife.date/jreleaser
+- purl: pkg:docker/jreleaser/jreleaser-ubi
+  source: https://endoflife.date/jreleaser
 aliases: []

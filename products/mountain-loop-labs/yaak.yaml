@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Yaak.app
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/y/Yaak/app
+- homebrew: yaak
+  source: https://formulae.brew.sh/cask/yaak
+- homebrew: yaak@beta
+  source: https://formulae.brew.sh/cask/yaak@beta
 aliases: []

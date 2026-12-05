@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Atlassian.Sourcetree
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Atlassian/Sourcetree
+- homebrew: sourcetree
+  source: https://formulae.brew.sh/cask/sourcetree
+- homebrew: sourcetree@beta
+  source: https://formulae.brew.sh/cask/sourcetree@beta
 aliases: []

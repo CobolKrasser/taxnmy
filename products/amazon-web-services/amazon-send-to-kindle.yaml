@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Amazon.SendToKindle
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Amazon/SendToKindle
-aliases: []
+- homebrew: send-to-kindle
+  source: https://formulae.brew.sh/cask/send-to-kindle
+aliases:
+- amazon-web-services/send-to-kindle

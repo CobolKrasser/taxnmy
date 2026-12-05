@@ -5,4 +5,7 @@ kind: software
 source: https://starlette.dev/
 versions:
   source: https://starlette.dev/release-notes/
+identifiers:
+- cpe: cpe:2.3:a:encode:starlette
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:encode:starlette&resultsPerPage=1
 aliases: []

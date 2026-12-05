@@ -5,5 +5,8 @@ kind: software
 source: https://www.paessler.com/prtg/history/stable
 versions:
   source: https://www.paessler.com/prtg/history/stable
+identifiers:
+- cpe: cpe:2.3:a:paessler:prtg_network_monitor
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:paessler:prtg_network_monitor&resultsPerPage=1
 aliases:
 - paessler/paessler-prtg-network-monitor

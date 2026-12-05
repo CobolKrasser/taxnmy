@@ -5,5 +5,8 @@ kind: software
 source: https://imagemagick.org/
 versions:
   source: https://imagemagick.org/download/
+identifiers:
+- cpe: cpe:2.3:a:imagemagick:imagemagick
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:imagemagick:imagemagick&resultsPerPage=1
 aliases:
 - imagemagick-studio/imagemagick

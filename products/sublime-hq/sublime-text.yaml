@@ -14,5 +14,9 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SublimeHQ/SublimeText/4/Dev
 - winget: SublimeHQ.SublimeText.3.Portable
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SublimeHQ/SublimeText/3/Portable
+- homebrew: sublime-text
+  source: https://formulae.brew.sh/cask/sublime-text
+- homebrew: sublime-text@dev
+  source: https://formulae.brew.sh/cask/sublime-text@dev
 aliases:
 - sublimehq/sublime-text

@@ -12,4 +12,10 @@ identifiers:
   source: https://github.com/endoflife-date/endoflife.date/blob/master/products/opensuse.md
 - endoflife: opensuse
   source: https://endoflife.date/opensuse
+- cpe: cpe:2.3:o:novell:opensuse
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:novell:opensuse&resultsPerPage=1
+- cpe: cpe:2.3:o:novell:leap
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:novell:leap&resultsPerPage=1
+- cpe: cpe:2.3:o:opensuse_project:leap
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:opensuse_project:leap&resultsPerPage=1
 aliases: []

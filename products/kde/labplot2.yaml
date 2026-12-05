@@ -10,4 +10,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/LabPlot
 - winget: KDE.LabPlot.AppX
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/LabPlot/AppX
-aliases: []
+- homebrew: labplot
+  source: https://formulae.brew.sh/cask/labplot
+aliases:
+- kde/labplot

@@ -12,4 +12,8 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/RocketChat/RocketChat
 - homebrew: rocket-chat
   source: https://formulae.brew.sh/cask/rocket-chat
+- purl: pkg:docker/rocketchat/rocket.chat
+  source: https://endoflife.date/rocket-chat
+- purl: pkg:github/RocketChat/Rocket.Chat
+  source: https://endoflife.date/rocket-chat
 aliases: []

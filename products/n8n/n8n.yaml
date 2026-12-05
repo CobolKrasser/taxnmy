@@ -5,4 +5,7 @@ kind: software
 source: https://n8n.io/
 versions:
   source: https://docs.n8n.io/changelog
+identifiers:
+- cpe: cpe:2.3:a:n8n:n8n
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:n8n:n8n&resultsPerPage=1
 aliases: []

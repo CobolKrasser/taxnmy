@@ -12,5 +12,9 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Kingsoft/WPSOffice/x64
 - winget: Kingsoft.WPSOffice
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Kingsoft/WPSOffice
+- homebrew: wpsoffice
+  source: https://formulae.brew.sh/cask/wpsoffice
+- homebrew: wpsoffice-cn
+  source: https://formulae.brew.sh/cask/wpsoffice-cn
 aliases:
 - kingsoft-office-software/wps-office

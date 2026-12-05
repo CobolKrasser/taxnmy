@@ -5,4 +5,7 @@ kind: software
 source: https://www.progress.com/network-monitoring
 versions:
   source: https://docs.progress.com/category/whatsupgold-documentation
+identifiers:
+- cpe: cpe:2.3:a:progress:whatsup_gold
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:progress:whatsup_gold&resultsPerPage=1
 aliases: []

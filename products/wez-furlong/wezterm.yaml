@@ -10,4 +10,8 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/wez/wezterm
 - winget: wez.wezterm.nightly
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/wez/wezterm/nightly
+- homebrew: wezterm
+  source: https://formulae.brew.sh/cask/wezterm
+- homebrew: wezterm@nightly
+  source: https://formulae.brew.sh/cask/wezterm@nightly
 aliases: []

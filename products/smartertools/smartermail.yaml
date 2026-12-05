@@ -5,4 +5,7 @@ kind: software
 source: https://www.smartertools.com/smartermail/business-email-server
 versions:
   source: https://www.smartertools.com/smartermail/release-notes/current
+identifiers:
+- cpe: cpe:2.3:a:smartertools:smartermail
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:smartertools:smartermail&resultsPerPage=1
 aliases: []
