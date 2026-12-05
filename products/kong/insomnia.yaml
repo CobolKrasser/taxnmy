@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Insomnia.Insomnia
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/Insomnia/Insomnia
+- homebrew: insomnia
+  source: https://formulae.brew.sh/cask/insomnia
+- homebrew: insomnia@alpha
+  source: https://formulae.brew.sh/cask/insomnia@alpha
 aliases: []

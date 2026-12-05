@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Scribus.Scribus
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Scribus/Scribus
+- homebrew: scribus
+  source: https://formulae.brew.sh/cask/scribus
+- homebrew: scribus@devel
+  source: https://formulae.brew.sh/cask/scribus@devel
 aliases: []

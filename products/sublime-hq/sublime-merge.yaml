@@ -12,5 +12,9 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SublimeHQ/SublimeMerge/Dev
 - winget: SublimeHQ.SublimeMerge.Portable
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SublimeHQ/SublimeMerge/Portable
+- homebrew: sublime-merge
+  source: https://formulae.brew.sh/cask/sublime-merge
+- homebrew: sublime-merge@dev
+  source: https://formulae.brew.sh/cask/sublime-merge@dev
 aliases:
 - sublimehq/sublime-merge

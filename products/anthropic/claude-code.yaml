@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Anthropic.ClaudeCode
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Anthropic/ClaudeCode
+- homebrew: claude-code
+  source: https://formulae.brew.sh/cask/claude-code
+- homebrew: claude-code@latest
+  source: https://formulae.brew.sh/cask/claude-code@latest
 aliases: []
