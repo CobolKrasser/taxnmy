@@ -14,6 +14,11 @@ the key of its publisher is close to a key in TAX, or that name may hold two par
 decided file (--decided) when it has a line for it (tools/prompts/homebrew-same.md): the product in
 TAX it is gets its token; another way of writing a publisher in TAX becomes an alias of it; of two
 parties the one the quote shows is the publisher. A cask the reader could not decide stays apart.
+Three kinds of line come from a check of the outcome, not from the question: `own-product` (the
+cask is a product its publisher in TAX has under another name: that product gets its token),
+`publisher` with `other` (the publisher in TAX with that key is another party than the homepage
+names: the cask stays apart), and `close-key` with `same-without-alias` (the same publisher, but
+its key on the homepage is too common to become an alias, as a first name).
 
 Which casks the round reads: the living ones. A font (`font-…`) is no software, and a cask that is
 deprecated or disabled gets no updates; they are left out and not counted.
@@ -286,6 +291,15 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
 
     def place(c: Cask, pub: str, whose: str) -> None:
         """The cask at publisher `pub`: the one product of it with its name, else a new product."""
+        checked = decided.get(c.token) or {}
+        if checked.get("publisher", {}).get("verdict") == "other" and checked["publisher"].get("key") == pub:
+            _set(c, "apart", "the publisher in TAX with this key is another party than its homepage names")
+            return
+        own = checked.get("own-product", {})
+        if own.get("verdict") == "same" and known.owner_of.get(own.get("key")) == own.get("key") \
+                and own["key"].startswith(pub + "/"):
+            in_tax(c, "the product of its publisher in TAX that it is under another name: it gets the token", own["key"])
+            return
         name = base_name(c.name)
         found = known.products(pub, [name, c.name, c.base])
         if len(found) == 1:
@@ -362,8 +376,9 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
                 near = [k for k in known.tax.publishers if pub.startswith(k + "-") or k.startswith(pub + "-")]
                 if len(same) == 1:
                     pub = same[0]
-                elif close.get("verdict") == "same" and close.get("key") in same + near:
-                    aliases[close["key"]].add(pub)  # another way of writing a publisher in TAX: its alias
+                elif close.get("verdict") in ("same", "same-without-alias") and close.get("key") in same + near:
+                    if close["verdict"] == "same":  # not a key too common to point at one party, as a first name
+                        aliases[close["key"]].add(pub)  # another way of writing a publisher in TAX: its alias
                     pub = close["key"]
                 elif (same or near) and close.get("verdict") != "other":
                     _set(c, "apart", "the key of the publisher its homepage names is close to a key in TAX, so one "
