@@ -1,5 +1,6 @@
 """Homebrew casks as a filler: tools/homebrew.py on a small made-up cask list and dataset, without network."""
 
+import csv
 import json
 import shutil
 import sys
@@ -229,6 +230,65 @@ class HomebrewTest(unittest.TestCase):
         self.assertEqual(by["saw"].outcome, "apart")
         self.assertIn("check by hand", by["saw"].reason)
         self.assertEqual(got["publishers"], {})
+
+    def decided(self, rows):
+        path = self.tmp / "decided.csv"
+        with path.open("w", newline="") as f:
+            w = csv.DictWriter(f, ["token", "group", "verdict", "key", "publisher", "reason"])
+            w.writeheader()
+            w.writerows(rows)
+        return path
+
+    def test_what_a_reader_decided_for_a_check_by_hand(self):
+        """A product in TAX it is gets the token; another way of writing a publisher in TAX becomes its alias;
+        of two parties the one the quote shows becomes the publisher; unsure stays apart."""
+        write(self.root, "publishers/bolt.yaml", "key: bolt\nname: Bolt\nsource: https://bolt.example/\naliases: []\n")
+        write(self.root, "products/bolt/pad.yaml", "key: bolt/pad\npublisher: bolt\nname: Pad\nkind: software\n"
+              "source: https://bolt.example/pad\nversions:\n  source: https://bolt.example/pad/notes\naliases: []\n")
+        found = self.found([
+            {"homepage": "https://zed.example/", "status": "found", "publisher": "Zed Labs", "quote": "© Zed Labs"},
+            {"homepage": "https://acme.example/saw", "status": "found", "publisher": "Acme Europe", "quote": "© Acme Europe"},
+            {"homepage": "https://two.example/", "status": "found", "publisher": "Quill Ltd & Ann Smith",
+             "quote": "© Quill Ltd & Ann Smith"},
+            {"homepage": "https://ink.example/", "status": "found", "publisher": "Ink Co", "quote": "© Ink Co"},
+        ])
+        decided = self.decided([
+            {"token": "pad", "group": "same-name", "verdict": "same", "key": "bolt/pad", "reason": "same maker"},
+            {"token": "saw", "group": "close-key", "verdict": "same", "key": "acme", "reason": "legal name"},
+            {"token": "quill", "group": "two-parties", "verdict": "party", "publisher": "Quill Ltd", "reason": "the firm"},
+            {"token": "pad-ink", "group": "same-name", "verdict": "unsure", "reason": "cannot tell"},
+        ])
+        casks = [cask("pad", "Pad", "https://zed.example/"), cask("saw", "Saw", "https://acme.example/saw"),
+                 cask("quill", "Quill", "https://two.example/"), cask("pad-ink", "Pad", "https://ink.example/")]
+        self.casks.write_text(json.dumps(casks))
+        got = homebrew.run(self.casks, self.tmp / "out", self.root, found=found, decided=decided, write=True)
+        by = {c.token: c for c in got["casks"]}
+        self.assertEqual((by["pad"].outcome, by["pad"].product), ("in-tax", "bolt/pad"))
+        self.assertEqual((by["saw"].outcome, by["saw"].product), ("taken-in", "acme/saw"))
+        self.assertEqual(yaml.safe_load((self.root / "publishers/acme.yaml").read_text())["aliases"], ["acme-europe"])
+        self.assertEqual((by["quill"].outcome, by["quill"].product), ("taken-in", "quill/quill"))
+        self.assertEqual(by["pad-ink"].outcome, "apart")
+        self.assertIn("could not tell", by["pad-ink"].reason)
+        again = homebrew.run(self.casks, self.tmp / "out", self.root, found=found, decided=decided, write=True)
+        self.assertEqual((again["products"], again["extend"], again["publishers"], again["aliases"]), ({}, {}, {}, {}))
+
+    def test_a_cask_that_waits_for_two_checks(self):
+        """First another way of writing its publisher, then its name on a product of another publisher:
+        a line per check."""
+        write(self.root, "publishers/bolt.yaml", "key: bolt\nname: Bolt\nsource: https://bolt.example/\naliases: []\n")
+        write(self.root, "products/bolt/saw.yaml", "key: bolt/saw\npublisher: bolt\nname: Saw\nkind: software\n"
+              "source: https://bolt.example/saw\nversions:\n  source: https://bolt.example/saw/notes\naliases: []\n")
+        found = self.found([{"homepage": "https://acme.example/saw", "status": "found", "publisher": "Acme Europe",
+                             "quote": "© Acme Europe"}])
+        decided = self.decided([
+            {"token": "saw", "group": "close-key", "verdict": "same", "key": "acme", "reason": "legal name"},
+            {"token": "saw", "group": "same-name", "verdict": "other", "reason": "another maker"},
+        ])
+        self.casks.write_text(json.dumps([cask("saw", "Saw", "https://acme.example/saw")]))
+        got = homebrew.run(self.casks, self.tmp / "out", self.root, found=found, decided=decided)
+        by = {c.token: c for c in got["casks"]}
+        self.assertEqual((by["saw"].outcome, by["saw"].product), ("taken-in", "acme/saw"))
+        self.assertEqual(got["aliases"], {"acme": ["acme-europe"]})
 
     def test_the_quote_must_stand_on_the_page(self):
         page = "Home  Pricing\n© 2026   Zed Labs Ltd. All rights reserved."
