@@ -8,7 +8,7 @@ aerial,same-name,other,,,another product: the candidate is a device
 airdash,close-key,other,,,"another party: Simon Bengtsson is a person, Simon is a different vendor"
 airflow,same-name,other,,,another product: Apache and Stackable Airflow versus an Apple TV app by BitCave
 airserver,close-key,same,app-dynamic,,"same maker: App Dynamic ehf. is App Dynamic with a legal suffix, and its products include AirServer"
-altair-graphql-client,close-key,same,samuel-imolorhe,,"the candidate lists the product Altair GraphQL Client, and the quote names Samuel"
+altair-graphql-client,close-key,same-without-alias,samuel-imolorhe,,"same publisher, but the key of a first name alone would point at every party with that name"
 altserver,same-name,unsure,,,the text does not link AltStore LLC to Riley Testut
 amneziavpn,same-name,same,amneziavpn/amneziavpn,,same product and maker: Amnezia versus AmneziaVPN
 ankerwork,same-name,unsure,,,the text does not link Fantasia Trading LLC to Anker
@@ -41,6 +41,7 @@ cisdem-data-recovery,same-name,other,,,another maker: iTop Data Recovery versus 
 cleanmymac,close-key,same,macpaw,,same firm: MacPaw Way Ltd. is MacPaw with words added
 clockify,same-name,same,coing/clockify,,the candidate source is Clockify/Clockify and the quote says Clockify by CAKE.com
 cloud-pbx,same-name,same,cisco/cloud-pbx,,"the candidate source is Telekom/CloudPBX, matching Deutsche Telekom"
+cloudflare-warp,own-product,same,cloudflare/one-client,,"the WARP client, as winget Cloudflare/Warp"
 cloudflare-warp,same-name,other,,,another product: Warp (terminal) and a FatPipe device
 cmtrace-open,same-name,unsure,,,"the homepage names the product, not a person; the text does not link Adam Gell"
 cocoapacketanalyzer,two-parties,one,,,Daubit & Francke GmbH is one firm name
@@ -141,6 +142,7 @@ grid,same-name,other,,,another product: Grid is a common word and the candidates
 gridtracker2,same-name,same,the-gridtracker-team/gridtracker2,,"same product and maker: GridTracker2 by GridTracker.org, the GridTracker team."
 grok-bot,same-name,same,spacexai/grok-bot,,"same product: Grok Bot at x.ai/bot, candidate source is xAI/GrokBot."
 grok-build,same-name,same,xai/grok-build,,"same product: Grok Build at x.ai/build, candidate source is xAI/GrokBuild."
+grok-build-app,own-product,same,anysphere/cursor,,the cask is named Cursor and comes from the Cursor homepage
 grok-build-app,same-name,other,,,"another maker: the homepage is Cursor by Anysphere, not x.ai."
 headroom,same-name,unsure,,,the text does not link Garm Tech to M-Igashi.
 hermes-desktop,close-key,other,,,Nous (zigbee devices) is a different maker than Nous Research
@@ -184,6 +186,7 @@ local,close-key,other,,,Local Studio is another product than Local
 local,same-name,same,wpengine/local,,same product: the candidate source is Flywheel/Local and the cask is Local by Flywheel
 localsend,same-name,same,tien-do-nam/localsend,,"same product LocalSend, name Tien Nam Do written another way"
 logos,same-name,other,,,candidate is an LG device
+lookingglassstudio,publisher,other,looking-glass,,"the studio comes from the maker of holographic displays, the publisher in TAX is another party"
 lookingglassstudio,same-name,other,,,candidates are other Studio products
 losslesscut,same-name,unsure,,,candidate publisher Chris Huang; text does not link him to Mikael Finstad
 m32-edit,close-key,other,,,MIDAS IT is another firm with other products
@@ -191,6 +194,7 @@ magpie,same-name,unsure,,,candidates are Blinue and dfine magpie; text does not 
 manictime,same-name,same,finkit/manictime,,"same product ManicTime, source is ManicTime/ManicTime"
 material-maker,same-name,same,rodzill4/material-maker,,"same product, source is RodZill4/MaterialMaker, RodZilla on homepage"
 materialcraft,same-name,same,learning-machines/materialcraft,,"source is ArtCraft/MaterialCraft, homepage ArtCraft"
+maxon,own-product,same,maxon/app-installer,,"the Maxon App, as winget Maxon/MaxonApp"
 maxon,same-name,other,,,another maker: candidates are other vendors' apps sharing the word App
 meetingrecorder,same-name,unsure,,,candidate publisher Feridoun is not shown to be Alex Mishin
 memoryanalyzer,close-key,same,eclipse,,Eclipse Foundation AISBL is the name with a word added; alias eclipse-foundation
@@ -229,7 +233,9 @@ onyx,same-name,other,,,all candidates are devices
 openhuman,same-name,same,openhuman/openhuman,,same maker: the source folder TinyHumansAI matches the tinyhumans.ai homepage
 openzfs,close-key,unsure,,,the macOS port project is not shown to be the OpenZFS publisher
 opera,close-key,same,opera,,"Opera Norway is a regional company of Opera, alias opera-software"
+opera,own-product,same,opera/stable,,the stable browser the publisher already has
 opera-gx,close-key,same,opera,,"Opera Norway is a regional company of Opera, and the candidate lists Opera GX"
+opera-gx,own-product,same,opera/gx-stable,,the stable GX browser the publisher already has
 opera-gx,same-name,other,,,another product: the candidates are phone devices
 opgg,same-name,other,,,candidates are other makers' Desktop products
 orange,same-name,same,bioinformatics-laboratory-university-of-ljubljana/orange,,"same maker: University of Ljubljana, source folder UniversityOfLjubljana/Orange"
@@ -258,12 +264,14 @@ quiet,close-key,other,,,"candidate is quiet.md, a different product and source"
 radar,same-name,unsure,,,text does not link Radar publisher to skyhook-io
 raven-reader,same-name,unsure,,,same name but the text does not link the makers
 raycast-glaze,same-name,other,,,the candidate is a device
+readdle-spark,own-product,same,spark-mail/spark-desktop,,the desktop mail app the publisher already has
 readdle-spark,same-name,other,,,candidates are Apache Spark and a Tecno device
 realtek-rtl815x-ethernet,close-key,same,realtek,,Realtek Semiconductor Corp. is Realtek with words added
 renamer,same-name,other,,,another maker: den4b Team versus Mapache Softworks
 reqable,same-name,same,reqqable/reqable,,same name and the source path is Reqable/Reqable
 resilio-sync,same-name,other,,,candidates are other makers' Sync products
 responsively,close-key,same,responsively,,"source is ResponsivelyApp, matching Responsively App"
+responsively,own-product,same,responsively/responsivelyapp,,the app the publisher already has
 restream-chat,same-name,other,,,Chat is a common word; candidates are other makers
 retroarch,same-name,unsure,,,text does not link RetroArch publisher to Libretro
 retroarch-metal,same-name,unsure,,,text does not link RetroArch publisher to Libretro
@@ -291,7 +299,9 @@ shield,same-name,other,,,"another product: both candidates are devices, the cask
 signal,close-key,same,signal-messenger,,"same maker: the candidate publisher lists the product Signal, and the homepage is Signal"
 silo,same-name,unsure,,,"the text names Nevercenter and the candidate is Dave Weaver, with nothing linking them"
 slideshower,same-name,other,,,another maker: the candidate is NordVPN for macOS
+smallstepagent,own-product,same,smallstep/step-agent,,the cask installs step-agent
 smallstepagent,same-name,other,,,none of the candidates is a Smallstep product; they are other firms' agents
+snapmaker-orca,own-product,same,snapmaker/orca-slicer,,the slicer the publisher already has
 snapmaker-orca,same-name,other,,,"another maker: the candidate Orca is from stablyai, the cask is a Snapmaker slicer"
 snipaste,same-name,unsure,,,the text does not link publisher Snipaste to Le Liu
 solar2d,same-name,unsure,,,the text does not link Solar2D LLC to the publisher Corona
@@ -312,6 +322,7 @@ super-productivity,same-name,unsure,,,the text does not link Super Productivity 
 surge,same-name,other,,,another product: the candidate is a device from Hurricane
 tabularis,same-name,unsure,,,the text does not link Tabularis Project to the publisher Debba
 tastytrade,same-name,unsure,,,"the text does not link tastytrade, Inc. to the publisher tastyworks"
+teamspeak-client,own-product,same,teamspeak/3-client,,the cask installs the TeamSpeak 3 client
 teamspeak-client,same-name,other,,,none of the candidate clients is a TeamSpeak product
 tentacle-sync-studio,same-name,other,,,none of the candidate Studio products is a Tentacle Sync product
 the-archive-browser,close-key,same,macpaw,,same maker: MacPaw Way Ltd. is the name MacPaw with a word added
@@ -351,6 +362,7 @@ void,same-name,same,void/void,,"the source of void/void is under GlassDevtools, 
 volanta,same-name,unsure,,,the text does not link Volanta to Orbx Simulation Systems
 wallpaper-wizard,close-key,same,macpaw,,MacPaw Way Ltd. is MacPaw with a word added
 whatsapp,same-name,unsure,,,the text does not link WhatsApp LLC to Meta
+wizcli,publisher,other,wiz,,"the CLI comes from a security firm, the publisher in TAX makes lamps"
 wizcli,same-name,other,,,another product: none of the candidates is a Wiz product
 wiznote,same-name,unsure,,,the text does not link Wuhan Fulin Technology to Beijing Wozhi Technology
 wolfram-engine,close-key,same,wolfram-research,,"Wolfram is Wolfram Research, whose product is Wolfram Engine"
@@ -372,6 +384,7 @@ znote,close-key,other,,,another party: Anthony Lagrede Consulting versus an Anth
 znote,same-name,same,alagrede/znote,,same product name and the maker Anthony Lagrede matches the alagrede source
 zo,close-key,other,,,another party: Zo Computer Company versus Zo with DeepSeek Desktop
 zoom,close-key,same,zoom,,"Zoom Communications is the Zoom firm, alias zoom-video-communications"
+zoom,own-product,same,zoom/workplace,,same client as the product of the publisher
 zoom,same-name,other,,,another product: the candidates are phone devices
 zoom-for-it-admins,close-key,same,zoom,,"Zoom Communications is the Zoom firm, alias zoom-video-communications"
 zotero,same-name,same,corporation-for-digital-scholarship/zotero,,"the source of the candidate is under DigitalScholar/Zotero, the cask's publisher"

@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: Cloudflare.Warp
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/Cloudflare/Warp
+- homebrew: cloudflare-warp
+  source: https://formulae.brew.sh/cask/cloudflare-warp
+- homebrew: cloudflare-warp@beta
+  source: https://formulae.brew.sh/cask/cloudflare-warp@beta
 aliases:
 - cloudflare/cloudflare-one-client
