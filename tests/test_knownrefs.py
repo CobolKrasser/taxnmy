@@ -101,6 +101,15 @@ ROWS = [
     cpe("cpe:2.3:a:acme:vega", "Acme Vega", refs=["https://acme.example/vega"]),
     # a page of a product that carries another CPE already
     cpe("cpe:2.3:a:acme:sirius", "Acme Sirius", refs=["https://acme.example/sirius"]),
+    # the page of software, named by the CPE of the firmware of a device: the part does not fit
+    cpe("cpe:2.3:o:acme:wan_firmware", "Acme WAN Firmware", refs=["https://acme.example/wan"]),
+    # two products of one page, each with a CPE of its own on the page: the page names more than one
+    cpe("cpe:2.3:h:acme:watch_1", "Acme Watch 1", refs=["https://acme.example/watch"]),
+    cpe("cpe:2.3:h:acme:watch_2", "Acme Watch 2", refs=["https://acme.example/watch"]),
+    # proposals on the name alone, judged
+    cpe("cpe:2.3:a:acme:hydra", "Acme Hydra"),
+    cpe("cpe:2.3:h:acme:lyra", "Acme Lyra"),
+    cpe("cpe:2.3:a:acme:draco", "Acme Draco"),
     # a title equal to a product's name: a proposal only
     cpe("cpe:2.3:a:acme:nebula", "Acme Nebula"),
 ]
@@ -133,6 +142,12 @@ class KnownRefsTest(unittest.TestCase):
         self.write("products/acme/vega-pro.yaml", product("acme/vega-pro", "https://acme.example/vega"))
         self.write("products/acme/sirius.yaml", product("acme/sirius", "https://acme.example/sirius",
                                                         ids(("cpe", "cpe:2.3:a:acme:sirius_old"))))
+        self.write("products/acme/wan-controller.yaml", product("acme/wan-controller", "https://acme.example/wan"))
+        for name in ("hydra", "lyra", "draco"):
+            self.write(f"products/acme/{name}.yaml", product(f"acme/{name}", f"https://acme.example/{name}"))
+        for n in ("1", "2"):
+            self.write(f"products/acme/watch-{n}.yaml", product(f"acme/watch-{n}", "https://acme.example/watch").replace(
+                "kind: software", "kind: device"))
         self.write("products/acme/nebula.yaml", product("acme/nebula", "https://acme.example/nebula"))
         path = self.tmp / "dict.tar.gz"
         path.write_bytes(dictionary(ROWS))
@@ -219,8 +234,44 @@ class KnownRefsTest(unittest.TestCase):
 
     def test_name_alone_is_a_proposal(self):
         self.assertNotIn("products/acme/nebula.yaml", self.result["add"])
-        self.assertIn(("products/acme/nebula.yaml", "Nebula", "cpe:2.3:a:acme:nebula", "Acme Nebula", ""),
+        self.assertIn(("products/acme/nebula.yaml", "Nebula", "Acme", "software", "cpe:2.3:a:acme:nebula", "Acme Nebula", ""),
                       self.result["proposals"])
+
+    def test_page_cpe_whose_part_does_not_fit_the_kind(self):
+        self.assertNotIn("products/acme/wan-controller.yaml", self.result["add"])
+        self.assertEqual(self.reasons("products/acme/wan-controller.yaml")["cpe:2.3:o:acme:wan_firmware"],
+                         "the part of the CPE does not fit the kind of the product")
+
+    def test_judged_proposals(self):
+        judged = {("products/acme/hydra.yaml", "cpe:2.3:a:acme:hydra"): ("add", "same program and vendor"),
+                  ("products/acme/lyra.yaml", "cpe:2.3:h:acme:lyra"): ("add", "same name"),
+                  ("products/acme/draco.yaml", "cpe:2.3:a:acme:draco"): ("no", "CPE is the series")}
+        result = knownrefs.plan(self.root, None, self.dictionary, EOL, API, judged)
+        self.assertEqual(result["add"]["products/acme/hydra.yaml"][0],
+                         [{"cpe": "cpe:2.3:a:acme:hydra", "source": API.format(value="cpe:2.3:a:acme:hydra")}])
+        self.assertNotIn("products/acme/lyra.yaml", result["add"])  # judged add, but h on software
+        self.assertNotIn("products/acme/draco.yaml", result["add"])
+        why = {f.value: f.reason for f in result["found"] if f.reason}
+        self.assertEqual(why["cpe:2.3:h:acme:lyra"], "the part of the CPE does not fit the kind of the product")
+        self.assertEqual(why["cpe:2.3:a:acme:draco"], "judged: CPE is the series")
+        left = {p[0] for p in result["proposals"]}
+        self.assertNotIn("products/acme/hydra.yaml", left)
+        self.assertIn("products/acme/nebula.yaml", left)  # not judged: stays a proposal
+
+    def test_judged_add_wins_over_a_page_that_withholds(self):
+        judged = {("products/acme/watch-1.yaml", "cpe:2.3:h:acme:watch_1"): ("add", "same model and vendor")}
+        self.assertEqual(self.reasons("products/acme/watch-1.yaml")["cpe:2.3:h:acme:watch_1"],
+                         "the page names more than one CPE")
+        result = knownrefs.plan(self.root, None, self.dictionary, EOL, API, judged)
+        self.assertEqual([i["cpe"] for i in result["add"]["products/acme/watch-1.yaml"][0]], ["cpe:2.3:h:acme:watch_1"])
+        self.assertNotIn("products/acme/watch-2.yaml", result["add"])
+
+    def test_judged_file(self):
+        path = self.tmp / "judged.csv"
+        path.write_text("file,cpe,verdict,reason\nproducts/acme/hydra.yaml,cpe:2.3:a:acme:hydra,add,same program\n",
+                        encoding="utf-8")
+        self.assertEqual(knownrefs.read_judged(path),
+                         {("products/acme/hydra.yaml", "cpe:2.3:a:acme:hydra"): ("add", "same program")})
 
     def test_only_adds(self):
         for rel, (new, after) in self.result["add"].items():
@@ -248,6 +299,15 @@ class NamesTest(unittest.TestCase):
 
     def test_purl_name(self):
         self.assertEqual(knownrefs.purl_name("pkg:npm/%40acme/core@1.0?x=y#sub"), "pkg:npm/%40acme/core")
+
+    def test_fits(self):
+        self.assertTrue(knownrefs.fits("cpe:2.3:a:acme:tool", "software"))
+        self.assertTrue(knownrefs.fits("cpe:2.3:h:acme:box", "device"))
+        self.assertTrue(knownrefs.fits("cpe:2.3:o:acme:box_firmware", "device"))
+        self.assertTrue(knownrefs.fits("cpe:2.3:o:acme:os", "operating-system"))
+        self.assertFalse(knownrefs.fits("cpe:2.3:o:acme:box_firmware", "software"))
+        self.assertFalse(knownrefs.fits("cpe:2.3:h:acme:box", "software"))
+        self.assertFalse(knownrefs.fits("cpe:2.3:o:acme:os", "device"))
 
     def test_same_product(self):
         self.assertTrue(knownrefs.same_product("cpe:2.3:a:old:tool", "cpe:2.3:a:new:tool"))
