@@ -5,5 +5,8 @@ kind: device
 source: https://www.asus.com/us/networking-iot-servers/wifi-routers/all-series/rt-ax55/
 versions:
   source: https://www.asus.com/supportonly/rt-ax55/helpdesk_bios?model2Name=RT-AX55
+identifiers:
+- cpe: cpe:2.3:o:asus:rt-ax55_firmware
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:asus:rt-ax55_firmware&resultsPerPage=1
 aliases:
 - asus/rt-ax55-routers

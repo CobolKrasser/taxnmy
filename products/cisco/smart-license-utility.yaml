@@ -5,6 +5,9 @@ kind: software
 source: https://www.cisco.com/web/software/286327971/162981/CSLU_Release_Notes.pdf
 versions:
   source: https://www.cisco.com/web/software/286327971/162981/CSLU_Release_Notes.pdf
+identifiers:
+- cpe: cpe:2.3:a:cisco:smart_license_utility
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:cisco:smart_license_utility&resultsPerPage=1
 aliases:
 - cisco/cisco-smart-license-utility
 - cisco/smart-licensing-utility

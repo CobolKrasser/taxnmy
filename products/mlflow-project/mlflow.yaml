@@ -5,4 +5,7 @@ kind: software
 source: https://mlflow.org/
 versions:
   source: https://mlflow.org/releases
+identifiers:
+- cpe: cpe:2.3:a:lfprojects:mlflow
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:lfprojects:mlflow&resultsPerPage=1
 aliases: []

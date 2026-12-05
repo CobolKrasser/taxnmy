@@ -192,5 +192,21 @@ identifiers:
   source: https://github.com/endoflife-date/endoflife.date/blob/master/products/bellsoft-liberica.md
 - purl: pkg:winget/BellSoft.LibericaJDK.19
   source: https://github.com/endoflife-date/endoflife.date/blob/master/products/bellsoft-liberica.md
+- purl: pkg:docker/bellsoft/liberica-openjdk-alpine
+  source: https://endoflife.date/bellsoft-liberica
+- purl: pkg:docker/bellsoft/liberica-openjre-alpine
+  source: https://endoflife.date/bellsoft-liberica
+- purl: pkg:docker/bellsoft/liberica-openjdk-alpine-musl
+  source: https://endoflife.date/bellsoft-liberica
+- purl: pkg:docker/bellsoft/liberica-openjre-alpine-musl
+  source: https://endoflife.date/bellsoft-liberica
+- purl: pkg:docker/bellsoft/liberica-openjdk-debian
+  source: https://endoflife.date/bellsoft-liberica
+- purl: pkg:docker/bellsoft/liberica-openjre-debian
+  source: https://endoflife.date/bellsoft-liberica
+- purl: pkg:docker/bellsoft/liberica-openjdk-centos
+  source: https://endoflife.date/bellsoft-liberica
+- purl: pkg:docker/bellsoft/liberica-openjre-centos
+  source: https://endoflife.date/bellsoft-liberica
 aliases:
 - bellsoft/bellsoft-liberica-jdk

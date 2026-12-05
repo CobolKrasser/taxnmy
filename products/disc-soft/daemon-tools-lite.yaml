@@ -5,4 +5,7 @@ kind: software
 source: https://www.daemon-tools.cc/products/dtLite
 versions:
   source: https://www.daemon-tools.cc/releasenotes/dtlite
+identifiers:
+- cpe: cpe:2.3:a:disc-soft:daemon_tools
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:disc-soft:daemon_tools&resultsPerPage=1
 aliases: []

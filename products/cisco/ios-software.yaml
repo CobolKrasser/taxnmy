@@ -5,6 +5,9 @@ kind: operating-system
 source: https://www.cisco.com/c/en/us/products/ios-nx-os-software/ios-software-releases-listing.html
 versions:
   source: https://www.cisco.com/c/en/us/products/ios-nx-os-software/ios-software-releases-listing.html
+identifiers:
+- cpe: cpe:2.3:o:cisco:ios
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:cisco:ios&resultsPerPage=1
 aliases:
 - cisco/cisco-ios-software
 - cisco/ios

@@ -5,4 +5,7 @@ kind: software
 source: https://www.draytek.com/products/vigorconnect/
 versions:
   source: https://www.draytek.com/
+identifiers:
+- cpe: cpe:2.3:a:draytek:vigorconnect
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:draytek:vigorconnect&resultsPerPage=1
 aliases: []

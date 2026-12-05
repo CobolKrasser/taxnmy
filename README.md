@@ -213,7 +213,7 @@ rejected on TE1. A change of the scope goes through a pull request, like any oth
 publishers/<publisher>.yaml          one file per publisher
 products/<brand>/<product>.yaml      one file per product
 schema/                              JSON schemas for both files
-tools/                               the lint (writing rule, TE1, TK2 and TK3), the referee harness, the count of candidate sources (`census.py`), the filling from winget (`winget.py`), from Homebrew casks (`homebrew.py`) and from endoflife.date (`endoflife.py`), the references of LVFS and endoflife.date (`references.py`), the order numbers from CSAF (`ordernumbers.py`) and of electric vehicles from Open EV Data, fueleconomy.gov and the RDW (`ev.py`), and the finders of a source of the publisher itself, for a publisher (`ownsource.py`) and for a product (`ownversions.py`)
+tools/                               the lint (writing rule, TE1, TK2 and TK3), the referee harness, the count of candidate sources (`census.py`), the filling from winget (`winget.py`), from Homebrew casks (`homebrew.py`) and from endoflife.date (`endoflife.py`), the references of LVFS and endoflife.date (`references.py`), the CPE and purl names that endoflife.date and the CPE dictionary of the NVD already know of a product in TAX (`knownrefs.py`), the order numbers from CSAF (`ordernumbers.py`) and of electric vehicles from Open EV Data, fueleconomy.gov and the RDW (`ev.py`), and the finders of a source of the publisher itself, for a publisher (`ownsource.py`) and for a product (`ownversions.py`)
 tests/                               tests for the lint and the harness
 referee/                             prompt, test set and runs of the referee (TP1, TP3, TP5, TK2 and TE1)
 ```

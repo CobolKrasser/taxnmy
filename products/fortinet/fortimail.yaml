@@ -5,4 +5,7 @@ kind: device
 source: https://www.fortinet.com/products/email-security
 versions:
   source: https://docs.fortinet.com/product/fortimail/8.0
+identifiers:
+- cpe: cpe:2.3:a:fortinet:fortimail
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:fortinet:fortimail&resultsPerPage=1
 aliases: []

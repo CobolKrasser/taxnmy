@@ -5,4 +5,7 @@ kind: operating-system
 source: https://dd-wrt.com/
 versions:
   source: https://download1.dd-wrt.com/dd-wrtv2/downloads/betas/
+identifiers:
+- cpe: cpe:2.3:o:dd-wrt:dd-wrt
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:dd-wrt:dd-wrt&resultsPerPage=1
 aliases: []

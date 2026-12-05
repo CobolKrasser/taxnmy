@@ -14,4 +14,18 @@ identifiers:
   source: https://github.com/endoflife-date/endoflife.date/blob/master/products/istio.md
 - winget: Istio.Istio
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/Istio/Istio
+- purl: pkg:docker/istio/base
+  source: https://endoflife.date/istio
+- purl: pkg:docker/istio/pilot
+  source: https://endoflife.date/istio
+- purl: pkg:docker/istio/distroless
+  source: https://endoflife.date/istio
+- purl: pkg:docker/istio/install-cni
+  source: https://endoflife.date/istio
+- purl: pkg:docker/istio/app
+  source: https://endoflife.date/istio
+- purl: pkg:docker/istio/proxyv2
+  source: https://endoflife.date/istio
+- purl: pkg:docker/istio/operator
+  source: https://endoflife.date/istio
 aliases: []

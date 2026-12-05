@@ -5,4 +5,7 @@ kind: device
 source: https://www.fortinet.com/products/web-application-firewall/fortiweb
 versions:
   source: https://docs.fortinet.com/product/fortiweb
+identifiers:
+- cpe: cpe:2.3:a:fortinet:fortiweb
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:fortinet:fortiweb&resultsPerPage=1
 aliases: []

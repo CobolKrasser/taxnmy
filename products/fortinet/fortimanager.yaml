@@ -5,4 +5,7 @@ kind: device
 source: https://www.fortinet.com/products/management/fortimanager
 versions:
   source: https://docs.fortinet.com/product/fortimanager
+identifiers:
+- cpe: cpe:2.3:a:fortinet:fortimanager
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:fortinet:fortimanager&resultsPerPage=1
 aliases: []
