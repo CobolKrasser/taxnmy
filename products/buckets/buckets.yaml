@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: OnePartRain.Buckets
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OnePartRain/Buckets
+- homebrew: buckets
+  source: https://formulae.brew.sh/cask/buckets
+- homebrew: buckets@beta
+  source: https://formulae.brew.sh/cask/buckets@beta
 aliases: []
