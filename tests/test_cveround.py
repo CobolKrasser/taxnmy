@@ -63,7 +63,8 @@ class Base(unittest.TestCase):
             w = csv.writer(f, delimiter=";")
             w.writerow(importer.QUESTION_HEAD)
             for cna, name, records, without in QUESTION:
-                w.writerow([cna, cna.title(), "acme" if cna == "acme" else "", name, cna, records, without, "", "", ""])
+                w.writerow([cna, cna.title(), "acme" if cna == "acme" else "", name, cna, records, without, "", "", "",
+                            f"CVE-2025-{len(name):04d}"])
 
     def answers(self, rows, name="a.jsonl"):
         path = self.tmp / name
@@ -85,6 +86,7 @@ class CheckTest(Base):
         reasons = {r["name"]: r["reason"] for r in got["rows"]}
         self.assertTrue(reasons["Silent"].startswith("no answer"))
         self.assertTrue(reasons["Rocket"].startswith("the key is in TAX already"))
+        self.assertTrue(reasons["Multiple Products"].startswith("no product"))
         self.assertTrue(reasons["Gizmo"].startswith("no kind"))
         self.assertTrue(reasons["Ghost"].startswith("the existing key is not in TAX"))
         self.assertTrue(reasons["Elsewhere"].startswith("the existing key is of another publisher"))
@@ -103,6 +105,54 @@ class CheckTest(Base):
         self.assertEqual(tuple(rows[0]), cveround.OUTCOME_HEAD)
         self.assertEqual(len(rows), len(QUESTION))
         self.assertIn("Publishers: 1 found", (self.tmp / "out/report.md").read_text())
+
+
+class AliasTest(Base):
+    def test_the_key_of_a_name_becomes_an_alias_of_its_product(self):
+        rows = {r["name"]: r for r in cveround.check(self.tmp / "q.csv", self.answers(ANSWERS), self.tmp / "out",
+                                                      self.tmp)["rows"]}
+        self.assertEqual(rows["Launcher 2.0"]["alias"], "acme/launcher-2-0")   # on the new product
+        self.assertEqual(rows["Rocket 3"]["alias"], "acme/rocket-3")           # on the product TAX has
+        self.assertEqual(rows["Launcher"]["alias"], "")                        # its own key is no alias
+        self.assertEqual(rows["Gizmo"]["alias"], "")                           # apart: nothing
+
+
+class WriteTest(Base):
+    def files(self):
+        cveround.check(self.tmp / "q.csv", self.answers(ANSWERS), self.tmp / "out", self.tmp)
+        return cveround.write(self.tmp / "out/outcomes.csv", self.tmp / "out", self.tmp)["files"]
+
+    def test_a_new_product_names_the_record(self):
+        files = self.files()
+        launcher = yaml.safe_load(files["products/acme/launcher.yaml"])
+        page = "https://www.cve.org/CVERecord?id=CVE-2025-0008"
+        self.assertEqual(launcher, {"key": "acme/launcher", "publisher": "acme", "name": "Launcher", "kind": "device",
+                                    "source": page, "versions": {"source": page}, "aliases": ["acme/launcher-2-0"]})
+
+    def test_a_device_without_a_version_has_its_updates_assumed(self):
+        box = yaml.safe_load(self.files()["products/newco/box.yaml"])
+        self.assertEqual(box["versions"], {"assumed": True, "listed": box["source"]})
+
+    def test_a_new_publisher(self):
+        pub = yaml.safe_load(self.files()["publishers/newco.yaml"])
+        self.assertEqual((pub["key"], pub["name"]), ("newco", "Newco GmbH"))
+        self.assertTrue(pub["source"].startswith("https://www.cve.org/CVERecord?id="))
+
+    def test_an_alias_is_added_to_a_product_of_tax(self):
+        rocket = yaml.safe_load(self.files()["products/acme/rocket.yaml"])
+        self.assertEqual(rocket["aliases"], ["acme/rocket-3"])
+        self.assertEqual(rocket["identifiers"][0]["cpe"], "cpe:2.3:a:acme:rocket")   # the rest stays
+
+    def test_with_aliases_keeps_the_file(self):
+        text = "key: a/b\naliases:\n- a/c\nidentifiers: []\n"
+        self.assertEqual(cveround.with_aliases(text, ["a/d"]), "key: a/b\naliases:\n- a/c\n- a/d\nidentifiers: []\n")
+        self.assertEqual(cveround.with_aliases("key: a/b\naliases: []\n", ["a/d"]), "key: a/b\naliases:\n- a/d\n")
+        self.assertEqual(cveround.with_aliases("key: a/b", ["a/d"]), "key: a/b\naliases:\n- a/d\n")
+
+    def test_the_ceiling_of_a_pull_request(self):
+        cveround.check(self.tmp / "q.csv", self.answers(ANSWERS), self.tmp / "out", self.tmp)
+        with self.assertRaises(SystemExit):
+            cveround.write(self.tmp / "out/outcomes.csv", self.tmp / "out", self.tmp, limit=2)
 
 
 class CompareTest(Base):
