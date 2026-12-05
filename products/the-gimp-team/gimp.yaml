@@ -12,4 +12,8 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GIMP/GIMP/2
 - winget: GIMP.GIMP.3
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GIMP/GIMP/3
+- homebrew: gimp
+  source: https://formulae.brew.sh/cask/gimp
+- homebrew: gimp@dev
+  source: https://formulae.brew.sh/cask/gimp@dev
 aliases: []

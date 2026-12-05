@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: OpenWhisperSystems.Signal
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenWhisperSystems/Signal
+- homebrew: signal
+  source: https://formulae.brew.sh/cask/signal
+- homebrew: signal@beta
+  source: https://formulae.brew.sh/cask/signal@beta
 aliases: []
