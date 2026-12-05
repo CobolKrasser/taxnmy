@@ -44,7 +44,7 @@ ANSWERS = [
     answer("acme", "Launcher 2.0", "Launcher", kind="device"),        # a version of a new product
     answer("acme", "Rocket 3", "Rocket", existing="acme/rocket"),     # a version of a product TAX has
     answer("acme", "Rocket", "Rocket"),                               # its key is in TAX: not named
-    answer("acme", "Thing", "Thing"),                                 # new, with the name of a product in TAX
+    answer("acme", "Thing", "Thing"),                                 # the name of a product in TAX
     answer("acme", "Multiple Products", ""),                          # no product
     answer("acme", "Gizmo", "Gizmo", kind="gadget"),                  # no kind of the three
     answer("acme", "Ghost", "Ghost", existing="acme/ghost"),          # a key TAX does not have
@@ -80,11 +80,11 @@ class CheckTest(Base):
         self.assertEqual(by["Launcher 2.0"], ("alias", "acme/launcher"))
         self.assertEqual(by["Rocket 3"], ("existing", "acme/rocket"))
         self.assertEqual(by["Box"], ("new", "newco/box"))
-        self.assertEqual(by["Thing"], ("new", "acme/thing"))
-        for name in ("Rocket", "Multiple Products", "Gizmo", "Ghost", "Silent", "Elsewhere"):
+        for name in ("Thing", "Rocket", "Multiple Products", "Gizmo", "Ghost", "Silent", "Elsewhere"):
             self.assertEqual(by[name][0], "apart", name)
         reasons = {r["name"]: r["reason"] for r in got["rows"]}
         self.assertTrue(reasons["Silent"].startswith("no answer"))
+        self.assertEqual(reasons["Thing"], "the name is in TAX already: other/thing")
         self.assertTrue(reasons["Rocket"].startswith("the key is in TAX already"))
         self.assertTrue(reasons["Multiple Products"].startswith("no product"))
         self.assertTrue(reasons["Gizmo"].startswith("no kind"))
@@ -93,9 +93,9 @@ class CheckTest(Base):
 
     def test_the_numbers(self):
         n = cveround.check(self.tmp / "q.csv", self.answers(ANSWERS), self.tmp / "out", self.tmp)["numbers"]
-        self.assertEqual(n["outcome"], {"new": 3, "alias": 1, "existing": 1, "apart": 6})
+        self.assertEqual(n["outcome"], {"new": 2, "alias": 1, "existing": 1, "apart": 7})
         self.assertEqual((n["publishers_found"], n["publishers_new"]), (1, 1))
-        self.assertEqual(n["new_named_in_tax"], ["acme/thing"])    # a product of another publisher has the name
+        self.assertEqual(n["new_named_in_tax"], [])    # a name that is in TAX is set apart
         self.assertEqual(n["kinds"]["device"], {"records": 8, "without_version": 5})
 
     def test_the_outcome_file(self):
@@ -115,6 +115,19 @@ class AliasTest(Base):
         self.assertEqual(rows["Rocket 3"]["alias"], "acme/rocket-3")           # on the product TAX has
         self.assertEqual(rows["Launcher"]["alias"], "")                        # its own key is no alias
         self.assertEqual(rows["Gizmo"]["alias"], "")                           # apart: nothing
+
+
+    def test_a_long_name_gives_no_alias_and_no_key(self):
+        name = "Launcher " + "with a very long description of what the name covers " * 2
+        q, a = self.tmp / "q.csv", [*ANSWERS, answer("acme", name, "Launcher", kind="device"),
+                                   answer("acme", name + "!", name, kind="device")]
+        with q.open("a", encoding="utf-8", newline="") as f:
+            for n in (name, name + "!"):
+                csv.writer(f, delimiter=";").writerow(["acme", "Acme", "acme", n, "acme", 1, 0, "", "", "", "CVE-2025-0001"])
+        rows = {r["name"]: r for r in cveround.check(q, self.answers(a), self.tmp / "out", self.tmp)["rows"]}
+        self.assertEqual((rows[name]["outcome"], rows[name]["alias"]), ("alias", ""))
+        self.assertEqual(rows[name + "!"]["outcome"], "apart")
+        self.assertTrue(rows[name + "!"]["reason"].startswith("no key: "))
 
 
 class WriteTest(Base):
@@ -148,6 +161,11 @@ class WriteTest(Base):
         self.assertEqual(cveround.with_aliases(text, ["a/d"]), "key: a/b\naliases:\n- a/c\n- a/d\nidentifiers: []\n")
         self.assertEqual(cveround.with_aliases("key: a/b\naliases: []\n", ["a/d"]), "key: a/b\naliases:\n- a/d\n")
         self.assertEqual(cveround.with_aliases("key: a/b", ["a/d"]), "key: a/b\naliases:\n- a/d\n")
+
+    def test_the_count_is_made_before_writing(self):
+        cveround.check(self.tmp / "q.csv", self.answers(ANSWERS), self.tmp / "out", self.tmp)
+        r = cveround.write(self.tmp / "out/outcomes.csv", self.tmp / "out", self.tmp, into=True)
+        self.assertEqual((r["new"], r["extended"]), (2, 1))
 
     def test_the_ceiling_of_a_pull_request(self):
         cveround.check(self.tmp / "q.csv", self.answers(ANSWERS), self.tmp / "out", self.tmp)

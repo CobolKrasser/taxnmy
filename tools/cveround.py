@@ -147,8 +147,15 @@ def outcomes(question: list[dict], answers: dict, data: Data) -> list[dict]:
             except keyrule.KeyRuleError as exc:
                 row["reason"] = f"no key: {exc}"
                 continue
+            if keyrule.key_problems(key):
+                row["reason"] = "no key: " + "; ".join(keyrule.key_problems(key))
+                continue
+            named = data.names.get(census.fold(product))
             if key in data.keys:
                 row.update(key=key, reason=f"the key is in TAX already: {data.keys[key]}")
+            elif named:
+                # A product of TAX has this name already: one name, two products, is for a person to judge.
+                row.update(key=key, reason="the name is in TAX already: " + ", ".join(sorted(named)))
             else:
                 row.update(outcome="new", key=key, reason=str(a.get("reason") or ""))
     # One new product per key: the name that is the product name, else the one with the most records.
@@ -167,7 +174,7 @@ def outcomes(question: list[dict], answers: dict, data: Data) -> list[dict]:
 
 def add_aliases(rows: list[dict], data: Data) -> None:
     """The key a name gives becomes an alias of its product, when it is another key than the product's,
-    and no product of TAX and no earlier name has it (TK3)."""
+    no product of TAX and no earlier name has it (TK3), and it is a valid key (TK2: a long name gives none)."""
     taken = set(data.keys)
     for row in rows:
         if row["outcome"] == "new":
@@ -179,7 +186,7 @@ def add_aliases(rows: list[dict], data: Data) -> None:
             alias = keyrule.make_key(row["publisher"], row["name"])
         except keyrule.KeyRuleError:
             continue
-        if alias != row["key"] and alias not in taken:
+        if alias != row["key"] and alias not in taken and not keyrule.key_problems(alias):
             row["alias"] = alias
             taken.add(alias)
 
@@ -311,12 +318,13 @@ def write(outcomes_path: Path, out: Path, root: Path = ROOT, into: bool = False,
     files = files_of(rows, root)
     if len(files) > limit:
         raise SystemExit(f"{len(files)} files; at most {limit} in one pull request: split the question")
+    extended = sum(1 for rel in files if rel.startswith("products/") and (root / rel).exists())
     target = root if into else out / "data"
     for rel, text in files.items():
         (target / rel).parent.mkdir(parents=True, exist_ok=True)
         (target / rel).write_text(text, encoding="utf-8")
     return {"files": files, "new": sum(1 for r in rows if r["outcome"] == "new"),
-            "extended": sum(1 for rel in files if rel.startswith("products/") and (root / rel).exists())}
+            "extended": extended}
 
 
 def main(argv=None) -> int:
