@@ -57,7 +57,7 @@ TE1; what it leaves is pending for the referee, and costs one request each.
 
 Usage:
 
-    python tools/importer.py cna --dump cves.zip --cnas CNAsList.json --day DATE --out DIR  # the second round (free)
+    python tools/importer.py cna --dump cves.zip --cnas CNAsList.json --day DATE [--no-floor] --out DIR  # the second round
     python tools/importer.py list --found CSV... --since DATE --out DIR      # the KEV list and its CVE records (free)
     python tools/importer.py group --found CSV... --kev KEV.json --cve DIR [--since DATE] [--first N] --out DIR
     python tools/importer.py group ... --live --cap 1.00 # the grouping as one batch (costs money)
@@ -1272,22 +1272,44 @@ def propose(args, fetcher=None, data_root: Path = REPO, now=None, log=print) -> 
 # --------------------------------------------------------------------------- the CNA list: the second CVE round
 
 # The groups of the second CVE round, by the number of product names of a CNA. The floor is the
-# least number of CVE records a name needs to be asked: a long list of names is cut to the names
-# that matter most. The largest lists (LARGEST of them) belong to the product lists of their
-# publishers (CSAF, TAX-23); of those only the names with many records are asked here.
+# least number of CVE records a name needs to be asked; with --no-floor every name is asked. The
+# largest lists (LARGEST of them) are a group of their own.
 SMALL, MEDIUM_FLOOR, LARGE_FLOOR, LARGEST = 20, 3, 10, 5
-FOUND_HEAD = COLUMNS  # the CSV of a group is the CSV of the find round, with the list columns filled
+DESCRIPTION = 300  # characters of the description of a record, enough to read what the product is
+# The question of a group (tools/prompts/cve-products.md): one row per name, with what the record says.
+QUESTION_HEAD = ("cna", "organisation", "publisher_in_tax", "name", "vendor", "records", "without_version",
+                 "cpe_kind", "shape", "description")
+# The products TAX has of the publishers of a group, so that the answer can name one.
+TAX_HEAD = ("publisher", "key", "name", "aliases")
 
 
-def cna_groups(dump: Path, cnas_path: Path, day: str, years: int = 3, data_root: Path = REPO) -> dict:
+def _description(cna: dict) -> str:
+    """The English description of a record (else the first one), on one line and cut short."""
+    texts = cna.get("descriptions") or []
+    pick = next((d for d in texts if str(d.get("lang", "")).lower().startswith("en")), texts[0] if texts else {})
+    text = re.sub(r"\s+", " ", str(pick.get("value") or "")).strip()
+    return text if len(text) <= DESCRIPTION else text[:DESCRIPTION - 1].rstrip() + "…"
+
+
+def _without_version(affected: dict) -> bool:
+    """Whether a name of a record gives no version: no versions, or only an empty one or `n/a` with
+    no upper bound (`lessThan`, `lessThanOrEqual`) either."""
+    values = [str(v.get(k) or "") for v in affected.get("versions") or [] if isinstance(v, dict)
+              for k in ("version", "lessThan", "lessThanOrEqual")]
+    return all(census.fold(v) in census.EMPTY for v in values)
+
+
+def cna_groups(dump: Path, cnas_path: Path, day: str, years: int = 3, data_root: Path = REPO,
+               floors: bool = True) -> dict:
     """The records of the CVE List v5 (one release zip) published in the `years` before `day`, of
     the CNAs that the official CNA list gives the type Vendor alone, and of the mixed CNAs (Vendor
     and another type) whose publisher TAX knows; of a mixed CNA only the names whose vendor field is
     the CNA itself. The choice rests on the type in the list, not on a comparison of names.
 
-    Per CNA the names, by the number of records, each with what the find round can use: the vendor
-    field as the record writes it, whether TAX has the name, the shape of the name (a version or a
-    range is set apart) and the references on a domain of the CNA (a finder for `source`, no source)."""
+    Per CNA the names, by the number of records, each with what the question needs: the vendor field
+    as the record writes it, whether TAX has the name, the shape of the name (a version or a range),
+    the kind its CPE gives, a description from a record, how many records give no version, and the
+    references on a domain of the CNA."""
     tax = census.Tax(data_root)
     cnas = census.cna_list(cnas_path)
     since = census._years_before(datetime.strptime(day, "%Y-%m-%d").date(), years).isoformat()
@@ -1305,6 +1327,7 @@ def cna_groups(dump: Path, cnas_path: Path, day: str, years: int = 3, data_root:
         cna = (rec.get("containers") or {}).get("cna") or {}
         refs = [r.get("url", "") for r in cna.get("references") or []
                 if guard.owner(r.get("url", "")) in set(info["domains"])]
+        kinds = {census.KIND_OF_PART.get(c.split(":")[2]) for c in census._cpes(cna)} - {None}
         for a in cna.get("affected") or []:
             vendor, product = (a.get("vendor") or "").strip(), (a.get("product") or "").strip()
             entry = per.setdefault(info["short"].lower(), {"names": {}, "na": 0, "others": 0})
@@ -1315,14 +1338,19 @@ def cna_groups(dump: Path, cnas_path: Path, day: str, years: int = 3, data_root:
                 entry["others"] += 1
                 continue
             e = entry["names"].setdefault(census.fold(product), {"cves": set(), "display": Counter(),
-                                                                  "vendor": Counter(), "refs": []})
+                                                                  "vendor": Counter(), "refs": [], "kinds": Counter(),
+                                                                  "description": "", "without": set()})
             e["cves"].add(head.get("cveId"))
             e["display"][product] += 1
             e["vendor"][vendor] += 1
+            e["kinds"].update(kinds)
+            e["description"] = e["description"] or _description(cna)
+            if _without_version(a):
+                e["without"].add(head.get("cveId"))
             e["refs"] += [u for u in refs if u not in e["refs"]][:3 - len(e["refs"])]
     vendor_sizes = sorted(((len(v["names"]), k) for k, v in per.items() if cnas[k]["class"] == "vendor"), reverse=True)
     largest = {k for _, k in vendor_sizes[:LARGEST]}
-    out = {"since": since, "day": day, "seen": dict(seen), "cnas": [], "groups": Counter()}
+    out = {"since": since, "day": day, "floors": floors, "seen": dict(seen), "cnas": [], "groups": Counter()}
     for short, entry in sorted(per.items()):
         info = cnas[short]
         known = tax.publisher([info["org"], info["short"]], info["domains"])
@@ -1333,6 +1361,8 @@ def cna_groups(dump: Path, cnas_path: Path, day: str, years: int = 3, data_root:
             grp, floor = "large", LARGE_FLOOR
         else:
             grp, floor = ("small", 1) if n <= SMALL else ("medium", MEDIUM_FLOOR)
+        if not floors and floor is not None:
+            floor = 1
         names = []
         for e in sorted(entry["names"].values(), key=lambda e: (-len(e["cves"]), e["display"].most_common(1)[0][0])):
             name = e["display"].most_common(1)[0][0]
@@ -1341,14 +1371,14 @@ def cna_groups(dump: Path, cnas_path: Path, day: str, years: int = 3, data_root:
                 outcome = "mixed-unknown"
             elif len(e["cves"]) < floor:
                 outcome = "below-floor"
-            elif shape:
-                outcome = shape            # a version, edition or range: to the parking list
             elif tax.has_product(known, name):
-                outcome = "in-tax"         # the grouping may add an alias to it
+                outcome = "in-tax"         # TAX has the name: not asked
             else:
-                outcome = "ask"            # to the find round
+                outcome = "ask"            # a version or a range is asked too: to which product it belongs
             names.append({"name": name, "vendor": e["vendor"].most_common(1)[0][0], "cves": len(e["cves"]),
-                          "first": min(e["cves"]), "outcome": outcome, "refs": e["refs"]})
+                          "first": min(e["cves"]), "outcome": outcome, "shape": shape,
+                          "kind": e["kinds"].most_common(1)[0][0] if e["kinds"] else "",
+                          "without_version": len(e["without"]), "description": e["description"], "refs": e["refs"]})
         out["groups"][grp] += 1
         out["cnas"].append({"cna": info["short"], "org": info["org"], "class": info["class"], "known": known,
                             "domains": info["domains"], "group": grp, "floor": floor, "na": entry["na"],
@@ -1357,7 +1387,8 @@ def cna_groups(dump: Path, cnas_path: Path, day: str, years: int = 3, data_root:
 
 
 def cna_tally(data: dict) -> dict:
-    """group -> outcome -> number of names, and per group the CNAs and the n/a names."""
+    """group -> outcome -> number of names (a version and a range apart among the asked), and per
+    group the CNAs and the n/a names."""
     out: dict = {}
     for c in data["cnas"]:
         t = out.setdefault(c["group"], Counter())
@@ -1366,42 +1397,62 @@ def cna_tally(data: dict) -> dict:
         t["other vendor"] += c["others"]
         for n in c["names"]:
             t[n["outcome"]] += 1
+            if n["outcome"] == "ask" and n["shape"]:
+                t[n["shape"]] += 1
     return {g: dict(t) for g, t in sorted(out.items())}
 
 
-def write_cna_groups(data: dict, out: Path) -> dict:
-    """cna.json with everything, and per group a CSV for the find round: one row per name to ask,
-    with the list columns filled and the rest for the finder. The order is the order of the list."""
+def tax_products(data_root: Path, publishers: set) -> list:
+    """(publisher, key, name, aliases) of every product of these publishers, by key."""
+    rows = []
+    for pub in sorted(publishers):
+        for path in sorted((data_root / "products" / pub).glob("*.yaml")):
+            p = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+            rows.append((pub, p.get("key", ""), p.get("name", ""), ", ".join(str(a) for a in p.get("aliases") or [])))
+    return rows
+
+
+def write_cna_groups(data: dict, out: Path, data_root: Path = REPO) -> dict:
+    """cna.json with everything, and per group the question: <group>.csv with one row per name to
+    ask, and <group>-tax.csv with the products TAX has of the publishers of that group."""
     out.mkdir(parents=True, exist_ok=True)
     (out / "cna.json").write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     written = {}
     for grp in ("small", "medium", "large", "mixed"):
-        rows = [(c, n) for c in data["cnas"] if c["group"] == grp for n in c["names"] if n["outcome"] == "ask"]
-        path = out / f"{grp}.csv"
-        with path.open("w", encoding="utf-8", newline="") as f:
+        cnas = [c for c in data["cnas"] if c["group"] == grp]
+        rows = [(c, n) for c in cnas for n in c["names"] if n["outcome"] == "ask"]
+        with (out / f"{grp}.csv").open("w", encoding="utf-8", newline="") as f:
             w = csv.writer(f, delimiter=";", lineterminator="\n")
-            w.writerow(FOUND_HEAD)
+            w.writerow(QUESTION_HEAD)
             for c, n in rows:
-                w.writerow([n["vendor"], n["name"]] + [""] * (len(FOUND_HEAD) - 2))
+                w.writerow([c["cna"], c["org"], c["known"] or "", n["name"], n["vendor"], n["cves"],
+                            n["without_version"], n["kind"], n["shape"], n["description"]])
+        with (out / f"{grp}-tax.csv").open("w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, delimiter=";", lineterminator="\n")
+            w.writerow(TAX_HEAD)
+            w.writerows(tax_products(data_root, {c["known"] for c in cnas if c["known"]}))
         written[grp] = len(rows)
     return written
 
 
 def cna_report(data: dict, written: dict) -> str:
     tally = cna_tally(data)
-    cols = ("cnas", "ask", "in-tax", "version", "range", "below-floor", "mixed-unknown", "n/a", "other vendor")
-    lines = [f"# The CNA list: records published from {data['since']} to {data['day']}", "",
+    cols = ("cnas", "ask", "version", "range", "in-tax", "below-floor", "mixed-unknown", "n/a", "other vendor")
+    lines = [f"# The CNA list: records published from {data['since']} to {data['day']}"
+             + ("" if data.get("floors", True) else ", every name"), "",
              "| group | " + " | ".join(cols) + " |", "|---" * (len(cols) + 1) + "|"]
     for grp, t in tally.items():
         lines.append(f"| {grp} | " + " | ".join(str(t.get(c, 0)) for c in cols) + " |")
-    lines += ["", "Rows for the find round: " + ", ".join(f"{g} {n}" for g, n in written.items()), "",
+    lines += ["", "A version and a range are counted among the asked names as well.", "",
+              "Rows of the question: " + ", ".join(f"{g} {n}" for g, n in written.items()), "",
               "Records: " + ", ".join(f"{k} {v}" for k, v in sorted(data["seen"].items()))]
     return "\n".join(lines) + "\n"
 
 
 def run_cna(args, data_root: Path = REPO, log=print) -> dict:
-    data = cna_groups(Path(args.dump), Path(args.cnas), args.day, args.years, data_root)
-    written = write_cna_groups(data, Path(args.out))
+    data = cna_groups(Path(args.dump), Path(args.cnas), args.day, args.years, data_root,
+                      floors=not getattr(args, "no_floor", False))
+    written = write_cna_groups(data, Path(args.out), data_root)
     text = cna_report(data, written)
     (Path(args.out) / "report.md").write_text(text, encoding="utf-8")
     log(text)
@@ -1459,12 +1510,13 @@ def parser() -> argparse.ArgumentParser:
     c.add_argument("--verdicts", required=True, help="verdicts.json of tools/pr_referee.py judge")
     c.add_argument("--out", help="write the report here; else print it")
     c.add_argument("--root", default=str(REPO), help="the data whose keys count as in TAX (default: this repository)")
-    n = sub.add_parser("cna", help="the CVE records of vendor CNAs, by the CNA list, as groups for the find round (free)")
+    n = sub.add_parser("cna", help="the CVE records of vendor CNAs, by the CNA list, as the question per group (free)")
     n.add_argument("--dump", required=True, help="the CVE List v5 as one release zip (all_CVEs_at_midnight)")
     n.add_argument("--cnas", required=True, help="the official CNA list (CNAsList.json of the CVE website)")
     n.add_argument("--day", required=True, help="the day of the dump (YYYY-MM-DD): records of the years before it")
     n.add_argument("--years", type=int, default=3)
-    n.add_argument("--out", required=True, help="writes cna.json, report.md and a CSV per group")
+    n.add_argument("--no-floor", action="store_true", help="ask every name, also of a long list")
+    n.add_argument("--out", required=True, help="writes cna.json, report.md and per group <group>.csv and <group>-tax.csv")
     k = sub.add_parser("list", help="the KEV list and the CVE records of the vendors of the rows (public, free)")
     k.add_argument("--found", nargs="+", required=True)
     k.add_argument("--first", type=int)
