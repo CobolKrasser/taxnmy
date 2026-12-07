@@ -36,4 +36,12 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BellSoft/LibericaJRE/26
 - winget: BellSoft.LibericaJRE.8
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BellSoft/LibericaJRE/8
+- purl: pkg:docker/bellsoft/liberica-openjre-alpine
+  source: https://endoflife.date/bellsoft-liberica
+- purl: pkg:docker/bellsoft/liberica-openjre-alpine-musl
+  source: https://endoflife.date/bellsoft-liberica
+- purl: pkg:docker/bellsoft/liberica-openjre-debian
+  source: https://endoflife.date/bellsoft-liberica
+- purl: pkg:docker/bellsoft/liberica-openjre-centos
+  source: https://endoflife.date/bellsoft-liberica
 aliases: []
