@@ -14,4 +14,5 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStation.P360.ME.Device.Firmware
 - cpe: cpe:2.3:h:lenovo:thinkstation_p360
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p360&resultsPerPage=1
-aliases: []
+aliases:
+- lenovo/p360-workstation-thinkstation-bios
