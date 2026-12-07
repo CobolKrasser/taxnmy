@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Nota.Gyazo
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/Nota/Gyazo
-aliases: []
+- homebrew: gyazo
+  source: https://formulae.brew.sh/cask/gyazo
+aliases:
+- helpfeel/nota-gyazo-gif

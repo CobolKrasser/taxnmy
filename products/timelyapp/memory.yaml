@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Timely.Memory
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Timely/Memory
-aliases: []
+- homebrew: memory
+  source: https://formulae.brew.sh/cask/memory
+aliases:
+- timely/memory-tracker-by-timely

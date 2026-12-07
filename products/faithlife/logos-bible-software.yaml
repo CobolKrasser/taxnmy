@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Faithlife.Logos
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Faithlife/Logos
-aliases: []
+- homebrew: logos
+  source: https://formulae.brew.sh/cask/logos
+aliases:
+- logos/logos

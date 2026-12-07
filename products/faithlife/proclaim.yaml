@@ -1,5 +1,5 @@
-key: logos/proclaim
-publisher: logos
+key: faithlife/proclaim
+publisher: faithlife
 name: Proclaim
 kind: software
 source: https://formulae.brew.sh/cask/proclaim
@@ -8,4 +8,5 @@ versions:
 identifiers:
 - homebrew: proclaim
   source: https://formulae.brew.sh/cask/proclaim
-aliases: []
+aliases:
+- logos/proclaim

@@ -19,8 +19,9 @@ cask is a product its publisher in TAX has under another name: that product gets
 `publisher` with `other` (the publisher in TAX with that key is another party than the homepage
 names: the cask stays apart), and `close-key` with `same-without-alias` (the same publisher, but
 its key on the homepage is too common to become an alias, as a first name). A reading of the outcome
-(tools/prompts/homebrew-check.md: every Homebrew product next to all products of its publisher, and next
-to products of other publishers whose name overlaps) adds `check` lines: with `same` the product in TAX
+(tools/prompts/homebrew-check.md: every Homebrew product next to the candidates tools/homebrew_pairs.py
+chooses: all products of its publisher, and products of any publisher whose name overlaps or whose name
+or winget id is what its casks install) adds `check` lines: with `same` the product in TAX
 it is gets the token, at any publisher; `other` and `unsure` change nothing. `check-publisher` lines
 hold what that reading found of two publishers with nearly the same name, for a check by hand.
 

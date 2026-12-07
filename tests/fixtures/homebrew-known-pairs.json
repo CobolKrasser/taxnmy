@@ -1,0 +1,5043 @@
+[
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "nordvpn/nordvpn",
+   "publisher": "nordvpn",
+   "name": "NordVPN",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/nordvpn",
+   "identifiers": [
+    {
+     "homebrew": "nordvpn"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "NordVPN"
+  },
+  "same_as": "nord-security/nordvpn",
+  "existing": {
+   "key": "nord-security/nordvpn",
+   "publisher": "nord-security",
+   "name": "NordVPN",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/NordSecurity/NordVPN",
+   "identifiers": [
+    {
+     "winget": "NordSecurity.NordVPN"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Nord Security"
+  },
+  "casks": [
+   {
+    "token": "nordvpn",
+    "name": [
+     "NordVPN"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": [
+         "com.nordvpn.macos",
+         "com.nordvpn.macos.NordVPNLauncher"
+        ],
+        "pkgutil": "com.nordvpn.macos",
+        "launchctl": [
+         "com.nordvpn.macos.helper",
+         "com.nordvpn.NordVPN.Helper"
+        ]
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "NordVPN.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "amazon-web-services/amazon-music",
+   "publisher": "amazon-web-services",
+   "name": "Amazon Music",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/amazon-music",
+   "identifiers": [
+    {
+     "homebrew": "amazon-music"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Amazon Web Services"
+  },
+  "same_as": "amazon/music",
+  "existing": {
+   "key": "amazon/music",
+   "publisher": "amazon",
+   "name": "Amazon Music",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Amazon/Music",
+   "identifiers": [
+    {
+     "winget": "Amazon.Music"
+    }
+   ],
+   "aliases": [
+    "amazon-com-services/amazon-music"
+   ],
+   "publisher_name": "Amazon"
+  },
+  "casks": [
+   {
+    "token": "amazon-music",
+    "name": [
+     "Amazon Music"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": [
+         "com.amazon.music",
+         "com.amazon.music-renderer"
+        ],
+        "launchctl": [
+         "com.amazon.music",
+         "com.amazon.music.startup"
+        ]
+       }
+      ]
+     },
+     {
+      "installer": [
+       {
+        "script": {
+         "executable": "Amazon Music Installer.app/Contents/MacOS/installbuilder.sh"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "laravel/herd",
+   "publisher": "laravel",
+   "name": "Laravel Herd",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/herd",
+   "identifiers": [
+    {
+     "homebrew": "herd"
+    }
+   ],
+   "aliases": [
+    "laravel/laravel-herd"
+   ],
+   "publisher_name": "Laravel"
+  },
+  "same_as": "beyond-code/herd",
+  "existing": {
+   "key": "beyond-code/herd",
+   "publisher": "beyond-code",
+   "name": "Herd",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BeyondCode/Herd",
+   "identifiers": [
+    {
+     "winget": "BeyondCode.Herd"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Beyond Code"
+  },
+  "casks": [
+   {
+    "token": "herd",
+    "name": [
+     "Laravel Herd"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "Herd.app",
+        "launchctl": "de.beyondco.herd.helper"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Herd.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "signify/philips-hue-sync",
+   "publisher": "signify",
+   "name": "Philips Hue Sync",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/philips-hue-sync",
+   "identifiers": [
+    {
+     "homebrew": "philips-hue-sync"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Signify"
+  },
+  "same_as": "philips/hue-sync",
+  "existing": {
+   "key": "philips/hue-sync",
+   "publisher": "signify",
+   "name": "Hue Sync",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Philips/HueSync",
+   "identifiers": [
+    {
+     "winget": "Philips.HueSync"
+    }
+   ],
+   "aliases": [
+    "signify-netherlands/hue-sync",
+    "signify/hue-sync"
+   ],
+   "publisher_name": "Signify"
+  },
+  "casks": [
+   {
+    "token": "philips-hue-sync",
+    "name": [
+     "Philips Hue Sync"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": [
+         "com.lighting.huesync",
+         "com.lighting.huesync.watchdog"
+        ],
+        "pkgutil": "com.lighting.huesync"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "HueSyncInstaller_1.13.1.83.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "draw-io/desktop",
+   "publisher": "draw-io",
+   "name": "draw.io Desktop",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/drawio",
+   "identifiers": [
+    {
+     "homebrew": "drawio"
+    }
+   ],
+   "aliases": [
+    "draw-io/draw-io-desktop"
+   ],
+   "publisher_name": "draw.io"
+  },
+  "same_as": "jgraph/draw-io",
+  "existing": {
+   "key": "jgraph/draw-io",
+   "publisher": "jgraph",
+   "name": "draw.io",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JGraph/Draw",
+   "identifiers": [
+    {
+     "winget": "JGraph.Draw"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "JGraph"
+  },
+  "casks": [
+   {
+    "token": "drawio",
+    "name": [
+     "draw.io Desktop"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "draw.io.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "seafile/client",
+   "publisher": "seafile",
+   "name": "Seafile Client",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/seafile-client",
+   "identifiers": [
+    {
+     "homebrew": "seafile-client"
+    }
+   ],
+   "aliases": [
+    "seafile/seafile-client"
+   ],
+   "publisher_name": "Seafile"
+  },
+  "same_as": "haiwenhuzhi/seafile",
+  "existing": {
+   "key": "haiwenhuzhi/seafile",
+   "publisher": "haiwenhuzhi",
+   "name": "Seafile",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Seafile/Seafile",
+   "identifiers": [
+    {
+     "winget": "Seafile.Seafile"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "HaiWenHuZhi"
+  },
+  "casks": [
+   {
+    "token": "seafile-client",
+    "name": [
+     "Seafile Client"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.seafile.seafile-client"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Seafile Client.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "synology/drive",
+   "publisher": "synology",
+   "name": "Synology Drive",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/synology-drive",
+   "identifiers": [
+    {
+     "homebrew": "synology-drive"
+    }
+   ],
+   "aliases": [
+    "synology/synology-drive"
+   ],
+   "publisher_name": "Synology"
+  },
+  "same_as": "synology/drive-client",
+  "existing": {
+   "key": "synology/drive-client",
+   "publisher": "synology",
+   "name": "Synology Drive Client",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Synology/DriveClient",
+   "identifiers": [
+    {
+     "winget": "Synology.DriveClient"
+    }
+   ],
+   "aliases": [
+    "synology/synology-drive-client"
+   ],
+   "publisher_name": "Synology"
+  },
+  "casks": [
+   {
+    "token": "synology-drive",
+    "name": [
+     "Synology Drive"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": [
+         "com.synology.CloudStation",
+         "com.synology.SynologyDrive.FinderHelper",
+         "io.com.synology.CloudStationUI"
+        ],
+        "pkgutil": "com.synology.CloudStation",
+        "launchctl": [
+         "application.com.synology.CloudStationUI*",
+         "com.synology.Synology Cloud Station"
+        ]
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "Install Synology Drive Client.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "xk72/charles",
+   "publisher": "xk72",
+   "name": "Charles",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/charles",
+   "identifiers": [
+    {
+     "homebrew": "charles"
+    },
+    {
+     "homebrew": "charles@4"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "XK72"
+  },
+  "same_as": "xk72/charles-proxy",
+  "existing": {
+   "key": "xk72/charles-proxy",
+   "publisher": "xk72",
+   "name": "Charles Proxy",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/x/XK72/Charles",
+   "identifiers": [
+    {
+     "winget": "XK72.Charles"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "XK72"
+  },
+  "casks": [
+   {
+    "token": "charles",
+    "name": [
+     "Charles"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.xk72.Charles",
+        "launchctl": "com.xk72.Charles.ProxyHelper"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Charles.app"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "charles@4",
+    "name": [
+     "Charles"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.xk72.Charles",
+        "launchctl": "com.xk72.Charles.ProxyHelper"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Charles.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "the-battle-for-wesnoth-project/the-battle-for-wesnoth",
+   "publisher": "the-battle-for-wesnoth-project",
+   "name": "The Battle for Wesnoth",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/the-battle-for-wesnoth",
+   "identifiers": [
+    {
+     "homebrew": "the-battle-for-wesnoth"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "The Battle for Wesnoth Project"
+  },
+  "same_as": "the-battle-for-wesnoth-project/battle-for-wesnoth",
+  "existing": {
+   "key": "the-battle-for-wesnoth-project/battle-for-wesnoth",
+   "publisher": "the-battle-for-wesnoth-project",
+   "name": "Battle for Wesnoth",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/Wesnoth/BattleForWesnoth",
+   "identifiers": [
+    {
+     "winget": "Wesnoth.BattleForWesnoth"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "The Battle for Wesnoth Project"
+  },
+  "casks": [
+   {
+    "token": "the-battle-for-wesnoth",
+    "name": [
+     "The Battle for Wesnoth"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "The Battle for Wesnoth.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "clash-verge-rev/clash-verge-rev",
+   "publisher": "clash-verge-rev",
+   "name": "Clash Verge Rev",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/clash-verge-rev",
+   "identifiers": [
+    {
+     "homebrew": "clash-verge-rev"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Clash Verge Rev"
+  },
+  "same_as": "clash-verge-rev/clash-verge",
+  "existing": {
+   "key": "clash-verge-rev/clash-verge",
+   "publisher": "clash-verge-rev",
+   "name": "Clash Verge",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/ClashVergeRev/ClashVergeRev",
+   "identifiers": [
+    {
+     "winget": "ClashVergeRev.ClashVergeRev"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Clash Verge Rev"
+  },
+  "casks": [
+   {
+    "token": "clash-verge-rev",
+    "name": [
+     "Clash Verge Rev"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "io.github.clash-verge-rev.clash-verge-rev"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Clash Verge.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "actual-budget/actual",
+   "publisher": "actual-budget",
+   "name": "Actual",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/actual",
+   "identifiers": [
+    {
+     "homebrew": "actual"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Actual Budget"
+  },
+  "same_as": "actual-budget/actual-budget",
+  "existing": {
+   "key": "actual-budget/actual-budget",
+   "publisher": "actual-budget",
+   "name": "Actual Budget",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/ActualBudget/ActualBudget",
+   "identifiers": [
+    {
+     "winget": "ActualBudget.ActualBudget"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Actual Budget"
+  },
+  "casks": [
+   {
+    "token": "actual",
+    "name": [
+     "Actual"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Actual.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "mamp/mamp",
+   "publisher": "mamp",
+   "name": "MAMP",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/mamp",
+   "identifiers": [
+    {
+     "homebrew": "mamp"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "MAMP"
+  },
+  "same_as": "mamp/and-mamp-pro",
+  "existing": {
+   "key": "mamp/and-mamp-pro",
+   "publisher": "mamp",
+   "name": "MAMP & MAMP PRO",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/MAMP/MAMP",
+   "identifiers": [
+    {
+     "winget": "MAMP.MAMP"
+    }
+   ],
+   "aliases": [
+    "mamp/mamp-and-mamp-pro"
+   ],
+   "publisher_name": "MAMP"
+  },
+  "casks": [
+   {
+    "token": "mamp",
+    "name": [
+     "MAMP"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "de.appsolute.installer.(mamp|mampacticon|mampendinstall|mamppro).pkg"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "MAMP-MAMP-PRO-7.6-Apple-chip.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "nch-software/classicftp",
+   "publisher": "nch-software",
+   "name": "ClassicFTP",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/classicftp",
+   "identifiers": [
+    {
+     "homebrew": "classicftp"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "NCH Software"
+  },
+  "same_as": "nch-software/classic-ftp-file-transfer-software",
+  "existing": {
+   "key": "nch-software/classic-ftp-file-transfer-software",
+   "publisher": "nch-software",
+   "name": "Classic FTP File Transfer Software",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/NCHSoftware/ClassicFTP",
+   "identifiers": [
+    {
+     "winget": "NCHSoftware.ClassicFTP"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "NCH Software"
+  },
+  "casks": [
+   {
+    "token": "classicftp",
+    "name": [
+     "ClassicFTP"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "ClassicFTP.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "lego/spike",
+   "publisher": "lego",
+   "name": "Lego SPIKE",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/spike",
+   "identifiers": [
+    {
+     "homebrew": "spike"
+    }
+   ],
+   "aliases": [
+    "lego/lego-spike"
+   ],
+   "publisher_name": "LEGO"
+  },
+  "same_as": "lego/education-spike",
+  "existing": {
+   "key": "lego/education-spike",
+   "publisher": "lego",
+   "name": "LEGO Education SPIKE",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/LEGO/LEGOEducationSPIKE",
+   "identifiers": [
+    {
+     "winget": "LEGO.LEGOEducationSPIKE"
+    }
+   ],
+   "aliases": [
+    "the-lego-group/lego-education-spike"
+   ],
+   "publisher_name": "LEGO"
+  },
+  "casks": [
+   {
+    "token": "spike",
+    "name": [
+     "Lego SPIKE"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Spike.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "lego/ev3-classroom",
+   "publisher": "lego",
+   "name": "EV3 Classroom",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/ev3-classroom",
+   "identifiers": [
+    {
+     "homebrew": "ev3-classroom"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "LEGO"
+  },
+  "same_as": "lego/mindstorms-education-ev3-classroom",
+  "existing": {
+   "key": "lego/mindstorms-education-ev3-classroom",
+   "publisher": "lego",
+   "name": "LEGO MINDSTORMS Education EV3 Classroom",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/LEGO/MindstormsEduEV3Classroom",
+   "identifiers": [
+    {
+     "winget": "LEGO.MindstormsEduEV3Classroom"
+    }
+   ],
+   "aliases": [
+    "lego-system/lego-mindstorms-education-ev3-classroom"
+   ],
+   "publisher_name": "LEGO"
+  },
+  "casks": [
+   {
+    "token": "ev3-classroom",
+    "name": [
+     "EV3 Classroom"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.lego.ev3"
+       }
+      ]
+     },
+     {
+      "app": [
+       "EV3Classroom.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "tencent/weiyun",
+   "publisher": "tencent",
+   "name": "Weiyun",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/weiyun",
+   "identifiers": [
+    {
+     "homebrew": "weiyun"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Tencent"
+  },
+  "same_as": "tencent/weiyunapp",
+  "existing": {
+   "key": "tencent/weiyunapp",
+   "publisher": "tencent",
+   "name": "WeiyunApp",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tencent/Weiyun",
+   "identifiers": [
+    {
+     "winget": "Tencent.Weiyun"
+    }
+   ],
+   "aliases": [
+    "tencent-com/weiyunapp"
+   ],
+   "publisher_name": "Tencent"
+  },
+  "casks": [
+   {
+    "token": "weiyun",
+    "name": [
+     "Weiyun"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.tencent.MacWeiyun"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Weiyun.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "hypixel-studios/hytale",
+   "publisher": "hypixel-studios",
+   "name": "Hytale",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/hytale",
+   "identifiers": [
+    {
+     "homebrew": "hytale"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Hypixel Studios"
+  },
+  "same_as": "hypixel-studios/hytale-launcher",
+  "existing": {
+   "key": "hypixel-studios/hytale-launcher",
+   "publisher": "hypixel-studios",
+   "name": "Hytale Launcher",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HypixelStudios/Hytale",
+   "identifiers": [
+    {
+     "winget": "HypixelStudios.Hytale"
+    }
+   ],
+   "aliases": [
+    "hypixel-studios-canada/hytale-launcher"
+   ],
+   "publisher_name": "Hypixel Studios"
+  },
+  "casks": [
+   {
+    "token": "hytale",
+    "name": [
+     "Hytale"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Hytale Launcher.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "kong/inso",
+   "publisher": "kong",
+   "name": "inso",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/inso",
+   "identifiers": [
+    {
+     "homebrew": "inso"
+    },
+    {
+     "homebrew": "inso@beta"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Kong"
+  },
+  "same_as": "kong/inso-cli",
+  "existing": {
+   "key": "kong/inso-cli",
+   "publisher": "kong",
+   "name": "Inso CLI",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/Insomnia/Inso",
+   "identifiers": [
+    {
+     "winget": "Insomnia.Inso"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Kong"
+  },
+  "casks": [
+   {
+    "token": "inso",
+    "name": [
+     "inso"
+    ],
+    "artifacts": []
+   },
+   {
+    "token": "inso@beta",
+    "name": [
+     "inso"
+    ],
+    "artifacts": []
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "pritunl/pritunl",
+   "publisher": "pritunl",
+   "name": "Pritunl",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/pritunl",
+   "identifiers": [
+    {
+     "homebrew": "pritunl"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Pritunl"
+  },
+  "same_as": "pritunl/client",
+  "existing": {
+   "key": "pritunl/client",
+   "publisher": "pritunl",
+   "name": "Pritunl Client",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Pritunl/PritunlClient",
+   "identifiers": [
+    {
+     "winget": "Pritunl.PritunlClient"
+    }
+   ],
+   "aliases": [
+    "pritunl/pritunl-client"
+   ],
+   "publisher_name": "Pritunl"
+  },
+  "casks": [
+   {
+    "token": "pritunl",
+    "name": [
+     "Pritunl"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.pritunl.pkg.Pritunl",
+        "launchctl": [
+         "com.pritunl.client",
+         "com.pritunl.service"
+        ]
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "Pritunl.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "virtualhere/virtualhere",
+   "publisher": "virtualhere",
+   "name": "VirtualHere",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/virtualhere",
+   "identifiers": [
+    {
+     "homebrew": "virtualhere"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "VirtualHere"
+  },
+  "same_as": "virtualhere/usb-client",
+  "existing": {
+   "key": "virtualhere/usb-client",
+   "publisher": "virtualhere",
+   "name": "VirtualHere USB Client",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/VirtualHere/USBClient",
+   "identifiers": [
+    {
+     "winget": "VirtualHere.USBClient"
+    }
+   ],
+   "aliases": [
+    "virtualhere/virtualhere-usb-client"
+   ],
+   "publisher_name": "VirtualHere"
+  },
+  "casks": [
+   {
+    "token": "virtualhere",
+    "name": [
+     "VirtualHere"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "VirtualHereUniversal.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "virtualhere/virtualhereserver",
+   "publisher": "virtualhere",
+   "name": "VirtualHereServer",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/virtualhereserver",
+   "identifiers": [
+    {
+     "homebrew": "virtualhereserver"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "VirtualHere"
+  },
+  "same_as": "virtualhere/usb-server",
+  "existing": {
+   "key": "virtualhere/usb-server",
+   "publisher": "virtualhere",
+   "name": "VirtualHere USB Server",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/VirtualHere/USBServer",
+   "identifiers": [
+    {
+     "winget": "VirtualHere.USBServer"
+    }
+   ],
+   "aliases": [
+    "virtualhere/virtualhere-usb-server"
+   ],
+   "publisher_name": "VirtualHere"
+  },
+  "casks": [
+   {
+    "token": "virtualhereserver",
+    "name": [
+     "VirtualHereServer"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.virtualhere.vhusbd"
+       }
+      ]
+     },
+     {
+      "app": [
+       "VirtualHereServerUniversal.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "wrike/wrike",
+   "publisher": "wrike",
+   "name": "Wrike",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/wrike",
+   "identifiers": [
+    {
+     "homebrew": "wrike"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Wrike"
+  },
+  "same_as": "wrike/desktop-app",
+  "existing": {
+   "key": "wrike/desktop-app",
+   "publisher": "wrike",
+   "name": "Wrike Desktop App",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/Wrike/WrikeDesktopApp",
+   "identifiers": [
+    {
+     "winget": "Wrike.WrikeDesktopApp"
+    }
+   ],
+   "aliases": [
+    "wrike-com/wrike-desktop-app",
+    "wrike/wrike-desktop-app"
+   ],
+   "publisher_name": "Wrike"
+  },
+  "casks": [
+   {
+    "token": "wrike",
+    "name": [
+     "Wrike"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Wrike for Mac.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "egnyte/egnyte",
+   "publisher": "egnyte",
+   "name": "Egnyte",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/egnyte",
+   "identifiers": [
+    {
+     "homebrew": "egnyte"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Egnyte"
+  },
+  "same_as": "egnyte/desktop-app",
+  "existing": {
+   "key": "egnyte/desktop-app",
+   "publisher": "egnyte",
+   "name": "Egnyte Desktop App",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/Egnyte/EgnyteDesktopApp",
+   "identifiers": [
+    {
+     "winget": "Egnyte.EgnyteDesktopApp"
+    }
+   ],
+   "aliases": [
+    "egnyte/egnyte-desktop-app"
+   ],
+   "publisher_name": "Egnyte"
+  },
+  "casks": [
+   {
+    "token": "egnyte",
+    "name": [
+     "Egnyte"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": [
+         "com.egnyte.DesktopApp",
+         "com.egnyte.DesktopApp.FinderHelper",
+         "com.egnyte.UpgradeChecker"
+        ],
+        "launchctl": [
+         "com.egnyte.DesktopLaunchHelper",
+         "FELUD555VC.group.com.egnyte.DesktopApp.XPCBroker"
+        ]
+       }
+      ]
+     },
+     {
+      "app": [
+       "Egnyte.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "motu/m-series",
+   "publisher": "motu",
+   "name": "Motu M-Series",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/motu-m-series",
+   "identifiers": [
+    {
+     "homebrew": "motu-m-series"
+    }
+   ],
+   "aliases": [
+    "motu/motu-m-series"
+   ],
+   "publisher_name": "MOTU"
+  },
+  "same_as": "motu/m-series-installer",
+  "existing": {
+   "key": "motu/m-series-installer",
+   "publisher": "motu",
+   "name": "MOTU M-Series Installer",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/MOTU/MSeries",
+   "identifiers": [
+    {
+     "winget": "MOTU.MSeries"
+    }
+   ],
+   "aliases": [
+    "motu/motu-m-series-installer"
+   ],
+   "publisher_name": "MOTU"
+  },
+  "casks": [
+   {
+    "token": "motu-m-series",
+    "name": [
+     "Motu M-Series"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": [
+         "com.motu.pkg.mseries",
+         "com.motu.pkg.mseries.bigsur"
+        ],
+        "launchctl": "com.motu.coreuac.reenumerator"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "MOTU MSeries Installer (b72db03fb).pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "defined-networking/dnclient",
+   "publisher": "defined-networking",
+   "name": "DNClient",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/dnclient",
+   "identifiers": [
+    {
+     "homebrew": "dnclient"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Defined Networking"
+  },
+  "same_as": "defined-networking/dnclient-desktop",
+  "existing": {
+   "key": "defined-networking/dnclient-desktop",
+   "publisher": "defined-networking",
+   "name": "DNClient Desktop",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DefinedNet/DNClient/Desktop",
+   "identifiers": [
+    {
+     "winget": "DefinedNet.DNClient.Desktop"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Defined Networking"
+  },
+  "casks": [
+   {
+    "token": "dnclient",
+    "name": [
+     "DNClient"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "DNClient Desktop.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "unified-intents/unified-remote",
+   "publisher": "unified-intents",
+   "name": "Unified Remote",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/unified-remote",
+   "identifiers": [
+    {
+     "homebrew": "unified-remote"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Unified Intents"
+  },
+  "same_as": "unified-intents/unified-remote-server",
+  "existing": {
+   "key": "unified-intents/unified-remote-server",
+   "publisher": "unified-intents",
+   "name": "Unified Remote Server",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/UnifiedIntents/UnifiedRemote",
+   "identifiers": [
+    {
+     "winget": "UnifiedIntents.UnifiedRemote"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Unified Intents"
+  },
+  "casks": [
+   {
+    "token": "unified-remote",
+    "name": [
+     "Unified Remote"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.unified.Unified-Remote"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Unified Remote.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "wakatime/wakatime",
+   "publisher": "wakatime",
+   "name": "Wakatime",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/wakatime",
+   "identifiers": [
+    {
+     "homebrew": "wakatime"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "WakaTime"
+  },
+  "same_as": "wakatime/for-desktop",
+  "existing": {
+   "key": "wakatime/for-desktop",
+   "publisher": "wakatime",
+   "name": "WakaTime for Desktop",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/Wakatime/DesktopWakatime",
+   "identifiers": [
+    {
+     "winget": "Wakatime.DesktopWakatime"
+    }
+   ],
+   "aliases": [
+    "wakatime/wakatime-for-desktop"
+   ],
+   "publisher_name": "WakaTime"
+  },
+  "casks": [
+   {
+    "token": "wakatime",
+    "name": [
+     "Wakatime"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "WakaTime.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "webcatalog/webcatalog",
+   "publisher": "webcatalog",
+   "name": "WebCatalog",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/webcatalog",
+   "identifiers": [
+    {
+     "homebrew": "webcatalog"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "WebCatalog"
+  },
+  "same_as": "webcatalog/desktop",
+  "existing": {
+   "key": "webcatalog/desktop",
+   "publisher": "webcatalog",
+   "name": "WebCatalog Desktop",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/WebCatalogLtd/WebCatalog",
+   "identifiers": [
+    {
+     "winget": "WebCatalogLtd.WebCatalog"
+    }
+   ],
+   "aliases": [
+    "webcatalog/webcatalog-desktop"
+   ],
+   "publisher_name": "WebCatalog"
+  },
+  "casks": [
+   {
+    "token": "webcatalog",
+    "name": [
+     "WebCatalog"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "WebCatalog.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "roblox/roblox",
+   "publisher": "roblox",
+   "name": "Roblox",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/roblox",
+   "identifiers": [
+    {
+     "homebrew": "roblox"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Roblox"
+  },
+  "same_as": "roblox/player",
+  "existing": {
+   "key": "roblox/player",
+   "publisher": "roblox",
+   "name": "Roblox Player",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/Roblox/Roblox",
+   "identifiers": [
+    {
+     "winget": "Roblox.Roblox"
+    }
+   ],
+   "aliases": [
+    "roblox/roblox-player"
+   ],
+   "publisher_name": "Roblox"
+  },
+  "casks": [
+   {
+    "token": "roblox",
+    "name": [
+     "Roblox"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": [
+         "com.roblox.RobloxPlayer",
+         "com.roblox.RobloxPlayer.MenuBar"
+        ]
+       }
+      ]
+     },
+     {
+      "app": [
+       "RobloxPlayer.app",
+       {
+        "target": "Roblox.app"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "onekey/onekey",
+   "publisher": "onekey",
+   "name": "OneKey",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/onekey",
+   "identifiers": [
+    {
+     "homebrew": "onekey"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "OneKey"
+  },
+  "same_as": "onekey/wallet",
+  "existing": {
+   "key": "onekey/wallet",
+   "publisher": "onekey",
+   "name": "OneKey Wallet",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OneKey/OneKey",
+   "identifiers": [
+    {
+     "winget": "OneKey.OneKey"
+    }
+   ],
+   "aliases": [
+    "onekey/onekey-wallet"
+   ],
+   "publisher_name": "OneKey"
+  },
+  "casks": [
+   {
+    "token": "onekey",
+    "name": [
+     "OneKey"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "OneKey.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "jamie/jamie",
+   "publisher": "jamie",
+   "name": "Jamie",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/jamie",
+   "identifiers": [
+    {
+     "homebrew": "jamie"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Jamie"
+  },
+  "same_as": "jamie/ai",
+  "existing": {
+   "key": "jamie/ai",
+   "publisher": "jamie",
+   "name": "Jamie AI",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/Jamie/WespondUG/JamieAI",
+   "identifiers": [
+    {
+     "winget": "Jamie.WespondUG.JamieAI"
+    }
+   ],
+   "aliases": [
+    "jamie-wespond-ug/jamie-ai",
+    "jamie/jamie-ai"
+   ],
+   "publisher_name": "Jamie"
+  },
+  "casks": [
+   {
+    "token": "jamie",
+    "name": [
+     "Jamie"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "launchctl": "Jamie"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Jamie.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "gama-platform/gama-platform",
+   "publisher": "gama-platform",
+   "name": "GAMA Platform",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/gama-platform",
+   "identifiers": [
+    {
+     "homebrew": "gama-platform"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Gama-platform"
+  },
+  "same_as": "gama-platform/gama",
+  "existing": {
+   "key": "gama-platform/gama",
+   "publisher": "gama-platform",
+   "name": "Gama",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GamaPlatform/Gama",
+   "identifiers": [
+    {
+     "winget": "GamaPlatform.Gama"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Gama-platform"
+  },
+  "casks": [
+   {
+    "token": "gama-platform",
+    "name": [
+     "GAMA Platform"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Gama.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "owasp/threat-dragon",
+   "publisher": "owasp",
+   "name": "Threat Dragon",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/threat-dragon",
+   "identifiers": [
+    {
+     "homebrew": "threat-dragon"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "OWASP"
+  },
+  "same_as": "owasp/threat-dragon-ng",
+  "existing": {
+   "key": "owasp/threat-dragon-ng",
+   "publisher": "owasp",
+   "name": "Threat-Dragon-ng",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OWASP/ThreatDragon",
+   "identifiers": [
+    {
+     "winget": "OWASP.ThreatDragon"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "OWASP"
+  },
+  "casks": [
+   {
+    "token": "threat-dragon",
+    "name": [
+     "Threat Dragon"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Threat-Dragon-ng.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "happ/happ",
+   "publisher": "happ",
+   "name": "Happ",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/happ",
+   "identifiers": [
+    {
+     "homebrew": "happ"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Happ"
+  },
+  "same_as": "happ/proxy-utility",
+  "existing": {
+   "key": "happ/proxy-utility",
+   "publisher": "happ",
+   "name": "Happ - Proxy Utility",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/Happ/Happ",
+   "identifiers": [
+    {
+     "winget": "Happ.Happ"
+    }
+   ],
+   "aliases": [
+    "happ/happ-proxy-utility"
+   ],
+   "publisher_name": "Happ"
+  },
+  "casks": [
+   {
+    "token": "happ",
+    "name": [
+     "Happ"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Happ.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "nperf/nperf",
+   "publisher": "nperf",
+   "name": "nPerf",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/nperf",
+   "identifiers": [
+    {
+     "homebrew": "nperf"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "nPerf"
+  },
+  "same_as": "nperf/speed-test",
+  "existing": {
+   "key": "nperf/speed-test",
+   "publisher": "nperf",
+   "name": "nPerf Speed Test",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/nPerf/nPerf",
+   "identifiers": [
+    {
+     "winget": "nPerf.nPerf"
+    }
+   ],
+   "aliases": [
+    "nperf-com/nperf-speed-test",
+    "nperf/nperf-speed-test"
+   ],
+   "publisher_name": "nPerf"
+  },
+  "casks": [
+   {
+    "token": "nperf",
+    "name": [
+     "nPerf"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.nperf.nPerf"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "nPerf-arm64-2.15.11.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "squirrels/airparrot",
+   "publisher": "squirrels",
+   "name": "AirParrot",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/airparrot",
+   "identifiers": [
+    {
+     "homebrew": "airparrot"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Squirrels"
+  },
+  "same_as": "squirrels/airparrot-3",
+  "existing": {
+   "key": "squirrels/airparrot-3",
+   "publisher": "squirrels",
+   "name": "AirParrot 3",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Squirrels/AirParrot3",
+   "identifiers": [
+    {
+     "winget": "Squirrels.AirParrot3"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Squirrels"
+  },
+  "casks": [
+   {
+    "token": "airparrot",
+    "name": [
+     "AirParrot"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.squirrels.AirParrot-3"
+       }
+      ]
+     },
+     {
+      "app": [
+       "AirParrot 3.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "google/android-studio-preview",
+   "publisher": "google",
+   "name": "Android Studio Preview",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/android-studio-preview@beta",
+   "identifiers": [
+    {
+     "homebrew": "android-studio-preview@beta"
+    },
+    {
+     "homebrew": "android-studio-preview@canary"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Google"
+  },
+  "same_as": "google/android-studio",
+  "existing": {
+   "key": "google/android-studio",
+   "publisher": "google",
+   "name": "Android Studio",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/AndroidStudio",
+   "identifiers": [
+    {
+     "winget": "Google.AndroidStudio"
+    },
+    {
+     "homebrew": "android-studio"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Google"
+  },
+  "casks": [
+   {
+    "token": "android-studio-preview@beta",
+    "name": [
+     "Android Studio Preview (Beta)"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.google.android.studio"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Android Studio.app",
+       {
+        "target": "Android Studio Preview Beta.app"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "token": "android-studio-preview@canary",
+    "name": [
+     "Android Studio Preview (Canary)"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.google.android.studio"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Android Studio Preview Canary.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "gama-platform/with-embedded-jdk",
+   "publisher": "gama-platform",
+   "name": "GAMA Platform with embedded JDK",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/gama-jdk",
+   "identifiers": [
+    {
+     "homebrew": "gama-jdk"
+    }
+   ],
+   "aliases": [
+    "gama-platform/gama-platform-with-embedded-jdk"
+   ],
+   "publisher_name": "Gama-platform"
+  },
+  "same_as": "gama-platform/gama",
+  "existing": {
+   "key": "gama-platform/gama",
+   "publisher": "gama-platform",
+   "name": "Gama",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GamaPlatform/Gama",
+   "identifiers": [
+    {
+     "winget": "GamaPlatform.Gama"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Gama-platform"
+  },
+  "casks": [
+   {
+    "token": "gama-jdk",
+    "name": [
+     "GAMA Platform with embedded JDK"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Gama.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "jetbrains/air",
+   "publisher": "jetbrains",
+   "name": "JetBrains Air",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/jetbrains-air",
+   "identifiers": [
+    {
+     "homebrew": "jetbrains-air"
+    }
+   ],
+   "aliases": [
+    "jetbrains/jetbrains-air"
+   ],
+   "publisher_name": "JetBrains"
+  },
+  "same_as": "jetbrains/air-public-preview",
+  "existing": {
+   "key": "jetbrains/air-public-preview",
+   "publisher": "jetbrains",
+   "name": "Air (Public Preview)",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JetBrains/Air/Preview",
+   "identifiers": [
+    {
+     "winget": "JetBrains.Air.Preview"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "JetBrains"
+  },
+  "casks": [
+   {
+    "token": "jetbrains-air",
+    "name": [
+     "JetBrains Air"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Air.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "acronis/true-image",
+   "publisher": "acronis",
+   "name": "Acronis True Image",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/acronis-true-image",
+   "identifiers": [
+    {
+     "homebrew": "acronis-true-image"
+    }
+   ],
+   "aliases": [
+    "acronis/acronis-true-image"
+   ],
+   "publisher_name": "Acronis"
+  },
+  "same_as": "acronis/cyber-protect-home-office",
+  "existing": {
+   "key": "acronis/cyber-protect-home-office",
+   "publisher": "acronis",
+   "name": "Acronis Cyber Protect Home Office",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Acronis/CyberProtectHomeOffice",
+   "identifiers": [
+    {
+     "winget": "Acronis.CyberProtectHomeOffice"
+    },
+    {
+     "cpe": "cpe:2.3:a:acronis:cyber_protect_home_office"
+    }
+   ],
+   "aliases": [
+    "acronis-international/acronis-cyber-protect-home-office",
+    "acronis/acronis-cyber-protect-home-office"
+   ],
+   "publisher_name": "Acronis"
+  },
+  "casks": [
+   {
+    "token": "acronis-true-image",
+    "name": [
+     "Acronis True Image"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": [
+         "com.acronis.CyberProtectHomeOffice",
+         "com.acronis.CyberProtectHomeOffice.FinderSyncExt",
+         "com.acronis.CyberProtectHomeOffice.help",
+         "com.acronis.CyberProtectHomeOffice.monitor",
+         "com.acronis.escyberprotect"
+        ],
+        "pkgutil": "com.acronis.CyberProtectHomeOffice",
+        "launchctl": [
+         "com.acronis.aakore",
+         "com.acronis.acep",
+         "com.acronis.acroprld_client",
+         "com.acronis.active_protection",
+         "com.acronis.cyber-protect-service",
+         "com.acronis.escyberprotect",
+         "com.acronis.helpertool",
+         "com.acronis.mms_mini",
+         "com.acronis.mobile_backup_server",
+         "com.acronis.mobile_backup_status_server",
+         "com.acronis.monitor",
+         "com.acronis.scheduler"
+        ]
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "Installer.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "airvpn/air-vpn",
+   "publisher": "airvpn",
+   "name": "Air VPN",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/eddie",
+   "identifiers": [
+    {
+     "homebrew": "eddie"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "AirVPN"
+  },
+  "same_as": "airvpn/eddie-vpn-tunnel",
+  "existing": {
+   "key": "airvpn/eddie-vpn-tunnel",
+   "publisher": "airvpn",
+   "name": "Eddie - VPN Tunnel",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AirVPN/Eddie",
+   "identifiers": [
+    {
+     "winget": "AirVPN.Eddie"
+    }
+   ],
+   "aliases": [
+    "airvpn-https-airvpn-org/eddie-vpn-tunnel"
+   ],
+   "publisher_name": "AirVPN"
+  },
+  "casks": [
+   {
+    "token": "eddie",
+    "name": [
+     "Air VPN",
+     "Eddie"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.eddie.client"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Eddie.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "amazon-web-services/aws-corretto-jdk",
+   "publisher": "amazon-web-services",
+   "name": "AWS Corretto JDK",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/corretto",
+   "identifiers": [
+    {
+     "homebrew": "corretto"
+    },
+    {
+     "homebrew": "corretto@11"
+    },
+    {
+     "homebrew": "corretto@17"
+    },
+    {
+     "homebrew": "corretto@21"
+    },
+    {
+     "homebrew": "corretto@25"
+    },
+    {
+     "homebrew": "corretto@8"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Amazon Web Services"
+  },
+  "same_as": "amazon-web-services/amazon-corretto",
+  "existing": {
+   "key": "amazon-web-services/amazon-corretto",
+   "publisher": "amazon-web-services",
+   "name": "Amazon Corretto",
+   "kind": "software",
+   "source": "https://aws.amazon.com/corretto/faqs/",
+   "identifiers": [
+    {
+     "cpe": "cpe:2.3:a:amazon:corretto"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-27"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-26"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-25"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-24"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-23"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-22"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-21"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-20"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-19"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-18"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-17"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-11"
+    },
+    {
+     "purl": "pkg:github/corretto/corretto-8"
+    },
+    {
+     "winget": "Amazon.Corretto.11.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.17.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.18.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.19.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.20.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.21.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.22.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.23.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.24.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.25.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.26.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.27.JDK"
+    },
+    {
+     "winget": "Amazon.Corretto.8.JDK"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Amazon Web Services"
+  },
+  "casks": [
+   {
+    "token": "corretto",
+    "name": [
+     "AWS Corretto JDK"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.amazon.corretto.27"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "amazon-corretto-27.0.1.1.4-macosx-aarch64.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "corretto@11",
+    "name": [
+     "AWS Corretto JDK"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.amazon.corretto.11"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "amazon-corretto-11.0.33.1.1-macosx-aarch64.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "corretto@17",
+    "name": [
+     "AWS Corretto JDK"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.amazon.corretto.17"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "amazon-corretto-17.0.21.1.2-macosx-aarch64.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "corretto@21",
+    "name": [
+     "AWS Corretto JDK"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.amazon.corretto.21"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "amazon-corretto-21.0.13.1.2-macosx-aarch64.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "corretto@25",
+    "name": [
+     "AWS Corretto JDK"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.amazon.corretto.25"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "amazon-corretto-25.0.5.1.2-macosx-aarch64.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "corretto@8",
+    "name": [
+     "Amazon Corretto JDK"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.amazon.corretto.8"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "amazon-corretto-8.514.01.1-macosx-aarch64.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "anaconda/distribution",
+   "publisher": "anaconda",
+   "name": "Anaconda Distribution",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/anaconda",
+   "identifiers": [
+    {
+     "homebrew": "anaconda"
+    }
+   ],
+   "aliases": [
+    "anaconda/anaconda-distribution"
+   ],
+   "publisher_name": "Anaconda"
+  },
+  "same_as": "anaconda/anaconda3",
+  "existing": {
+   "key": "anaconda/anaconda3",
+   "publisher": "anaconda",
+   "name": "Anaconda3",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Anaconda/Anaconda3",
+   "identifiers": [
+    {
+     "winget": "Anaconda.Anaconda3"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Anaconda"
+  },
+  "casks": [
+   {
+    "token": "anaconda",
+    "name": [
+     "Anaconda Distribution"
+    ],
+    "artifacts": [
+     {
+      "installer": [
+       {
+        "script": {
+         "executable": "Anaconda3-2026.07-1-MacOSX-arm64.sh",
+         "args": [
+          "-b",
+          "-p",
+          "$HOMEBREW_PREFIX/anaconda3"
+         ],
+         "sudo": true
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "apple/safari-technology-preview",
+   "publisher": "apple",
+   "name": "Safari Technology Preview",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/safari-technology-preview",
+   "identifiers": [
+    {
+     "homebrew": "safari-technology-preview"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Apple"
+  },
+  "same_as": "apple/safari",
+  "existing": {
+   "key": "apple/safari",
+   "publisher": "apple",
+   "name": "Safari",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Apple/Safari",
+   "identifiers": [
+    {
+     "winget": "Apple.Safari"
+    },
+    {
+     "cpe": "cpe:2.3:a:apple:safari"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Apple"
+  },
+  "casks": [
+   {
+    "token": "safari-technology-preview",
+    "name": [
+     "Safari Technology Preview"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.apple.SafariTechnologyPreview",
+        "pkgutil": "com.apple.pkg.SafariTechPreview*",
+        "launchctl": [
+         "com.apple.AuthenticationServicesCore.AuthenticationServicesAgent",
+         "com.apple.AuthenticationServicesCore.AuthenticationServicesAgent-STP",
+         "com.apple.SafariSyncService",
+         "com.apple.SafariTechnologyPreview.History",
+         "com.apple.SafariTechnologyPreview.SyncService",
+         "com.apple.webkit.webpushd",
+         "com.apple.webkit.webpushd.relocatable"
+        ]
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "Safari Technology Preview.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "arm/gcc-arm-embedded",
+   "publisher": "arm",
+   "name": "GCC ARM Embedded",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/gcc-aarch64-embedded",
+   "identifiers": [
+    {
+     "homebrew": "gcc-aarch64-embedded"
+    },
+    {
+     "homebrew": "gcc-arm-embedded"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Arm"
+  },
+  "same_as": "arm/gnu-toolchain",
+  "existing": {
+   "key": "arm/gnu-toolchain",
+   "publisher": "arm",
+   "name": "Arm GNU Toolchain",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Arm/ArmGnuToolchain",
+   "identifiers": [
+    {
+     "winget": "Arm.ArmGnuToolchain"
+    },
+    {
+     "cpe": "cpe:2.3:a:arm:gnu_toolchain"
+    }
+   ],
+   "aliases": [
+    "arm/arm-gnu-toolchain"
+   ],
+   "publisher_name": "Arm"
+  },
+  "casks": [
+   {
+    "token": "gcc-aarch64-embedded",
+    "name": [
+     "GCC ARM Embedded"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "arm-gnu-toolchain-15.3.rel2-darwin-arm64-aarch64-none-elf"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "arm-gnu-toolchain-15.3.rel2-darwin-arm64-aarch64-none-elf.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "gcc-arm-embedded",
+    "name": [
+     "GCC ARM Embedded"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "arm-gnu-toolchain-15.3.rel2-darwin-arm64-arm-none-eabi"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "arm-gnu-toolchain-15.3.rel2-darwin-arm64-arm-none-eabi.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "check-point-software-technologies/perimeter-81",
+   "publisher": "check-point-software-technologies",
+   "name": "Perimeter 81",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/perimeter81",
+   "identifiers": [
+    {
+     "homebrew": "perimeter81"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Check Point Software Technologies"
+  },
+  "same_as": "check-point-software-technologies/harmony-sase",
+  "existing": {
+   "key": "check-point-software-technologies/harmony-sase",
+   "publisher": "check-point-software-technologies",
+   "name": "Harmony SASE",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Perimeter81/HarmonySASE",
+   "identifiers": [
+    {
+     "winget": "Perimeter81.HarmonySASE"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Check Point Software Technologies"
+  },
+  "casks": [
+   {
+    "token": "perimeter81",
+    "name": [
+     "Perimeter 81"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.safervpn.osx.smb",
+        "launchctl": [
+         "com.harmonySASE.app",
+         "com.perimeter81.osx.HelperTool",
+         "com.perimeter81.Perimeter81",
+         "com.perimeter81d",
+         "com.perimeter81d.app",
+         "system/com.perimeter81d"
+        ]
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "Harmony_SASE_12.11.0.12314_skip_autostart.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "comfy-org/comfy-desktop",
+   "publisher": "comfy-org",
+   "name": "Comfy Desktop",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/comfy",
+   "identifiers": [
+    {
+     "homebrew": "comfy"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Comfy Org"
+  },
+  "same_as": "comfy-org/comfyui",
+  "existing": {
+   "key": "comfy-org/comfyui",
+   "publisher": "comfy-org",
+   "name": "ComfyUI",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/Comfy/ComfyUI-Desktop",
+   "identifiers": [
+    {
+     "winget": "Comfy.ComfyUI-Desktop"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Comfy Org"
+  },
+  "casks": [
+   {
+    "token": "comfy",
+    "name": [
+     "Comfy Desktop"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Comfy Desktop.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "dbeaver/enterprise-edition",
+   "publisher": "dbeaver",
+   "name": "DBeaver Enterprise Edition",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/dbeaver-enterprise",
+   "identifiers": [
+    {
+     "homebrew": "dbeaver-enterprise"
+    }
+   ],
+   "aliases": [
+    "dbeaver/dbeaver-enterprise-edition"
+   ],
+   "publisher_name": "DBeaver"
+  },
+  "same_as": "dbeaver/dbeaveree",
+  "existing": {
+   "key": "dbeaver/dbeaveree",
+   "publisher": "dbeaver",
+   "name": "DBeaverEE",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DBeaver/DBeaver/Enterprise",
+   "identifiers": [
+    {
+     "winget": "DBeaver.DBeaver.Enterprise"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "DBeaver"
+  },
+  "casks": [
+   {
+    "token": "dbeaver-enterprise",
+    "name": [
+     "DBeaver Enterprise Edition"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "DBeaverEE.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "dell/ddpm",
+   "publisher": "dell",
+   "name": "DDPM",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/ddpm",
+   "identifiers": [
+    {
+     "homebrew": "ddpm"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Dell"
+  },
+  "same_as": "dell/display-and-peripheral-manager",
+  "existing": {
+   "key": "dell/display-and-peripheral-manager",
+   "publisher": "dell",
+   "name": "Dell Display and Peripheral Manager",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Dell/DisplayAndPeripheralManager",
+   "identifiers": [
+    {
+     "winget": "Dell.DisplayAndPeripheralManager"
+    }
+   ],
+   "aliases": [
+    "dell/dell-display-and-peripheral-manager",
+    "dell/display-and-peripheral-manager-ddpm-mac",
+    "dell/display-and-peripheral-manager-ddpm-windows"
+   ],
+   "publisher_name": "Dell"
+  },
+  "casks": [
+   {
+    "token": "ddpm",
+    "name": [
+     "DDPM",
+     "Dell Display and Peripheral Manager"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "Qisda.pkg.DDPM"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "DDPM_Installer.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "digidna/imazing-converter",
+   "publisher": "digidna",
+   "name": "iMazing Converter",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/imazing-converter",
+   "identifiers": [
+    {
+     "homebrew": "imazing-converter"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "DigiDNA"
+  },
+  "same_as": "digidna/imazing-heic-converter",
+  "existing": {
+   "key": "digidna/imazing-heic-converter",
+   "publisher": "digidna",
+   "name": "iMazing HEIC Converter",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DigiDNA/iMazingHEICConverter",
+   "identifiers": [
+    {
+     "winget": "DigiDNA.iMazingHEICConverter"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "DigiDNA"
+  },
+  "casks": [
+   {
+    "token": "imazing-converter",
+    "name": [
+     "iMazing Converter"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "iMazing Converter.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "eclipse/for-rcp-and-rap-developers",
+   "publisher": "eclipse",
+   "name": "Eclipse for RCP and RAP Developers",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/eclipse-rcp",
+   "identifiers": [
+    {
+     "homebrew": "eclipse-rcp"
+    }
+   ],
+   "aliases": [
+    "eclipse/eclipse-for-rcp-and-rap-developers"
+   ],
+   "publisher_name": "Eclipse"
+  },
+  "same_as": "eclipse/ide-for-rcp-and-rap-developers",
+  "existing": {
+   "key": "eclipse/ide-for-rcp-and-rap-developers",
+   "publisher": "eclipse",
+   "name": "Eclipse IDE for RCP and RAP Developers",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EclipseFoundation/Eclipse/RCP",
+   "identifiers": [
+    {
+     "winget": "EclipseFoundation.Eclipse.RCP"
+    }
+   ],
+   "aliases": [
+    "eclipse-foundation/eclipse-ide-for-rcp-and-rap-developers"
+   ],
+   "publisher_name": "Eclipse"
+  },
+  "casks": [
+   {
+    "token": "eclipse-rcp",
+    "name": [
+     "Eclipse for RCP and RAP Developers"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Eclipse.app",
+       {
+        "target": "Eclipse RCP.app"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "eclipse/ide-for-java-ee-developers",
+   "publisher": "eclipse",
+   "name": "Eclipse IDE for Java EE Developers",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/eclipse-jee",
+   "identifiers": [
+    {
+     "homebrew": "eclipse-jee"
+    }
+   ],
+   "aliases": [
+    "eclipse/eclipse-ide-for-java-ee-developers"
+   ],
+   "publisher_name": "Eclipse"
+  },
+  "same_as": "eclipse/ide-for-enterprise-java-and-web-developers",
+  "existing": {
+   "key": "eclipse/ide-for-enterprise-java-and-web-developers",
+   "publisher": "eclipse",
+   "name": "Eclipse IDE for Enterprise Java and Web Developers",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EclipseFoundation/Eclipse/JEE",
+   "identifiers": [
+    {
+     "winget": "EclipseFoundation.Eclipse.JEE"
+    }
+   ],
+   "aliases": [
+    "eclipse-foundation/eclipse-ide-for-enterprise-java-and-web-developers"
+   ],
+   "publisher_name": "Eclipse"
+  },
+  "casks": [
+   {
+    "token": "eclipse-jee",
+    "name": [
+     "Eclipse IDE for Java EE Developers"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "epp.package.jee"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Eclipse.app",
+       {
+        "target": "Eclipse JEE.app"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "elgato/epoccam",
+   "publisher": "elgato",
+   "name": "EpocCam",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/epoccam",
+   "identifiers": [
+    {
+     "homebrew": "epoccam"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Elgato"
+  },
+  "same_as": "elgato/epoccam-drivers",
+  "existing": {
+   "key": "elgato/epoccam-drivers",
+   "publisher": "elgato",
+   "name": "EpocCam drivers",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/Elgato/EpocCam",
+   "identifiers": [
+    {
+     "winget": "Elgato.EpocCam"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Elgato"
+  },
+  "casks": [
+   {
+    "token": "epoccam",
+    "name": [
+     "EpocCam"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.kinoni.pkg.epoccam-installer",
+        "launchctl": "com.kinoni.epoccam.daemon"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "EpocCam_Installer_3_4_1.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "feed-the-beast/feed-the-beast",
+   "publisher": "feed-the-beast",
+   "name": "Feed the Beast",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/feed-the-beast",
+   "identifiers": [
+    {
+     "homebrew": "feed-the-beast"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Feed The Beast"
+  },
+  "same_as": "feed-the-beast/ftb-electron-app",
+  "existing": {
+   "key": "feed-the-beast/ftb-electron-app",
+   "publisher": "feed-the-beast",
+   "name": "FTB Electron App",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FTB/App",
+   "identifiers": [
+    {
+     "winget": "FTB.App"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Feed The Beast"
+  },
+  "casks": [
+   {
+    "token": "feed-the-beast",
+    "name": [
+     "Feed the Beast"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "FTB Electron App.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "folding-at-home/folding-at-home",
+   "publisher": "folding-at-home",
+   "name": "Folding@home",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/folding-at-home",
+   "identifiers": [
+    {
+     "homebrew": "folding-at-home"
+    },
+    {
+     "homebrew": "folding-at-home@beta"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Folding@home"
+  },
+  "same_as": "folding-at-home/fahclient",
+  "existing": {
+   "key": "folding-at-home/fahclient",
+   "publisher": "folding-at-home",
+   "name": "FAHClient",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FoldingAtHome/FoldingAtHome",
+   "identifiers": [
+    {
+     "winget": "FoldingAtHome.FoldingAtHome"
+    }
+   ],
+   "aliases": [
+    "foldingathome-org/fahclient"
+   ],
+   "publisher_name": "Folding@home"
+  },
+  "casks": [
+   {
+    "token": "folding-at-home",
+    "name": [
+     "Folding@home"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": [
+         "org.foldingathome.fahcontrol",
+         "org.foldingathome.fahviewer"
+        ],
+        "pkgutil": "org.foldingathome.*",
+        "launchctl": "org.foldingathome.fahclient"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "fah-client_8.5.6_universal.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "folding-at-home@beta",
+    "name": [
+     "Folding@home Client Beta"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "org.foldingathome.fahclient.pkg",
+        "launchctl": "org.foldingathome.fahclient"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "fah-client_8.5.6_universal.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "fossa/fossa",
+   "publisher": "fossa",
+   "name": "FOSSA",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/fossa",
+   "identifiers": [
+    {
+     "homebrew": "fossa"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "FOSSA"
+  },
+  "same_as": "fossa/cli",
+  "existing": {
+   "key": "fossa/cli",
+   "publisher": "fossa",
+   "name": "fossa-cli",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FOSSA/FOSSA-cli",
+   "identifiers": [
+    {
+     "winget": "FOSSA.FOSSA-cli"
+    }
+   ],
+   "aliases": [
+    "fossa/fossa-cli"
+   ],
+   "publisher_name": "FOSSA"
+  },
+  "casks": [
+   {
+    "token": "fossa",
+    "name": [
+     "FOSSA"
+    ],
+    "artifacts": []
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "gitkraken/serverless",
+   "publisher": "gitkraken",
+   "name": "GitKraken Serverless",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/gitkraken-on-premise-serverless",
+   "identifiers": [
+    {
+     "homebrew": "gitkraken-on-premise-serverless"
+    }
+   ],
+   "aliases": [
+    "gitkraken/gitkraken-serverless"
+   ],
+   "publisher_name": "GitKraken"
+  },
+  "same_as": "gitkraken/gitkraken",
+  "existing": {
+   "key": "gitkraken/gitkraken",
+   "publisher": "gitkraken",
+   "name": "GitKraken",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Axosoft/GitKraken",
+   "identifiers": [
+    {
+     "winget": "Axosoft.GitKraken"
+    },
+    {
+     "homebrew": "gitkraken"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "GitKraken"
+  },
+  "casks": [
+   {
+    "token": "gitkraken-on-premise-serverless",
+    "name": [
+     "GitKraken Serverless"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.axosoft.gitkraken"
+       }
+      ]
+     },
+     {
+      "app": [
+       "GitKraken.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "hancom/hacom-word-processor",
+   "publisher": "hancom",
+   "name": "Hacom Word Processor",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/hancom-word",
+   "identifiers": [
+    {
+     "homebrew": "hancom-word"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "HANCOM"
+  },
+  "same_as": "hancom/docs",
+  "existing": {
+   "key": "hancom/docs",
+   "publisher": "hancom",
+   "name": "Hancom Docs",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/hancom-docs",
+   "identifiers": [
+    {
+     "homebrew": "hancom-docs"
+    }
+   ],
+   "aliases": [
+    "hancom/hancom-docs"
+   ],
+   "publisher_name": "HANCOM"
+  },
+  "casks": [
+   {
+    "token": "hancom-word",
+    "name": [
+     "Hacom Word Processor"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.hancom.office.hwp12.mac.general",
+        "pkgutil": "com.hancom.office.hwp12.mac.general"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "HancomOfficeHWPGeneral.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "hoppscotch/selfhost",
+   "publisher": "hoppscotch",
+   "name": "Hoppscotch SelfHost",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/hoppscotch-selfhost",
+   "identifiers": [
+    {
+     "homebrew": "hoppscotch-selfhost"
+    }
+   ],
+   "aliases": [
+    "hoppscotch/hoppscotch-selfhost"
+   ],
+   "publisher_name": "hoppscotch"
+  },
+  "same_as": "hoppscotch/hoppscotch",
+  "existing": {
+   "key": "hoppscotch/hoppscotch",
+   "publisher": "hoppscotch",
+   "name": "Hoppscotch",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/hoppscotch/Hoppscotch",
+   "identifiers": [
+    {
+     "winget": "hoppscotch.Hoppscotch"
+    },
+    {
+     "homebrew": "hoppscotch"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "hoppscotch"
+  },
+  "casks": [
+   {
+    "token": "hoppscotch-selfhost",
+    "name": [
+     "Hoppscotch SelfHost"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "io.hoppscotch.desktop"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Hoppscotch.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "islide/islide",
+   "publisher": "islide",
+   "name": "iSlide",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/islide",
+   "identifiers": [
+    {
+     "homebrew": "islide"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "iSlide"
+  },
+  "same_as": "islide/tools",
+  "existing": {
+   "key": "islide/tools",
+   "publisher": "islide",
+   "name": "iSlide Tools",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/iSlide/iSlide",
+   "identifiers": [
+    {
+     "winget": "iSlide.iSlide"
+    }
+   ],
+   "aliases": [
+    "islide/islide-tools"
+   ],
+   "publisher_name": "iSlide"
+  },
+  "casks": [
+   {
+    "token": "islide",
+    "name": [
+     "iSlide"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "iSlide.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "maxon/cinebench",
+   "publisher": "maxon",
+   "name": "Cinebench",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/cinebench",
+   "identifiers": [
+    {
+     "homebrew": "cinebench"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Maxon"
+  },
+  "same_as": "maxon/cinebench-r23",
+  "existing": {
+   "key": "maxon/cinebench-r23",
+   "publisher": "maxon",
+   "name": "Cinebench R23",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Maxon/CinebenchR23",
+   "identifiers": [
+    {
+     "winget": "Maxon.CinebenchR23"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Maxon"
+  },
+  "casks": [
+   {
+    "token": "cinebench",
+    "name": [
+     "Cinebench"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "net.maxon.cinebench"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Cinebench.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "simpleapps/simplemind",
+   "publisher": "simpleapps",
+   "name": "SimpleMind",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/simplemind",
+   "identifiers": [
+    {
+     "homebrew": "simplemind"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "SimpleApps"
+  },
+  "same_as": "modelmaker-tools/simplemind-pro",
+  "existing": {
+   "key": "modelmaker-tools/simplemind-pro",
+   "publisher": "modelmaker-tools",
+   "name": "SimpleMind Pro",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/ModelMakerTools/SimpleMindPro",
+   "identifiers": [
+    {
+     "winget": "ModelMakerTools.SimpleMindPro"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "ModelMaker Tools"
+  },
+  "casks": [
+   {
+    "token": "simplemind",
+    "name": [
+     "SimpleMind"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.modelmakertools.simplemindosx"
+       }
+      ]
+     },
+     {
+      "app": [
+       "SimpleMind Pro.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "roundreddot-tech/ideashell-cn",
+   "publisher": "roundreddot-tech",
+   "name": "ideaShell CN",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/ideashell-cn",
+   "identifiers": [
+    {
+     "homebrew": "ideashell-cn"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "RoundRedDot Tech"
+  },
+  "same_as": "roundreddot/ideashell",
+  "existing": {
+   "key": "roundreddot/ideashell",
+   "publisher": "roundreddot",
+   "name": "ideaShell",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/ideashell",
+   "identifiers": [
+    {
+     "homebrew": "ideashell"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "RoundRedDot"
+  },
+  "casks": [
+   {
+    "token": "ideashell-cn",
+    "name": [
+     "ideaShell CN"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.rrd.ideashell"
+       }
+      ]
+     },
+     {
+      "app": [
+       "ideaShell.app",
+       {
+        "target": "ideaShell CN.app"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "miller-puckette/pd",
+   "publisher": "miller-puckette",
+   "name": "Pd",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/pd",
+   "identifiers": [
+    {
+     "homebrew": "pd"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Miller Puckette"
+  },
+  "same_as": "miller-puckette/pure-data",
+  "existing": {
+   "key": "miller-puckette/pure-data",
+   "publisher": "miller-puckette",
+   "name": "Pure Data",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/MillerPuckette/PureData",
+   "identifiers": [
+    {
+     "winget": "MillerPuckette.PureData"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Miller Puckette"
+  },
+  "casks": [
+   {
+    "token": "pd",
+    "name": [
+     "Pd"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "info.puredata.pd.pd-gui"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Pd-0.57-0.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "monotype-imaging/monotype-desktop-app",
+   "publisher": "monotype-imaging",
+   "name": "Monotype Desktop App",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/monotype",
+   "identifiers": [
+    {
+     "homebrew": "monotype"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Monotype Imaging"
+  },
+  "same_as": "monotype-imaging/monotype-fonts",
+  "existing": {
+   "key": "monotype-imaging/monotype-fonts",
+   "publisher": "monotype-imaging",
+   "name": "Monotype Fonts",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Monotype/MonotypeFonts",
+   "identifiers": [
+    {
+     "winget": "Monotype.MonotypeFonts"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Monotype Imaging"
+  },
+  "casks": [
+   {
+    "token": "monotype",
+    "name": [
+     "Monotype Desktop App"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.monotype.monotype-fonts",
+        "pkgutil": "com.monotype.monotype-fonts",
+        "launchctl": [
+         "com.monotype.mfep",
+         "com.monotype.monitorService",
+         "com.monotype.ms",
+         "com.monotype.updater"
+        ]
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "MTFInstaller.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "notion/cli",
+   "publisher": "notion",
+   "name": "Notion CLI",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/notion-cli",
+   "identifiers": [
+    {
+     "homebrew": "notion-cli"
+    }
+   ],
+   "aliases": [
+    "notion/notion-cli"
+   ],
+   "publisher_name": "Notion"
+  },
+  "same_as": "notion/ntn",
+  "existing": {
+   "key": "notion/ntn",
+   "publisher": "notion",
+   "name": "ntn",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/Notion/ntn",
+   "identifiers": [
+    {
+     "winget": "Notion.ntn"
+    }
+   ],
+   "aliases": [
+    "notion-labs/ntn"
+   ],
+   "publisher_name": "Notion"
+  },
+  "casks": [
+   {
+    "token": "notion-cli",
+    "name": [
+     "Notion CLI"
+    ],
+    "artifacts": []
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "okta/advanced-server-access",
+   "publisher": "okta",
+   "name": "Okta Advanced Server Access",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/okta-advanced-server-access",
+   "identifiers": [
+    {
+     "homebrew": "okta-advanced-server-access"
+    }
+   ],
+   "aliases": [
+    "okta/okta-advanced-server-access"
+   ],
+   "publisher_name": "Okta"
+  },
+  "same_as": "okta/scaleft",
+  "existing": {
+   "key": "okta/scaleft",
+   "publisher": "okta",
+   "name": "ScaleFT",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/Okta/ScaleFT",
+   "identifiers": [
+    {
+     "winget": "Okta.ScaleFT"
+    }
+   ],
+   "aliases": [
+    "scaleft/scaleft"
+   ],
+   "publisher_name": "Okta"
+  },
+  "casks": [
+   {
+    "token": "okta-advanced-server-access",
+    "name": [
+     "Okta Advanced Server Access",
+     "ScaleFT"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.scaleft.ScaleFT"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "ScaleFT-1.118.0.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "perforce/helix-visual-client",
+   "publisher": "perforce",
+   "name": "Perforce Helix Visual Client",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/p4v",
+   "identifiers": [
+    {
+     "homebrew": "p4v"
+    }
+   ],
+   "aliases": [
+    "perforce/perforce-helix-visual-client"
+   ],
+   "publisher_name": "Perforce"
+  },
+  "same_as": "perforce/p4-apps",
+  "existing": {
+   "key": "perforce/p4-apps",
+   "publisher": "perforce",
+   "name": "P4 Apps",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Perforce/P4V",
+   "identifiers": [
+    {
+     "winget": "Perforce.P4V"
+    }
+   ],
+   "aliases": [
+    "perforce-software/p4-apps"
+   ],
+   "publisher_name": "Perforce"
+  },
+  "casks": [
+   {
+    "token": "p4v",
+    "name": [
+     "Perforce Helix Visual Client",
+     "P4Merge",
+     "P4V"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": [
+         "com.perforce.p4admin",
+         "com.perforce.p4v"
+        ]
+       }
+      ]
+     },
+     {
+      "app": [
+       "p4v.app"
+      ]
+     },
+     {
+      "app": [
+       "p4merge.app"
+      ]
+     },
+     {
+      "app": [
+       "p4admin.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "segger/embedded-studio-for-arm-and-risc-v",
+   "publisher": "segger",
+   "name": "SEGGER Embedded Studio for Arm and RISC-V",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/segger-embedded-studio",
+   "identifiers": [
+    {
+     "homebrew": "segger-embedded-studio"
+    }
+   ],
+   "aliases": [
+    "segger/segger-embedded-studio-for-arm-and-risc-v"
+   ],
+   "publisher_name": "SEGGER"
+  },
+  "same_as": "segger/embedded-studio-for-arm",
+  "existing": {
+   "key": "segger/embedded-studio-for-arm",
+   "publisher": "segger",
+   "name": "SEGGER Embedded Studio for ARM",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Segger/EmbeddedStudioARM",
+   "identifiers": [
+    {
+     "winget": "Segger.EmbeddedStudioARM"
+    }
+   ],
+   "aliases": [
+    "segger/segger-embedded-studio-for-arm"
+   ],
+   "publisher_name": "SEGGER"
+  },
+  "casks": [
+   {
+    "token": "segger-embedded-studio",
+    "name": [
+     "SEGGER Embedded Studio for Arm and RISC-V"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": [
+         "com.segger.studio.segger_studio.8.30c",
+         "com.segger.studio.segger_studio.cruntime.source.8.30c",
+         "com.segger.studio.segger_studio.gcc.arm.8.30c",
+         "com.segger.studio.segger_studio.gcc.riscv.8.30c",
+         "com.segger.studio.segger_studio.libcxx.source.8.30c",
+         "com.segger.studio.segger_studio.segger.toolchain.8.30c"
+        ]
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "Install SEGGER Embedded Studio 8.30c.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "yamaha/syncroom",
+   "publisher": "yamaha",
+   "name": "SYNCROOM",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/syncroom",
+   "identifiers": [
+    {
+     "homebrew": "syncroom"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Yamaha"
+  },
+  "same_as": "yamaha/syncroom-ver-2",
+  "existing": {
+   "key": "yamaha/syncroom-ver-2",
+   "publisher": "yamaha",
+   "name": "SYNCROOM Ver.2",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/y/Yamaha/SYNCROOM",
+   "identifiers": [
+    {
+     "winget": "Yamaha.SYNCROOM"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Yamaha"
+  },
+  "casks": [
+   {
+    "token": "syncroom",
+    "name": [
+     "SYNCROOM"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": [
+         "jp.co.yamaha.ux.SYNCROOM-AU-BRIDGE.pkg",
+         "jp.co.yamaha.ux.SYNCROOM.pkg"
+        ]
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "SYNCROOM.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "zafaco/festnetz-check",
+   "publisher": "zafaco",
+   "name": "Festnetz-Check",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/festnetz-check",
+   "identifiers": [
+    {
+     "homebrew": "festnetz-check"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "zafaco"
+  },
+  "same_as": "zafaco/breitbandmessung",
+  "existing": {
+   "key": "zafaco/breitbandmessung",
+   "publisher": "zafaco",
+   "name": "Breitbandmessung",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/z/zafaco/Breitbandmessung",
+   "identifiers": [
+    {
+     "winget": "zafaco.Breitbandmessung"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "zafaco"
+  },
+  "casks": [
+   {
+    "token": "festnetz-check",
+    "name": [
+     "Festnetz-Check",
+     "Breitbandmessung"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Festnetz-Check.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "zoom/for-it-admins",
+   "publisher": "zoom",
+   "name": "Zoom for IT Admins",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/zoom-for-it-admins",
+   "identifiers": [
+    {
+     "homebrew": "zoom-for-it-admins"
+    }
+   ],
+   "aliases": [
+    "zoom/zoom-for-it-admins"
+   ],
+   "publisher_name": "Zoom"
+  },
+  "same_as": "zoom/workplace",
+  "existing": {
+   "key": "zoom/workplace",
+   "publisher": "zoom",
+   "name": "Zoom Workplace",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/z/Zoom/Zoom",
+   "identifiers": [
+    {
+     "winget": "Zoom.Zoom"
+    },
+    {
+     "cpe": "cpe:2.3:a:zoom:workplace"
+    },
+    {
+     "winget": "Zoom.Zoom.EXE"
+    },
+    {
+     "homebrew": "zoom"
+    }
+   ],
+   "aliases": [
+    "zoom/zoom-workplace",
+    "zoom-video-communications/workplace",
+    "zoom-video-communications/zoom-workplace"
+   ],
+   "publisher_name": "Zoom"
+  },
+  "casks": [
+   {
+    "token": "zoom-for-it-admins",
+    "name": [
+     "Zoom for IT Admins"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "us.zoom.pkg.videomeeting",
+        "launchctl": "us.zoom.ZoomDaemon"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "ZoomInstallerIT.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "joris-van-der-hoeven/gnu-texmacs",
+   "publisher": "joris-van-der-hoeven",
+   "name": "GNU TeXmacs",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/texmacs",
+   "identifiers": [
+    {
+     "homebrew": "texmacs"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Joris van der Hoeven"
+  },
+  "same_as": "gnu/texmacs",
+  "existing": {
+   "key": "gnu/texmacs",
+   "publisher": "gnu",
+   "name": "Texmacs",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GNU/TeXmacs",
+   "identifiers": [
+    {
+     "winget": "GNU.TeXmacs"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "GNU"
+  },
+  "casks": [
+   {
+    "token": "texmacs",
+    "name": [
+     "GNU TeXmacs"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "TeXmacs.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "danil-pristupov/fork",
+   "publisher": "danil-pristupov",
+   "name": "Fork",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/fork",
+   "identifiers": [
+    {
+     "homebrew": "fork"
+    },
+    {
+     "homebrew": "fork@dev"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Danil Pristupov"
+  },
+  "same_as": "fork/a-fast-and-friendly-git-client",
+  "existing": {
+   "key": "fork/a-fast-and-friendly-git-client",
+   "publisher": "fork",
+   "name": "Fork - a fast and friendly git client",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Fork/Fork",
+   "identifiers": [
+    {
+     "winget": "Fork.Fork"
+    }
+   ],
+   "aliases": [
+    "fork/fork-a-fast-and-friendly-git-client"
+   ],
+   "publisher_name": "Fork"
+  },
+  "casks": [
+   {
+    "token": "fork",
+    "name": [
+     "Fork"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Fork.app"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "fork@dev",
+    "name": [
+     "Fork"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Fork.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "ramplio/catlight",
+   "publisher": "ramplio",
+   "name": "CatLight",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/catlight",
+   "identifiers": [
+    {
+     "homebrew": "catlight"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Ramplio"
+  },
+  "same_as": "catlight-io/catlight-build-notifications",
+  "existing": {
+   "key": "catlight-io/catlight-build-notifications",
+   "publisher": "catlight-io",
+   "name": "Catlight build notifications",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/Ramplio/CatLight",
+   "identifiers": [
+    {
+     "winget": "Ramplio.CatLight"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Catlight.io"
+  },
+  "casks": [
+   {
+    "token": "catlight",
+    "name": [
+     "CatLight"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Catlight.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "timely/memory-tracker-by-timely",
+   "publisher": "timely",
+   "name": "Memory Tracker by Timely",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/memory",
+   "identifiers": [
+    {
+     "homebrew": "memory"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Timely"
+  },
+  "same_as": "timelyapp/memory",
+  "existing": {
+   "key": "timelyapp/memory",
+   "publisher": "timelyapp",
+   "name": "Memory",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Timely/Memory",
+   "identifiers": [
+    {
+     "winget": "Timely.Memory"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "timelyapp"
+  },
+  "casks": [
+   {
+    "token": "memory",
+    "name": [
+     "Memory Tracker by Timely"
+    ],
+    "artifacts": [
+     {
+      "app": [
+       "Memory.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "logos/logos",
+   "publisher": "logos",
+   "name": "Logos",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/logos",
+   "identifiers": [
+    {
+     "homebrew": "logos"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Logos"
+  },
+  "same_as": "faithlife/logos-bible-software",
+  "existing": {
+   "key": "faithlife/logos-bible-software",
+   "publisher": "faithlife",
+   "name": "Logos Bible Software",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Faithlife/Logos",
+   "identifiers": [
+    {
+     "winget": "Faithlife.Logos"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Faithlife"
+  },
+  "casks": [
+   {
+    "token": "logos",
+    "name": [
+     "Logos"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": [
+         "com.logos.desktop.logos",
+         "com.logos.desktop.logossplashscreen",
+         "com.logos.Logos"
+        ],
+        "launchctl": "com.logos.LogosIndexer"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Logos.app"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "tester",
+  "product": {
+   "key": "university-of-california/berkeley-open-infrastructure-for-network-computing",
+   "publisher": "university-of-california",
+   "name": "Berkeley Open Infrastructure for Network Computing",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/boinc",
+   "identifiers": [
+    {
+     "homebrew": "boinc"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "University of California"
+  },
+  "same_as": "space-sciences-laboratory-u-c-berkeley/boinc",
+  "existing": {
+   "key": "space-sciences-laboratory-u-c-berkeley/boinc",
+   "publisher": "space-sciences-laboratory-u-c-berkeley",
+   "name": "BOINC",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/UCBerkeley/BOINC",
+   "identifiers": [
+    {
+     "winget": "UCBerkeley.BOINC"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Space Sciences Laboratory, U.C. Berkeley"
+  },
+  "casks": [
+   {
+    "token": "boinc",
+    "name": [
+     "Berkeley Open Infrastructure for Network Computing",
+     "BOINC"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "edu.berkeley.boinc.finish-install",
+        "pkgutil": "edu.berkeley.boinc",
+        "launchctl": [
+         "edu.berkeley.boinc-sshelper",
+         "edu.berkeley.launchBOINCManager"
+        ]
+       }
+      ]
+     },
+     {
+      "installer": [
+       {
+        "manual": "boinc_8.2.11_macOSX_universal/BOINC Installer.app/Contents/Resources/BOINC.pkg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "analyst",
+  "product": {
+   "key": "eclipse/temurin-java-development-kit",
+   "publisher": "eclipse",
+   "name": "Eclipse Temurin Java Development Kit",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/temurin",
+   "identifiers": [
+    {
+     "homebrew": "temurin"
+    },
+    {
+     "homebrew": "temurin@11"
+    },
+    {
+     "homebrew": "temurin@17"
+    },
+    {
+     "homebrew": "temurin@21"
+    },
+    {
+     "homebrew": "temurin@25"
+    },
+    {
+     "homebrew": "temurin@8"
+    }
+   ],
+   "aliases": [
+    "eclipse/eclipse-temurin-java-development-kit"
+   ],
+   "publisher_name": "Eclipse"
+  },
+  "same_as": "eclipse-adoptium/eclipse-temurin-jdk-with-hotspot",
+  "existing": {
+   "key": "eclipse-adoptium/eclipse-temurin-jdk-with-hotspot",
+   "publisher": "eclipse-adoptium",
+   "name": "Eclipse Temurin JDK with Hotspot",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EclipseAdoptium/Temurin/8/JDK",
+   "identifiers": [
+    {
+     "winget": "EclipseAdoptium.Temurin.11.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.16.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.17.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.18.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.19.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.20.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.21.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.22.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.23.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.24.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.25.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.26.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.27.JDK"
+    },
+    {
+     "winget": "EclipseAdoptium.Temurin.8.JDK"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Eclipse Adoptium"
+  },
+  "casks": [
+   {
+    "token": "temurin",
+    "name": [
+     "Eclipse Temurin Java Development Kit"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "net.temurin.27.jdk"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "OpenJDK27U-jdk_aarch64_mac_hotspot_27.0.1.1_4.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "temurin@11",
+    "name": [
+     "Eclipse Temurin 11"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "net.temurin.11.jdk"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "OpenJDK11U-jdk_aarch64_mac_hotspot_11.0.33.1_1.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "temurin@17",
+    "name": [
+     "Eclipse Temurin Java Development Kit"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "net.temurin.17.jdk"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "OpenJDK17U-jdk_aarch64_mac_hotspot_17.0.21.1_2.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "temurin@21",
+    "name": [
+     "Eclipse Temurin 21"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "net.temurin.21.jdk"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.13.1_2.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "temurin@25",
+    "name": [
+     "Eclipse Temurin 25"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "net.temurin.25.jdk"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.5.1_2.pkg"
+      ]
+     }
+    ]
+   },
+   {
+    "token": "temurin@8",
+    "name": [
+     "Eclipse Temurin 8"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "net.temurin.8.jdk"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "OpenJDK8U-jdk_x64_mac_hotspot_8u514b01.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "analyst",
+  "product": {
+   "key": "the-r-foundation/r",
+   "publisher": "the-r-foundation",
+   "name": "R",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/r-app",
+   "identifiers": [
+    {
+     "homebrew": "r-app"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "The R Foundation"
+  },
+  "same_as": "r-core-team/r-for-windows",
+  "existing": {
+   "key": "r-core-team/r-for-windows",
+   "publisher": "r-core-team",
+   "name": "R for Windows",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/RProject/R",
+   "identifiers": [
+    {
+     "winget": "RProject.R"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "R Core Team"
+  },
+  "casks": [
+   {
+    "token": "r-app",
+    "name": [
+     "R"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": [
+         "org.r-project*",
+         "org.R-project*"
+        ]
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "R-4.6.2-arm64.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "am-crypto/veracrypt-fuse-t",
+   "publisher": "am-crypto",
+   "name": "VeraCrypt Fuse-T",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/veracrypt-fuse-t",
+   "identifiers": [
+    {
+     "homebrew": "veracrypt-fuse-t"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "AM Crypto"
+  },
+  "same_as": "idrix/veracrypt",
+  "existing": {
+   "key": "idrix/veracrypt",
+   "publisher": "idrix",
+   "name": "VeraCrypt",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/IDRIX/VeraCrypt",
+   "identifiers": [
+    {
+     "winget": "IDRIX.VeraCrypt"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "IDRIX"
+  },
+  "casks": [
+   {
+    "token": "veracrypt-fuse-t",
+    "name": [
+     "VeraCrypt Fuse-T"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "pkgutil": "com.idrix.pkg.veracrypt"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "VeraCrypt_Installer.pkg"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "helpfeel/nota-gyazo-gif",
+   "publisher": "helpfeel",
+   "name": "Nota Gyazo GIF",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/gyazo",
+   "identifiers": [
+    {
+     "homebrew": "gyazo"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Helpfeel"
+  },
+  "same_as": "nota/gyazo",
+  "existing": {
+   "key": "nota/gyazo",
+   "publisher": "nota",
+   "name": "Gyazo",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/Nota/Gyazo",
+   "identifiers": [
+    {
+     "winget": "Nota.Gyazo"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Nota"
+  },
+  "casks": [
+   {
+    "token": "gyazo",
+    "name": [
+     "Nota Gyazo GIF"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.gyazo.menu",
+        "pkgutil": "com.gyazo.pkg",
+        "launchctl": "com.gyazo.menu.helper"
+       }
+      ]
+     },
+     {
+      "installer": [
+       {
+        "manual": "Gyazo-11.3.0.pkg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "found_by": "reader",
+  "product": {
+   "key": "tuxera/sd-formatter",
+   "publisher": "tuxera",
+   "name": "SD Formatter",
+   "kind": "software",
+   "source": "https://formulae.brew.sh/cask/sdformatter",
+   "identifiers": [
+    {
+     "homebrew": "sdformatter"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "Tuxera"
+  },
+  "same_as": "sd-association/sd-card-formatter",
+  "existing": {
+   "key": "sd-association/sd-card-formatter",
+   "publisher": "sd-association",
+   "name": "SD Card Formatter",
+   "kind": "software",
+   "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SDAssociation/SDMemoryCardFormatter",
+   "identifiers": [
+    {
+     "winget": "SDAssociation.SDMemoryCardFormatter"
+    }
+   ],
+   "aliases": [],
+   "publisher_name": "SD Association"
+  },
+  "casks": [
+   {
+    "token": "sdformatter",
+    "name": [
+     "SD Formatter"
+    ],
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "quit": "com.tuxera.SDCardFormatter",
+        "pkgutil": "com.tuxera.pkg.SD_Card_Formatter"
+       }
+      ]
+     },
+     {
+      "pkg": [
+       "Install SD Card Formatter.mpkg"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

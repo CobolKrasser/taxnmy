@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: UCBerkeley.BOINC
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/UCBerkeley/BOINC
-aliases: []
+- homebrew: boinc
+  source: https://formulae.brew.sh/cask/boinc
+aliases:
+- university-of-california/berkeley-open-infrastructure-for-network-computing
