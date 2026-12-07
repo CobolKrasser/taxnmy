@@ -22,7 +22,7 @@ QUESTION = [
     # cna, name, records, without a version
     ("acme", "Launcher", 3, 1),
     ("acme", "Launcher 2.0", 1, 0),
-    ("acme", "Rocket 3", 2, 2),
+    ("acme", "Rocket Pro", 2, 2),
     ("acme", "Rocket", 1, 0),
     ("acme", "Multiple Products", 1, 1),
     ("acme", "Gizmo", 1, 0),
@@ -42,7 +42,7 @@ def answer(cna, name, product, kind="software", existing="", publisher="acme"):
 ANSWERS = [
     answer("acme", "Launcher", "Launcher", kind="device"),
     answer("acme", "Launcher 2.0", "Launcher", kind="device"),        # a version of a new product
-    answer("acme", "Rocket 3", "Rocket", existing="acme/rocket"),     # a version of a product TAX has
+    answer("acme", "Rocket Pro", "Rocket", existing="acme/rocket"),   # an edition of a product TAX has
     answer("acme", "Rocket", "Rocket"),                               # its key is in TAX: not named
     answer("acme", "Thing", "Thing"),                                 # the name of a product in TAX
     answer("acme", "Multiple Products", ""),                          # no product
@@ -78,7 +78,7 @@ class CheckTest(Base):
         by = {r["name"]: (r["outcome"], r["key"]) for r in got["rows"]}
         self.assertEqual(by["Launcher"], ("new", "acme/launcher"))
         self.assertEqual(by["Launcher 2.0"], ("alias", "acme/launcher"))
-        self.assertEqual(by["Rocket 3"], ("existing", "acme/rocket"))
+        self.assertEqual(by["Rocket Pro"], ("existing", "acme/rocket"))
         self.assertEqual(by["Box"], ("new", "newco/box"))
         for name in ("Thing", "Rocket", "Multiple Products", "Gizmo", "Ghost", "Silent", "Elsewhere"):
             self.assertEqual(by[name][0], "apart", name)
@@ -112,9 +112,22 @@ class AliasTest(Base):
         rows = {r["name"]: r for r in cveround.check(self.tmp / "q.csv", self.answers(ANSWERS), self.tmp / "out",
                                                       self.tmp)["rows"]}
         self.assertEqual(rows["Launcher 2.0"]["alias"], "acme/launcher-2-0")   # on the new product
-        self.assertEqual(rows["Rocket 3"]["alias"], "acme/rocket-3")           # on the product TAX has
+        self.assertEqual(rows["Rocket Pro"]["alias"], "acme/rocket-pro")       # on the product TAX has
         self.assertEqual(rows["Launcher"]["alias"], "")                        # its own key is no alias
         self.assertEqual(rows["Gizmo"]["alias"], "")                           # apart: nothing
+
+    def test_a_name_that_only_adds_a_version_is_no_alias(self):
+        for key, alias in (("acme/studio", "acme/studio-2022-version-17-11"), ("acme/server", "acme/server-2019-cu-29"),
+                           ("acme/kit", "acme/kit-v1-21"), ("acme/switch-x", "acme/switch-v5-x"),
+                           ("acme/sso-mendix-10-compatible", "acme/sso-mendix-10-12-compatible")):
+            self.assertTrue(cveround.only_version(key, alias, "software"), alias)
+        self.assertTrue(cveround.only_version("acme/switch", "acme/switch-v5", "device"))
+        for key, alias, kind in (("acme/xps-9315", "acme/xps-13-9315", "device"),        # a model name
+                                 ("acme/switch", "acme/switch-32m-v5-x", "device"),       # a variant
+                                 ("acme/server", "acme/server-core-2019", "software"),     # another word
+                                 ("acme/studio", "other/studio-2022", "software"),         # another publisher
+                                 ("acme/studio", "acme/studio", "software")):
+            self.assertFalse(cveround.only_version(key, alias, kind), alias)
 
 
     def test_a_long_name_gives_no_alias_and_no_key(self):
@@ -183,7 +196,7 @@ class WriteTest(Base):
 
     def test_an_alias_is_added_to_a_product_of_tax(self):
         rocket = yaml.safe_load(self.files()["products/acme/rocket.yaml"])
-        self.assertEqual(rocket["aliases"], ["acme/rocket-3"])
+        self.assertEqual(rocket["aliases"], ["acme/rocket-pro"])
         self.assertEqual(rocket["identifiers"][0]["cpe"], "cpe:2.3:a:acme:rocket")   # the rest stays
 
     def test_with_aliases_keeps_the_file(self):

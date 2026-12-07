@@ -199,9 +199,25 @@ def add_aliases(rows: list[dict], data: Data) -> None:
             alias = keyrule.make_key(row["publisher"], row["name"])
         except keyrule.KeyRuleError:
             continue
-        if alias != row["key"] and alias not in taken and not keyrule.key_problems(alias):
+        if (alias != row["key"] and alias not in taken and not keyrule.key_problems(alias)
+                and not only_version(row["key"], alias, row["kind"])):
             row["alias"] = alias
             taken.add(alias)
+
+
+VERSION_PART = re.compile(r"^(v\d+|r\d+|sp\d*|cu\d*|versions?|ver|release|build|update|patch|x"
+                          r"|and|later|earlier|before|prior|through)$")
+NUMBER = re.compile(r"^\d+$")
+
+
+def only_version(key: str, alias: str, kind: str) -> bool:
+    """True when an alias differs from the key of its product only in a version (Visual Studio 2022
+    version 17.11 of Visual Studio): a name that only adds a version is no other name of the product.
+    A bare number is a version of software, but part of the model name of a device (XPS 13 9315)."""
+    def rest(k: str) -> list[str]:
+        return [p for p in k.split("/")[-1].split("-")
+                if not (VERSION_PART.match(p) or (kind != "device" and NUMBER.match(p)))]
+    return key != alias and key.split("/")[0] == alias.split("/")[0] and rest(key) == rest(alias)
 
 
 def numbers(rows: list[dict], data: Data) -> dict:
