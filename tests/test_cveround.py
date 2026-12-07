@@ -130,6 +130,36 @@ class AliasTest(Base):
         self.assertTrue(rows[name + "!"]["reason"].startswith("no key: "))
 
 
+class ServiceTest(Base):
+    """TP6: a service whose provider decides the version is no product; a new software product of which
+    no record gives a version needs the answer that it is not such a service."""
+
+    def outcome(self, **extra):
+        q = self.tmp / "q.csv"
+        with q.open("a", encoding="utf-8", newline="") as f:
+            csv.writer(f, delimiter=";").writerow(["acme", "Acme", "acme", "Portal", "acme", 3, 3, "", "", "", "CVE-2025-0006"])
+        a = [*ANSWERS, {**answer("acme", "Portal", "Portal"), **extra}]
+        rows = {r["name"]: r for r in cveround.check(q, self.answers(a), self.tmp / "out", self.tmp)["rows"]}
+        return rows["Portal"]
+
+    def test_no_version_and_no_answer_is_set_apart(self):
+        row = self.outcome()
+        self.assertEqual(row["outcome"], "apart")
+        self.assertTrue(row["reason"].startswith("TP6 not answered"))
+
+    def test_a_program_the_consumer_installs_is_a_product(self):
+        self.assertEqual(self.outcome(service="no")["outcome"], "new")
+        self.assertEqual(self.outcome(service="consumer")["service"], "consumer")
+
+    def test_a_service_of_the_provider_is_no_product(self):
+        row = self.outcome(service="provider")
+        self.assertEqual(row["outcome"], "apart")
+        self.assertTrue(row["reason"].startswith("no product: TP6"))
+
+    def test_a_device_needs_no_answer(self):
+        self.assertEqual(self.outcome(kind="device")["outcome"], "new")
+
+
 class WriteTest(Base):
     def files(self):
         cveround.check(self.tmp / "q.csv", self.answers(ANSWERS), self.tmp / "out", self.tmp)
