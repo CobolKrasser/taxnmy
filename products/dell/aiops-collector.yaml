@@ -1,8 +1,9 @@
-key: dell/aiops
+key: dell/aiops-collector
 publisher: dell
-name: AIOps
+name: AIOps Collector
 kind: software
 source: https://www.cve.org/CVERecord?id=CVE-2026-32652
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-32652
-aliases: []
+aliases:
+- dell/aiops
