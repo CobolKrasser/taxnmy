@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: OWASP.ThreatDragon
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OWASP/ThreatDragon
-aliases: []
+- homebrew: threat-dragon
+  source: https://formulae.brew.sh/cask/threat-dragon
+aliases:
+- owasp/threat-dragon

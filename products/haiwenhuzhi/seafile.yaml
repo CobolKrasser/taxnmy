@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Seafile.Seafile
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Seafile/Seafile
-aliases: []
+- homebrew: seafile-client
+  source: https://formulae.brew.sh/cask/seafile-client
+aliases:
+- seafile/client
+- seafile/seafile-client

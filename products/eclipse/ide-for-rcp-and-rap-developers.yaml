@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: EclipseFoundation.Eclipse.RCP
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EclipseFoundation/Eclipse/RCP
+- homebrew: eclipse-rcp
+  source: https://formulae.brew.sh/cask/eclipse-rcp
 aliases:
 - eclipse-foundation/eclipse-ide-for-rcp-and-rap-developers
+- eclipse/for-rcp-and-rap-developers
+- eclipse/eclipse-for-rcp-and-rap-developers

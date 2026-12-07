@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: DBeaver.DBeaver.Enterprise
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DBeaver/DBeaver/Enterprise
-aliases: []
+- homebrew: dbeaver-enterprise
+  source: https://formulae.brew.sh/cask/dbeaver-enterprise
+aliases:
+- dbeaver/enterprise-edition
+- dbeaver/dbeaver-enterprise-edition

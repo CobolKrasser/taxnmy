@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: JGraph.Draw
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JGraph/Draw
-aliases: []
+- homebrew: drawio
+  source: https://formulae.brew.sh/cask/drawio
+aliases:
+- draw-io/desktop
+- draw-io/draw-io-desktop

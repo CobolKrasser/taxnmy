@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: Segger.EmbeddedStudioARM
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Segger/EmbeddedStudioARM
+- homebrew: segger-embedded-studio
+  source: https://formulae.brew.sh/cask/segger-embedded-studio
 aliases:
 - segger/segger-embedded-studio-for-arm
+- segger/embedded-studio-for-arm-and-risc-v
+- segger/segger-embedded-studio-for-arm-and-risc-v

@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: NCHSoftware.ClassicFTP
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/NCHSoftware/ClassicFTP
-aliases: []
+- homebrew: classicftp
+  source: https://formulae.brew.sh/cask/classicftp
+aliases:
+- nch-software/classicftp

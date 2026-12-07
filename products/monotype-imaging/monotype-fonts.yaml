@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Monotype.MonotypeFonts
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Monotype/MonotypeFonts
-aliases: []
+- homebrew: monotype
+  source: https://formulae.brew.sh/cask/monotype
+aliases:
+- monotype-imaging/monotype-desktop-app

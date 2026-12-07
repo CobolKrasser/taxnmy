@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: GNU.TeXmacs
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GNU/TeXmacs
-aliases: []
+- homebrew: texmacs
+  source: https://formulae.brew.sh/cask/texmacs
+aliases:
+- joris-van-der-hoeven/gnu-texmacs

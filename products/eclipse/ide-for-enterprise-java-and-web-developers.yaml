@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: EclipseFoundation.Eclipse.JEE
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EclipseFoundation/Eclipse/JEE
+- homebrew: eclipse-jee
+  source: https://formulae.brew.sh/cask/eclipse-jee
 aliases:
 - eclipse-foundation/eclipse-ide-for-enterprise-java-and-web-developers
+- eclipse/ide-for-java-ee-developers
+- eclipse/eclipse-ide-for-java-ee-developers

@@ -10,4 +10,8 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/hoppscotch/Hoppscotch
 - homebrew: hoppscotch
   source: https://formulae.brew.sh/cask/hoppscotch
-aliases: []
+- homebrew: hoppscotch-selfhost
+  source: https://formulae.brew.sh/cask/hoppscotch-selfhost
+aliases:
+- hoppscotch/selfhost
+- hoppscotch/hoppscotch-selfhost

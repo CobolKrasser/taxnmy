@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: ActualBudget.ActualBudget
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/ActualBudget/ActualBudget
-aliases: []
+- homebrew: actual
+  source: https://formulae.brew.sh/cask/actual
+aliases:
+- actual-budget/actual
