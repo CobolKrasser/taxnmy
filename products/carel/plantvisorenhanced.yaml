@@ -5,4 +5,9 @@ kind: software
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:a:carel:plantvisor_enhanced
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:carel:plantvisor_enhanced&resultsPerPage=1
+- cpe: cpe:2.3:a:carel:plantvisorenhanced
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:carel:plantvisorenhanced&resultsPerPage=1
 aliases: []

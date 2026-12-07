@@ -8,4 +8,6 @@ versions:
 identifiers:
 - winget: LeonardoZide.LeoCAD
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/LeonardoZide/LeoCAD
+- cpe: cpe:2.3:a:leocad:leocad
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:leocad:leocad&resultsPerPage=1
 aliases: []

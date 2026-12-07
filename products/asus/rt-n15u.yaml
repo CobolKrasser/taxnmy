@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/asus/rt-n15u
 versions:
   source: https://openwrt.org/toh/asus/rt-n15u
+identifiers:
+- cpe: cpe:2.3:h:asus:rt-n15u
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n15u&resultsPerPage=1
 aliases: []

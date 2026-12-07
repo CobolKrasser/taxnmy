@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: cec92681-7c50-4276-90b6-219f70c8410c
   source: https://fwupd.org/lvfs/devices/com.dell.ueficec92681.firmware
+- cpe: cpe:2.3:h:dell:latitude_3410
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3410&resultsPerPage=1
 aliases:
 - dell/latitude-3510

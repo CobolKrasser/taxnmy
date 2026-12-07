@@ -14,5 +14,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3JRN.firmware
 - lvfs: fd62df7c-31bd-472e-a986-d2e2cc53c950
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3JRM.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_p1_gen_5
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_p1_gen_5&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-x1-extreme-5

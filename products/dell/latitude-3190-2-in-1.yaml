@@ -5,4 +5,7 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.dell.uefib6972c97.3190.2in1.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.dell.uefib6972c97.3190.2in1.firmware
+identifiers:
+- cpe: cpe:2.3:h:dell:latitude_3190_2-in-1
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3190_2-in-1&resultsPerPage=1
 aliases: []

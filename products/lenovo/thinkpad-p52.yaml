@@ -12,5 +12,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2CRN.firmware
 - lvfs: 971682af-21a0-46e3-91c0-825702c2ba70
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2CRM.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_p52
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_p52&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-p72

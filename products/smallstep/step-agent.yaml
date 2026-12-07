@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Smallstep.step-agent
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Smallstep/step-agent
+- homebrew: smallstepagent
+  source: https://formulae.brew.sh/cask/smallstepagent
 aliases:
 - smallstep-labs/step-agent

@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/buffalo/wzr-600dhp
 versions:
   source: https://openwrt.org/toh/buffalo/wzr-600dhp
+identifiers:
+- cpe: cpe:2.3:h:buffalo:wzr-600dhp
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:buffalo:wzr-600dhp&resultsPerPage=1
 aliases: []

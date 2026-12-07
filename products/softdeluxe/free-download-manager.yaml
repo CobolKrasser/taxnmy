@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: SoftDeluxe.FreeDownloadManager
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SoftDeluxe/FreeDownloadManager
+- cpe: cpe:2.3:a:freedownloadmanager:free_download_manager
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:freedownloadmanager:free_download_manager&resultsPerPage=1
+- cpe: cpe:2.3:a:freedownloadmanager:freedownloadmanager
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:freedownloadmanager:freedownloadmanager&resultsPerPage=1
 aliases: []

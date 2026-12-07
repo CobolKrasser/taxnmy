@@ -10,5 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefie87c7e22.firmware
 - lvfs: aea0fc5c-3a99-40ab-bde9-e9a8f8fae4f0
   source: https://fwupd.org/lvfs/devices/com.dell.uefiaea0fc5c.firmware
+- cpe: cpe:2.3:h:dell:vostro_3020_t
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:vostro_3020_t&resultsPerPage=1
 aliases:
 - dell/vostro-3020-sff

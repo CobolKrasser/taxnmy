@@ -8,4 +8,6 @@ versions:
 identifiers:
 - winget: IrfanSkiljan.IrfanView
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/IrfanSkiljan/IrfanView
+- cpe: cpe:2.3:a:irfanview:irfanview
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:irfanview:irfanview&resultsPerPage=1
 aliases: []

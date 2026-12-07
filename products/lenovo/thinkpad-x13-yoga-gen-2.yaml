@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: 6c5a90b1-49fd-41c7-8bca-9c74e6dc74aa
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN39ET.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_x13_yoga_gen_2
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x13_yoga_gen_2&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-x13yogagen2

@@ -5,4 +5,9 @@ kind: device
 source: https://openwrt.org/toh/hwdata/d-link/d-link_dap-2230_a1
 versions:
   source: https://openwrt.org/toh/hwdata/d-link/d-link_dap-2230_a1
+identifiers:
+- cpe: cpe:2.3:h:dlink:dap-2230
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dap-2230&resultsPerPage=1
+- cpe: cpe:2.3:h:d-link:dap-2230
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:d-link:dap-2230&resultsPerPage=1
 aliases: []

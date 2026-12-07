@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Flywheel.Local
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Flywheel/Local
+- homebrew: local
+  source: https://formulae.brew.sh/cask/local
+- homebrew: local@beta
+  source: https://formulae.brew.sh/cask/local@beta
 aliases: []

@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: 6482caa5-9513-405a-8a30-4ea80a8f3914
   source: https://fwupd.org/lvfs/devices/com.dell.uefi6482caa5.firmware
+- cpe: cpe:2.3:h:dell:g3_3500
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:g3_3500&resultsPerPage=1
 aliases:
 - dell/g5-5500

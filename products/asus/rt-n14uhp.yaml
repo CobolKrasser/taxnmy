@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/asus/asus_rt-n14uhp
 versions:
   source: https://openwrt.org/toh/hwdata/asus/asus_rt-n14uhp
+identifiers:
+- cpe: cpe:2.3:h:asus:rt-n14uhp
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n14uhp&resultsPerPage=1
 aliases: []

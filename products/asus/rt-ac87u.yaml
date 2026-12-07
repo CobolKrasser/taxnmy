@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/asus/rt-ac87u
 versions:
   source: https://openwrt.org/toh/asus/rt-ac87u
+identifiers:
+- cpe: cpe:2.3:h:asus:rt-ac87u
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-ac87u&resultsPerPage=1
 aliases: []

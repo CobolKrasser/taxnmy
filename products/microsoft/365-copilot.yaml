@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Microsoft.365Copilot
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/365Copilot
+- cpe: cpe:2.3:a:microsoft:365_copilot
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:microsoft:365_copilot&resultsPerPage=1
 aliases:
 - microsoft/microsoft-365-copilot

@@ -5,4 +5,9 @@ kind: device
 source: https://openwrt.org/toh/hwdata/zyxel/zyxel_nas326
 versions:
   source: https://openwrt.org/toh/hwdata/zyxel/zyxel_nas326
+identifiers:
+- cpe: cpe:2.3:h:zyxel:nas326
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nas326&resultsPerPage=1
+- cpe: cpe:2.3:h:zyzel:nas326
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyzel:nas326&resultsPerPage=1
 aliases: []

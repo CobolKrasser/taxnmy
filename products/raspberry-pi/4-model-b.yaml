@@ -5,6 +5,8 @@ kind: device
 source: https://endoflife.date/raspberry-pi
 versions:
   source: https://endoflife.date/raspberry-pi
-identifiers: []
+identifiers:
+- cpe: cpe:2.3:h:raspberrypi:raspberry_pi_4_model_b
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:raspberrypi:raspberry_pi_4_model_b&resultsPerPage=1
 aliases:
 - raspberry-pi/raspberry-pi-4-model-b

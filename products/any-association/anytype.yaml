@@ -8,4 +8,10 @@ versions:
 identifiers:
 - winget: AnyAssociation.Anytype
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AnyAssociation/Anytype
+- homebrew: anytype
+  source: https://formulae.brew.sh/cask/anytype
+- homebrew: anytype@alpha
+  source: https://formulae.brew.sh/cask/anytype@alpha
+- homebrew: anytype@beta
+  source: https://formulae.brew.sh/cask/anytype@beta
 aliases: []

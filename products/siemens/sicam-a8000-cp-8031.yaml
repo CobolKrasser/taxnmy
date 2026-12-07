@@ -8,5 +8,7 @@ versions:
 identifiers:
 - ordernumber: 6MF2803-1AA00
   source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2022/icsa-22-104-10.json
+- cpe: cpe:2.3:h:siemens:sicam_a8000_cp-8031
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sicam_a8000_cp-8031&resultsPerPage=1
 aliases:
 - siemens/cp-8031-master-module

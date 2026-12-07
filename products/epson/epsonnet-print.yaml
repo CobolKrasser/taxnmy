@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: EPSON.EpsonNetPrint
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/EPSON/EpsonNetPrint
+- cpe: cpe:2.3:a:epson:net_print
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:epson:net_print&resultsPerPage=1
 aliases:
 - seiko-epson/epsonnet-print

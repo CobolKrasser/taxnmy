@@ -5,7 +5,9 @@ kind: device
 source: https://endoflife.date/ipad
 versions:
   source: https://endoflife.date/ipad
-identifiers: []
+identifiers:
+- cpe: cpe:2.3:h:apple:ipad2
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:ipad2&resultsPerPage=1
 aliases: []
 archived:
   source: https://endoflife.date/ipad

@@ -10,5 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi4ce0507f.firmware
 - lvfs: cfa00974-a6f6-4bf7-b88b-c3d0a534701a
   source: https://fwupd.org/lvfs/devices/com.dell.ueficfa00974.firmware
+- cpe: cpe:2.3:h:dell:inspiron_3020
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:inspiron_3020&resultsPerPage=1
 aliases:
 - dell/inspiron-3020-s

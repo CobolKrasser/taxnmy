@@ -8,6 +8,10 @@ versions:
 identifiers:
 - winget: Opera.Opera
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/Opera/Opera
+- homebrew: opera
+  source: https://formulae.brew.sh/cask/opera
+- homebrew: opera@developer
+  source: https://formulae.brew.sh/cask/opera@developer
 aliases:
 - opera-software/opera-stable
 - opera/opera-stable

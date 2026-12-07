@@ -8,6 +8,8 @@ versions:
 identifiers:
 - winget: LGElectronics.SmartShare
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/l/LGElectronics/SmartShare
+- cpe: cpe:2.3:a:lg:smart_share
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:lg:smart_share&resultsPerPage=1
 aliases:
 - lg-electronics/lg-smartshare
 - lg/lg-smartshare

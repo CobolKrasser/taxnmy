@@ -10,5 +10,7 @@ identifiers:
   source: https://www.se.com/.well-known/csaf/2019/sevd-2019-134-11.json
 - ordernumber: BMKC80
   source: https://www.se.com/.well-known/csaf/2022/sevd-2022-221-02.json
+- cpe: cpe:2.3:h:schneider-electric:modicon_mc80
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:modicon_mc80&resultsPerPage=1
 aliases:
 - schneider-electric/modicon-mc80-controller

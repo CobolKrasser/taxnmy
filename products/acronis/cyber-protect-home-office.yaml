@@ -8,6 +8,8 @@ versions:
 identifiers:
 - winget: Acronis.CyberProtectHomeOffice
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Acronis/CyberProtectHomeOffice
+- cpe: cpe:2.3:a:acronis:cyber_protect_home_office
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:acronis:cyber_protect_home_office&resultsPerPage=1
 aliases:
 - acronis-international/acronis-cyber-protect-home-office
 - acronis/acronis-cyber-protect-home-office

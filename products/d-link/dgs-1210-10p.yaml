@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/d-link/dgs-1210-16_g1
 versions:
   source: https://openwrt.org/toh/d-link/dgs-1210-16_g1
+identifiers:
+- cpe: cpe:2.3:h:dlink:dgs-1210-10p
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dgs-1210-10p&resultsPerPage=1
 aliases: []

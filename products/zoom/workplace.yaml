@@ -12,6 +12,8 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 - winget: Zoom.Zoom.EXE
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/z/Zoom/Zoom/EXE
+- homebrew: zoom
+  source: https://formulae.brew.sh/cask/zoom
 aliases:
 - zoom/zoom-workplace
 - zoom-video-communications/workplace

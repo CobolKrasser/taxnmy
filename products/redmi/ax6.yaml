@@ -6,6 +6,9 @@ kind: device
 source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_redmi_ax6
 versions:
   source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_redmi_ax6
+identifiers:
+- cpe: cpe:2.3:h:mi:redmi_ax6
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:redmi_ax6&resultsPerPage=1
 aliases:
 - xiaomi/redmi-ax6
 - redmi/redmi-ax6

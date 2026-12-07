@@ -8,6 +8,8 @@ versions:
 identifiers:
 - lvfs: 8319e082-2a00-4970-ad17-19bdb5466aff
   source: https://fwupd.org/lvfs/devices/com.dell.uefi8319e082.firmware
+- cpe: cpe:2.3:h:dell:inspiron_5402
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:inspiron_5402&resultsPerPage=1
 aliases:
 - dell/inspiron-5409
 - dell/inspiron-5502

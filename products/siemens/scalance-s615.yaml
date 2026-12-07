@@ -8,5 +8,7 @@ versions:
 identifiers:
 - ordernumber: 6GK5615-0AA00-2AA2
   source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-131-03.json
+- cpe: cpe:2.3:h:siemens:scalance_s615
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_s615&resultsPerPage=1
 aliases:
 - siemens/scalance-s615-lan-router

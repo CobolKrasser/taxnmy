@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/trendnet/tew-823dru_v1.0r
 versions:
   source: https://openwrt.org/toh/trendnet/tew-823dru_v1.0r
+identifiers:
+- cpe: cpe:2.3:h:trendnet:tew-823dru
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:trendnet:tew-823dru&resultsPerPage=1
 aliases: []

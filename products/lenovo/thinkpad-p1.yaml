@@ -10,5 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2ERM.firmware
 - lvfs: b49ed72d-e186-4fa6-9761-3242da3c3be9
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2CRNP1X1.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_p1
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_p1&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-x1-extreme

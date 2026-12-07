@@ -12,5 +12,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1JMV.firmware
 - lvfs: 51b57353-6b9f-4305-8ed2-12f66755104f
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1JMF.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_l14_gen_2
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_l14_gen_2&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-l15-gen-2

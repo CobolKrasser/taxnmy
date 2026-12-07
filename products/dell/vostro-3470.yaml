@@ -10,5 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi173ac864.firmware
 - lvfs: 25d2dadf-1354-463a-880c-91606d339cb2
   source: https://fwupd.org/lvfs/devices/com.dell.uefi25d2dadf.firmware
+- cpe: cpe:2.3:h:dell:vostro_3470
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:vostro_3470&resultsPerPage=1
 aliases:
 - dell/inspiron-3470

@@ -14,5 +14,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefic5191847.firmware
 - lvfs: ff3d1955-44fc-6e5d-ff24-17b8d2240e28
   source: https://fwupd.org/lvfs/devices/com.dell.uefiff3d1955.firmware
+- cpe: cpe:2.3:h:dell:inspiron_15_3511
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:inspiron_15_3511&resultsPerPage=1
 aliases:
 - dell/vostro-15-3510

@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/trendnet/tew-810dr_1.0_1.1
 versions:
   source: https://openwrt.org/toh/trendnet/tew-810dr_1.0_1.1
+identifiers:
+- cpe: cpe:2.3:h:trendnet:tew-810dr
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:trendnet:tew-810dr&resultsPerPage=1
 aliases: []

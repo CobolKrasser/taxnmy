@@ -5,4 +5,7 @@ kind: operating-system
 source: https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info
 versions:
   source: https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info
+identifiers:
+- cpe: cpe:2.3:o:microsoft:windows_server_2019
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:microsoft:windows_server_2019&resultsPerPage=1
 aliases: []

@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: 0c012c1f-06e2-4148-aa30-87d4c59751eb
   source: https://fwupd.org/lvfs/devices/com.dell.uefi0c012c1f.firmware
+- cpe: cpe:2.3:h:dell:latitude_3440
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3440&resultsPerPage=1
 aliases:
 - dell/latitude-3540

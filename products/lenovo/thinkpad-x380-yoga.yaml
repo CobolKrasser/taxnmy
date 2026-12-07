@@ -5,5 +5,8 @@ kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0SET.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0SET.firmware
+identifiers:
+- cpe: cpe:2.3:h:lenovo:thinkpad_x380_yoga
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x380_yoga&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-s1-4th-generation

@@ -5,6 +5,8 @@ kind: device
 source: https://endoflife.date/apple-watch
 versions:
   source: https://endoflife.date/apple-watch
-identifiers: []
+identifiers:
+- cpe: cpe:2.3:h:apple:watch_ultra_2
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:watch_ultra_2&resultsPerPage=1
 aliases:
 - apple/apple-watch-ultra-2

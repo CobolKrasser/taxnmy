@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/gl.inet/gl-mifi
 versions:
   source: https://openwrt.org/toh/gl.inet/gl-mifi
+identifiers:
+- cpe: cpe:2.3:h:gl-inet:gl-mifi
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gl-inet:gl-mifi&resultsPerPage=1
 aliases: []

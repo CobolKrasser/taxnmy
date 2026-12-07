@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g302h_a1a0
 versions:
   source: https://openwrt.org/toh/hwdata/buffalo/buffalo_wzr-hp-g302h_a1a0
+identifiers:
+- cpe: cpe:2.3:h:buffalo:wzr-hp-g302h
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:buffalo:wzr-hp-g302h&resultsPerPage=1
 aliases: []

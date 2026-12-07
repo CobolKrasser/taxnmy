@@ -5,4 +5,9 @@ kind: device
 source: https://legacy.us.dlink.com/pages/product.aspx?id=4587b63118524aec911191cc81605283
 versions:
   source: https://legacyfiles.us.dlink.com/DIR-600/
+identifiers:
+- cpe: cpe:2.3:h:dlink:dir-600
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dir-600&resultsPerPage=1
+- cpe: cpe:2.3:h:d-link:dir-600
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:d-link:dir-600&resultsPerPage=1
 aliases: []

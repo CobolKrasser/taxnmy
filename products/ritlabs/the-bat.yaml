@@ -8,4 +8,6 @@ versions:
 identifiers:
 - winget: Ritlabs.TheBat
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/Ritlabs/TheBat
+- cpe: cpe:2.3:a:ritlabs:the_bat
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:ritlabs:the_bat&resultsPerPage=1
 aliases: []

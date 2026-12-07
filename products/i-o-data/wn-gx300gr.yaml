@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/i-o_data/i-o_data_wn-gx300gr
 versions:
   source: https://openwrt.org/toh/hwdata/i-o_data/i-o_data_wn-gx300gr
+identifiers:
+- cpe: cpe:2.3:h:iodata:wn-gx300gr
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:iodata:wn-gx300gr&resultsPerPage=1
 aliases: []

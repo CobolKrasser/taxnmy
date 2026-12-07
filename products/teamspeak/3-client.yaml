@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: TeamSpeakSystems.TeamSpeakClient
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/TeamSpeakSystems/TeamSpeakClient
+- homebrew: teamspeak-client
+  source: https://formulae.brew.sh/cask/teamspeak-client
 aliases:
 - teamspeak-systems/teamspeak-3-client

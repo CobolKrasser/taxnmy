@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Snowflake.SnowflakeCLI
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Snowflake/SnowflakeCLI
+- cpe: cpe:2.3:a:snowflake:snowflake_cli
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:snowflake:snowflake_cli&resultsPerPage=1
 aliases:
 - snowflake/snowflake-cli

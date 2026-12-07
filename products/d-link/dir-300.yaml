@@ -6,4 +6,9 @@ source: https://openwrt.org/toh/d-link/dir-300
 versions:
   assumed: true
   listed: https://openwrt.org/toh/d-link/dir-300
+identifiers:
+- cpe: cpe:2.3:h:dlink:dir-300
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dir-300&resultsPerPage=1
+- cpe: cpe:2.3:h:d-link:dir-300
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:d-link:dir-300&resultsPerPage=1
 aliases: []
