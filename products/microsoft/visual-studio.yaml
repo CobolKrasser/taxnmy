@@ -8,6 +8,14 @@ versions:
 identifiers:
 - cpe: cpe:2.3:a:microsoft:visual_studio
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:microsoft:visual_studio&resultsPerPage=1
+- cpe: cpe:2.3:a:microsoft:visual_studio_2015
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- cpe: cpe:2.3:a:microsoft:visual_studio_2013
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- cpe: cpe:2.3:a:microsoft:visual_studio_2017
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- cpe: cpe:2.3:a:microsoft:visual_studio_2019
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - microsoft/visual-studio-2015-update-3
 - microsoft/visual-studio-2017-version-15-9-includes-15-0-15-8
@@ -31,3 +39,11 @@ aliases:
 - microsoft/visual-studio-2026-version-18-7
 - microsoft/visual-studio-2026-version-18-8
 - microsoft/visual-studio-2026-version-18-9
+- microsoft/microsoft-visual-studio-update-3
+- microsoft/microsoft-visual-studio-update-5
+- microsoft/microsoft-visual-studio-version
+- microsoft/microsoft-visual-studio-version-includes
+- microsoft/visual-studio-update-3
+- microsoft/visual-studio-update-5
+- microsoft/visual-studio-version
+- microsoft/visual-studio-version-includes

@@ -48,8 +48,9 @@ import sites  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 KINDS = ("device", "operating-system", "software")
+SERVICE = ("no", "consumer", "provider")  # TP6: who decides which version of a service runs
 OUTCOME_HEAD = ("cna", "name", "outcome", "reason", "publisher", "publisher_in_tax", "product", "key", "kind",
-                "alias", "records", "without_version", "record", "publisher_name")
+                "alias", "records", "without_version", "record", "publisher_name", "service")
 MAX_FILES = 2000  # files in one pull request
 PAGE = sites.value("fillers")["cve"]  # the page of a CVE record (referee/sites.yaml, TG4)
 
@@ -116,7 +117,7 @@ def outcomes(question: list[dict], answers: dict, data: Data) -> list[dict]:
         row = {"cna": q["cna"], "name": q["name"], "outcome": "apart", "reason": "", "publisher": "",
                "publisher_in_tax": "", "product": "", "key": "", "kind": "", "alias": "",
                "records": int(q.get("records") or 0), "without_version": int(q.get("without_version") or 0),
-               "record": q.get("record") or "", "publisher_name": ""}
+               "record": q.get("record") or "", "publisher_name": "", "service": ""}
         rows.append(row)
         if a is None:
             row["reason"] = "no answer"
@@ -124,6 +125,8 @@ def outcomes(question: list[dict], answers: dict, data: Data) -> list[dict]:
         pub, known = data.publisher(str(a.get("publisher") or ""))
         product, existing = str(a.get("product") or "").strip(), str(a.get("existing") or "").strip()
         kind = str(a.get("kind") or "").strip()
+        service = str(a.get("service") or "").strip().lower()
+        row["service"] = service if service in SERVICE else ""
         row.update(publisher=pub, publisher_in_tax="yes" if known else "no", product=product,
                    kind=kind if kind in KINDS else "", publisher_name=str(a.get("publisher") or "").strip())
         if not pub:
@@ -137,6 +140,9 @@ def outcomes(question: list[dict], answers: dict, data: Data) -> list[dict]:
             else:
                 row.update(outcome="existing", key=key, reason=str(a.get("reason") or ""))
             continue
+        elif service == "provider":
+            # TP6: a service whose provider decides which version runs is no product, whatever name is given.
+            row["reason"] = "no product: TP6, the provider decides the version: " + str(a.get("reason") or "")
         elif not product:
             row["reason"] = "no product: " + str(a.get("reason") or "")
         elif kind not in KINDS:
@@ -156,6 +162,13 @@ def outcomes(question: list[dict], answers: dict, data: Data) -> list[dict]:
             elif named:
                 # A product of TAX has this name already: one name, two products, is for a person to judge.
                 row.update(key=key, reason="the name is in TAX already: " + ", ".join(sorted(named)))
+            elif (kind != "device" and row["records"] and row["without_version"] >= row["records"]
+                  and service not in ("no", "consumer")):
+                # No record gives a version: the strongest sign of a service of the provider (TP6). A new
+                # product needs the answer that it is a program the consumer installs, or a service in
+                # which the consumer chooses the version.
+                row.update(key=key, reason="TP6 not answered: no record gives a version and service is "
+                                           + (service or "empty"))
             else:
                 row.update(outcome="new", key=key, reason=str(a.get("reason") or ""))
     # One new product per key: the name that is the product name, else the one with the most records.
