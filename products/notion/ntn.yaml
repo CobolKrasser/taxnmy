@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: Notion.ntn
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/Notion/ntn
+- homebrew: notion-cli
+  source: https://formulae.brew.sh/cask/notion-cli
 aliases:
 - notion-labs/ntn
+- notion/cli
+- notion/notion-cli

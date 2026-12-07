@@ -8,4 +8,11 @@ versions:
 identifiers:
 - winget: GamaPlatform.Gama
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GamaPlatform/Gama
-aliases: []
+- homebrew: gama-platform
+  source: https://formulae.brew.sh/cask/gama-platform
+- homebrew: gama-jdk
+  source: https://formulae.brew.sh/cask/gama-jdk
+aliases:
+- gama-platform/gama-platform
+- gama-platform/with-embedded-jdk
+- gama-platform/gama-platform-with-embedded-jdk

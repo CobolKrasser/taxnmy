@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Squirrels.AirParrot3
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Squirrels/AirParrot3
-aliases: []
+- homebrew: airparrot
+  source: https://formulae.brew.sh/cask/airparrot
+aliases:
+- squirrels/airparrot

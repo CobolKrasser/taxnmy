@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: JetBrains.Air.Preview
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JetBrains/Air/Preview
-aliases: []
+- homebrew: jetbrains-air
+  source: https://formulae.brew.sh/cask/jetbrains-air
+aliases:
+- jetbrains/air
+- jetbrains/jetbrains-air

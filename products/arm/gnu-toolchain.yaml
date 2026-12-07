@@ -10,5 +10,10 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Arm/ArmGnuToolchain
 - cpe: cpe:2.3:a:arm:gnu_toolchain
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:arm:gnu_toolchain&resultsPerPage=1
+- homebrew: gcc-aarch64-embedded
+  source: https://formulae.brew.sh/cask/gcc-aarch64-embedded
+- homebrew: gcc-arm-embedded
+  source: https://formulae.brew.sh/cask/gcc-arm-embedded
 aliases:
 - arm/arm-gnu-toolchain
+- arm/gcc-arm-embedded

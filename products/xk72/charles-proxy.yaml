@@ -8,4 +8,9 @@ versions:
 identifiers:
 - winget: XK72.Charles
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/x/XK72/Charles
-aliases: []
+- homebrew: charles
+  source: https://formulae.brew.sh/cask/charles
+- homebrew: charles@4
+  source: https://formulae.brew.sh/cask/charles@4
+aliases:
+- xk72/charles

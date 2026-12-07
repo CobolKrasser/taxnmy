@@ -8,7 +8,10 @@ versions:
 identifiers:
 - winget: Dell.DisplayAndPeripheralManager
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Dell/DisplayAndPeripheralManager
+- homebrew: ddpm
+  source: https://formulae.brew.sh/cask/ddpm
 aliases:
 - dell/dell-display-and-peripheral-manager
 - dell/display-and-peripheral-manager-ddpm-mac
 - dell/display-and-peripheral-manager-ddpm-windows
+- dell/ddpm

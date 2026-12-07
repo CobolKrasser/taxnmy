@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: DefinedNet.DNClient.Desktop
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DefinedNet/DNClient/Desktop
-aliases: []
+- homebrew: dnclient
+  source: https://formulae.brew.sh/cask/dnclient
+aliases:
+- defined-networking/dnclient

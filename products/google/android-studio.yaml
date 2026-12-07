@@ -10,4 +10,9 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/AndroidStudio
 - homebrew: android-studio
   source: https://formulae.brew.sh/cask/android-studio
-aliases: []
+- homebrew: android-studio-preview@beta
+  source: https://formulae.brew.sh/cask/android-studio-preview@beta
+- homebrew: android-studio-preview@canary
+  source: https://formulae.brew.sh/cask/android-studio-preview@canary
+aliases:
+- google/android-studio-preview

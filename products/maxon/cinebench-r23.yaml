@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Maxon.CinebenchR23
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Maxon/CinebenchR23
-aliases: []
+- homebrew: cinebench
+  source: https://formulae.brew.sh/cask/cinebench
+aliases:
+- maxon/cinebench

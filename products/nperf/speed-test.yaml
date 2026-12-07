@@ -8,6 +8,9 @@ versions:
 identifiers:
 - winget: nPerf.nPerf
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/nPerf/nPerf
+- homebrew: nperf
+  source: https://formulae.brew.sh/cask/nperf
 aliases:
 - nperf-com/nperf-speed-test
 - nperf/nperf-speed-test
+- nperf/nperf

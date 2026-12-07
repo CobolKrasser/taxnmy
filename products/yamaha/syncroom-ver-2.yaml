@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Yamaha.SYNCROOM
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/y/Yamaha/SYNCROOM
-aliases: []
+- homebrew: syncroom
+  source: https://formulae.brew.sh/cask/syncroom
+aliases:
+- yamaha/syncroom

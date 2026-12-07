@@ -8,5 +8,10 @@ versions:
 identifiers:
 - winget: FoldingAtHome.FoldingAtHome
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FoldingAtHome/FoldingAtHome
+- homebrew: folding-at-home
+  source: https://formulae.brew.sh/cask/folding-at-home
+- homebrew: folding-at-home@beta
+  source: https://formulae.brew.sh/cask/folding-at-home@beta
 aliases:
 - foldingathome-org/fahclient
+- folding-at-home/folding-at-home
