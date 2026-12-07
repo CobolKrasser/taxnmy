@@ -1278,7 +1278,7 @@ SMALL, MEDIUM_FLOOR, LARGE_FLOOR, LARGEST = 20, 3, 10, 5
 DESCRIPTION = 300  # characters of the description of a record, enough to read what the product is
 # The question of a group (tools/prompts/cve-products.md): one row per name, with what the record says.
 QUESTION_HEAD = ("cna", "organisation", "publisher_in_tax", "name", "vendor", "records", "without_version",
-                 "cpe_kind", "shape", "description")
+                 "cpe_kind", "shape", "description", "record")
 # The products TAX has of the publishers of a group, so that the answer can name one.
 TAX_HEAD = ("publisher", "key", "name", "aliases")
 
@@ -1339,7 +1339,8 @@ def cna_groups(dump: Path, cnas_path: Path, day: str, years: int = 3, data_root:
                 continue
             e = entry["names"].setdefault(census.fold(product), {"cves": set(), "display": Counter(),
                                                                   "vendor": Counter(), "refs": [], "kinds": Counter(),
-                                                                  "description": "", "without": set()})
+                                                                  "description": "", "without": set(),
+                                                                  "versioned": set()})
             e["cves"].add(head.get("cveId"))
             e["display"][product] += 1
             e["vendor"][vendor] += 1
@@ -1347,6 +1348,8 @@ def cna_groups(dump: Path, cnas_path: Path, day: str, years: int = 3, data_root:
             e["description"] = e["description"] or _description(cna)
             if _without_version(a):
                 e["without"].add(head.get("cveId"))
+            else:
+                e["versioned"].add(head.get("cveId"))
             e["refs"] += [u for u in refs if u not in e["refs"]][:3 - len(e["refs"])]
     vendor_sizes = sorted(((len(v["names"]), k) for k, v in per.items() if cnas[k]["class"] == "vendor"), reverse=True)
     largest = {k for _, k in vendor_sizes[:LARGEST]}
@@ -1378,7 +1381,9 @@ def cna_groups(dump: Path, cnas_path: Path, day: str, years: int = 3, data_root:
             names.append({"name": name, "vendor": e["vendor"].most_common(1)[0][0], "cves": len(e["cves"]),
                           "first": min(e["cves"]), "outcome": outcome, "shape": shape,
                           "kind": e["kinds"].most_common(1)[0][0] if e["kinds"] else "",
-                          "without_version": len(e["without"]), "description": e["description"], "refs": e["refs"]})
+                          "without_version": len(e["without"]), "description": e["description"], "refs": e["refs"],
+                          # the record a new product names as its source: one that gives a version, if any does
+                          "record": min(e["versioned"] or e["cves"])})
         out["groups"][grp] += 1
         out["cnas"].append({"cna": info["short"], "org": info["org"], "class": info["class"], "known": known,
                             "domains": info["domains"], "group": grp, "floor": floor, "na": entry["na"],
@@ -1414,19 +1419,21 @@ def tax_products(data_root: Path, publishers: set) -> list:
 
 def write_cna_groups(data: dict, out: Path, data_root: Path = REPO) -> dict:
     """cna.json with everything, and per group the question: <group>.csv with one row per name to
-    ask, and <group>-tax.csv with the products TAX has of the publishers of that group."""
+    ask, the names with the most records first, and <group>-tax.csv with the products TAX has of the
+    publishers of that group."""
     out.mkdir(parents=True, exist_ok=True)
     (out / "cna.json").write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     written = {}
     for grp in ("small", "medium", "large", "mixed"):
         cnas = [c for c in data["cnas"] if c["group"] == grp]
-        rows = [(c, n) for c in cnas for n in c["names"] if n["outcome"] == "ask"]
+        rows = sorted(((c, n) for c in cnas for n in c["names"] if n["outcome"] == "ask"),
+                      key=lambda cn: (-cn[1]["cves"], cn[0]["cna"], cn[1]["name"]))
         with (out / f"{grp}.csv").open("w", encoding="utf-8", newline="") as f:
             w = csv.writer(f, delimiter=";", lineterminator="\n")
             w.writerow(QUESTION_HEAD)
             for c, n in rows:
                 w.writerow([c["cna"], c["org"], c["known"] or "", n["name"], n["vendor"], n["cves"],
-                            n["without_version"], n["kind"], n["shape"], n["description"]])
+                            n["without_version"], n["kind"], n["shape"], n["description"], n["record"]])
         with (out / f"{grp}-tax.csv").open("w", encoding="utf-8", newline="") as f:
             w = csv.writer(f, delimiter=";", lineterminator="\n")
             w.writerow(TAX_HEAD)

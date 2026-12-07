@@ -80,6 +80,7 @@ fillers:
   winget: 'https://github.com/microsoft/winget-pkgs/tree/master/{folder}'
   endoflife: 'https://endoflife.date/{slug}'
   homebrew: 'https://formulae.brew.sh/cask/{token}'
+  cve: 'https://www.cve.org/CVERecord?id={cve}'
 
 # Datasets of third parties that name products (TE8): a finder of candidates, never the publisher's
 # own page. Owners as tools/guard.py `owner` gives them.
