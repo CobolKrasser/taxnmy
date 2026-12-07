@@ -334,6 +334,37 @@ class HomebrewTest(unittest.TestCase):
         self.assertEqual((by["saw"].outcome, by["saw"].product), ("taken-in", "acme/saw"))
         self.assertEqual(got["aliases"], {})
 
+    def test_two_casks_that_install_one_app_are_one_product(self):
+        """A cask whose app the cask of a product of its publisher installs is that product, under any name."""
+        app = lambda name: [{"app": [name]}]
+        casks = [cask("rocket", "Rocket", "https://other.example/rocket", artifacts=app("Rocket.app")),
+                 cask("rocket-pro", "Rocket Launcher", "https://example.com/launch", artifacts=app("Rocket.app")),
+                 cask("sled", "Sled", "https://example.com/sled", artifacts=app("Sled.app")),
+                 cask("sledge", "Sledge", "https://example.com/sledge", artifacts=app("Sled.app")),
+                 cask("tool", "Tool", "https://example.com/tool", artifacts=app("Other.app"))]
+        self.casks.write_text(json.dumps(casks))
+        got, by = self.run_round()
+        self.assertEqual((by["rocket-pro"].outcome, by["rocket-pro"].product), ("in-tax", "acme/rocket"))
+        self.assertEqual({by["sled"].product, by["sledge"].product}, {"acme/sled"}, "made in this round")
+        self.assertEqual(by["tool"].product, "acme/tool")
+        self.assertEqual(sorted(got["products"]), ["acme/sled", "acme/tool"])
+
+    def test_a_line_from_a_reading_of_the_outcome(self):
+        """`check` with `same`: the product a reader of the outcome found the cask is gets its token, at any
+        publisher; another verdict changes nothing."""
+        decided = self.decided([
+            {"token": "sled", "group": "check", "verdict": "same", "key": "acme/hammer", "reason": "same app"},
+            {"token": "glider", "group": "check", "verdict": "unsure", "key": "", "reason": "the text does not tell"},
+        ])
+        got = homebrew.run(self.casks, self.tmp / "out", self.root, decided=decided)
+        by = {c.token: c for c in got["casks"]}
+        self.assertEqual((by["sled"].outcome, by["sled"].product), ("in-tax", "acme/hammer"))
+        self.assertEqual((by["glider"].outcome, by["glider"].product), ("taken-in", "acme/glider"))
+
+    def test_the_report_counts_new_products_per_kind_of_publisher(self):
+        got, _ = self.run_round()
+        self.assertIn("2 new products (2 at a publisher in TAX, 0 at a new publisher)", got["report"])
+
     def test_the_quote_must_stand_on_the_page(self):
         page = "Home  Pricing\n© 2026   Zed Labs Ltd. All rights reserved."
         ok = homebrew.check({"homepage": "h", "publisher": "Zed Labs Ltd.", "quote": "© 2026 Zed Labs Ltd."}, page)

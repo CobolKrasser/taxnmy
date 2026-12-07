@@ -18,7 +18,14 @@ Three kinds of line come from a check of the outcome, not from the question: `ow
 cask is a product its publisher in TAX has under another name: that product gets its token),
 `publisher` with `other` (the publisher in TAX with that key is another party than the homepage
 names: the cask stays apart), and `close-key` with `same-without-alias` (the same publisher, but
-its key on the homepage is too common to become an alias, as a first name).
+its key on the homepage is too common to become an alias, as a first name). A reading of the outcome
+(tools/prompts/homebrew-check.md: every Homebrew product next to all products of its publisher, and next
+to products of other publishers whose name overlaps) adds `check` lines: with `same` the product in TAX
+it is gets the token, at any publisher; `other` and `unsure` change nothing. `check-publisher` lines
+hold what that reading found of two publishers with nearly the same name, for a check by hand.
+
+Two casks that install one app (the `app` of cask.json) are one product: a cask whose app the cask of
+one product of its publisher installs is that product, under any name.
 
 Which casks the round reads: the living ones. A font (`font-…`) is no software, and a cask that is
 deprecated or disabled gets no updates; they are left out and not counted.
@@ -87,6 +94,7 @@ class Cask:
     reason: str = ""
     product: str = ""  # the key of the product it is (part of), or is in TAX as
     publisher: str = ""  # the key of the publisher of its domain
+    apps: tuple = ()  # the apps it installs, by file name in lower case ("charles.app")
 
     @property
     def page(self) -> str:
@@ -125,8 +133,20 @@ def read(path: Path) -> list[Cask]:
     for c in living(json.loads(path.read_text(encoding="utf-8"))):
         names = [n for n in c.get("name") or [] if isinstance(n, str) and n.strip()]
         out.append(Cask(token=c["token"], name=(names[0] if names else c["token"]).strip(),
-                        homepage=(c.get("homepage") or "").strip(), desc=(c.get("desc") or "").strip()))
+                        homepage=(c.get("homepage") or "").strip(), desc=(c.get("desc") or "").strip(),
+                        apps=apps_of(c)))
     return sorted(out, key=lambda c: c.token)
+
+
+def apps_of(cask: dict) -> tuple:
+    """The apps a cask installs, by file name in lower case: two casks that install one app are one product."""
+    out = set()
+    for a in cask.get("artifacts") or []:
+        if isinstance(a, dict):
+            for x in a.get("app") or []:
+                if isinstance(x, str) and x.strip():
+                    out.add(x.strip().rsplit("/", 1)[-1].lower())
+    return tuple(sorted(out))
 
 
 def base_name(name: str) -> str:
@@ -278,6 +298,11 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
 
     variants = []
     tokens = {c.token for c in casks}
+    app_on: dict[str, set] = defaultdict(set)  # an app -> the products in TAX whose casks install it
+    for c in casks:
+        if c.token in on:
+            for a in c.apps:
+                app_on[a].add(on[c.token])
     publishers: dict[str, dict] = {}  # new publishers: key -> {name, page}
     aliases: dict[str, set] = defaultdict(set)  # publishers in TAX: key -> keys of another way of writing it
     decided = decided or {}
@@ -307,6 +332,19 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
             return
         if found:
             _set(c, "apart", f"{len(found)} products of {whose} have its name: " + ", ".join(sorted(found)))
+            return
+        same_app = {k for a in c.apps for k in app_on.get(a, ()) if k.startswith(pub + "/")} | \
+                   {k for k, p in products.items() if p.publisher == pub and any(set(m.apps) & set(c.apps) for m in p.members)}
+        if len(same_app) == 1:  # two casks that install one app are one product
+            key = next(iter(same_app))
+            if key in products:
+                products[key].members.append(c)
+                _set(c, "taken-in", f"it installs the app of a product of {whose}: part of it", key)
+            else:
+                in_tax(c, f"it installs the app of a product of {whose}: it gets the token", key)
+            return
+        if same_app:
+            _set(c, "apart", f"{len(same_app)} products of {whose} install its app: " + ", ".join(sorted(same_app)))
             return
         try:
             part = keyrule.product_part(name, pub)
@@ -402,6 +440,11 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
     for c in casks:
         if c.token in on:
             _set(c, "in-tax", "its token is on a product in TAX", on[c.token])
+            continue
+        seen = (decided.get(c.token) or {}).get("check", {})
+        if seen.get("verdict") == "same" and known.owner_of.get(seen.get("key")):
+            in_tax(c, "the product in TAX that a reader of the outcome found it is: it gets the token",
+                   known.owner_of[seen["key"]])
             continue
         if c.base != c.token and c.base in tokens:
             variants.append(c)  # after the casks they are a variant of
@@ -538,7 +581,9 @@ def report(casks: list[Cask], products: dict, extend: dict, source: str, publish
                       for c in casks if c.reason)
     total = len(casks)
     lines = [f"## Homebrew casks as a filler ({source})", "",
-             f"{total:,} living casks (no font, nothing deprecated or disabled). {len(products):,} new products; "
+             f"{total:,} living casks (no font, nothing deprecated or disabled). {len(products):,} new products "
+             f"({sum(p.publisher not in (publishers or {}) for p in products.values()):,} at a publisher in TAX, "
+             f"{sum(p.publisher in (publishers or {}) for p in products.values()):,} at a new publisher); "
              f"{len(extend):,} products in TAX get a token; {len(publishers or {}):,} new publishers; "
              f"{len(aliases or {}):,} publishers in TAX get an alias. "
              "No AI call: a publisher not known by domain comes from the found file, a check by hand from the "
