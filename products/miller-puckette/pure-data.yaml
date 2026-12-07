@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: MillerPuckette.PureData
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/MillerPuckette/PureData
-aliases: []
+- homebrew: pd
+  source: https://formulae.brew.sh/cask/pd
+aliases:
+- miller-puckette/pd

@@ -8,5 +8,8 @@ versions:
 identifiers:
 - winget: VirtualHere.USBServer
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/VirtualHere/USBServer
+- homebrew: virtualhereserver
+  source: https://formulae.brew.sh/cask/virtualhereserver
 aliases:
 - virtualhere/virtualhere-usb-server
+- virtualhere/virtualhereserver

@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Perimeter81.HarmonySASE
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Perimeter81/HarmonySASE
-aliases: []
+- homebrew: perimeter81
+  source: https://formulae.brew.sh/cask/perimeter81
+aliases:
+- check-point-software-technologies/perimeter-81

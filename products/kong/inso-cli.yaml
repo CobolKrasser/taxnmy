@@ -8,4 +8,9 @@ versions:
 identifiers:
 - winget: Insomnia.Inso
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/Insomnia/Inso
-aliases: []
+- homebrew: inso
+  source: https://formulae.brew.sh/cask/inso
+- homebrew: inso@beta
+  source: https://formulae.brew.sh/cask/inso@beta
+aliases:
+- kong/inso

@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: ModelMakerTools.SimpleMindPro
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/ModelMakerTools/SimpleMindPro
-aliases: []
+- homebrew: simplemind
+  source: https://formulae.brew.sh/cask/simplemind
+aliases:
+- simpleapps/simplemind

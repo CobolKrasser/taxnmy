@@ -8,5 +8,9 @@ versions:
 identifiers:
 - winget: Perforce.P4V
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Perforce/P4V
+- homebrew: p4v
+  source: https://formulae.brew.sh/cask/p4v
 aliases:
 - perforce-software/p4-apps
+- perforce/helix-visual-client
+- perforce/perforce-helix-visual-client

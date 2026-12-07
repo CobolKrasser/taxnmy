@@ -8,5 +8,8 @@ versions:
 identifiers:
 - winget: VirtualHere.USBClient
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/VirtualHere/USBClient
+- homebrew: virtualhere
+  source: https://formulae.brew.sh/cask/virtualhere
 aliases:
 - virtualhere/virtualhere-usb-client
+- virtualhere/virtualhere

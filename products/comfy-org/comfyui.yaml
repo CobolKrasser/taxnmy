@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Comfy.ComfyUI-Desktop
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/Comfy/ComfyUI-Desktop
-aliases: []
+- homebrew: comfy
+  source: https://formulae.brew.sh/cask/comfy
+aliases:
+- comfy-org/comfy-desktop

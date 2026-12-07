@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: BeyondCode.Herd
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BeyondCode/Herd
-aliases: []
+- homebrew: herd
+  source: https://formulae.brew.sh/cask/herd
+aliases:
+- laravel/herd
+- laravel/laravel-herd

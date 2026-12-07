@@ -10,4 +10,8 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Axosoft/GitKraken
 - homebrew: gitkraken
   source: https://formulae.brew.sh/cask/gitkraken
-aliases: []
+- homebrew: gitkraken-on-premise-serverless
+  source: https://formulae.brew.sh/cask/gitkraken-on-premise-serverless
+aliases:
+- gitkraken/serverless
+- gitkraken/gitkraken-serverless

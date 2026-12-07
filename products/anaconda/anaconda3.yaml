@@ -8,4 +8,8 @@ versions:
 identifiers:
 - winget: Anaconda.Anaconda3
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Anaconda/Anaconda3
-aliases: []
+- homebrew: anaconda
+  source: https://formulae.brew.sh/cask/anaconda
+aliases:
+- anaconda/distribution
+- anaconda/anaconda-distribution

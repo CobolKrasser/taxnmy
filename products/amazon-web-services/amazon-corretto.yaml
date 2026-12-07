@@ -60,4 +60,17 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Amazon/Corretto/27/JDK
 - winget: Amazon.Corretto.8.JDK
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Amazon/Corretto/8/JDK
-aliases: []
+- homebrew: corretto
+  source: https://formulae.brew.sh/cask/corretto
+- homebrew: corretto@11
+  source: https://formulae.brew.sh/cask/corretto@11
+- homebrew: corretto@17
+  source: https://formulae.brew.sh/cask/corretto@17
+- homebrew: corretto@21
+  source: https://formulae.brew.sh/cask/corretto@21
+- homebrew: corretto@25
+  source: https://formulae.brew.sh/cask/corretto@25
+- homebrew: corretto@8
+  source: https://formulae.brew.sh/cask/corretto@8
+aliases:
+- amazon-web-services/aws-corretto-jdk

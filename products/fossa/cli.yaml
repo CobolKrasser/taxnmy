@@ -8,5 +8,8 @@ versions:
 identifiers:
 - winget: FOSSA.FOSSA-cli
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/FOSSA/FOSSA-cli
+- homebrew: fossa
+  source: https://formulae.brew.sh/cask/fossa
 aliases:
 - fossa/fossa-cli
+- fossa/fossa

@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Elgato.EpocCam
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/Elgato/EpocCam
-aliases: []
+- homebrew: epoccam
+  source: https://formulae.brew.sh/cask/epoccam
+aliases:
+- elgato/epoccam

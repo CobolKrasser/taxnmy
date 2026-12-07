@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: DigiDNA.iMazingHEICConverter
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DigiDNA/iMazingHEICConverter
-aliases: []
+- homebrew: imazing-converter
+  source: https://formulae.brew.sh/cask/imazing-converter
+aliases:
+- digidna/imazing-converter

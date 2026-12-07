@@ -8,5 +8,8 @@ versions:
 identifiers:
 - winget: Pritunl.PritunlClient
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Pritunl/PritunlClient
+- homebrew: pritunl
+  source: https://formulae.brew.sh/cask/pritunl
 aliases:
 - pritunl/pritunl-client
+- pritunl/pritunl
