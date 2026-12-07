@@ -18,7 +18,11 @@ The CPE dictionary of the NVD (its feed, a tar.gz of JSON chunks):
             product is written (`_` and `-`), with the same part; a rename into another product name, or
             another part (a device into its operating system), is listed, not added.
   page      a CPE of the dictionary names the page the product came from (`source`) as a reference, the
-            page names no other CPE, and the product carries no CPE yet.
+            page names no other CPE, the product carries no CPE yet, and the part of the CPE fits the
+            kind of the product (an application for software, an operating system, hardware for a
+            device, whose firmware may also be written as an operating system).
+  name      a proposal on the name alone that a reader judged with tools/prompts/cpe-name.md (--judged):
+            added when judged `add` and the part fits the kind; listed with the reason otherwise.
 The source of a CPE from the dictionary is the answer of the NVD for that one CPE (`api_routes` in
 referee/sites.yaml).
 
@@ -30,7 +34,7 @@ Every addition is checked against TK4: a reference that another product carries,
 products, goes onto none and is listed. The round only adds: key, aliases and every other field stay as
 they are. It fetches nothing; it reads the files a maintainer gives it.
 
-    python tools/knownrefs.py --dump full.json --cpe-dictionary nvdcpe-2.0.tar.gz --out OUT [--write]
+    python tools/knownrefs.py --dump full.json --cpe-dictionary nvdcpe-2.0.tar.gz [--judged FILE] --out OUT [--write]
 
 Without --write the files go to OUT/data. OUT/report.md holds the counts per filler and link, OUT/added.csv
 every reference added, OUT/withheld.csv every reference found and not added with the reason, and
@@ -98,6 +102,17 @@ def builder(purl: str) -> str:
     """The namespace of a purl of a type in BUILT, folded; '' when it has none."""
     parts = purl[4:].split("/")
     return fold(parts[1]) if len(parts) > 2 else ""
+
+
+# The kind of product each part of a CPE names. A device may carry the CPE of its firmware as an
+# operating system (`<model>_firmware`).
+PART_KIND = {"a": "software", "o": "operating-system", "h": "device"}
+
+
+def fits(cpe: str, kind: str) -> bool:
+    """Whether the part of a CPE fits the kind of the product (TP2)."""
+    part, _, product = cpe.split(":")[2:5]
+    return PART_KIND.get(part) == kind or (part == "o" and kind == "device" and product.endswith("_firmware"))
 
 
 def same_product(old: str, new: str) -> bool:
@@ -267,12 +282,14 @@ def from_dictionary(tax: Tax, entries: dict, by: dict, pages: dict, api: str, fo
                   "the product carries another CPE" if any(c not in named for c in have) else "")
         for c in sorted(named):
             if not tax.has(rel, "cpe", c):
-                found.append(Found(rel, "cpe", c, api.format(value=c), "nvd", "page", reason))
+                why = reason or ("" if fits(c, d.get("kind", "")) else "the part of the CPE does not fit the kind of the product")
+                found.append(Found(rel, "cpe", c, api.format(value=c), "nvd", "page", why))
 
 
 def proposals(tax: Tax, entries: dict, publishers: dict) -> list[tuple]:
     """Products without a CPE whose name, with or without the name of the publisher, is the title of one
-    CPE of the dictionary: a link on the name alone."""
+    CPE of the dictionary: a link on the name alone. Per proposal: file, name, publisher, kind, CPE, title
+    and a note."""
     titles: dict[str, set] = defaultdict(set)
     for c, e in entries.items():
         if e.title and e.deprecated < e.names:
@@ -285,8 +302,31 @@ def proposals(tax: Tax, entries: dict, publishers: dict) -> list[tuple]:
         hit = titles.get(fold(f"{publishers.get(d.get('publisher', ''), '')} {name}")) or titles.get(fold(name)) or set()
         if len(hit) == 1:
             c = next(iter(hit))
-            out.append((rel, name, c, entries[c].title, "on another product" if tax.owners.get(same("cpe", c)) else ""))
+            out.append((rel, name, publishers.get(d.get("publisher", ""), ""), d.get("kind", ""), c, entries[c].title,
+                        "on another product" if tax.owners.get(same("cpe", c)) else ""))
     return out
+
+
+def read_judged(path: Path) -> dict:
+    """(file, CPE) -> (verdict, reason), from the file of judged proposals (tools/prompts/cpe-name.md)."""
+    with path.open(encoding="utf-8", newline="") as fh:
+        return {(r["file"], r["cpe"]): (r["verdict"], r["reason"]) for r in csv.DictReader(fh)}
+
+
+def from_judged(props: list, judged: dict, api: str, found: list, counts: Counter) -> list:
+    """A proposal judged `add` is added when the part of its CPE fits the kind of the product; one judged
+    `no` is listed with the reason. Returns the proposals that have no judgement."""
+    left = []
+    for rel, name, publisher, kind, c, title, note in props:
+        verdict, reason = judged.get((rel, c), (None, ""))
+        if verdict is None:
+            left.append((rel, name, publisher, kind, c, title, note))
+            continue
+        counts[f"nvd: proposals judged {verdict}"] += 1
+        why = ("judged: " + reason if verdict != "add" else
+               "" if fits(c, kind) else "the part of the CPE does not fit the kind of the product")
+        found.append(Found(rel, "cpe", c, api.format(value=c), "nvd", "name, judged", why))
+    return left
 
 
 def settle(tax: Tax, found: list) -> None:
@@ -306,7 +346,7 @@ def settle(tax: Tax, found: list) -> None:
 
 
 def plan(root: Path, dump: dict | None, dictionary: tuple | None, eol: dict | None = None,
-         api: str | None = None) -> dict:
+         api: str | None = None, judged: dict | None = None) -> dict:
     eol = eol or endoflife.load_list()
     api = api or sites.value("api_routes")[0]["api"]
     tax = Tax(root)
@@ -319,9 +359,11 @@ def plan(root: Path, dump: dict | None, dictionary: tuple | None, eol: dict | No
         entries, by, pages = dictionary
         from_dictionary(tax, entries, by, pages, api, found, counts)
         props = proposals(tax, entries, tax.names)
-    # one finding per product and reference: the first link that found it
+        if judged:
+            props = from_judged(props, judged, api, found, counts)
+    # one finding per product and reference: the first link that can add it, else the first that found it
     seen, unique = set(), []
-    for f in found:
+    for f in sorted(found, key=lambda f: bool(f.reason)):
         if (f.file, *same(f.kind, f.value)) not in seen:
             seen.add((f.file, *same(f.kind, f.value)))
             unique.append(f)
@@ -363,13 +405,13 @@ def report(result: dict) -> str:
     out += [f"| {r} | {n:,} |" for r, n in reasons.most_common()]
     out += ["", "| count | value |", "| --- | ---: |"]
     out += [f"| {k} | {v:,} |" for k, v in sorted(c.items())]
-    out += [f"| proposals on the name alone (not added) | {len(result['proposals']):,} |", ""]
+    out += [f"| proposals on the name alone, not judged (not added) | {len(result['proposals']):,} |", ""]
     return "\n".join(out)
 
 
 def run(root: Path, out: Path, dump: dict | None, dictionary: tuple | None, write: bool = False,
-        eol: dict | None = None, api: str | None = None) -> dict:
-    result = plan(root, dump, dictionary, eol, api)
+        eol: dict | None = None, api: str | None = None, judged: dict | None = None) -> dict:
+    result = plan(root, dump, dictionary, eol, api, judged)
     out.mkdir(parents=True, exist_ok=True)
     target = root if write else out / "data"
     for rel, (_, text) in result["add"].items():
@@ -384,7 +426,7 @@ def run(root: Path, out: Path, dump: dict | None, dictionary: tuple | None, writ
             w.writerows([getattr(f, k) for k in fields] for f in rows)
     with (out / "proposals.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["file", "name", "cpe", "title", "note"])
+        w.writerow(["file", "name", "publisher", "kind", "cpe", "title", "note"])
         w.writerows(result["proposals"])
     text = report(result)
     (out / "report.md").write_text(text, encoding="utf-8")
@@ -396,6 +438,7 @@ def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     p.add_argument("--dump", help="the full list of the API of endoflife (api/v1/products/full)")
     p.add_argument("--cpe-dictionary", help="the feed of the CPE dictionary of the NVD (tar.gz)")
+    p.add_argument("--judged", help="the proposals on the name alone, judged (file, cpe, verdict, reason)")
     p.add_argument("--out", required=True)
     p.add_argument("--root", default=str(ROOT))
     p.add_argument("--write", action="store_true", help="write into the dataset (else OUT/data)")
@@ -404,7 +447,8 @@ def main(argv=None) -> int:
         p.error("give --dump, --cpe-dictionary or both")
     dump = json.loads(Path(a.dump).read_text(encoding="utf-8")) if a.dump else None
     dictionary = read_dictionary(Path(a.cpe_dictionary)) if a.cpe_dictionary else None
-    result = run(Path(a.root), Path(a.out), dump, dictionary, a.write)
+    judged = read_judged(Path(a.judged)) if a.judged else None
+    result = run(Path(a.root), Path(a.out), dump, dictionary, a.write, judged=judged)
     print(result["report"])
     return 0
 

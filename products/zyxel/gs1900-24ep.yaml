@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/zyxel/gs1900-24ep
 versions:
   source: https://openwrt.org/toh/zyxel/gs1900-24ep
+identifiers:
+- cpe: cpe:2.3:h:zyxel:gs1900-24ep
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:gs1900-24ep&resultsPerPage=1
 aliases: []

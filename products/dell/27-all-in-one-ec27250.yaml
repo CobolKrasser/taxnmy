@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: 659e675e-f893-b824-f38e-aed8e033312a
   source: https://fwupd.org/lvfs/devices/com.dell.uefi659e675e.firmware
+- cpe: cpe:2.3:h:dell:27_all-in-one_ec27250
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:27_all-in-one_ec27250&resultsPerPage=1
 aliases:
 - dell/24-all-in-one-ec24250

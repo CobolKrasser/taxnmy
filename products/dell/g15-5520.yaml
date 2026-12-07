@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: b94a01c2-67f9-4e92-9805-0e446a413939
   source: https://fwupd.org/lvfs/devices/com.dell.uefib94a01c2.firmware
+- cpe: cpe:2.3:h:dell:g15_5520
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:g15_5520&resultsPerPage=1
 aliases:
 - dell/g15-5521

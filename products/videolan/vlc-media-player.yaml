@@ -10,4 +10,6 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/VideoLAN/VLC
 - winget: VideoLAN.VLC.Nightly
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/VideoLAN/VLC/Nightly
+- cpe: cpe:2.3:a:videolan:vlc_media_player
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:videolan:vlc_media_player&resultsPerPage=1
 aliases: []

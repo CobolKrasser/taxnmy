@@ -6,4 +6,7 @@ source: https://openwrt.org/toh/hwdata/asus/asus_rt-n12e_b1
 versions:
   assumed: true
   listed: https://openwrt.org/toh/hwdata/asus/asus_rt-n12e_b1
+identifiers:
+- cpe: cpe:2.3:h:asus:rt-n12e
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n12e&resultsPerPage=1
 aliases: []

@@ -5,5 +5,8 @@ kind: device
 source: https://wiki.lineageos.org/devices/polaris/
 versions:
   source: https://wiki.lineageos.org/devices/polaris/
+identifiers:
+- cpe: cpe:2.3:h:mi:mix_2s
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:mix_2s&resultsPerPage=1
 aliases:
 - xiaomi/mix-2s

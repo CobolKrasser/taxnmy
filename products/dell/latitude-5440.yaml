@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: 77147629-3c2c-4fca-b520-e55992ddc4e1
   source: https://fwupd.org/lvfs/devices/com.dell.uefi77147629.firmware
+- cpe: cpe:2.3:h:dell:latitude_5440
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5440&resultsPerPage=1
 aliases:
 - dell/precision-3480

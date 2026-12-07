@@ -8,4 +8,6 @@ versions:
 identifiers:
 - winget: SonicWall.GlobalVPNClient
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SonicWall/GlobalVPNClient
+- cpe: cpe:2.3:a:sonicwall:global_vpn_client
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:sonicwall:global_vpn_client&resultsPerPage=1
 aliases: []

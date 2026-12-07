@@ -5,4 +5,9 @@ kind: device
 source: https://openwrt.org/toh/d-link/d-link_dap-2660
 versions:
   source: https://openwrt.org/toh/d-link/d-link_dap-2660
+identifiers:
+- cpe: cpe:2.3:h:dlink:dap-2660
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dap-2660&resultsPerPage=1
+- cpe: cpe:2.3:h:d-link:dap-2660
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:d-link:dap-2660&resultsPerPage=1
 aliases: []

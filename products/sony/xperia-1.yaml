@@ -5,7 +5,9 @@ kind: device
 source: https://endoflife.date/sony-xperia
 versions:
   source: https://endoflife.date/sony-xperia
-identifiers: []
+identifiers:
+- cpe: cpe:2.3:h:sony:xperia_1
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sony:xperia_1&resultsPerPage=1
 aliases: []
 archived:
   source: https://endoflife.date/sony-xperia

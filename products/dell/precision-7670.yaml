@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: e54a6096-69cd-49f5-8715-f9a4f61455cc
   source: https://fwupd.org/lvfs/devices/com.dell.uefie54a6096.firmware
+- cpe: cpe:2.3:h:dell:precision_7670
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_7670&resultsPerPage=1
 aliases:
 - dell/precision-7770

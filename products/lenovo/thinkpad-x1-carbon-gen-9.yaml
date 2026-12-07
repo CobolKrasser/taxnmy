@@ -12,5 +12,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN32RN.firmware
 - lvfs: c1b2be54-d7ed-4e24-a577-7c5f32bb7587
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN32RM.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_x1_carbon_gen_9
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x1_carbon_gen_9&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-x1-yoga-gen-6

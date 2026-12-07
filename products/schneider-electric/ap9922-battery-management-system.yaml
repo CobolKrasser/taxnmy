@@ -8,4 +8,6 @@ versions:
 identifiers:
 - ordernumber: BM4
   source: https://www.se.com/.well-known/csaf/2021/sevd-2021-313-03.json
+- cpe: cpe:2.3:h:schneider-electric:ap9922_battery_management_system
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:ap9922_battery_management_system&resultsPerPage=1
 aliases: []

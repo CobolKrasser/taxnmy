@@ -10,5 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.ueficd0a418b.firmware
 - lvfs: f11c0181-f370-4321-bf40-4e93e909d565
   source: https://fwupd.org/lvfs/devices/com.dell.uefif11c0181.firmware
+- cpe: cpe:2.3:h:dell:vostro_3910
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:vostro_3910&resultsPerPage=1
 aliases:
 - dell/vostro-3710

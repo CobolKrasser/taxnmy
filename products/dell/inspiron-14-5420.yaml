@@ -10,6 +10,8 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi44b86646.firmware
 - lvfs: a7ed15da-b1ca-4f0e-89fc-af154ba4078c
   source: https://fwupd.org/lvfs/devices/com.dell.uefia7ed15da.firmware
+- cpe: cpe:2.3:h:dell:inspiron_14_5420
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:inspiron_14_5420&resultsPerPage=1
 aliases:
 - dell/inspiron-16-5620
 - dell/vostro-5620

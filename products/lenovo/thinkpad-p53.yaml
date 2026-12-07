@@ -14,5 +14,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2NET.firmware
 - lvfs: ebf05843-2e63-4d7f-9b5e-b2368afdec72
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2NETXXP.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_p53
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_p53&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-p73

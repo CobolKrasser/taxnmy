@@ -12,6 +12,8 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefibb77c026.firmware
 - lvfs: c192f467-84d5-4362-9df5-0214eb2e2d09
   source: https://fwupd.org/lvfs/devices/com.dell.uefic192f467.firmware
+- cpe: cpe:2.3:h:dell:inspiron_15_3520
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:inspiron_15_3520&resultsPerPage=1
 aliases:
 - dell/vostro-3520
 - dell/vostro-3420

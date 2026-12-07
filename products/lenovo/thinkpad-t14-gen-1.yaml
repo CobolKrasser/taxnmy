@@ -12,5 +12,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1BBL_00060108.firmware
 - lvfs: 769e0175-ed58-43e6-8f42-fe26f2f89b5c
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1BBL_00060109.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_t14_gen_1
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t14_gen_1&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-p14s-gen-1

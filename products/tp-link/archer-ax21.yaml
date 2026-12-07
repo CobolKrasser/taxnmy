@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_ax21_v4
 versions:
   source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_ax21_v4
+identifiers:
+- cpe: cpe:2.3:h:tp-link:archer_ax21
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:archer_ax21&resultsPerPage=1
 aliases: []

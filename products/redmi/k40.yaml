@@ -6,6 +6,9 @@ kind: device
 source: https://wiki.lineageos.org/devices/alioth/variant2/
 versions:
   source: https://wiki.lineageos.org/devices/alioth/variant2/
+identifiers:
+- cpe: cpe:2.3:h:mi:redmi_k40
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:redmi_k40&resultsPerPage=1
 aliases:
 - xiaomi/redmi-k40
 - redmi/redmi-k40

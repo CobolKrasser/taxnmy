@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/asus/rt-ax89x
 versions:
   source: https://openwrt.org/toh/asus/rt-ax89x
+identifiers:
+- cpe: cpe:2.3:h:asus:rt-ax89x
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-ax89x&resultsPerPage=1
 aliases: []

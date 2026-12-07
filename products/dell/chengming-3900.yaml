@@ -10,5 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefidf3bd39e.firmware
 - lvfs: 39d6abac-661e-4216-9650-72876be5b837
   source: https://fwupd.org/lvfs/devices/com.dell.uefi39d6abac.firmware
+- cpe: cpe:2.3:h:dell:chengming_3900
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:chengming_3900&resultsPerPage=1
 aliases:
 - dell/chengming-3901

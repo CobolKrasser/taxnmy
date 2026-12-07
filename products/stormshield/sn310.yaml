@@ -5,6 +5,8 @@ kind: device
 source: https://endoflife.date/sns-hardware
 versions:
   source: https://endoflife.date/sns-hardware
-identifiers: []
+identifiers:
+- cpe: cpe:2.3:h:stormshield:sn310
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:stormshield:sn310&resultsPerPage=1
 aliases:
 - stormshield/stormshield-sn310

@@ -6,4 +6,7 @@ source: https://developer.garmin.com/connect-iq/compatible-devices/
 versions:
   assumed: true
   listed: https://developer.garmin.com/connect-iq/compatible-devices/
+identifiers:
+- cpe: cpe:2.3:h:garmin:forerunner_235
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:garmin:forerunner_235&resultsPerPage=1
 aliases: []

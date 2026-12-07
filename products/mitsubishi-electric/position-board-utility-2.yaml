@@ -5,6 +5,9 @@ kind: software
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:a:mitsubishielectric:position_board_utility_2
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:mitsubishielectric:position_board_utility_2&resultsPerPage=1
 aliases:
 - mitsubishi-electric/mitsubishi-electric-position-board-utility-2
 - mitsubishi-electric/position-board-utility2

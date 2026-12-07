@@ -10,5 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi6788b858.firmware
 - lvfs: 8864b16a-b264-4b90-b1a1-1cc0e348e7ed
   source: https://fwupd.org/lvfs/devices/com.dell.uefi8864b16a.firmware
+- cpe: cpe:2.3:h:dell:latitude_3450
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3450&resultsPerPage=1
 aliases:
 - dell/latitude-3550

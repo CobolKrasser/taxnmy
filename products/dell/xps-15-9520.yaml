@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: 398c4c37-8057-4fe2-acaa-c567937c61b8
   source: https://fwupd.org/lvfs/devices/com.dell.uefi398c4c37.firmware
+- cpe: cpe:2.3:h:dell:xps_15_9520
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_15_9520&resultsPerPage=1
 aliases:
 - dell/precision-5570

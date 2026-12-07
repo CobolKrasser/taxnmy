@@ -10,5 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi50fd0507.firmware
 - lvfs: ed3580c8-db4a-4e0d-b524-56ae82fe2d43
   source: https://fwupd.org/lvfs/devices/com.dell.uefied3580c8.firmware
+- cpe: cpe:2.3:h:dell:vostro_3890
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:vostro_3890&resultsPerPage=1
 aliases:
 - dell/vostro-3690

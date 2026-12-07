@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/netgear/rbs_50
 versions:
   source: https://openwrt.org/toh/netgear/rbs_50
+identifiers:
+- cpe: cpe:2.3:h:netgear:rbs50
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:rbs50&resultsPerPage=1
 aliases: []

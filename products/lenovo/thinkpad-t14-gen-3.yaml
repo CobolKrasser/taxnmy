@@ -46,6 +46,8 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3BRGM.firmware
 - lvfs: d9c3cde0-d079-4c91-a178-d77d790ece27
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3BBL_000703D6.firmware
+- cpe: cpe:2.3:h:lenovo:thinkpad_t14_gen_3
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t14_gen_3&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-p14s-gen-3
 - lenovo/thinkpad-t16-gen-1

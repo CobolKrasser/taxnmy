@@ -8,4 +8,6 @@ versions:
 identifiers:
 - winget: Apple.Safari
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Apple/Safari
+- cpe: cpe:2.3:a:apple:safari
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:apple:safari&resultsPerPage=1
 aliases: []

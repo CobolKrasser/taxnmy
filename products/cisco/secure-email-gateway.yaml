@@ -5,5 +5,8 @@ kind: device
 source: https://www.cisco.com/c/en/us/support/security/email-security-appliance/series.html
 versions:
   source: https://www.cisco.com/c/en/us/support/security/email-security-appliance/products-release-notes-list.html
+identifiers:
+- cpe: cpe:2.3:h:cisco:secure_email_gateway
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:cisco:secure_email_gateway&resultsPerPage=1
 aliases:
 - cisco/cisco-secure-email-gateway

@@ -8,6 +8,8 @@ versions:
 identifiers:
 - lvfs: d40359b9-fd87-4e9d-8601-983ccdbf99ea
   source: https://fwupd.org/lvfs/devices/com.lenovo.M90t_M90s_M80t_M80s.ME.firmware
+- cpe: cpe:2.3:h:lenovo:thinkcentre_m90t
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkcentre_m90t&resultsPerPage=1
 aliases:
 - lenovo/thinkcentre-m90s
 - lenovo/thinkcentre-m80t

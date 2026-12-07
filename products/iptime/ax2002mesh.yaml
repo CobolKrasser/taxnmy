@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/iptime/ax2002mesh
 versions:
   source: https://openwrt.org/toh/iptime/ax2002mesh
+identifiers:
+- cpe: cpe:2.3:h:iptime:ax2002mesh
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:iptime:ax2002mesh&resultsPerPage=1
 aliases: []

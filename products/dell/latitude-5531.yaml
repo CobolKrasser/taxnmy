@@ -8,5 +8,7 @@ versions:
 identifiers:
 - lvfs: ad971d77-4495-408c-9f7b-c39790511b8e
   source: https://fwupd.org/lvfs/devices/com.dell.uefiad971d77.firmware
+- cpe: cpe:2.3:h:dell:latitude_5531
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5531&resultsPerPage=1
 aliases:
 - dell/precision-3571

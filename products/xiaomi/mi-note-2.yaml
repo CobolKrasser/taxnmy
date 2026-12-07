@@ -5,5 +5,8 @@ kind: device
 source: https://wiki.lineageos.org/devices/scorpio/
 versions:
   source: https://wiki.lineageos.org/devices/scorpio/
+identifiers:
+- cpe: cpe:2.3:h:mi:note_2
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:note_2&resultsPerPage=1
 aliases:
 - xiaomi/mi-note2

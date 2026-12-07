@@ -10,6 +10,8 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi8dc8f450.firmware
 - lvfs: b438195e-a7b1-46a3-83c7-7e966e03b5eb
   source: https://fwupd.org/lvfs/devices/com.dell.uefib438195e.firmware
+- cpe: cpe:2.3:h:dell:inspiron_14_5410
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:inspiron_14_5410&resultsPerPage=1
 aliases:
 - dell/inspiron-14-5418
 - dell/inspiron-15-5510

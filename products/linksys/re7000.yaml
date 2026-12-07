@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/linksys/linksys_re7000
 versions:
   source: https://openwrt.org/toh/hwdata/linksys/linksys_re7000
+identifiers:
+- cpe: cpe:2.3:h:linksys:re7000
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:linksys:re7000&resultsPerPage=1
 aliases: []

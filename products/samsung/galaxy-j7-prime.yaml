@@ -5,7 +5,9 @@ kind: device
 source: https://endoflife.date/samsung-mobile
 versions:
   source: https://endoflife.date/samsung-mobile
-identifiers: []
+identifiers:
+- cpe: cpe:2.3:h:samsung:galaxy_j7_prime
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_j7_prime&resultsPerPage=1
 aliases: []
 archived:
   source: https://endoflife.date/samsung-mobile

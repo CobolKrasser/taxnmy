@@ -8,5 +8,7 @@ versions:
 identifiers:
 - ordernumber: '1099830'
   source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0011.json
+- cpe: cpe:2.3:h:sick:fx0-gent00030
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:fx0-gent00030&resultsPerPage=1
 aliases:
 - sick/fx0-gent00030-flexisoft-eip-gatew-v2

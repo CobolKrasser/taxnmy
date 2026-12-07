@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/wavlink/wavlink_wl-wn573hx1
 versions:
   source: https://openwrt.org/toh/hwdata/wavlink/wavlink_wl-wn573hx1
+identifiers:
+- cpe: cpe:2.3:h:wavlink:wl-wn573hx1
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:wavlink:wl-wn573hx1&resultsPerPage=1
 aliases: []

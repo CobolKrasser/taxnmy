@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Apple.AppleSoftwareUpdate
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Apple/AppleSoftwareUpdate
+- cpe: cpe:2.3:a:apple:software_update
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:apple:software_update&resultsPerPage=1
 aliases:
 - apple/apple-software-update

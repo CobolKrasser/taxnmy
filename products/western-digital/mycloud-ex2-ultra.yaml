@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/western_digital/mycloud_ex2_ultra
 versions:
   source: https://openwrt.org/toh/western_digital/mycloud_ex2_ultra
+identifiers:
+- cpe: cpe:2.3:h:westerndigital:my_cloud_ex2_ultra
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:westerndigital:my_cloud_ex2_ultra&resultsPerPage=1
 aliases: []

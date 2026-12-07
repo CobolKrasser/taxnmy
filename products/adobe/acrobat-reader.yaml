@@ -12,5 +12,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Adobe/Acrobat/Reader/64-bit
 - homebrew: adobe-acrobat-reader
   source: https://formulae.brew.sh/cask/adobe-acrobat-reader
+- cpe: cpe:2.3:a:adobe:acrobat_reader
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:adobe:acrobat_reader&resultsPerPage=1
 aliases:
 - adobe/adobe-acrobat-reader

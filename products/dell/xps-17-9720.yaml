@@ -10,5 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefia888c891.firmware
 - lvfs: aaaaa926-2a88-4bd6-a8f7-8d3ee5100083
   source: https://fwupd.org/lvfs/devices/com.dell.uefiaaaaa926.firmware
+- cpe: cpe:2.3:h:dell:xps_17_9720
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_17_9720&resultsPerPage=1
 aliases:
 - dell/precision-5770

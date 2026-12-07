@@ -10,5 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefidab3d70d.firmware
 - lvfs: 6ce181b3-09a4-4000-9a1d-27dbb5a43679
   source: https://fwupd.org/lvfs/devices/com.dell.uefi6ce181b3.firmware
+- cpe: cpe:2.3:h:dell:chengming_3910
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:chengming_3910&resultsPerPage=1
 aliases:
 - dell/chengming-3911

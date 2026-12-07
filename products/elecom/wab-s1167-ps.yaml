@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/elecom/elecom_wab-s1167-ps
 versions:
   source: https://openwrt.org/toh/hwdata/elecom/elecom_wab-s1167-ps
+identifiers:
+- cpe: cpe:2.3:h:elecom:wab-s1167-ps
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:elecom:wab-s1167-ps&resultsPerPage=1
 aliases: []

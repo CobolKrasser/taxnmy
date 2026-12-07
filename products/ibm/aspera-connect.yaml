@@ -10,5 +10,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/IBM/Aspera/Connect
 - homebrew: ibm-aspera-connect
   source: https://formulae.brew.sh/cask/ibm-aspera-connect
+- cpe: cpe:2.3:a:ibm:aspera_connect
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:ibm:aspera_connect&resultsPerPage=1
 aliases:
 - ibm/ibm-aspera-connect

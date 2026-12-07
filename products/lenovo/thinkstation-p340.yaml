@@ -10,4 +10,6 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.P340.BIOS.firmware
 - lvfs: 88e870d6-0028-4bc8-9d3b-509dbcd5fe25
   source: https://fwupd.org/lvfs/devices/com.lenovo.P340.TPM.firmware
+- cpe: cpe:2.3:h:lenovo:thinkstation_p340
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p340&resultsPerPage=1
 aliases: []

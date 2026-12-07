@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/d-link/d-link_d-link_dir-x1860_b1
 versions:
   source: https://openwrt.org/toh/hwdata/d-link/d-link_d-link_dir-x1860_b1
+identifiers:
+- cpe: cpe:2.3:h:dlink:dir-x1860
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dir-x1860&resultsPerPage=1
 aliases: []

@@ -8,4 +8,6 @@ versions:
 identifiers:
 - winget: ArrayFire.ArrayFire
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/ArrayFire/ArrayFire
+- cpe: cpe:2.3:a:arrayfire:arrayfire
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:arrayfire:arrayfire&resultsPerPage=1
 aliases: []

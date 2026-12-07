@@ -5,4 +5,7 @@ kind: device
 source: https://openwrt.org/toh/hwdata/buffalo/buffalo_wcr-1166ds
 versions:
   source: https://openwrt.org/toh/hwdata/buffalo/buffalo_wcr-1166ds
+identifiers:
+- cpe: cpe:2.3:h:buffalo:wcr-1166ds
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:buffalo:wcr-1166ds&resultsPerPage=1
 aliases: []

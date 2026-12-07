@@ -10,5 +10,7 @@ identifiers:
   source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
 - ordernumber: 6GK5204-0BA10-2BF2
   source: https://cert-portal.siemens.com/productcert/csaf/ssa-434797.json
+- cpe: cpe:2.3:h:siemens:scalance_xf204_irt
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_xf204_irt&resultsPerPage=1
 aliases:
 - siemens/scalance-xf204-irt
