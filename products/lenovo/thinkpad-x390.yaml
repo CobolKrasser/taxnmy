@@ -14,4 +14,5 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2SETXXP.firmware
 - cpe: cpe:2.3:h:lenovo:thinkpad_x390
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x390&resultsPerPage=1
-aliases: []
+aliases:
+- lenovo/x390-type-20sc-20sd-laptop-thinkpad-bios

@@ -34,6 +34,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -43,11 +44,14 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import keyrule  # noqa: E402
+import sites  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 KINDS = ("device", "operating-system", "software")
 OUTCOME_HEAD = ("cna", "name", "outcome", "reason", "publisher", "publisher_in_tax", "product", "key", "kind",
-                "records", "without_version")
+                "alias", "records", "without_version", "record", "publisher_name")
+MAX_FILES = 2000  # files in one pull request
+PAGE = sites.value("fillers")["cve"]  # the page of a CVE record (referee/sites.yaml, TG4)
 
 
 def read_question(path: Path) -> list[dict]:
@@ -110,8 +114,9 @@ def outcomes(question: list[dict], answers: dict, data: Data) -> list[dict]:
     for q in question:
         a = answers.get((q["cna"], q["name"]))
         row = {"cna": q["cna"], "name": q["name"], "outcome": "apart", "reason": "", "publisher": "",
-               "publisher_in_tax": "", "product": "", "key": "", "kind": "",
-               "records": int(q.get("records") or 0), "without_version": int(q.get("without_version") or 0)}
+               "publisher_in_tax": "", "product": "", "key": "", "kind": "", "alias": "",
+               "records": int(q.get("records") or 0), "without_version": int(q.get("without_version") or 0),
+               "record": q.get("record") or "", "publisher_name": ""}
         rows.append(row)
         if a is None:
             row["reason"] = "no answer"
@@ -120,7 +125,7 @@ def outcomes(question: list[dict], answers: dict, data: Data) -> list[dict]:
         product, existing = str(a.get("product") or "").strip(), str(a.get("existing") or "").strip()
         kind = str(a.get("kind") or "").strip()
         row.update(publisher=pub, publisher_in_tax="yes" if known else "no", product=product,
-                   kind=kind if kind in KINDS else "")
+                   kind=kind if kind in KINDS else "", publisher_name=str(a.get("publisher") or "").strip())
         if not pub:
             row["reason"] = "no publisher"
         elif existing:
@@ -142,8 +147,15 @@ def outcomes(question: list[dict], answers: dict, data: Data) -> list[dict]:
             except keyrule.KeyRuleError as exc:
                 row["reason"] = f"no key: {exc}"
                 continue
+            if keyrule.key_problems(key):
+                row["reason"] = "no key: " + "; ".join(keyrule.key_problems(key))
+                continue
+            named = data.names.get(census.fold(product))
             if key in data.keys:
                 row.update(key=key, reason=f"the key is in TAX already: {data.keys[key]}")
+            elif named:
+                # A product of TAX has this name already: one name, two products, is for a person to judge.
+                row.update(key=key, reason="the name is in TAX already: " + ", ".join(sorted(named)))
             else:
                 row.update(outcome="new", key=key, reason=str(a.get("reason") or ""))
     # One new product per key: the name that is the product name, else the one with the most records.
@@ -156,7 +168,27 @@ def outcomes(question: list[dict], answers: dict, data: Data) -> list[dict]:
         for row in group:
             if row is not first:
                 row["outcome"] = "alias"
+    add_aliases(rows, data)
     return rows
+
+
+def add_aliases(rows: list[dict], data: Data) -> None:
+    """The key a name gives becomes an alias of its product, when it is another key than the product's,
+    no product of TAX and no earlier name has it (TK3), and it is a valid key (TK2: a long name gives none)."""
+    taken = set(data.keys)
+    for row in rows:
+        if row["outcome"] == "new":
+            taken.add(row["key"])
+    for row in rows:
+        if row["outcome"] == "apart":
+            continue
+        try:
+            alias = keyrule.make_key(row["publisher"], row["name"])
+        except keyrule.KeyRuleError:
+            continue
+        if alias != row["key"] and alias not in taken and not keyrule.key_problems(alias):
+            row["alias"] = alias
+            taken.add(alias)
 
 
 def numbers(rows: list[dict], data: Data) -> dict:
@@ -214,6 +246,87 @@ def compare(question: Path, runs: list[Path], root: Path = ROOT) -> dict:
     return {"names": len(q), "runs": len(runs), "same": same}
 
 
+# --------------------------------------------------------------------------- the files
+
+
+def read_outcomes(path: Path) -> list[dict]:
+    with Path(path).open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f, delimiter=";"))
+    for r in rows:
+        r["records"], r["without_version"] = int(r["records"] or 0), int(r["without_version"] or 0)
+    return rows
+
+
+def _dump(data: dict) -> str:
+    return yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=200)
+
+
+def with_aliases(text: str, keys: list[str]) -> str:
+    """The file of a product with `keys` added at the end of its aliases; the rest stays as it is."""
+    lines = text.splitlines(keepends=True)
+    if lines and not lines[-1].endswith("\n"):
+        lines[-1] += "\n"
+    entries = [f"- {k}\n" for k in keys]
+    top = [i for i, line in enumerate(lines) if re.match(r"[a-z_]+:", line)]
+    at = next((i for i in top if lines[i].startswith("aliases:")), None)
+    if at is None:
+        return "".join(lines + ["aliases:\n"] + entries)
+    if lines[at].strip() == "aliases: []":
+        return "".join(lines[:at] + ["aliases:\n"] + entries + lines[at + 1:])
+    end = next((i for i in top if i > at), len(lines))
+    return "".join(lines[:end] + entries + lines[end:])
+
+
+def files_of(rows: list[dict], root: Path = ROOT) -> dict[str, str]:
+    """The files of the outcome: a publisher file per new publisher, a product file per new product
+    with the aliases of its names, and the aliases its names give added to a product TAX has. The
+    record of the CVE List is the source of the name and the kind; it is also the source of the
+    versions, unless no record of the name gives a version: a device then has its updates assumed."""
+    files: dict[str, str] = {}
+    products: dict[str, dict] = {}
+    extend: dict[str, list] = defaultdict(list)
+    for r in rows:
+        if r["outcome"] == "apart":
+            continue
+        page = PAGE.format(cve=r["record"])
+        if r["publisher_in_tax"] == "no" and f"publishers/{r['publisher']}.yaml" not in files:
+            files[f"publishers/{r['publisher']}.yaml"] = _dump(
+                {"key": r["publisher"], "name": r["publisher_name"], "source": page, "aliases": []})
+        if r["outcome"] == "new":
+            no_version = r["without_version"] >= r["records"]
+            versions = {"assumed": True, "listed": page} if no_version and r["kind"] == "device" else {"source": page}
+            products[r["key"]] = {"key": r["key"], "publisher": r["publisher"], "name": r["product"], "kind": r["kind"],
+                                  "source": page, "versions": versions, "aliases": []}
+    for r in rows:
+        if not r["alias"]:
+            continue
+        if r["key"] in products:
+            products[r["key"]]["aliases"].append(r["alias"])
+        elif r["outcome"] == "existing":
+            extend[r["key"]].append(r["alias"])
+    for key, p in products.items():
+        p["aliases"] = sorted(p["aliases"])
+        files[f"products/{key}.yaml"] = _dump(p)
+    for key, aliases in extend.items():
+        files[f"products/{key}.yaml"] = with_aliases((root / f"products/{key}.yaml").read_text(encoding="utf-8"),
+                                                     sorted(aliases))
+    return files
+
+
+def write(outcomes_path: Path, out: Path, root: Path = ROOT, into: bool = False, limit: int = MAX_FILES) -> dict:
+    rows = read_outcomes(outcomes_path)
+    files = files_of(rows, root)
+    if len(files) > limit:
+        raise SystemExit(f"{len(files)} files; at most {limit} in one pull request: split the question")
+    extended = sum(1 for rel in files if rel.startswith("products/") and (root / rel).exists())
+    target = root if into else out / "data"
+    for rel, text in files.items():
+        (target / rel).parent.mkdir(parents=True, exist_ok=True)
+        (target / rel).write_text(text, encoding="utf-8")
+    return {"files": files, "new": sum(1 for r in rows if r["outcome"] == "new"),
+            "extended": extended}
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = p.add_subparsers(dest="command", required=True)
@@ -224,9 +337,16 @@ def main(argv=None) -> int:
     m = sub.add_parser("compare")
     m.add_argument("--question", required=True)
     m.add_argument("--answers", nargs="+", required=True)
+    w = sub.add_parser("write", help="the files of an outcome: into OUT/data, or with --write into the data")
+    w.add_argument("--outcomes", required=True, help="outcomes.csv of check")
+    w.add_argument("--out", required=True)
+    w.add_argument("--write", action="store_true")
     args = p.parse_args(argv)
     if args.command == "check":
         print(check(Path(args.question), Path(args.answers), Path(args.out))["report"])
+    elif args.command == "write":
+        r = write(Path(args.outcomes), Path(args.out), into=args.write)
+        print(f"{len(r['files'])} files: {r['new']} new products, {r['extended']} products of TAX with aliases added")
     else:
         r = compare(Path(args.question), [Path(a) for a in args.answers])
         print(f"{r['same']} of {r['names']} names the same in {r['runs']} runs")
