@@ -9,6 +9,17 @@ round reads no page and asks no one. That name is first looked up in TAX on key 
 words of tools/prompts/homebrew-publisher.yaml ("The Rocket Developers" is Rocket); a name TAX does not
 know becomes a new publisher with the homepage as its source.
 
+A cask that would stay apart for a check by hand (its name stands on a product of another publisher,
+the key of its publisher is close to a key in TAX, or that name may hold two parties) follows the
+decided file (--decided) when it has a line for it (tools/prompts/homebrew-same.md): the product in
+TAX it is gets its token; another way of writing a publisher in TAX becomes an alias of it; of two
+parties the one the quote shows is the publisher. A cask the reader could not decide stays apart.
+Three kinds of line come from a check of the outcome, not from the question: `own-product` (the
+cask is a product its publisher in TAX has under another name: that product gets its token),
+`publisher` with `other` (the publisher in TAX with that key is another party than the homepage
+names: the cask stays apart), and `close-key` with `same-without-alias` (the same publisher, but
+its key on the homepage is too common to become an alias, as a first name).
+
 Which casks the round reads: the living ones. A font (`font-…`) is no software, and a cask that is
 deprecated or disabled gets no updates; they are left out and not counted.
 
@@ -29,7 +40,7 @@ The page of the cask (`fillers.homebrew` in referee/sites.yaml) is the source of
 of its versions. The rules name no brand and no product (TG4).
 
     python tools/homebrew.py --casks cask.json --out OUT
-    python tools/homebrew.py --casks cask.json --found FOUND.csv --out OUT --write
+    python tools/homebrew.py --casks cask.json --found FOUND.csv --decided DECIDED.csv --out OUT --write
 
 Without --write the files go to OUT/data. OUT/outcomes.json holds every cask with its outcome;
 OUT/report.md the count per outcome and per reason; OUT/apart.csv every cask the round does not
@@ -234,6 +245,10 @@ class Known:
             found |= self.products(pub, names)
         return found
 
+    def other_cask(self, key: str, base: str) -> bool:
+        """The product carries the token of another cask than `base` and its variants: it is that cask's."""
+        return any(t.split("@")[0] != base for t, k in self.homebrew.items() if k == key)
+
     def products(self, pub: str, names: list[str]) -> set[str]:
         pubname = (self.tax.publishers.get(pub) or {}).get("name", pub)
         found = set()
@@ -244,9 +259,10 @@ class Known:
 
 
 def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
-         words: dict | None = None) -> tuple[dict, dict, dict]:
+         words: dict | None = None, decided: dict | None = None) -> tuple[dict, dict, dict, dict]:
     """(products by key, products in TAX by key: the casks whose token they get, new publishers by key:
-    {name, page}). Every cask gets its outcome here or in `guard` (the lint). `found_on` holds per
+    {name, page}, publishers in TAX by key: the keys they get as alias). `decided` holds per token what a
+    reader decided for a cask the round would set apart for a check by hand (`read_decided`). Every cask gets its outcome here or in `guard` (the lint). `found_on` holds per
     homepage what a reader found on it (`read_found`); without it a cask whose domain no publisher has
     waits."""
     known = Known(root)
@@ -263,6 +279,8 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
     variants = []
     tokens = {c.token for c in casks}
     publishers: dict[str, dict] = {}  # new publishers: key -> {name, page}
+    aliases: dict[str, set] = defaultdict(set)  # publishers in TAX: key -> keys of another way of writing it
+    decided = decided or {}
     words = load_words() if words is None else words
     drop = {w.lower() for w in words.get("words") or []}
     without_words: dict[str, list] = defaultdict(list)  # a key in TAX without the words of the file: "rocket-team" is "rocket"
@@ -273,6 +291,15 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
 
     def place(c: Cask, pub: str, whose: str) -> None:
         """The cask at publisher `pub`: the one product of it with its name, else a new product."""
+        checked = decided.get(c.token) or {}
+        if checked.get("publisher", {}).get("verdict") == "other" and checked["publisher"].get("key") == pub:
+            _set(c, "apart", "the publisher in TAX with this key is another party than its homepage names")
+            return
+        own = checked.get("own-product", {})
+        if own.get("verdict") == "same" and known.owner_of.get(own.get("key")) == own.get("key") \
+                and own["key"].startswith(pub + "/"):
+            in_tax(c, "the product of its publisher in TAX that it is under another name: it gets the token", own["key"])
+            return
         name = base_name(c.name)
         found = known.products(pub, [name, c.name, c.base])
         if len(found) == 1:
@@ -298,8 +325,15 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
                            {k for k, p in products.items() if folded & {census.fold(p.name), census.fold(k.split("/")[-1])}})
         elsewhere = [k for k in elsewhere if not k.startswith(pub + "/")]
         if elsewhere:  # one key per product: which of them it is, is a check by hand
-            _set(c, "apart", "its name stands on a product in TAX already: " + ", ".join(elsewhere[:3]))
-            return
+            d = (decided.get(c.token) or {}).get("same-name", {})
+            if d.get("group") == "same-name" and d.get("verdict") == "same" and d.get("key") in elsewhere \
+                    and d["key"] in known.owner_of:
+                in_tax(c, "the product in TAX that a reader found it is: it gets the token", known.owner_of[d["key"]])
+                return
+            if not (d.get("group") == "same-name" and d.get("verdict") == "other"):
+                why = " (a reader could not tell)" if d.get("group") == "same-name" else ""
+                _set(c, "apart", f"its name stands on a product in TAX already{why}: " + ", ".join(elsewhere[:3]))
+                return
         prod = products.setdefault(key, Product(key=key, publisher=pub, name=name))
         prod.members.append(c)
         _set(c, "taken-in", "", key)
@@ -321,8 +355,16 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
         if row["status"] != "found":
             _set(c, "apart", f"its homepage: {row['status']}" + (f" ({row['reason']})" if row.get("reason") else ""))
             return
-        name = publisher_name(row["publisher"], words)
-        pub = known.tax.publisher([name, row["publisher"]])
+        d = (decided.get(c.token) or {}).get("two-parties", {})
+        close = (decided.get(c.token) or {}).get("close-key", {})
+        raw = row["publisher"]
+        if d.get("group") == "two-parties" and d.get("verdict") == "party":
+            if census.fold(d.get("publisher", "")) not in census.fold(row.get("quote", "")) or not d.get("publisher"):
+                _set(c, "apart", "the party a reader named does not stand in the quote")
+                return
+            raw = d["publisher"]
+        name = publisher_name(raw, words)
+        pub = known.tax.publisher([name, raw])
         if pub is None:
             try:
                 pub = keyrule.publisher_part(name)
@@ -334,12 +376,16 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
                 near = [k for k in known.tax.publishers if pub.startswith(k + "-") or k.startswith(pub + "-")]
                 if len(same) == 1:
                     pub = same[0]
-                elif same or near:
+                elif close.get("verdict") in ("same", "same-without-alias") and close.get("key") in same + near:
+                    if close["verdict"] == "same":  # not a key too common to point at one party, as a first name
+                        aliases[close["key"]].add(pub)  # another way of writing a publisher in TAX: its alias
+                    pub = close["key"]
+                elif (same or near) and close.get("verdict") != "other":
                     _set(c, "apart", "the key of the publisher its homepage names is close to a key in TAX, so one "
                                      f"publisher or two is a check by hand: {pub}, {', '.join(sorted(same or near)[:3])}")
                     return
             if pub not in known.tax.publishers and pub not in publishers:
-                if TWO.search(name):
+                if TWO.search(name) and not (d.get("group") == "two-parties" and d.get("verdict") in ("one", "party")):
                     _set(c, "apart", "the name its homepage names may be two parties in one: a check by hand")
                     return
                 if not c.homepage.startswith("https://"):
@@ -363,7 +409,8 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
         pub, owner = known.publisher(c.homepage)
         c.publisher = pub or ""
         if pub is None and owner and "/" not in owner:
-            found = known.by_label(owner, [base_name(c.name), c.name, c.base])
+            found = {k for k in known.by_label(owner, [base_name(c.name), c.name, c.base])
+                     if not known.other_cask(k, c.base)}
             if len(found) == 1:
                 in_tax(c, "the one product with its name of the publisher that the domain names: it gets the token",
                        next(iter(found)))
@@ -400,7 +447,7 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
         prod.members.sort(key=lambda c: (c.base != c.token, c.token))
     used = {p.publisher for p in products.values()}
     publishers = {k: v for k, v in publishers.items() if k in used}  # a new publisher without a new product: none
-    return products, dict(extend), publishers
+    return products, dict(extend), publishers, {k: sorted(v) for k, v in aliases.items()}
 
 
 def with_homebrew(text: str, members: list) -> str:
@@ -418,13 +465,33 @@ def with_homebrew(text: str, members: list) -> str:
     return "".join(lines[:end] + ["identifiers:\n"] + entries + lines[end:])
 
 
+def with_aliases(text: str, keys: list) -> str:
+    """The file of a publisher in TAX with `keys` added to its aliases."""
+    lines = text.splitlines(keepends=True)
+    at = next((i for i, line in enumerate(lines) if line.startswith("aliases:")), None)
+    have = set()
+    if at is not None:
+        end = at + 1
+        while end < len(lines) and lines[end].startswith("- "):
+            have.add(lines[end][2:].strip())
+            end += 1
+    new = [f"- {k}\n" for k in keys if k not in have]
+    if at is None:
+        return text + ("" if text.endswith("\n") else "\n") + "aliases:\n" + "".join(new)
+    return "".join(lines[:at] + ["aliases:\n"] + lines[at + 1:end] + new + lines[end:])
+
+
 def publisher_text(key: str, pub: dict) -> str:
     return yaml.safe_dump({"key": key, "name": pub["name"], "source": pub["page"], "aliases": []},
                           sort_keys=False, allow_unicode=True, width=200)
 
 
-def files_of(products: dict, extend: dict, root: Path = ROOT, publishers: dict | None = None) -> dict[str, str]:
+def files_of(products: dict, extend: dict, root: Path = ROOT, publishers: dict | None = None,
+             aliases: dict | None = None) -> dict[str, str]:
     files = {f"publishers/{k}.yaml": publisher_text(k, v) for k, v in (publishers or {}).items()}
+    for key, keys in (aliases or {}).items():
+        rel = f"publishers/{key}.yaml"
+        files[rel] = with_aliases((root / rel).read_text(encoding="utf-8"), keys)
     files.update({f"products/{k}.yaml": p.text() for k, p in products.items()})
     for key, members in extend.items():
         rel = f"products/{key}.yaml"
@@ -433,7 +500,7 @@ def files_of(products: dict, extend: dict, root: Path = ROOT, publishers: dict |
 
 
 def guard(products: dict, extend: dict, root: Path = ROOT, data: lint.Dataset | None = None,
-          publishers: dict | None = None) -> list:
+          publishers: dict | None = None, aliases: dict | None = None) -> list:
     """The lint on everything the round writes, against TAX. Only an error stops a file: its casks are
     set apart with that finding, and so is every product of a publisher whose file has one. Repeated
     until the lint finds no error."""
@@ -441,7 +508,7 @@ def guard(products: dict, extend: dict, root: Path = ROOT, data: lint.Dataset | 
     publishers = publishers if publishers is not None else {}
     apart = []
     while True:
-        files = files_of(products, extend, root, publishers)
+        files = files_of(products, extend, root, publishers, aliases)
         hit: dict[str, lint.Finding] = {}
         for f in data.check(report=set(files), overrides=files):
             if f.level != "signal":
@@ -453,6 +520,8 @@ def guard(products: dict, extend: dict, root: Path = ROOT, data: lint.Dataset | 
             if rel.startswith("publishers/"):
                 pub = rel[len("publishers/"):-len(".yaml")]
                 publishers.pop(pub, None)
+                if aliases:
+                    aliases.pop(pub, None)  # an alias the lint refuses: the products under it go below
                 for key in [k for k, p in products.items() if p.publisher == pub]:
                     for c in products.pop(key).members:
                         _set(c, "apart", f"its publisher: {f.rule}: {f.message}", key)
@@ -462,15 +531,18 @@ def guard(products: dict, extend: dict, root: Path = ROOT, data: lint.Dataset | 
                 _set(c, "apart", f"{f.rule}: {f.message}", key)
 
 
-def report(casks: list[Cask], products: dict, extend: dict, source: str, publishers: dict | None = None) -> str:
+def report(casks: list[Cask], products: dict, extend: dict, source: str, publishers: dict | None = None,
+           aliases: dict | None = None) -> str:
     by = Counter(c.outcome for c in casks)
     reasons = Counter(winget.kind_of(re.sub(r": [a-z0-9-]+(/[a-z0-9-]+)?(, [a-z0-9-]+(/[a-z0-9-]+)?)*$", ": …", c.reason))
                       for c in casks if c.reason)
     total = len(casks)
     lines = [f"## Homebrew casks as a filler ({source})", "",
              f"{total:,} living casks (no font, nothing deprecated or disabled). {len(products):,} new products; "
-             f"{len(extend):,} products in TAX get a token; {len(publishers or {}):,} new publishers. "
-             "No AI call: a publisher not known by domain comes from the found file.", "",
+             f"{len(extend):,} products in TAX get a token; {len(publishers or {}):,} new publishers; "
+             f"{len(aliases or {}):,} publishers in TAX get an alias. "
+             "No AI call: a publisher not known by domain comes from the found file, a check by hand from the "
+             "decided file.", "",
              "| outcome | casks | share |", "| --- | ---: | ---: |"]
     for o in ("taken-in", "in-tax", "apart", "later"):
         lines.append(f"| {o} | {by[o]:,} | {by[o] / total:.1%} |" if total else f"| {o} | 0 | |")
@@ -479,19 +551,30 @@ def report(casks: list[Cask], products: dict, extend: dict, source: str, publish
     return "\n".join(lines) + "\n"
 
 
+def read_decided(path: Path) -> dict[str, dict]:
+    """Per token and group what a reader decided (tools/prompts/homebrew-same.md): verdict, key, publisher,
+    reason. A cask can wait for two checks, say another way of writing its publisher and then its name."""
+    out: dict[str, dict] = defaultdict(dict)
+    with path.open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            out[r["token"]][r["group"]] = r
+    return dict(out)
+
+
 def run(casks_path: Path, out: Path, root: Path = ROOT, write: bool = False, found: Path | None = None,
-        words: dict | None = None) -> dict:
+        words: dict | None = None, decided: Path | None = None) -> dict:
     casks = read(casks_path)
-    products, extend, publishers = plan(casks, root, read_found(found) if found else None,
-                                        load_words() if words is None else words)
-    guard(products, extend, root, publishers=publishers)
-    files = files_of(products, extend, root, publishers)
+    products, extend, publishers, aliases = plan(casks, root, read_found(found) if found else None,
+                                                 load_words() if words is None else words,
+                                                 read_decided(decided) if decided else None)
+    guard(products, extend, root, publishers=publishers, aliases=aliases)
+    files = files_of(products, extend, root, publishers, aliases)
     out.mkdir(parents=True, exist_ok=True)
     target = root if write else out / "data"
     for rel, text in files.items():
         (target / rel).parent.mkdir(parents=True, exist_ok=True)
         (target / rel).write_text(text, encoding="utf-8")
-    text = report(casks, products, extend, casks_path.name, publishers)
+    text = report(casks, products, extend, casks_path.name, publishers, aliases)
     (out / "report.md").write_text(text, encoding="utf-8")
     (out / "outcomes.json").write_text(json.dumps([asdict(c) for c in casks], indent=0, ensure_ascii=False) + "\n",
                                        encoding="utf-8")
@@ -500,7 +583,8 @@ def run(casks_path: Path, out: Path, root: Path = ROOT, write: bool = False, fou
         w.writerow(["token", "outcome", "reason", "product", "name", "homepage", "page"])
         w.writerows([c.token, c.outcome, c.reason, c.product, c.name, c.homepage, c.page]
                     for c in casks if c.outcome in ("apart", "later"))
-    return {"casks": casks, "products": products, "extend": extend, "publishers": publishers, "files": files,
+    return {"casks": casks, "products": products, "extend": extend, "publishers": publishers, "aliases": aliases,
+            "files": files,
             "report": text}
 
 
@@ -511,8 +595,10 @@ def main(argv=None) -> int:
     p.add_argument("--root", default=str(ROOT))
     p.add_argument("--write", action="store_true", help="write into the dataset (else OUT/data)")
     p.add_argument("--found", help="per homepage the publisher a reader found, with its quote (CSV)")
+    p.add_argument("--decided", help="per token what a reader decided for a cask that waits for a check (CSV)")
     a = p.parse_args(argv)
-    got = run(Path(a.casks), Path(a.out), Path(a.root), a.write, Path(a.found) if a.found else None)
+    got = run(Path(a.casks), Path(a.out), Path(a.root), a.write, Path(a.found) if a.found else None,
+              decided=Path(a.decided) if a.decided else None)
     print(got["report"], end="")
     return 0
 
