@@ -63,6 +63,18 @@ class Candidates(unittest.TestCase):
         self.assertIn("timelyapp/memory", self.field.candidates(p, self.casks))
         self.assertNotIn("timelyapp/memory", self.field.candidates(p, self.casks, ("publisher", "name")))
 
+    def test_the_party_in_a_bundle_id_finds_the_publisher_of_a_winget_id(self):
+        casks = {"duet": {"token": "duet", "homepage": "https://www.duetdisplay.com/",
+                          "artifacts": [{"app": ["duet.app"]}, {"uninstall": [{"quit": "com.kairos.duetMac"}]}]}}
+        field = hp.Field([product("kairos/duet-display", "Duet Display", "Kairos",
+                                  identifiers=[{"winget": "Kairos.DuetDisplay"}])], casks)
+        p = product("duet/duet", "Duet", "Duet", identifiers=[{"homebrew": "duet"}])
+        self.assertIn("kairos/duet-display", field.candidates(p, casks))
+        self.assertNotIn("kairos/duet-display", field.candidates(p, casks, ("publisher", "name", "installs")))
+
+    def test_a_company_word_falls_from_the_party(self):
+        self.assertIn("nice", hp.party_forms("nice-software", "NICE Software"))
+
     def test_every_product_of_the_publisher_is_a_candidate(self):
         p = product("acme/kitty", "Kitty", "Acme", identifiers=[{"homebrew": "kitty"}])
         found = self.field.candidates(p, self.casks)
@@ -76,7 +88,7 @@ class Candidates(unittest.TestCase):
 
 class KnownPairs(unittest.TestCase):
     """The measure: every pair this round found to be one product twice must be offered. Turning
-    off the comparison of the publisher or of what the cask installs loses pairs."""
+    off the comparison of the publisher, of what the cask installs or of the party loses pairs."""
 
     @classmethod
     def setUpClass(cls):
@@ -85,12 +97,13 @@ class KnownPairs(unittest.TestCase):
         cls.counts = hp.measure(cls.known, list(existing.values()), {})
 
     def test_all_known_pairs_are_offered(self):
-        self.assertEqual(len(self.known), 83)
-        self.assertEqual(self.counts["publisher+name+installs"], len(self.known))
+        self.assertEqual(len(self.known), 89)
+        self.assertEqual(self.counts["+".join(hp.COMPARISONS)], len(self.known))
 
     def test_each_comparison_finds_pairs(self):
         self.assertLess(self.counts["without publisher"], len(self.known))
         self.assertLess(self.counts["without installs"], len(self.known))
+        self.assertLess(self.counts["without party"], len(self.known))
         self.assertGreater(self.counts["only name"], 0)
 
 

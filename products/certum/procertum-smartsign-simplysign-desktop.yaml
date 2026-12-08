@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Certum.SmartSignSimplySignDesktop
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/Certum/SmartSignSimplySignDesktop
-aliases: []
+- homebrew: simplysign
+  source: https://formulae.brew.sh/cask/simplysign
+aliases:
+- asseco-data-systems/simplysign-desktop
