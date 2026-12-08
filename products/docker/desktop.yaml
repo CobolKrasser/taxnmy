@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: Docker.DockerDesktop
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Docker/DockerDesktop
+- homebrew: docker-desktop
+  source: https://formulae.brew.sh/cask/docker-desktop
 aliases:
 - docker/docker-desktop

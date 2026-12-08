@@ -8,5 +8,7 @@ versions:
 identifiers:
 - winget: GitHub.GitHubDesktop
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GitHub/GitHubDesktop
+- homebrew: github
+  source: https://formulae.brew.sh/cask/github
 aliases:
 - github/github-desktop
