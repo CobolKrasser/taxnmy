@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi3c20b9e1.firmware
 - cpe: cpe:2.3:h:dell:optiplex_7450_aio
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7450_aio&resultsPerPage=1
-aliases: []
+- lvfs: 8ae34f14-d8af-4d12-82e3-81f2b8dc8820
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi8ae34f14.firmware
+aliases:
+- dell/optiplex-7450-aio-china-hdd-protection

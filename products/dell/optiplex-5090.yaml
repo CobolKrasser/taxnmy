@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi9e83f146.firmware
 - cpe: cpe:2.3:h:dell:optiplex_5090
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5090&resultsPerPage=1
-aliases: []
+- lvfs: 27c33193-22e6-4c13-a873-c41466633a81
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi27c33193.firmware
+aliases:
+- dell/optiplex-5090-china-hdd-protection

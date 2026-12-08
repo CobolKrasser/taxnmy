@@ -8,5 +8,17 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:siemens:scalance_wum766-1
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_wum766-1&resultsPerPage=1
+- ordernumber: 6GK5766-1GE00-3DA0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-080-07.json
+- ordernumber: 6GK5766-1GE00-3DB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-080-07.json
+- ordernumber: 6GK5766-1GE00-3DC0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
 aliases:
 - siemens/scalance-wum766-1-6gk5766-1ge00-3da0
+- siemens/scalance-wum766-1-eu
+- siemens/scalance-wum766-1-us
+- siemens/scalance-wum766-1-usa
+- siemens/scalance-wum766-1-usa-6gk5766-1ge00-3db0
+- siemens/scalance-wum766-1-me
+- siemens/scalance-wum766-1-me-6gk5766-1ge00-3dc0

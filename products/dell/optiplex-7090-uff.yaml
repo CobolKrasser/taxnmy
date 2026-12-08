@@ -10,5 +10,8 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi41706ea5.firmware
 - cpe: cpe:2.3:h:dell:optiplex_7090_uff
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7090_uff&resultsPerPage=1
+- lvfs: 705c552a-d986-4b76-ba4d-b0c42a74e50e
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi705c552a.firmware
 aliases:
 - dell/optiplex-7090-ultra
+- dell/optiplex-7090-uff-china-hdd-protection

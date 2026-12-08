@@ -131,6 +131,9 @@ products/example/bad.yaml:5: TE1: 'kind' is a required property
 - An **error** rejects the pull request.
 - A **signal** (a CPE or GTIN that another product also has, or a key with the same words as another key or alias of the same publisher in another order) does not reject it. The referee
   decides with TP3 whether it is a product of its own.
+- A **TP3 signal** (a region in the name of a new or changed product, such as "(EU)" or "China", or an
+  alias that is its key or another alias with a version, such as `-sp1` or `-8u312`) does not reject it
+  either. A regional edition of a model is an alias of the model, and a version is no alias at all.
 - A **TV3 signal** (a key or a domain one or two characters from an existing one, or the same once
   characters that look alike are read as one) does not reject it either, but the proposal is parked
   for a person. So is a change that replaces a code of an existing product (TV5).

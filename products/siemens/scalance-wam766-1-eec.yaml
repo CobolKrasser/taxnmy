@@ -5,5 +5,17 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+identifiers:
+- ordernumber: 6GK5766-1GE00-7TA0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-080-07.json
+- ordernumber: 6GK5766-1GE00-7TB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6GK5766-1GE00-7TC0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
 aliases:
 - siemens/scalance-wam766-1-eec-6gk5766-1ge00-7ta0
+- siemens/scalance-wam766-1-eec-eu
+- siemens/scalance-wam766-1-eec-us
+- siemens/scalance-wam766-1-eec-us-6gk5766-1ge00-7tb0
+- siemens/scalance-wam766-1-eec-me
+- siemens/scalance-wam766-1-eec-me-6gk5766-1ge00-7tc0

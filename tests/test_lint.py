@@ -107,6 +107,53 @@ class LintTest(unittest.TestCase):
                 self.assertIn("'Example'", found[0].message)
             (self.root / rel).unlink()
 
+    def test_tp3_a_region_in_a_product_name_is_a_signal(self):
+        """TAX-98, criterion 5: a changed product whose name carries a region gets one signal on its name; the
+        whole dataset has been judged and gets none."""
+        rel = "products/synology/ds224-plus.yaml"
+        for name, signals in (("DS224+ (EU)", 1), ("DS224+ Japan", 1), ("DS224+ (en-US)", 1), ("DS224+-China HDD", 1),
+                              ("DS224+ (RoW)", 1), ("DS224+", 0), ("DS224+ EU", 0), ("Global VPN Client", 0),
+                              ("DS224+ (MEU)", 0)):
+            key = "synology/" + keyrule.product_part(name, "synology")
+            rel = f"products/{key}.yaml"
+            self.write(rel, PRODUCT.replace("synology/ds224-plus", key).replace("name: DS224+", f"name: {name}"))
+            found = [f for f in lint.lint(self.root, REPO / "schema", {rel}) if f.rule == "TP3"]
+            self.assertEqual([(f.level, f.line) for f in found], [("signal", 3)] * signals, (name, found))
+            self.assertEqual([f for f in self.run_lint() if f.rule == "TP3"], [], "the whole dataset has been judged")
+            (self.root / rel).unlink()
+        # A region word that is the name of the publisher or the brand is no region.
+        self.assertEqual(lint.regions_in_name("China Mobile Router", ("china-mobile",)), [])
+        self.assertEqual(lint.regions_in_name("Moto X Pro (China)", ("motorola",)), ["China"])
+
+    def test_tp3_an_alias_that_is_a_version_is_a_signal(self):
+        """TAX-98, criterion 5: an alias that is the key, or another alias, with a version after it is a signal on
+        a changed product; an edition, a model number on a device or a year is none."""
+        for kind, alias, version in (("software", "synology/ds224-plus-sp1", "sp1"),
+                                     ("software", "synology/synology-ds224-plus-8u312", "8u312"),
+                                     ("software", "synology/ds224-plus-3-27-1-sp1", "3-27-1-sp1"),
+                                     ("software", "synology/ds224-plus-version-22h2", "version-22h2"),
+                                     ("software", "synology/ds224-plus-7", "7"),
+                                     ("software", "other/ds224-plus-update-3", "update-3"),
+                                     ("device", "synology/ds224-plus-v4-0", "v4-0"),
+                                     ("device", "synology/ds224-plus-1-20b03", "1-20b03"),
+                                     ("device", "synology/ds224-plus-7", ""),
+                                     ("device", "synology/ds224-plus-83330-500", ""),
+                                     ("software", "synology/ds224-plus-2021", ""),
+                                     ("software", "synology/ds224-plus-5g", ""),
+                                     ("software", "synology/ds224-plus-pro", ""),
+                                     ("software", "synology/ds224", "")):
+            with self.subTest(alias=alias, kind=kind):
+                self.assertEqual(lint.version_in_alias("synology/ds224-plus", alias, kind), version)
+        data = {"key": "synology/simatic-pcs-7", "kind": "software", "aliases": ["synology/pcs-7", "synology/pcs-7-sp2"]}
+        self.assertEqual(lint.version_alias(data, "synology/pcs-7-sp2"), "sp2", "the version of another alias")
+        rel = "products/synology/ds224-plus.yaml"
+        self.write(rel, PRODUCT.replace("kind: device", "kind: software")
+                   .replace("aliases: []", "aliases:\n- synology/synology-ds224-plus\n- synology/ds224-plus-sp1"))
+        found = [f for f in lint.lint(self.root, REPO / "schema", {rel}) if f.rule == "TP3"]
+        self.assertEqual([(f.level, f.line) for f in found], [("signal", 11)], found)
+        self.assertIn("'sp1'", found[0].message)
+        self.assertEqual([f for f in self.run_lint() if f.rule == "TP3"], [], "the whole dataset has been judged")
+
     def test_tp5_the_forms_the_list_missed_and_company(self):
         """TAX-88, criterion 4: a legal form the list missed (d.o.o., Sp. z o.o., FZCO, UG (haftungsbeschränkt))
         gives the signal of TAX-85; criterion 1: a name on "Company" gives none."""

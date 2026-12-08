@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefia3ef064d.firmware
 - cpe: cpe:2.3:h:dell:optiplex_7780_aio
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7780_aio&resultsPerPage=1
-aliases: []
+- lvfs: dbfb23b4-e24f-4c3b-a0c7-83699addd37e
+  source: https://fwupd.org/lvfs/devices/com.dell.uefidbfb23b4.firmware
+aliases:
+- dell/optiplex-7780-aio-china-hdd-protection

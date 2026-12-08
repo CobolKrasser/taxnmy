@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefib566a9b1.firmware
 - cpe: cpe:2.3:h:dell:optiplex_5250_aio
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5250_aio&resultsPerPage=1
-aliases: []
+- lvfs: 416d1c90-66ba-4f26-af1c-dcc056073c4f
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi416d1c90.firmware
+aliases:
+- dell/optiplex-5250-aio-china-hdd-protection

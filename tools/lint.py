@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98).
 
 Usage: python tools/lint.py [ROOT] [--changed FILE]
 
@@ -251,6 +251,85 @@ LEGAL_SENTENCE = re.compile(
 
 
 WINGET_PAGE = sites.value("fillers")["winget"].split("{")[0]  # where winget describes a package (TG4)
+
+
+# TP3 (TAX-98): a regional edition of a model is not a product of its own. Generic: the names of regions, no
+# brand (TG4). A region name counts anywhere in a product name; a short code only between brackets, where it
+# qualifies the name ("SCALANCE W1750D (JP)", "Firefox (en-US)") and is no part of a model number.
+REGION_WORD = re.compile(r"(?<!\w)(China|Japan|Europe|Asia|India|Korea|Taiwan|USA|North America|Latin America"
+                         r"|Asia[- ]Pacific|EMEA|APAC|LATAM)(?!\w)", re.I)
+REGION_CODE = re.compile(r"(?<![\w.])(EU|US|UK|U\.S\.|U\.K\.|CN|JP|RoW|ROW|NAM|ME|USA|Global|International|Intl"
+                         r"|Australia|Switzerland|Canada)(?![\w])")
+
+
+def regions_in_name(name: str, owners: tuple = ()) -> list:
+    """The regions a product name carries (TP3, TAX-98): a region word anywhere, or a region code between
+    brackets. A word that is part of the key of the publisher or the brand (`owners`) is its name, no region."""
+    found = [m.group(1) for m in REGION_WORD.finditer(name)
+             if not any(f"-{keyrule.product_part(m.group(1))}-" in f"-{owner}-" for owner in owners)]
+    for inner in re.findall(r"\(([^()]*)\)", name):
+        found += [m.group(1) for m in REGION_CODE.finditer(inner)]
+    return list(dict.fromkeys(found))
+
+
+# TP3, TK2 (TAX-98): a version is no part of a key, so an alias that is the key with a version after it is no
+# other name of the product but one of its versions. A version is a release mark (service pack, Java
+# update, half-year release, patch or build after a number, a v before a number), or on software a number
+# that is no year: a device carries numbers in its model and order numbers, and a year names a release of
+# its own ("Office LTSC 2021").
+VERSION_MARK = re.compile(r"sp\d+|v\d+|\d+u\d+|\d+h[12]|\d+[pb]\d+[a-z]?\d*")
+VERSION_WORD = re.compile(r"\d+|v|sp|update|version|versions|all")
+
+
+def version_in_alias(key: str, alias: str, kind: str = "software") -> str:
+    """The version an alias adds at the end of the key, as words joined by '-', or '' (TAX-98). The parts of
+    the alias and of the key are compared without the publisher in front of them."""
+    pub, part = key.split("/", 1)
+    alias_pub, alias_part = alias.split("/", 1) if alias.count("/") == 1 else ("", alias)
+    for owner in (pub, alias_pub):
+        alias_part = keyrule.without_publisher(alias_part, owner)
+    part = keyrule.without_publisher(part, pub)
+    if not alias_part.startswith(part + "-"):
+        return ""
+    extra = alias_part[len(part) + 1:]
+    words = extra.split("-")
+    if not all(VERSION_MARK.fullmatch(w) or VERSION_WORD.fullmatch(w) for w in words):
+        return ""
+    if any(VERSION_MARK.fullmatch(w) for w in words):
+        return extra
+    numbers = [w for w in words if w.isdigit()]
+    if kind != "device" and numbers and not any(re.fullmatch(r"(19|20)\d\d", w) for w in numbers):
+        return extra
+    return ""
+
+
+def version_alias(data: dict, alias: str) -> str:
+    """The version an alias of a product adds to its key or to another of its aliases, or '' (TAX-98)."""
+    for base in [data["key"]] + [a for a in data.get("aliases") or [] if a != alias]:
+        if base.count("/") == 1:
+            version = version_in_alias(base, alias, data["kind"])
+            if version:
+                return version
+    return ""
+
+
+def check_variant(rec: Record, findings: list) -> None:
+    """TP3 (TAX-98), a signal on a new or changed product: a region in its name, or an alias that is the key
+    with a version. A person judges; the whole dataset has been judged (TAX-98)."""
+    data = rec.data
+    owners = tuple(o for o in (data["publisher"], data.get("brand")) if o)
+    regions = regions_in_name(data["name"], owners)
+    if regions:
+        findings.append(Finding(rec.file, rec.line("name"), "TP3",
+                                f"name {data['name']!r} carries the region {', '.join(map(repr, regions))}; a regional "
+                                "edition of a model is not a product of its own: it is an alias of the model, unless "
+                                "a person judges that the region belongs to the name of the model (TAX-98)", "signal"))
+    for i, alias in enumerate(data.get("aliases", [])):
+        version = version_alias(data, alias)
+        if version:
+            findings.append(Finding(rec.file, rec.line("aliases", i), "TP3",
+                                    f"alias {alias!r} is the key or another alias with the version {version!r}; a version is no other "
+                                    "name of the product and is no alias of it (TAX-98)", "signal"))
 
 
 def check_publisher_name(rec: Record, winget_heads: set, findings: list) -> None:
@@ -623,6 +702,8 @@ class Dataset:
                 check_product(rec, known, findings)
                 check_second_source(rec, findings)
                 check_addresses(rec, findings)
+                if report is not None:  # a new or changed product; the dataset as a whole has been judged (TAX-98)
+                    check_variant(rec, findings)
                 if rec.data["versions"].get("regions"):
                     check_regions(rec, by_key, findings)
         check_unique(publishers, "publisher", findings, report)

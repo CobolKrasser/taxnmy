@@ -12,8 +12,14 @@ identifiers:
   source: https://cert-portal.siemens.com/productcert/csaf/ssa-280834.json
 - cpe: cpe:2.3:h:siemens:scalance_mum853-1
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_mum853-1&resultsPerPage=1
+- ordernumber: 6GK5853-2EA00-2DA1
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- cpe: cpe:2.3:h:siemens:scalance_mum853-1_\(eu\)
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_mum853-1_\(eu\)&resultsPerPage=1
 aliases:
 - siemens/scalance-mum853-1-a1
 - siemens/scalance-mum853-1-b1
 - siemens/scalance-mum853-1-a1-6gk5853-2ea10-2aa1
 - siemens/scalance-mum853-1-b1-6gk5853-2ea10-2ba1
+- siemens/scalance-mum853-1-eu
+- siemens/scalance-mum853-1-eu-6gk5853-2ea00-2da1

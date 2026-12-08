@@ -20,4 +20,14 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/Unity/Unity/6000
 - homebrew: unity
   source: https://formulae.brew.sh/cask/unity
-aliases: []
+- winget: Unity.Unity.CN.2020
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/Unity/Unity/CN/2020
+- winget: Unity.Unity.CN.2021
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/Unity/Unity/CN/2021
+- winget: Unity.Unity.CN.2022
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/Unity/Unity/CN/2022
+- winget: Unity.Unity.CN.2023
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/Unity/Unity/CN/2023
+aliases:
+- unity/cn-version
+- unity/unity-cn-version

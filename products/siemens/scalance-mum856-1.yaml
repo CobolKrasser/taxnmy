@@ -12,8 +12,26 @@ identifiers:
   source: https://cert-portal.siemens.com/productcert/csaf/ssa-280834.json
 - cpe: cpe:2.3:h:siemens:scalance_mum856-1
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_mum856-1&resultsPerPage=1
+- ordernumber: 6GK5856-2EA00-3FA1
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-280834.json
+- cpe: cpe:2.3:h:siemens:scalance_mum856-1_\(cn\)
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_mum856-1_\(cn\)&resultsPerPage=1
+- ordernumber: 6GK5856-2EA00-3DA1
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- cpe: cpe:2.3:h:siemens:scalance_mum856-1_\(eu\)
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_mum856-1_\(eu\)&resultsPerPage=1
+- ordernumber: 6GK5856-2EA00-3AA1
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- cpe: cpe:2.3:h:siemens:scalance_mum856-1_\(row\)
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_mum856-1_\(row\)&resultsPerPage=1
 aliases:
 - siemens/scalance-mum856-1-a1
 - siemens/scalance-mum856-1-b1
 - siemens/scalance-mum856-1-a1-6gk5856-2ea10-3aa1
 - siemens/scalance-mum856-1-b1-6gk5856-2ea10-3ba1
+- siemens/scalance-mum856-1-cn
+- siemens/scalance-mum856-1-cn-6gk5856-2ea00-3fa1
+- siemens/scalance-mum856-1-eu
+- siemens/scalance-mum856-1-eu-6gk5856-2ea00-3da1
+- siemens/scalance-mum856-1-row
+- siemens/scalance-mum856-1-row-6gk5856-2ea00-3aa1
