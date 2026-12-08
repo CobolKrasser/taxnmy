@@ -74,6 +74,10 @@ identifiers:                         # optional; each code with its own source
     source: https://endoflife.date/example
   - ordernumber: 6GK5308-2FM10-2AA3
     source: https://example.com/csaf/ssa-000000.json
+  - cve:
+      vendor: Example
+      product: Example and Example Pro
+    source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/0xxx/CVE-2025-0001.json
 aliases: []
 ```
 
@@ -82,7 +86,9 @@ aliases: []
 - When the publisher publishes no versions but says itself that the product gets updates (TP1), write
   `versions:` with `published: false` and `updates:`, the page where the publisher says so, instead of
   `source`. A file holds one of the two forms.
-- Each identifier holds exactly one code (`cpe`, `purl`, `gtin`, `winget`, `homebrew`, `lvfs`, `endoflife` or `ordernumber`) and a `source`.
+- Each identifier holds exactly one code (`cpe`, `purl`, `gtin`, `winget`, `homebrew`, `lvfs`, `endoflife`, `ordernumber`, `matter` or `cve`) and a `source`.
+- A `cve` is the name of vendor and product as a CVE record writes it, with that record as its source. A
+  name that names several products stands on each of them.
 - An `ordernumber` is one number of the manufacturer itself, never a pattern such as `BMXP34*` and never
   a serial number.
 - A GTIN is written in quotes, so leading zeros are kept.

@@ -394,6 +394,13 @@ def _norm_gtin(gtin: str) -> str:
     return gtin.zfill(14)
 
 
+def _norm_cve(name) -> str:
+    """The name of vendor and product of a CVE record (TAX-95), compared without case."""
+    if not isinstance(name, dict):
+        return str(name)
+    return f"{str(name.get('vendor', '')).casefold()}: {str(name.get('product', '')).casefold()}"
+
+
 def check_unique(records: list, kind: str, findings: list, report: set | None = None) -> None:
     """TK3: no match on key or alias. TK4: the same identifier on another product is a signal. Every record is compared;
     findings are made only for the files in `report` (None: all files)."""
@@ -452,7 +459,7 @@ def check_unique_all(records: list, kind: str, findings: list, wanted) -> None:
     codes: dict[tuple, list] = {}
     for rec in records:
         for i, ident in enumerate(rec.data.get("identifiers", [])):
-            for field, norm in (("purl", _norm_purl), ("cpe", _norm_cpe), ("gtin", _norm_gtin), ("winget", str.lower), ("homebrew", str.lower), ("lvfs", str.lower), ("endoflife", str), ("ordernumber", str.upper), ("matter", str.upper)):
+            for field, norm in (("purl", _norm_purl), ("cpe", _norm_cpe), ("gtin", _norm_gtin), ("winget", str.lower), ("homebrew", str.lower), ("lvfs", str.lower), ("endoflife", str), ("ordernumber", str.upper), ("matter", str.upper), ("cve", _norm_cve)):
                 if field in ident:
                     codes.setdefault((field, norm(ident[field])), []).append((rec, ("identifiers", i, field)))
     for (field, value), hits in sorted(codes.items()):

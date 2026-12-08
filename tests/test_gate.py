@@ -102,6 +102,17 @@ class GateTest(unittest.TestCase):
         srcs = pages(product="Widget 2", versions="Firmware 1.0") + [page("https://nvd.example/cpe", f"{cpe}:1.0:*:*")]
         self.assertEqual([e["quote"] for e in gate.literal(p, gate.own_sources(srcs))["evidence"]], ["Widget 2", cpe])
 
+    def test_literal_cve_name_is_vendor_and_product_of_the_record(self):
+        """TAX-95: the name of a CVE record is two whole strings of its JSON, each in the record."""
+        url = "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/0xxx/CVE-2025-0001.json"
+        p = product(identifiers=[{"cve": {"vendor": "Acme", "product": "Widget 2 and Widget 3"}, "source": url}])
+        record = '{"affected": [{"vendor": "Acme", "product": "Widget 2 and Widget 3"}]}'
+        found = gate.literal(p, gate.own_sources(pages(product="Widget 2", versions="x") + [page(url, record)]))
+        self.assertEqual([e["quote"] for e in found["evidence"]], ["Widget 2", "Acme", "Widget 2 and Widget 3"])
+        shorter = '{"affected": [{"vendor": "Acme", "product": "Widget 2 and Widget 3 Pro"}]}'
+        self.assertIsNone(gate.literal(p, gate.own_sources(pages(product="Widget 2", versions="x") + [page(url, shorter)])),
+                          "a part of a longer product name is another name")
+
     def test_s8_is_never_yes_by_code_because_of_kind(self):
         """TAX-24: every literal value found does not make TE1 yes: `kind` is a value too, and no
         code reads it off. TE1 goes to the AI, with a note of what code found."""

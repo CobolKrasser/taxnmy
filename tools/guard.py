@@ -290,7 +290,7 @@ def second_source(publisher: dict, texts: dict) -> str:
 
 # --------------------------------------------------------------------------- TV5: replacing what exists
 
-CODES = ("cpe", "purl", "gtin", "winget", "homebrew", "lvfs", "endoflife", "ordernumber", "matter")
+CODES = ("cpe", "purl", "gtin", "winget", "homebrew", "lvfs", "endoflife", "ordernumber", "matter", "cve")
 
 
 def _owners(urls) -> set:

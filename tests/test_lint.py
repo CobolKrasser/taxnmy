@@ -528,6 +528,27 @@ class LintTest(unittest.TestCase):
                                "  - matter: 117C:8E07\n    source: https://example.org/b\n")
         self.assertEqual({(f.rule, f.level) for f in found}, {("TK4", "signal")})
 
+    def test_cve_is_vendor_and_product_of_the_record(self):
+        """TAX-95: the name of vendor and product as a CVE record writes it, with the record as source."""
+        good = ("identifiers:\n  - cve:\n      vendor: Synology\n      product: DS224+ and DS423\n"
+                "    source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/0xxx/CVE-2025-0001.json\n")
+        self.write("products/synology/ds224-plus.yaml", PRODUCT.replace("identifiers: []\n", good))
+        self.assertEqual(self.errors(), [])
+        for bad in ("'Synology: DS224+'", "{vendor: Synology}", "{product: DS224+}", "{vendor: '', product: DS224+}",
+                    "{vendor: Synology, product: '<b>DS224+</b>'}", "{vendor: Synology, product: DS224+, version: '7.2'}"):
+            with self.subTest(bad=bad):
+                self.write("products/synology/ds224-plus.yaml", PRODUCT.replace(
+                    "identifiers: []", f"identifiers:\n  - cve: {bad}\n    source: https://example.org/a"))
+                self.assertOnly("TE1", 9, contains="identifiers/0")
+
+    def test_s3_cve_on_another_product_is_a_signal(self):
+        """TAX-95: a name that names two products stands on both; lint gives a signal, never an error (TK4)."""
+        found = self._two_with("  - cve:\n      vendor: Synology\n      product: DS224+ and DS423\n    source: https://example.org/a\n",
+                               "  - cve:\n      vendor: synology\n      product: DS224+ AND DS423\n    source: https://example.org/b\n")
+        self.assertEqual({(f.rule, f.level) for f in found}, {("TK4", "signal")})
+        self.assertEqual(len(found), 2, "one signal on each product")
+        self.assertIn("cve 'synology: ds224+ and ds423' also appears in", found[0].message)
+
     def test_s3_gtin_is_a_signal(self):
         found = self._two_with("  - gtin: \"4711174724857\"\n    source: https://example.org/a\n",
                                "  - gtin: \"04711174724857\"\n    source: https://example.org/b\n")
