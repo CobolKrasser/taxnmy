@@ -5,4 +5,6 @@ kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- schneider-electric/bmxnoe0110-modbus-tcp-ethernet-modicon-m340-factorycast-module
+- schneider-electric/network-module-modicon-m340-ethernet-tcp-ip-bmxnoe0110
