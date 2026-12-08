@@ -8,4 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:digi:one_ia
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:digi:one_ia&resultsPerPage=1
+- cve:
+    vendor: Digi International
+    product: Digi One SP/Digi One SP IA/Digi One IA
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/3xxx/CVE-2025-3659.json
 aliases: []

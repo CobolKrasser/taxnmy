@@ -8,4 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:o:rockwellautomation:compactlogix
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+- cve:
+    vendor: Rockwell Automation
+    product: CompactLogix, ControlLogix
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/11xxx/CVE-2026-11317.json
 aliases: []
