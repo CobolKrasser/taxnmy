@@ -7,7 +7,12 @@ the page that shows it (tools/prompts/homebrew-publisher.md). `check` keeps a na
 stands on the page and the name stands in the quote; the file keeps what was found, so that a second
 round reads no page and asks no one. That name is first looked up in TAX on key and alias, without the
 words of tools/prompts/homebrew-publisher.yaml ("The Rocket Developers" is Rocket); a name TAX does not
-know becomes a new publisher with the homepage as its source.
+know becomes a new publisher with the homepage as its source, unless the party behind the cask is a
+publisher in TAX: the GitHub owner of its download or homepage, or the vendor part of its bundle ids,
+that the casks of the products of one publisher show, or that is its key, name, alias, the owner of its
+source or the publisher part of a winget id of its products (TP5: one publisher per party). Then the cask
+stays apart: which publisher it is, or whether it is another party after all (a fork that keeps the
+bundle id of its origin), is a check by hand.
 
 A cask that would stay apart for a check by hand (its name stands on a product of another publisher,
 the key of its publisher is close to a key in TAX, or that name may hold two parties) follows the
@@ -71,6 +76,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
+import homebrew_pairs  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
 import sites  # noqa: E402
@@ -97,6 +103,7 @@ class Cask:
     product: str = ""  # the key of the product it is (part of), or is in TAX as
     publisher: str = ""  # the key of the publisher of its domain
     apps: tuple = ()  # the apps it installs, by file name in lower case ("charles.app")
+    party: tuple = ()  # the forms of the party behind it: the GitHub owner of its download or homepage, the vendor of its ids
 
     @property
     def page(self) -> str:
@@ -136,7 +143,7 @@ def read(path: Path) -> list[Cask]:
         names = [n for n in c.get("name") or [] if isinstance(n, str) and n.strip()]
         out.append(Cask(token=c["token"], name=(names[0] if names else c["token"]).strip(),
                         homepage=(c.get("homepage") or "").strip(), desc=(c.get("desc") or "").strip(),
-                        apps=apps_of(c)))
+                        apps=apps_of(c), party=party_of(c)))
     return sorted(out, key=lambda c: c.token)
 
 
@@ -149,6 +156,45 @@ def apps_of(cask: dict) -> tuple:
                 if isinstance(x, str) and x.strip():
                     out.add(x.strip().rsplit("/", 1)[-1].lower())
     return tuple(sorted(out))
+
+
+def github_owner(url: str) -> str:
+    """The owner of an address on a site with an owner per path or per host (referee/sites.yaml), folded:
+    "aonez" of the releases of aonez/Keka, "foo" of foo.<pages host>. Empty for any other address."""
+    owner = census.owner(url or "") if url else None
+    if not owner:
+        return ""
+    if "/" in owner:
+        return census.fold(owner.split("/", 1)[1])
+    host = owner.split(".", 1)
+    if len(host) == 2 and host[1] in sites.value("owner_in_host"):
+        return census.fold(host[0])
+    return ""
+
+
+def own_vendors(cask: dict) -> set[str]:
+    """The vendor part of the app's own bundle id in the files a cask removes (`zap`): "rambo" of
+    ~/Library/Preferences/codes.rambo.VirtualBuddy.plist. An id counts only when it names the cask itself,
+    so that a shared file of another vendor (com.apple.…) does not."""
+    own = {census.fold(cask.get("token", "").split("@")[0])} | {census.fold(n) for n in cask.get("name") or [] if isinstance(n, str)}
+    own = {o for o in own if len(o) >= 4}
+    out = set()
+    for a in cask.get("artifacts") or []:
+        for z in (a.get("zap") or []) if isinstance(a, dict) else []:
+            for paths in (z.values() if isinstance(z, dict) else []):
+                for path in [paths] if isinstance(paths, str) else paths or []:
+                    parts = str(path).rstrip("/").rsplit("/", 1)[-1].split(".")
+                    if len(parts) >= 3 and re.fullmatch(r"[a-z]{2,6}", parts[0]) and \
+                            any(o in census.fold("".join(parts[2:])) for o in own):
+                        out.add(homebrew_pairs.fold(re.sub(r"\d+$", "", parts[1])))
+    return {f for f in out if len(f) >= 4 and f not in homebrew_pairs.COMMON and f not in homebrew_pairs.BUILDERS}
+
+
+def party_of(cask: dict) -> tuple:
+    """The forms of the party behind a cask: the owner of its download and of its homepage on a code host, and the
+    vendor part of the bundle and package ids it installs or removes ("rambo" of codes.rambo.VirtualBuddy)."""
+    owners = {github_owner(cask.get("url") or ""), github_owner(cask.get("homepage") or "")}
+    return tuple(sorted({f for f in owners if f} | homebrew_pairs.vendor_forms(cask) | own_vendors(cask)))
 
 
 def base_name(name: str) -> str:
@@ -227,6 +273,8 @@ class Known:
         self.names: dict[str, dict[str, set]] = defaultdict(lambda: defaultdict(set))
         self.labels: dict[str, set] = defaultdict(set)  # a folded name of a publisher -> its keys
         self.named: dict[str, set] = defaultdict(set)  # a folded name of any product -> its keys
+        self.owner_pub: dict[str, str] = {}  # the key of a product -> its publisher
+        self.winget_party: set = set()  # (the publisher part of a winget id, the publisher of its product)
         for key, p in self.tax.publishers.items():
             for n in [key, p.get("name", ""), *(p.get("aliases") or [])]:
                 for folded in (census.fold(n), census.fold_company(n)):
@@ -237,9 +285,12 @@ class Known:
             key = d.get("key", "")
             for k in [key, *(d.get("aliases") or [])]:
                 self.owner_of.setdefault(k, key)
+            self.owner_pub[key] = d.get("publisher") or f.parent.name
             for ident in d.get("identifiers") or []:
                 if "homebrew" in ident:
                     self.homebrew[str(ident["homebrew"])] = key
+                if "winget" in ident and homebrew_pairs.winget_party(str(ident["winget"])):
+                    self.winget_party.add((homebrew_pairs.winget_party(str(ident["winget"])), self.owner_pub[key]))
             for n in [d.get("name", ""), key.split("/")[-1], *[a.split("/")[-1] for a in d.get("aliases") or []]]:
                 if census.fold(n):
                     self.named[census.fold(n)].add(key)
@@ -251,6 +302,28 @@ class Known:
                 for folded in (census.fold(n), census.fold(f"{pubname} {n}")):
                     if folded:
                         self.names[pub][folded].add(key)
+
+    def index_parties(self, casks: list) -> None:
+        """Per form of a party the publishers in TAX it points at: the key, name and aliases of a publisher,
+        the GitHub owner of its source, the publisher part of the winget ids of its products, and the party
+        of the casks whose token is on its products (`party_of`)."""
+        self.parties: dict[str, set] = defaultdict(set)
+        for key, p in self.tax.publishers.items():
+            for f in homebrew_pairs.party_forms(key, p.get("name", ""), p.get("aliases") or []):
+                self.parties[f].add(key)
+            if github_owner(p.get("source") or ""):
+                self.parties[github_owner(p["source"])].add(key)
+        for key, pub in self.winget_party:
+            self.parties[key].add(pub)
+        for c in casks:
+            key = self.homebrew.get(c.token)
+            if key:
+                for f in c.party:
+                    self.parties[f].add(self.owner_pub[key])
+
+    def same_party(self, forms) -> set[str]:
+        """The publishers in TAX that are the party these forms show (`party_of`)."""
+        return {pub for f in forms for pub in getattr(self, "parties", {}).get(f, ())}
 
     def publisher(self, homepage: str) -> tuple[str | None, str]:
         """(the publisher of the domain of the homepage, the owner as the address shows it)."""
@@ -288,6 +361,7 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
     homepage what a reader found on it (`read_found`); without it a cask whose domain no publisher has
     waits."""
     known = Known(root)
+    known.index_parties(casks)
     products: dict[str, Product] = {}
     extend: dict[str, list] = defaultdict(list)
     on = dict(known.homebrew)
@@ -425,6 +499,12 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
                                      f"publisher or two is a check by hand: {pub}, {', '.join(sorted(same or near)[:3])}")
                     return
             if pub not in known.tax.publishers and pub not in publishers:
+                same = known.same_party(c.party)
+                if same:  # the party behind it is a publisher in TAX: no second key for it (TP5)
+                    _set(c, "apart", "the party behind it (its GitHub owner or bundle id) is a publisher in TAX, so "
+                                     "a new publisher is a check by hand: " + ", ".join(sorted(same)[:3]))
+                    return
+            if pub not in known.tax.publishers and pub not in publishers:
                 if TWO.search(name) and not (d.get("group") == "two-parties" and d.get("verdict") in ("one", "party")):
                     _set(c, "apart", "the name its homepage names may be two parties in one: a check by hand")
                     return
@@ -488,11 +568,34 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
             _set(c, "taken-in", "a variant of a cask (TP3): part of its product", base)
         else:
             in_tax(c, "a variant of a cask whose product is in TAX (TP3): it gets the token", base)
+    withdraw_parties(known, publishers, products, extend)
     for prod in products.values():
         prod.members.sort(key=lambda c: (c.base != c.token, c.token))
     used = {p.publisher for p in products.values()}
     publishers = {k: v for k, v in publishers.items() if k in used}  # a new publisher without a new product: none
     return products, dict(extend), publishers, {k: sorted(v) for k, v in aliases.items()}
+
+
+def withdraw_parties(known: Known, publishers: dict, products: dict, extend: dict) -> list:
+    """A new publisher whose party one of its casks shows to be a publisher in TAX is not made (TP5): its
+    casks stay apart for a check by hand. Checked over all its casks together, as a cask without a bundle id
+    can come first. Gives the casks set apart."""
+    out = []
+    for pub in list(publishers):
+        keys = [k for k, p in products.items() if p.publisher == pub] + [k for k in extend if k.startswith(pub + "/")]
+        members = [c for k in keys for c in (products[k].members if k in products else extend[k])]
+        same = sorted(set().union(*(known.same_party(c.party) for c in members)) - {pub}) if members else []
+        if not same:
+            continue
+        publishers.pop(pub)
+        for k in keys:
+            products.pop(k, None)
+            extend.pop(k, None)
+        for c in members:
+            _set(c, "apart", "the party behind it (its GitHub owner or bundle id) is a publisher in TAX, so a new "
+                             "publisher is a check by hand: " + ", ".join(same[:3]))
+            out.append(c)
+    return out
 
 
 def with_homebrew(text: str, members: list) -> str:

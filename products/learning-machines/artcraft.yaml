@@ -1,5 +1,5 @@
-key: artcraft/artcraft
-publisher: artcraft
+key: learning-machines/artcraft
+publisher: learning-machines
 name: ArtCraft
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/ArtCraft/ArtCraft
@@ -10,4 +10,5 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/ArtCraft/ArtCraft
 - homebrew: artcraft
   source: https://formulae.brew.sh/cask/artcraft
-aliases: []
+aliases:
+- artcraft/artcraft

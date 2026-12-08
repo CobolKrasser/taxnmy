@@ -1,5 +1,5 @@
-key: artcraft/figcraft
-publisher: artcraft
+key: learning-machines/figcraft
+publisher: learning-machines
 name: FigCraft
 kind: software
 source: https://formulae.brew.sh/cask/figcraft
@@ -8,4 +8,5 @@ versions:
 identifiers:
 - homebrew: figcraft
   source: https://formulae.brew.sh/cask/figcraft
-aliases: []
+aliases:
+- artcraft/figcraft
