@@ -1,5 +1,5 @@
-key: ben/securityspy
-publisher: ben
+key: ben-software/securityspy
+publisher: ben-software
 name: SecuritySpy
 kind: software
 source: https://formulae.brew.sh/cask/securityspy
@@ -8,4 +8,5 @@ versions:
 identifiers:
 - homebrew: securityspy
   source: https://formulae.brew.sh/cask/securityspy
-aliases: []
+aliases:
+- ben/securityspy

@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: IDRIX.VeraCrypt
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/IDRIX/VeraCrypt
-aliases: []
+- homebrew: veracrypt-fuse-t
+  source: https://formulae.brew.sh/cask/veracrypt-fuse-t
+aliases:
+- am-crypto/veracrypt-fuse-t

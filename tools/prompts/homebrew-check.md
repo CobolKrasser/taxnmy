@@ -26,12 +26,13 @@ the publisher, the other products in `new` included.
   driver for another device, a server next to a client.
 - `unsure`: the text does not show which.
 
-## kind `pair`: a product and products of other publishers with an overlapping name
+## kind `pair`: a product and the candidates tools/homebrew_pairs.py chose for it
 
 You get one Homebrew product with its publisher (`publisher`, `publisher_name`,
-`publisher_source`) and `candidates`: products of other publishers whose name, or publisher plus
-name, overlaps with it (key, name, publisher_name, source, identifiers, aliases, casks, and the
-`overlap`).
+`publisher_source`) and `candidates`: products of any publisher whose name, or publisher plus name,
+overlaps with it, whose name or winget id is what its casks install, or whose casks install the
+same (key, name, publisher_name, source, identifiers, aliases, casks, and the `overlap`: why it was
+chosen). A candidate of the same publisher is judged as under kind `publisher`.
 
 - `same` with `key`: the casks install that very product, and the two publishers are one maker as
   far as the text shows: a brand and its firm, a former name, the product named after the firm.

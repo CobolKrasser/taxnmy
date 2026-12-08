@@ -8,5 +8,10 @@ versions:
 identifiers:
 - winget: Fork.Fork
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Fork/Fork
+- homebrew: fork
+  source: https://formulae.brew.sh/cask/fork
+- homebrew: fork@dev
+  source: https://formulae.brew.sh/cask/fork@dev
 aliases:
 - fork/fork-a-fast-and-friendly-git-client
+- danil-pristupov/fork
