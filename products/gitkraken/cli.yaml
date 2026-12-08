@@ -8,6 +8,8 @@ versions:
 identifiers:
 - winget: GitKraken.cli
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GitKraken/cli
+- homebrew: gitkraken-cli
+  source: https://formulae.brew.sh/cask/gitkraken-cli
 aliases:
 - axosoft-llc-dba-gitkraken/gitkraken-cli
 - gitkraken/gitkraken-cli

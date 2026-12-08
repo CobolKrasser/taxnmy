@@ -10,4 +10,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GeoGebra/Classic
 - winget: GeoGebra.Classic.5
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GeoGebra/Classic/5
-aliases: []
+- homebrew: geogebra@5
+  source: https://formulae.brew.sh/cask/geogebra@5
+aliases:
+- geogebra/geogebra

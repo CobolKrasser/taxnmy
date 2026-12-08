@@ -4,8 +4,8 @@ token,group,verdict,key,publisher,reason
 4k-image-compressor,check,other,,,a product of its own: a different app from the other products of the publisher
 5ire,same-name,unsure,,,the text does not link Ironben to 5ire
 5kplayer,check,other,,,another product: a separate app with its own name and function
-a-better-finder-attributes,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
-a-better-finder-rename,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
+a-better-finder-attributes,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products; with the candidates of the same party: a different app than Big Mean Folder Machine or Nifty File Lists"
+a-better-finder-rename,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products; with the candidates of the same party: a different app than Big Mean Folder Machine or Nifty File Lists"
 acorn,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
 acorn,same-name,other,,,another maker: Flying Meat Inc. versus Acorn Labs
 acronis-true-image,check,same,acronis/cyber-protect-home-office,,"the cask quits and uninstalls com.acronis.CyberProtectHomeOffice, the product of the winget id Acronis.CyberProtectHomeOffice"
@@ -14,10 +14,10 @@ actual,check,same,actual-budget/actual-budget,,"the cask installs Actual, the ap
 actual-odbc-pack,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 adapter,check,other,,,another product: a different app than the other products of this publisher.
 adobe-air,same-name,unsure,,,homepage is Wipro's; the text does not link HARMAN to it
-adobe-creative-cloud-cleaner-tool,check,other,,,another product: a separate app or tool of its own with no matching product
+adobe-creative-cloud-cleaner-tool,check,other,,,"another product: a separate app or tool of its own with no matching product; with the candidates of the same party: another product: Brackets and Cryptr are different apps, not a cleaner tool"
 adrafinil,check,other,,,another product: a different app than the other products of the publisher
 aerial,same-name,other,,,another product: the candidate is a device
-aimersoft-video-converter-ultimate,check,unsure,,,the text does not link the Aimersoft name to any Wondershare product
+aimersoft-video-converter-ultimate,check,unsure,,,"the text does not link the Aimersoft name to any Wondershare product; with the candidates of the same party: a video converter app; mockingbot-studio is a design tool candidate, another product."
 airdash,close-key,other,,,"another party: Simon Bengtsson is a person, Simon is a different vendor"
 airflow,check,other,,,another product that only shares a word in its name with the candidates
 airflow,same-name,other,,,another product: Apache and Stackable Airflow versus an Apple TV app by BitCave
@@ -26,11 +26,12 @@ airparrot,check,same,squirrels/airparrot-3,,the cask installs AirParrot 3
 airserver,check,unsure,,,the text does not show if AirServer Universal is the same app as this Mac AirServer
 airserver,close-key,same,app-dynamic,,"same maker: App Dynamic ehf. is App Dynamic with a legal suffix, and its products include AirServer"
 airtool,check,other,,,another product: a different app than the other products of the publisher
+airy,check,other,,,"with the candidates of the same party: a YouTube downloader; the candidates are other Eltima apps (file manager, player, sync, etc.)"
 altair-graphql-client,close-key,same-without-alias,samuel-imolorhe,,"same publisher, but the key of a first name alone would point at every party with that name"
 altserver,same-name,unsure,,,the text does not link AltStore LLC to Riley Testut
 amadine,check,other,,,another product: a separate app or tool of its own with no matching product
 amazon-music,check,same,amazon/music,,"the same product name, Amazon Music"
-amazon-photos,check,other,,,another product: a separate app or tool of its own with no matching product
+amazon-photos,check,other,,,"another product: a separate app or tool of its own with no matching product; with the candidates of the same party: a photo storage client; Amazon Music, Linux 2 and Tableau are other products"
 amneziavpn,same-name,same,amneziavpn/amneziavpn,,same product and maker: Amnezia versus AmneziaVPN
 anaconda,check,same,anaconda/anaconda3,,"the cask installs the Anaconda3 installer script, the winget product Anaconda.Anaconda3"
 android-commandlinetools,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
@@ -43,8 +44,8 @@ anka-build-cloud-controller,check,other,,,another product: its cask installs a d
 anka-build-cloud-registry,check,other,,,another product: its cask installs a different app than the other products of this publisher
 anka-virtualization,check,other,,,another product: its cask installs a different app than the other products of this publisher
 ankerwork,same-name,unsure,,,the text does not link Fantasia Trading LLC to Anker
-anomaly-hex,check,other,,,another product: a separate app or tool of its own with no matching product
-anomaly-spaceman,check,other,,,another product: a separate app or tool of its own with no matching product
+anomaly-hex,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of the same party: an on-device voice dictation app; the candidates are OpenCode products
+anomaly-spaceman,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of the same party: a tiling window manager app; the candidates are OpenCode products
 antconc,same-name,unsure,,,the text does not link Laurence Anthony to AntLab
 anypointstudio,check,other,,,a product of its own: a different app from the other products of the publisher
 anytype,close-key,same-without-alias,any-association,,"the quote names Any, a Swiss association, and the candidate Any Association lists Anytype; Any is a common word, too common to be an alias"
@@ -59,7 +60,7 @@ arcbox,check,other,,,another product: a separate app or tool of its own with no 
 archiver-app,check,other,,,another product: a different app than the other products of this publisher.
 archivewebpage,check,other,,,another product: its cask installs a different app than the other products of this publisher
 arm-performix,check,other,,,another product: a separate app or tool of its own with no matching product
-arq-cloud-backup,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
+arq-cloud-backup,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products; with the candidates of the same party: Arq Cloud Backup is another product than Azure Agent for Backup"
 arturia-software-center,check,other,,,another product that only shares a word in its name with the candidates; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 arturia-software-center,same-name,other,,,another maker: the candidate is Siemens Software Center
 aside,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
@@ -68,6 +69,7 @@ astah-uml,check,other,,,another product: a separate app with its own name and fu
 astro-command-center,check,other,,,another product: a different app than the other products of this publisher.
 astro-editor,check,other,,,another product that only shares a word in its name with the candidates
 atext,check,other,,,another product: its cask installs a different app than the other products of this publisher
+athas,check,other,,,with the candidates of the same party: Athas is a code editor app; Turbo.net products are other products
 atok,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 au-lab,check,other,,,another product: a separate app or tool of its own with no matching product
 audacity,same-name,unsure,,,the text does not link Muse Group to the Audacity publisher
@@ -75,8 +77,8 @@ audio-hijack,check,other,,,a product of its own: a different app from the other 
 audio-modeling-software-center,check,other,,,another product that only shares a word in its name with the candidates; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 audio-modeling-software-center,same-name,other,,,another maker: the candidate is Siemens Software Center
 automattic-texts,check,other,,,another product: a separate app or tool of its own with no matching product
-avast-secure-browser,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
-avast-security,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products; with the candidates of any publisher by what the cask installs: another product that only shares a word or name"
+avast-secure-browser,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products; with the candidates of the same party: a web browser; the candidates are antivirus products"
+avast-security,check,unsure,,,"with the candidates of the same party: Avast Security is a security suite, but the candidates (Antivirus, Premium Security) only have cpe ids and the text does not show which, if any, it is"
 avbeam,check,other,,,another product: a separate app or tool of its own with no matching product
 aviatrix-vpn-client,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 aya,same-name,same,surunzi/aya,,"the source of the candidate is LiriLiri/AYA, matching the liriliri homepage"
@@ -87,7 +89,7 @@ backblaze-downloader,same-name,other,,,another product: the candidate is a gener
 backblaze-restore,check,other,,,another product: a separate app or tool of its own with no matching product
 backdrop,check,other,,,another product: a separate app with its own name and function; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 backdrop,same-name,other,,,another product: Backdrop CMS versus a live wallpaper app
-baiduinput,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
+baiduinput,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of any publisher by what the cask installs: another product that only shares a word or name; with the candidates of the same party: an input method; TeraBox is another product
 balance-lock,check,other,,,another product: its cask installs a different app than the other products of this publisher
 bambu-connect,check,other,,,another product: a separate app or tool of its own with no matching product
 bambusuite,check,other,,,another product: a separate app or tool of its own with no matching product
@@ -105,9 +107,9 @@ berrycast,check,other,,,with the candidates of any publisher by what the cask in
 bettercapture,close-key,other,,,another party: Joshua Sattler versus a different Joshua vendor
 bettertouchtool,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
 bettertouchtool@alpha,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
-big-mean-folder-machine,check,other,,,a product of its own: a different app from the other products of the publisher
+big-mean-folder-machine,check,other,,,"a product of its own: a different app from the other products of the publisher; with the candidates of the same party: Big Mean Folder Machine 2.app is its own app, unlike the Frank Reiff apps (Finder Attributes, Rename, MacBreakZ, Vitamin-R)."
 billy,close-key,other,,,another party: Simon Lou versus the vendor Simon
-billy-frontier,check,other,,,a product of its own: a different app from the other products of the publisher
+billy-frontier,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of the same party: a game; the candidates are other games or the itch app
 bitfocus-buttons,check,other,,,another product: a separate app or tool of its own with no matching product
 black-ink,check,other,,,a product of its own: a different app from the other products of the publisher
 black-light,check,other,,,another product: a different app than the other products of this publisher.
@@ -127,8 +129,8 @@ bootstrap-studio,check,other,,,"another product that only shares a word or name,
 brightvpn,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 browser-actions,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 buckets,same-name,same,buckets/buckets,,"the candidate source is OnePartRain/Buckets, matching One Part Rain, LLC"
-bugdom,check,other,,,a product of its own: a different app from the other products of the publisher
-bugdom2,check,other,,,a product of its own: a different app from the other products of the publisher
+bugdom,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of the same party: a game; the candidates are other games or the itch app
+bugdom2,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of the same party: a different game than the candidates
 busycal,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 busycontacts,check,other,,,another product: a separate app or tool of its own with no matching product
 butler,check,other,,,another product: a different app than the other products of this publisher.
@@ -138,6 +140,7 @@ caldigit-thunderbolt-charging,check,other,,,another product: a separate app or t
 caldigit-usb-hub-support-driver,check,other,,,another product: a separate app or tool of its own with no matching product
 calhash,check,other,,,another product: its cask installs a different app than the other products of this publisher
 calmly-writer,check,other,,,another product that only shares a word in its name with the candidates
+canario,check,unsure,,,"with the candidates of the same party: Canario.app is a terminal emulator with bundle id com.raphaelamorim.canario, but the text does not show if it is the Rio terminal or a separate product."
 canon-eos-utility,check,other,,,another product: a separate app or tool of its own with no matching product
 canon-mg2500-driver,check,other,,,another product: a separate app or tool of its own with no matching product
 canon-ufrii-driver,check,other,,,another product: a separate app or tool of its own with no matching product
@@ -160,7 +163,7 @@ chime@alpha,check,other,,,another product that only shares a word in its name wi
 chronycontrol,check,other,,,another product: a separate app or tool of its own with no matching product
 cinderella,two-parties,unsure,,,"two persons side by side, with nothing that makes one the publisher"
 cinebench,check,same,maxon/cinebench-r23,,"the cask installs Cinebench.app, the same app as Cinebench R23 (a version in the name)."
-cisdem-data-recovery,check,other,,,another product: a separate app with its own name and function; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
+cisdem-data-recovery,check,other,,,"another product: a separate app with its own name and function; with the candidates of any publisher by what the cask installs: another product that only shares a word or name; with the candidates of the same party: the EaseUS candidates are backup, partition and other tools, none is a data recovery product"
 cisdem-data-recovery,same-name,other,,,another maker: iTop Data Recovery versus Cisdem
 cisdem-document-reader,check,other,,,another product: a separate app with its own name and function; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 cisdem-duplicate-finder,check,other,,,another product: a separate app with its own name and function
@@ -179,7 +182,7 @@ clop,check,other,,,another product: a different app than the other products of t
 cloud-pbx,same-name,same,cisco/cloud-pbx,,"the candidate source is Telekom/CloudPBX, matching Deutsche Telekom"
 cloudflare-warp,own-product,same,cloudflare/one-client,,"the WARP client, as winget Cloudflare/Warp"
 cloudflare-warp,same-name,other,,,another product: Warp (terminal) and a FatPipe device
-cloudmounter,check,other,,,another product: a separate app with its own name and function
+cloudmounter,check,other,,,another product: a separate app with its own name and function; with the candidates of the same party: a cloud mounting app; Airy is a YouTube downloader
 cmd,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 cmtrace-open,same-name,unsure,,,"the homepage names the product, not a person; the text does not link Adam Gell"
 cocoapacketanalyzer,two-parties,one,,,Daubit & Francke GmbH is one firm name
@@ -189,20 +192,20 @@ codeburn-app,check,unsure,,,"CodeBurn Desktop and CodeBurn Menubar may be one ap
 codeburn-app,close-key,same-without-alias,agentseal,,"the candidate agentseal lists CodeBurn Menubar and AgentSeal is named in the quote; the name on the homepage holds two parties, so it is no alias"
 codekit,check,other,,,another product: a different app than the other products of the publisher
 codespace,same-name,unsure,,,Source names Tristan Edwards but the homepage only says Tristan (t4t5); the text does not link them.
-codexbar,check,other,,,"a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: The cask installs the macOS menu bar app; the candidate is a Windows variant from another author, not shown to be the same product."
+codexbar,check,other,,,"a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: The cask installs the macOS menu bar app; the candidate is a Windows variant from another author, not shown to be the same product; with the candidates of the same party: CodexBar.app tracks coding usage limits; RepoBar.app is a GitHub repository dashboard, another app."
 codexmonitor,check,other,,,with the candidates of any publisher by what the cask installs: CodexMonitor app; the Codex candidates are other products by other makers.
 cog-app,two-parties,unsure,,,Two persons side by side with nothing that makes one the publisher.
 coherence-x,check,other,,,another product: a separate app or tool of its own with no matching product
 coherence-x,two-parties,party,,BZG Apps LLC,A firm named next to its owner.
 coin-wallet,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
-colorchecker-camera-calibration,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
-colorpicker-propicker,check,other,,,another product that only shares a word in its name with the candidates
+colorchecker-camera-calibration,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of any publisher by what the cask installs: another product that only shares a word or name; with the candidates of the same party: a camera calibration target tool; i1Profiler is another product
+colorpicker-propicker,check,other,,,another product that only shares a word in its name with the candidates; with the candidates of the same party: a color picker; JazzUp and SizeUp are other apps
 colorwell,check,other,,,another product: its cask installs a different app than the other products of this publisher
 colour-contrast-analyser,same-name,same,the-paciello-group/colour-contrast-analyser,,Same name and the source TPGi/CCA matches the tpgi.com homepage.
 comfy,check,same,comfy-org/comfyui,,"the winget product Comfy.ComfyUI-Desktop is the desktop app of the same publisher, installed as Comfy Desktop.app"
 command-tab-plus,check,other,,,another product: a different app than the other products of this publisher.
 commander,check,other,,,another product: a different app than the other products of this publisher.
-commander-one,check,other,,,another product: a separate app with its own name and function
+commander-one,check,other,,,another product: a separate app with its own name and function; with the candidates of the same party: a file manager; Airy is a YouTube downloader
 companion-satellite,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 companion-satellite,same-name,other,,,"Candidate is Red Hat Satellite, a different maker and product."
 conductor,check,other,,,another product: a different app than the other products of this publisher.
@@ -222,12 +225,13 @@ corretto@25,check,same,amazon-web-services/amazon-corretto,,"the casks install t
 corretto@8,check,same,amazon-web-services/amazon-corretto,,"the casks install the Corretto JDK, named Amazon Corretto JDK in the corretto@8 cask"
 craft,close-key,other,,,"Candidate Craft is a CMS from a CISA provider list, not Craft Docs."
 craft,same-name,unsure,,,the text does not show whether Luki Labs Craft is the Craft Docs editor
+craft-agents,check,other,,,with the candidates of the same party: Craft Agents is an app by Craft Docs; Craft CMS is another product
 craft-agents,close-key,other,,,"Candidate Craft is a CMS from a CISA provider list, not Craft Docs."
 craft-anything,same-name,same,learning-machines/craft-anything,,Source path ArtCraft/CraftAnything matches the ArtCraft homepage.
-creality-slicer,check,unsure,,,a slicer like Creality Print but a different app name; the text does not show if it is the same; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
+creality-slicer,check,unsure,,,a slicer like Creality Print but a different app name; the text does not show if it is the same; with the candidates of any publisher by what the cask installs: another product that only shares a word or name; with the candidates of the same party: Creality Slicer is a slicer; HALOT BOX is another product
 creality-slicer,same-name,other,,,"Candidates are Elegoo Slicer and slicer.org Slicer, other makers than Creality."
 creative,check,unsure,,,"control panel for Creative hardware, may be Creative App but the text does not show; with the candidates of any publisher by what the cask installs: another product that only shares a word or name"
-cro-mag-rally,check,other,,,another product: a different app than the other products of the publisher
+cro-mag-rally,check,other,,,another product: a different app than the other products of the publisher; with the candidates of the same party: a game; itch is the itch.io app and the Pangea games are other games
 crystaldiffract,check,other,,,another product: a separate app with its own name and function
 crystalmaker,check,other,,,another product: a separate app with its own name and function
 crystalviewer,check,other,,,another product: a separate app with its own name and function
@@ -249,7 +253,7 @@ dbgate,same-name,unsure,,,Homepage names Sprinx Systems; the candidate is by Jan
 dbngin,check,other,,,another product: its cask installs a different app than the other products of this publisher
 dbvr,check,other,,,another product: a separate app with its own name and function
 dbx,same-name,unsure,,,Homepage names DBX; the source is t8y2/DBX and the text does not link them.
-dcv-viewer,check,other,,,a product of its own: a different app from the other products of the publisher
+dcv-viewer,check,unsure,,,"with the candidates of the same party: DCV Viewer may be the client of Amazon DCV (homepage amazondcv.com), but the text does not show it is the product Amazon DCV Client"
 ddpm,check,same,dell/display-and-peripheral-manager,,"the cask is also named Dell Display and Peripheral Manager, the winget product Dell.DisplayAndPeripheralManager"
 deepchat,same-name,same,thinkinaixyz/deepchat,,Homepage is a thinkinai subdomain matching publisher ThinkInAIXYZ and source path.
 deeper,check,other,,,another product: its cask installs a different app than the other products of this publisher
@@ -299,12 +303,13 @@ drawio,check,same,jgraph/draw-io,,"the cask installs draw.io Desktop, the app of
 drawio,same-name,other,,,Candidates are other makers Desktop apps; the cask is draw.io Desktop.
 dropdmg,check,other,,,another product: a separate app or tool of its own with no matching product
 dropzone,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
+duet,check,same,kairos/duet-display,,"with the candidates of the same party: the cask comes from duetdisplay.com and quits com.kairos.duetMac, Kairos is the publisher part of the winget id Kairos.DuetDisplay"
 duo-desktop,same-name,same,duo-security/duo-desktop,,Same name; homepage duo.com and source path DuoSecurity/DuoDesktop match.
 duplicate-file-finder,check,other,,,a product of its own: a different app from the other products of the publisher
 duplicate-file-finder,same-name,other,,,Candidates are by Auslogics and VOVSOFT; the cask is by Nektony.
 duplicateaudiofinder,check,other,,,another product: a separate app or tool of its own with no matching product
 dyad,same-name,unsure,,,"Homepage names Dyad Tech, Inc.; the candidate is by Will Chen and the text does not link them."
-dynamodb-local,check,other,,,another product: a separate app or tool of its own with no matching product
+dynamodb-local,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of the same party: a DynamoDB development tool; none of the candidates is that tool
 eaglefiler,check,other,,,another product: a separate app or tool of its own with no matching product
 earnapp,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 ears,check,other,,,a product of its own: a different app from the other products of the publisher
@@ -312,7 +317,7 @@ ecamm-live,check,other,,,another product that only shares a word in its name wit
 eclipse-ide,close-key,same,eclipse,,Candidate alias eclipse-foundation and its products include this IDE.
 eclipse-jee,check,same,eclipse/ide-for-enterprise-java-and-web-developers,,"cask eclipse-jee matches winget Eclipse.JEE, the Enterprise Java and Web IDE"
 eclipse-jee,close-key,same,eclipse,,Candidate alias eclipse-foundation and its products include Eclipse IDEs.
-eclipse-platform,check,other,,,another product: a separate app with its own name and function
+eclipse-platform,check,other,,,another product: a separate app with its own name and function; with the candidates of the same party: Eclipse SDK is the IDE; Touch Portal is another product
 eclipse-platform,close-key,same,eclipse,,Candidate alias eclipse-foundation and its products are Eclipse IDEs.
 eclipse-platform,same-name,other,,,"another product: the candidate is Panda3D SDK, a different maker and tool"
 eclipse-rcp,check,same,eclipse/ide-for-rcp-and-rap-developers,,the same Eclipse IDE for RCP and RAP Developers (winget Eclipse.RCP)
@@ -343,7 +348,7 @@ eurkey-next,close-key,other,,,Felix in the candidate is another person with the 
 ev3-classroom,check,same,lego/mindstorms-education-ev3-classroom,,the cask installs the EV3 Classroom app of the product in TAX
 eve-online,same-name,unsure,,,Homepage names Fenris Creations; the candidate is by CCP ehf and the text does not link them.
 excire-foto,same-name,same,pattern-recognition/excire-foto,,same maker: the quote names Pattern Recognition Company GmbH and the candidate has the same name and publisher.
-excire-search,check,other,,,another product that only shares a word in its name with the candidates
+excire-search,check,other,,,another product that only shares a word in its name with the candidates; with the candidates of the same party: Excire Search installs a Lightroom plug-in and panel; Excire Foto is a separate app with its own id
 expose,check,other,,,another product: a separate app or tool of its own with no matching product
 expressions,check,other,,,another product: a separate app or tool of its own with no matching product
 expressscribe,check,other,,,a product of its own: a different app from the other products of the publisher
@@ -378,7 +383,7 @@ feed-the-beast,check,same,feed-the-beast/ftb-electron-app,,"the cask installs FT
 feishu,same-name,unsure,,,the quote names Lark Technologies and nothing in the text links it to Beijing Feishu Technology.
 festnetz-check,check,same,zafaco/breitbandmessung,,"the cask is named Festnetz-Check and Breitbandmessung, homepage breitbandmessung.de, same as zafaco.Breitbandmessung"
 fetch-app,same-name,unsure,,,the text does not link Fetch Softworks to Matt Whitwam.
-figcraft,check,other,,,another product: a separate app or tool of its own with no matching product
+figcraft,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of the same party: FigCraft has no matching candidate; the *Craft apps are other products
 filemonitor,check,other,,,a product of its own: a different app from the other products of the publisher
 filen,check,unsure,,,the text does not show whether the desktop client is Filen Sync or another app
 filmcraft,same-name,same,learning-machines/filmcraft,,same maker: the candidate source path is ArtCraft/FilmCraft and the cask homepage is ArtCraft's FilmCraft.
@@ -390,7 +395,9 @@ flightgear,same-name,same,the-flightgear-team/flightgear,,"same product name and
 flock-app,same-name,unsure,,,the quote names Titan Solution Ltd SEZC and nothing links it to Flock FZ.
 floorp,check,unsure,,,"same name Floorp but the text gives no description of Ablaze Floorp or link between the publishers; with the candidates of any publisher by what the cask installs: Ablaze Floorp may be the same browser, but nothing in the text links Floorp Projects to Ablaze."
 flowdown,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
-fluid,check,other,,,another product: its cask installs a different app than the other products of this publisher
+flox,check,other,,,with the candidates of the same party: flox is its own product that bundles Nix components; nix and NixOS are other products
+fluid,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of the same party: Fluid.app turns websites into apps; FluidVoice is a voice dictation app.
+fluidvoice,check,other,,,with the candidates of the same party: a voice app at altic.dev; Fluid and Shapes are other apps
 flyenv,same-name,unsure,,,the text does not link Alex Xu to pengfei xu.
 fme,check,other,,,a separate app: FME Form has its own app and purpose
 focus,check,other,,,another product that only shares a word in its name with the candidates
@@ -399,12 +406,12 @@ folder-colorizer,check,other,,,a separate app: Folder Colorizer has its own app 
 folding-at-home,check,same,folding-at-home/fahclient,,"the cask installs the fah-client pkg and the fahclient launchd job, the client of the winget product FoldingAtHome.FoldingAtHome"
 folding-at-home@beta,check,same,folding-at-home/fahclient,,"the cask installs the fah-client pkg and the fahclient launchd job, the client of the winget product FoldingAtHome.FoldingAtHome"
 foldit,same-name,same,university-of-washington/foldit,,same maker: the quote names the University of Washington's Center for Game Science.
-folx,check,other,,,another product: a separate app with its own name and function
+folx,check,other,,,another product: a separate app with its own name and function; with the candidates of the same party: a download manager; Airy is a YouTube downloader
 fontbase,same-name,unsure,,,the text does not link Senary Domain LLC to Dominik Levitsky Studio.
 fore-studio-vitals,same-name,unsure,,,the text does not link Fore Studio to Vitals contributors.
 fork,check,same,fork/a-fast-and-friendly-git-client,,"the cask installs Fork.app (fork.dev), the app of the winget product Fork.Fork"
 fossa,check,same,fossa/cli,,"the cask installs the fossa binary, the CLI of the winget product FOSSA.FOSSA-cli"
-foxmail,check,other,,,another product: its cask installs a different app than the other products of this publisher
+foxmail,check,other,,,"another product: its cask installs a different app than the other products of this publisher; with the candidates of the same party: Foxmail.app is an email client; the candidates are ArtHub, Octop, COSCLI and ima, other products."
 frame0,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: Frame0 wireframing app; the Frame candidates are different products.
 franz,same-name,unsure,,,the text does not link Franz App to Stefan Malzner.
 freac,same-name,same,robert-kausch-freeac-org/fre-ac,,same product: the candidate fre:ac is by freeac.org and the cask homepage is freac.org for fre:ac.
@@ -434,6 +441,7 @@ geany,same-name,same,the-geany-developer-team/geany,,"same product and maker: Ge
 gemini,check,other,,,another product: a different app than the other products of this publisher; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 gemini,close-key,same,macpaw,,same firm: MacPaw Way Ltd. is MacPaw with words added.
 gemini,same-name,other,,,"another maker: the cask is a MacPaw disk cleaner, the candidate is Google's Gemini desktop"
+geogebra@5,check,same,international-geogebra-institute/geogebra-classic,,"with the candidates of the same party: the cask installs GeoGebra 5 (org.geogebra5.mac), the product that carries the winget id GeoGebra.Classic.5"
 get-backup-pro,check,other,,,another product: a separate app or tool of its own with no matching product
 gimp,same-name,same,the-gimp-team/gimp,,same product and maker: GIMP's Team is the GIMP team.
 gitkraken-on-premise-serverless,check,same,gitkraken/gitkraken,,"the cask installs GitKraken.app with quit id com.axosoft.gitkraken, same as the GitKraken cask"
@@ -459,7 +467,7 @@ gqrx,close-key,same,alexandru-csete,,same person: Alexandru Csete with a callsig
 gqrx,same-name,unsure,,,nothing in the text links the gqrx-sdr source to Alexandru Csete
 graalvm-jdk,check,unsure,,,the casks install nothing; the text does not show which GraalVM product it is
 graalvm-jdk@25,check,unsure,,,the casks install nothing; the text does not show which GraalVM product it is
-grammarly-desktop,check,unsure,,,"another product: its cask installs a different app than the other products of this publisher; with the candidates of any publisher by what the cask installs: Grammarly for Windows may be the same desktop app under the former publisher name, but the text does not show the publishers are related."
+grammarly-desktop,check,unsure,,,"with the candidates of any publisher by what the cask installs: Grammarly for Windows may be the same desktop app under the former publisher name, but the text does not show the publishers are related."
 grammarly-desktop,close-key,same,superhuman,,same firm: Superhuman Platform is Superhuman with a word added.
 greensignal,check,other,,,a product of its own: a different app from the other products of the publisher
 grid,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: Grid window manager; Red Hat Data Grid is unrelated.
@@ -501,6 +509,7 @@ hype,same-name,other,,,candidates are phone devices; Tumult Hype is an app
 hyperbackupexplorer,check,other,,,another product: its cask installs a different app than the other products of this publisher
 hyperkey,check,other,,,a separate app: Hyperkey has its own app and purpose
 hytale,check,same,hypixel-studios/hytale-launcher,,the cask installs Hytale Launcher
+i1profiler,check,other,,,with the candidates of the same party: i1Profiler.pkg is its own product; ColorChecker Camera Calibration and calibrite PROFILER are other apps and the text does not link them.
 ibettercharge,check,other,,,a separate app: iBetterCharge has its own app and purpose
 ibored,check,other,,,another product: its cask installs a different app than the other products of this publisher
 icollections,check,other,,,a product of its own: a different app from the other products of the publisher
@@ -517,6 +526,7 @@ imageoptim,close-key,unsure,,,candidate Kornel only has DSSIM; text does not sho
 imaging-edge,check,other,,,another product: its cask installs a different app than the other products of this publisher
 imaging-edge-webcam,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of any publisher by what the cask installs: Sony camera webcam tool; the candidates are other makers webcam apps.
 imazing-converter,check,same,digidna/imazing-heic-converter,,"free iMazing converter of HEIC images, matching winget DigiDNA.iMazingHEICConverter"
+incident-io,check,other,,,"with the candidates of the same party: incident.io is an incident management app; the candidates are CodeKit and Muzzle, other apps that only share the word incident."
 infinidesk,close-key,other,,,"candidate ben is a different party (codex-wrapper, SecuritySpy)"
 infinity,check,other,,,another product that only shares a word in its name with the candidates; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 infinity,same-name,other,,,Pexip Infinity is another maker; others are devices; cask is work management
@@ -528,10 +538,10 @@ inso,check,same,kong/inso-cli,,the cask installs the Inso command line tool
 inso@beta,check,same,kong/inso-cli,,the cask installs the Inso command line tool
 insta360-link-controller,same-name,same,arashi-vision/insta360-link-controller,,"source path is Insta360/Link/Controller, same product"
 insta360-studio,same-name,same,arashi-vision/insta360-studio,,"candidate Insta360 Studio is the same product, Insta360 homepage"
-insta360-wave-controller,check,other,,,another product that only shares a word in its name with the candidates
+insta360-wave-controller,check,other,,,another product that only shares a word in its name with the candidates; with the candidates of the same party: Wave Controller is another app than Link Controller or Studio
 integrity,check,other,,,a separate app: Integrity has its own app and purpose
 intellidock,check,other,,,a product of its own: a different app from the other products of the publisher
-intune-company-portal,check,other,,,"Intune Company Portal enrollment app, no other product installs it; with the candidates of any publisher by what the cask installs: another product that only shares a word or name"
+intune-company-portal,check,other,,,"Intune Company Portal enrollment app, no other product installs it; with the candidates of any publisher by what the cask installs: another product that only shares a word or name; with the candidates of the same party: Intune Company Portal; the candidates are IronPython and Dev Proxy"
 irbis-zen,same-name,unsure,,,candidate Zen is by ZenPrivacy; text does not show if Irbis Zen is the same
 iris,same-name,other,,,candidates are phone devices
 islide,check,same,islide/tools,,"the cask installs iSlide.app, matching the winget id iSlide.iSlide of iSlide Tools"
@@ -544,7 +554,7 @@ itunes-producer,check,other,,,another product: a separate app or tool of its own
 jagex,check,unsure,,,the Jagex Launcher may or may not be the Runescape Launcher; the text does not show
 jamie,check,same,jamie/ai,,the cask installs the Jamie app of the product in TAX
 java@beta,check,unsure,,,the text does not show whether it is part of OpenJDK builds from Oracle
-jazzup,check,other,,,another product: a different app than the other products of the publisher
+jazzup,check,other,,,another product: a different app than the other products of the publisher; with the candidates of the same party: JazzUp is another app than Pro Picker
 jdk-mission-control,check,other,,,a product of its own: a different app from the other products of the publisher
 jetbrains-air,check,same,jetbrains/air-public-preview,,the same Air app (TP3)
 jetbrains-air,same-name,other,,,candidates are devices or other makers; cask is JetBrains Air
@@ -575,14 +585,14 @@ keysafe,two-parties,unsure,,,two persons side by side
 keyscreen,check,other,,,a separate app: KeyScreen has its own app and purpose
 keysmith,check,other,,,a product of its own: a different app from the other products of the publisher
 kid3,check,other,,,another product: a different app than the other products of the publisher
-kindle-create,check,other,,,another product: a separate app or tool of its own with no matching product
+kindle-create,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of the same party: a book authoring app; the candidates are Kindle e-reader devices and other products
 kiwix,check,other,,,another product: a different app than the other products of the publisher
 kmeet,check,other,,,another product: a different app than the other products of the publisher; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 knockknock,check,other,,,a product of its own: a different app from the other products of the publisher
 kodelife,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
 kodi,same-name,same,xbmc-foundation/kodi,,"same product Kodi, publisher XBMC Foundation is the former name"
 konica-minolta-bizhub-c750i-driver,close-key,same,konica-minolta,,Konica Minolta Business Solutions Europe is a regional firm of Konica Minolta
-konica-minolta-bizhub-c759-c658-c368-c287-c3851-driver,check,other,,,another product: a different app than the other products of the publisher; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
+konica-minolta-bizhub-c759-c658-c368-c287-c3851-driver,check,other,,,another product: a different app than the other products of the publisher; with the candidates of any publisher by what the cask installs: another product that only shares a word or name; with the candidates of the same party: a printer driver; SoporteKM is another product
 konica-minolta-bizhub-c759-c658-c368-c287-c3851-driver,close-key,same,konica-minolta,,Konica Minolta Business Solutions Europe is a regional firm of Konica Minolta
 kopiaui,same-name,same,kopia-authors/kopiaui,,"same product KopiaUI, source is Kopia/KopiaUI"
 kotlin-native,check,unsure,,,Kotlin Native compiler tools may belong to the Kotlin product; the text does not show
@@ -598,6 +608,7 @@ letter-opener,check,other,,,with the candidates of any publisher by what the cas
 lg-onscreen-control,check,other,,,another product: a different app than the other products of this publisher; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 libcblite,check,other,,,another product: a separate app with its own name and function
 libcblite-community,check,other,,,another product: a separate app with its own name and function
+libndi,check,other,,,"with the candidates of the same party: libNDI is described as the NDI SDK; NDI Runtime and NDI Tools are a runtime and a tools set, not shown to be the same."
 licensed-app,check,other,,,another product: a separate app or tool of its own with no matching product
 lightcraft,same-name,same,learning-machines/lightcraft,,"source is ArtCraft/LightCraft, homepage ArtCraft"
 lingon-pro,check,other,,,a product of its own: a different app from the other products of the publisher
@@ -617,18 +628,20 @@ logos,check,same,faithlife/logos-bible-software,,"the cask installs Logos.app, t
 logos,same-name,other,,,candidate is an LG device
 lookingglassstudio,publisher,other,looking-glass,,"the studio comes from the maker of holographic displays, the publisher in TAX is another party"
 lookingglassstudio,same-name,other,,,candidates are other Studio products
+loop-messenger,check,other,,,with the candidates of the same party: Loop is a team messenger; AxonHub is another product.
 loopback,check,other,,,a product of its own: a different app from the other products of the publisher
 losslesscut,same-name,unsure,,,candidate publisher Chris Huang; text does not link him to Mikael Finstad
 lotus,check,other,,,another product: its cask installs a different app than the other products of this publisher
 lulu,check,other,,,a product of its own: a different app from the other products of the publisher
-lynx-whiteboard,check,unsure,,,"another product: a separate app with its own name and function; with the candidates of any publisher by what the cask installs: same product name LYNX Whiteboard, but the text does not show that Clevertouch and Boxlight are one maker or that the winget app is this one"
+lynx-whiteboard,check,unsure,,,"with the candidates of any publisher by what the cask installs: same product name LYNX Whiteboard, but the text does not show that Clevertouch and Boxlight are one maker or that the winget app is this one"
+m32-edit,check,other,,,with the candidates of the same party: a mixing console editor; MDesk and MIDAS CIVIL NX are other products
 m32-edit,close-key,other,,,MIDAS IT is another firm with other products
-macbreakz,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
+macbreakz,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products; with the candidates of the same party: a different app than Big Mean Folder Machine or Nifty File Lists"
 maccleaner-pro,check,other,,,a product of its own: a different app from the other products of the publisher
 macdroid,check,other,,,another product: a separate app with its own name and function
 macforge,check,other,,,another product: a different app than the other products of this publisher.
-macfuse,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
-macfuse@dev,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
+macfuse,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name; with the candidates of the same party: macFUSE is a filesystem layer; SecureSafe Files is another product
+macfuse@dev,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name; with the candidates of the same party: macFUSE is a filesystem layer; SecureSafe Files is another product
 macpulse,check,other,,,a product of its own: a different app from the other products of the publisher
 macs-fan-control,check,other,,,another product: a separate app with its own name and function
 macsyzones,check,other,,,another product: a different app than the other products of this publisher.
@@ -641,6 +654,7 @@ maintenance,check,other,,,another product: its cask installs a different app tha
 mamp,check,same,mamp/and-mamp-pro,,the cask installs the MAMP and MAMP PRO package
 manico,check,other,,,another product: its cask installs a different app than the other products of this publisher
 manictime,same-name,same,finkit/manictime,,"same product ManicTime, source is ManicTime/ManicTime"
+manus,check,other,,,"with the candidates of the same party: Manus installs Manus Studio.app; Cue installs Cue.app, a different app"
 markdown-preview,check,other,,,another product that only shares a word in its name with the candidates; with the candidates of any publisher by what the cask installs: Markdown Preview app; VOVSOFT Markdown Converter is another product.
 marsedit,check,other,,,a product of its own: a different app from the other products of the publisher
 marvin,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
@@ -649,6 +663,7 @@ materialcraft,same-name,same,learning-machines/materialcraft,,"source is ArtCraf
 max-messages,check,other,,,with the candidates of any publisher by what the cask installs: Messages archiving app; candidates are unrelated web or launchd-sharing products.
 maxon,own-product,same,maxon/app-installer,,"the Maxon App, as winget Maxon/MaxonApp"
 maxon,same-name,other,,,another maker: candidates are other vendors' apps sharing the word App
+mcbopomofo,check,other,,,with the candidates of the same party: McBopomofo is its own input method with its own installer; OpenVanilla is another product
 mdb-accdb-viewer,check,other,,,another product: a different app than the other products of the publisher
 mds,check,other,,,another product: its cask installs a different app than the other products of this publisher
 meetingrecorder,same-name,unsure,,,candidate publisher Feridoun is not shown to be Alex Mishin
@@ -656,7 +671,7 @@ megacmd-app,check,other,,,another product: a different app than the other produc
 memory,check,same,timelyapp/memory,,"the cask installs Memory.app, the app of the winget product Timely.Memory"
 memory-cleaner,check,other,,,a product of its own: a different app from the other products of the publisher
 memory-meter-3,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
-memoryanalyzer,check,other,,,another product: a separate app with its own name and function
+memoryanalyzer,check,other,,,another product: a separate app with its own name and function; with the candidates of the same party: a memory analyzer; Touch Portal is another product that only has an Eclipse jar-loader id
 memoryanalyzer,close-key,same,eclipse,,Eclipse Foundation AISBL is the name with a word added; alias eclipse-foundation
 mend,check,other,,,another product: a different app than the other products of this publisher.
 mend,close-key,same,mend,,"Mend.io is the name with a word added, and the candidate ships Renovate CLI"
@@ -673,10 +688,10 @@ metavideo,check,other,,,a product of its own: a different app from the other pro
 mgba-app,same-name,unsure,,,"same surname and product, but the text does not show Vicki and Jeffrey Pfau are the same person"
 micro-snitch,check,other,,,a product of its own: a different app from the other products of the publisher
 micro-snitch,close-key,other,,,another firm that only shares the word Objective
-microsoft-auto-update,check,other,,,"Updater utility (AutoUpdate launchctl agents), no other product of the publisher installs it; with the candidates of any publisher by what the cask installs: another product that only shares a word or name"
-microsoft-office-businesspro,check,unsure,,,"Same suite apps and homepage as the microsoft-office cask, but a BusinessPro installer that may be a separately sold edition; with the candidates of any publisher by what the cask installs: Installs the Microsoft 365 apps bundle; candidates are other makers sharing a word or unrelated Microsoft products."
+microsoft-auto-update,check,other,,,"Updater utility (AutoUpdate launchctl agents), no other product of the publisher installs it; with the candidates of any publisher by what the cask installs: another product that only shares a word or name; with the candidates of the same party: an updater; the candidates are IronPython and Dev Proxy"
+microsoft-office-businesspro,check,unsure,,,"Same suite apps and homepage as the microsoft-office cask, but a BusinessPro installer that may be a separately sold edition; with the candidates of any publisher by what the cask installs: Installs the Microsoft 365 apps bundle; candidates are other makers sharing a word or unrelated Microsoft products; with the candidates of the same party: an Office suite edition; the candidates are IronPython and Dev Proxy"
 middle,check,other,,,a separate app: Middle has its own app and purpose
-mighty-mike,check,other,,,a product of its own: a different app from the other products of the publisher
+mighty-mike,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of the same party: a different game than the candidates
 miln-movie-splitter,two-parties,unsure,,,two persons side by side with nothing making one the publisher
 minizincide,same-name,same,data61-and-monash-university/minizinc-ide,,"same product: the source folder is MiniZinc/MiniZincIDE, matching the MiniZinc Team homepage"
 mission-control-plus,check,other,,,a separate app: Mission Control Plus has its own app and purpose
@@ -698,6 +713,8 @@ motu-m-series,check,same,motu/m-series-installer,,the cask installs the M Series
 mounty,two-parties,unsure,,,two persons side by side with nothing making one the publisher
 mqttx,same-name,same,emqx-team/mqttx,,same maker: source folder EMQ/MQTTX matches EMQ Technologies
 mstystudio,check,unsure,,,Msty Studio may be the successor of Msty but the text does not say
+mtmr,check,other,,,with the candidates of the same party: MTMR.app customizes the TouchBar; WinToLinux is another app.
+muesli,check,other,,,with the candidates of the same party: an app at muesli.works; duf is another tool that only shares the winget id prefix
 mullvad-browser,same-name,unsure,,,"homepage says Tor Project develops it, candidate publisher is Mullvad VPN"
 multidock,check,other,,,another product: a different app than the other products of this publisher.
 multitouch,check,other,,,a separate app: Multitouch has its own app and purpose
@@ -707,7 +724,7 @@ music-miniplayer,check,other,,,another product: a different app than the other p
 music-remote,check,other,,,another product: a different app than the other products of this publisher.
 music-widget,check,other,,,another product: a different app than the other products of this publisher.
 mutedeck,check,other,,,a product of its own: a different app from the other products of the publisher
-muzzle,check,other,,,another product: a different app than the other products of the publisher
+muzzle,check,other,,,another product: a different app than the other products of the publisher; with the candidates of the same party: Muzzle is a notification muting app; incident.io is another product
 mx-power-gadget,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
 my-image-garden,check,other,,,another product: a separate app or tool of its own with no matching product
 my-image-garden,close-key,same,canon,,Canon Singapore is a regional company of Canon
@@ -715,8 +732,8 @@ mylio,check,other,,,with the candidates of any publisher by what the cask instal
 mysteriumdark,same-name,unsure,,,text does not link UAB MN Intelligence to Mysterium Network
 name-mangler,check,other,,,another product: a different app than the other products of this publisher.
 nani,check,other,,,another product that only shares a word in its name with the candidates
-nanosaur,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: Nanosaur the first game; Nanosaur II Hatchling is a separate game (nanosaur2 cask).
-nanosaur2,check,other,,,another product: a different app than the other products of the publisher; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
+nanosaur,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: Nanosaur the first game; Nanosaur II Hatchling is a separate game (nanosaur2 cask); with the candidates of the same party: a different game than Cro-Mag Rally or the itch app
+nanosaur2,check,other,,,another product: a different app than the other products of the publisher; with the candidates of any publisher by what the cask installs: another product that only shares a word or name; with the candidates of the same party: a game; itch and the other Pangea games are other products
 navigator,check,other,,,"another product that only shares a word or name, or another maker."
 navigator,same-name,other,,,"the candidate is Anaconda Navigator, a different product from ZSA's trackpad app"
 navigraph-charts,check,other,,,a product of its own: a different app from the other products of the publisher
@@ -727,7 +744,7 @@ netviews,check,other,,,with the candidates of any publisher by what the cask ins
 network-radar,check,other,,,another product: a separate app with its own name and function
 nextcloud-office,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: Nextcloud Office desktop editors; the candidates are other office products of other makers.
 nextcloud-office,same-name,other,,,"candidates are Microsoft Office and SoftMaker Office, other makers"
-nifty-file-lists,check,other,,,a product of its own: a different app from the other products of the publisher
+nifty-file-lists,check,other,,,"a product of its own: a different app from the other products of the publisher; with the candidates of the same party: Nifty File Lists.app is its own app, not any of the listed Frank Reiff apps."
 nightshade,check,other,,,a separate app: Nightshade has its own app and purpose
 ninja-download-manager-ndm,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 nkoda,check,other,,,with the candidates of any publisher by what the cask installs: Sheet music app; TruHu is a display calibration utility.
@@ -753,7 +770,7 @@ nozbe,check,unsure,,,the text does not show whether Nozbe is the same product as
 nperf,check,same,nperf/speed-test,,the cask installs the nPerf app of the product in TAX
 nvidia-nsight-systems,check,other,,,a product of its own: a different app from the other products of the publisher
 nvidia-sync,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: NVIDIA Sync remote-launch utility; the Sync candidates are other products of other makers.
-objectivesharpie,check,other,,,"Xamarin binding tool installed via com.xamarin.ObjectiveSharpie, a product of its own; with the candidates of any publisher by what the cask installs: Installs the Xamarin Objective Sharpie binding tool; no candidate is that tool, only unrelated Microsoft products."
+objectivesharpie,check,other,,,"Xamarin binding tool installed via com.xamarin.ObjectiveSharpie, a product of its own; with the candidates of any publisher by what the cask installs: Installs the Xamarin Objective Sharpie binding tool; no candidate is that tool, only unrelated Microsoft products; with the candidates of the same party: a binding tool; Mono, GTK# and the others are other products"
 okta-advanced-server-access,check,same,okta/scaleft,,the cask is also named ScaleFT and installs com.scaleft.ScaleFT
 omnidisksweeper,check,other,,,a product of its own: a different app from the other products of the publisher
 omnifocus,check,other,,,a product of its own: a different app from the other products of the publisher
@@ -768,6 +785,7 @@ onyx,check,other,,,"another product that only shares a word or name, or another 
 onyx,same-name,other,,,all candidates are devices
 open-science,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 openhuman,same-name,same,openhuman/openhuman,,same maker: the source folder TinyHumansAI matches the tinyhumans.ai homepage
+openvanilla,check,other,,,with the candidates of the same party: OpenVanilla is a framework; McBopomofo is a separate input method
 openzfs,close-key,unsure,,,the macOS port project is not shown to be the OpenZFS publisher
 opera,close-key,same,opera,,"Opera Norway is a regional company of Opera, alias opera-software"
 opera,own-product,same,opera/stable,,the stable browser the publisher already has
@@ -783,8 +801,8 @@ orange,same-name,same,bioinformatics-laboratory-university-of-ljubljana/orange,,
 orbit,check,other,,,another product that only shares a word in its name with the candidates
 origami-studio,check,other,,,another product: a different app than the other products of this publisher.
 orion,check,other,,,another product that only shares a word in its name with the candidates
-otto-matic,check,other,,,a product of its own: a different app from the other products of the publisher
-otty,check,other,,,another product: a separate app or tool of its own with no matching product
+otto-matic,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of the same party: a different game than the candidates
+otty,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of the same party: Otty is a terminal-style app at otty.sh; Typora is another product
 otty,close-key,same,appmakes,,appmakes.io is the name with a word added
 outline,same-name,unsure,,,text does not link Gorillized Corporation to General Outline
 outline-manager,same-name,unsure,,,Outline Foundation is not shown to be Google
@@ -801,10 +819,10 @@ papercut-mobility-print-client,check,unsure,,,the text does not show whether Mob
 papers,close-key,same,digital-science,,name with a word added; the candidate product is Papers
 paperspace,check,other,,,another product: a separate app with its own name and function
 paradev,check,other,,,"another product that only shares a word or name, or another maker."
-paragon-camptune,check,other,,,a product of its own: a different app from the other products of the publisher
-paragon-extfs,check,other,,,a product of its own: a different app from the other products of the publisher
-paragon-extfs@11,check,other,,,a product of its own: a different app from the other products of the publisher
-paragon-ntfs,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: Paragon NTFS and Tuxera NTFS are separate products from separate makers.
+paragon-camptune,check,other,,,"a product of its own: a different app from the other products of the publisher; with the candidates of the same party: Paragon CampTune.app manages Boot Camp disk space, unlike the Windows file system drivers offered as candidates."
+paragon-extfs,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of the same party: a Mac driver; the candidates are Windows file system products
+paragon-extfs@11,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of the same party: a Mac driver; the candidates are Windows file system products
+paragon-ntfs,check,other,,,"a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: Paragon NTFS and Tuxera NTFS are separate products from separate makers; with the candidates of the same party: the casks install a Mac NTFS driver; the candidates are APFS, HFS+ and Linux file system products for Windows."
 parallels,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: Parallels Desktop virtualization; the candidate is a Parallels Client portable by another publisher.
 parallels-toolbox,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: Parallels Toolbox bundle; the Toolbox candidates are other makers products.
 parallels@20,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: Parallels Desktop virtualization; the candidate is a Parallels Client portable by another publisher.
@@ -813,10 +831,12 @@ pastenow,check,other,,,another product: its cask installs a different app than t
 path-finder,check,other,,,another product that only shares a word in its name with the candidates
 path-finder,same-name,other,,,file manager by Cocoatech; candidate is a different maker
 pd,check,same,miller-puckette/pure-data,,"the cask installs Pd with bundle id info.puredata.pd, the Pure Data app"
-pdf-reader-pro,check,other,,,"a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: PDF Reader Pro app; the candidate is GNOME Papers, another product."
+pdf-expert,check,other,,,with the candidates of the same party: PDF Expert is a PDF editor; Spark Desktop is an email client.
+pdf-expert@beta,check,other,,,with the candidates of the same party: PDF Expert is a PDF editor; Spark Desktop is an email client.
+pdf-reader-pro,check,other,,,"a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: PDF Reader Pro app; the candidate is GNOME Papers, another product; with the candidates of the same party: a PDF app; the candidates are Brother network admin and print/scan tools."
 pdf-squeezer,check,other,,,another product: a separate app with its own name and function
 pdfcraft,same-name,same,learning-machines/pdfcraft,,"candidate source path is ArtCraft/PdfCraft, the cask homepage maker"
-pdfelement-express,check,unsure,,,the text does not show if Express is a variant of PDFelement or an edition sold apart
+pdfelement-express,check,unsure,,,the text does not show if Express is a variant of PDFelement or an edition sold apart; with the candidates of the same party: a PDF editor; mockingbot-studio is another product.
 pdfextractor,check,other,,,another product: a separate app or tool of its own with no matching product
 pdfify,check,other,,,another product: a separate app with its own name and function
 pdfkey-pro,check,other,,,another product: a separate app or tool of its own with no matching product
@@ -873,11 +893,12 @@ protoio-overflow,same-name,unsure,,,text does not link PROTOIO to Stunt Software
 protokol,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
 provideoplayer,check,other,,,a product of its own: a different app from the other products of the publisher
 prowritingaid,check,other,,,a product of its own: a different app from the other products of the publisher
+publish-or-perish,check,same,tarma/harzing-s-publish-or-perish,,"with the candidates of the same party: the cask removes the package id com.tarma.popmac, Tarma is the publisher part of the winget id Tarma.PublishOrPerish, and the name is Harzing's Publish or Perish"
 purge,check,other,,,with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 qctools,check,other,,,another product: a different app than the other products of this publisher.
 qoder,same-name,unsure,,,text does not link Bright Zenith to Alibaba
-qqlive,check,other,,,another product: its cask installs a different app than the other products of this publisher
-qqnews,check,other,,,another product: its cask installs a different app than the other products of this publisher
+qqlive,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of the same party: a video streaming app; the candidates are unrelated Tencent products.
+qqnews,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of the same party: a news client; the candidates are unrelated Tencent products.
 qr-journal,close-key,other,,,Josh Jacob is a person; candidate Josh is a different party with other products
 qspace-pro,check,other,,,another product: its cask installs a different app than the other products of this publisher
 qt-design-studio,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of any publisher by what the cask installs: Qt Design Studio; the Design candidates are other products.
@@ -913,6 +934,7 @@ remote-wake-up,check,other,,,another product: a separate app with its own name a
 renamer,check,other,,,another product: a different app than the other products of this publisher.
 renamer,same-name,other,,,another maker: den4b Team versus Mapache Softworks
 rencal,check,unsure,,,renCal is a desktop calendar; the text does not show how it relates to caldir
+repobar,check,other,,,"with the candidates of the same party: RepoBar is another app than CodexBar, discrawl or gogcli"
 reqable,same-name,same,reqqable/reqable,,same name and the source path is Reqable/Reqable
 resilio-sync,check,other,,,another product that only shares a word in its name with the candidates; with the candidates of any publisher by what the cask installs: Resilio Sync; the candidates only share the word sync in installed ids.
 resilio-sync,same-name,other,,,candidates are other makers' Sync products
@@ -957,7 +979,7 @@ screenfocus,check,other,,,another product: a separate app or tool of its own wit
 screens-assist,check,other,,,another product: a separate app with its own name and function; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 screens-connect,check,other,,,another product: a separate app with its own name and function
 scroll,check,other,,,a separate app: Scroll has its own app and purpose
-sdformatter,check,same,sd-association/sd-card-formatter,,"another product: its cask installs a different app than the other products of this publisher; with the candidates of any publisher by what the cask installs: The cask installs Install SD Card Formatter.mpkg from sdcard.org, matching the SD Association SD Card Formatter, but the text does not show how Tuxera and SD Association relate."
+sdformatter,check,same,sd-association/sd-card-formatter,,"with the candidates of any publisher by what the cask installs: The cask installs Install SD Card Formatter.mpkg from sdcard.org, matching the SD Association SD Card Formatter, but the text does not show how Tuxera and SD Association relate."
 seadrive,same-name,same,haiwenhuzhi/seadrive,,"candidate source path is Seafile/Seadrive, the homepage maker"
 seafile-client,check,same,haiwenhuzhi/seafile,,"the cask installs the Seafile client, the app of the product in TAX"
 seafile-client,same-name,other,,,Client is a common word; candidates are other makers
@@ -965,7 +987,7 @@ search-browser,check,other,,,another product that only shares a word in its name
 securityspy,check,other,,,another product: a separate app or tool of its own with no matching product
 seekfast,same-name,unsure,,,text does not link SeekFast to Slaviana Soft
 segger-embedded-studio,check,same,segger/embedded-studio-for-arm,,"same Embedded Studio IDE by Segger, name only extended with RISC-V"
-segger-jlink,check,unsure,,,"a separate app: Segger J-Link Command Line Tools has its own app and purpose; with the candidates of any publisher by what the cask installs: Nordic J-Link may be the Segger J-Link software, but the text does not show it."
+segger-jlink,check,unsure,,,"with the candidates of any publisher by what the cask installs: Nordic J-Link may be the Segger J-Link software, but the text does not show it."
 segger-ozone,check,other,,,a separate app: Segger Ozone J-Link Debugger has its own app and purpose
 sencha,same-name,other,,,candidate cmd is a different product
 send-anywhere,close-key,other,rakuten,,"Rakuten Symphony is a company of its own with products of its own, not another way of writing Rakuten"
@@ -977,9 +999,9 @@ sessionrestore,check,other,,,another product: its cask installs a different app 
 setapp,check,other,,,another product: a different app than the other products of this publisher; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
 setapp,close-key,same,macpaw,,same maker: MacPaw Way Ltd. is the name MacPaw with a word added
 sf-symbols,check,other,,,another product: a separate app or tool of its own with no matching product
-sfm,check,other,,,with the candidates of any publisher by what the cask installs: SFM sing-box client; Youlean Loudness Meter is an unrelated audio plug-in.
+sfm,check,unsure,,,with the candidates of any publisher by what the cask installs: SFM sing-box client; Youlean Loudness Meter is an unrelated audio plug-in; with the candidates of the same party: SFM shares the sing-box homepage but the text does not say it is the sing-box product (winget SagerNet.sing-box) or whether the publishers are one party
 shapes,check,other,,,another product: its cask installs a different app than the other products of this publisher
-sharefile,check,other,,,a product of its own: a different app from the other products of the publisher
+sharefile,check,unsure,,,"with the candidates of the same party: the cask installs the ShareFile desktop client for Mac; the text does not show whether ShareFile For Windows is the same product or a platform edition, and ShareFile for Outlook is a plug-in."
 sharepod,check,other,,,another product: a different app than the other products of this publisher.
 shattered-pixel-dungeon,check,other,,,with the candidates of any publisher by what the cask installs: A roguelike game; the Apple candidates are unrelated.
 sherlock-app,check,other,,,another product that only shares a word in its name with the candidates
@@ -990,9 +1012,10 @@ signal,close-key,same,signal-messenger,,"same maker: the candidate publisher lis
 silo,same-name,unsure,,,"the text names Nevercenter and the candidate is Dave Weaver, with nothing linking them"
 sim-daltonism,check,other,,,another product: a different app than the other products of this publisher.
 simplemind,check,same,modelmaker-tools/simplemind-pro,,"the cask installs SimpleMind Pro.app with bundle com.modelmakertools.simplemindosx, the app of SimpleMind Pro; whether SimpleApps and ModelMaker Tools are one maker is not shown."
+simplysign,check,same,certum/procertum-smartsign-simplysign-desktop,,"with the candidates of the same party: the cask installs SimplySign Desktop under the id pl.assecods.pkg.SimplySignDesktop-proCertumSmartSign with homepage support.certum.eu, matching the product name proCertum SmartSign SimplySign Desktop (winget Certum.SmartSignSimplySignDesktop)"
 singlecrystal,check,other,,,another product: a separate app with its own name and function
 sipgate,check,unsure,,,sipgate.app and sipgate softphone.app are both softphones but the text does not show they are one app
-sizeup,check,other,,,another product: a different app than the other products of the publisher
+sizeup,check,other,,,another product: a different app than the other products of the publisher; with the candidates of the same party: SizeUp is another app than Pro Picker
 slack-cli,check,other,,,a separate app: Slack CLI has its own app and purpose
 slideshower,check,other,,,with the candidates of any publisher by what the cask installs: Slideshower app; NordVPN for macOS is unrelated.
 slideshower,same-name,other,,,another maker: the candidate is NordVPN for macOS
@@ -1056,7 +1079,7 @@ surge@4,check,other,,,with the candidates of any publisher by what the cask inst
 surge@4,check-publisher,unsure,surge-network,,Surge Networks (nssurge.com) and Surge Network (elpass.app) have different homepages and the text does not link them.
 swift-publisher,check,other,,,another product: a separate app or tool of its own with no matching product
 switch,check,other,,,a product of its own: a different app from the other products of the publisher; with the candidates of any publisher by what the cask installs: NCH audio converter; the candidate Switch is a different product by another maker.
-syncmate,check,other,,,another product: a separate app with its own name and function
+syncmate,check,other,,,another product: a separate app with its own name and function; with the candidates of the same party: a sync app; Airy is a YouTube downloader
 syncovery,check,other,,,another product: its cask installs a different app than the other products of this publisher
 syncroom,check,same,yamaha/syncroom-ver-2,,"the cask installs SYNCROOM, the same app as winget product SYNCROOM Ver.2 (Yamaha.SYNCROOM)"
 synology-drive,check,same,synology/drive-client,,"the cask installs Synology Drive Client, the app of the product in TAX"
@@ -1083,8 +1106,8 @@ temurin@17,check,other,,,another product: a separate app with its own name and f
 temurin@21,check,other,,,another product: a separate app with its own name and function
 temurin@25,check,other,,,another product: a separate app with its own name and function
 temurin@8,check,other,,,another product: a separate app with its own name and function
-tencent-lemon,check,other,,,another product: its cask installs a different app than the other products of this publisher
-tencent-ugit,check,other,,,another product: its cask installs a different app than the other products of this publisher
+tencent-lemon,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of the same party: a Mac cleanup tool; the candidates are unrelated Tencent products.
+tencent-ugit,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of the same party: UGit is a Git GUI client; the candidates are unrelated Tencent products.
 tentacle-sync-studio,same-name,other,,,none of the candidate Studio products is a Tentacle Sync product
 terminal-browser,check,other,,,"another product that only shares a word or name, or another maker; with the candidates of any publisher by what the cask installs: Terminal-based browser; the candidates are unrelated products."
 texmacs,check,same,gnu/texmacs,,"the cask installs GNU TeXmacs (TeXmacs.app), the same product as winget GNU.TeXmacs"
@@ -1117,12 +1140,15 @@ time-sink,check,other,,,another product: a different app than the other products
 timescribe,same-name,unsure,,,the text does not link TimeScribe to the publisher WINBIGFOX
 tinkerwell,check,other,,,another product: a separate app or tool of its own with no matching product
 tiny-shield,check,other,,,a product of its own: a different app from the other products of the publisher
+tinyhand,check,other,,,with the candidates of the same party: TinyHand is another app; Pennywise is a different product
 tng-digital-mini-program-studio,check,other,,,another product: a separate app or tool of its own with no matching product
 to-audio-converter,check,other,,,another product: a separate app or tool of its own with no matching product
 todoist-app,same-name,unsure,,,the text does not link Todoist Inc. to the publisher Doist
 tofu,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of any publisher by what the cask installs: another product that only shares a word or name
+token-monitor,check,other,,,with the candidates of the same party: an AI token usage app; the candidates are Javis Zigbee devices.
 tolaria,same-name,same,refactoring/tolaria,,"same maker: the quote says made by Luca Rossi at Refactoring, the candidate publisher"
 topnotch,check,other,,,a product of its own: a different app from the other products of the publisher
+toshiba-color-mfp,check,other,,,"with the candidates of the same party: printer drivers for ColorMFP devices; the candidates are Chromebook, tablet and TV device entries."
 toshiba-color-mfp,close-key,other,toshiba,,"Toshiba America Business Solutions is a company of its own with drivers of its own, not another way of writing Toshiba"
 touchosc-editor,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
 touchswitcher,check,other,,,another product: a different app than the other products of this publisher.
@@ -1144,7 +1170,7 @@ tunetag,check,other,,,another product: its cask installs a different app than th
 tunnelblick,check,other,,,with the candidates of any publisher by what the cask installs: Tunnelblick OpenVPN client; Dropzone is a different app.
 tunnelblick@beta,check,other,,,with the candidates of any publisher by what the cask installs: Tunnelblick OpenVPN client; Dropzone is a different app.
 turbotax-2024,check,other,,,another product: a different app than the other products of the publisher
-tuxera-ntfs,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of any publisher by what the cask installs: Tuxera NTFS; Google Drive and Paragon NTFS are other products.
+tuxera-ntfs,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of any publisher by what the cask installs: Tuxera NTFS; Google Drive and Paragon NTFS are other products; with the candidates of the same party: Tuxera NTFS is an NTFS driver; SD Card Formatter is a different app.
 twist,check,other,,,another product: a separate app with its own name and function
 twist,same-name,other,,,another product: the candidate is a device by Positivo
 twobird,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
@@ -1171,18 +1197,18 @@ valhalla-supermassive,check,other,,,another product: its cask installs a differe
 valkey-admin,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of any publisher by what the cask installs: Valkey Admin tool; Makestar Admin CLI is unrelated.
 vamiga,check,other,,,another product: a separate app with its own name and function
 vanilla,check,other,,,another product: a different app than the other products of this publisher.
-vb-cable,check,other,,,another product: its cask installs a different app than the other products of this publisher
+vb-cable,check,other,,,"another product: its cask installs a different app than the other products of this publisher; with the candidates of the same party: VB-CABLE is a virtual audio cable; Voicemeeter, Banana and Potato are mixer apps."
 vcamapp,same-name,unsure,,,nothing links Unlypt to SplitmediaLabs or XSplit
 vectorcraft,same-name,same,learning-machines/vectorcraft,,"the source of the candidate is under ArtCraft/VectorCraft, the cask's publisher"
 veracrypt,same-name,unsure,,,the text does not link AM Crypto to IDRIX
 veracrypt-fuse-t,check,same,idrix/veracrypt,,"with the candidates of any publisher by what the cask installs: the cask installs the VeraCrypt pkg (com.idrix.pkg.veracrypt, veracrypt.fr), a Fuse-T variant of VeraCrypt; the text does not show how AM Crypto relates to IDRIX"
 versions,check,other,,,another product: a different app than the other products of the publisher
-vip-access,check,other,,,another product: a separate app or tool of its own with no matching product
+vip-access,check,other,,,another product: a separate app or tool of its own with no matching product; with the candidates of the same party: VIP Access is an authenticator app; the candidates are other Symantec gateway/security products
 virtualc64,check,other,,,another product: a separate app with its own name and function
 virtualdj,same-name,same,atomix-productions/virtualdj,,"same product name, software, and Atomix Productions versus Atomix Development, same Atomix maker"
 virtualhere,check,same,virtualhere/usb-client,,the cask installs the VirtualHere USB client
 virtualhereserver,check,same,virtualhere/usb-server,,the cask installs the VirtualHere USB server
-vitamin-r,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products; with the candidates of any publisher by what the cask installs: another product that only shares a word or name"
+vitamin-r,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products; with the candidates of any publisher by what the cask installs: another product that only shares a word or name; with the candidates of the same party: a different app than Big Mean Folder Machine or Nifty File Lists"
 vivid-app,same-name,unsure,,,the candidate is by David Peter via sharkdp; nothing links it to the cask
 vlc-setup,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products; with the candidates of any publisher by what the cask installs: another product that only shares a word or name"
 vlcstreamer,check,other,,,"a product of its own: a separate app, edition or component with no matching install in the other products"
@@ -1190,6 +1216,7 @@ vocaster-hub,check,other,,,"a product of its own: a separate app, edition or com
 vocevista-basic,check,other,,,another product: its cask installs a different app than the other products of this publisher
 vocevista-pro,two-parties,unsure,,,"two firms side by side, nothing makes one the publisher"
 vocevista-video,check,other,,,another product: its cask installs a different app than the other products of this publisher
+voicepeak,check,other,,,with the candidates of the same party: VOICEPEAK is a text-to-speech app; Synthesizer V Studio 2 Pro is another product that only shares a bundle-id vendor
 void,same-name,same,void/void,,"the source of void/void is under GlassDevtools, the cask's publisher Glass Devtools"
 volanta,same-name,unsure,,,the text does not link Volanta to Orbx Simulation Systems
 voodoopad,check,other,,,a product of its own: a different app from the other products of the publisher
@@ -1207,10 +1234,10 @@ waltr-pro,check,other,,,a separate app: WALTR PRO has its own app and purpose
 warsaw,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of any publisher by what the cask installs: Warsaw banking security software; Windows User is unrelated.
 webcatalog,check,same,webcatalog/desktop,,the cask installs the WebCatalog desktop app
 website-watchman,check,other,,,a separate app: Website Watchman has its own app and purpose
-wechat,check,other,,,another product: its cask installs a different app than the other products of this publisher
-wechatwork,check,other,,,another product: its cask installs a different app than the other products of this publisher
+wechat,check,other,,,"another product: its cask installs a different app than the other products of this publisher; with the candidates of the same party: WeChat.app is a messenger; the candidates (ArtHub, Octop, COSCLI, ima) are other products."
+wechatwork,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of the same party: WeChat Work is a business messenger app; the candidates are other products.
 weiyun,check,same,tencent/weiyunapp,,"the same product, Weiyun"
-wetype,check,other,,,another product: its cask installs a different app than the other products of this publisher
+wetype,check,other,,,another product: its cask installs a different app than the other products of this publisher; with the candidates of the same party: WeType is a text input app; the candidates are unrelated Tencent products.
 whatroute,check,other,,,another product: a separate app or tool of its own with no matching product
 whatsapp,same-name,unsure,,,the text does not link WhatsApp LLC to Meta
 whatsyoursign,check,other,,,a product of its own: a different app from the other products of the publisher
@@ -1268,6 +1295,7 @@ zoom,own-product,same,zoom/workplace,,same client as the product of the publishe
 zoom,same-name,other,,,another product: the candidates are phone devices
 zoom-for-it-admins,check,same,zoom/workplace,,"the cask installs the same pkgutil id us.zoom.pkg.videomeeting as the zoom cask of Zoom Workplace, in an IT installer pkg"
 zoom-for-it-admins,close-key,same,zoom,,"Zoom Communications is the Zoom firm, alias zoom-video-communications"
-zoom-m3-edit-and-play,check,other,,,"software for the ZOOM M3 MicTrak recorder, a different product from the Zoom meeting client"
+zoom-m3-edit-and-play,check,other,,,"software for the ZOOM M3 MicTrak recorder, a different product from the Zoom meeting client; with the candidates of the same party: software for the ZOOM M3 MicTrak recorder; ZoomRemoteControl is another product."
 zotero,same-name,same,corporation-for-digital-scholarship/zotero,,"the source of the candidate is under DigitalScholar/Zotero, the cask's publisher"
+zui,check,unsure,,,with the candidates of the same party: Zui and Brim share the brimdata vendor part but the text does not say Zui is the product Brim
 zush,same-name,unsure,,,the text does not link Zush to lirikpro

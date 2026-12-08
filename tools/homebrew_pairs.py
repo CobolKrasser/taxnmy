@@ -3,7 +3,7 @@
 
 A Homebrew product may be a product TAX already has, under another name or at another publisher.
 A reader can only find that when the product in TAX lies next to it: the choice of candidates
-decides what can be found. Three comparisons choose them; the last two over all publishers:
+decides what can be found. Four comparisons choose them; the last three over all publishers:
 
     publisher  every other product of its own publisher
     name       the name of the product (its name, the part of its key, its aliases, the publisher
@@ -13,6 +13,13 @@ decides what can be found. Three comparisons choose them; the last two over all 
                or the package id it removes, in cask.json) is the name of a product in TAX in one of
                those forms, the package part of one of its winget ids ("Fork" of Fork.Fork), or what
                the casks of that product install
+    party      the party behind it (the key, name and aliases of its publisher, with and without
+               words that only say it is a company; the domain of the homepage of its casks; the
+               vendor part of the bundle and package ids they install, "kairos" of com.kairos.duetMac)
+               is the party of another publisher in one of those forms, or the publisher part of a
+               winget id of one of its products ("Tarma" of Tarma.PublishOrPerish): the products of
+               that publisher, or of a publisher with more than fifteen products those that share a
+               word of the name
 
 A name compares as letters and digits only, in lower case. Numbers that are a version or a build
 and words that only name a platform (arm64, mac) fall away from what a cask installs: the package
@@ -22,7 +29,7 @@ against a name alone. A form that more than fifteen products go by ("connect", "
 of them and chooses nothing.
 
 The known pairs (--known: a JSON file of products as they were before they were merged, and the
-product in TAX they are) measure the choice: each pair must be offered, by both comparisons
+product in TAX they are) measure the choice: each pair must be offered, by the comparisons
 together. Turning one comparison off makes the count drop; that shows each one finds pairs the
 others do not.
 
@@ -48,7 +55,7 @@ import sites  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PAGE = sites.value("fillers")["homebrew"]  # where Homebrew describes a cask (referee/sites.yaml, TG4)
-COMPARISONS = ("publisher", "name", "installs")
+COMPARISONS = ("publisher", "name", "installs", "party")
 MANY = 15  # a form that more products than this go by names none of them ("connect", "updater")
 LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 
@@ -60,6 +67,8 @@ converter monitor menubar menu bar new my open inc llc ltd gmbh co corp corporat
 project technologies technology systems installer install setup uninstaller pkg mpkg dmg component
 plugin plugins core main common resources support daemon agent service package packages product
 components engine ui edit com data update updater xpc helpertool shipit vst vst3 au aax clap v2 v3 next""".split())
+# the vendor part of a bundle id that names the tool an app was built with, not its maker
+BUILDERS = {"electron", "github", "install4j", "todesktop", "sparkle", "squirrel", "itch"}
 # words in a file name that only say for which machine it is built
 PLATFORM = set("arm arm64 aarch64 x64 x86 x8664 amd64 intel universal mac macos macosx osx darwin apple silicon".split())
 
@@ -144,6 +153,40 @@ def installs_of(cask: dict) -> list[str]:
     return out
 
 
+def party_forms(key: str, name: str = "", aliases: list | None = None) -> set[str]:
+    """The forms a party goes by: its key, name and aliases, each also without the words that only
+    say it is a company ("NICE Software" is NICE)."""
+    out = set()
+    for n in [key.replace("-", " "), name, *[a.replace("-", " ") for a in aliases or []]]:
+        out |= {census.fold(n), census.fold_company(n)}
+    return {f for f in out if len(f) >= 4 and f not in COMMON}
+
+
+def domain_form(url: str) -> str:
+    """The party a homepage or source shows by its domain: "duetdisplay" of www.duetdisplay.com.
+    None for a site with many owners."""
+    owner = census.owner(url or "") if url else None
+    if not owner or "/" in owner:
+        return ""
+    return census.fold(owner.split(".")[0])
+
+
+def vendor_forms(cask: dict) -> set[str]:
+    """The vendor part of the ids a cask installs or removes: "kairos" of com.kairos.duetMac."""
+    out = set()
+    for x in installs_of(cask):
+        if x.startswith("id:"):
+            parts = x[3:].rstrip("*").split(".")
+            if len(parts) >= 3:
+                out.add(fold(re.sub(r"\d+$", "", parts[1])))
+    return {f for f in out if len(f) >= 4 and f not in COMMON and f not in BUILDERS}
+
+
+def winget_party(ident: str) -> str:
+    """The publisher part of a winget id: Tarma of Tarma.PublishOrPerish."""
+    return fold(ident.split(".")[0]) if "." in ident else ""
+
+
 def install_forms(cask: dict) -> set[str]:
     out = set()
     for x in installs_of(cask):
@@ -160,6 +203,7 @@ class Field:
         self.by_identity = defaultdict(set)  # winget package form or install form -> products
         self.tokens = {}
         self.by_publisher = defaultdict(set)
+        self.by_party = defaultdict(set)  # party form -> publishers
         for p in products:
             toks = tokens_of(p)
             self.tokens[p["key"]] = set(toks)
@@ -175,6 +219,17 @@ class Field:
             for t in toks:
                 for f in install_forms(casks.get(t) or {}):
                     self.by_identity[f].add(p["key"])
+            pub = p.get("publisher", "")
+            forms = party_forms(pub, p.get("publisher_name", ""), p.get("publisher_aliases"))
+            forms.add(domain_form(p.get("publisher_source", "")))
+            for i in p.get("identifiers") or []:
+                if "winget" in i:
+                    forms.add(winget_party(str(i["winget"])))
+            for t in toks:
+                forms |= vendor_forms(casks.get(t) or {})
+            for f in forms:
+                if len(f) >= 4 and f not in COMMON:
+                    self.by_party[f].add(pub)
 
     def candidates(self, product: dict, casks: dict[str, dict], use=COMPARISONS) -> dict[str, str]:
         """The products in TAX to read next to this one, each with why it was chosen."""
@@ -200,8 +255,30 @@ class Field:
                         continue
                     for k in sorted(hits):
                         out.setdefault(k, f"the cask {t} installs {f}")
+        if "party" in use:
+            pub = product.get("publisher", "")
+            forms = party_forms(pub, product.get("publisher_name", ""), product.get("publisher_aliases"))
+            for t in tokens_of(product):
+                c = casks.get(t) or {}
+                forms.add(domain_form(c.get("homepage", "")))
+                forms |= vendor_forms(c)
+            words = {w for w in name_words(product.get("name", "")) if len(w) >= 3}
+            for f in sorted(x for x in forms if len(x) >= 4):
+                others = self.by_party.get(f, set()) - {pub}
+                if len(others) > MANY:
+                    continue
+                for other in sorted(others):
+                    keys = self.by_publisher.get(other, set())
+                    if len(keys) > MANY:
+                        keys = {k for k in keys if words & set(name_words(self.products[k].get("name", "")))}
+                    for k in sorted(keys):
+                        out.setdefault(k, f"the party {f} is also the publisher {other}")
         own = set(tokens_of(product))
         return {k: why for k, why in out.items() if k != product["key"] and not (own & self.tokens.get(k, set()))}
+
+
+def name_words(name: str) -> list[str]:
+    return [w for w in words(name) if w not in COMMON]
 
 
 def tokens_of(product: dict) -> list[str]:
@@ -217,12 +294,15 @@ def load_tax(root: Path = ROOT) -> list[dict]:
     pubs = {}
     for f in (root / "publishers").glob("*.yaml"):
         d = yaml.load(f.read_text(encoding="utf-8"), Loader=LOADER) or {}
-        pubs[d.get("key", f.stem)] = d.get("name", "")
+        pubs[d.get("key", f.stem)] = d
     out = []
     for f in sorted((root / "products").glob("*/*.yaml")):
         d = yaml.load(f.read_text(encoding="utf-8"), Loader=LOADER) or {}
         d.setdefault("publisher", f.parent.name)
-        d["publisher_name"] = pubs.get(d["publisher"], d["publisher"])
+        pub = pubs.get(d["publisher"]) or {}
+        d["publisher_name"] = pub.get("name", d["publisher"])
+        d["publisher_aliases"] = pub.get("aliases") or []
+        d["publisher_source"] = pub.get("source", "")
         out.append(d)
     return out
 
@@ -238,15 +318,17 @@ def offered(known: list[dict], field: Field, casks: dict, use=COMPARISONS) -> li
 
 def measure(known: list[dict], products: list[dict], casks: dict) -> dict[str, int]:
     """The known pairs offered, by both comparisons and by each alone. The field holds the given
-    products, with what a merge left of the known products taken out (their tokens and their keys
-    as aliases), and the known products as they were."""
+    products, with what a merge left of the known products taken out (their tokens, their keys
+    as aliases, and their publishers as aliases of a publisher), and the known products as they were."""
     gone_keys = {k["product"]["key"] for k in known}
     gone_tokens = {t for k in known for t in tokens_of(k["product"])}
+    gone_pubs = {k["product"]["publisher"] for k in known}
     field = []
     for p in products:
         if p["key"] in gone_keys:
             continue
         p = dict(p, aliases=[a for a in p.get("aliases") or [] if a not in gone_keys],
+                 publisher_aliases=[a for a in p.get("publisher_aliases") or [] if a not in gone_pubs],
                  identifiers=[i for i in p.get("identifiers") or [] if str(i.get("homebrew")) not in gone_tokens])
         field.append(p)
     casks = {**casks, **{c["token"]: c for k in known for c in k.get("casks", [])}}
