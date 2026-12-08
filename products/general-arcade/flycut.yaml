@@ -1,5 +1,5 @@
-key: termit/flycut
-publisher: termit
+key: general-arcade/flycut
+publisher: general-arcade
 name: Flycut
 kind: software
 source: https://formulae.brew.sh/cask/flycut
@@ -8,4 +8,5 @@ versions:
 identifiers:
 - homebrew: flycut
   source: https://formulae.brew.sh/cask/flycut
-aliases: []
+aliases:
+- termit/flycut

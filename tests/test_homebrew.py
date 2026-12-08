@@ -414,6 +414,16 @@ class HomebrewTest(unittest.TestCase):
         self.assertEqual(by["loner"].outcome, "taken-in", "another vendor's file it removes does not count")
         self.assertEqual(sorted(got["publishers"]), ["loner"], "a party TAX does not have becomes a new publisher")
 
+    def test_a_framework_a_host_or_a_template_word_is_no_party(self):
+        """A bundle id of a framework (wails), a host (net.sourceforge.…) or a template (com.yourcompany.…)
+        names no party: two casks that share it are not one publisher."""
+        known = homebrew.Known(self.root)
+        known.index_parties([homebrew.Cask(token="rocket", name="Rocket",
+                                           party=("rocketworks", "wails", "sourceforge", "yourcompany", "local"))])
+        self.assertEqual(known.same_party(("rocketworks",)), {"acme"})
+        for form in ("wails", "sourceforge", "yourcompany", "local"):
+            self.assertEqual(known.same_party((form,)), set(), form)
+
     def test_the_code_names_no_site(self):
         code = (REPO / "tools/homebrew.py").read_text()
         self.assertNotIn("brew.sh", code)

@@ -68,7 +68,7 @@ project technologies technology systems installer install setup uninstaller pkg 
 plugin plugins core main common resources support daemon agent service package packages product
 components engine ui edit com data update updater xpc helpertool shipit vst vst3 au aax clap v2 v3 next""".split())
 # the vendor part of a bundle id that names the tool an app was built with, not its maker
-BUILDERS = {"electron", "github", "install4j", "todesktop", "sparkle", "squirrel", "itch"}
+BUILDERS = {"electron", "github", "install4j", "todesktop", "sparkle", "squirrel", "itch", "wails"}
 # words in a file name that only say for which machine it is built
 PLATFORM = set("arm arm64 aarch64 x64 x86 x8664 amd64 intel universal mac macos macosx osx darwin apple silicon".split())
 

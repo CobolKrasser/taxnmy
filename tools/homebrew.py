@@ -158,6 +158,18 @@ def apps_of(cask: dict) -> tuple:
     return tuple(sorted(out))
 
 
+# words a template leaves in a bundle id, or that only say where something runs: no party
+FILLERS = {"yourcompany", "mycompany", "example", "local", "localhost"}
+
+
+def not_a_party() -> set[str]:
+    """The forms that name no party: a framework an app was built with (homebrew_pairs.BUILDERS), a word a
+    template leaves (FILLERS), and a host of the sites with many owners or an owner per path or host
+    (referee/sites.yaml): "sourceforge" of net.sourceforge.aquaskk."""
+    hosts = [*sites.value("owner_in_path"), *sites.value("owner_in_host"), *sites.value("many_owners")]
+    return {census.fold(h.split(".")[0]) for h in hosts} | homebrew_pairs.BUILDERS | FILLERS
+
+
 def github_owner(url: str) -> str:
     """The owner of an address on a site with an owner per path or per host (referee/sites.yaml), folded:
     "aonez" of the releases of aonez/Keka, "foo" of foo.<pages host>. Empty for any other address."""
@@ -308,6 +320,7 @@ class Known:
         the GitHub owner of its source, the publisher part of the winget ids of its products, and the party
         of the casks whose token is on its products (`party_of`)."""
         self.parties: dict[str, set] = defaultdict(set)
+        self.not_a_party = not_a_party()
         for key, p in self.tax.publishers.items():
             for f in homebrew_pairs.party_forms(key, p.get("name", ""), p.get("aliases") or []):
                 self.parties[f].add(key)
@@ -323,7 +336,8 @@ class Known:
 
     def same_party(self, forms) -> set[str]:
         """The publishers in TAX that are the party these forms show (`party_of`)."""
-        return {pub for f in forms for pub in getattr(self, "parties", {}).get(f, ())}
+        skip = getattr(self, "not_a_party", set())
+        return {pub for f in forms if f not in skip for pub in getattr(self, "parties", {}).get(f, ())}
 
     def publisher(self, homepage: str) -> tuple[str | None, str]:
         """(the publisher of the domain of the homepage, the owner as the address shows it)."""
