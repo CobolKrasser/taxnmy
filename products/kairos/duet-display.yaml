@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: Kairos.DuetDisplay
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Kairos/DuetDisplay
-aliases: []
+- homebrew: duet
+  source: https://formulae.brew.sh/cask/duet
+aliases:
+- duet/duet

@@ -30,9 +30,12 @@ the publisher, the other products in `new` included.
 
 You get one Homebrew product with its publisher (`publisher`, `publisher_name`,
 `publisher_source`) and `candidates`: products of any publisher whose name, or publisher plus name,
-overlaps with it, whose name or winget id is what its casks install, or whose casks install the
-same (key, name, publisher_name, source, identifiers, aliases, casks, and the `overlap`: why it was
-chosen). A candidate of the same publisher is judged as under kind `publisher`.
+overlaps with it, whose name or winget id is what its casks install, whose casks install the
+same, or whose publisher looks like the same party (the same name, the domain of the homepage, the
+vendor part of a bundle id such as `kairos` of `com.kairos.duetMac`, or the publisher part of a
+winget id) (key, name, publisher_name, publisher_source, source, identifiers, aliases, casks, and the
+`overlap`: why it was chosen). A party that looks the same is no proof of one product: the product
+itself must be the same. A candidate of the same publisher is judged as under kind `publisher`.
 
 - `same` with `key`: the casks install that very product, and the two publishers are one maker as
   far as the text shows: a brand and its firm, a former name, the product named after the firm.
