@@ -44,6 +44,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import keyrule  # noqa: E402
+import lint  # noqa: E402
 import sites  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -84,6 +85,7 @@ class Data:
         self.keys: dict[str, str] = {}             # product key or alias -> product key
         self.owner: dict[str, str] = {}            # product key -> its publisher (a brand may lead the key)
         self.names: dict[str, set] = defaultdict(set)  # folded name -> product keys
+        self.aliases: dict[str, list] = defaultdict(list)  # product key -> its aliases
         for path in sorted((root / "products").glob("*/*.yaml")):
             p = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
             key = p.get("key")
@@ -92,6 +94,7 @@ class Data:
             self.owner[key] = p.get("publisher") or key.split("/")[0]
             for k in [key, *(p.get("aliases") or [])]:
                 self.keys.setdefault(str(k), key)
+            self.aliases[key] = [str(a) for a in p.get("aliases") or []]
             for n in [p.get("name", ""), key.split("/")[-1], *(str(a).split("/")[-1] for a in p.get("aliases") or [])]:
                 if census.fold(n):
                     self.names[census.fold(n)].add(key)
@@ -182,6 +185,12 @@ def outcomes(question: list[dict], answers: dict, data: Data) -> list[dict]:
             if row is not first:
                 row["outcome"] = "alias"
     add_aliases(rows, data)
+    for row in rows:
+        # A version is no alias (TAX-98): the key or an alias of the product with a version after it, as the
+        # lint reads a version (Windows 11 version 24H2, SINAMICS S200 V6.4).
+        if row["alias"] and any(lint.version_in_alias(base, row["alias"], row["kind"])
+                                for base in [row["key"], *data.aliases.get(row["key"], [])] if base.count("/") == 1):
+            row["alias"] = ""
     return rows
 
 
