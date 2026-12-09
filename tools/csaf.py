@@ -337,6 +337,13 @@ class Tax:
                 if part:
                     self.earlier[(page, part)].add(key)
                 self.earlier[(page, key.split("/", 1)[-1])].add(key)
+        # The keys a TP6 round took out as a service (vulregel 7): a next round does not take them in again.
+        self.removed: dict[str, str] = {}
+        for f in sorted((root / "referee/import").glob("*tp6*.csv")):
+            with f.open(encoding="utf-8", newline="") as fh:
+                for r in csv.DictReader(fh, delimiter=";"):
+                    if (r.get("outcome") or "") == "removed" and r.get("key"):
+                        self.removed.setdefault(r["key"], f.name)
         self.by_name: dict[str, set[str]] = defaultdict(set)  # every publisher a form of a name can be
         for pub, p in self.census.publishers.items():
             for n in [pub, p.get("name") or "", *(p.get("aliases") or [])]:
@@ -503,6 +510,11 @@ def plan(docs, root: Path = ROOT, data: dict | None = None, dictionary: dict | N
         if have:
             for item, _, _ in members:
                 _set(item, "in-tax", VERSION, have)
+            continue
+        if key in tax.removed:
+            for item, _, _ in members:
+                _set(item, "apart", f"TP6: taken out as a service whose provider decides the version "
+                                    f"(referee/import/{tax.removed[key]})", key)
             continue
         kind, rule = kind_of(es, clean, item0.vendor, dictionary)
         given = [kinds[(i.vendor, i.name)] for i, _, _ in members if (i.vendor, i.name) in kinds]

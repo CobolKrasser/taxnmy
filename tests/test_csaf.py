@@ -121,6 +121,17 @@ class CsafTest(unittest.TestCase):
             self.assertEqual(by[(COORD, vendor, name)].outcome, "apart", vendor)
         self.assertIn("several vendors", by[(COORD, "Alpha, Beta, Gamma", "Box")].reason)
 
+    def test_a_service_taken_out_is_not_taken_in_again(self):
+        write(self.root, "referee/import/tp6-2026-12-09.csv",
+              "key;outcome;value;reason;quote;source\nacme/router-9;removed;;TP6: a service;;\n"
+              "acme/agent;product;;product: an agent;;\n")
+        got, by = self.run_round()
+        item = by[(VENDOR, "Acme Corp", "Router 9")]
+        self.assertEqual((item.outcome, item.product), ("apart", "acme/router-9"))
+        self.assertIn("TP6", item.reason)
+        self.assertNotIn("acme/router-9", got["products"])
+        self.assertIn("acme/agent", got["products"], "only a key the round took out stays out")
+
     def test_the_kind_of_an_ai_run_only_where_no_rule_gives_one(self):
         kinds_csv = self.tmp / "kinds.csv"
         kinds_csv.write_text("nr,vendor,name,kind,why\n1,Acme Corp,Mystery,device,a box\n"
