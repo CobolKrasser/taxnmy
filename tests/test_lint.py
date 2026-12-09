@@ -107,6 +107,19 @@ class LintTest(unittest.TestCase):
                 self.assertIn("'Example'", found[0].message)
             (self.root / rel).unlink()
 
+    def test_tp5_an_alias_of_a_publisher_that_is_a_common_word_is_a_signal(self):
+        """TAX-96, criterion 5: a publisher alias that is one common word and no word of the name is a signal on
+        that alias; a word of the name, a key of more words and a word not in the list are not."""
+        rel = "publishers/kairos.yaml"
+        for aliases, hits in ((["duet"], ["duet"]), (["kairos"], []), (["duet-display"], []), (["kairosoft"], []),
+                              (["kairos-inc", "signal"], ["signal"])):
+            self.write(rel, "key: kairos\nname: Kairos\nsource: https://example.com/\naliases:\n" +
+                       "".join(f"- {a}\n" for a in aliases))
+            found = [f for f in self.run_lint() if f.rule == "TP5" and f.file == rel]
+            self.assertEqual([(f.level, f.message.split("'")[1]) for f in found], [("signal", a) for a in hits], aliases)
+            self.assertEqual([f.line for f in found], [5 + aliases.index(a) for a in hits], aliases)
+        (self.root / rel).unlink()
+
     def test_tp3_a_region_in_a_product_name_is_a_signal(self):
         """TAX-98, criterion 5: a changed product whose name carries a region gets one signal on its name; the
         whole dataset has been judged and gets none."""

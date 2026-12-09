@@ -140,6 +140,9 @@ products/example/bad.yaml:5: TE1: 'kind' is a required property
 - A **TP3 signal** (a region in the name of a new or changed product, such as "(EU)" or "China", or an
   alias that is its key or another alias with a version, such as `-sp1` or `-8u312`) does not reject it
   either. A regional edition of a model is an alias of the model, and a version is no alias at all.
+- A **TP5 signal** on a publisher alias that is one common word and no word of the publisher's name
+  (such as `duet` on Kairos) does not reject it either. Such a word is often the name of a product, and
+  the next publisher of that name would land there; a person judges whether it is a name of the party.
 - A **TV3 signal** (a key or a domain one or two characters from an existing one, or the same once
   characters that look alike are read as one) does not reject it either, but the proposal is parked
   for a person. So is a change that replaces a code of an existing product (TV5).

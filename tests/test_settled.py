@@ -227,6 +227,54 @@ class SettledTest(unittest.TestCase):
         self.assertIn("peter-s", next(n for n in got["names"] if n.id == "trimmer").reason)
         self.assertFalse((self.root / "products/steipe/trimmer.yaml").exists())
 
+    def pair_case(self, casks, read, existing=()):
+        """Publishers alpha and beta in TAX, `existing` products with a token, the casks and the verdicts of a round."""
+        for key in ("alpha", "beta"):
+            write(self.root, f"publishers/{key}.yaml", f"key: {key}\nname: {key}\nsource: https://{key}.example/\naliases: []\n")
+            write(self.root, f"products/{key}/base.yaml", product(f"{key}/base", "Base"))
+        for key, name, token in existing:
+            write(self.root, f"products/{key}.yaml", product(
+                key, name, f"identifiers:\n- homebrew: {token}\n  source: {BREW}{token}\n"))
+        gh = lambda owner, repo: f"https://github.com/{owner}/{repo}/releases/download/1/{repo}.dmg"
+        write(self.tmp, "cask.json", json.dumps([{"token": t, "name": [t.title()], "homepage": f"https://github.com/{o}/{t}",
+                                                 "url": gh(o, t)} for t, o in casks]))
+        table(self.root, settled.LISTS["B"][0], [
+            ["token", "outcome", "reason", "product", "name", "homepage", "page"],
+            *[[t, "apart", "x", "", t.title(), f"https://github.com/{o}/{t}", BREW + t] for t, o in casks]])
+        table(self.tmp, "read.csv", [READ[0], *read])
+        return self.run_round()
+
+    def test_a_new_publisher_and_a_product_at_a_publisher_in_tax_in_one_round(self):
+        """Case A: one cask goes to alpha, one of the same GitHub owner makes a new publisher in the same round."""
+        got, by = self.pair_case([("lantern", "xowner"), ("compass", "xowner")],
+                                 [["B", "lantern", "existing-publisher", "", "alpha", ""],
+                                  ["B", "compass", "new-publisher", "", "", "xowner"]])
+        self.assertLess(sum(by[t][0] != "apart" for t in ("lantern", "compass")), 2)
+        self.assertIn("Pairs of publishers that would share a party form after this round and did not before: 1.",
+                      got["report"])
+
+    def test_two_products_at_two_publishers_in_tax_in_one_round(self):
+        """Case B: two casks of one GitHub owner go to alpha and to beta in the same round."""
+        got, by = self.pair_case([("lantern", "yowner"), ("compass", "yowner")],
+                                 [["B", "lantern", "existing-publisher", "", "alpha", ""],
+                                  ["B", "compass", "existing-publisher", "", "beta", ""]])
+        self.assertEqual([by[t][0] for t in ("lantern", "compass")], ["apart", "apart"])
+        self.assertIn("alpha / beta: yowner", got["report"])
+        self.assertFalse((self.root / "products/alpha/lantern.yaml").exists())
+
+    def test_a_token_on_a_product_in_tax(self):
+        """A token on a product in TAX whose GitHub owner is that of another publisher's product."""
+        got, by = self.pair_case([("canario", "zowner"), ("river", "zowner")],
+                                 [["B", "river", "existing-product", "alpha/river", "", ""]],
+                                 existing=[("beta/canario", "Canario", "canario"), ("alpha/river", "River", "river-old")])
+        self.assertEqual(by["river"][0], "apart")
+        self.assertIn("alpha / beta: zowner", got["report"])
+        self.assertNotIn("homebrew: river\n", (self.root / "products/alpha/river.yaml").read_text())
+
+    def test_a_round_that_makes_no_pair_reports_none(self):
+        got, _ = self.run_round()
+        self.assertIn("did not before: 0.", got["report"])
+
     def test_a_second_round_changes_nothing(self):
         self.run_round()
         before = {p: p.read_bytes() for p in self.root.rglob("*") if p.is_file()}
