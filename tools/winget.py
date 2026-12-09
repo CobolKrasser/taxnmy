@@ -259,11 +259,15 @@ def guard(products: dict, publishers: dict, root: Path = ROOT, extend: dict | No
     """The lint on everything the round writes, against TAX. Only an error stops a file (basic logic,
     TAX-19): its products are set apart with that finding, and so is every product of a publisher whose
     file has one. A signal (TV3, TK3, TK4) stays a signal, for a person. Repeated until the lint finds
-    no error. Returns the findings that set something apart."""
+    no error. A new publisher left without a product is not written. Returns the findings that set
+    something apart."""
     data = data or lint.Dataset(root, detailed=set())
     extend = extend if extend is not None else {}
     apart = []
     while True:
+        used = {p.publisher for p in products.values()}
+        for pub in [k for k in publishers if k not in used]:  # a new publisher without a new product: none
+            del publishers[pub]
         files = files_of(products, publishers, extend, root)
         found = data.check(report=set(files), overrides=files)
         hit: dict[str, lint.Finding] = {}
