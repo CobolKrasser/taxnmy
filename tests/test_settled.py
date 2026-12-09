@@ -1,6 +1,7 @@
 """Names of the apart lists that readers placed alike: tools/settled.py on a small made-up dataset."""
 
 import csv
+import json
 import shutil
 import sys
 import tempfile
@@ -47,6 +48,9 @@ READ = [
     ["B", "brush", "new-publisher", "", "", "acme-labs"],              # a key close to a key in TAX
     ["B", "nib", "new-publisher", "", "", "other"],                    # no https homepage
     ["B", "gone", "existing-product", "acme/nothing", "", ""],         # a key TAX does not have
+    ["B", "itraffic", "new-publisher", "", "", "foamzou"],             # the party of a publisher in TAX
+    ["B", "tinkerer", "new-publisher", "", "", "guiapps"],             # no id of its own, but the next cask
+    ["B", "vbuddy", "new-publisher", "", "", "guiapps"],               # of its publisher shows the party
     ["C", "Acme.Rocket", "same", "acme/rocket", "acme", ""],           # TAX has the id there already
     ["C", "Acme.Glider", "same", "acme/glider", "acme", ""],           # the product gets the id
     ["C", "Acme.Zi", "same", "", "acme", ""],                          # a name outside the Latin script
@@ -85,6 +89,9 @@ class SettledTest(unittest.TestCase):
                               ("brush", "Brush", "https://github.com/acme-labs/brush"),
                               ("nib", "Nib", "http://github.com/other/nib"),
                               ("gone", "Gone", "https://github.com/acme/gone"),
+                              ("itraffic", "ITraffic", "https://github.com/foamzou/itraffic"),
+                              ("tinkerer", "Tinkerer", "https://github.com/guiapps/tinkerer"),
+                              ("vbuddy", "VBuddy", "https://github.com/guiapps/vbuddy"),
                               ("stays", "Stays", "https://github.com/acme/stays")]]])
         table(self.root, settled.LISTS["C"][0], [
             ["winget_id", "outcome", "reason", "product", "publisher", "name", "page"],
@@ -100,13 +107,30 @@ class SettledTest(unittest.TestCase):
             ["1", "csaf", CSAF, "Acme", "Acme Drill Series (with a long explanation)", "", "taken-in", "", "acme/drill-press"],
             ["2", "csaf", CSAF, "Acme", "Panels D and E of every kind", "", "taken-in", "", "acme/hammer"],
             ["3", "csaf", CSAF, "Acme", "Acme Glider unit with a long explanation", "", "in-tax", "", "acme/glider"]])
+        write(self.root, "publishers/foam.yaml", "key: foam\nname: foam\nsource: https://foam.example/\naliases: []\n")
+        write(self.root, "products/foam/media-get.yaml", product(
+            "foam/media-get", "media-get", f"identifiers:\n- winget: foamzou.media-get\n  source: {WINGET}media-get\n"))
+        write(self.root, "publishers/gui-rambo.yaml", "key: gui-rambo\nname: Gui Rambo\nsource: https://cleanup.example/\naliases: []\n")
+        write(self.root, "products/gui-rambo/cleanup.yaml", product(
+            "gui-rambo/cleanup", "Cleanup", f"identifiers:\n- homebrew: cleanup\n  source: {BREW}cleanup\n"))
+        zap = lambda ident: [{"zap": [{"trash": [f"~/Library/Preferences/{ident}.plist"]}]}]
+        write(self.tmp, "cask.json", json.dumps([
+            {"token": "cleanup", "name": ["Cleanup"], "homepage": "https://cleanup.example/",
+             "url": "https://cleanup.example/c.dmg", "artifacts": zap("codes.rambo.Cleanup")},
+            {"token": "tinkerer", "name": ["Tinkerer"], "homepage": "https://github.com/guiapps/tinkerer",
+             "url": "https://github.com/guiapps/tinkerer/releases/download/1/t.zip"},
+            {"token": "vbuddy", "name": ["VBuddy"], "homepage": "https://github.com/guiapps/vbuddy",
+             "url": "https://github.com/guiapps/vbuddy/releases/download/1/v.dmg", "artifacts": zap("codes.rambo.VBuddy")},
+            {"token": "itraffic", "name": ["ITraffic"], "homepage": "https://github.com/foamzou/itraffic",
+             "url": "https://github.com/foamzou/itraffic/releases/download/v1/i.dmg"}]))
         table(self.tmp, "read.csv", READ)
 
     def tearDown(self):
         shutil.rmtree(self.tmp)
 
     def run_round(self, write=True):
-        got = settled.run(self.tmp / "read.csv", self.tmp / "out", self.root, write, [self.tmp / "earlier.csv"])
+        got = settled.run(self.tmp / "read.csv", self.tmp / "out", self.root, write, [self.tmp / "earlier.csv"],
+                          self.tmp / "cask.json")
         return got, {n.id: (n.outcome, n.product) for n in got["names"]}
 
     def test_the_outcomes(self):
@@ -118,6 +142,11 @@ class SettledTest(unittest.TestCase):
         self.assertEqual(by["brush"][0], "apart")
         self.assertEqual(by["nib"][0], "apart")
         self.assertEqual(by["gone"][0], "apart")
+        self.assertEqual(by["itraffic"][0], "apart",
+                         "the GitHub owner of its download is the publisher part of a winget id in TAX")
+        self.assertIn("foam", got["names"][[n.id for n in got["names"]].index("itraffic")].reason)
+        self.assertEqual((by["tinkerer"][0], by["vbuddy"][0]), ("apart", "apart"),
+                         "the bundle id of one cask of a new publisher holds all its casks apart")
         self.assertEqual(by["Acme.Rocket"], ("in-tax", "acme/rocket"))
         self.assertEqual(by["Acme.Glider"], ("in-tax", "acme/glider"))
         self.assertEqual(by["Acme.Zi"][0], "apart")
@@ -145,13 +174,15 @@ class SettledTest(unittest.TestCase):
         self.assertEqual(glider["identifiers"], [{"winget": "Acme.Glider", "source": WINGET + "Glider"}])
         self.assertFalse((self.root / "publishers/acme-labs.yaml").exists())
         self.assertFalse((self.root / "publishers/other.yaml").exists())
+        self.assertFalse((self.root / "publishers/foamzou.yaml").exists(), "no second key for a party in TAX")
+        self.assertFalse((self.root / "publishers/guiapps.yaml").exists())
 
     def test_a_name_that_went_in_leaves_its_apart_list(self):
         self.run_round()
         def ids(group):
             with (self.root / settled.LISTS[group][0]).open(encoding="utf-8", newline="") as f:
                 return [settled.list_id(group, r) for r in csv.DictReader(f)]
-        self.assertEqual(ids("B"), ["brush", "nib", "gone", "stays"])
+        self.assertEqual(ids("B"), ["brush", "nib", "gone", "itraffic", "tinkerer", "vbuddy", "stays"])
         self.assertEqual(ids("C"), ["Acme.Zi"])
         self.assertEqual(ids("D"), ["Acme | Acme Drill Series (with a long explanation)",
                                     "Acme | Panels D and E of every kind",

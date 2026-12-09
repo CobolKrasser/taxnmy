@@ -1,5 +1,5 @@
-key: insidegui/virtualbuddy
-publisher: insidegui
+key: gui-rambo/virtualbuddy
+publisher: gui-rambo
 name: VirtualBuddy
 kind: software
 source: https://formulae.brew.sh/cask/virtualbuddy
@@ -8,4 +8,5 @@ versions:
 identifiers:
 - homebrew: virtualbuddy
   source: https://formulae.brew.sh/cask/virtualbuddy
-aliases: []
+aliases:
+- insidegui/virtualbuddy

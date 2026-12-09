@@ -384,6 +384,46 @@ class HomebrewTest(unittest.TestCase):
         self.assertEqual(homebrew.publisher_name("Team", words), "Team", "a name that is only such a word stays")
         self.assertEqual(homebrew.publisher_name("Rocket Team", {}), "Rocket Team", "no words, no change")
 
+    def test_no_new_publisher_for_a_party_in_tax(self):
+        """The party behind a cask (the GitHub owner of its download, the vendor of its bundle id) finds the
+        publisher in TAX that the casks of its products show, before a second key for it is made (TP5)."""
+        write(self.root, "publishers/aone.yaml", "key: aone\nname: aONe\nsource: https://www.keka.example/\naliases: []\n")
+        write(self.root, "products/aone/keka.yaml", "key: aone/keka\npublisher: aone\nname: Keka\nkind: software\n"
+              "source: https://www.keka.example/\nversions:\n  source: https://www.keka.example/notes\n"
+              "identifiers:\n- homebrew: keka\n  source: https://brew.example/keka\naliases: []\n")
+        quit = lambda ident: {"artifacts": [{"uninstall": [{"quit": ident}]}]}
+        self.casks.write_text(json.dumps([
+            cask("keka", "Keka", "https://www.keka.example/", url="https://github.com/aonez/Keka/releases/download/1/Keka.dmg",
+                 **quit("com.aone.keka")),
+            cask("kekahelper", "Keka Helper", "https://helper.example/", url="https://github.com/aonez/helper/releases/download/1/h.zip"),
+            cask("unzipper", "Unzipper", "https://unzip.example/", url="https://unzip.example/u.dmg", **quit("com.aone.unzipper")),
+            cask("zapper", "Zapper", "https://zap.example/", url="https://zap.example/z.dmg",
+                 artifacts=[{"zap": [{"trash": ["~/Library/Preferences/com.aone.Zapper.plist"]}]}]),
+            cask("loner", "Loner", "https://loner.example/", url="https://github.com/loner/loner/releases/download/1/l.dmg",
+                 artifacts=[{"zap": [{"trash": ["~/Library/Preferences/com.aone.Keka.plist"]}]}])]))
+        path = self.found([{"homepage": h, "status": "found", "publisher": p, "quote": f"by {p}"}
+                           for h, p in [("https://helper.example/", "aonez"), ("https://unzip.example/", "Unzip Works"),
+                                        ("https://zap.example/", "Zap Works"),
+                                        ("https://loner.example/", "Loner")]])
+        got = homebrew.run(self.casks, self.tmp / "out", self.root, found=path)
+        by = {c.token: c for c in got["casks"]}
+        self.assertEqual(by["kekahelper"].outcome, "apart", "the GitHub owner of its download is the owner of a cask of aONe")
+        self.assertIn("aone", by["kekahelper"].reason)
+        self.assertEqual(by["unzipper"].outcome, "apart", "the vendor of its bundle id is the vendor of a cask of aONe")
+        self.assertEqual(by["zapper"].outcome, "apart", "the vendor of its own bundle id in the files it removes")
+        self.assertEqual(by["loner"].outcome, "taken-in", "another vendor's file it removes does not count")
+        self.assertEqual(sorted(got["publishers"]), ["loner"], "a party TAX does not have becomes a new publisher")
+
+    def test_a_framework_a_host_or_a_template_word_is_no_party(self):
+        """A bundle id of a framework (wails), a host (net.sourceforge.…) or a template (com.yourcompany.…)
+        names no party: two casks that share it are not one publisher."""
+        known = homebrew.Known(self.root)
+        known.index_parties([homebrew.Cask(token="rocket", name="Rocket",
+                                           party=("rocketworks", "wails", "sourceforge", "yourcompany", "local"))])
+        self.assertEqual(known.same_party(("rocketworks",)), {"acme"})
+        for form in ("wails", "sourceforge", "yourcompany", "local"):
+            self.assertEqual(known.same_party((form,)), set(), form)
+
     def test_the_code_names_no_site(self):
         code = (REPO / "tools/homebrew.py").read_text()
         self.assertNotIn("brew.sh", code)

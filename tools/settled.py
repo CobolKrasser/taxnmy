@@ -21,6 +21,9 @@ the same file changes nothing in the dataset.
 What a round does not decide stays apart, with its reason in the outcome:
 
   - a key, a publisher key or a name that gives no key (TK2), or a key TAX does not have;
+  - a new publisher whose party is a publisher in TAX: the GitHub owner of the download or homepage, or
+    the vendor of its bundle ids (--casks), as the casks of the products of that publisher, its source, its
+    key, name or alias, or the winget ids of its products show it (TP5);
   - a new publisher whose key is close to a key in TAX (one publisher or two is a check by hand), or
     whose homepage is no https address (TE1);
   - a cask or a package that TAX has on another product than the readers named;
@@ -36,7 +39,7 @@ TAX is the name, or gets its token or id), no-product, or apart. A name that is 
 product leaves its apart list (--lists); a name that stays apart stays on it.
 
     python tools/settled.py --read referee/import/apart-2026-12-08-read.csv \
-        --earlier referee/import/apart-2026-11-24.csv --out OUT [--write]
+        --earlier referee/import/apart-2026-11-24.csv --casks cask.json --out OUT [--write]
 """
 
 from __future__ import annotations
@@ -54,6 +57,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import homebrew  # noqa: E402
+import homebrew_pairs  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
 
@@ -134,9 +138,11 @@ def with_identifier(text: str, kind: str, value: str, source: str) -> str:
 
 
 class Round:
-    def __init__(self, root: Path, names: list[Name], earlier: dict[str, str]):
+    def __init__(self, root: Path, names: list[Name], earlier: dict[str, str], casks: dict | None = None):
         self.root, self.names, self.earlier = root, names, earlier
+        self.casks = casks or {}  # cask.json of Homebrew by token: the party behind a cask (homebrew.party_of)
         self.known = homebrew.Known(root)
+        self.known.index_parties([homebrew.Cask(token=t, name="", party=homebrew.party_of(c)) for t, c in self.casks.items()])
         self.tax = self.known.tax
         self.lists = read_lists(root)
         self.winget: dict[str, str] = {}  # winget id -> key of its product
@@ -181,7 +187,8 @@ class Round:
         if row is None:
             n.set("apart", "it stands on no apart list of Homebrew")
             return
-        c = homebrew.Cask(token=n.id, name=row["name"], homepage=row["homepage"])
+        raw = self.casks.get(n.id) or {"homepage": row["homepage"]}
+        c = homebrew.Cask(token=n.id, name=row["name"], homepage=row["homepage"], party=homebrew.party_of(raw))
         self.of_cask[n.id] = n
         if n.verdict == "existing-product":
             key = self.product(n.key)
@@ -213,6 +220,11 @@ class Round:
             self.place(n, c, have)
             return
         if pub not in self.publishers:
+            party = self.known.same_party(c.party)
+            if party:  # the party behind it is a publisher in TAX: no second key for it (TP5)
+                n.set("apart", "the party behind it (its GitHub owner or bundle id) is a publisher in TAX, so a new "
+                               "publisher is a check by hand: " + ", ".join(sorted(party)[:3]))
+                return
             same = self.without_words.get(pub, [])
             near = [k for k in self.tax.publishers if pub.startswith(k + "-") or k.startswith(pub + "-")]
             if same or near:
@@ -359,6 +371,9 @@ class Round:
         for n in self.names:
             {"B": self.cask, "C": self.package, "D": self.advisory_name}.get(
                 n.group, lambda n: n.set("apart", f"a group this round does not know: {n.group}"))(n)
+        for c in homebrew.withdraw_parties(self.known, self.publishers, self.products, self.extend):
+            n = self.of_cask[c.token]
+            n.set(c.outcome, c.reason)
         self.guard()
 
     # ---------------------------------------------------------------- files
@@ -440,9 +455,10 @@ def report(names: list[Name], r: Round) -> str:
     return "\n".join(lines) + "\n"
 
 
-def run(read_path: Path, out: Path, root: Path = ROOT, write: bool = False, earlier: list[Path] = ()) -> dict:
+def run(read_path: Path, out: Path, root: Path = ROOT, write: bool = False, earlier: list[Path] = (),
+        casks: Path | None = None) -> dict:
     names = read(read_path)
-    r = Round(root, names, read_earlier(list(earlier)))
+    r = Round(root, names, read_earlier(list(earlier)), homebrew_pairs.load_casks(casks) if casks else None)
     r.run()
     files = r.files()
     files.update(off_lists(root, names))
@@ -465,11 +481,13 @@ def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     p.add_argument("--read", required=True, help="the verdicts of the readers, one line per name (CSV)")
     p.add_argument("--earlier", nargs="*", default=[], help="outcome files of earlier rounds over the CSAF names")
+    p.add_argument("--casks", help="cask.json of Homebrew: a new publisher is first sought by the party behind a cask")
     p.add_argument("--out", required=True)
     p.add_argument("--root", default=str(ROOT))
     p.add_argument("--write", action="store_true", help="write into the dataset (else OUT/data)")
     a = p.parse_args(argv)
-    got = run(Path(a.read), Path(a.out), Path(a.root), a.write, [Path(e) for e in a.earlier])
+    got = run(Path(a.read), Path(a.out), Path(a.root), a.write, [Path(e) for e in a.earlier],
+              Path(a.casks) if a.casks else None)
     print(got["report"], end="")
     return 0
 
