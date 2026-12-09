@@ -559,6 +559,22 @@ def check_unique_all(records: list, kind: str, findings: list, wanted) -> None:
                         f"{what} {value!r} has the same words as {', '.join(others)} in another order; "
                         "the referee checks with TP3 whether this is a product of its own", "signal"))
 
+    # The same product part under two publishers, for what is no device: a signal for TK3 (TAX-97).
+    # Devices are left out: the same model name at two makers is mostly two devices.
+    parts: dict[str, list] = {}
+    for rec in records:
+        if rec.data.get("kind") != "device" and rec.data["key"].count("/") == 1:
+            parts.setdefault(rec.data["key"].split("/")[1], []).append(rec)
+    for part, recs in sorted(parts.items()):
+        if len({r.data["key"].split("/")[0] for r in recs}) < 2:
+            continue
+        for rec in recs:
+            if wanted(rec):
+                others = ", ".join(sorted(r.data["key"] for r in recs if r is not rec))
+                findings.append(Finding(rec.file, rec.line("key"), "TK3",
+                                        f"the name {part!r} is also a product of another publisher: {others}; "
+                                        "the referee checks with TP3 whether this is one product", "signal"))
+
     codes: dict[tuple, list] = {}
     for rec in records:
         for i, ident in enumerate(rec.data.get("identifiers", [])):

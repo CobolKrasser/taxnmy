@@ -653,6 +653,29 @@ class LintTest(unittest.TestCase):
                    PRODUCT.replace("synology/ds224-plus", "acme/5430-rugged").replace("publisher: synology", "publisher: acme").replace("name: DS224+", "name: 5430 Rugged"))
         self.assertEqual(self.run_lint(), [])
 
+    def _at(self, publisher, product, kind):
+        self.write(f"publishers/{publisher}.yaml",
+                   PUBLISHER.replace("synology", publisher).replace("name: Synology\n", f"name: {publisher.title()}\n"))
+        self.write(f"products/{publisher}/{product}.yaml",
+                   PRODUCT.replace("synology/ds224-plus", f"{publisher}/{product}").replace("publisher: synology", f"publisher: {publisher}")
+                   .replace("name: DS224+", f"name: {product.title()}").replace("kind: device", f"kind: {kind}"))
+
+    def test_s3_same_name_at_two_publishers_is_a_signal_for_software(self):
+        """TAX-97: the same product part under two publishers, for software, is a signal on both (TK3)."""
+        self._at("acme", "inssider", "software")
+        self._at("zeta", "inssider", "software")
+        found = self.run_lint()
+        self.assertEqual({(f.file, f.line, f.rule, f.level) for f in found}, {
+            ("products/acme/inssider.yaml", 1, "TK3", "signal"),
+            ("products/zeta/inssider.yaml", 1, "TK3", "signal"),
+        })
+        self.assertIn("zeta/inssider", [f for f in found if f.file.startswith("products/acme")][0].message)
+
+    def test_s3_same_name_at_two_publishers_is_no_signal_for_devices(self):
+        self._at("acme", "p20", "device")
+        self._at("zeta", "p20", "device")
+        self.assertEqual(self.run_lint(), [])
+
     def test_s3_extra_word_is_not_other_order(self):
         self._product("ds224-plus", "DS224+")
         self._product("ds224-plus-ii", "DS224+ II")

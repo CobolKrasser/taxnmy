@@ -3,6 +3,7 @@ publisher: rws
 name: Trados Studio
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Trados/TradosStudio/2022
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Trados/TradosStudio/2021
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Trados/TradosStudio/2022
 identifiers:
@@ -10,5 +11,10 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Trados/TradosStudio/2022
 - winget: Trados.TradosStudio.2024
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Trados/TradosStudio/2024
+- winget: Trados.TradosStudio.2021
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Trados/TradosStudio/2021
 aliases:
 - sdl-limited-a-part-of-the-rws-holdings-plc-group/trados-studio
+- rws/sdl-trados-studio-sr2
+- sdl/sdl-trados-studio-sr2
+- sdl/trados-studio-sr2

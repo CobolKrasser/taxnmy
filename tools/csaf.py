@@ -28,6 +28,9 @@ the address as a source, has the same name and a publisher the vendor can be (it
 form of the vendor) is the one a round took in earlier: in-tax, under the key it has.
 A product whose key is the key or an alias of a product in TAX with a version after it (as the lint
 reads a version, TAX-98) is that product: in-tax, and it adds no alias, since a version is no alias.
+A name that has an outcome in a file of referee/import/ (as tools/outcomes.py reads it: apart, a duplicate,
+placed on another product) gets no new file: apart, with that file in the reason (TAX-97). Only the names
+of a key that have no outcome there make its product.
 
 A publisher TAX knows keeps its key and its source (criterion 7); a new one gets the CSAF address as its
 source. A publisher of a product taken in gets the CSAF address as a source for machines only when the
@@ -67,6 +70,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
+import outcomes  # noqa: E402
 import winget  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -344,6 +348,7 @@ class Tax:
                 for r in csv.DictReader(fh, delimiter=";"):
                     if (r.get("outcome") or "") == "removed" and r.get("key"):
                         self.removed.setdefault(r["key"], f.name)
+        self.outcomes = outcomes.Outcomes(root)  # names a reader, the referee or a person decided on (TAX-97)
         self.by_name: dict[str, set[str]] = defaultdict(set)  # every publisher a form of a name can be
         for pub, p in self.census.publishers.items():
             for n in [pub, p.get("name") or "", *(p.get("aliases") or [])]:
@@ -436,6 +441,9 @@ AI_RULE = "R11 the kind an AI run gave (the PO, 23 November 2026)"
 EARLIER = ("TAX has it from this fill source already: a product names the same page, has the same name and a "
            "publisher the vendor can be (TAX-64): no new file")
 
+SETTLED = ("the name has an outcome in an outcome file already: a next round writes no new file for it "
+           "(TAX-97)")
+
 VERSION = ("its key is the key or an alias of a product in TAX with a version after it: a version is no product "
            "and no alias (TP3, TK2, TAX-98): no new file")
 
@@ -516,6 +524,16 @@ def plan(docs, root: Path = ROOT, data: dict | None = None, dictionary: dict | N
                 _set(item, "apart", f"TP6: taken out as a service whose provider decides the version "
                                     f"(referee/import/{tax.removed[key]})", key)
             continue
+        held = {id(i): tax.outcomes.of(i.vendor, i.name) for i, _, _ in members}
+        for item, _, _ in members:
+            if held[id(item)]:
+                _set(item, "apart", f"{SETTLED} (referee/import/{held[id(item)]})", key)
+        members = [m for m in members if not held[id(m[0])]]
+        if not members:
+            continue
+        es = [e for _, group, _ in members for e in group]
+        item0, _, clean = members[0]
+        idents, fold = _codes(es)
         kind, rule = kind_of(es, clean, item0.vendor, dictionary)
         given = [kinds[(i.vendor, i.name)] for i, _, _ in members if (i.vendor, i.name) in kinds]
         if not kind and given:
