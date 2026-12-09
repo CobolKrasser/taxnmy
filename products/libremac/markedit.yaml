@@ -1,5 +1,5 @@
-key: markedit-app/markedit
-publisher: markedit-app
+key: libremac/markedit
+publisher: libremac
 name: MarkEdit
 kind: software
 source: https://formulae.brew.sh/cask/markedit
@@ -8,4 +8,5 @@ versions:
 identifiers:
 - homebrew: markedit
   source: https://formulae.brew.sh/cask/markedit
-aliases: []
+aliases:
+- markedit-app/markedit
