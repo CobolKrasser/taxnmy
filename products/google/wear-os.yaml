@@ -1,8 +1,10 @@
-key: google/wearos
+key: google/wear-os
 publisher: google
-name: WearOS
+name: Wear OS
 kind: operating-system
 source: https://www.cve.org/CVERecord?id=CVE-2025-12080
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2025-12080
-aliases: []
+aliases:
+- google/android-wear
+- google/wearos
