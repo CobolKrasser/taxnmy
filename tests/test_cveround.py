@@ -142,6 +142,22 @@ class AliasTest(Base):
             self.assertFalse(cveround.names_a_release(key, alias, kind), alias)
 
 
+    def test_a_version_of_the_key_or_an_alias_is_no_alias(self):
+        write(self.tmp, "products/acme/os-11.yaml", "key: acme/os-11\npublisher: acme\nname: OS 11\nkind: software\n")
+        write(self.tmp, "products/acme/drive.yaml",
+              "key: acme/drive\npublisher: acme\nname: Drive\nkind: device\naliases:\n- acme/drive-s200-pn\n")
+        question = [{"cna": "acme", "name": n, "records": "1", "without_version": "0"}
+                    for n in ("OS 11 version 24H2", "Drive V6.4", "Drive S200 PN V9.8", "Drive S200 PN 2", "OS 11 Pro")]
+        answers = {("acme", n): answer("acme", n, "", kind=k, existing=e) for n, k, e in (
+            ("OS 11 version 24H2", "software", "acme/os-11"), ("Drive V6.4", "device", "acme/drive"),
+            ("Drive S200 PN V9.8", "device", "acme/drive"), ("Drive S200 PN 2", "device", "acme/drive"),
+            ("OS 11 Pro", "software", "acme/os-11"))}
+        rows = {r["name"]: r for r in cveround.outcomes(question, answers, cveround.Data(self.tmp))}
+        for name in ("OS 11 version 24H2", "Drive V6.4", "Drive S200 PN V9.8"):  # TAX-98
+            self.assertEqual((rows[name]["outcome"], rows[name]["alias"]), ("existing", ""), name)
+        self.assertEqual(rows["Drive S200 PN 2"]["alias"], "acme/drive-s200-pn-2", "a number on a device is a model")
+        self.assertEqual(rows["OS 11 Pro"]["alias"], "acme/os-11-pro", "an edition is another name")
+
     def test_a_long_name_gives_no_alias_and_no_key(self):
         name = "Launcher " + "with a very long description of what the name covers " * 2
         q, a = self.tmp / "q.csv", [*ANSWERS, answer("acme", name, "Launcher", kind="device"),

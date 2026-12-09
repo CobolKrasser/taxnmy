@@ -140,5 +140,9 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Thunderbird/zh-TW
 - cpe: cpe:2.3:a:mozilla:thunderbird
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:mozilla:thunderbird&resultsPerPage=1
+- winget: Mozilla.Thunderbird
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Thunderbird
 aliases:
 - mozilla/mozilla-thunderbird
+- mozilla/thunderbird-en-us
+- mozilla/mozilla-thunderbird-en-us

@@ -10,5 +10,8 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi397a840c.firmware
 - cpe: cpe:2.3:h:dell:optiplex_7090
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7090&resultsPerPage=1
+- lvfs: 672e8100-aa11-4e6f-92e9-9d17ac6a5031
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi672e8100.firmware
 aliases:
 - dell/optiplex-7090-tower
+- dell/optiplex-7090-china-hdd-protection

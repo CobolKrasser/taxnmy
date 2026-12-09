@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefie3a5a6e2.firmware
 - cpe: cpe:2.3:h:dell:precision_3450
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3450&resultsPerPage=1
-aliases: []
+- lvfs: 970662a5-ab9b-4400-81bb-6d26eab61abb
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi970662a5.firmware
+aliases:
+- dell/precision-3450-china-hdd-protection

@@ -5,12 +5,13 @@ from __future__ import annotations
 
 from pathlib import Path
 
-WORDS = ("alpha", "bravo", "charlie", "delta", "echo", "foxtrot", "golf", "hotel", "india", "juliett",
+WORDS = ("alpha", "bravo", "charlie", "delta", "echo", "foxtrot", "golf", "hotel", "indigo", "juliett",
          "kilo", "lima", "mike", "november", "oscar", "papa", "quebec", "romeo", "sierra", "tango")
 
 
 def name_of(i: int) -> str:
-    """A product name whose key follows the writing rule; no two share their words."""
+    """A product name whose key follows the writing rule; no two share their words. No word is a region
+    (TAX-98), so a new product gets no signal on its name."""
     return f"{WORDS[i % 20].title()} {WORDS[(i // 20) % 20].title()} {i}"
 
 

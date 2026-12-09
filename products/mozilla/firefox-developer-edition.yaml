@@ -208,4 +208,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Firefox/DeveloperEdition/zh-CN
 - winget: Mozilla.Firefox.DeveloperEdition.zh-TW
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Firefox/DeveloperEdition/zh-TW
-aliases: []
+- winget: Mozilla.Firefox.DeveloperEdition
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Firefox/DeveloperEdition
+aliases:
+- mozilla/firefox-developer-edition-en-us

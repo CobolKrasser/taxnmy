@@ -222,5 +222,9 @@ identifiers:
   source: https://formulae.brew.sh/cask/firefox@esr
 - homebrew: firefox@nightly
   source: https://formulae.brew.sh/cask/firefox@nightly
+- winget: Mozilla.Firefox
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Firefox
 aliases:
 - mozilla/mozilla-firefox
+- mozilla/firefox-en-us
+- mozilla/mozilla-firefox-en-us

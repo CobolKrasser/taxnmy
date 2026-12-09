@@ -1,0 +1,24 @@
+key: eve/energy
+publisher: eve
+name: Eve Energy
+kind: device
+source: https://on.dcl.csa-iot.org/dcl/model/models/4874/80
+versions:
+  source: https://on.dcl.csa-iot.org/dcl/model/versions/4874/80
+identifiers:
+- matter: 130A:0050
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4874/80
+- matter: 130A:0054
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4874/84
+- matter: 130A:006A
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4874/106
+- matter: 130A:005E
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4874/94
+- matter: 130A:0053
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4874/83
+aliases:
+- eve/energy-europe
+- eve/energy-u-k
+- eve/energy-switzerland
+- eve/energy-australia
+- eve/energy-u-s-and-canada

@@ -5,4 +5,10 @@ kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- schneider-electric/easergy-t200-modbus
+- schneider-electric/easergy-t200-modbus-models-t200i-t200e-t200p-t200s-t200h
+- schneider-electric/easergy-t200-iec104
+- schneider-electric/easergy-t200-iec104-models-t200i-t200e-t200p-t200s-t200h
+- schneider-electric/easergy-t200-dnp3
+- schneider-electric/easergy-t200-dnp3-models-t200i-t200e-t200p-t200s-t200h

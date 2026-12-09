@@ -144,6 +144,26 @@ class CsafTest(unittest.TestCase):
         self.assertEqual(csaf.product_name("CPU family <V4.x (incl. variants)"), "CPU family")
         self.assertNotIn("acme/panel-v1-0", got["products"], "a version is no product of its own (TP3)")
 
+    def test_a_version_of_a_product_in_tax_is_that_product_and_no_alias(self):
+        write(self.root, "products/acme/console.yaml",
+              "key: acme/console\npublisher: acme\nname: Console\nkind: device\nsource: https://acme.example/console\n"
+              "versions:\n  source: https://acme.example/console\naliases:\n- acme/web-console\n")
+        names = ("Launcher SP2", "Launcher 8u312", "Launcher 11", "Launcher Version 10", "Web Console SP1",
+                 "Console 7", "Launcher Pro")
+        docs = [(VENDOR, advisory("Acme", "vendor", [("Acme Corp", [
+            product(n, f"v{i}", {"cpe": f"cpe:2.3:a:acme:v{i}"}) for i, n in enumerate(names)])]))]
+        got = csaf.run(iter(docs), self.tmp / "out", self.root, data=LIST, dictionary=DICTIONARY)
+        by = {i.name: i for i in got["items"]}
+        for name, key in (("Launcher SP2", "acme/launcher"), ("Launcher 8u312", "acme/launcher"),
+                          ("Launcher 11", "acme/launcher"), ("Launcher Version 10", "acme/launcher"),
+                          ("Web Console SP1", "acme/console")):
+            self.assertEqual((by[name].outcome, by[name].product), ("in-tax", key), name)
+            self.assertIn("a version is no product and no alias", by[name].reason)
+        self.assertEqual(sorted(got["products"]), ["acme/console-7", "acme/launcher-pro"],
+                         "a number on a device and a word are no version of it")
+        self.assertNotIn("acme/launcher-sp2", (self.root / "products/acme/launcher.yaml").read_text(),
+                         "the product in TAX gets no alias")
+
     def test_the_source_is_the_address_of_the_vendor_before_the_coordinator(self):
         got, _ = self.run_round()
         router = yaml.safe_load(got["products"]["acme/router-9"].text())

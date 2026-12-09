@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi1de8ec66.firmware
 - cpe: cpe:2.3:h:dell:optiplex_3280_aio
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3280_aio&resultsPerPage=1
-aliases: []
+- lvfs: e4fa1f1c-5f70-4f24-b35d-7eab9bc12f75
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie4fa1f1c.firmware
+aliases:
+- dell/optiplex-3280-aio-china-hdd-protection

@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi0e978706.firmware
 - cpe: cpe:2.3:h:dell:optiplex_5270_aio
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5270_aio&resultsPerPage=1
-aliases: []
+- lvfs: 51b5f98c-650b-49e4-b5e1-4a42d161d7bf
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi51b5f98c.firmware
+aliases:
+- dell/optiplex-5270-aio-china-hdd-protection

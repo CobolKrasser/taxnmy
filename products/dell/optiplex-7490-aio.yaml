@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi7839b795.firmware
 - cpe: cpe:2.3:h:dell:optiplex_7490_aio
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7490_aio&resultsPerPage=1
-aliases: []
+- lvfs: 1c6b780a-c405-444d-b103-64198fb50ef9
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi1c6b780a.firmware
+aliases:
+- dell/optiplex-7490-aio-china-hdd-protection

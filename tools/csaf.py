@@ -26,6 +26,8 @@ A round run again gives the same outcome (TAX-64). The key follows from the vend
 at that moment, so a publisher added after a run can give the same product another key. A product that names
 the address as a source, has the same name and a publisher the vendor can be (its key, name or an alias has a
 form of the vendor) is the one a round took in earlier: in-tax, under the key it has.
+A product whose key is the key or an alias of a product in TAX with a version after it (as the lint
+reads a version, TAX-98) is that product: in-tax, and it adds no alias, since a version is no alias.
 
 A publisher TAX knows keeps its key and its source (criterion 7); a new one gets the CSAF address as its
 source. Every publisher of a product taken in gets the CSAF address as a source for machines (TE7,
@@ -310,6 +312,7 @@ class Tax:
         self.codes: dict[str, str] = {}
         self.earlier: dict[tuple[str, str], set[str]] = defaultdict(set)  # (page, name as a key part) -> keys
         self.owners: dict[str, set[str]] = {}  # key -> its publisher and its brand
+        self.kinds: dict[str, str] = {}  # key -> its kind
         for f in sorted((root / "products").glob("*/*.yaml")):
             d = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
             key = d.get("key", "")
@@ -322,6 +325,7 @@ class Tax:
                 if "purl" in ident:
                     self.codes.setdefault(purl_base(str(ident["purl"])).lower(), key)
             self.owners[key] = {o for o in (d.get("publisher"), d.get("brand"), key.split("/")[0]) if o}
+            self.kinds[key] = str(d.get("kind") or "")
             versions = d.get("versions") or {}
             pages = {d.get("source"), versions.get("source"), versions.get("updates"), versions.get("listed"),
                      *((i or {}).get("source") for i in d.get("identifiers") or [])}
@@ -373,6 +377,17 @@ class Tax:
                 return self.keys[k]
         return next((self.codes[c] for c in codes if c in self.codes), "")
 
+    def version_of(self, key: str) -> str:
+        """The product whose key or alias this key is with a version after it (TAX-98): a version is no
+        product and no alias (TP3, TK2), so the round takes it in as that product. '' when there is none."""
+        pub, _, part = key.partition("/")
+        words = part.split("-")
+        for n in range(len(words) - 1, 0, -1):
+            base = f"{pub}/{'-'.join(words[:n])}"
+            if base in self.keys and lint.version_in_alias(base, key, self.kinds.get(self.keys[base], "")):
+                return self.keys[base]
+        return ""
+
 
 def _set(item: Item, outcome: str, reason: str = "", product: str = "") -> None:
     item.outcome, item.reason, item.product = outcome, reason, product
@@ -410,6 +425,9 @@ KINDS = ("device", "operating-system", "software")
 AI_RULE = "R11 the kind an AI run gave (Fred, 23 November 2026)"
 EARLIER = ("TAX has it from this fill source already: a product names the same page, has the same name and a "
            "publisher the vendor can be (TAX-64): no new file")
+
+VERSION = ("its key is the key or an alias of a product in TAX with a version after it: a version is no product "
+           "and no alias (TP3, TK2, TAX-98): no new file")
 
 
 def read_kinds(path: Path) -> dict[tuple[str, str], str]:
@@ -476,6 +494,11 @@ def plan(docs, root: Path = ROOT, data: dict | None = None, dictionary: dict | N
         if have:
             for item, _, _ in members:
                 _set(item, "in-tax", EARLIER, have)
+            continue
+        have = tax.version_of(key)
+        if have:
+            for item, _, _ in members:
+                _set(item, "in-tax", VERSION, have)
             continue
         kind, rule = kind_of(es, clean, item0.vendor, dictionary)
         given = [kinds[(i.vendor, i.name)] for i, _, _ in members if (i.vendor, i.name) in kinds]

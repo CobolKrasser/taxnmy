@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi7557a0f4.firmware
 - cpe: cpe:2.3:h:dell:optiplex_5000
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5000&resultsPerPage=1
-aliases: []
+- lvfs: 6bdb5472-fedd-4336-8032-4243d04e1a25
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi6bdb5472.firmware
+aliases:
+- dell/optiplex-5000-china-hdd-protection

@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi77a95b5b.firmware
 - cpe: cpe:2.3:h:dell:precision_3460
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3460&resultsPerPage=1
-aliases: []
+- lvfs: a1b334de-aa3c-4358-ba0d-31c91df1a856
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia1b334de.firmware
+aliases:
+- dell/precision-3460-china-hdd-protection

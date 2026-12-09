@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi6d19b883.firmware
 - cpe: cpe:2.3:h:dell:precision_3660
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3660&resultsPerPage=1
-aliases: []
+- lvfs: d6b43c3b-6542-476c-86de-f9bf24abfac6
+  source: https://fwupd.org/lvfs/devices/com.dell.uefid6b43c3b.firmware
+aliases:
+- dell/precision-3660-china-hdd-protection

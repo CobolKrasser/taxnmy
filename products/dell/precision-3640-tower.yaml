@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi8c955858.firmware
 - cpe: cpe:2.3:h:dell:precision_3640_tower
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3640_tower&resultsPerPage=1
-aliases: []
+- lvfs: 4fdb9ce7-2d94-4cc5-970e-c311dad2fdf3
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi4fdb9ce7.firmware
+aliases:
+- dell/precision-3640-tower-china-hdd-protection

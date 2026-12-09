@@ -10,4 +10,7 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.dell.uefieb995585.firmware
 - cpe: cpe:2.3:h:dell:inspiron_3910
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:inspiron_3910&resultsPerPage=1
-aliases: []
+- lvfs: 392c41d8-6489-4afa-9359-733d0bc43593
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi392c41d8.firmware
+aliases:
+- dell/inspiron-3910-china-hdd-protection
