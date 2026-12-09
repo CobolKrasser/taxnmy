@@ -1,8 +1,9 @@
-key: microsoft/azure-storage-mover
+key: microsoft/azure-storage-mover-agent
 publisher: microsoft
-name: Azure Storage Mover
+name: Azure Storage Mover agent
 kind: software
 source: https://www.cve.org/CVERecord?id=CVE-2024-20676
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2024-20676
-aliases: []
+aliases:
+- microsoft/azure-storage-mover

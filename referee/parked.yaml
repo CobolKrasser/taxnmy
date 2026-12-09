@@ -3469,46 +3469,6 @@ parked:
       publisher: microsoft
       name: Office
       aliases: []
-- key: microsoft/partner-center
-  path: products/microsoft/partner-center.yaml
-  publisher: microsoft
-  waits_for: better-proposal
-  owner: submitter
-  rule: TAX-27
-  reason: no versions.source
-  since: '2026-11-20'
-  checked: '2026-11-21'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: b746ab65428404c0
-  files:
-    products/microsoft/partner-center.yaml: |
-      key: microsoft/partner-center
-      publisher: microsoft
-      name: Partner Center
-      kind: software
-      source: https://learn.microsoft.com/en-us/partner-center/
-      aliases: []
-- key: microsoft/power-pages
-  path: products/microsoft/power-pages.yaml
-  publisher: microsoft
-  waits_for: better-proposal
-  owner: submitter
-  rule: TAX-27
-  reason: no versions.source
-  since: '2026-11-20'
-  checked: '2026-11-21'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: 17e787542d79f440
-  files:
-    products/microsoft/power-pages.yaml: |
-      key: microsoft/power-pages
-      publisher: microsoft
-      name: Power Pages
-      kind: software
-      source: https://www.microsoft.com/en-us/power-platform/products/power-pages
-      aliases: []
 - key: microsoft/smartscreen-prompt
   path: products/microsoft/smartscreen-prompt.yaml
   publisher: microsoft
