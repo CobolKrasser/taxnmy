@@ -1,12 +1,5 @@
 key: foxit
 name: Foxit
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Foxit/FoxitReader
-machine_sources:
-- url: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-  format: csaf-provider
-  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-- url: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  format: csaf-provider
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 aliases:
 - foxit-software

@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: CollapseLauncher.Collapse.Preview
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CollapseLauncher/Collapse/Preview
-aliases: []
+- winget: CollapseLauncher.Collapse
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CollapseLauncher/Collapse
+aliases:
+- neon-nyan/collapse

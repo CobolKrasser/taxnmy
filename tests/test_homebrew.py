@@ -463,6 +463,21 @@ class HomebrewTest(unittest.TestCase):
         self.assertIn("rambo", by["trim"].reason)
         self.assertEqual(by["saw"].outcome, "taken-in", "its party is the publisher of its domain")
 
+    def test_a_round_makes_no_new_pair_of_publishers_that_share_a_party(self):
+        """Two casks of one GitHub owner that would each join another publisher in TAX make a new pair of
+        publishers with one party between them: both stay apart, and the report names the pair."""
+        write(self.root, "publishers/beta.yaml", "key: beta\nname: Beta\nsource: https://beta.example/about\naliases: []\n")
+        write(self.root, "products/beta/base.yaml", "key: beta/base\npublisher: beta\nname: Base\nkind: software\n"
+              "source: https://beta.example/base\nversions:\n  source: https://beta.example/base/notes\naliases: []\n")
+        self.casks.write_text(json.dumps([
+            cask("lantern", "Lantern", "https://example.com/lantern", url="https://github.com/xowner/lantern/releases/download/1/l.dmg"),
+            cask("compass", "Compass", "https://beta.example/compass", url="https://github.com/xowner/compass/releases/download/1/c.dmg")]))
+        _, by = self.run_round()
+        for token in ("lantern", "compass"):
+            self.assertEqual(by[token].outcome, "apart", token)
+            self.assertTrue(by[token].reason.startswith(homebrew.NEW_PAIR), by[token].reason)
+        self.assertIn("acme", (self.tmp / "out/report.md").read_text())
+
     def test_the_code_names_no_site(self):
         code = (REPO / "tools/homebrew.py").read_text()
         self.assertNotIn("brew.sh", code)

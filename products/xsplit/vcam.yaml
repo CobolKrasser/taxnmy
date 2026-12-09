@@ -10,5 +10,10 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SplitmediaLabs/XSplitVCam
 - homebrew: xsplit-vcam
   source: https://formulae.brew.sh/cask/xsplit-vcam
+- winget: SplitmediaLabs.VCam
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SplitmediaLabs/VCam
+- homebrew: vcam
+  source: https://formulae.brew.sh/cask/vcam
 aliases:
 - xsplit/xsplit-vcam
+- splitmedialabs/vcam

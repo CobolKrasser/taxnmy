@@ -329,11 +329,14 @@ class Known:
                 self.parties[f].add(key)
             if github_owner(p.get("source") or ""):
                 self.parties[github_owner(p["source"])].add(key)
+        self.forms: dict[str, set] = defaultdict(set)  # a publisher in TAX -> the party forms of the casks on its products
         for c in casks:
             key = self.homebrew.get(c.token)
             if key:
                 for f in c.party:
                     self.parties[f].add(self.owner_pub[key])
+                    if f not in self.not_a_party:
+                        self.forms[self.owner_pub[key]].add(f)
         self.shown = {f: set(pubs) for f, pubs in self.parties.items()}  # without the winget ids
         for key, pub in self.winget_party:
             self.parties[key].add(pub)
@@ -600,6 +603,7 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
         else:
             in_tax(c, "a variant of a cask whose product is in TAX (TP3): it gets the token", base)
     withdraw_parties(known, publishers, products, extend)
+    withdraw_pairs(known, products, extend)
     for prod in products.values():
         prod.members.sort(key=lambda c: (c.base != c.token, c.token))
     used = {p.publisher for p in products.values()}
@@ -655,6 +659,67 @@ def withdraw_parties(known: Known, publishers: dict, products: dict, extend: dic
         withdraw(pub, "the party behind it (its GitHub owner or bundle id) is that of another new publisher of "
                       "this round, so one publisher or two is a check by hand: " + ", ".join(sorted(shared[pub])[:3]))
     return out
+
+
+NEW_PAIR = "after this round its publisher would share a party form (GitHub owner or bundle id) with another " \
+           "publisher, which it did not before, so one publisher or two is a check by hand: "
+
+
+def pairs_of(forms: dict) -> dict:
+    """The pairs of publishers that share a party form: (a, b) -> the forms they share."""
+    by_form: dict[str, set] = defaultdict(set)
+    for pub, fs in forms.items():
+        for f in fs:
+            by_form[f].add(pub)
+    out: dict[tuple, set] = defaultdict(set)
+    for f, pubs in by_form.items():
+        pubs = sorted(pubs)
+        for i, a in enumerate(pubs):
+            for b in pubs[i + 1:]:
+                out[(a, b)].add(f)
+    return out
+
+
+def withdraw_pairs(known: Known, products: dict, extend: dict) -> list:
+    """Every pair of publishers that shares a party form after the round and did not before it (TP5), whatever
+    put it there: a new publisher, a product at a publisher in TAX, a token on a product in TAX, or two of those in
+    one round. The casks of the round that give such a pair its form stay apart, with the pair in the reason;
+    repeated until the round makes no new pair. Gives the casks set apart."""
+    before = getattr(known, "forms", {})
+    old = set(pairs_of(before))
+    skip = getattr(known, "not_a_party", set())
+    out = []
+    while True:
+        placed = [(p.publisher, c, ("products", k)) for k, p in products.items() for c in p.members]
+        placed += [(known.owner_pub.get(k, k.split("/")[0]), c, ("extend", k)) for k, cs in extend.items() for c in cs]
+        after = defaultdict(set, {k: set(v) for k, v in before.items()})
+        for pub, c, _ in placed:
+            after[pub] |= {f for f in c.party if f not in skip}
+        new = {pair: fs for pair, fs in pairs_of(after).items() if pair not in old}
+        if not new:
+            return out
+        hit = []
+        for pub, c, where in placed:
+            for (a, b), fs in new.items():
+                if pub in (a, b) and set(c.party) & fs:
+                    hit.append((c, where, f"{a} / {b}: " + ", ".join(sorted(fs))))
+                    break
+        for c, (kind, key), pair in hit:
+            if kind == "products" and key in products:
+                products[key].members.remove(c)
+                if not products[key].members:
+                    products.pop(key)
+            elif kind == "extend" and c in extend.get(key, []):
+                extend[key].remove(c)
+                if not extend[key]:
+                    extend.pop(key)
+            _set(c, "apart", NEW_PAIR + pair)
+            out.append(c)
+
+
+def new_pairs(reasons) -> list[str]:
+    """The pairs a round did not make, from the reasons of its outcomes."""
+    return sorted({r[len(NEW_PAIR):] for r in reasons if r.startswith(NEW_PAIR)})
 
 
 def with_homebrew(text: str, members: list) -> str:
@@ -757,6 +822,9 @@ def report(casks: list[Cask], products: dict, extend: dict, source: str, publish
         lines.append(f"| {o} | {by[o]:,} | {by[o] / total:.1%} |" if total else f"| {o} | 0 | |")
     lines += ["", "| reason | casks |", "| --- | ---: |"]
     lines += [f"| {r} | {n:,} |" for r, n in reasons.most_common()]
+    pairs = new_pairs(c.reason for c in casks)
+    lines += ["", f"Pairs of publishers that would share a party form after this round and did not before: {len(pairs)}."]
+    lines += [f"- {p}" for p in pairs]
     return "\n".join(lines) + "\n"
 
 

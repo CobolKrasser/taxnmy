@@ -5,9 +5,6 @@ machine_sources:
 - url: https://www.se.com/.well-known/csaf/provider-metadata.json
   format: csaf-provider
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
-- url: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  format: csaf-provider
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 aliases:
 - schneider-electric-cpcert
 - schneider-electric-software
