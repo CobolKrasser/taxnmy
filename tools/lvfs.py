@@ -3,7 +3,7 @@
 round, with no AI call. The first filling by the maintainer, with only the basic logic of TAX-19.
 
 The round reads the metadata that a fwupd client fetches (`fwupdmgr refresh`), as a local file; it
-fetches nothing itself (Fred, 22 November 2026). Each component is a device (criterion 4), unless its
+fetches nothing itself (the PO, 22 November 2026). Each component is a device (criterion 4), unless its
 categories say it is a part of a device with its own firmware (outside TAX-23), a setting, or a category
 the list does not know; those are set apart with that reason. A component whose category says it is the
 firmware of the device its name names (a management engine, a TPM) becomes a product only when that

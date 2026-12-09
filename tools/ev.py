@@ -13,7 +13,7 @@ A row of any list is a trim of
 a model: a drivetrain, a battery or a wheel size is a variant (TP3). A row belongs to the model of its brand whose words it all has, the
 longest first: on the version page of the brand (referee/ev.yaml), else in Open EV Data.
 
-What the version page publishes decides the product (Fred, 22 and 23 November 2026): one series of
+What the version page publishes decides the product (the PO, 22 and 23 November 2026): one series of
 versions for several models is one product, with the name the manufacturer gives the series, and the
 model names as aliases; versions per model make each model a product of its own.
 

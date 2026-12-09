@@ -6,10 +6,10 @@ versions (criterion 2). The lint guards what goes in.
 
 A product is a branch `product_name` of the product tree of an advisory, under its `vendor`; the
 versions below it are its versions (TP3). An order number or a version in brackets in the name marks a
-variant (TP3, Fred 22 November 2026) and is left out, as is the word "firmware" at the end: the firmware
+variant (TP3, the PO, 22 November 2026) and is left out, as is the word "firmware" at the end: the firmware
 is the version of the device. Names that give the same key are one product, also from two addresses.
 
-The kind follows from the advisory (criterion 4), by the first of these rules that applies (Fred,
+The kind follows from the advisory (criterion 4), by the first of these rules that applies (the PO,
 22 November 2026):
 
     R1  a CPE in product_identification_helper: its part (h a device, o an operating system, a software)
@@ -422,7 +422,7 @@ def several(vendor: str) -> bool:
 
 
 KINDS = ("device", "operating-system", "software")
-AI_RULE = "R11 the kind an AI run gave (Fred, 23 November 2026)"
+AI_RULE = "R11 the kind an AI run gave (the PO, 23 November 2026)"
 EARLIER = ("TAX has it from this fill source already: a product names the same page, has the same name and a "
            "publisher the vendor can be (TAX-64): no new file")
 
