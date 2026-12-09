@@ -189,6 +189,44 @@ class SettledTest(unittest.TestCase):
                                     "Acme | Acme Saw module with a long explanation"],
                          "every row of a name leaves, also a second row of one name")
 
+    def test_one_party_under_two_publishers(self):
+        """New publishers of one round whose casks show one party (app.cyanide.*) are not made, and a name the
+        readers put at a publisher in TAX stays apart when its party is that of another publisher in TAX (TP5)."""
+        zap = lambda ident: [{"zap": [{"trash": [f"~/Library/Preferences/{ident}.plist"]}]}]
+        gh = lambda owner, repo: f"https://github.com/{owner}/{repo}/releases/download/1/{repo}.dmg"
+        for key in ("steipe", "peter-s"):
+            write(self.root, f"publishers/{key}.yaml", f"key: {key}\nname: {key}\nsource: https://{key}.example/\naliases: []\n")
+        write(self.root, "products/steipe/repobar.yaml", product(
+            "steipe/repobar", "Repobar", f"identifiers:\n- homebrew: repobar\n  source: {BREW}repobar\n"))
+        write(self.root, "products/peter-s/codebar.yaml", product(
+            "peter-s/codebar", "Codebar", f"identifiers:\n- homebrew: codebar\n  source: {BREW}codebar\n"))
+        new = [("marker", "Marker", "marker-app", zap("app.cyanide.marker")),
+               ("lunar", "Lunar", "lunar-app", zap("app.cyanide.lunar")),
+               ("grabber", "Grabber", "grabber-app", zap("app.cyanide.grabber")),
+               ("solo", "Solo", "solo-app", zap("app.soloworks.solo"))]
+        write(self.tmp, "cask.json", json.dumps(
+            [{"token": t, "name": [n], "homepage": f"https://github.com/{p}/{n}", "url": gh(p, n), "artifacts": a}
+             for t, n, p, a in new] +
+            [{"token": t, "name": [t.title()], "homepage": f"https://github.com/steipete/{t}", "url": gh("steipete", t)}
+             for t in ("repobar", "codebar", "trimmer")]))
+        table(self.root, settled.LISTS["B"][0], [
+            ["token", "outcome", "reason", "product", "name", "homepage", "page"],
+            *[[t, "apart", "its homepage lies on a site with many owners: the domain names no publisher", "", n,
+               f"https://github.com/{p}/{n}", BREW + t] for t, n, p, _ in new],
+            ["trimmer", "apart", "its homepage lies on a site with many owners: the domain names no publisher", "",
+             "Trimmer", "https://github.com/steipete/trimmer", BREW + "trimmer"]])
+        table(self.tmp, "read.csv", [READ[0], *[["B", t, "new-publisher", "", "", p] for t, _, p, _ in new],
+                                     ["B", "trimmer", "existing-publisher", "", "steipe", ""]])
+        got, by = self.run_round()
+        for t in ("marker", "lunar", "grabber"):
+            self.assertEqual(by[t][0], "apart", t)
+            self.assertFalse((self.root / f"publishers/{t}-app.yaml").exists(), t)
+        self.assertIn("another new publisher", next(n for n in got["names"] if n.id == "marker").reason)
+        self.assertEqual(by["solo"], ("taken-in", "solo-app/solo"))
+        self.assertEqual(by["trimmer"][0], "apart")
+        self.assertIn("peter-s", next(n for n in got["names"] if n.id == "trimmer").reason)
+        self.assertFalse((self.root / "products/steipe/trimmer.yaml").exists())
+
     def test_a_second_round_changes_nothing(self):
         self.run_round()
         before = {p: p.read_bytes() for p in self.root.rglob("*") if p.is_file()}

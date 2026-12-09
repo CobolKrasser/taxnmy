@@ -421,8 +421,47 @@ class HomebrewTest(unittest.TestCase):
         known.index_parties([homebrew.Cask(token="rocket", name="Rocket",
                                            party=("rocketworks", "wails", "sourceforge", "yourcompany", "local"))])
         self.assertEqual(known.same_party(("rocketworks",)), {"acme"})
-        for form in ("wails", "sourceforge", "yourcompany", "local"):
+        for form in ("wails", "sourceforge", "yourcompany", "local", "juce", "bugsnag", "pythonmac", "googlecode", "chromium", "macfuse"):
             self.assertEqual(known.same_party((form,)), set(), form)
+
+    def test_new_publishers_of_one_round_that_are_one_party(self):
+        """Two new publishers of one round whose casks show one party (a bundle id of one vendor) are not made:
+        their casks stay apart. A third with another party is made (TP5)."""
+        zap = lambda ident: [{"zap": [{"trash": [f"~/Library/Preferences/{ident}.plist"]}]}]
+        self.casks.write_text(json.dumps([
+            cask("marker", "Marker", "https://marker.example/", artifacts=zap("app.cyanide.marker")),
+            cask("lunar", "Lunar", "https://lunar.example/", artifacts=zap("app.cyanide.lunar")),
+            cask("solo", "Solo", "https://solo.example/", artifacts=zap("app.soloworks.solo")),
+            cask("juced", "Juced", "https://juced.example/", artifacts=zap("com.juce.juced")),
+            cask("juiced", "Juiced", "https://juiced.example/", artifacts=zap("com.juce.juiced"))]))
+        path = self.found([{"homepage": h, "status": "found", "publisher": p, "quote": f"by {p}"}
+                           for h, p in [("https://marker.example/", "Marker Works"), ("https://lunar.example/", "Lunar Works"),
+                                        ("https://solo.example/", "Solo Works"), ("https://juced.example/", "Juced Works"),
+                                        ("https://juiced.example/", "Juiced Works")]])
+        got = homebrew.run(self.casks, self.tmp / "out", self.root, found=path)
+        by = {c.token: c for c in got["casks"]}
+        self.assertEqual((by["marker"].outcome, by["lunar"].outcome), ("apart", "apart"))
+        self.assertIn("lunar-works", by["marker"].reason)
+        self.assertEqual(by["solo"].outcome, "taken-in")
+        self.assertEqual((by["juced"].outcome, by["juiced"].outcome), ("taken-in", "taken-in"),
+                         "a part an app is built from names no party")
+        self.assertEqual(sorted(got["publishers"]), ["juced-works", "juiced-works", "solo-works"])
+
+    def test_no_product_at_a_publisher_in_tax_whose_party_is_another(self):
+        """A cask whose domain is that of a publisher in TAX, but whose GitHub owner is that of another publisher
+        in TAX, gets no product there: its publisher is a check by hand (TP5)."""
+        write(self.root, "publishers/rambo.yaml", "key: rambo\nname: Rambo\nsource: https://rambo.example/\naliases: []\n")
+        write(self.root, "products/rambo/cleanup.yaml", "key: rambo/cleanup\npublisher: rambo\nname: Cleanup\nkind: software\n"
+              "source: https://rambo.example/\nversions:\n  source: https://rambo.example/notes\n"
+              "identifiers:\n- homebrew: cleanup\n  source: https://brew.example/cleanup\naliases: []\n")
+        self.casks.write_text(json.dumps([
+            cask("cleanup", "Cleanup", "https://rambo.example/", url="https://github.com/rambo/cleanup/releases/download/1/c.dmg"),
+            cask("trim", "Trim", "https://example.com/trim", url="https://github.com/rambo/trim/releases/download/1/t.dmg"),
+            cask("saw", "Saw", "https://example.com/saw", url="https://github.com/acme/saw/releases/download/1/s.dmg")]))
+        _, by = self.run_round()
+        self.assertEqual(by["trim"].outcome, "apart")
+        self.assertIn("rambo", by["trim"].reason)
+        self.assertEqual(by["saw"].outcome, "taken-in", "its party is the publisher of its domain")
 
     def test_the_code_names_no_site(self):
         code = (REPO / "tools/homebrew.py").read_text()

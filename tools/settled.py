@@ -239,6 +239,10 @@ class Round:
 
     def place(self, n: Name, c: homebrew.Cask, pub: str) -> None:
         """The cask at publisher `pub`: the one product of it with its name, else a new product."""
+        other = self.known.other_party(c.party, pub)
+        if other:
+            n.set("apart", homebrew.OTHER_PARTY + ", ".join(sorted(other)[:3]))
+            return
         name = homebrew.base_name(c.name)
         found = self.known.products(pub, [name, c.name])
         if len(found) == 1:

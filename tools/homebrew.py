@@ -160,14 +160,17 @@ def apps_of(cask: dict) -> tuple:
 
 # words a template leaves in a bundle id, or that only say where something runs: no party
 FILLERS = {"yourcompany", "mycompany", "example", "local", "localhost"}
+# vendors in a bundle id of a part an app is built from or ships with: a library, a crash reporter, a runtime,
+# a file system layer
+BLOCKS = {"juce", "bugsnag", "pythonmac", "googlecode", "chromium", "macfuse", "osxfuse"}
 
 
 def not_a_party() -> set[str]:
-    """The forms that name no party: a framework an app was built with (homebrew_pairs.BUILDERS), a word a
-    template leaves (FILLERS), and a host of the sites with many owners or an owner per path or host
+    """The forms that name no party: a framework an app was built with (homebrew_pairs.BUILDERS), a part it is
+    built from or ships with (BLOCKS), a word a template leaves (FILLERS), and a host of the sites with many owners or an owner per path or host
     (referee/sites.yaml): "sourceforge" of net.sourceforge.aquaskk."""
     hosts = [*sites.value("owner_in_path"), *sites.value("owner_in_host"), *sites.value("many_owners")]
-    return {census.fold(h.split(".")[0]) for h in hosts} | homebrew_pairs.BUILDERS | FILLERS
+    return {census.fold(h.split(".")[0]) for h in hosts} | homebrew_pairs.BUILDERS | BLOCKS | FILLERS
 
 
 def github_owner(url: str) -> str:
@@ -326,18 +329,28 @@ class Known:
                 self.parties[f].add(key)
             if github_owner(p.get("source") or ""):
                 self.parties[github_owner(p["source"])].add(key)
-        for key, pub in self.winget_party:
-            self.parties[key].add(pub)
         for c in casks:
             key = self.homebrew.get(c.token)
             if key:
                 for f in c.party:
                     self.parties[f].add(self.owner_pub[key])
+        self.shown = {f: set(pubs) for f, pubs in self.parties.items()}  # without the winget ids
+        for key, pub in self.winget_party:
+            self.parties[key].add(pub)
 
     def same_party(self, forms) -> set[str]:
         """The publishers in TAX that are the party these forms show (`party_of`)."""
         skip = getattr(self, "not_a_party", set())
         return {pub for f in forms if f not in skip for pub in getattr(self, "parties", {}).get(f, ())}
+
+    def other_party(self, forms, pub: str) -> set[str]:
+        """The publishers in TAX other than `pub` that the party of a cask points at by a GitHub owner or a bundle
+        id: a product of it at `pub` would make two publishers in TAX one party (TP5). The publisher part of a
+        winget id does not count here, as it often names the brand of one product only."""
+        if pub not in self.tax.publishers:
+            return set()
+        skip = getattr(self, "not_a_party", set())
+        return {p for f in forms if f not in skip for p in getattr(self, "shown", {}).get(f, ())} - {pub}
 
     def publisher(self, homepage: str) -> tuple[str | None, str]:
         """(the publisher of the domain of the homepage, the owner as the address shows it)."""
@@ -409,6 +422,10 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
         checked = decided.get(c.token) or {}
         if checked.get("publisher", {}).get("verdict") == "other" and checked["publisher"].get("key") == pub:
             _set(c, "apart", "the publisher in TAX with this key is another party than its homepage names")
+            return
+        other = known.other_party(c.party, pub)
+        if other:
+            _set(c, "apart", OTHER_PARTY + ", ".join(sorted(other)[:3]))
             return
         own = checked.get("own-product", {})
         if own.get("verdict") == "same" and known.owner_of.get(own.get("key")) == own.get("key") \
@@ -590,25 +607,53 @@ def plan(casks: list[Cask], root: Path = ROOT, found_on: dict | None = None,
     return products, dict(extend), publishers, {k: sorted(v) for k, v in aliases.items()}
 
 
+OTHER_PARTY = "the party behind it (its GitHub owner or bundle id) is another publisher in TAX than the one " \
+              "it would join, so its publisher is a check by hand: "
+
+
 def withdraw_parties(known: Known, publishers: dict, products: dict, extend: dict) -> list:
-    """A new publisher whose party one of its casks shows to be a publisher in TAX is not made (TP5): its
-    casks stay apart for a check by hand. Checked over all its casks together, as a cask without a bundle id
-    can come first. Gives the casks set apart."""
+    """A new publisher whose party one of its casks shows to be a publisher in TAX is not made (TP5), nor are
+    new publishers of the round that show one party between them: their casks stay apart for a check by hand.
+    Checked over all the casks of a publisher together, as a cask without a bundle id can come first. Gives
+    the casks set apart."""
     out = []
-    for pub in list(publishers):
-        keys = [k for k, p in products.items() if p.publisher == pub] + [k for k in extend if k.startswith(pub + "/")]
-        members = [c for k in keys for c in (products[k].members if k in products else extend[k])]
-        same = sorted(set().union(*(known.same_party(c.party) for c in members)) - {pub}) if members else []
-        if not same:
-            continue
+
+    def keys_of(pub: str) -> list:
+        return [k for k, p in products.items() if p.publisher == pub] + [k for k in extend if k.startswith(pub + "/")]
+
+    def members_of(pub: str) -> list:
+        return [c for k in keys_of(pub) for c in (products[k].members if k in products else extend[k])]
+
+    def withdraw(pub: str, reason: str) -> None:
+        members = members_of(pub)
         publishers.pop(pub)
-        for k in keys:
+        for k in keys_of(pub):
             products.pop(k, None)
             extend.pop(k, None)
         for c in members:
-            _set(c, "apart", "the party behind it (its GitHub owner or bundle id) is a publisher in TAX, so a new "
-                             "publisher is a check by hand: " + ", ".join(same[:3]))
+            _set(c, "apart", reason)
             out.append(c)
+
+    for pub in list(publishers):
+        members = members_of(pub)
+        same = sorted(set().union(*(known.same_party(c.party) for c in members)) - {pub}) if members else []
+        if same:
+            withdraw(pub, "the party behind it (its GitHub owner or bundle id) is a publisher in TAX, so a new "
+                          "publisher is a check by hand: " + ", ".join(same[:3]))
+    skip = getattr(known, "not_a_party", set())
+    by_form: dict[str, set] = defaultdict(set)  # a form of a party -> the new publishers that show it
+    for pub in publishers:
+        for c in members_of(pub):
+            for f in c.party:
+                if f not in skip:
+                    by_form[f].add(pub)
+    shared: dict[str, set] = defaultdict(set)  # a new publisher -> the other new publishers of its party
+    for pubs in by_form.values():
+        for pub in pubs:
+            shared[pub] |= pubs - {pub}
+    for pub in sorted(p for p in shared if shared[p]):
+        withdraw(pub, "the party behind it (its GitHub owner or bundle id) is that of another new publisher of "
+                      "this round, so one publisher or two is a check by hand: " + ", ".join(sorted(shared[pub])[:3]))
     return out
 
 
