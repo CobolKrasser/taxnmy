@@ -55,6 +55,20 @@ PACKAGES = [
 ]
 
 
+def dump(path: Path, packages: list):
+    files = {}
+    for p in packages:
+        files.update(manifest(*p))
+    buf = io.BytesIO()
+    with tarfile.open(fileobj=buf, mode="w:gz") as tar:
+        for rel, text in files.items():
+            data = text.encode()
+            info = tarfile.TarInfo("winget-pkgs-master/" + rel)
+            info.size = len(data)
+            tar.addfile(info, io.BytesIO(data))
+    path.write_bytes(buf.getvalue())
+
+
 class WingetTest(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
@@ -66,18 +80,8 @@ class WingetTest(unittest.TestCase):
             write(self.root, f"products/acme/{prod}.yaml",
                   f"key: acme/{prod}\npublisher: acme\nname: {prod.title()}\nkind: software\nsource: https://example.com/{prod}\n"
                   f"versions:\n  source: https://example.com/{prod}/notes\n{extra}aliases: []\n")
-        files = {}
-        for p in PACKAGES:
-            files.update(manifest(*p))
-        buf = io.BytesIO()
-        with tarfile.open(fileobj=buf, mode="w:gz") as tar:
-            for rel, text in files.items():
-                data = text.encode()
-                info = tarfile.TarInfo("winget-pkgs-master/" + rel)
-                info.size = len(data)
-                tar.addfile(info, io.BytesIO(data))
         self.dump = self.tmp / "winget.tar.gz"
-        self.dump.write_bytes(buf.getvalue())
+        dump(self.dump, PACKAGES)
 
     def tearDown(self):
         shutil.rmtree(self.tmp)
@@ -126,6 +130,13 @@ class WingetTest(unittest.TestCase):
         self.assertEqual(got["publishers"]["saw-makers"]["name"], "Saw Makers", "as the manifest writes it")
         zed = yaml.safe_load(winget.publisher_text("zed-labs", got["publishers"]["zed-labs"]))
         self.assertEqual((zed["name"], zed["source"]), ("Zed Labs", winget.PAGE.format(folder="manifests/z/Zed/LitePen")))
+
+    def test_a_new_publisher_whose_products_all_go_apart_is_not_written(self):
+        dump(self.dump, [("Lone.A&B", "Lone Maker", "Gadget")])  # the lint sets the product apart (TE1)
+        got, by = self.run_round(write=True)
+        self.assertEqual(by["Lone.A&B"].outcome, "apart")
+        self.assertNotIn("lone-maker", got["publishers"])
+        self.assertFalse((self.root / "publishers/lone-maker.yaml").exists(), "a new publisher without a product")
 
     def test_the_short_key_has_the_long_form_as_alias(self):
         got, _ = self.run_round()
