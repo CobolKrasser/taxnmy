@@ -182,7 +182,25 @@ class CsafTest(unittest.TestCase):
         self.assertEqual([m["url"] for m in acme["machine_sources"]], [VENDOR], "its own address, not the coordinator's")
         zeta = yaml.safe_load(got["files"]["publishers/zeta-systems.yaml"])
         self.assertEqual((zeta["name"], zeta["source"]), ("Zeta Systems GmbH", COORD))
-        self.assertEqual(zeta["machine_sources"], [{"url": COORD, "format": "csaf-provider", "source": COORD}])
+        self.assertNotIn("machine_sources", zeta, "the coordinator's address is where the product was found, "
+                                                  "not a source of the publisher (TAX-101)")
+
+    def test_a_vendor_writing_about_the_product_of_another_is_no_source_of_that_other(self):
+        write(self.root, "publishers/beta-works.yaml",
+              "key: beta-works\nname: Beta Works\nsource: https://beta.example/about\naliases: []\n")
+        docs = [(VENDOR, advisory("Acme PSIRT", "vendor", [
+            ("Acme Corp", [product("Router 9", "p1", {"cpe": "cpe:2.3:h:acme:router_9"})]),
+            ("Beta Works", [product("Hub 3", "p2", {"cpe": "cpe:2.3:h:beta:hub_3"})]),
+            ("Gamma Labs", [product("Probe", "p3", {"cpe": "cpe:2.3:h:gamma:probe"})])]))]
+        got = csaf.run(iter(docs), self.tmp / "out", self.root, data=LIST, dictionary=DICTIONARY)
+        self.assertEqual(sorted(got["products"]), ["acme/router-9", "beta-works/hub-3", "gamma-labs/probe"],
+                         "the products keep the address as their source")
+        self.assertEqual(yaml.safe_load(got["products"]["beta-works/hub-3"].text())["source"], VENDOR)
+        acme = yaml.safe_load(got["files"]["publishers/acme.yaml"])
+        self.assertEqual([m["url"] for m in acme["machine_sources"]], [VENDOR], "\"Acme PSIRT\" is the team of Acme")
+        self.assertNotIn("publishers/beta-works.yaml", got["files"], "a publisher in TAX gets no address of another")
+        gamma = yaml.safe_load(got["files"]["publishers/gamma-labs.yaml"])
+        self.assertNotIn("machine_sources", gamma, "a new publisher gets no address of another")
 
     def test_what_is_written_passes_the_lint(self):
         self.run_round(write=True)
