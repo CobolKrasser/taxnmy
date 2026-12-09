@@ -129,6 +129,18 @@ class AliasTest(Base):
                                  ("acme/studio", "acme/studio", "software")):
             self.assertFalse(cveround.only_version(key, alias, kind), alias)
 
+    def test_a_program_name_with_a_number_its_key_lacks_names_a_release(self):
+        for key, alias in (("acme/directory-server", "acme/directory-server-12-4-for-rhel-9"),
+                           ("acme/virtualization", "acme/rhel-9-cnv-4-14"),
+                           ("acme/linux", "acme/linux-8-6-extended-update-support")):
+            self.assertTrue(cveround.names_a_release(key, alias, "software"), alias)
+            self.assertTrue(cveround.names_a_release(key, alias, "operating-system"), alias)
+        for key, alias, kind in (("acme/router-v2", "acme/router-v2-0", "device"),        # a model name
+                                 ("acme/mysql", "acme/mysql-server", "software"),          # no number
+                                 ("acme/certification-9", "acme/certification-program-9", "software"),
+                                 ("acme/linux", "acme/linux-core", "software")):
+            self.assertFalse(cveround.names_a_release(key, alias, kind), alias)
+
 
     def test_a_long_name_gives_no_alias_and_no_key(self):
         name = "Launcher " + "with a very long description of what the name covers " * 2

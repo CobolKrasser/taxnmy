@@ -200,7 +200,8 @@ def add_aliases(rows: list[dict], data: Data) -> None:
         except keyrule.KeyRuleError:
             continue
         if (alias != row["key"] and alias not in taken and not keyrule.key_problems(alias)
-                and not only_version(row["key"], alias, row["kind"])):
+                and not only_version(row["key"], alias, row["kind"])
+                and not names_a_release(row["key"], alias, row["kind"])):
             row["alias"] = alias
             taken.add(alias)
 
@@ -218,6 +219,16 @@ def only_version(key: str, alias: str, kind: str) -> bool:
         return [p for p in k.split("/")[-1].split("-")
                 if not (VERSION_PART.match(p) or (kind != "device" and NUMBER.match(p)))]
     return key != alias and key.split("/")[0] == alias.split("/")[0] and rest(key) == rest(alias)
+
+
+def names_a_release(key: str, alias: str, kind: str) -> bool:
+    """True when the name of a program adds a number that its key lacks (Directory Server 12.4 for
+    RHEL 9 of Directory Server, RHEL-9-CNV-4.14 of Container Native Virtualization): such a name is
+    a release or a build of the product, not another name of it. The number of a device stays part
+    of its model name."""
+    def numbers(k: str) -> set[str]:
+        return {p for p in k.split("/")[-1].split("-") if NUMBER.match(p)}
+    return kind != "device" and bool(numbers(alias) - numbers(key))
 
 
 def numbers(rows: list[dict], data: Data) -> dict:
