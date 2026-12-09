@@ -5,4 +5,13 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cve:
+    vendor: Johnson Controls
+    product: iSTAR Ultra G2, iSTAR Ultra G2 SE, iSTAR Edge G2
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/43xxx/CVE-2025-43875.json
+- cve:
+    vendor: Johnson Control
+    product: iSTAR Ultra, iSTAR Ultra SE, iSTAR Ultra G2, iSTAR Ultra G2 SE, iSTAR Edge G2
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/43xxx/CVE-2025-43873.json
 aliases: []

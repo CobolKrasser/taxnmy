@@ -8,4 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:johnsoncontrols:istar_ultra_lt
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:johnsoncontrols:istar_ultra_lt&resultsPerPage=1
+- cve:
+    vendor: Johnson Controls
+    product: iSTAReX, iSTAR Edge, iSTAR Ultra LT, iSTAR Ultra , iSTAR Ultra SE
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/61xxx/CVE-2025-61736.json
 aliases: []

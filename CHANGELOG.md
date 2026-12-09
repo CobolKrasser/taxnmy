@@ -11,6 +11,18 @@ The version follows [Semantic Versioning](https://semver.org/):
   a new kind;
 - **patch**: a change that does not change which files are valid, such as a description.
 
+## 4.4.0 — 2026-12-08
+
+- Product: a new kind of identifier, `cve` (TAX-95): the name of vendor and product as a CVE record
+  writes it in `affected`, with `vendor` and `product` and that record as `source`. A name that
+  names several products, such as "iOS and iPadOS", stands as this identifier on each product it
+  names. Like every identifier, the same `cve` on another product is a signal for the referee
+  (TK4), not a duplicate; the lint gives a signal, never an error. An alias still points to one
+  product (TK3).
+- The gate finds vendor and product each as a whole string in the record (TE1).
+- Minor: every existing file stays valid; only the products named by a list name of the second CVE
+  round carry the new identifier (`referee/import/cve-2026-12-04-lists.csv`).
+
 ## 4.3.0 — 2026-12-04
 
 - Publisher: a new optional field `parent`: the publisher of which this publisher is a part, such

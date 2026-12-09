@@ -8,4 +8,12 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:rockwellautomation:controllogix_5580
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:controllogix_5580&resultsPerPage=1
+- cve:
+    vendor: Rockwell Automation
+    product: CompactLogix® 5380 / ControlLogix® 5580
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/9xxx/CVE-2026-9637.json
+- cve:
+    vendor: Rockwell Automation
+    product: ControlLogix® 5580, CompactLogix® 5380, GuardLogix® 5580, Compact GuardLogix® 5380, 1756-EN4TR
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/9xxx/CVE-2026-9636.json
 aliases: []

@@ -8,4 +8,12 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:johnsoncontrols:c-cure_9000
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:johnsoncontrols:c-cure_9000&resultsPerPage=1
+- cve:
+    vendor: Johnson Controls
+    product: C-CURE 9000, Victor
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/106xxx/CVE-2026-106019.json
+- cve:
+    vendor: Johnson Controls
+    product: CCure 9000 and victor application server
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/21xxx/CVE-2026-21653.json
 aliases: []

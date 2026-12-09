@@ -5,4 +5,9 @@ kind: software
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cve:
+    vendor: Johnson Controls
+    product: CCure 9000 and victor application server
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/21xxx/CVE-2026-21653.json
 aliases: []

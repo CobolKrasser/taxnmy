@@ -10,4 +10,8 @@ identifiers:
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:apple:ipados&resultsPerPage=1
 - cpe: cpe:2.3:o:apple:ipad_os
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:apple:ipad_os&resultsPerPage=1
+- cve:
+    vendor: Apple
+    product: iOS and iPadOS
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2022/32xxx/CVE-2022-32919.json
 aliases: []

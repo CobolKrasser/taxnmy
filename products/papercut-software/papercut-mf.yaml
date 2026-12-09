@@ -8,4 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:a:papercut:papercut_mf
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:papercut:papercut_mf&resultsPerPage=1
+- cve:
+    vendor: PaperCut
+    product: PaperCut NG, PaperCut MF
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/1xxx/CVE-2024-1221.json
 aliases: []

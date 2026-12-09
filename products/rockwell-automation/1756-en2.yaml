@@ -5,4 +5,9 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cve:
+    vendor: Rockwell Automation
+    product: 1756-EN2, 1756-EN3
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/9xxx/CVE-2026-9653.json
 aliases: []

@@ -8,5 +8,9 @@ versions:
 identifiers:
 - cpe: cpe:2.3:a:beyondtrust:remote_support
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:beyondtrust:remote_support&resultsPerPage=1
+- cve:
+    vendor: BeyondTrust
+    product: Remote support & Privileged Remote Access
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/5xxx/CVE-2025-5309.json
 aliases:
 - beyondtrust/beyondtrust-remote-support
