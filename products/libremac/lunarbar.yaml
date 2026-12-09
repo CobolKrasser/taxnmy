@@ -1,5 +1,5 @@
-key: lunarbar-app/lunarbar
-publisher: lunarbar-app
+key: libremac/lunarbar
+publisher: libremac
 name: LunarBar
 kind: software
 source: https://formulae.brew.sh/cask/lunarbar
@@ -8,4 +8,5 @@ versions:
 identifiers:
 - homebrew: lunarbar
   source: https://formulae.brew.sh/cask/lunarbar
-aliases: []
+aliases:
+- lunarbar-app/lunarbar
