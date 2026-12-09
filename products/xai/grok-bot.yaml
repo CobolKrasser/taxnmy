@@ -1,0 +1,14 @@
+key: xai/grok-bot
+publisher: xai
+name: Grok Bot
+kind: software
+source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/x/xAI/GrokBot
+versions:
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/x/xAI/GrokBot
+identifiers:
+- winget: xAI.GrokBot
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/x/xAI/GrokBot
+- homebrew: grok-bot
+  source: https://formulae.brew.sh/cask/grok-bot
+aliases:
+- spacexai/grok-bot
