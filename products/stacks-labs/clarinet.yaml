@@ -3,9 +3,13 @@ publisher: stacks-labs
 name: Clarinet
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/StacksLabs/Clarinet
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HiroSystems/Clarinet
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/StacksLabs/Clarinet
 identifiers:
 - winget: StacksLabs.Clarinet
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/StacksLabs/Clarinet
-aliases: []
+- winget: HiroSystems.Clarinet
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HiroSystems/Clarinet
+aliases:
+- hiro-systems/clarinet
