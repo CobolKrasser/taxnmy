@@ -3,9 +3,17 @@ publisher: bazel
 name: Bazel
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bazel/Bazel
+second_source: https://endoflife.date/bazel
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bazel/Bazel
 identifiers:
 - winget: Bazel.Bazel
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Bazel/Bazel
-aliases: []
+- purl: pkg:github/bazelbuild/bazel
+  source: https://github.com/endoflife-date/endoflife.date/blob/master/products/bazel.md
+- cpe: cpe:2.3:a:google:bazel
+  source: https://github.com/endoflife-date/endoflife.date/blob/master/products/bazel.md
+- endoflife: bazel
+  source: https://endoflife.date/bazel
+aliases:
+- google/bazel

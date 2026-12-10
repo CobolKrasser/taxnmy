@@ -3,6 +3,7 @@ publisher: foxit
 name: Foxit PDF Reader
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Foxit/FoxitReader
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Foxit/FoxitReader
 identifiers:
@@ -12,7 +13,12 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/f/Foxit/FoxitReader/Inno
 - cpe: cpe:2.3:a:foxitsoftware:foxit_reader
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- homebrew: foxitreader
+  source: https://formulae.brew.sh/cask/foxitreader
 aliases:
 - foxit-software/foxit-pdf-reader
 - foxit/foxit-pdf-reader
 - foxit-software/pdf-reader
+- foxit/reader
+- foxit-software/foxit-reader
+- foxit/foxit-reader

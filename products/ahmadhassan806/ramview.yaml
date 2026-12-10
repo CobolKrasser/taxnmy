@@ -3,9 +3,13 @@ publisher: ahmadhassan806
 name: RAMView
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Ahmadhassan806/RAMView
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/RAMView/RAMView
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Ahmadhassan806/RAMView
 identifiers:
 - winget: Ahmadhassan806.RAMView
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Ahmadhassan806/RAMView
-aliases: []
+- winget: RAMView.RAMView
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/r/RAMView/RAMView
+aliases:
+- ramview/ramview

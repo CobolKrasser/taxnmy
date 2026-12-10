@@ -3,9 +3,13 @@ publisher: specscore
 name: SpecScore
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SpecScore/CLI
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Synchestra/SpecScore
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SpecScore/CLI
 identifiers:
 - winget: SpecScore.CLI
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SpecScore/CLI
-aliases: []
+- winget: Synchestra.SpecScore
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/Synchestra/SpecScore
+aliases:
+- synchestra/specscore

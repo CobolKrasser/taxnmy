@@ -239,6 +239,10 @@ class Round:
 
     def place(self, n: Name, c: homebrew.Cask, pub: str) -> None:
         """The cask at publisher `pub`: the one product of it with its name, else a new product."""
+        other = self.known.other_party(c.party, pub)
+        if other:
+            n.set("apart", homebrew.OTHER_PARTY + ", ".join(sorted(other)[:3]))
+            return
         name = homebrew.base_name(c.name)
         found = self.known.products(pub, [name, c.name])
         if len(found) == 1:
@@ -374,6 +378,10 @@ class Round:
         for c in homebrew.withdraw_parties(self.known, self.publishers, self.products, self.extend):
             n = self.of_cask[c.token]
             n.set(c.outcome, c.reason)
+        for c in homebrew.withdraw_pairs(self.known, self.products, self.extend):
+            self.of_cask[c.token].set(c.outcome, c.reason)
+        used = {p.publisher for p in self.products.values()}
+        self.publishers = {k: v for k, v in self.publishers.items() if k in used}
         self.guard()
 
     # ---------------------------------------------------------------- files
@@ -452,6 +460,9 @@ def report(names: list[Name], r: Round) -> str:
     if reasons:
         lines += ["", "| group | why apart | names |", "| --- | --- | ---: |"]
         lines += [f"| {g} | {w} | {k:,} |" for (g, w), k in sorted(reasons.items())]
+    pairs = homebrew.new_pairs(n.reason for n in names)
+    lines += ["", f"Pairs of publishers that would share a party form after this round and did not before: {len(pairs)}."]
+    lines += [f"- {p}" for p in pairs]
     return "\n".join(lines) + "\n"
 
 

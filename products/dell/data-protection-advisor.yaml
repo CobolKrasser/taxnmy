@@ -8,4 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:a:dell:data_protection_advisor
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+- cpe: cpe:2.3:a:emc:data_protection_advisor
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+aliases:
+- emc/data-protection-advisor
+- emc/emc-data-protection-advisor

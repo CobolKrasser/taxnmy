@@ -3,6 +3,7 @@ publisher: jasp
 name: JASP
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JASP/JASP
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/UniversityOfAmsterdam/JASP
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JASP/JASP
 identifiers:
@@ -10,4 +11,8 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JASP/JASP
 - homebrew: jasp
   source: https://formulae.brew.sh/cask/jasp
-aliases: []
+- winget: UniversityOfAmsterdam.JASP
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/UniversityOfAmsterdam/JASP
+aliases:
+- university-of-amsterdam/jasp
+- universiteit-van-amsterdam/jasp

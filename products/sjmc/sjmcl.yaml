@@ -8,4 +8,7 @@ versions:
 identifiers:
 - winget: SJMC.SJMCL
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SJMC/SJMCL
-aliases: []
+- winget: UNIkeEN.SJMCL
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/u/UNIkeEN/SJMCL
+aliases:
+- sjmcl/sjmcl

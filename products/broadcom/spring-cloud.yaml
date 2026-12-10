@@ -3,6 +3,7 @@ publisher: broadcom
 name: Spring Cloud
 kind: software
 source: https://endoflife.date/spring-cloud
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://endoflife.date/spring-cloud
 identifiers:
@@ -20,4 +21,7 @@ identifiers:
   source: https://github.com/endoflife-date/endoflife.date/blob/master/products/spring-cloud.md
 - endoflife: spring-cloud
   source: https://endoflife.date/spring-cloud
-aliases: []
+- cpe: cpe:2.3:a:vmware_tanzu:spring_cloud
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+aliases:
+- vmware-tanzu/spring-cloud

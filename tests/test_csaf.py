@@ -121,6 +121,43 @@ class CsafTest(unittest.TestCase):
             self.assertEqual(by[(COORD, vendor, name)].outcome, "apart", vendor)
         self.assertIn("several vendors", by[(COORD, "Alpha, Beta, Gamma", "Box")].reason)
 
+    def test_a_service_taken_out_is_not_taken_in_again(self):
+        write(self.root, "referee/import/tp6-2026-12-09.csv",
+              "key;outcome;value;reason;quote;source\nacme/router-9;removed;;TP6: a service;;\n"
+              "acme/agent;product;;product: an agent;;\n")
+        got, by = self.run_round()
+        item = by[(VENDOR, "Acme Corp", "Router 9")]
+        self.assertEqual((item.outcome, item.product), ("apart", "acme/router-9"))
+        self.assertIn("TP6", item.reason)
+        self.assertNotIn("acme/router-9", got["products"])
+        self.assertIn("acme/agent", got["products"], "only a key the round took out stays out")
+
+    def test_a_name_with_an_outcome_in_an_outcome_file_gets_no_new_file(self):
+        write(self.root, "referee/import/csaf-2026-11-22-apart.csv",
+              "address,vendor,name,outcome,reason,product\n"
+              f"{VENDOR},Acme Corp,Edge  OS,apart,a duplicate of another product,acme/edge-os\n"
+              f"{COORD},Zeta Systems GmbH,Camera Z,,,\n")
+        write(self.root, "referee/import/apart-2026-12-08.csv",
+              "group,id,verdict,outcome,reason,product\n"
+              "D,Acme Corp | Widget Library,new,in-tax,placed on a product of TAX,acme/launcher\n")
+        got, by = self.run_round()
+        for name, file in (("Edge OS", "csaf-2026-11-22-apart.csv"), ("Widget Library", "apart-2026-12-08.csv")):
+            item = by[(VENDOR, "Acme Corp", name)]
+            self.assertEqual(item.outcome, "apart", name)
+            self.assertIn(f"referee/import/{file}", item.reason)
+        self.assertNotIn("acme/edge-os", got["products"])
+        self.assertNotIn("acme/widget-library", got["products"])
+        self.assertIn("zeta-systems/camera-z", got["products"], "a row without an outcome holds nothing")
+        self.assertIn("acme/router-9", got["products"])
+
+    def test_only_the_names_of_a_key_without_an_outcome_make_its_product(self):
+        write(self.root, "referee/import/x.csv", f"vendor;name;outcome\nAcme;Router 9;apart\n")
+        got, by = self.run_round()
+        self.assertEqual(by[(COORD, "Acme", "Router 9")].outcome, "apart")
+        self.assertEqual(by[(VENDOR, "Acme Corp", "Router 9")].outcome, "taken-in")
+        self.assertEqual(got["products"]["acme/router-9"].kind, "device")
+        self.assertNotIn("R9", str(got["files"]["products/acme/router-9.yaml"]), "the held name brings nothing in")
+
     def test_the_kind_of_an_ai_run_only_where_no_rule_gives_one(self):
         kinds_csv = self.tmp / "kinds.csv"
         kinds_csv.write_text("nr,vendor,name,kind,why\n1,Acme Corp,Mystery,device,a box\n"
@@ -182,7 +219,25 @@ class CsafTest(unittest.TestCase):
         self.assertEqual([m["url"] for m in acme["machine_sources"]], [VENDOR], "its own address, not the coordinator's")
         zeta = yaml.safe_load(got["files"]["publishers/zeta-systems.yaml"])
         self.assertEqual((zeta["name"], zeta["source"]), ("Zeta Systems GmbH", COORD))
-        self.assertEqual(zeta["machine_sources"], [{"url": COORD, "format": "csaf-provider", "source": COORD}])
+        self.assertNotIn("machine_sources", zeta, "the coordinator's address is where the product was found, "
+                                                  "not a source of the publisher (TAX-101)")
+
+    def test_a_vendor_writing_about_the_product_of_another_is_no_source_of_that_other(self):
+        write(self.root, "publishers/beta-works.yaml",
+              "key: beta-works\nname: Beta Works\nsource: https://beta.example/about\naliases: []\n")
+        docs = [(VENDOR, advisory("Acme PSIRT", "vendor", [
+            ("Acme Corp", [product("Router 9", "p1", {"cpe": "cpe:2.3:h:acme:router_9"})]),
+            ("Beta Works", [product("Hub 3", "p2", {"cpe": "cpe:2.3:h:beta:hub_3"})]),
+            ("Gamma Labs", [product("Probe", "p3", {"cpe": "cpe:2.3:h:gamma:probe"})])]))]
+        got = csaf.run(iter(docs), self.tmp / "out", self.root, data=LIST, dictionary=DICTIONARY)
+        self.assertEqual(sorted(got["products"]), ["acme/router-9", "beta-works/hub-3", "gamma-labs/probe"],
+                         "the products keep the address as their source")
+        self.assertEqual(yaml.safe_load(got["products"]["beta-works/hub-3"].text())["source"], VENDOR)
+        acme = yaml.safe_load(got["files"]["publishers/acme.yaml"])
+        self.assertEqual([m["url"] for m in acme["machine_sources"]], [VENDOR], "\"Acme PSIRT\" is the team of Acme")
+        self.assertNotIn("publishers/beta-works.yaml", got["files"], "a publisher in TAX gets no address of another")
+        gamma = yaml.safe_load(got["files"]["publishers/gamma-labs.yaml"])
+        self.assertNotIn("machine_sources", gamma, "a new publisher gets no address of another")
 
     def test_what_is_written_passes_the_lint(self):
         self.run_round(write=True)

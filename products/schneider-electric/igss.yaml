@@ -3,7 +3,11 @@ publisher: schneider-electric
 name: IGSS
 kind: software
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
 aliases:
 - schneider-electric-software/igss
+- 7-technologies/igss
+- 7t/igss
+- 7t/7t-igss

@@ -6,10 +6,10 @@ versions (criterion 2). The lint guards what goes in.
 
 A product is a branch `product_name` of the product tree of an advisory, under its `vendor`; the
 versions below it are its versions (TP3). An order number or a version in brackets in the name marks a
-variant (TP3, Fred 22 November 2026) and is left out, as is the word "firmware" at the end: the firmware
+variant (TP3, the PO, 22 November 2026) and is left out, as is the word "firmware" at the end: the firmware
 is the version of the device. Names that give the same key are one product, also from two addresses.
 
-The kind follows from the advisory (criterion 4), by the first of these rules that applies (Fred,
+The kind follows from the advisory (criterion 4), by the first of these rules that applies (the PO,
 22 November 2026):
 
     R1  a CPE in product_identification_helper: its part (h a device, o an operating system, a software)
@@ -28,10 +28,15 @@ the address as a source, has the same name and a publisher the vendor can be (it
 form of the vendor) is the one a round took in earlier: in-tax, under the key it has.
 A product whose key is the key or an alias of a product in TAX with a version after it (as the lint
 reads a version, TAX-98) is that product: in-tax, and it adds no alias, since a version is no alias.
+A name that has an outcome in a file of referee/import/ (as tools/outcomes.py reads it: apart, a duplicate,
+placed on another product) gets no new file: apart, with that file in the reason (TAX-97). Only the names
+of a key that have no outcome there make its product.
 
 A publisher TAX knows keeps its key and its source (criterion 7); a new one gets the CSAF address as its
-source. Every publisher of a product taken in gets the CSAF address as a source for machines (TE7,
-criterion 8). The addresses are data in referee/csaf.yaml (criterion 9); the code reads per format,
+source. A publisher of a product taken in gets the CSAF address as a source for machines only when the
+address is its own (TE7, criterion 8; TAX-101): a provider of the category vendor whose advisory names the
+publisher itself as its publisher. The address of a coordinator, or of a vendor that writes about the
+product of another, is where the product was found, not a source of the publisher. The addresses are data in referee/csaf.yaml (criterion 9); the code reads per format,
 never per brand (TG4).
 
     python tools/csaf.py fetch --dump DUMP                 # the documents of the addresses, into DUMP
@@ -65,6 +70,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
+import outcomes  # noqa: E402
 import winget  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -95,6 +101,7 @@ class Entry:
     purls: set = field(default_factory=set)
     helpers: set = field(default_factory=set)
     installed_on: bool = False
+    publisher: str = ""  # the publisher of the advisory, as the document names it
 
 
 def _helper(node: dict) -> dict:
@@ -130,7 +137,7 @@ def entries(data: dict, address: str) -> list[Entry] | None:
             if cat == "vendor":
                 walk(br, name)
             elif cat == "product_name":
-                e, ids = Entry(address, vendor or publisher, name), set()
+                e, ids = Entry(address, vendor or publisher, name, publisher=publisher), set()
                 collect(br, e, ids)
                 found.append((e, ids))
             else:
@@ -139,7 +146,7 @@ def entries(data: dict, address: str) -> list[Entry] | None:
     walk(tree, "")
     if not found:
         for fp in tree.get("full_product_names") or []:
-            e = Entry(address, publisher, str(fp.get("name") or "").strip())
+            e = Entry(address, publisher, str(fp.get("name") or "").strip(), publisher=publisher)
             collect({"product": fp}, e, set())
             found.append((e, {fp.get("product_id")}))
     on = {r.get("product_reference") for r in tree.get("relationships") or [] if r.get("category") == "installed_on"}
@@ -334,6 +341,14 @@ class Tax:
                 if part:
                     self.earlier[(page, part)].add(key)
                 self.earlier[(page, key.split("/", 1)[-1])].add(key)
+        # The keys a TP6 round took out as a service (vulregel 7): a next round does not take them in again.
+        self.removed: dict[str, str] = {}
+        for f in sorted((root / "referee/import").glob("*tp6*.csv")):
+            with f.open(encoding="utf-8", newline="") as fh:
+                for r in csv.DictReader(fh, delimiter=";"):
+                    if (r.get("outcome") or "") == "removed" and r.get("key"):
+                        self.removed.setdefault(r["key"], f.name)
+        self.outcomes = outcomes.Outcomes(root)  # names a reader, the referee or a person decided on (TAX-97)
         self.by_name: dict[str, set[str]] = defaultdict(set)  # every publisher a form of a name can be
         for pub, p in self.census.publishers.items():
             for n in [pub, p.get("name") or "", *(p.get("aliases") or [])]:
@@ -422,9 +437,12 @@ def several(vendor: str) -> bool:
 
 
 KINDS = ("device", "operating-system", "software")
-AI_RULE = "R11 the kind an AI run gave (Fred, 23 November 2026)"
+AI_RULE = "R11 the kind an AI run gave (the PO, 23 November 2026)"
 EARLIER = ("TAX has it from this fill source already: a product names the same page, has the same name and a "
            "publisher the vendor can be (TAX-64): no new file")
+
+SETTLED = ("the name has an outcome in an outcome file already: a next round writes no new file for it "
+           "(TAX-97)")
 
 VERSION = ("its key is the key or an alias of a product in TAX with a version after it: a version is no product "
            "and no alias (TP3, TK2, TAX-98): no new file")
@@ -439,7 +457,7 @@ def read_kinds(path: Path) -> dict[tuple[str, str], str]:
 
 def plan(docs, root: Path = ROOT, data: dict | None = None, dictionary: dict | None = None,
          kinds: dict | None = None):
-    """(items, products by key, new publishers by key: {name, source}, publishers by key: their addresses).
+    """(items, products by key, new publishers by key: {name, source}, publishers by key: their own addresses).
     `docs` yields (address, CSAF document as dict). `kinds`: the kind an AI run gave per (vendor, name), used
     only when no rule gives one (R11)."""
     data = data or load_list()
@@ -450,6 +468,7 @@ def plan(docs, root: Path = ROOT, data: dict | None = None, dictionary: dict | N
     rank = {u: (role[u] != "vendor", i) for i, u in enumerate(role)}
     skip = {census.fold(n) for n in data.get("not_publishers") or []}
     teams = [census.fold(n) for n in data.get("team_words") or []]
+    owners = _owners(tax, data.get("team_words") or [])
     grouped: dict[tuple, list[Entry]] = defaultdict(list)  # (address, vendor, name) -> entries
     for address, doc in docs:
         for e in entries(doc, address) or []:
@@ -500,6 +519,21 @@ def plan(docs, root: Path = ROOT, data: dict | None = None, dictionary: dict | N
             for item, _, _ in members:
                 _set(item, "in-tax", VERSION, have)
             continue
+        if key in tax.removed:
+            for item, _, _ in members:
+                _set(item, "apart", f"TP6: taken out as a service whose provider decides the version "
+                                    f"(referee/import/{tax.removed[key]})", key)
+            continue
+        held = {id(i): tax.outcomes.of(i.vendor, i.name) for i, _, _ in members}
+        for item, _, _ in members:
+            if held[id(item)]:
+                _set(item, "apart", f"{SETTLED} (referee/import/{held[id(item)]})", key)
+        members = [m for m in members if not held[id(m[0])]]
+        if not members:
+            continue
+        es = [e for _, group, _ in members for e in group]
+        item0, _, clean = members[0]
+        idents, fold = _codes(es)
         kind, rule = kind_of(es, clean, item0.vendor, dictionary)
         given = [kinds[(i.vendor, i.name)] for i, _, _ in members if (i.vendor, i.name) in kinds]
         if not kind and given:
@@ -518,18 +552,36 @@ def plan(docs, root: Path = ROOT, data: dict | None = None, dictionary: dict | N
         products[key] = p
         for item, _, _ in members:
             _set(item, "taken-in", rule if item is item0 else "the same key as another entry: one product (TP3)", key)
-        for item, _, _ in members:
-            if item.address not in addresses[pub]:
-                addresses[pub].append(item.address)
+        for item, group, _ in members:
+            if role.get(item.address) == "vendor" and any(pub in owners(e.publisher) for e in group):
+                if item.address not in addresses[pub]:
+                    addresses[pub].append(item.address)
+            addresses.setdefault(pub, [])
         if not tax.publisher(item0.vendor) and pub not in tax.census.publishers:
             for item, _, _ in members:
                 spellings[pub][item.vendor] += 1
             first_source.setdefault(pub, item0.address)
     new = {pub: {"name": c.most_common(1)[0][0], "source": first_source[pub]} for pub, c in spellings.items()}
-    for pub, urls in addresses.items():  # its own CSAF address when it has one (criterion 8), else the coordinator's
-        own = [u for u in urls if role.get(u) == "vendor"]
-        addresses[pub] = own or urls
     return items, products, new, dict(addresses)
+
+
+def _owners(tax: Tax, team_words: list[str]):
+    """publisher name of an advisory -> the publishers in TAX it can be, less the words that name its security
+    team ("ABB PSIRT" is ABB). An address is the source for machines of these publishers only (TAX-101)."""
+    words = re.compile(r"\b(?:" + "|".join(re.escape(w) for w in team_words) + r")\b", re.I) if team_words else None
+    cache: dict[str, set[str]] = {}
+
+    def owners(name: str) -> set[str]:
+        if name not in cache:
+            bare = re.sub(r"\s+", " ", words.sub(" ", name)).strip() if words else name
+            out = set().union(*(tax.publishers_of(n) for n in {name, bare} if n))
+            try:
+                out.add(keyrule.publisher_part(bare))
+            except keyrule.KeyRuleError:
+                pass
+            cache[name] = out
+        return cache[name]
+    return owners
 
 
 def machine_sources(urls: list[str]) -> list[dict]:

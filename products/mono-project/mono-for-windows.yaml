@@ -1,0 +1,12 @@
+key: mono-project/mono-for-windows
+publisher: mono-project
+name: Mono for Windows
+kind: software
+source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mono/Mono
+versions:
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mono/Mono
+identifiers:
+- winget: Mono.Mono
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mono/Mono
+aliases:
+- xamarin/mono-for-windows

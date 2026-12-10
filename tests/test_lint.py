@@ -107,6 +107,19 @@ class LintTest(unittest.TestCase):
                 self.assertIn("'Example'", found[0].message)
             (self.root / rel).unlink()
 
+    def test_tp5_an_alias_of_a_publisher_that_is_a_common_word_is_a_signal(self):
+        """TAX-96, criterion 5: a publisher alias that is one common word and no word of the name is a signal on
+        that alias; a word of the name, a key of more words and a word not in the list are not."""
+        rel = "publishers/kairos.yaml"
+        for aliases, hits in ((["duet"], ["duet"]), (["kairos"], []), (["duet-display"], []), (["kairosoft"], []),
+                              (["kairos-inc", "signal"], ["signal"])):
+            self.write(rel, "key: kairos\nname: Kairos\nsource: https://example.com/\naliases:\n" +
+                       "".join(f"- {a}\n" for a in aliases))
+            found = [f for f in self.run_lint() if f.rule == "TP5" and f.file == rel]
+            self.assertEqual([(f.level, f.message.split("'")[1]) for f in found], [("signal", a) for a in hits], aliases)
+            self.assertEqual([f.line for f in found], [5 + aliases.index(a) for a in hits], aliases)
+        (self.root / rel).unlink()
+
     def test_tp3_a_region_in_a_product_name_is_a_signal(self):
         """TAX-98, criterion 5: a changed product whose name carries a region gets one signal on its name; the
         whole dataset has been judged and gets none."""
@@ -638,6 +651,29 @@ class LintTest(unittest.TestCase):
         self._product("rugged-5430", "Rugged 5430")
         self.write("products/acme/5430-rugged.yaml",
                    PRODUCT.replace("synology/ds224-plus", "acme/5430-rugged").replace("publisher: synology", "publisher: acme").replace("name: DS224+", "name: 5430 Rugged"))
+        self.assertEqual(self.run_lint(), [])
+
+    def _at(self, publisher, product, kind):
+        self.write(f"publishers/{publisher}.yaml",
+                   PUBLISHER.replace("synology", publisher).replace("name: Synology\n", f"name: {publisher.title()}\n"))
+        self.write(f"products/{publisher}/{product}.yaml",
+                   PRODUCT.replace("synology/ds224-plus", f"{publisher}/{product}").replace("publisher: synology", f"publisher: {publisher}")
+                   .replace("name: DS224+", f"name: {product.title()}").replace("kind: device", f"kind: {kind}"))
+
+    def test_s3_same_name_at_two_publishers_is_a_signal_for_software(self):
+        """TAX-97: the same product part under two publishers, for software, is a signal on both (TK3)."""
+        self._at("acme", "inssider", "software")
+        self._at("zeta", "inssider", "software")
+        found = self.run_lint()
+        self.assertEqual({(f.file, f.line, f.rule, f.level) for f in found}, {
+            ("products/acme/inssider.yaml", 1, "TK3", "signal"),
+            ("products/zeta/inssider.yaml", 1, "TK3", "signal"),
+        })
+        self.assertIn("zeta/inssider", [f for f in found if f.file.startswith("products/acme")][0].message)
+
+    def test_s3_same_name_at_two_publishers_is_no_signal_for_devices(self):
+        self._at("acme", "p20", "device")
+        self._at("zeta", "p20", "device")
         self.assertEqual(self.run_lint(), [])
 
     def test_s3_extra_word_is_not_other_order(self):

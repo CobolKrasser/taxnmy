@@ -361,6 +361,30 @@ def check_publisher_name(rec: Record, winget_heads: set, findings: list) -> None
             break
 
 
+WORDS = Path(__file__).resolve().parent / "data" / "words.txt.gz"  # the lower-case words of Webster's Second (web2)
+_words: set | None = None
+
+
+def common_words() -> set:
+    global _words
+    if _words is None:
+        import gzip
+        _words = set(gzip.decompress(WORDS.read_bytes()).decode("utf-8").split())
+    return _words
+
+
+def check_alias_word(rec: Record, findings: list) -> None:
+    """TP5 (TAX-96), a signal: an alias of a publisher that is one common word and no word of its name. Such an
+    alias is often the name of a product, and the next publisher of that name would land here; a person
+    judges whether it is a name of the party."""
+    own = set(re.findall(r"[a-z0-9]+", f"{rec.data['key']} {rec.data.get('name', '')}".lower()))
+    for i, alias in enumerate(rec.data.get("aliases") or []):
+        if isinstance(alias, str) and alias in common_words() and alias not in own:
+            findings.append(Finding(rec.file, rec.line("aliases", i), "TP5",
+                                    f"alias {alias!r} is a common word and no word of the name of the publisher; "
+                                    "a person judges whether it is a name of the party (TAX-96)", "signal"))
+
+
 def check_parent(rec: Record, family: "parents.Parents", publishers: set, findings: list) -> None:
     """TE1: the parent of a publisher is a publisher in TAXNMY, and no publisher comes back to itself
     through its parents. What the schema cannot see, the lint checks."""
@@ -535,6 +559,22 @@ def check_unique_all(records: list, kind: str, findings: list, wanted) -> None:
                         f"{what} {value!r} has the same words as {', '.join(others)} in another order; "
                         "the referee checks with TP3 whether this is a product of its own", "signal"))
 
+    # The same product part under two publishers, for what is no device: a signal for TK3 (TAX-97).
+    # Devices are left out: the same model name at two makers is mostly two devices.
+    parts: dict[str, list] = {}
+    for rec in records:
+        if rec.data.get("kind") != "device" and rec.data["key"].count("/") == 1:
+            parts.setdefault(rec.data["key"].split("/")[1], []).append(rec)
+    for part, recs in sorted(parts.items()):
+        if len({r.data["key"].split("/")[0] for r in recs}) < 2:
+            continue
+        for rec in recs:
+            if wanted(rec):
+                others = ", ".join(sorted(r.data["key"] for r in recs if r is not rec))
+                findings.append(Finding(rec.file, rec.line("key"), "TK3",
+                                        f"the name {part!r} is also a product of another publisher: {others}; "
+                                        "the referee checks with TP3 whether this is one product", "signal"))
+
     codes: dict[tuple, list] = {}
     for rec in records:
         for i, ident in enumerate(rec.data.get("identifiers", [])):
@@ -702,6 +742,7 @@ class Dataset:
                 check_publisher(rec, findings)
                 check_parent(rec, family, known, findings)
                 check_addresses(rec, findings)
+                check_alias_word(rec, findings)
                 if report is not None:  # a new or changed publisher; the dataset as a whole has been judged (TAX-72)
                     check_publisher_name(rec, heads.get(rec.data["key"], set()), findings)
         for rec in products:

@@ -3,7 +3,9 @@ publisher: schneider-electric
 name: EcoStruxure IT Gateway
 kind: software
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
 aliases:
 - schneider-electric/ecostruxuretm-it-gateway
+- fazecast/ecostruxure-it-gateway

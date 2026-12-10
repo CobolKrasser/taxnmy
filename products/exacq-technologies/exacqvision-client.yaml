@@ -3,9 +3,11 @@ publisher: exacq-technologies
 name: exacqVision Client
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/ExacqTechnologies/exacqVisionClient
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/ExacqTechnologies/exacqVisionClient
 identifiers:
 - winget: ExacqTechnologies.exacqVisionClient
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/ExacqTechnologies/exacqVisionClient
-aliases: []
+aliases:
+- johnson-controls/exacqvision-client
