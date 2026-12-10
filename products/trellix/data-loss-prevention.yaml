@@ -1,14 +1,14 @@
-key: mcafee/data-loss-prevention
-publisher: mcafee
+key: trellix/data-loss-prevention
+publisher: trellix
 name: Data Loss Prevention
 kind: software
 source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 identifiers:
-- cpe: cpe:2.3:a:mcafee:data_loss_prevention
-  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 - cpe: cpe:2.3:a:trellix:data_loss_prevention
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- cpe: cpe:2.3:a:mcafee:data_loss_prevention
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
-- trellix/data-loss-prevention
+- mcafee/data-loss-prevention

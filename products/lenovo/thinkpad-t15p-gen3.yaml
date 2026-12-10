@@ -3,7 +3,6 @@ publisher: lenovo
 name: ThinkPad T15P GEN3
 kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ECZNTC7231.firmware
-second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ERM.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ECZNTC7231.firmware
 identifiers:
@@ -14,5 +13,3 @@ identifiers:
 aliases:
 - lenovo/thinkpad-p15v-gen3
 - lenovo/t15p-gen-3-type-21da-21db-laptop-thinkpad-bios
-- lenovo/thinkpad-t15p-gen-3i
-- lenovo/thinkpad-p15v-gen-3i
