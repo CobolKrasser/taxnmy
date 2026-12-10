@@ -3,10 +3,15 @@ publisher: microsoft
 name: Microsoft Access database engine
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/AccessDatabaseEngine/2016
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/AccessDatabaseEngine2016
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/AccessDatabaseEngine/2016
 identifiers:
 - winget: Microsoft.AccessDatabaseEngine.2016
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/AccessDatabaseEngine/2016
+- winget: Microsoft.AccessDatabaseEngine2016
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/AccessDatabaseEngine2016
 aliases:
 - microsoft/microsoft-access-database-engine
+- microsoft/access-database-engine-redistributable
+- microsoft/microsoft-access-database-engine-redistributable

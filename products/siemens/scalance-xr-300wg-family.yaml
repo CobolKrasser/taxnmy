@@ -5,4 +5,8 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- cpe: cpe:2.3:h:siemens:scalance_xr-300wg
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_xr-300wg&resultsPerPage=1
+aliases:
+- siemens/scalance-xr-300wg

@@ -3,9 +3,13 @@ publisher: siemens
 name: TIA Portal
 kind: software
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 identifiers:
 - cpe: cpe:2.3:a:siemens:tia_portal
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+aliases:
+- festo/tia-portal
+- siemens/totally-integrated-automation-portal-tia-portal
+- siemens/tia-portal-including-wincc-professional-runtime

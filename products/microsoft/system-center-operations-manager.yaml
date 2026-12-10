@@ -2,7 +2,8 @@ key: microsoft/system-center-operations-manager
 publisher: microsoft
 name: Microsoft System Center Operations Manager
 kind: software
-source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/SystemCenter/OperationsManager/OperationsConsole
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 identifiers:
@@ -14,7 +15,10 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 - cpe: cpe:2.3:a:microsoft:system_center_2025_operations_manager
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- winget: Microsoft.SystemCenter.OperationsManager.OperationsConsole
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/SystemCenter/OperationsManager/OperationsConsole
 aliases:
 - microsoft/microsoft-system-center-operations-manager
 - microsoft/system-center-operations-manager-scom-2019
 - microsoft/system-center-operations-manager-scom-2022
+- microsoft/system-center-operations-manager-console

@@ -3,6 +3,7 @@ publisher: openjs-foundation
 name: jQuery
 kind: software
 source: https://endoflife.date/jquery
+second_source: https://jquery.com/
 versions:
   source: https://endoflife.date/jquery
 identifiers:
@@ -18,4 +19,5 @@ identifiers:
   source: https://github.com/endoflife-date/endoflife.date/blob/master/products/jquery.md
 - endoflife: jquery
   source: https://endoflife.date/jquery
-aliases: []
+aliases:
+- jquery-team/jquery

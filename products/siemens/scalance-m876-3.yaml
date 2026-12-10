@@ -8,5 +8,14 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:siemens:scalance_m876-3
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_m876-3&resultsPerPage=1
+- ordernumber: 6GK5876-3AA02-2BA2
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2022/icsa-22-104-05.json
+- ordernumber: 6GK5876-3AA02-2EA2
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- cpe: cpe:2.3:h:siemens:scalance_m876-3_\(rok\)
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_m876-3_\(rok\)&resultsPerPage=1
 aliases:
 - siemens/scalance-m876-3-6gk5876-3aa02-2ba2
+- siemens/scalance-m876-3-evdo
+- siemens/scalance-m876-3-rok
+- siemens/scalance-m876-3-rok-6gk5876-3aa02-2ea2

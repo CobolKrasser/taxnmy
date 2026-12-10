@@ -3,6 +3,10 @@ publisher: siemens
 name: Siveillance Video
 kind: software
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+aliases:
+- siemens/siveillance-vms-r1
+- siemens/siveillance-vms-r2
+- siemens/siveillance-vms-r3

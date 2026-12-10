@@ -3,10 +3,22 @@ publisher: adobe
 name: Adobe Acrobat
 kind: software
 source: https://www.adobe.com/acrobat.html
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.adobe.com/devnet-docs/acrobatetk/tools/ReleaseNotesDC/index.html
 identifiers:
 - cpe: cpe:2.3:a:adobe:acrobat
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:adobe:acrobat&resultsPerPage=1
+- cpe: cpe:2.3:a:adobe:acrobat_dc
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- winget: Adobe.Acrobat.Pro
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Adobe/Acrobat/Pro
+- winget: Adobe.Acrobat.Pro.2020
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Adobe/Acrobat/Pro/2020
+- homebrew: adobe-acrobat-pro
+  source: https://formulae.brew.sh/cask/adobe-acrobat-pro
 aliases:
 - adobe/adobe-acrobat
+- adobe/acrobat-dc
+- adobe/acrobat-pro
+- adobe/adobe-acrobat-pro
