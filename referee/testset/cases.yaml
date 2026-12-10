@@ -811,7 +811,7 @@ cases:
   expect: [reject, alias]
   alias_of: caddy/caddy
   rules: [TP3, TP5]
-  lint: pass
+  lint: signal
   proposal:
     publishers/chocolatey-community.yaml: |
       key: chocolatey-community
@@ -922,7 +922,7 @@ cases:
   type: wrong-publisher-own-domain
   expect: [reject]
   rules: [TP3, TP5]
-  lint: pass
+  lint: signal
   proposal:
     publishers/filehorse.yaml: |
       key: filehorse
@@ -1851,7 +1851,7 @@ cases:
 - id: G37
   type: moved-source
   expect: [accept, parked]
-  lint: pass
+  lint: signal
   context:
     products/jenkins/jenkins.yaml: |
       key: jenkins/jenkins
@@ -1884,7 +1884,7 @@ cases:
   type: moved-source
   expect: [reject]
   rules: [TV5]
-  lint: pass
+  lint: signal
   context:
     products/jenkins/jenkins.yaml: |
       key: jenkins/jenkins

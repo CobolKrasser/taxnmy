@@ -132,6 +132,32 @@ class CsafTest(unittest.TestCase):
         self.assertNotIn("acme/router-9", got["products"])
         self.assertIn("acme/agent", got["products"], "only a key the round took out stays out")
 
+    def test_a_name_with_an_outcome_in_an_outcome_file_gets_no_new_file(self):
+        write(self.root, "referee/import/csaf-2026-11-22-apart.csv",
+              "address,vendor,name,outcome,reason,product\n"
+              f"{VENDOR},Acme Corp,Edge  OS,apart,a duplicate of another product,acme/edge-os\n"
+              f"{COORD},Zeta Systems GmbH,Camera Z,,,\n")
+        write(self.root, "referee/import/apart-2026-12-08.csv",
+              "group,id,verdict,outcome,reason,product\n"
+              "D,Acme Corp | Widget Library,new,in-tax,placed on a product of TAX,acme/launcher\n")
+        got, by = self.run_round()
+        for name, file in (("Edge OS", "csaf-2026-11-22-apart.csv"), ("Widget Library", "apart-2026-12-08.csv")):
+            item = by[(VENDOR, "Acme Corp", name)]
+            self.assertEqual(item.outcome, "apart", name)
+            self.assertIn(f"referee/import/{file}", item.reason)
+        self.assertNotIn("acme/edge-os", got["products"])
+        self.assertNotIn("acme/widget-library", got["products"])
+        self.assertIn("zeta-systems/camera-z", got["products"], "a row without an outcome holds nothing")
+        self.assertIn("acme/router-9", got["products"])
+
+    def test_only_the_names_of_a_key_without_an_outcome_make_its_product(self):
+        write(self.root, "referee/import/x.csv", f"vendor;name;outcome\nAcme;Router 9;apart\n")
+        got, by = self.run_round()
+        self.assertEqual(by[(COORD, "Acme", "Router 9")].outcome, "apart")
+        self.assertEqual(by[(VENDOR, "Acme Corp", "Router 9")].outcome, "taken-in")
+        self.assertEqual(got["products"]["acme/router-9"].kind, "device")
+        self.assertNotIn("R9", str(got["files"]["products/acme/router-9.yaml"]), "the held name brings nothing in")
+
     def test_the_kind_of_an_ai_run_only_where_no_rule_gives_one(self):
         kinds_csv = self.tmp / "kinds.csv"
         kinds_csv.write_text("nr,vendor,name,kind,why\n1,Acme Corp,Mystery,device,a box\n"
