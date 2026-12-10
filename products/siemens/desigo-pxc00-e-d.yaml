@@ -3,9 +3,11 @@ publisher: siemens
 name: Desigo PXC00-E.D
 kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 identifiers:
 - cpe: cpe:2.3:h:siemens:desigo_pxc00-e.d
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxc00-e.d&resultsPerPage=1
-aliases: []
+aliases:
+- siemens/desigo-px-automation-controllers-pxc00-e-d

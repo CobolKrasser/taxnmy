@@ -3,7 +3,12 @@ publisher: samsung
 name: Galaxy S II
 kind: device
 source: https://wiki.lineageos.org/devices/i9100/
+second_source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://wiki.lineageos.org/devices/i9100/
-aliases: []
+identifiers:
+- cpe: cpe:2.3:h:samsung:galaxy_s2
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s2&resultsPerPage=1
+aliases:
+- samsung/galaxy-s2

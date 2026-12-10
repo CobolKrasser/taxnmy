@@ -3,7 +3,9 @@ publisher: samsung
 name: Galaxy M21 2021 Edition
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://endoflife.date/samsung-mobile
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- samsung/galaxy-m21-2021

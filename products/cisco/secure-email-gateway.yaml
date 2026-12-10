@@ -3,10 +3,15 @@ publisher: cisco
 name: Cisco Secure Email Gateway
 kind: device
 source: https://www.cisco.com/c/en/us/support/security/email-security-appliance/series.html
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.cisco.com/c/en/us/support/security/email-security-appliance/products-release-notes-list.html
 identifiers:
 - cpe: cpe:2.3:h:cisco:secure_email_gateway
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:cisco:secure_email_gateway&resultsPerPage=1
+- cpe: cpe:2.3:h:cisco:email_security_appliance
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - cisco/cisco-secure-email-gateway
+- cisco/email-security-appliance
+- cisco/cisco-email-security-appliance

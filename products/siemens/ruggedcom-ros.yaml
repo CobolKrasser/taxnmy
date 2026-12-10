@@ -2,7 +2,12 @@ key: siemens/ruggedcom-ros
 publisher: siemens
 name: RuggedCom ROS
 kind: operating-system
-source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-aliases: []
+aliases:
+- siemens/ros
+- siemens/ruggedcom-ros-x-family
+- siemens/ruggedcom-ros-x-nc-products
+- siemens/rugged-os

@@ -3,6 +3,9 @@ publisher: google
 name: Agent Development Kit (ADK) for Python
 kind: software
 source: https://www.cve.org/CVERecord?id=CVE-2026-79696
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-4810
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-79696
-aliases: []
+aliases:
+- google/agent-development-kit-adk
+- google/adk

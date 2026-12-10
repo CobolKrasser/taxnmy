@@ -3,6 +3,7 @@ publisher: adobe
 name: Adobe Acrobat Reader
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Adobe/Acrobat/Reader/32-bit
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Adobe/Acrobat/Reader/32-bit
 identifiers:
@@ -14,5 +15,8 @@ identifiers:
   source: https://formulae.brew.sh/cask/adobe-acrobat-reader
 - cpe: cpe:2.3:a:adobe:acrobat_reader
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:adobe:acrobat_reader&resultsPerPage=1
+- cpe: cpe:2.3:a:adobe:acrobat_reader_dc
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - adobe/adobe-acrobat-reader
+- adobe/acrobat-reader-dc

@@ -3,10 +3,15 @@ publisher: google
 name: Google Cloud CLI
 kind: software
 source: https://formulae.brew.sh/cask/gcloud-cli
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/CloudSDK
 versions:
   source: https://formulae.brew.sh/cask/gcloud-cli
 identifiers:
 - homebrew: gcloud-cli
   source: https://formulae.brew.sh/cask/gcloud-cli
+- winget: Google.CloudSDK
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/CloudSDK
 aliases:
 - google/google-cloud-cli
+- google/cloud-sdk
+- google/google-cloud-sdk
