@@ -5,4 +5,10 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: 6GK7543-1MX00-0XE0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-712929.json
+- cpe: cpe:2.3:h:siemens:tim_1531_irc
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:tim_1531_irc&resultsPerPage=1
+aliases:
+- siemens/tim-1531-irc

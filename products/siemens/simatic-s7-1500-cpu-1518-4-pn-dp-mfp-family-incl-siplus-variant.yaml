@@ -5,4 +5,12 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: 6ES7518-4AX00-1AB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-019113.json
+- ordernumber: 6ES7518-4AX00-1AC0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-019113.json
+- cpe: cpe:2.3:h:siemens:simatic_s7-1500_cpu_1518-4_pn\/dp_mfp
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-1500_cpu_1518-4_pn\/dp_mfp&resultsPerPage=1
+aliases:
+- siemens/simatic-s7-1500-cpu-1518-4-pn-dp-mfp

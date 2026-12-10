@@ -138,6 +138,20 @@ class LintTest(unittest.TestCase):
         self.assertEqual(lint.regions_in_name("China Mobile Router", ("china-mobile",)), [])
         self.assertEqual(lint.regions_in_name("Moto X Pro (China)", ("motorola",)), ["China"])
 
+    def test_tp3_a_star_in_a_product_name_is_a_signal(self):
+        """TAX-100, criterion 5: a product whose name holds a star (a pattern of models) gets one signal on its
+        name, in the whole dataset as well; it does not fail."""
+        for name, signals in (("FX5UJ-**M*/**", 1), ("4T-C**GL1", 1), ("DS224+", 0), ("DS224+ Series", 0)):
+            key = "synology/" + keyrule.product_part(name, "synology")
+            rel = f"products/{key}.yaml"
+            self.write(rel, PRODUCT.replace("synology/ds224-plus", key).replace("name: DS224+", f"name: '{name}'"))
+            found = [f for f in self.run_lint() if f.rule == "TP3"]
+            self.assertEqual([(f.level, f.file, f.line) for f in found], [("signal", rel, 3)] * signals, (name, found))
+            for f in found:
+                self.assertIn("holds a star", f.message)
+            self.assertEqual(self.errors(), [])
+            (self.root / rel).unlink()
+
     def test_tp3_an_alias_that_is_a_version_is_a_signal(self):
         """TAX-98, criterion 5: an alias that is the key, or another alias, with a version after it is a signal on
         a changed product; an edition, a model number on a device or a year is none."""

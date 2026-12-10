@@ -5,4 +5,16 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- cpe: cpe:2.3:h:siemens:scalance_m812-1_adsl-router
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_m812-1_adsl-router&resultsPerPage=1
+- ordernumber: 6GK5812-1AA00-2AA2
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2022/icsa-22-104-05.json
+- ordernumber: 6GK5812-1BA00-2AA2
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2022/icsa-22-104-05.json
+aliases:
+- siemens/scalance-m812-1-adsl-router
+- siemens/scalance-m812-1-adsl-router-6gk5812-1aa00-2aa2
+- siemens/scalance-m812-1-adsl-router-6gk5812-1ba00-2aa2
+- siemens/scalance-m812-1-adsl-router-annex-a
+- siemens/scalance-m812-1-adsl-router-annex-b
