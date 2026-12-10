@@ -3,6 +3,9 @@ publisher: schneider-electric
 name: IGSS Data Server
 kind: software
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- 7t/igss-data-server
+- 7t/7t-igss-data-server

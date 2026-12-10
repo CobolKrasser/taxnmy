@@ -3,6 +3,7 @@ publisher: f5
 name: nginx
 kind: software
 source: https://nginx.org/en/
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://nginx.org/en/CHANGES
 identifiers:
@@ -14,4 +15,6 @@ identifiers:
   source: https://github.com/endoflife-date/endoflife.date/blob/master/products/nginx.md
 - winget: nginxinc.nginx
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/nginxinc/nginx
-aliases: []
+aliases:
+- nginx/nginx
+- f5/nginx-open-source

@@ -3,9 +3,13 @@ publisher: kgs-ai-services
 name: CGoban
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KGSAI/CGoban
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KGSOnline/CGoban
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KGSAI/CGoban
 identifiers:
 - winget: KGSAI.CGoban
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KGSAI/CGoban
-aliases: []
+- winget: KGSOnline.CGoban
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KGSOnline/CGoban
+aliases:
+- kgs-online/cgoban

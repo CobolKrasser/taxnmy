@@ -3,6 +3,7 @@ publisher: broadcom
 name: Spring Framework
 kind: software
 source: https://endoflife.date/spring-framework
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://endoflife.date/spring-framework
 identifiers:
@@ -42,4 +43,11 @@ identifiers:
   source: https://endoflife.date/spring-framework
 - cpe: cpe:2.3:a:springsource:spring_framework
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:springsource:spring_framework&resultsPerPage=1
-aliases: []
+- cpe: cpe:2.3:a:vmware_tanzu:spring_framework
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- cpe: cpe:2.3:a:pivotal_software:spring_framework
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+aliases:
+- vmware-tanzu/spring-framework
+- pivotal/spring-framework
+- broadcom/spring
