@@ -3,7 +3,9 @@ publisher: samsung
 name: Galaxy Tab Pro 8.4
 kind: device
 source: https://wiki.lineageos.org/devices/mondrianwifi/
+second_source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://wiki.lineageos.org/devices/mondrianwifi/
-aliases: []
+aliases:
+- samsung/galaxy-tap-pro-8-4

@@ -2,8 +2,14 @@ key: adobe/connect-desktop-application
 publisher: adobe
 name: Adobe Connect Desktop Application
 kind: software
-source: https://www.cve.org/CVERecord?id=CVE-2026-21331
+source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Adobe/Connect/MSI
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-21331
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-21331
+identifiers:
+- winget: Adobe.Connect.MSI
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Adobe/Connect/MSI
 aliases:
 - adobe/connect-desktop-app
+- adobe/connect-application-msi
+- adobe/adobe-connect-application-msi

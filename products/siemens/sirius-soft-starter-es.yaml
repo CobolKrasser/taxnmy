@@ -5,4 +5,12 @@ kind: software
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- cpe: cpe:2.3:a:siemens:soft_starter_es
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:siemens:soft_starter_es&resultsPerPage=1
+aliases:
+- siemens/sirius-soft-starter-es-tia-portal
+- siemens/sirius-soft-starter-es-v17
+- siemens/sirius-soft-starter-es-v18
+- siemens/soft-starter-es-v16
+- siemens/soft-starter-es

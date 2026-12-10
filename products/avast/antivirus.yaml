@@ -3,9 +3,11 @@ publisher: avast
 name: Antivirus
 kind: software
 source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+second_source: https://www.cve.org/CVERecord?id=CVE-2025-7004
 versions:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 identifiers:
 - cpe: cpe:2.3:a:avast:avast_antivirus_free
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- gen-digital/avast-antivirus

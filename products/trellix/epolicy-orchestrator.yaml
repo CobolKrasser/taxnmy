@@ -8,4 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:a:trellix:epolicy_orchestrator
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+- cpe: cpe:2.3:a:mcafee:epolicy_orchestrator
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+aliases:
+- mcafee/epolicy-orchestrator
+- mcafee/mcafee-epolicy-orchestrator
