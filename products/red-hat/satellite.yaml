@@ -3,6 +3,7 @@ publisher: red-hat
 name: Red Hat Satellite
 kind: software
 source: https://access.redhat.com/support/policy/updates/satellite
+second_source: https://security.access.redhat.com/data/csaf/v2/provider-metadata.json
 versions:
   source: https://access.redhat.com/support/policy/updates/satellite
 identifiers:
@@ -37,3 +38,7 @@ aliases:
 - red-hat/satellite-v-rhel-v-4-as
 - red-hat/red-hat-satellite-v-rhel-v-4-as
 - red-hat/satellite-server
+- red-hat/satellite-optional
+- red-hat/red-hat-satellite-optional
+- red-hat/satellite-puppet-4
+- red-hat/red-hat-satellite-puppet-4
