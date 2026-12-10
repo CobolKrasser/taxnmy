@@ -3,6 +3,7 @@ publisher: lenovo
 name: ThinkPad X13 Yoga Gen 2
 kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN39RM.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN39BL_00050441.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN39RM.firmware
 identifiers:
@@ -10,6 +11,9 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN39ET.firmware
 - cpe: cpe:2.3:h:lenovo:thinkpad_x13_yoga_gen_2
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x13_yoga_gen_2&resultsPerPage=1
+- lvfs: 778643f5-e815-4bb1-baaa-d5172e619d15
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN39BL_00050441.firmware
 aliases:
 - lenovo/thinkpad-x13yogagen2
 - lenovo/x13-yoga-gen-2-type-20w8-20w9-laptop-thinkpad-bios
+- lenovo/thinkpad-thinkpad-x13-yoga-gen-2

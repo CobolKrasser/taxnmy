@@ -3,6 +3,8 @@ publisher: adobe
 name: C2PA Tool
 kind: software
 source: https://www.cve.org/CVERecord?id=CVE-2026-100113
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-19480
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-100113
-aliases: []
+aliases:
+- adobe/content-credentials-command-line-tool

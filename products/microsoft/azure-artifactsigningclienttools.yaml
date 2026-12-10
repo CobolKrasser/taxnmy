@@ -3,10 +3,15 @@ publisher: microsoft
 name: Microsoft.Azure.ArtifactSigningClientTools
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Azure/ArtifactSigningClientTools
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Azure/TrustedSigningClientTools
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Azure/ArtifactSigningClientTools
 identifiers:
 - winget: Microsoft.Azure.ArtifactSigningClientTools
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Azure/ArtifactSigningClientTools
+- winget: Microsoft.Azure.TrustedSigningClientTools
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Azure/TrustedSigningClientTools
 aliases:
 - microsoft/microsoft-azure-artifactsigningclienttools
+- microsoft/azure-trustedsigningclienttools
+- microsoft/microsoft-azure-trustedsigningclienttools

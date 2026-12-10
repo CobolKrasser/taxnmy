@@ -3,6 +3,7 @@ publisher: microsoft
 name: Exchange Server
 kind: software
 source: https://learn.microsoft.com/en-us/exchange/new-features/build-numbers-and-release-dates
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://learn.microsoft.com/en-us/exchange/new-features/build-numbers-and-release-dates
 identifiers:
@@ -12,6 +13,8 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 - cpe: cpe:2.3:a:microsoft:exchange_server_2016
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- cpe: cpe:2.3:a:microsoft:exchange
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - microsoft/exchange-server-2016-cumulative-update-23
 - microsoft/exchange-server-2019-cumulative-update-13
@@ -20,3 +23,4 @@ aliases:
 - microsoft/exchange-server-subscription-edition-rtm
 - microsoft/exchange-server-cumulative-update-23
 - microsoft/microsoft-exchange-server-cumulative-update-23
+- microsoft/exchange

@@ -3,9 +3,12 @@ publisher: microsoft
 name: Defender
 kind: software
 source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+second_source: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-updates
 versions:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 identifiers:
 - cpe: cpe:2.3:a:microsoft:defender
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- microsoft/defender-antivirus
+- microsoft/microsoft-defender-antivirus

@@ -3,10 +3,16 @@ publisher: cisco
 name: Cisco Unified Communications Manager (CUCM)
 kind: software
 source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+second_source: https://www.cisco.com/c/en/us/support/unified-communications/unified-communications-manager-callmanager/series.html
 versions:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 identifiers:
 - cpe: cpe:2.3:a:cisco:unified_communications_manager
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- cpe: cpe:2.3:a:cisco:unified_callmanager
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:cisco:unified_callmanager&resultsPerPage=1
 aliases:
 - cisco/cisco-unified-communications-manager-cucm
+- cisco/unified-communications-manager-callmanager
+- cisco/cisco-unified-communications-manager-callmanager
+- cisco/cisco-unified-communications-manager

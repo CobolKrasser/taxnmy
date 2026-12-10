@@ -3,10 +3,15 @@ publisher: intel
 name: Intel oneAPI Math Kernel Library
 kind: software
 source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/Intel/oneMKL
 versions:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 identifiers:
 - cpe: cpe:2.3:a:intel:math_kernel_library
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- winget: Intel.oneMKL
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/Intel/oneMKL
 aliases:
 - intel/intel-oneapi-math-kernel-library
+- intel/oneapi-mkl
+- intel/intel-oneapi-mkl

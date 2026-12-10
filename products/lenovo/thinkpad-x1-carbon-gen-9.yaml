@@ -3,6 +3,7 @@ publisher: lenovo
 name: ThinkPad X1 Carbon Gen 9
 kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN32TR.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN32ETXXW.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN32TR.firmware
 identifiers:
@@ -14,5 +15,9 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN32RM.firmware
 - cpe: cpe:2.3:h:lenovo:thinkpad_x1_carbon_gen_9
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x1_carbon_gen_9&resultsPerPage=1
+- lvfs: 14f3350e-cf63-4e68-a0d9-0af1d5389a17
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN32ETXXW.firmware
 aliases:
 - lenovo/thinkpad-x1-yoga-gen-6
+- lenovo/thinkpad-x1-carbon-9th
+- lenovo/thinkpad-x1-yoga-6th

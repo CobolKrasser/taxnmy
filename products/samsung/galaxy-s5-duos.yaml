@@ -3,9 +3,12 @@ publisher: samsung
 name: Galaxy S5 Duos
 kind: device
 source: https://endoflife.date/samsung-mobile
+second_source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   source: https://endoflife.date/samsung-mobile
 identifiers: []
-aliases: []
+aliases:
+- samsung/galaxy-s5-dual-sim
+- samsung/galaxy-s5-lte-duos-g900fd-md
 archived:
   source: https://endoflife.date/samsung-mobile

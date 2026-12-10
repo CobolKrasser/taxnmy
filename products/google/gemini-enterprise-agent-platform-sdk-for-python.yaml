@@ -3,6 +3,8 @@ publisher: google
 name: Gemini Enterprise Agent Platform SDK for Python
 kind: software
 source: https://www.cve.org/CVERecord?id=CVE-2026-19407
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-2472
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-19407
-aliases: []
+aliases:
+- google/vertex-ai-sdk-for-python
