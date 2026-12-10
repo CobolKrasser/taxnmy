@@ -5,4 +5,13 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: 6GK7243-7KX30-0XE0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- cpe: cpe:2.3:h:siemens:simatic_cp_1243-7_lte_eu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_cp_1243-7_lte_eu&resultsPerPage=1
+- ordernumber: 6GK7243-7SX30-0XE0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+aliases:
+- siemens/simatic-cp-1243-7-lte-eu
+- siemens/simatic-cp-1243-7-lte-us

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), and a star in the name of any product (TP3, a signal, TAX-100).
 
 Usage: python tools/lint.py [ROOT] [--changed FILE]
 
@@ -330,6 +330,18 @@ def check_variant(rec: Record, findings: list) -> None:
             findings.append(Finding(rec.file, rec.line("aliases", i), "TP3",
                                     f"alias {alias!r} is the key or another alias with the version {version!r}; a version is no other "
                                     "name of the product and is no alias of it (TAX-98)", "signal"))
+
+
+def check_pattern(rec: Record, findings: list) -> None:
+    """TP3 (TAX-100), a signal on every product: a star in its name. A name with `*` is mostly a pattern of
+    model numbers: a series. A series is one product only where a source shows one update for the whole series;
+    else its models are the products. A person judges; a star that is no pattern (a censored word) stays."""
+    name = str(rec.data["name"])
+    if "*" in name:
+        findings.append(Finding(rec.file, rec.line("name"), "TP3",
+                                f"name {name!r} holds a star, mostly a pattern of models: a series is one product only "
+                                "where a source shows one update for the whole series, else its models are the "
+                                "products (TAX-100)", "signal"))
 
 
 def check_publisher_name(rec: Record, winget_heads: set, findings: list) -> None:
@@ -748,6 +760,7 @@ class Dataset:
         for rec in products:
             if wanted(rec.file):
                 check_product(rec, known, findings)
+                check_pattern(rec, findings)
                 check_second_source(rec, findings)
                 check_addresses(rec, findings)
                 if report is not None:  # a new or changed product; the dataset as a whole has been judged (TAX-98)
