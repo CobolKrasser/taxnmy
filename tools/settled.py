@@ -323,7 +323,7 @@ class Round:
         if key in self.known.owner_of or key in self.new_packages:
             n.set("apart", f"its key is a key in TAX, but that product does not have its id: a check by hand", key)
             return
-        self.new_packages[key] = {"key": key, "publisher": pub, "name": name, "kind": "software",
+        self.new_packages[key] = {"key": key, "publisher": pub, "name": keyrule.name_without_brand(key, name, pub), "kind": "software",
                                   "source": row["page"], "versions": {"source": row["page"]},
                                   "identifiers": [{"winget": n.id, "source": row["page"]}],
                                   "aliases": [a for a in [keyrule.long_form(key, name)] if a]}

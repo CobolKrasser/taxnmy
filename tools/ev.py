@@ -214,7 +214,7 @@ class Product:
         if self.existing is not None:
             return yaml.safe_dump({**self.existing, "aliases": self.aliases()}, sort_keys=False, allow_unicode=True, width=200)
         versions = {"published": False, "updates": self.versions} if self.updates else {"source": self.versions}
-        data = {"key": self.key, "publisher": self.publisher, "name": self.name, "kind": "device",
+        data = {"key": self.key, "publisher": self.publisher, "name": keyrule.name_without_brand(self.key, self.name, self.publisher), "kind": "device",
                 "source": self.versions, "versions": versions, "aliases": self.aliases()}
         return yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=200)
 

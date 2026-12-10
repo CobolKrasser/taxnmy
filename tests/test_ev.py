@@ -156,7 +156,7 @@ class EvTest(unittest.TestCase):
         self.assertEqual({by[("Zed", "Z1")].product, by[("Zed", "Z2")].product}, {"zed/os"})
         os = yaml.safe_load(got["products"]["zed/os"].text())
         self.assertEqual((os["name"], os["kind"], os["source"], os["versions"]["source"]),
-                         ("Zed OS", "device", "https://zed.example/os", "https://zed.example/os"))
+                         ("OS", "device", "https://zed.example/os", "https://zed.example/os"))
         self.assertEqual(os["aliases"], ["zed/zed-os", "zed/z1", "zed/z2"], "the long form, then the models")
         volt = yaml.safe_load(got["products"]["acme/volt-3"].text())
         self.assertEqual(volt["aliases"], [], "a model of its own has no models as aliases")

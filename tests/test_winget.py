@@ -141,7 +141,7 @@ class WingetTest(unittest.TestCase):
     def test_the_short_key_has_the_long_form_as_alias(self):
         got, _ = self.run_round()
         anvil = yaml.safe_load(got["products"]["acme/anvil"].text())
-        self.assertEqual((anvil["key"], anvil["name"], anvil["aliases"]), ("acme/anvil", "Acme Anvil", ["acme/acme-anvil"]))
+        self.assertEqual((anvil["key"], anvil["name"], anvil["aliases"]), ("acme/anvil", "Anvil", ["acme/acme-anvil"]), "rule 8 of the fill: without the brand")
 
     def test_what_is_written_passes_the_lint(self):
         self.run_round(write=True)

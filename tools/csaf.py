@@ -36,7 +36,9 @@ A publisher TAX knows keeps its key and its source (criterion 7); a new one gets
 source. A publisher of a product taken in gets the CSAF address as a source for machines only when the
 address is its own (TE7, criterion 8; TAX-101): a provider of the category vendor whose advisory names the
 publisher itself as its publisher. The address of a coordinator, or of a vendor that writes about the
-product of another, is where the product was found, not a source of the publisher. The addresses are data in referee/csaf.yaml (criterion 9); the code reads per format,
+product of another, is where the product was found, not a source of the publisher. A product name loses the
+brand of its publisher at its start (rule 8 of the fill, TAX-101): "Acme Switch 8" becomes "Switch 8", with the
+long form of the key as an alias. The addresses are data in referee/csaf.yaml (criterion 9); the code reads per format,
 never per brand (TG4).
 
     python tools/csaf.py fetch --dump DUMP                 # the documents of the addresses, into DUMP
@@ -283,7 +285,7 @@ class Product:
     aliases: list = field(default_factory=list)  # the other models of a row of models (TAX-62)
 
     def text(self) -> str:
-        data = {"key": self.key, "publisher": self.publisher, "name": self.name, "kind": self.kind,
+        data = {"key": self.key, "publisher": self.publisher, "name": keyrule.name_without_brand(self.key, self.name, self.publisher), "kind": self.kind,
                 "source": self.source, "versions": {"source": self.source}}
         if self.identifiers:
             data["identifiers"] = [{k: v, "source": self.source} for k, v in self.identifiers]

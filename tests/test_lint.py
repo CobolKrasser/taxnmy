@@ -138,6 +138,57 @@ class LintTest(unittest.TestCase):
         self.assertEqual(lint.regions_in_name("China Mobile Router", ("china-mobile",)), [])
         self.assertEqual(lint.regions_in_name("Moto X Pro (China)", ("motorola",)), ["China"])
 
+    def test_rule_8_a_new_name_with_the_brand_is_an_error(self):
+        """TAX-101, criterion 5: a new or changed product whose name starts with the brand of its publisher, while
+        something is left without it, is an error on its name; a name that is only the brand is a signal (a reader
+        judges at the fill whether it is a product). The whole dataset gets none."""
+        self.write("publishers/lumo.yaml", "key: lumo\nname: Lumo GmbH\nsource: https://www.lumo.example/\naliases: []\n")
+        for name, brand, level in (("Synology DS224+", None, "error"), ("SYNOLOGY DS224+", None, "error"),
+                                   ("Synology® DS224+", None, "error"), ("Synology-DS224+", None, "error"),
+                                   ("DS224+", None, None), ("Synologyx DS224+", None, None), ("Synology", None, "signal"),
+                                   ("Lumo DS224+", "lumo", "error"), ("Synology DS224+", "lumo", "error")):
+            owner = brand or "synology"
+            key = f"{owner}/" + keyrule.product_part(name, owner)
+            rel = f"products/{key}.yaml"
+            text = PRODUCT.replace("synology/ds224-plus", key).replace("name: DS224+", f"name: {name}")
+            if brand:
+                text = text.replace("publisher: synology\n", f"publisher: synology\nbrand: {brand}\n")
+            self.write(rel, text)
+            found = [f for f in lint.lint(self.root, REPO / "schema", {rel}) if f.rule == "TK2" and "rule 8" in f.message]
+            self.assertEqual([f.level for f in found], [level] if level else [], (name, found))
+            if level == "error":
+                self.assertIn("'DS224+'", found[0].message)
+                self.assertEqual(found[0].line, 4 if brand else 3)
+            self.assertEqual([f for f in self.run_lint() if "rule 8" in f.message], [], "the whole dataset has been judged")
+            unchanged = lint.lint(self.root, REPO / "schema", {rel}, {rel: name})
+            self.assertEqual([f for f in unchanged if "rule 8" in f.message], [], "a name that did not change")
+            (self.root / rel).unlink()
+
+    def test_rule_8_a_name_that_a_round_does_not_change(self):
+        """TAX-101: a round that adds an alias to a product in TAX does not make its name new."""
+        rel = "products/synology/ds224-plus.yaml"
+        self.write(rel, PRODUCT.replace("name: DS224+", "name: Synology DS224+"))
+        dataset = lint.Dataset(self.root, REPO / "schema")
+        text = (self.root / rel).read_text().replace("aliases: []", "aliases:\n- synology/ds-224-plus")
+        self.assertEqual([f for f in dataset.check({rel}, {rel: text}) if "rule 8" in f.message], [])
+        renamed = text.replace("name: Synology DS224+", "name: Synology DS 224+")
+        self.assertEqual([f.level for f in dataset.check({rel}, {rel: renamed}) if "rule 8" in f.message], ["error"])
+
+    def test_rule_8_the_name_without_the_brand(self):
+        """TAX-101: the brand of the key at the start goes, as step 6 of the writing rule finds it, with a trademark
+        sign after it; a name that is only the brand stays (a reader judges it)."""
+        for name, brand, want in (("Apple iPad", "apple", "iPad"), ("Intel® oneAPI Toolkit", "intel", "oneAPI Toolkit"),
+                                  ("Intel(R) Graphics", "intel", "Graphics"),
+                                  ("Mitsubishi Electric MELSEC iQ-R", "mitsubishi-electric", "MELSEC iQ-R"),
+                                  ("Microsoft .NET Runtime", "microsoft", ".NET Runtime"), ("balena-cli", "balena", "cli"),
+                                  ("Cisco - IOS XE", "cisco", "IOS XE"), ("Applewin", "apple", "Applewin"),
+                                  ("GitHub.com", "github", "GitHub.com"), ("iPad", "apple", "iPad"), ("Intel", "intel", "Intel")):
+            with self.subTest(name=name):
+                self.assertEqual(keyrule.without_brand(name, [brand]), want)
+        self.assertTrue(keyrule.only_brand("Google", ["google"]))
+        self.assertFalse(keyrule.only_brand("Google Chrome", ["google"]))
+        self.assertEqual(keyrule.name_without_brand("hmd/g42", "Nokia G42", "nokia"), "G42", "the publisher too")
+
     def test_tp3_a_star_in_a_product_name_is_a_signal(self):
         """TAX-100, criterion 5: a product whose name holds a star (a pattern of models) gets one signal on its
         name, in the whole dataset as well; it does not fail."""

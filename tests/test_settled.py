@@ -177,6 +177,17 @@ class SettledTest(unittest.TestCase):
         self.assertFalse((self.root / "publishers/foamzou.yaml").exists(), "no second key for a party in TAX")
         self.assertFalse((self.root / "publishers/guiapps.yaml").exists())
 
+    def test_a_new_product_has_its_name_without_the_brand(self):
+        """Rule 8 of the fill (TAX-101): a new product of a winget id has its name without the brand of its publisher."""
+        with (self.tmp / "read.csv").open("a", newline="", encoding="utf-8") as f:
+            csv.writer(f, lineterminator="\n").writerow(["C", "Acme.Sander", "same", "", "acme", ""])
+        with (self.root / settled.LISTS["C"][0]).open("a", newline="", encoding="utf-8") as f:
+            csv.writer(f, lineterminator="\n").writerow(["Acme.Sander", "apart", "a person decides", "", "Acme",
+                                                          "Acme Sander", WINGET + "Sander"])
+        self.run_round()
+        sander = yaml.safe_load((self.root / "products/acme/sander.yaml").read_text())
+        self.assertEqual(sander["name"], "Sander")
+
     def test_a_name_that_went_in_leaves_its_apart_list(self):
         self.run_round()
         def ids(group):
