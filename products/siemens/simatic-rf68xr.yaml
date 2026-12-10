@@ -2,10 +2,21 @@ key: siemens/simatic-rf68xr
 publisher: siemens
 name: SIMATIC RF68XR
 kind: device
-source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 identifiers:
 - cpe: cpe:2.3:h:siemens:simatic_rf68xr
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_rf68xr&resultsPerPage=1
-aliases: []
+- ordernumber: 6GT2811-6AA10
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-712929.json
+- cpe: cpe:2.3:h:siemens:simatic_rf680r
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_rf680r&resultsPerPage=1
+- ordernumber: 6GT2811-6CA10
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-712929.json
+- cpe: cpe:2.3:h:siemens:simatic_rf685r
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_rf685r&resultsPerPage=1
+aliases:
+- siemens/simatic-rf680r
+- siemens/simatic-rf685r

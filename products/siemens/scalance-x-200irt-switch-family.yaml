@@ -6,8 +6,14 @@ source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- ordernumber: 6GK5200-4AH00-2BA3
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6GK5200-4AH10-2BA3
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-434797.json
 aliases:
 - siemens/scalance-x-200irt-family-incl-siplus-net-variants
 - siemens/scalance-x-200irt-isochronous-real-time-switch-family
 - siemens/scalance-x-200irt-switch-family-incl-siplus-net-variants
 - siemens/scalance-x200-irt-family
+- siemens/scalance-x200-4p-irt

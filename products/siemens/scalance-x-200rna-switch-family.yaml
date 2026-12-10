@@ -3,6 +3,12 @@ publisher: siemens
 name: SCALANCE X-200RNA switch family
 kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- cpe: cpe:2.3:h:siemens:scalance_x-200rna
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:scalance_x-200rna&resultsPerPage=1
+aliases:
+- siemens/scalance-x200-rna-family
+- siemens/scalance-x-200rna

@@ -9,6 +9,66 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:siemens:simatic_s7-1200
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-1200&resultsPerPage=1
+- cpe: cpe:2.3:h:siemens:simatic_s7-1200_cpu_1211c
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-1200_cpu_1211c&resultsPerPage=1
+- ordernumber: 6ES7211-1BE40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7211-1AE40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7211-1HE40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7212-1BE40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7212-1AE40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7212-1HE40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7212-1AF40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7212-1HF40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7214-1BG40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7214-1AG40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7214-1HG40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7214-1AF40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7214-1HF40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7215-1BG40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7215-1AG40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7215-1HG40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7215-1AF40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7215-1HF40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6ES7217-1AG40-0XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
 aliases:
 - siemens/simatic-s7-1200-cpu-family
 - siemens/simatic-s7-1200
+- siemens/simatic-s7-1200-cpu-1211c
+- siemens/simatic-s7-1200-cpu-1211c-ac-dc-rly
+- siemens/simatic-s7-1200-cpu-1211c-dc-dc-dc
+- siemens/simatic-s7-1200-cpu-1211c-dc-dc-rly
+- siemens/simatic-s7-1200-cpu-1212c-ac-dc-rly
+- siemens/simatic-s7-1200-cpu-1212c-dc-dc-dc
+- siemens/simatic-s7-1200-cpu-1212c-dc-dc-rly
+- siemens/simatic-s7-1200-cpu-1212fc-dc-dc-dc
+- siemens/simatic-s7-1200-cpu-1212fc-dc-dc-rly
+- siemens/simatic-s7-1200-cpu-1214c-ac-dc-rly
+- siemens/simatic-s7-1200-cpu-1214c-dc-dc-dc
+- siemens/simatic-s7-1200-cpu-1214c-dc-dc-rly
+- siemens/simatic-s7-1200-cpu-1214fc-dc-dc-dc
+- siemens/simatic-s7-1200-cpu-1214fc-dc-dc-rly
+- siemens/simatic-s7-1200-cpu-1215c-ac-dc-rly
+- siemens/simatic-s7-1200-cpu-1215c-dc-dc-dc
+- siemens/simatic-s7-1200-cpu-1215c-dc-dc-rly
+- siemens/simatic-s7-1200-cpu-1215fc-dc-dc-dc
+- siemens/simatic-s7-1200-cpu-1215fc-dc-dc-rly
+- siemens/simatic-s7-1200-cpu-1217c-dc-dc-dc
