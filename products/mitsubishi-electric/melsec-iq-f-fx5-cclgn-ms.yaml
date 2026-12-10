@@ -5,7 +5,11 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:h:mitsubishielectric:fx5-cclgn-ms
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5-cclgn-ms&resultsPerPage=1
 aliases:
 - mitsubishi-electric/melsec-iq-f-series-fx5-cclgn-ms
 - mitsubishi-electric/master-local-module-fx5-cclgn-ms
 - mitsubishi-electric/mitsubishi-electric-master-local-module-fx5-cclgn-ms
+- mitsubishi-electric/fx5-cclgn-ms

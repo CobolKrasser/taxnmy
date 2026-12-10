@@ -3,10 +3,14 @@ publisher: microsoft
 name: Microsoft 365 Apps for enterprise
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Office
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Office
 identifiers:
 - winget: Microsoft.Office
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/Office
+- cpe: cpe:2.3:a:microsoft:365_apps
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - microsoft/microsoft-365-apps-for-enterprise
+- microsoft/365-apps

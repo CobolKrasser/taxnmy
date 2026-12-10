@@ -3,9 +3,11 @@ publisher: siemens
 name: SIMATIC WinAC RTX F
 kind: software
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 identifiers:
 - ordernumber: 6ES7671-1RC08-0YA0
   source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2017/icsa-17-129-02.json
-aliases: []
+aliases:
+- siemens/simatic-winac-rtx-f-sp2

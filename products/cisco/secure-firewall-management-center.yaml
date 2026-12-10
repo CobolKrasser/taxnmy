@@ -3,6 +3,7 @@ publisher: cisco
 name: Cisco Secure Firewall Management Center
 kind: software
 source: https://www.cisco.com/c/en/us/support/security/defense-center/series.html
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.cisco.com/c/en/us/support/security/defense-center/products-release-notes-list.html
 identifiers:
@@ -11,3 +12,5 @@ identifiers:
 aliases:
 - cisco/cisco-secure-firewall-management-center
 - cisco/cisco-secure-firewall-management-center-fmc
+- cisco/firepower-management-center
+- cisco/cisco-firepower-management-center

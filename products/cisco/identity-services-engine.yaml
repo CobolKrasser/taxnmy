@@ -3,8 +3,14 @@ publisher: cisco
 name: Cisco Identity Services Engine
 kind: software
 source: https://www.cisco.com/c/en/us/support/security/identity-services-engine/series.html
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.cisco.com/c/en/us/support/security/identity-services-engine/products-release-notes-list.html
+identifiers:
+- cpe: cpe:2.3:a:cisco:identity_services_engine_software
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - cisco/cisco-identity-services-engine
 - cisco/cisco-identity-services-engine-software
+- cisco/identity-services-engine-ise
+- cisco/cisco-identity-services-engine-ise
