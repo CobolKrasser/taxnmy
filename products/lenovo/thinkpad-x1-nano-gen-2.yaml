@@ -3,6 +3,7 @@ publisher: lenovo
 name: ThinkPad X1 Nano Gen 2
 kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3IET.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3IRN.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3IET.firmware
 identifiers:
@@ -10,5 +11,17 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3IET.firmware
 - cpe: cpe:2.3:h:lenovo:thinkpad_x1_nano_gen_2
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x1_nano_gen_2&resultsPerPage=1
+- lvfs: cc5ed31d-63ec-4615-8956-fac70caddcfa
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3IRN.firmware
+- lvfs: 86678f88-bed8-40bb-829e-3cc7b195d4eb
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3IRM.firmware
+- lvfs: e2207e59-a823-4e82-bb73-3fcb1381c2f3
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ICZNTC7251.firmware
+- lvfs: 5aabcda6-98bd-4b23-a35d-ac367a3bb457
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ICZSTM10303.firmware
 aliases:
 - lenovo/x1-nano-gen-2-type-21e8-21e9-laptop-thinkpad-bios
+- lenovo/thinkpad-x1-nano-gen-2-consumer
+- lenovo/thinkpad-x1-nano-gen-2-corporate
+- lenovo/thinkpad-x1-nano-gen-2-nuvoton-tpm
+- lenovo/thinkpad-x1-nano-gen-2-stmicroelectronics-tpm

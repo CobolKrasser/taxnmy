@@ -5,5 +5,15 @@ kind: device
 source: https://www.cve.org/CVERecord?id=CVE-2025-10238
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2025-10238
+identifiers:
+- lvfs: 5e966722-4eb6-41de-a2d1-059c4c5fac61
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4CCZNTC.firmware
+- lvfs: af6236be-47b5-4d00-af80-45cbedbf17dc
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4CET.SG.firmware
+- lvfs: b5111ed7-7845-45c0-9205-cd03b547acc1
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4CET.SG.vPro.firmware
 aliases:
 - lenovo/x9-15-gen-1-type-21q6-21q7-laptop-thinkpad-bios
+- lenovo/thinkpad-x9-15-gen-1-nuvoton-tpm
+- lenovo/thinkpad-x9-15-gen-1-sg
+- lenovo/thinkpad-x9-15-gen-1-sg-vpro

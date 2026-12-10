@@ -3,6 +3,7 @@ publisher: lenovo
 name: ThinkPad X1 Nano Gen 1
 kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2TET.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2TCZSTM10303.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2TET.firmware
 identifiers:
@@ -18,5 +19,8 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2TTR.firmware
 - cpe: cpe:2.3:h:lenovo:thinkpad_x1_nano_gen_1
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x1_nano_gen_1&resultsPerPage=1
+- lvfs: 8aa15f66-f71c-42ed-882f-a3b8625c37fc
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2TCZSTM10303.firmware
 aliases:
 - lenovo/x1-nano-gen-1-type-20un-20uq-laptop-thinkpad-bios
+- lenovo/thinkpad-x1-nano-gen-1-stmicroelectronics-tpm
