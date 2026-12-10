@@ -3,10 +3,15 @@ publisher: lenovo
 name: ThinkPad X1 Carbon Gen 10
 kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ATR.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3AETXXW.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ATR.firmware
 identifiers:
 - lvfs: 7e5534a3-2069-414b-90b6-3e365d2ccd09
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ATR.firmware
+- lvfs: 34d84f45-4685-4019-b7e3-dba67b96ef7d
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3AETXXW.firmware
 aliases:
 - lenovo/thinkpad-x1-yoga-gen-7
+- lenovo/thinkpad-x1-carbon-10th
+- lenovo/thinkpad-x1-yoga-7th

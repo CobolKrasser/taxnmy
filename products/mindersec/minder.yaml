@@ -3,9 +3,13 @@ publisher: mindersec
 name: minder
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/mindersec/minder
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/stacklok/minder
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/mindersec/minder
 identifiers:
 - winget: mindersec.minder
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/mindersec/minder
-aliases: []
+- winget: stacklok.minder
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/stacklok/minder
+aliases:
+- stacklok/minder

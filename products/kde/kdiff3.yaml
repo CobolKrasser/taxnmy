@@ -3,6 +3,7 @@ publisher: kde
 name: KDiff3
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/KDiff3
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JoachimEibl/KDiff3
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/KDiff3
 identifiers:
@@ -12,4 +13,7 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/KDE/KDiff3/AppX
 - homebrew: kdiff3
   source: https://formulae.brew.sh/cask/kdiff3
-aliases: []
+- winget: JoachimEibl.KDiff3
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JoachimEibl/KDiff3
+aliases:
+- joachim-eibl/kdiff3
