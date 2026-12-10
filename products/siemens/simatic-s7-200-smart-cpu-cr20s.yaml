@@ -8,4 +8,13 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr20s
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr20s&resultsPerPage=1
-aliases: []
+- cpe: cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr30s
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr30s&resultsPerPage=1
+- cpe: cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr40s
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr40s&resultsPerPage=1
+- cpe: cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr60s
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr60s&resultsPerPage=1
+aliases:
+- siemens/simatic-s7-200-smart-cpu-cr30s
+- siemens/simatic-s7-200-smart-cpu-cr40s
+- siemens/simatic-s7-200-smart-cpu-cr60s

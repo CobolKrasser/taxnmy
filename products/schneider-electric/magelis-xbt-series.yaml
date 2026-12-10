@@ -3,6 +3,10 @@ publisher: schneider-electric
 name: Magelis XBT series
 kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- schneider-electric/magelis-xbt-gh-advanced-hand-held-panels
+- schneider-electric/magelis-xbt-gk-advanced-touchscreen-panels-with-keyboard
+- schneider-electric/magelis-xbt-gt-advanced-touchscreen-panels

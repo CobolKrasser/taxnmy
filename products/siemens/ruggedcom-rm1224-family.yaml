@@ -10,5 +10,15 @@ identifiers:
   source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2020/icsa-20-042-04.json
 - cpe: cpe:2.3:h:siemens:ruggedcom_rm1224
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:ruggedcom_rm1224&resultsPerPage=1
+- ordernumber: 6GK6108-4AM00-2BA2
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6GK6108-4AM00-2DA2
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
 aliases:
 - siemens/ruggedcom-rm1224
+- siemens/ruggedcom-rm1224-lte-eu
+- siemens/ruggedcom-rm1224-lte-4g-eu
+- siemens/ruggedcom-rm1224-lte-4g-eu-6gk6108-4am00-2ba2
+- siemens/ruggedcom-rm1224-lte-nam
+- siemens/ruggedcom-rm1224-lte-4g-nam
+- siemens/ruggedcom-rm1224-lte-4g-nam-6gk6108-4am00-2da2

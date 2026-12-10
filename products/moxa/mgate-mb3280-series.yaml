@@ -5,4 +5,8 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- cpe: cpe:2.3:h:moxa:mgate_mb3280
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:mgate_mb3280&resultsPerPage=1
+aliases:
+- moxa/mgate-mb3280

@@ -10,4 +10,9 @@ identifiers:
   source: https://cert-portal.siemens.com/productcert/csaf/ssa-915282.json
 - cpe: cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr40
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr40&resultsPerPage=1
-aliases: []
+- ordernumber: 6ES7288-1CR60-0AA0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-915282.json
+- cpe: cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr60
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-200_smart_cpu_cr60&resultsPerPage=1
+aliases:
+- siemens/simatic-s7-200-smart-cpu-cr60
