@@ -3,6 +3,7 @@ publisher: broadcom
 name: Spring Security
 kind: software
 source: https://endoflife.date/spring-security
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://endoflife.date/spring-security
 identifiers:
@@ -24,4 +25,7 @@ identifiers:
   source: https://endoflife.date/spring-security
 - cpe: cpe:2.3:a:pivotal_software:spring_security
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:pivotal_software:spring_security&resultsPerPage=1
-aliases: []
+- cpe: cpe:2.3:a:vmware_tanzu:spring_security
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+aliases:
+- vmware-tanzu/spring-security

@@ -3,9 +3,13 @@ publisher: rapid7
 name: Velociraptor
 kind: software
 source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/Velocidex/Velociraptor
 versions:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 identifiers:
 - cpe: cpe:2.3:a:rapid7:velociraptor
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+- winget: Velocidex.Velociraptor
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/Velocidex/Velociraptor
+aliases:
+- velocidex/velociraptor

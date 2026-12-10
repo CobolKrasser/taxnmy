@@ -3,6 +3,7 @@ publisher: opensuse
 name: openSUSE
 kind: operating-system
 source: https://endoflife.date/opensuse
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://endoflife.date/opensuse
 identifiers:
@@ -18,4 +19,8 @@ identifiers:
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:novell:leap&resultsPerPage=1
 - cpe: cpe:2.3:o:opensuse_project:leap
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:opensuse_project:leap&resultsPerPage=1
-aliases: []
+- cpe: cpe:2.3:o:suse:opensuse
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+aliases:
+- suse/opensuse
+- suse/suse-opensuse

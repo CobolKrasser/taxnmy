@@ -3,11 +3,20 @@ publisher: bdr-thermea
 name: BDR Thermea Service Tool (PCST)
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BDRThermea/ServiceTool
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Baxi/ServiceTool
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BDRThermea/ServiceTool
 identifiers:
 - winget: BDRThermea.ServiceTool
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BDRThermea/ServiceTool
+- winget: Baxi.ServiceTool
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Baxi/ServiceTool
+- winget: Brotje.ServiceTool
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/Brotje/ServiceTool
 aliases:
 - bdr-thermea-group/bdr-thermea-service-tool-pcst
 - bdr-thermea/bdr-thermea-service-tool-pcst
+- baxi/service-tool-pcst
+- baxi/baxi-service-tool-pcst
+- brotje/service-tool-pcst
+- brotje/brotje-service-tool-pcst

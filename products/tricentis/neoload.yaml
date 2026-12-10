@@ -3,9 +3,13 @@ publisher: tricentis
 name: NeoLoad
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tricentis/NeoLoad
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/Neotys/NeoLoad
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tricentis/NeoLoad
 identifiers:
 - winget: Tricentis.NeoLoad
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tricentis/NeoLoad
-aliases: []
+- winget: Neotys.NeoLoad
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/Neotys/NeoLoad
+aliases:
+- neotys/neoload

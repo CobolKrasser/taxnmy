@@ -3,9 +3,13 @@ publisher: author-software
 name: NVM for Windows
 kind: software
 source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AuthorSoftware/NVMWindows
+second_source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CoreyButler/NVMforWindows
 versions:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AuthorSoftware/NVMWindows
 identifiers:
 - winget: AuthorSoftware.NVMWindows
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AuthorSoftware/NVMWindows
-aliases: []
+- winget: CoreyButler.NVMforWindows
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/c/CoreyButler/NVMforWindows
+aliases:
+- ecor-ventures/nvm-for-windows
