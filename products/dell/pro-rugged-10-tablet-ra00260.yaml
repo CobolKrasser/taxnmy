@@ -3,6 +3,7 @@ publisher: dell
 name: Pro Rugged 10 Tablet RA00260
 kind: device
 source: https://fwupd.org/lvfs/devices/com.dell.uefi1e87be7c.firmware
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-35159
 versions:
   source: https://fwupd.org/lvfs/devices/com.dell.uefi1e87be7c.firmware
 identifiers:
@@ -11,3 +12,4 @@ identifiers:
 aliases:
 - dell/pro-rugged-12-tablet-ra02260
 - dell/pro-rugged-10-tablets
+- dell/pro-rugged-12-tablet
