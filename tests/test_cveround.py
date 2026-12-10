@@ -213,6 +213,14 @@ class WriteTest(Base):
         self.assertEqual(launcher, {"key": "acme/launcher", "publisher": "acme", "name": "Launcher", "kind": "device",
                                     "source": page, "versions": {"source": page}, "aliases": ["acme/launcher-2-0"]})
 
+    def test_a_new_product_has_its_name_without_the_brand(self):
+        """Rule 8 of the fill (TAX-101): the name of a new product stands without the brand of its publisher at its start."""
+        row = {"outcome": "new", "record": "CVE-2025-0099", "publisher_in_tax": "yes", "publisher": "acme",
+               "publisher_name": "Acme", "without_version": 0, "records": 1, "kind": "software", "key": "acme/sled",
+               "product": "Acme Sled", "alias": ""}
+        sled = yaml.safe_load(cveround.files_of([row], self.tmp)["products/acme/sled.yaml"])
+        self.assertEqual(sled["name"], "Sled")
+
     def test_a_device_without_a_version_has_its_updates_assumed(self):
         box = yaml.safe_load(self.files()["products/newco/box.yaml"])
         self.assertEqual(box["versions"], {"assumed": True, "listed": box["source"]})

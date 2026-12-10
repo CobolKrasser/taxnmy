@@ -119,6 +119,12 @@ class HomebrewTest(unittest.TestCase):
         self.assertEqual([i["homebrew"] for i in sled["identifiers"]], ["sled", "sled@nightly"])
         self.assertNotIn("publishers/", " ".join(got["files"]), "the round makes no publisher")
 
+    def test_a_new_product_has_its_name_without_the_brand(self):
+        """Rule 8 of the fill (TAX-101): the name of a new product stands without the brand of its publisher at its start;
+        the long form of the key stays an alias."""
+        sled = yaml.safe_load(homebrew.Product("acme/sled", "acme", "Acme Sled", [homebrew.Cask("sled", "Acme Sled")]).text())
+        self.assertEqual((sled["name"], sled["aliases"]), ("Sled", ["acme/acme-sled"]))
+
     def test_a_second_round_changes_nothing(self):
         self.run_round(write=True)
         got, by = self.run_round(write=True)
