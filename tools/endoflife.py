@@ -84,7 +84,7 @@ class Product:
 
     def text(self) -> str:
         url = PAGE.format(slug=self.page)
-        data = {"key": self.key, "publisher": self.publisher, "name": self.name, "kind": self.kind,
+        data = {"key": self.key, "publisher": self.publisher, "name": keyrule.name_without_brand(self.key, self.name, self.publisher), "kind": self.kind,
                 "source": url, "versions": {"source": url},
                 "identifiers": [{k: v, "source": url} for k, v in self.identifiers],
                 "aliases": [a for a in [keyrule.long_form(self.key, self.name)] if a]}  # TAX-54

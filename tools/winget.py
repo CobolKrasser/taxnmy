@@ -92,7 +92,7 @@ class Product:
 
     def text(self) -> str:
         page = self.members[0].page
-        data = {"key": self.key, "publisher": self.publisher, "name": self.name, "kind": "software",
+        data = {"key": self.key, "publisher": self.publisher, "name": keyrule.name_without_brand(self.key, self.name, self.publisher), "kind": "software",
                 "source": page, "versions": {"source": page},
                 "identifiers": [{"winget": p.id, "source": p.page} for p in sorted(self.members, key=lambda p: p.id)],
                 "aliases": [a for a in [keyrule.long_form(self.key, self.name)] if a]}  # TAX-54

@@ -125,15 +125,16 @@ legal name that is an alias leads to the publisher and makes no second one. The 
 or that comes from winget and whose key starts with the first part of the winget id of its product
 and is longer. A signal asks a person for a judgement; it does not reject.
 
-The name of a product stands without the brand, unless the brand is part of the product's own name
-(rule 8 of the fill, TAX-101): `iPad` and `MELSEC iQ-R Series`, but `Apple Watch` and `Google Chrome`.
-The key does not change with it (TK3): it was already without the brand (step 6 of the writing rule),
-and the long form stays an alias. A fill round keeps the name a source of the publisher writes (its own
-CSAF advisory, the CVE records of a vendor CNA, a winget manifest, an endoflife page, the name a
-finder took from the publisher's page); the CSAF round takes the brand from the start of a name that
-only a coordinator or another vendor writes. The lint gives a signal (TK2) on a new or changed product
-whose name starts with the name of its publisher or brand: whether the brand belongs to the name, only
-a source of the publisher shows.
+The name of a product stands without the brand of its publisher at its start (rule 8 of the fill,
+TAX-101): `iPad`, `Watch Series 10`, `Teams`, `MELSEC iQ-R Series`. The publisher stands next to the
+name and in the key, so whoever shows the name shows the publisher with it. The brand is found as step 6
+of the writing rule finds it: the first words of the name whose key part is the brand of the key or the
+publisher (`Mitsubishi Electric`, `Intel®`, `balena` in `balena-cli`). The key does not change with the
+name (TK3), and the long form stays an alias. Every fill round writes the name this way. When nothing is
+left without the brand (`Google` of `google/google`), a reader judges at the fill whether it is a product
+(TP1); without evidence it is not in TAXNMY. The lint refuses a new or changed product name that starts
+with the brand while something is left (TK2), and gives a signal on a name that is only the brand. A name
+that a change leaves as it was is not judged again (`--base`).
 
 ### Versions
 

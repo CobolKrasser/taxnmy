@@ -344,7 +344,7 @@ def files_of(rows: list[dict], root: Path = ROOT) -> dict[str, str]:
         if r["outcome"] == "new":
             no_version = r["without_version"] >= r["records"]
             versions = {"assumed": True, "listed": page} if no_version and r["kind"] == "device" else {"source": page}
-            products[r["key"]] = {"key": r["key"], "publisher": r["publisher"], "name": r["product"], "kind": r["kind"],
+            products[r["key"]] = {"key": r["key"], "publisher": r["publisher"], "name": keyrule.name_without_brand(r["key"], r["product"], r["publisher"]), "kind": r["kind"],
                                   "source": page, "versions": versions, "aliases": []}
     for r in rows:
         if not r["alias"]:

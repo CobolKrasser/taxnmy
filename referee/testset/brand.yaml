@@ -72,7 +72,7 @@ cases:
 - id: G83
   type: brand-device
   expect: [accept]
-  lint: signal
+  lint: pass
   context:
     publishers/nokia.yaml: |
       key: nokia
@@ -89,7 +89,7 @@ cases:
       key: nokia/g42-5g
       publisher: hmd-global
       brand: nokia
-      name: Nokia G42 5G
+      name: G42 5G
       kind: device
       source: https://www.hmd.com/en_int/security-updates
       versions:
@@ -165,7 +165,7 @@ cases:
   type: brand-wrong-publisher
   expect: [reject]
   rules: [TP5]
-  lint: signal
+  lint: pass
   context:
     publishers/nokia.yaml: |
       key: nokia
@@ -182,7 +182,7 @@ cases:
       key: nokia/g42-5g
       publisher: signify
       brand: nokia
-      name: Nokia G42 5G
+      name: G42 5G
       kind: device
       source: https://www.hmd.com/en_int/security-updates
       versions:

@@ -105,7 +105,7 @@ class EndOfLifeTest(unittest.TestCase):
         phone = yaml.safe_load(got["products"]["acme/phone-3"].text())
         page = endoflife.PAGE.format(slug="acme-phone")
         self.assertEqual((phone["name"], phone["kind"], phone["source"], phone["versions"]["source"]),
-                         ("Acme Phone 3", "device", page, page))
+                         ("Phone 3", "device", page, page))
         self.assertEqual(phone["aliases"], ["acme/acme-phone-3"], "the long form is an alias (TAX-54)")
         self.assertNotIn("archived", phone)
         old = yaml.safe_load(got["products"]["acme/phone-2"].text())

@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), or a name that starts with its brand (rule 8 of the fill, a signal, TAX-101).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), or a name that starts with the brand of its publisher (rule 8 of the fill, an error; a signal when the name is only the brand, TAX-101).
 
-Usage: python tools/lint.py [ROOT] [--changed FILE]
+Usage: python tools/lint.py [ROOT] [--changed FILE [--base REV]]
 
 ROOT is the directory that holds products/, publishers/ and schema/
 (default: the repository this script is in). With --changed, FILE lists
 the changed paths (one per line, relative to ROOT; - for stdin): the lint
 then reports only on those files, compared with the whole dataset, so a
-pull request sees only what its own files cause. Prints one line per finding:
+pull request sees only what its own files cause. With --base, a product name
+that is the same at the git revision REV is no new name: rule 8 of the fill
+(the name without the brand of its publisher) holds only for a new or changed
+name. Prints one line per finding:
 
     <file>:<line>: <rule>: <message>
 
@@ -332,18 +335,22 @@ def check_variant(rec: Record, findings: list) -> None:
                                     "name of the product and is no alias of it (TAX-98)", "signal"))
 
 
-def check_brand_name(rec: Record, by_key: dict, findings: list) -> None:
-    """Rule 8 of the fill (TAX-101), a signal on a new or changed product: its name starts with the name of its
-    publisher or brand. A name stands without the brand, unless the brand is part of the product's own name
-    ("Apple Watch"); that only a source of the publisher shows, so a person judges."""
+def check_brand_name(rec: Record, findings: list) -> None:
+    """Rule 8 of the fill (TAX-101), on a new or changed product: a name stands without the brand of its publisher
+    at its start. A name that starts with the brand while something is left is an error; a name that is only the
+    brand is a signal: a reader judges at the fill whether it is a product (TP1)."""
     data = rec.data
-    names = [(by_key.get(o) or {}).get("name") for o in (data["publisher"], data.get("brand")) if o]
-    head, bare = keyrule.brand_at_start(data["name"], names), keyrule.without_brand(data["name"], names)
-    if head and bare != data["name"]:
+    brands = [data["key"].split("/")[0], data["publisher"], data.get("brand")]
+    name = data["name"]
+    if keyrule.only_brand(name, brands):
         findings.append(Finding(rec.file, rec.line("name"), "TK2",
-                                f"name {data['name']!r} starts with the brand {head!r}; a name stands without the brand: "
-                                f"{bare!r}, unless a source of the publisher shows the "
-                                "brand is part of the product's own name (rule 8 of the fill, TAX-101)", "signal"))
+                                f"name {name!r} is only the brand; a reader judges at the fill whether it is a product, "
+                                "and without evidence it is not in TAX (rule 8 of the fill, TAX-101)", "signal"))
+        return
+    bare = keyrule.without_brand(name, brands)
+    if bare != name.strip():
+        _s2(rec, findings, ("name",), [f"name {name!r} starts with the brand {keyrule.brand_at_start(name, brands)!r}; "
+                                       f"a name stands without the brand of its publisher: {bare!r} (rule 8 of the fill, TAX-101)"])
 
 
 def check_publisher_name(rec: Record, winget_heads: set, findings: list) -> None:
@@ -727,10 +734,16 @@ class Dataset:
         overrides = overrides or {}
         return overrides[rel] if rel in overrides else self.texts.get(rel)
 
-    def check(self, report: set | None = None, overrides: dict | None = None) -> list[Finding]:
+    def check(self, report: set | None = None, overrides: dict | None = None, before: dict | None = None) -> list[Finding]:
         """The findings on the files in `report` (None: all files), against the whole dataset with
-        `overrides` (path -> text, or None to take a file out) applied."""
+        `overrides` (path -> text, or None to take a file out) applied. `before`: per product file its name
+        before the change (None: a new file); without it, the name of a file that `overrides` changes is the
+        name on disk, and every other file in `report` counts as new (rule 8 of the fill, TAX-101)."""
         overrides = overrides or {}
+        before = dict(before or {})
+        for rel in overrides:
+            if rel not in before and kind_of(rel) == "product":
+                before[rel] = self.records[rel].data.get("name") if rel in self.records else None
         records, own = dict(self.records), dict(self.own)
         for rel in overrides:
             records.pop(rel, None)
@@ -766,7 +779,8 @@ class Dataset:
                 check_addresses(rec, findings)
                 if report is not None:  # a new or changed product; the dataset as a whole has been judged (TAX-98)
                     check_variant(rec, findings)
-                    check_brand_name(rec, by_key, findings)
+                    if before.get(rec.file) != rec.data["name"]:  # a new name, or a name that changed
+                        check_brand_name(rec, findings)
                 if rec.data["versions"].get("regions"):
                     check_regions(rec, by_key, findings)
         check_unique(publishers, "publisher", findings, report)
@@ -775,9 +789,24 @@ class Dataset:
         return sorted(findings, key=lambda f: (f.file, f.line, f.rule, f.message))
 
 
-def lint(root: Path, schema_dir: Path | None = None, changed: set | None = None) -> list[Finding]:
-    """The findings of the dataset in root. With `changed`, only those on the changed files."""
-    return Dataset(root, schema_dir, changed).check(changed)
+def lint(root: Path, schema_dir: Path | None = None, changed: set | None = None,
+         before: dict | None = None) -> list[Finding]:
+    """The findings of the dataset in root. With `changed`, only those on the changed files; `before` gives
+    the name of a changed product before the change (see Dataset.check)."""
+    return Dataset(root, schema_dir, changed).check(changed, before=before)
+
+
+def names_before(base: str, root: Path, changed: set) -> dict:
+    """Per changed product file its name at the git revision `base`, or None when the file is new there."""
+    import subprocess
+    out = {}
+    for rel in sorted(r for r in changed if kind_of(r) == "product"):
+        shown = subprocess.run(["git", "-C", str(root), "show", f"{base}:{rel}"], capture_output=True, text=True)
+        try:
+            out[rel] = (yaml.safe_load(shown.stdout) or {}).get("name") if shown.returncode == 0 else None
+        except yaml.YAMLError:
+            out[rel] = None
+    return out
 
 
 def read_changed(source: str, root: Path) -> set:
@@ -802,11 +831,14 @@ def main(argv: list[str]) -> int:
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     p.add_argument("root", nargs="?", default=str(REPO))
     p.add_argument("--changed", help="a file listing the changed paths, one per line (- for stdin)")
+    p.add_argument("--base", help="with --changed: the git revision the change starts from; a product name that is "
+                                  "the same there is no new name (rule 8 of the fill)")
     args = p.parse_args(argv[1:])
     root = Path(args.root)
     schema_dir = root / "schema" if (root / "schema").is_dir() else REPO / "schema"
     changed = read_changed(args.changed, root) if args.changed else None
-    findings = lint(root, schema_dir, changed)
+    before = names_before(args.base, root, changed) if args.base and changed is not None else None
+    findings = lint(root, schema_dir, changed, before)
     annotate = os.environ.get("GITHUB_ACTIONS") == "true"
     for f in findings:
         print(f)

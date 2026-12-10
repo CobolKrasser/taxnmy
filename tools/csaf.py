@@ -36,9 +36,9 @@ A publisher TAX knows keeps its key and its source (criterion 7); a new one gets
 source. A publisher of a product taken in gets the CSAF address as a source for machines only when the
 address is its own (TE7, criterion 8; TAX-101): a provider of the category vendor whose advisory names the
 publisher itself as its publisher. The address of a coordinator, or of a vendor that writes about the
-product of another, is where the product was found, not a source of the publisher. A name that only such an
-address writes loses the brand at its start (rule 8 of the fill, TAX-101): "Acme Switch 8" becomes "Switch 8",
-with the long form of the key as an alias; the publisher's own advisory names its own product as it is. The addresses are data in referee/csaf.yaml (criterion 9); the code reads per format,
+product of another, is where the product was found, not a source of the publisher. A product name loses the
+brand of its publisher at its start (rule 8 of the fill, TAX-101): "Acme Switch 8" becomes "Switch 8", with the
+long form of the key as an alias. The addresses are data in referee/csaf.yaml (criterion 9); the code reads per format,
 never per brand (TG4).
 
     python tools/csaf.py fetch --dump DUMP                 # the documents of the addresses, into DUMP
@@ -283,14 +283,13 @@ class Product:
     entries: list = field(default_factory=list)
     items: list = field(default_factory=list)
     aliases: list = field(default_factory=list)  # the other models of a row of models (TAX-62)
-    listed: str = ""  # the name as the advisory writes it, when the brand went from it (TAX-101)
 
     def text(self) -> str:
-        data = {"key": self.key, "publisher": self.publisher, "name": self.name, "kind": self.kind,
+        data = {"key": self.key, "publisher": self.publisher, "name": keyrule.name_without_brand(self.key, self.name, self.publisher), "kind": self.kind,
                 "source": self.source, "versions": {"source": self.source}}
         if self.identifiers:
             data["identifiers"] = [{k: v, "source": self.source} for k, v in self.identifiers]
-        data["aliases"] = [a for a in [keyrule.long_form(self.key, self.listed or self.name), *self.aliases] if a]  # TAX-54
+        data["aliases"] = [a for a in [keyrule.long_form(self.key, self.name), *self.aliases] if a]  # TAX-54
         return yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=200)
 
 
@@ -551,11 +550,7 @@ def plan(docs, root: Path = ROOT, data: dict | None = None, dictionary: dict | N
                 _set(item, "apart", "no kind: no CPE, purl, firmware, model number or relation, and not in the "
                                     "CPE dictionary (criterion 4)", key)
             continue
-        name = clean
-        if not any(role.get(i.address) == "vendor" and any(pub in owners(e.publisher) for e in group) for i, group, _ in members):
-            # rule 8 of the fill (TAX-101): a coordinator or another vendor wrote the name, so the brand goes
-            name = keyrule.without_brand(clean, [item0.vendor, (tax.census.publishers.get(pub) or {}).get("name", "")])
-        p = Product(key, pub, name, item0.address, kind, rule, idents, es, [m[0] for m in members], listed=clean)
+        p = Product(key, pub, clean, item0.address, kind, rule, idents, es, [m[0] for m in members])
         products[key] = p
         for item, _, _ in members:
             _set(item, "taken-in", rule if item is item0 else "the same key as another entry: one product (TP3)", key)

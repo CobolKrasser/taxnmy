@@ -183,27 +183,56 @@ def without_publisher(part: str, publisher: str) -> str:
     return part
 
 
+_BRAND_END = re.compile(r"[\s\-–—:,/()™®]")
+_BRAND_REST = " \t-–—:,/™®"
+
+
+def _split_brand(name: str, brands) -> tuple[str, str]:
+    """(the brand at the start of the name as the name writes it, the rest), or ('', name). The brand is
+    found as the key does (step 6): the first words of the name whose key part is a key part in `brands`
+    ("Mitsubishi Electric" for mitsubishi-electric, "Intel®" for intel, "balena" in "balena-cli")."""
+    text = name.strip()
+    wanted = {b for b in brands if b}
+    for m in [*_BRAND_END.finditer(text), None]:
+        end = m.start() if m else len(text)
+        head = text[:end]
+        try:
+            part = _part(fold(head)) if head else ""
+        except KeyRuleError:
+            part = ""
+        if part in wanted:
+            rest = text[end:].strip(_BRAND_REST)
+            rest = re.sub(r"^\((?:TM|R)\)\s*", "", rest, flags=re.I).strip(_BRAND_REST)
+            return head, rest
+        if len(part) > max((len(b) for b in wanted), default=0):
+            break
+    return "", text
+
+
 def brand_at_start(name: str, brands) -> str:
     """The brand a product name starts with, as the name writes it, or '' (rule 8 of the fill, TAX-101).
-    `brands` are names of the publisher or the brand ("Mitsubishi Electric"); a legal form at their end does
-    not count, a trademark sign right after the brand does ("Intel® oneAPI")."""
-    for brand in sorted({b for raw in brands if raw for b in (raw.strip(), without_legal_form(raw))}, key=len, reverse=True):
-        m = re.match(re.escape(brand) + r"\s*(?:[™®]|\((?:TM|R)\))?(?=[\s\-:,/]|$)", name.strip(), re.I)
-        if brand and m:
-            return m.group(0)
-    return ""
+    `brands` are key parts: the brand of the product and its publisher ("mitsubishi-electric")."""
+    return _split_brand(name, brands)[0]
+
+
+def only_brand(name: str, brands) -> bool:
+    """Rule 8 of the fill (TAX-101): the name is the brand and nothing else ("Google" of google/google).
+    Whether such a name is a product a reader judges at the fill (TP1); code never decides it."""
+    head, rest = _split_brand(name, brands)
+    return bool(head) and not re.search(r"[0-9a-z]", fold(rest))
 
 
 def without_brand(name: str, brands) -> str:
-    """Rule 8 of the fill (TAX-101): the product name without the brand at its start. The name stays as it
-    is when it does not start with the brand, or when nothing with a Latin letter or digit is left. Whether
-    the brand is part of the product's own name ("Apple Watch") no code can tell: a filler applies this only
-    to a name that a source other than the publisher wrote."""
-    head = brand_at_start(name, brands)
-    if not head:
-        return name
-    rest = name.strip()[len(head):].strip(" -:,/")
-    return rest if re.search(r"[0-9A-Za-z]", fold(rest)) else name
+    """Rule 8 of the fill (TAX-101): the product name without the brand of its publisher at its start.
+    A name that is only the brand stays as it is: a reader judges it (only_brand)."""
+    head, rest = _split_brand(name, brands)
+    return rest if head and re.search(r"[0-9a-z]", fold(rest)) else name.strip()
+
+
+def name_without_brand(key: str, name: str, publisher: str = "") -> str:
+    """The name a fill round writes for the product `key` (rule 8 of the fill, TAX-101): without the brand
+    of the key, or of its publisher, at its start."""
+    return without_brand(name, [key.split("/")[0], publisher])
 
 
 def product_part(name: str, publisher: str | None = None) -> str:

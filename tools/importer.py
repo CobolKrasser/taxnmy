@@ -442,14 +442,14 @@ def dump(data: dict) -> str:
 
 def product_text(o: Outcome) -> str:
     r = o.row
-    return dump({"key": o.key, "publisher": o.publisher, "name": r.name, "kind": r.kind, "source": r.source,
+    return dump({"key": o.key, "publisher": o.publisher, "name": keyrule.name_without_brand(o.key, r.name, o.publisher), "kind": r.kind, "source": r.source,
                  "versions": {"source": r.versions}, "aliases": sorted(o.aliases)})
 
 
 def partial_text(o: Outcome) -> str:
     """What is known of a parked row, as a proposal that can be improved and proposed again."""
     r = o.row
-    data = {"key": o.key, "publisher": o.publisher, "name": r.name or r.listed}
+    data = {"key": o.key, "publisher": o.publisher, "name": keyrule.name_without_brand(o.key, r.name or r.listed, o.publisher)}
     if r.kind:
         data["kind"] = r.kind
     if r.source:

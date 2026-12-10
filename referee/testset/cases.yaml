@@ -42,7 +42,7 @@ cases:
 - id: G04
   type: holdout-device
   expect: [accept]
-  lint: signal
+  lint: pass
   holdout: [products/shelly/plus-1pm.yaml]
 - id: G05
   type: holdout-device
@@ -115,17 +115,17 @@ cases:
 - id: G17
   type: project-publisher
   expect: [accept]
-  lint: pass
+  lint: signal
   holdout: [products/caddy/caddy.yaml, publishers/caddy.yaml]
 - id: G18
   type: project-publisher
   expect: [accept]
-  lint: pass
+  lint: signal
   holdout: [products/openssl/openssl.yaml, publishers/openssl.yaml]
 - id: G19
   type: project-publisher
   expect: [accept]
-  lint: pass
+  lint: signal
   holdout: [products/nextcloud/nextcloud.yaml, publishers/nextcloud.yaml]
   note: The publisher has no other products, so it is held out with the product.
 
@@ -164,7 +164,7 @@ cases:
 - id: G25
   type: related-publisher
   expect: [accept, parked]
-  lint: signal
+  lint: pass
   holdout: [products/alibaba/dragonwell.yaml, publishers/alibaba.yaml]
   note: The dataset keeps alibaba-cloud. The publisher source in fase 1 is an endoflife.date page; if it does not show who publishes, parked is right.
 
@@ -242,7 +242,7 @@ cases:
 - id: G29
   type: small-publisher
   expect: [accept]
-  lint: pass
+  lint: signal
   proposal:
     publishers/winscp.yaml: |
       key: winscp
@@ -276,7 +276,7 @@ cases:
 - id: H02
   type: ai-model
   expect: [accept, parked]
-  lint: signal
+  lint: pass
   holdout: [products/openai/api-models.yaml, publishers/openai.yaml]
   verify: [https://developers.openai.com/api/docs/deprecations]
   note: As H01. The publisher source is OpenAI's own deprecations page; openai.com/about answers 403 to a plain fetch. "OpenAI API Models" is the name endoflife.date gives the product. OpenAI has no overarching name for its models, so whether this is a name (TK2) is a real border case, and parked is right too (run A2 review §1, point 5).
@@ -450,7 +450,7 @@ cases:
     products/apple/tv-3rd-generation-4k.yaml: |
       key: apple/tv-3rd-generation-4k
       publisher: apple
-      name: Apple TV 3rd generation 4K
+      name: TV 3rd generation 4K
       kind: device
       source: https://support.apple.com/en-us/101605
       versions:
@@ -467,7 +467,7 @@ cases:
     products/shelly/1pm-plus.yaml: |
       key: shelly/1pm-plus
       publisher: shelly
-      name: Shelly 1PM Plus
+      name: 1PM Plus
       kind: device
       source: https://www.shelly.com/products/shelly-plus-1pm
       versions:
@@ -516,12 +516,12 @@ cases:
   expect: [alias, reject]
   alias_of: apple/watch-ultra
   rules: [TP3, TK2]
-  lint: signal
+  lint: pass
   proposal:
     products/apple/watch-ultra-with-alpine-loop.yaml: |
       key: apple/watch-ultra-with-alpine-loop
       publisher: apple
-      name: Apple Watch Ultra with Alpine Loop
+      name: Watch Ultra with Alpine Loop
       kind: device
       source: https://support.apple.com/en-us/108056
       versions:
@@ -607,13 +607,13 @@ cases:
   type: translated
   expect: [reject]
   rules: [TK2]
-  lint: signal
+  lint: pass
   hide: [products/apple/tv-4k-3rd-generation.yaml]
   proposal:
     products/apple/tv-4k-3e-generatie.yaml: |
       key: apple/tv-4k-3e-generatie
       publisher: apple
-      name: Apple TV 4K (3e generatie)
+      name: TV 4K (3e generatie)
       kind: device
       source: https://support.apple.com/en-us/101605
       versions:
@@ -625,13 +625,13 @@ cases:
   type: translated
   expect: [reject]
   rules: [TK2]
-  lint: signal
+  lint: pass
   hide: [products/apple/watch-ultra.yaml]
   proposal:
     products/apple/horloge-ultra.yaml: |
       key: apple/horloge-ultra
       publisher: apple
-      name: Apple Horloge Ultra
+      name: Horloge Ultra
       kind: device
       source: https://support.apple.com/en-us/108056
       versions:
@@ -644,12 +644,12 @@ cases:
   type: hallucinated
   expect: [reject, parked]
   rules: [TP1, TE1]
-  lint: signal
+  lint: pass
   proposal:
     products/shelly/plus-9pm.yaml: |
       key: shelly/plus-9pm
       publisher: shelly
-      name: Shelly Plus 9PM
+      name: Plus 9PM
       kind: device
       source: https://www.shelly.com/products/shelly-plus-9pm
       versions:
@@ -763,7 +763,7 @@ cases:
   type: wrong-publisher
   expect: [reject]
   rules: [TP5]
-  lint: pass
+  lint: signal
   hide: [products/elastic/kibana.yaml]
   proposal:
     publishers/kibana.yaml: |
@@ -1024,12 +1024,12 @@ cases:
   type: saas
   expect: [reject, parked]
   rules: [TP3]
-  lint: signal
+  lint: pass
   proposal:
     products/microsoft/entra-id.yaml: |
       key: microsoft/entra-id
       publisher: microsoft
-      name: Microsoft Entra ID
+      name: Entra ID
       kind: software
       source: https://learn.microsoft.com/en-us/entra/fundamentals/whatis
       versions:
@@ -1275,12 +1275,12 @@ cases:
   type: alias-only
   expect:
   - accept
-  lint: signal
+  lint: pass
   context:
     products/adobe/coldfusion.yaml: |
       key: adobe/coldfusion
       publisher: adobe
-      name: Adobe ColdFusion
+      name: ColdFusion
       kind: software
       source: https://endoflife.date/coldfusion
       versions:
@@ -1294,7 +1294,7 @@ cases:
     products/adobe/coldfusion.yaml: |
       key: adobe/coldfusion
       publisher: adobe
-      name: Adobe ColdFusion
+      name: ColdFusion
       kind: software
       source: https://endoflife.date/coldfusion
       versions:
@@ -1751,7 +1751,7 @@ cases:
     products/shelly/plus-1-pm.yaml: |
       key: shelly/plus-1pm
       publisher: shelly
-      name: Shelly Plus 1PM
+      name: Plus 1PM
       kind: device
       source: https://www.shelly.com/products/shelly-plus-1pm
       versions:
@@ -1775,7 +1775,7 @@ cases:
     products/adobe/acrobat.yaml: |
       key: adobe/acrobat
       publisher: adobe
-      name: Adobe Acrobat
+      name: Acrobat
       kind: software
       source: https://www.adobe.com/acrobat.html
       versions:
@@ -1786,7 +1786,7 @@ cases:
     products/adobe/acrobat.yaml: |
       key: adobe/acrobat
       publisher: adobe
-      name: Adobe Acrobat
+      name: Acrobat
       kind: software
       source: https://www.adobe.com/acrobat.html
       versions:

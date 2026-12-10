@@ -55,7 +55,7 @@ jobs:
                 echo "Publisher $pub deleted: its products are linted too."
                 grep -rlE "^publisher: ['\"]?$pub['\"]?$" products >> changed.txt || true
               done
-              python tools/lint.py --changed changed.txt
+              python tools/lint.py --changed changed.txt --base "$BASE"
             fi
           else
             python tools/lint.py

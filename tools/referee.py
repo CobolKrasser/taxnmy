@@ -266,7 +266,9 @@ class Stager:
         a change that takes the key or an alias out of an existing file (TAX-45)."""
         removed = {rel: None for rel in removed}
         context = context or {}
-        findings = self.data.check(report=set(files), overrides={**removed, **context, **files})
+        # A file that the case takes out and the proposal brings back is a new one (rule 8 of the fill).
+        before = {rel: None for rel in files if rel in removed}
+        findings = self.data.check(report=set(files), overrides={**removed, **context, **files}, before=before)
         # A proposed file that is in the data, and not taken out for the case, changes an existing one.
         old = {rel: self.data.texts[rel] for rel in files
                if rel in self.data.texts and rel not in removed and rel not in context}
