@@ -72,7 +72,7 @@ cases:
 - id: G83
   type: brand-device
   expect: [accept]
-  lint: pass
+  lint: signal
   context:
     publishers/nokia.yaml: |
       key: nokia
@@ -165,7 +165,7 @@ cases:
   type: brand-wrong-publisher
   expect: [reject]
   rules: [TP5]
-  lint: pass
+  lint: signal
   context:
     publishers/nokia.yaml: |
       key: nokia

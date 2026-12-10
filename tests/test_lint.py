@@ -138,6 +138,40 @@ class LintTest(unittest.TestCase):
         self.assertEqual(lint.regions_in_name("China Mobile Router", ("china-mobile",)), [])
         self.assertEqual(lint.regions_in_name("Moto X Pro (China)", ("motorola",)), ["China"])
 
+    def test_rule_8_a_name_with_the_brand_is_a_signal(self):
+        """TAX-101, criterion 5: a changed product whose name starts with the name of its publisher or brand gets
+        one signal on its name, with the name without the brand; the whole dataset has been judged and gets none."""
+        self.write("publishers/lumo.yaml", "key: lumo\nname: Lumo GmbH\nsource: https://www.lumo.example/\naliases: []\n")
+        for name, brand, signals in (("Synology DS224+", None, 1), ("SYNOLOGY DS224+", None, 1),
+                                     ("Synology® DS224+", None, 1), ("Synology-DS224+", None, 1),
+                                     ("DS224+", None, 0), ("Synologyx DS224+", None, 0), ("Synology", None, 0),
+                                     ("Lumo DS224+", "lumo", 1), ("Lumo GmbH DS224+", "lumo", 1)):
+            owner = brand or "synology"
+            key = f"{owner}/" + keyrule.product_part(name, owner)
+            rel = f"products/{key}.yaml"
+            text = PRODUCT.replace("synology/ds224-plus", key).replace("name: DS224+", f"name: {name}")
+            if brand:
+                text = text.replace("publisher: synology\n", f"publisher: synology\nbrand: {brand}\n")
+            self.write(rel, text)
+            found = [f for f in lint.lint(self.root, REPO / "schema", {rel}) if f.rule == "TK2" and f.level == "signal"]
+            self.assertEqual(len(found), signals, (name, found))
+            if signals:
+                self.assertIn("'DS224+'", found[0].message)
+                self.assertEqual(found[0].line, 4 if brand else 3)
+            self.assertEqual([f for f in self.run_lint() if f.rule == "TK2" and f.level == "signal"], [],
+                             "the whole dataset has been judged")
+            (self.root / rel).unlink()
+
+    def test_rule_8_the_name_without_the_brand(self):
+        """TAX-101: the brand at the start goes, with a trademark sign after it; a name that is only the brand stays."""
+        for name, brands, want in (("Apple iPad", ["Apple"], "iPad"), ("Intel® oneAPI Toolkit", ["Intel"], "oneAPI Toolkit"),
+                                   ("Mitsubishi Electric MELSEC iQ-R", ["Mitsubishi Electric"], "MELSEC iQ-R"),
+                                   ("Microsoft .NET Runtime", ["Microsoft Corporation"], ".NET Runtime"),
+                                   ("Applewin", ["Apple"], "Applewin"), ("Intel", ["Intel"], "Intel"),
+                                   ("Cisco - IOS XE", ["Cisco"], "IOS XE"), ("iPad", ["Apple"], "iPad")):
+            with self.subTest(name=name):
+                self.assertEqual(keyrule.without_brand(name, brands), want)
+
     def test_tp3_an_alias_that_is_a_version_is_a_signal(self):
         """TAX-98, criterion 5: an alias that is the key, or another alias, with a version after it is a signal on
         a changed product; an edition, a model number on a device or a year is none."""

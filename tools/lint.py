@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), or a name that starts with its brand (rule 8 of the fill, a signal, TAX-101).
 
 Usage: python tools/lint.py [ROOT] [--changed FILE]
 
@@ -330,6 +330,20 @@ def check_variant(rec: Record, findings: list) -> None:
             findings.append(Finding(rec.file, rec.line("aliases", i), "TP3",
                                     f"alias {alias!r} is the key or another alias with the version {version!r}; a version is no other "
                                     "name of the product and is no alias of it (TAX-98)", "signal"))
+
+
+def check_brand_name(rec: Record, by_key: dict, findings: list) -> None:
+    """Rule 8 of the fill (TAX-101), a signal on a new or changed product: its name starts with the name of its
+    publisher or brand. A name stands without the brand, unless the brand is part of the product's own name
+    ("Apple Watch"); that only a source of the publisher shows, so a person judges."""
+    data = rec.data
+    names = [(by_key.get(o) or {}).get("name") for o in (data["publisher"], data.get("brand")) if o]
+    head, bare = keyrule.brand_at_start(data["name"], names), keyrule.without_brand(data["name"], names)
+    if head and bare != data["name"]:
+        findings.append(Finding(rec.file, rec.line("name"), "TK2",
+                                f"name {data['name']!r} starts with the brand {head!r}; a name stands without the brand: "
+                                f"{bare!r}, unless a source of the publisher shows the "
+                                "brand is part of the product's own name (rule 8 of the fill, TAX-101)", "signal"))
 
 
 def check_publisher_name(rec: Record, winget_heads: set, findings: list) -> None:
@@ -752,6 +766,7 @@ class Dataset:
                 check_addresses(rec, findings)
                 if report is not None:  # a new or changed product; the dataset as a whole has been judged (TAX-98)
                     check_variant(rec, findings)
+                    check_brand_name(rec, by_key, findings)
                 if rec.data["versions"].get("regions"):
                     check_regions(rec, by_key, findings)
         check_unique(publishers, "publisher", findings, report)

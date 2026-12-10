@@ -239,6 +239,22 @@ class CsafTest(unittest.TestCase):
         gamma = yaml.safe_load(got["files"]["publishers/gamma-labs.yaml"])
         self.assertNotIn("machine_sources", gamma, "a new publisher gets no address of another")
 
+    def test_the_brand_goes_from_a_name_that_another_wrote(self):
+        """TAX-101, criterion 5 (rule 8 of the fill): a coordinator puts the brand before the name, so it goes; the
+        long form stays an alias (TAX-54). The publisher's own advisory names its own product: the name stays."""
+        docs = [(VENDOR, advisory("Acme", "vendor", [("Acme Corp", [product("Acme Hub 5", "p1", {"skus": ["H5"]})])])),
+                (COORD, advisory("Cert", "coordinator", [
+                    ("Acme", [product("Acme Switch 8", "c1", {"skus": ["SW8"]})]),
+                    ("Zeta Systems GmbH", [product("Zeta Systems Camera Y", "c2", {"skus": ["Y"]}),
+                                           product("Zeta Systems", "c3", {"skus": ["Z"]})])]))]
+        got = csaf.run(iter(docs), self.tmp / "out", self.root, data=LIST, dictionary=DICTIONARY)
+        names = {k: yaml.safe_load(p.text()) for k, p in got["products"].items()}
+        self.assertEqual({k: (d["name"], d["aliases"]) for k, d in names.items()}, {
+            "acme/hub-5": ("Acme Hub 5", ["acme/acme-hub-5"]),
+            "acme/switch-8": ("Switch 8", ["acme/acme-switch-8"]),
+            "zeta-systems/camera-y": ("Camera Y", ["zeta-systems/zeta-systems-camera-y"]),
+            "zeta-systems/zeta-systems": ("Zeta Systems", [])})
+
     def test_what_is_written_passes_the_lint(self):
         self.run_round(write=True)
         self.assertTrue((self.root / "products/acme/router-9.yaml").is_file())

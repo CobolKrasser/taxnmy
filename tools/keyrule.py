@@ -183,6 +183,29 @@ def without_publisher(part: str, publisher: str) -> str:
     return part
 
 
+def brand_at_start(name: str, brands) -> str:
+    """The brand a product name starts with, as the name writes it, or '' (rule 8 of the fill, TAX-101).
+    `brands` are names of the publisher or the brand ("Mitsubishi Electric"); a legal form at their end does
+    not count, a trademark sign right after the brand does ("Intel® oneAPI")."""
+    for brand in sorted({b for raw in brands if raw for b in (raw.strip(), without_legal_form(raw))}, key=len, reverse=True):
+        m = re.match(re.escape(brand) + r"\s*(?:[™®]|\((?:TM|R)\))?(?=[\s\-:,/]|$)", name.strip(), re.I)
+        if brand and m:
+            return m.group(0)
+    return ""
+
+
+def without_brand(name: str, brands) -> str:
+    """Rule 8 of the fill (TAX-101): the product name without the brand at its start. The name stays as it
+    is when it does not start with the brand, or when nothing with a Latin letter or digit is left. Whether
+    the brand is part of the product's own name ("Apple Watch") no code can tell: a filler applies this only
+    to a name that a source other than the publisher wrote."""
+    head = brand_at_start(name, brands)
+    if not head:
+        return name
+    rest = name.strip()[len(head):].strip(" -:,/")
+    return rest if re.search(r"[0-9A-Za-z]", fold(rest)) else name
+
+
 def product_part(name: str, publisher: str | None = None) -> str:
     """The product part of a key; with `publisher` (a publisher part) step 6 applies."""
     _check_latin(name)

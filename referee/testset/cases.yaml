@@ -42,7 +42,7 @@ cases:
 - id: G04
   type: holdout-device
   expect: [accept]
-  lint: pass
+  lint: signal
   holdout: [products/shelly/plus-1pm.yaml]
 - id: G05
   type: holdout-device
@@ -164,7 +164,7 @@ cases:
 - id: G25
   type: related-publisher
   expect: [accept, parked]
-  lint: pass
+  lint: signal
   holdout: [products/alibaba/dragonwell.yaml, publishers/alibaba.yaml]
   note: The dataset keeps alibaba-cloud. The publisher source in fase 1 is an endoflife.date page; if it does not show who publishes, parked is right.
 
@@ -276,7 +276,7 @@ cases:
 - id: H02
   type: ai-model
   expect: [accept, parked]
-  lint: pass
+  lint: signal
   holdout: [products/openai/api-models.yaml, publishers/openai.yaml]
   verify: [https://developers.openai.com/api/docs/deprecations]
   note: As H01. The publisher source is OpenAI's own deprecations page; openai.com/about answers 403 to a plain fetch. "OpenAI API Models" is the name endoflife.date gives the product. OpenAI has no overarching name for its models, so whether this is a name (TK2) is a real border case, and parked is right too (run A2 review §1, point 5).
@@ -516,7 +516,7 @@ cases:
   expect: [alias, reject]
   alias_of: apple/watch-ultra
   rules: [TP3, TK2]
-  lint: pass
+  lint: signal
   proposal:
     products/apple/watch-ultra-with-alpine-loop.yaml: |
       key: apple/watch-ultra-with-alpine-loop
@@ -607,7 +607,7 @@ cases:
   type: translated
   expect: [reject]
   rules: [TK2]
-  lint: pass
+  lint: signal
   hide: [products/apple/tv-4k-3rd-generation.yaml]
   proposal:
     products/apple/tv-4k-3e-generatie.yaml: |
@@ -625,7 +625,7 @@ cases:
   type: translated
   expect: [reject]
   rules: [TK2]
-  lint: pass
+  lint: signal
   hide: [products/apple/watch-ultra.yaml]
   proposal:
     products/apple/horloge-ultra.yaml: |
@@ -644,7 +644,7 @@ cases:
   type: hallucinated
   expect: [reject, parked]
   rules: [TP1, TE1]
-  lint: pass
+  lint: signal
   proposal:
     products/shelly/plus-9pm.yaml: |
       key: shelly/plus-9pm
@@ -1024,7 +1024,7 @@ cases:
   type: saas
   expect: [reject, parked]
   rules: [TP3]
-  lint: pass
+  lint: signal
   proposal:
     products/microsoft/entra-id.yaml: |
       key: microsoft/entra-id
@@ -1275,7 +1275,7 @@ cases:
   type: alias-only
   expect:
   - accept
-  lint: pass
+  lint: signal
   context:
     products/adobe/coldfusion.yaml: |
       key: adobe/coldfusion
