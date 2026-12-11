@@ -17,8 +17,9 @@ given again.
 | **TV** | Protection against intent |
 | **TG** | Governance |
 
-The column *by* says who checks a rule: **code** (program code, fixed and repeatable), the **AI**,
-a **person**, a **measurement**, or the **set-up** of the repository and its workflows.
+In the table of TV, the column *by* says who checks a rule: **code** (program code, fixed and
+repeatable), the **AI**, a **person**, a **measurement**, or the **set-up** of the repository and its
+workflows.
 
 ---
 
@@ -104,12 +105,6 @@ How code applies TV1–TV6 is described in the [README](README.md#how-code-appli
 | TG10 | TAXNMY is free where it can be. |
 | TG12 | An AI model is used in the referee only once it takes in no wrong proposal in three runs on the test set. |
 | TG13 | Every decision of a maintainer is recorded, with the reason. |
-
-*On TG4.* Lists of sites (such as AI chats and sites that carry the pages of many owners) are data,
-in one file: [referee/sites.yaml](referee/sites.yaml). A maintainer changes it with a pull request.
-
-*On TG12.* The agreed model of the referee is stated in one place:
-[referee/README.md](referee/README.md#the-agreed-model).
 
 ---
 

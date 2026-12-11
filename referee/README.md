@@ -267,6 +267,9 @@ file or a log; a test checks this. Nothing is sent without `--live`.
 
 ### Reading sources
 
+Lists of sites (such as AI chats and sites that carry the pages of many owners) are data, in one
+file: [sites.yaml](sites.yaml) (TG4). A maintainer changes it with a pull request.
+
 `tools/fetch.py` goes down a ladder for each URL until it has usable text:
 
 | step | `method` | what it does |
