@@ -2,9 +2,10 @@ key: lenovo/thinkpad-l13-gen-2
 publisher: lenovo
 name: ThinkPad L13 Gen 2
 kind: device
-source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1FRM.firmware
+source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1FET.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1FRM.firmware
 versions:
-  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1FRM.firmware
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1FET.firmware
 identifiers:
 - lvfs: 7716d876-a9a6-4901-aa97-e3baef2813a9
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1FRM.firmware
@@ -16,3 +17,4 @@ identifiers:
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_l13_gen_2&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-l13-gen2
+- lenovo/thinkpad-l13-gen2-consumer

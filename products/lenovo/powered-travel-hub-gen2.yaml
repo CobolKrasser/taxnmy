@@ -3,6 +3,11 @@ publisher: lenovo
 name: Powered Travel Hub Gen2
 kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.TravelHubGen2.extra
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.TravelHubGen2.tier2.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.TravelHubGen2.extra
-aliases: []
+identifiers:
+- lvfs: aed12149-2f7c-5ba0-aae7-05f5a7a21344
+  source: https://fwupd.org/lvfs/devices/com.lenovo.TravelHubGen2.tier2.firmware
+aliases:
+- lenovo/vl103-pd

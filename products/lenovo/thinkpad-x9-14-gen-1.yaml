@@ -3,6 +3,7 @@ publisher: lenovo
 name: ThinkPad X9-14 Gen 1
 kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4DET.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4DSG25W.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4DET.firmware
 identifiers:
@@ -10,3 +11,5 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4DET.firmware
 aliases:
 - lenovo/x9-14-gen-1-type-21qa-21qb-laptop-thinkpad-bios
+- lenovo/thinkpad-x9-14-gen-1-nvpro
+- lenovo/thinkpad-x9-14-gen-1-vpro

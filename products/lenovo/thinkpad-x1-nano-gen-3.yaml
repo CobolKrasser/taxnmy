@@ -3,6 +3,7 @@ publisher: lenovo
 name: ThinkPad X1 Nano Gen 3
 kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3NET.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3NRN_FirmwareId.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3NET.firmware
 identifiers:
@@ -10,5 +11,13 @@ identifiers:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3NET.firmware
 - lvfs: 86cb824f-656c-4e75-b6d3-3aef25d9f678
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3NET.TPM_NTZ.firmware
+- lvfs: 7852eefe-18c3-4bdd-bbe3-dbbdb2cae6ec
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3NCZNTC7251.firmware
+- lvfs: 9ae1e1c0-6f80-47b9-a781-41b6b3784680
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3NCZSTM10303.firmware
 aliases:
 - lenovo/x1-nano-gen-3-type-21k1-21k2-laptop-thinkpad-bios
+- lenovo/thinkpad-x1-nano-gen-3-consumer
+- lenovo/thinkpad-x1-nano-gen-3-corporate
+- lenovo/thinkpad-x1-nano-gen-3-nuvoton-tpm
+- lenovo/thinkpad-x1-nano-gen-3-stmicroelectronics-tpm

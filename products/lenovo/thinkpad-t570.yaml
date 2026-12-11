@@ -3,6 +3,7 @@ publisher: lenovo
 name: ThinkPad T570
 kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1VET.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1VRG-consumer.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1VET.firmware
 identifiers:
@@ -12,3 +13,5 @@ identifiers:
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t570&resultsPerPage=1
 aliases:
 - lenovo/thinkpad-p51s
+- lenovo/thinkpad-t570p51s-consumermanagementengine
+- lenovo/thinkpad-t570p51s

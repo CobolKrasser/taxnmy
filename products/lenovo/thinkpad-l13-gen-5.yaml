@@ -3,10 +3,14 @@ publisher: lenovo
 name: ThinkPad L13 Gen 5
 kind: device
 source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2GET.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2GCZNTC7251.firmware
 versions:
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2GET.firmware
 identifiers:
 - lvfs: 103e4586-3774-43a6-84e0-8c010213f9c3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2GET.firmware
+- lvfs: 16530f7b-ccc8-4a35-a335-adbacff600a8
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2GCZNTC7251.firmware
 aliases:
 - lenovo/l13-gen-5-type-21lb-21lc-laptops-thinkpad-bios
+- lenovo/thinkpad-l13-gen-5-nuvoton-tpm
