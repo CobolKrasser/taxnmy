@@ -149,7 +149,9 @@ products/example/bad.yaml:5: TE1: 'kind' is a required property
 - A change that **replaces the brand** of an existing product is rejected (TV5); propose the
   product again. A change that replaces only the publisher stands on the evidence of the new
   publisher: a page on the new publisher's domain, read now, names the brand. A source moves to another domain only if the old source points there: it
-  redirects to the new domain, or its text names it. Otherwise the change is rejected.
+  redirects to the new domain, or its text names it. Otherwise the change is rejected. A source that
+  moves within the domain of the publisher is allowed. A source that is gone: a maintainer takes the
+  product out (TK3), and it is proposed again.
 - A change that **adds a second source** to an existing product keeps its `source`: the found page
   is added as `second_source`, and the source that stands stays. A change that does both is
   rejected (TV5).

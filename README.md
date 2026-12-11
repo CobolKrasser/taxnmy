@@ -63,6 +63,8 @@ Intel becomes `intel/thunderbolt-share`.
 
 Names use the Latin script. Names in other scripts are not accepted at this stage.
 
+Each part of the key is at most 64 characters.
+
 ### Products
 
 A product (TP1) carries the names as a source writes them: the publisher, the product and, where it
@@ -148,11 +150,12 @@ page where the publisher says so. When the publisher later publishes the version
 both with `versions.source`. How a product is updated (over the air, by the driver, at a dealer) is not
 recorded.
 
-A device that the first fill took in from a fill source that names no versions of it carries the note
-that its updates are assumed (rule 6 of the fill, TAX-74): `versions.assumed: true`, with
-`versions.listed`, the page of the fill source that lists it. Its updates are assumed, not confirmed.
-When a source of the versions is found, a change replaces both with `versions.source`. Only the first
-fill by the maintainer sets the note; see TP1 in [REQUIREMENTS.md](REQUIREMENTS.md).
+A device that the first fill took in from a fill source that names no versions of it, because the kind
+of source lets one assume that it gets updates, carries the note that its updates are assumed (rule 6
+of the fill, TAX-74): `versions.assumed: true`, with `versions.listed`, the page of the fill source that
+lists it. Its updates are assumed, not confirmed. When a source of the versions is found, a change
+replaces both with `versions.source`. Only the first fill by the maintainer sets the note; a proposal
+from outside falls under TP1 as it stands.
 
 A regional edition of a model is not a product of its own, also when it gets updates of its own
 (TP3, TAX-80). When the publisher itself says that a region gets updates of its own, the product
@@ -175,7 +178,8 @@ referee, which checks with TP3 whether it is a product of its own.
 ### Aliases
 
 An alias is an earlier or other key of the same product. A proposal that matches a key or an alias
-is a duplicate (TK3).
+is a duplicate (TK3). A proposal that is a variant of an existing product becomes an alias of it
+(TP3).
 
 ### Archived products
 
@@ -190,7 +194,8 @@ its key and its aliases, and its file stays where it is.
 Every proposal arrives as a pull request and is judged against the rules of the referee (TR) and
 the rules that protect against intent (TV). TE1, TK2 and TK3 are checked by code on every pull request
 (the lint); TP1, TP3, TP5, TK2 and TE1 are judged by an AI with the source at hand, after code has settled what it can
-(the gate). See [referee/README.md](referee/README.md).
+(the gate). No rule is left untested because code decided another one (TR1). See
+[referee/README.md](referee/README.md).
 
 #### How code applies TV
 
