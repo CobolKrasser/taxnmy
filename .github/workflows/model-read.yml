@@ -1,0 +1,124 @@
+name: model-read
+
+# The model reading of TAX-102 (tools/modelread.py): blocks of products read by the Claude API with
+# the question in tools/prompts/model-read.md. Started by hand, from main only. Two direct requests
+# by default (blocks 05 and 07), no batch. Model, effort and max_tokens are fixed in the script.
+# The outcome and the report are an artifact of the run; the run writes nothing to the repository.
+#
+# Two jobs, so that the key is only where it is needed:
+#   estimate  cuts the blocks and estimates tokens and the worst case from the size of the requests.
+#             No key, no approval, nothing sent.
+#   read      only with count or live. Key in environment referee: a maintainer approves each run.
+#             count: the input tokens counted by the API (free). live: the requests are sent, after
+#             the worst case of the whole run is checked against the ceiling in code ($1.00).
+
+on:
+  workflow_dispatch:
+    inputs:
+      live:
+        description: "send the requests (costs money; hard ceiling in code)"
+        type: boolean
+        default: false
+      count:
+        description: "with live off: count the input tokens with the API (free, needs the environment)"
+        type: boolean
+        default: false
+      blocks:
+        description: "the blocks to read, separated by spaces"
+        type: string
+        default: "05 07"
+
+permissions:
+  contents: read
+
+# One run of this workflow at a time; a new one cancels the one still going.
+concurrency:
+  group: model-read
+  cancel-in-progress: true
+
+jobs:
+  estimate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check out products/ at the data commit
+        uses: actions/checkout@v7
+        with:
+          # The blocks of the proof are cut from products/ at this commit. A fixed value, not an
+          # input: only a reviewed change of this file moves it.
+          ref: 9a78f67294d1a078c46ad4513211c85f2cb74ce1
+          path: data
+          sparse-checkout: products
+          persist-credentials: false
+      - uses: actions/setup-python@v7  # no cache in a job that checks out another commit
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt -r requirements-referee.txt
+      - name: Cut the blocks and estimate (nothing sent)
+        env:
+          BLOCKS: ${{ inputs.blocks }}
+        run: |
+          set -euo pipefail
+          read -r -a blocks <<< "$BLOCKS"
+          python tools/modelread.py blocks --root data --out "$RUNNER_TEMP/blocks" --only "${blocks[@]}"
+          python tools/modelread.py read --blocks "$RUNNER_TEMP/blocks" --only "${blocks[@]}" \
+            --out "$RUNNER_TEMP/estimate"
+          cat "$RUNNER_TEMP/estimate/report.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the blocks and the estimate
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: model-read-estimate-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/blocks
+            ${{ runner.temp }}/estimate
+          retention-days: 30
+
+  read:
+    needs: estimate
+    if: github.ref == 'refs/heads/main' && (inputs.live || inputs.count)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: referee
+    concurrency:
+      group: referee-judge  # one paid job at a time, shared with the referee workflows
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7  # no cache in a job that reads artifacts
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt -r requirements-referee.txt
+      - name: Get the blocks of job estimate
+        uses: actions/download-artifact@v8
+        with:
+          name: model-read-estimate-${{ github.run_id }}
+          path: ${{ runner.temp }}/in  # outside the checkout
+      - name: Read
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BLOCKS: ${{ inputs.blocks }}
+          LIVE: ${{ inputs.live }}
+        run: |
+          set -euo pipefail
+          read -r -a blocks <<< "$BLOCKS"
+          if [ "$LIVE" = "true" ]; then switch=--live; else switch=--count; fi
+          status=0
+          python tools/modelread.py read --blocks "$RUNNER_TEMP/in/blocks" --only "${blocks[@]}" \
+            "$switch" --out "$RUNNER_TEMP/out" || status=$?
+          cat "$RUNNER_TEMP/out/report.md" >> "$GITHUB_STEP_SUMMARY" || true
+          exit "$status"
+      - name: Keep the outcome and the report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: model-read-${{ github.run_id }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: ignore
+          retention-days: 90
