@@ -27,10 +27,6 @@ on:
         description: "the blocks to read, separated by spaces"
         type: string
         default: "05 07"
-      data_ref:
-        description: "the commit whose products/ the blocks are cut from"
-        type: string
-        default: "9a78f67294d1a078c46ad4513211c85f2cb74ce1"
 
 permissions:
   contents: read
@@ -52,11 +48,13 @@ jobs:
       - name: Check out products/ at the data commit
         uses: actions/checkout@v7
         with:
-          ref: ${{ inputs.data_ref }}
+          # The blocks of the proof are cut from products/ at this commit. A fixed value, not an
+          # input: only a reviewed change of this file moves it.
+          ref: 9a78f67294d1a078c46ad4513211c85f2cb74ce1
           path: data
           sparse-checkout: products
           persist-credentials: false
-      - uses: actions/setup-python@v7  # no cache in a job that checks out another ref
+      - uses: actions/setup-python@v7  # no cache in a job that checks out another commit
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt -r requirements-referee.txt

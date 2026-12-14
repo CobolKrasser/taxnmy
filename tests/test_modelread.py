@@ -276,6 +276,9 @@ class WorkflowTest(unittest.TestCase):
         self.assertFalse(inputs["live"]["default"])
         self.assertFalse(inputs["count"]["default"])
         self.assertEqual(inputs["blocks"]["default"], "05 07")
+        self.assertEqual(set(inputs), {"live", "count", "blocks"}, "the data commit is not an input")
+        data = [s for s in self.wf["jobs"]["estimate"]["steps"] if s.get("with", {}).get("path") == "data"]
+        self.assertRegex(data[0]["with"]["ref"], r"^[0-9a-f]{40}$")
         for name, job in self.wf["jobs"].items():
             self.assertTrue(job["if"].startswith("github.ref == 'refs/heads/main'"), name)
 
