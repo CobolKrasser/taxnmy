@@ -11,6 +11,8 @@ identifiers:
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:microsoft:exchange_server&resultsPerPage=1
 - cpe: cpe:2.3:a:microsoft:exchange_server_2013
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- cpe: cpe:2.3:a:microsoft:exchange_server_2016
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 - cpe: cpe:2.3:a:microsoft:exchange
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
