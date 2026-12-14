@@ -307,8 +307,8 @@ class WorkflowTest(unittest.TestCase):
                 if "actions/checkout" in step.get("uses", ""):
                     self.assertIs(step["with"]["persist-credentials"], False)
                 self.assertNotRegex(step.get("run", ""), r"\$\{\{")
-                if "setup-python" in step.get("uses", "") and "download-artifact" in json.dumps(job):
-                    self.assertNotIn("cache", step.get("with", {}), "no cache in a job that reads artifacts")
+                if "setup-python" in step.get("uses", ""):
+                    self.assertNotIn("cache", step.get("with", {}), "no cache: the jobs read another ref or artifacts")
         keep = [s for s in self.wf["jobs"]["read"]["steps"] if "upload-artifact" in s.get("uses", "")]
         self.assertEqual(len(keep), 1)
 
