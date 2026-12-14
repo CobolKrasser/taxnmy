@@ -267,6 +267,9 @@ file or a log; a test checks this. Nothing is sent without `--live`.
 
 ### Reading sources
 
+Lists of sites (such as AI chats and sites that carry the pages of many owners) are data, in one
+file: [sites.yaml](sites.yaml) (TG4). A maintainer changes it with a pull request.
+
 `tools/fetch.py` goes down a ladder for each URL until it has usable text:
 
 | step | `method` | what it does |
@@ -513,8 +516,9 @@ not in the code):
 | `better-proposal` | the referee doubted on sources that were all read | `submitter`: not judged again until the proposal changes | lapses after 90 days |
 | `decision` | code held it for a person (TV3, TV5); or a `kind` that a person adds: `collision`, `audit` | `person`, per publisher | lapses after 30 days; a `kind` never lapses and has `decide_by`, 14 days |
 
-The comment on the pull request names what a parked proposal waits for. Every entry has these
-fields; a reader (such as the daily message, TAX-37) can rely on them:
+The comment on the pull request names what a parked proposal waits for. The maintainer hears once a
+day what waits, also when that is nothing. Every entry has these fields; a reader (such as the daily
+message, TAX-37) can rely on them:
 
 | field | what it is |
 | --- | --- |
@@ -648,7 +652,8 @@ provisional and start low; change a number there, not in the code.
   on the parking list and the data files in its earlier open pull requests count. The workflow asks
   GitHub who the submitter is, on `main` and without code of the pull request.
 - **Over a limit (TV8):** _reject_ with the limit as the reason, before the sources are read. It
-  never goes to the parking list.
+  never goes to the parking list. What is not judged because of the ceiling of all contributors
+  together is _parked_ (TR13); that is not the contributor's fault.
 - **The parking list (TV8):** at most `parking_list` entries. When it is full, a new proposal
   that would be parked is rejected instead.
 - **Known submitters first (TV10):** the referee judges their proposals first, also when the

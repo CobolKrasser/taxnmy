@@ -34,8 +34,7 @@ the AI. A code that another register gave a product is an **identifier**.
 | firmware | the version of a device. Is not a kind |
 | update stream | the series of versions a publisher publishes for one product |
 | product of its own | a product that meets TP3 |
-| variant | an edition without an update stream of its own: colour, size, bundle |
-| region | a regional edition of a model. Is not a product of its own, also when it gets updates of its own; its region and the source of those updates are recorded with the product (TP3). In the schema `versions.regions` |
+| variant | an edition without an update stream of its own: colour, size, region, bundle |
 | service | software that runs at a provider |
 | managed service | a service in which the consumer chooses and upgrades the version (TP6) |
 | software as a service | a service in which the provider decides the version. Does not belong in TAXNMY |
@@ -61,9 +60,8 @@ the AI. A code that another register gave a product is an **identifier**.
 | --- | --- |
 | source | a web address where a value can be read |
 | provenance | the source with a value |
-| product source | the page where the name and the kind of the product are; in the schema `source`, and a second such page in `second_source`. The two are equal: neither ranks above the other |
+| product source | the page where the name and the kind of the product are; in the schema `source`, and a second such page in `second_source` |
 | versions source | the page where the versions of the product are published; in the schema `versions.source` |
-| updates page | for a product of which the publisher publishes no versions: the page where the publisher says itself that the product gets updates; in the schema `versions.updates`, with `versions.published: false` (TP1) |
 | publisher source | the page where the publisher or the brand uses its name; in the schema `source` |
 | machine-readable source | a file the publisher publishes for programs and not for people, in a fixed format: an update catalog, AppStream metadata, CSAF; in the schema `machine_sources` |
 | reliable source | a source of which the publisher wrote the value itself (TE3) |
