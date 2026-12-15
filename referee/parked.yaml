@@ -370,33 +370,6 @@ parked:
       name: Arista Networks
       source: https://www.arista.com/en/products/eos
       aliases: []
-- key: arm/mali-gpus-kernel-device-drivers
-  path: products/arm/mali-gpus-kernel-device-drivers.yaml
-  publisher: arm
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'bron niet leesbaar: https://developer.arm.com/downloads/-/mali-drivers/avalon-kernel: unreadable'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: cd7a0e7c42a857a8
-  files:
-    products/arm/mali-gpus-kernel-device-drivers.yaml: |
-      key: arm/mali-gpus-kernel-device-drivers
-      publisher: arm
-      name: Mali GPUs Kernel Device Drivers
-      kind: software
-      source: https://developer.arm.com/downloads/-/mali-drivers/avalon-kernel
-      versions:
-        source: https://developer.arm.com/Downloads/-/Mali%205th%20Gen%20GPU%20Architecture
-      aliases: []
-    publishers/arm.yaml: |
-      key: arm
-      name: Arm
-      source: https://developer.arm.com/downloads/-/mali-drivers/avalon-kernel
-      aliases: []
 - key: array-networks/ag-vxag-arrayos
   path: products/array-networks/ag-vxag-arrayos.yaml
   publisher: array-networks
@@ -633,34 +606,6 @@ parked:
       name: Audinate
       source: https://www.audinate.com/learning/faqs/what-is-dante-discovery
       aliases: []
-- key: aviatrix/aviatrix-controller
-  path: products/aviatrix/aviatrix-controller.yaml
-  publisher: aviatrix
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'bron niet leesbaar: https://docs.aviatrix.com/docs/enterprise/8.2/concepts-architectures/components/controlplane/controller:
-    404'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: a568eb10dde75605
-  files:
-    products/aviatrix/aviatrix-controller.yaml: |
-      key: aviatrix/aviatrix-controller
-      publisher: aviatrix
-      name: Aviatrix Controller
-      kind: software
-      source: https://docs.aviatrix.com/docs/enterprise/8.2/concepts-architectures/components/controlplane/controller
-      versions:
-        source: https://docs.aviatrix.com/documentation/v7.2/release-notices/controller-software-release-notes/controller-software-release-notes.html
-      aliases: []
-    publishers/aviatrix.yaml: |
-      key: aviatrix
-      name: Aviatrix
-      source: https://aviatrix.ai/
-      aliases: []
 - key: barracuda-networks/barracuda-email-security-gateway
   path: products/barracuda-networks/barracuda-email-security-gateway.yaml
   publisher: barracuda-networks
@@ -894,12 +839,13 @@ parked:
 - key: check-point-software-technologies/quantum-security-gateway
   path: products/check-point-software-technologies/quantum-security-gateway.yaml
   publisher: check-point-software-technologies
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source: publisher page https://support.checkpoint.com/results/sk/sk183506'
+  waits_for: better-proposal
+  owner: submitter
+  rule: TP3
+  reason: 'TP3: The source publishes the R82.10 release for Quantum Security Gateway. An existing product, check-point-software-technologies/check-point-security-gateway,
+    may be the same gateway under another name, and the sources do not settle whether they are the same product.'
   since: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-15'
   lapses: '2027-02-18'
   pr: null
   fingerprint: a637707b895c4f65
@@ -912,33 +858,6 @@ parked:
       source: https://support.checkpoint.com/results/sk/sk183506
       versions:
         source: https://support.checkpoint.com/results/sk/sk183506
-      aliases: []
-    publishers/check-point-software-technologies.yaml: |
-      key: check-point-software-technologies
-      name: Check Point Software Technologies Ltd.
-      source: https://www.checkpoint.com/quantum/next-generation-firewall/
-      aliases: []
-- key: check-point-software-technologies/smartconsole
-  path: products/check-point-software-technologies/smartconsole.yaml
-  publisher: check-point-software-technologies
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'bron niet leesbaar: https://sc1.checkpoint.com/documents/Jumbo_HFA/R82_SC/R82.00/R82-Downloads.htm: 404'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: f11f5b15ea047f39
-  files:
-    products/check-point-software-technologies/smartconsole.yaml: |
-      key: check-point-software-technologies/smartconsole
-      publisher: check-point-software-technologies
-      name: SmartConsole
-      kind: software
-      source: https://sc1.checkpoint.com/documents/R82/WebAdminGuides/EN/CP_R82_SecurityManagement_AdminGuide/Content/Topics-SECMG/SmartConsole-Packages.htm
-      versions:
-        source: https://sc1.checkpoint.com/documents/Jumbo_HFA/R82_SC/R82.00/R82-Downloads.htm
       aliases: []
     publishers/check-point-software-technologies.yaml: |
       key: check-point-software-technologies
@@ -974,11 +893,10 @@ parked:
   publisher: cisco-systems
   waits_for: event
   owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates:
-    refused; the search found no other readable page of the publisher'
+  rule: TP3, TP5, TP1, TE1, TV1
+  reason: 'a source is still not read: https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates'
   since: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-15'
   lapses: '2027-02-18'
   pr: null
   fingerprint: 9052c20da55fec09
@@ -1093,28 +1011,6 @@ parked:
         source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:o:cisco:ios_xe&resultsPerPage=1
       aliases:
       - cisco/cisco-ios-xe-software
-- key: cisco/cisco-nx-os
-  path: products/cisco/cisco-nx-os.yaml
-  publisher: cisco
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'bron niet leesbaar: https://www.cisco.com/c/en/us/products/ios-nx-os-software/nx-os/index.html: 404'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: c4a2d53a34470f8c
-  files:
-    products/cisco/cisco-nx-os.yaml: |
-      key: cisco/cisco-nx-os
-      publisher: cisco
-      name: Cisco NX-OS
-      kind: operating-system
-      source: https://www.cisco.com/c/en/us/products/ios-nx-os-software/nx-os/index.html
-      versions:
-        source: https://www.cisco.com/c/en/us/support/switches/nexus-9000-series-switches/products-release-notes-list.html
-      aliases: []
 - key: cisco/cisco-secure-firewall-threat-defense
   path: products/cisco/cisco-secure-firewall-threat-defense.yaml
   publisher: cisco
@@ -1300,34 +1196,6 @@ parked:
       versions:
         source: https://documentation.commvault.com/11.40/software/list_of_maintenance_releases_in_11_40.html
       aliases: []
-- key: connectwise/connectwise-screenconnect
-  path: products/connectwise/connectwise-screenconnect.yaml
-  publisher: connectwise
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'bron niet leesbaar: https://docs.connectwise.com/ConnectWise_ScreenConnect_Documentation/News_and_release_notes:
-    unreadable'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: 1b2f64ab6f5e447e
-  files:
-    products/connectwise/connectwise-screenconnect.yaml: |
-      key: connectwise/connectwise-screenconnect
-      publisher: connectwise
-      name: ConnectWise ScreenConnect
-      kind: software
-      source: https://docs.connectwise.com/ConnectWise_ScreenConnect_Documentation/News_and_release_notes
-      versions:
-        source: https://screenconnect.product.connectwise.com/communities/26-screenconnect-output-stream
-      aliases: []
-    publishers/connectwise.yaml: |
-      key: connectwise
-      name: ConnectWise
-      source: https://www.connectwise.com/
-      aliases: []
 - key: control-web-panel/control-web-panel
   path: products/control-web-panel/control-web-panel.yaml
   publisher: control-web-panel
@@ -1359,35 +1227,6 @@ parked:
       name: Control Web Panel
       source: https://control-webpanel.com/
       aliases: []
-- key: d-link/dcs-2530l
-  path: products/d-link/dcs-2530l.yaml
-  publisher: d-link
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://legacyfiles.us.dlink.com/DCS-2530L/: disallowed;
-    the search found no other readable page of the publisher; read on another page of the publisher: https://legacy.us.dlink.com/pages/product.aspx?id=ce00778d253846c7a8b3f24cdb24781d
-    (closed) -> https://www.dlink.com/xk/sq/products/dcs-2530l-wide-eye-full-hd-180-panoramic-camera'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: 2042c3d22e4ca80c
-  files:
-    products/d-link/dcs-2530l.yaml: |
-      key: d-link/dcs-2530l
-      publisher: d-link
-      name: DCS-2530L
-      kind: device
-      source: https://legacy.us.dlink.com/pages/product.aspx?id=ce00778d253846c7a8b3f24cdb24781d
-      versions:
-        source: https://legacyfiles.us.dlink.com/DCS-2530L/
-      aliases: []
-    publishers/d-link.yaml: |
-      key: d-link
-      name: D-Link
-      source: https://www.dlink.com/uk/en/about
-      aliases: []
 - key: d-link/dcs-2670l
   path: products/d-link/dcs-2670l.yaml
   publisher: d-link
@@ -1413,93 +1252,6 @@ parked:
       name: D-Link
       source: https://www.dlink.com/uk/en/about
       aliases: []
-- key: d-link/dir-600
-  path: products/d-link/dir-600.yaml
-  publisher: d-link
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://legacyfiles.us.dlink.com/DIR-600/: disallowed;
-    the search found no other readable page of the publisher; read on another page of the publisher: https://legacy.us.dlink.com/pages/product.aspx?id=4587b63118524aec911191cc81605283
-    (closed) -> https://www.dlink.com/en/-/media/consumer_products/dir/dir-600/datasheet/dir_600_c1_datasheet_03_ww.pdf'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: 5c53f9c5e6da03ff
-  files:
-    products/d-link/dir-600.yaml: |
-      key: d-link/dir-600
-      publisher: d-link
-      name: DIR-600
-      kind: device
-      source: https://legacy.us.dlink.com/pages/product.aspx?id=4587b63118524aec911191cc81605283
-      versions:
-        source: https://legacyfiles.us.dlink.com/DIR-600/
-      aliases: []
-    publishers/d-link.yaml: |
-      key: d-link
-      name: D-Link
-      source: https://www.dlink.com/uk/en/about
-      aliases: []
-- key: d-link/dir-605
-  path: products/d-link/dir-605.yaml
-  publisher: d-link
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://legacyfiles.us.dlink.com/DIR-605/: disallowed;
-    the search found no other readable page of the publisher; read on another page of the publisher: https://legacy.us.dlink.com/pages/product.aspx?id=2b09e95d90ff4cb38830ecc04c89cee5
-    (closed) -> https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10393'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: 3bfeed73675702d6
-  files:
-    products/d-link/dir-605.yaml: |
-      key: d-link/dir-605
-      publisher: d-link
-      name: DIR-605
-      kind: device
-      source: https://legacy.us.dlink.com/pages/product.aspx?id=2b09e95d90ff4cb38830ecc04c89cee5
-      versions:
-        source: https://legacyfiles.us.dlink.com/DIR-605/
-      aliases: []
-    publishers/d-link.yaml: |
-      key: d-link
-      name: D-Link
-      source: https://www.dlink.com/uk/en/about
-      aliases: []
-- key: d-link/dir-820l
-  path: products/d-link/dir-820l.yaml
-  publisher: d-link
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://legacyfiles.us.dlink.com/DIR-820L/: disallowed;
-    the search found no other readable page of the publisher; read on another page of the publisher: https://legacy.us.dlink.com/pages/product.aspx?id=00c2150966b046b58ba95d8ae3a8f73d
-    (closed) -> http://legacyfiles.us.dlink.com/DIR-820L/REVA/DIR-820L_REVA_MANUAL_1.00_EN.PDF'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: 62792e4a9c83426b
-  files:
-    products/d-link/dir-820l.yaml: |
-      key: d-link/dir-820l
-      publisher: d-link
-      name: DIR-820L
-      kind: device
-      source: https://legacy.us.dlink.com/pages/product.aspx?id=00c2150966b046b58ba95d8ae3a8f73d
-      versions:
-        source: https://legacyfiles.us.dlink.com/DIR-820L/
-      aliases: []
-    publishers/d-link.yaml: |
-      key: d-link
-      name: D-Link
-      source: https://www.dlink.com/uk/en/about
-      aliases: []
 - key: d-link/dir-823x
   path: products/d-link/dir-823x.yaml
   publisher: d-link
@@ -1518,64 +1270,6 @@ parked:
       publisher: d-link
       name: DIR-823X
       kind: device
-      aliases: []
-    publishers/d-link.yaml: |
-      key: d-link
-      name: D-Link
-      source: https://www.dlink.com/uk/en/about
-      aliases: []
-- key: d-link/dir-859
-  path: products/d-link/dir-859.yaml
-  publisher: d-link
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://legacyfiles.us.dlink.com/DIR-859/: disallowed;
-    the search found no other readable page of the publisher; read on another page of the publisher: https://legacy.us.dlink.com/pages/product.aspx?id=a64612142a3041d98642960e5f840fb6
-    (closed) -> https://www.dlink.com/uk/en/products/dir-859-wireless-ac1750-dual-band-gigabit-router'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: 05f9efc1e713db0b
-  files:
-    products/d-link/dir-859.yaml: |
-      key: d-link/dir-859
-      publisher: d-link
-      name: DIR-859
-      kind: device
-      source: https://legacy.us.dlink.com/pages/product.aspx?id=a64612142a3041d98642960e5f840fb6
-      versions:
-        source: https://legacyfiles.us.dlink.com/DIR-859/
-      aliases: []
-    publishers/d-link.yaml: |
-      key: d-link
-      name: D-Link
-      source: https://www.dlink.com/uk/en/about
-      aliases: []
-- key: d-link/dnr-322l
-  path: products/d-link/dnr-322l.yaml
-  publisher: d-link
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://legacyfiles.us.dlink.com/DNR-322L/: disallowed;
-    the search found no other readable page of the publisher; read on another page of the publisher: https://legacy.us.dlink.com/pages/product.aspx?id=b98a51b9331542808145b120a03339f7
-    (closed) -> https://www.dlink.com/uk/en/products/dnr-322l-cloud-network-video-recorder'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: 45534c6f7ce3c28e
-  files:
-    products/d-link/dnr-322l.yaml: |
-      key: d-link/dnr-322l
-      publisher: d-link
-      name: DNR-322L
-      kind: device
-      source: https://legacy.us.dlink.com/pages/product.aspx?id=b98a51b9331542808145b120a03339f7
-      versions:
-        source: https://legacyfiles.us.dlink.com/DNR-322L/
       aliases: []
     publishers/d-link.yaml: |
       key: d-link
@@ -1709,12 +1403,10 @@ parked:
   publisher: dell-technologies
   waits_for: event
   owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://www.dell.com/support/kbdoc/en-us/000376653: refused;
-    the search found no other readable page of the publisher; the address it ended at, proposed: https://www.dell.com/en-us/dt/data-protection/recoverpoint.htm
-    -> https://www.dell.com/en-us/learn/it-infrastructure/lp/cyber-resilience/data-protection-suite-recoverpoint-for-virtual-machines'
+  rule: TP3, TP5, TK2, TP1, TE1, TV1
+  reason: 'a source is still not read: https://www.dell.com/support/kbdoc/en-us/000376653, https://www.dell.com/en-us/dt/data-protection/recoverpoint.htm'
   since: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-15'
   lapses: '2027-02-18'
   pr: null
   fingerprint: 610f2b699628889a
@@ -2028,13 +1720,18 @@ parked:
 - key: fortinet/fortimail
   path: products/fortinet/fortimail.yaml
   publisher: fortinet
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'gesloten bron: https://www.fortinet.com/products/email-security: disallowed'
+  waits_for: decision
+  owner: person
+  rule: redirect
+  reason: 'a source redirects to another address: https://docs.fortinet.com/product/fortimail ends at https://docs.fortinet.com/product/fortimail/8.0.
+    The text read is that of the address it ends at, so it does not show what the proposed address says. Propose the address
+    it ends at, if that is the page meant'
+  holds:
+    TV5:
+    - cpe 'cpe:2.3:a:fortinet:fortimail' is changed or taken out
   since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
+  checked: '2026-12-15'
+  lapses: '2026-12-20'
   pr: null
   fingerprint: 5c0c8ed84791c580
   files:
@@ -2050,14 +1747,17 @@ parked:
 - key: fortinet/fortimanager
   path: products/fortinet/fortimanager.yaml
   publisher: fortinet
-  waits_for: event
-  owner: referee
-  rule: TE1
-  reason: 'TE1: The name and publisher are confirmed by the instead-of source, but the kind ''device'' is not clearly confirmed:
-    the texts show cloud and VM deployments and a ''Hardware'' link without stating it is a device.'
+  waits_for: decision
+  owner: person
+  rule: TV5
+  reason: 'a change to an existing file that a person decides on: products/fortinet/fortimanager.yaml: cpe ''cpe:2.3:a:fortinet:fortimanager''
+    is changed or taken out'
+  holds:
+    TV5:
+    - cpe 'cpe:2.3:a:fortinet:fortimanager' is changed or taken out
   since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
+  checked: '2026-12-15'
+  lapses: '2026-12-20'
   pr: null
   submitter: kev-ronde-1
   known: true
@@ -2078,9 +1778,9 @@ parked:
   waits_for: event
   owner: referee
   rule: TP3, TP1, TE1, TV1
-  reason: the pull request ceiling leaves no room for the referee
+  reason: 'a source is still not read: https://www.fortinet.com/products/secure-web-gateway, https://www.fortinet.com/corporate/about-us/about-us'
   since: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-15'
   lapses: '2027-02-18'
   pr: null
   submitter: kev-ronde-1
@@ -2102,9 +1802,9 @@ parked:
   waits_for: event
   owner: referee
   rule: TP3, TP1, TE1, TV1
-  reason: the pull request ceiling leaves no room for the referee
+  reason: 'a source is still not read: https://www.fortinet.com/products/sandbox/fortisandbox, https://www.fortinet.com/corporate/about-us/about-us'
   since: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-15'
   lapses: '2027-02-18'
   pr: null
   submitter: kev-ronde-1
@@ -2123,13 +1823,25 @@ parked:
 - key: fortinet/fortiweb
   path: products/fortinet/fortiweb.yaml
   publisher: fortinet
-  waits_for: event
-  owner: referee
-  rule: TP3, TP1, TE1, TV1
-  reason: the pull request ceiling leaves no room for the referee
+  waits_for: decision
+  owner: person
+  rule: TV3, TV5
+  reason: 'products/fortinet/fortiweb.yaml: product ''fortinet/fortiweb'' looks like ''fortinet/fortiwan'' (products/fortinet/fortiwan.yaml):
+    2 characters apart; a person decides; products/fortinet/fortiweb.yaml: product ''fortinet/fortiweb'' looks like ''fortinet/fortiwlc''
+    (products/fortinet/fortiwlc.yaml): 2 characters apart; a person decides; products/fortinet/fortiweb.yaml: product ''fortinet/fortiweb''
+    looks like ''fortinet/fortiwlm'' (products/fortinet/fortiwlm.yaml): 2 characters apart; a person decides; a change to
+    an existing file that a person decides on: products/fortinet/fortiweb.yaml: cpe ''cpe:2.3:a:fortinet:fortiweb'' is changed
+    or taken out'
+  holds:
+    TV3:
+    - 'product ''fortinet/fortiweb'' looks like ''fortinet/fortiwan'': 2 characters apart'
+    - 'product ''fortinet/fortiweb'' looks like ''fortinet/fortiwlc'': 2 characters apart'
+    - 'product ''fortinet/fortiweb'' looks like ''fortinet/fortiwlm'': 2 characters apart'
+    TV5:
+    - cpe 'cpe:2.3:a:fortinet:fortiweb' is changed or taken out
   since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
+  checked: '2026-12-15'
+  lapses: '2026-12-20'
   pr: null
   submitter: kev-ronde-1
   known: true
@@ -2162,34 +1874,6 @@ parked:
       publisher: fortinet
       name: Multiple Products
       kind: device
-      aliases: []
-- key: fortra/goanywhere-mft
-  path: products/fortra/goanywhere-mft.yaml
-  publisher: fortra
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://www.goanywhere.com/products/goanywhere-mft: refused;
-    the search found no other readable page of the publisher'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: c01e422e7a27c4c1
-  files:
-    products/fortra/goanywhere-mft.yaml: |
-      key: fortra/goanywhere-mft
-      publisher: fortra
-      name: GoAnywhere MFT
-      kind: software
-      source: https://www.goanywhere.com/products/goanywhere-mft
-      versions:
-        source: https://hstechdocs.helpsystems.com/releasenotes/Content/_ProductPages/GoAnywhere/GAMFT.htm
-      aliases: []
-    publishers/fortra.yaml: |
-      key: fortra
-      name: Fortra
-      source: https://www.fortra.com/
       aliases: []
 - key: fxc/ae1021pe
   path: products/fxc/ae1021pe.yaml
@@ -2339,10 +2023,10 @@ parked:
   publisher: gladinet
   waits_for: event
   owner: referee
-  rule: TAX-27
-  reason: 'bron niet leesbaar: https://access.centrestack.com/management1/releases/History.aspx: 503'
+  rule: TP3, TP5, TP1, TE1, TV1
+  reason: 'a source is still not read: https://access.centrestack.com/management1/releases/History.aspx'
   since: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-15'
   lapses: '2027-02-18'
   pr: null
   fingerprint: 507c86fc0ff1f2a4
@@ -2429,30 +2113,6 @@ parked:
       publisher: google
       name: Brotli
       kind: software
-      aliases: []
-- key: google/chromium
-  path: products/google/chromium.yaml
-  publisher: google
-  waits_for: event
-  owner: referee
-  rule: TP3, TP5, TP1, TE1, TV1
-  reason: the pull request ceiling leaves no room for the referee
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  submitter: kev-ronde-1
-  known: true
-  fingerprint: 86e2a569eb62419a
-  files:
-    products/google/chromium.yaml: |
-      key: google/chromium
-      publisher: google
-      name: Chromium
-      kind: software
-      source: https://www.chromium.org/chromium-projects/
-      versions:
-        source: https://chromereleases.googleblog.com/
       aliases: []
 - key: google/dawn
   path: products/google/dawn.yaml
@@ -2655,10 +2315,10 @@ parked:
   publisher: hewlett-packard-enterprise
   waits_for: event
   owner: referee
-  rule: TAX-27
-  reason: 'closed source: publisher page https://www.hpe.com/nl/en/software/oneview.html'
+  rule: TP3, TP5, TK2, TP1, TE1, TV1
+  reason: 'a source is still not read: https://www.hpe.com/nl/en/software/oneview.html'
   since: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-15'
   lapses: '2027-02-18'
   pr: null
   fingerprint: 432c67fb3edbadf9
@@ -2915,11 +2575,11 @@ parked:
   publisher: juniper-networks
   waits_for: event
   owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://www.juniper.net/documentation/us/en/software/junos/release-notes/25.4/junos-release-notes-25.4r1/junos-release-notes-25.4r1.pdf:
-    disallowed; the search found no other readable page of the publisher'
+  rule: TP3, TP5, TK2, TP1, TE1, TV1
+  reason: 'a source is still not read: https://www.juniper.net/documentation/us/en/software/junos/release-notes/25.4/junos-release-notes-25.4r1/junos-release-notes-25.4r1.pdf,
+    https://www.juniper.net/support/eol/screenos_archive.html'
   since: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-15'
   lapses: '2027-02-18'
   pr: null
   fingerprint: c5c387075d5c6374
@@ -2943,11 +2603,10 @@ parked:
   publisher: juniper-networks
   waits_for: event
   owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://www.juniper.net/support/eol/screenos_archive.html:
-    disallowed; the search found no other readable page of the publisher'
+  rule: TP3, TP5, TK2, TP1, TE1, TV1
+  reason: 'a source is still not read: https://www.juniper.net/support/eol/screenos_archive.html'
   since: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-15'
   lapses: '2027-02-18'
   pr: null
   fingerprint: 76abe0c87101885b
@@ -2991,33 +2650,6 @@ parked:
       key: justice-av-solutions
       name: Justice AV Solutions
       source: https://www.javs.com/faqs/
-      aliases: []
-- key: kestra/kestra-open-source-edition
-  path: products/kestra/kestra-open-source-edition.yaml
-  publisher: kestra
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'bron niet leesbaar: https://kestra.io/docs/changelog/v1.2.11: 404'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: 2509ec24288d4961
-  files:
-    products/kestra/kestra-open-source-edition.yaml: |
-      key: kestra/kestra-open-source-edition
-      publisher: kestra
-      name: Kestra Open-Source Edition
-      kind: software
-      source: https://kestra.io/docs/changelog/v1.2.11
-      versions:
-        source: https://kestra.io/docs/releases
-      aliases: []
-    publishers/kestra.yaml: |
-      key: kestra
-      name: Kestra
-      source: https://kestra.io/blogs/the-story-behind-our-series-a
       aliases: []
 - key: kingsoft-office-software/wps-office
   path: products/kingsoft-office-software/wps-office.yaml
@@ -3580,35 +3212,6 @@ parked:
       name: Mirasvit
       source: https://mirasvit.com/magento-2-extensions/full-page-cache-warmer.html
       aliases: []
-- key: mitel-networks/micollab
-  path: products/mitel-networks/micollab.yaml
-  publisher: mitel-networks
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://www.mitel.com/document-center/applications/collaboration/micollab/micollab-server:
-    refused; the search found no other readable page of the publisher; read on another page of the publisher: https://www.mitel.com/products/applications/collaboration/micollab
-    (closed) -> https://www.mitel.com/sites/default/files/2025-03/MiCollab%20100%20EULA%2002DEC2024.pdf'
-  since: '2026-11-20'
-  checked: '2026-11-21'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: 699ddabdf66ea7f3
-  files:
-    products/mitel-networks/micollab.yaml: |
-      key: mitel-networks/micollab
-      publisher: mitel-networks
-      name: MiCollab
-      kind: software
-      source: https://www.mitel.com/products/applications/collaboration/micollab
-      versions:
-        source: https://www.mitel.com/document-center/applications/collaboration/micollab/micollab-server
-      aliases: []
-    publishers/mitel-networks.yaml: |
-      key: mitel-networks
-      name: Mitel Networks Corp.
-      source: https://www.mitel.com/products/applications/collaboration/micollab
-      aliases: []
 - key: mitel-networks/sip-phones
   path: products/mitel-networks/sip-phones.yaml
   publisher: mitel-networks
@@ -3735,33 +3338,6 @@ parked:
       publisher: netscaler
       name: NetScaler
       kind: device
-      aliases: []
-    publishers/netscaler.yaml: |
-      key: netscaler
-      name: NetScaler
-      source: https://www.netscaler.com/
-      aliases: []
-- key: netscaler/netscaler-adc
-  path: products/netscaler/netscaler-adc.yaml
-  publisher: netscaler
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'bron niet leesbaar: https://docs.netscaler.com/en-us/citrix-adc/current-release.html: unreadable'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: 3251904714278a4e
-  files:
-    products/netscaler/netscaler-adc.yaml: |
-      key: netscaler/netscaler-adc
-      publisher: netscaler
-      name: NetScaler ADC
-      kind: device
-      source: https://docs.netscaler.com/en-us/citrix-adc/current-release.html
-      versions:
-        source: https://docs.netscaler.com/en-us/citrix-adc/current-release/citrix-adc-release-notes.html
       aliases: []
     publishers/netscaler.yaml: |
       key: netscaler
@@ -4539,11 +4115,11 @@ parked:
   publisher: quest-software
   waits_for: event
   owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://www.quest.com/products/kace-systems-management-appliance/:
-    disallowed; the search found no other readable page of the publisher'
+  rule: TP3, TP5, TK2, TP1, TE1, TV1
+  reason: 'a source is still not read: https://www.quest.com/products/kace-systems-management-appliance/, https://support.quest.com/technical-documents/doc2257749,
+    https://www.quest.com/'
   since: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-15'
   lapses: '2027-02-18'
   pr: null
   fingerprint: 30c7c16cd38678bc
@@ -4908,34 +4484,6 @@ parked:
       name: Semtech
       source: https://www.semtech.com/products/wireless-rf/cellular-routers
       aliases: []
-- key: sensorweb/scadabr
-  path: products/sensorweb/scadabr.yaml
-  publisher: sensorweb
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: http://www.scadabr.com.br/: disallowed; the search found
-    no other readable page of the publisher'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: a44b532d8b6af618
-  files:
-    products/sensorweb/scadabr.yaml: |
-      key: sensorweb/scadabr
-      publisher: sensorweb
-      name: ScadaBR
-      kind: software
-      source: http://www.scadabr.com.br/
-      versions:
-        source: http://www.scadabr.com.br/
-      aliases: []
-    publishers/sensorweb.yaml: |
-      key: sensorweb
-      name: Sensorweb
-      source: http://www.scadabr.com.br/
-      aliases: []
 - key: servicenow/utah-vancouver-and-washington-dc-now-platform
   path: products/servicenow/utah-vancouver-and-washington-dc-now-platform.yaml
   publisher: servicenow
@@ -5110,62 +4658,6 @@ parked:
       versions:
         source: https://www.meteobridge.com/wiki/index.php?title=Forum
       aliases: []
-- key: solarwinds/serv-u
-  path: products/solarwinds/serv-u.yaml
-  publisher: solarwinds
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://www.solarwinds.com/serv-u: refused; the search
-    found no other readable page of the publisher'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: ebaeab9c4a66f02b
-  files:
-    products/solarwinds/serv-u.yaml: |
-      key: solarwinds/serv-u
-      publisher: solarwinds
-      name: Serv-U
-      kind: software
-      source: https://www.solarwinds.com/serv-u
-      versions:
-        source: https://documentation.solarwinds.com/en/success_center/servu/content/release_notes/release_history.htm
-      aliases: []
-    publishers/solarwinds.yaml: |
-      key: solarwinds
-      name: SolarWinds
-      source: https://www.solarwinds.com/web-help-desk
-      aliases: []
-- key: solarwinds/web-help-desk
-  path: products/solarwinds/web-help-desk.yaml
-  publisher: solarwinds
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'closed source, and no other page of the publisher found: https://www.solarwinds.com/web-help-desk: refused; the
-    search found no other readable page of the publisher'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: df2cd47a95ca32f0
-  files:
-    products/solarwinds/web-help-desk.yaml: |
-      key: solarwinds/web-help-desk
-      publisher: solarwinds
-      name: Web Help Desk
-      kind: software
-      source: https://www.solarwinds.com/web-help-desk
-      versions:
-        source: https://documentation.solarwinds.com/en/success_center/whd/content/release_notes/release_notes_overview.htm
-      aliases: []
-    publishers/solarwinds.yaml: |
-      key: solarwinds
-      name: SolarWinds
-      source: https://www.solarwinds.com/web-help-desk
-      aliases: []
 - key: soliton-systems/filezen
   path: products/soliton-systems/filezen.yaml
   publisher: soliton-systems
@@ -5192,34 +4684,6 @@ parked:
       key: soliton-systems
       name: Soliton Systems K.K.
       source: https://www.soliton.co.jp/products/filezen/
-      aliases: []
-- key: sonicwall/sma-100-series
-  path: products/sonicwall/sma-100-series.yaml
-  publisher: sonicwall
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'bron niet leesbaar: https://www.sonicwall.com/support/technical-documentation/docs/sma_100-10-2-1-release_notes:
-    404'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: bbaf62d9937c6417
-  files:
-    products/sonicwall/sma-100-series.yaml: |
-      key: sonicwall/sma-100-series
-      publisher: sonicwall
-      name: SMA 100 Series
-      kind: device
-      source: https://www.sonicwall.com/products/remote-access/
-      versions:
-        source: https://www.sonicwall.com/support/technical-documentation/docs/sma_100-10-2-1-release_notes
-      aliases: []
-    publishers/sonicwall.yaml: |
-      key: sonicwall
-      name: SonicWall
-      source: https://www.sonicwall.com/products/remote-access/
       aliases: []
 - key: sophos/cyberoamos
   path: products/sophos/cyberoamos.yaml
@@ -5712,34 +5176,6 @@ parked:
       name: Unitronics
       source: https://unitronicsplc.com/programmable-controllers-vision-series/
       aliases: []
-- key: veeam-software/veeam-backup-and-replication
-  path: products/veeam-software/veeam-backup-and-replication.yaml
-  publisher: veeam-software
-  waits_for: event
-  owner: referee
-  rule: alias
-  reason: the pull request ceiling leaves no room for the referee
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  submitter: kev-ronde-1
-  known: true
-  fingerprint: 5c5b3ba654973300
-  files:
-    products/veeam-software/veeam-backup-and-replication.yaml: |
-      key: veeam-software/veeam-backup-and-replication
-      publisher: veeam-software
-      name: Veeam Backup & Replication
-      kind: software
-      source: https://www.veeam.com/kb2680
-      versions:
-        source: https://www.veeam.com/kb2680
-      identifiers:
-      - cpe: cpe:2.3:a:veeam:veeam_backup_\&_replication
-        source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:a:veeam:veeam_backup_%5C%26_replication&resultsPerPage=1
-      aliases:
-      - veeam-software/backup-and-replication
 - key: versa-networks/versa-concerto
   path: products/versa-networks/versa-concerto.yaml
   publisher: versa-networks
@@ -5993,13 +5429,17 @@ parked:
 - key: win-rar/winrar
   path: products/win-rar/winrar.yaml
   publisher: win-rar
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'gesloten bron: https://www.win-rar.com/: disallowed'
+  waits_for: decision
+  owner: person
+  rule: TV5
+  reason: 'a change to an existing file that a person decides on: products/win-rar/winrar.yaml: winget ''RARLab.WinRAR'' is
+    changed or taken out'
+  holds:
+    TV5:
+    - winget 'RARLab.WinRAR' is changed or taken out
   since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
+  checked: '2026-12-15'
+  lapses: '2026-12-20'
   pr: null
   fingerprint: cffb5c75f98f012d
   files:
@@ -6051,33 +5491,6 @@ parked:
       key: wordpress-org
       name: WordPress.org
       source: https://wordpress.org/download/releases/
-      aliases: []
-- key: xwiki/xwiki-platform
-  path: products/xwiki/xwiki-platform.yaml
-  publisher: xwiki
-  waits_for: event
-  owner: referee
-  rule: TAX-27
-  reason: 'bron niet leesbaar: https://www.xwiki.org/xwiki/bin/view/ReleaseNotes/: error: TimeoutError'
-  since: '2026-11-20'
-  checked: '2026-11-20'
-  lapses: '2027-02-18'
-  pr: null
-  fingerprint: b06b81b8dcb156a8
-  files:
-    products/xwiki/xwiki-platform.yaml: |
-      key: xwiki/xwiki-platform
-      publisher: xwiki
-      name: XWiki Platform
-      kind: software
-      source: https://www.xwiki.org/xwiki/bin/view/ReleaseNotes/
-      versions:
-        source: https://www.xwiki.org/xwiki/bin/view/ReleaseNotes/
-      aliases: []
-    publishers/xwiki.yaml: |
-      key: xwiki
-      name: XWiki
-      source: https://www.xwiki.org/
       aliases: []
 - key: zyxel-communications/dsl-cpe-devices
   path: products/zyxel-communications/dsl-cpe-devices.yaml
