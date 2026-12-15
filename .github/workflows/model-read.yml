@@ -1,56 +1,58 @@
 name: model-read
 
-# The model reading of TAX-102 (tools/modelread.py): blocks of products read by the Claude API with
-# the question in tools/prompts/model-read.md. Started by hand, from main only. Two direct requests
-# by default (blocks 05 and 07), no batch. Model, effort and max_tokens are fixed in the script.
-# The outcome and the report are an artifact of the run; the run writes nothing to the repository.
+# The full model reading of TAX-102 (tools/modelreading.py): 184 blocks of 400 products, cut from
+# products/ at a fixed commit, in ten parts. One start reads one part as a Message Batch. Started by
+# hand, from main only. The outcome, the report and the ledger are artifacts; the run writes nothing
+# to the repository.
 #
 # Two jobs, so that the key is only where it is needed:
-#   estimate  cuts the blocks and estimates tokens and the worst case from the size of the requests.
-#             No key, no approval, nothing sent.
-#   read      only with count or live. Key in environment referee: a maintainer approves each run.
-#             count: the input tokens counted by the API (free). live: the requests are sent, after
-#             the worst case of the whole run is checked against the ceiling in code ($1.00).
+#   estimate  cuts the blocks, gathers the ledger and shows per part the blocks, the estimated
+#             tokens, the worst case and what is left of the ceiling. No key, no approval, nothing sent.
+#   read      only with live and one part. Key in environment referee: a maintainer approves each run.
+#             It submits the batch and keeps the ledger with the batch id at once, then waits at most
+#             8 minutes for the outcome. A batch that takes longer stays open in the ledger; a new start
+#             of the same part collects it and sends nothing twice.
+#
+# The ceiling is in code: $32 for every part and every repeat together.
 
 on:
   workflow_dispatch:
     inputs:
+      part:
+        description: "the part to read (1-10); all: an estimate of every part"
+        type: choice
+        options: ["all", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+        default: "all"
       live:
-        description: "send the requests (costs money; hard ceiling in code)"
+        description: "send the part as a batch (costs money; hard ceiling in code)"
         type: boolean
         default: false
-      count:
-        description: "with live off: count the input tokens with the API (free, needs the environment)"
-        type: boolean
-        default: false
-      blocks:
-        description: "the blocks to read, separated by spaces"
-        type: string
-        default: "05 07"
 
 permissions:
   contents: read
-
-# One run of this workflow at a time; a new one cancels the one still going.
-concurrency:
-  group: model-read
-  cancel-in-progress: true
 
 jobs:
   estimate:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    # Sends nothing, so a new start may cancel one still going.
+    concurrency:
+      group: model-read-estimate
+      cancel-in-progress: true
+    permissions:
+      contents: read
+      actions: read  # the ledger of earlier runs
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - name: Check out products/ at the data commit
+      - name: Check out products/ at the reading commit
         uses: actions/checkout@v7
         with:
-          # The blocks of the proof are cut from products/ at this commit. A fixed value, not an
-          # input: only a reviewed change of this file moves it.
-          ref: 9a78f67294d1a078c46ad4513211c85f2cb74ce1
+          # Both readings use products/ at this commit. A fixed value, not an input: only a reviewed
+          # change of this file moves it (tools/modelreading.py READING_COMMIT).
+          ref: 7f04d480ffbfdc24452f29e0644c98fcf20a0ff6
           path: data
           sparse-checkout: products
           persist-credentials: false
@@ -58,35 +60,47 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt -r requirements-referee.txt
-      - name: Cut the blocks and estimate (nothing sent)
+      - name: Gather the ledger
         env:
-          BLOCKS: ${{ inputs.blocks }}
+          GH_TOKEN: ${{ github.token }}
+        run: .github/scripts/gather-model-read-ledger.sh "$RUNNER_TEMP/ledger"
+      - name: Cut the blocks and plan (nothing sent)
+        env:
+          PART: ${{ inputs.part }}
         run: |
           set -euo pipefail
-          read -r -a blocks <<< "$BLOCKS"
-          python tools/modelread.py blocks --root data --out "$RUNNER_TEMP/blocks" --only "${blocks[@]}"
-          python tools/modelread.py read --blocks "$RUNNER_TEMP/blocks" --only "${blocks[@]}" \
-            --out "$RUNNER_TEMP/estimate"
-          cat "$RUNNER_TEMP/estimate/report.md" >> "$GITHUB_STEP_SUMMARY"
-      - name: Keep the blocks and the estimate
+          part=(); if [ "$PART" != "all" ]; then part=(--part "$PART"); fi
+          python tools/modelreading.py blocks --root data --out "$RUNNER_TEMP/blocks" "${part[@]}"
+          python tools/modelreading.py plan --blocks "$RUNNER_TEMP/blocks" --ledger "$RUNNER_TEMP/ledger" \
+            --out "$RUNNER_TEMP/plan" "${part[@]}"
+          cat "$RUNNER_TEMP/plan/plan.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the blocks and the plan
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: model-read-estimate-${{ github.run_id }}
+          name: model-read-plan-${{ github.run_id }}
           path: |
             ${{ runner.temp }}/blocks
-            ${{ runner.temp }}/estimate
+            ${{ runner.temp }}/plan
           retention-days: 30
 
   read:
     needs: estimate
-    if: github.ref == 'refs/heads/main' && (inputs.live || inputs.count)
+    if: github.ref == 'refs/heads/main' && inputs.live && inputs.part != 'all'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment: referee
+    # One paid job at a time, shared with the referee workflows. A second start waits; it never
+    # cancels a run that may have a batch out.
     concurrency:
-      group: referee-judge  # one paid job at a time, shared with the referee workflows
+      group: referee-judge
       cancel-in-progress: false
+    permissions:
+      contents: read
+      actions: read  # the ledger of earlier runs
+    env:
+      PART: ${{ inputs.part }}
+      RUN: ${{ github.run_id }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -95,30 +109,57 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt -r requirements-referee.txt
+      - name: Gather the ledger
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: .github/scripts/gather-model-read-ledger.sh "$RUNNER_TEMP/ledger"
       - name: Get the blocks of job estimate
         uses: actions/download-artifact@v8
         with:
-          name: model-read-estimate-${{ github.run_id }}
+          name: model-read-plan-${{ github.run_id }}
           path: ${{ runner.temp }}/in  # outside the checkout
-      - name: Read
+      - name: Submit
+        id: submit
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          BLOCKS: ${{ inputs.blocks }}
-          LIVE: ${{ inputs.live }}
         run: |
           set -euo pipefail
-          read -r -a blocks <<< "$BLOCKS"
-          if [ "$LIVE" = "true" ]; then switch=--live; else switch=--count; fi
-          status=0
-          python tools/modelread.py read --blocks "$RUNNER_TEMP/in/blocks" --only "${blocks[@]}" \
-            "$switch" --out "$RUNNER_TEMP/out" || status=$?
-          cat "$RUNNER_TEMP/out/report.md" >> "$GITHUB_STEP_SUMMARY" || true
-          exit "$status"
-      - name: Keep the outcome and the report
+          python tools/modelreading.py submit --part "$PART" --blocks "$RUNNER_TEMP/in/blocks" \
+            --ledger "$RUNNER_TEMP/ledger" --new "$RUNNER_TEMP/ledger-new" --out "$RUNNER_TEMP/out" --run "$RUN"
+      - name: Keep the ledger (the batch id, before any wait)
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: model-read-${{ github.run_id }}
+          name: model-read-ledger-${{ github.run_id }}
+          path: ${{ runner.temp }}/ledger-new
+          if-no-files-found: ignore
+          overwrite: true
+          retention-days: 90
+      - name: Collect (waits at most 8 minutes)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ARTIFACT: model-read-part-${{ inputs.part }}-${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          python tools/modelreading.py collect --part "$PART" --blocks "$RUNNER_TEMP/in/blocks" \
+            --ledger "$RUNNER_TEMP/ledger" --new "$RUNNER_TEMP/ledger-new" --out "$RUNNER_TEMP/out" --run "$RUN" --wait 480 --artifact "$ARTIFACT"
+      - name: Report
+        if: always()
+        run: cat "$RUNNER_TEMP"/out/submit.md "$RUNNER_TEMP"/out/collect.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+      - name: Keep the ledger
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: model-read-ledger-${{ github.run_id }}
+          path: ${{ runner.temp }}/ledger-new
+          if-no-files-found: ignore
+          overwrite: true
+          retention-days: 90
+      - name: Keep the outcome
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: model-read-part-${{ inputs.part }}-${{ github.run_id }}
           path: ${{ runner.temp }}/out
           if-no-files-found: ignore
           retention-days: 90

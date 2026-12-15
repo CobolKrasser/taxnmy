@@ -1,4 +1,5 @@
-"""The model reading of TAX-102 (tools/modelread.py) and its workflow. No test reaches the API."""
+"""The proof of the model reading of TAX-102 (tools/modelread.py). No test reaches the API.
+The workflow model-read now runs the full reading: tests/test_modelreading.py."""
 
 import argparse
 import csv
@@ -262,58 +263,6 @@ class ReadTest(unittest.TestCase):
         self.assertGreaterEqual(worst, 40_000 * 10 / 1e6 + 10_000 * 2 / 1e6)
         self.assertLess(2 * modelread.worst_case(12_000, modelread.MAX_TOKENS, modelread.MODEL, prices),
                         modelread.CEILING, "two blocks of the proof fit under the ceiling")
-
-
-class WorkflowTest(unittest.TestCase):
-    def setUp(self):
-        self.text = (REPO / ".github/workflows/model-read.yml").read_text()
-        self.wf = yaml.safe_load(self.text)
-
-    def test_started_by_hand_from_main_only(self):
-        on = self.wf.get("on", self.wf.get(True))
-        self.assertEqual(set(on), {"workflow_dispatch"})
-        inputs = on["workflow_dispatch"]["inputs"]
-        self.assertFalse(inputs["live"]["default"])
-        self.assertFalse(inputs["count"]["default"])
-        self.assertEqual(inputs["blocks"]["default"], "05 07")
-        self.assertEqual(set(inputs), {"live", "count", "blocks"}, "the data commit is not an input")
-        data = [s for s in self.wf["jobs"]["estimate"]["steps"] if s.get("with", {}).get("path") == "data"]
-        self.assertRegex(data[0]["with"]["ref"], r"^[0-9a-f]{40}$")
-        for name, job in self.wf["jobs"].items():
-            self.assertTrue(job["if"].startswith("github.ref == 'refs/heads/main'"), name)
-
-    def test_the_brakes(self):
-        self.assertEqual(self.wf["concurrency"]["cancel-in-progress"], True)
-        for name, job in self.wf["jobs"].items():
-            self.assertLessEqual(job["timeout-minutes"], 15, name)
-        read = self.wf["jobs"]["read"]
-        self.assertEqual(read["concurrency"], {"group": "referee-judge", "cancel-in-progress": False})
-        self.assertEqual(self.wf["permissions"], {"contents": "read"})
-
-    def test_the_key_is_only_in_the_job_with_the_environment(self):
-        estimate, read = self.wf["jobs"]["estimate"], self.wf["jobs"]["read"]
-        self.assertNotIn("environment", estimate)
-        self.assertNotIn("secrets.", json.dumps(estimate))
-        self.assertEqual(read["environment"], "referee")
-        with_key = [s for s in read["steps"] if "secrets." in json.dumps(s)]
-        self.assertEqual([s["name"] for s in with_key], ["Read"])
-        self.assertEqual(with_key[0]["env"]["ANTHROPIC_API_KEY"], "${{ secrets.ANTHROPIC_API_KEY }}")
-        self.assertNotIn("ANTHROPIC_API_KEY", with_key[0]["run"])
-
-    def test_no_batch_no_wait_and_nothing_written_to_the_repository(self):
-        self.assertNotIn("batch", self.text.replace("no batch", ""))
-        self.assertNotIn("sleep", self.text)
-        self.assertNotIn("git push", self.text)
-        self.assertNotIn("git commit", self.text)
-        for job in self.wf["jobs"].values():
-            for step in job["steps"]:
-                if "actions/checkout" in step.get("uses", ""):
-                    self.assertIs(step["with"]["persist-credentials"], False)
-                self.assertNotRegex(step.get("run", ""), r"\$\{\{")
-                if "setup-python" in step.get("uses", ""):
-                    self.assertNotIn("cache", step.get("with", {}), "no cache: the jobs read another ref or artifacts")
-        keep = [s for s in self.wf["jobs"]["read"]["steps"] if "upload-artifact" in s.get("uses", "")]
-        self.assertEqual(len(keep), 1)
 
 
 if __name__ == "__main__":
