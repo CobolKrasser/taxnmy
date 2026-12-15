@@ -1,4 +1,6 @@
 name: model-read
+# The name of each run in the list of runs: the story, the part and whether it sends.
+run-name: "TAX-102 model-read ${{ inputs.part == 'all' && 'alle delen' || format('deel {0}', inputs.part) }} (${{ inputs.live && inputs.part != 'all' && 'live' || 'droog' }})"
 
 # The full model reading of TAX-102 (tools/modelreading.py): 184 blocks of 400 products, cut from
 # products/ at a fixed commit, in ten parts. One start reads one part as a Message Batch. Started by

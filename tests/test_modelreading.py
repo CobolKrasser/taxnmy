@@ -295,6 +295,13 @@ class WorkflowTest(unittest.TestCase):
             self.assertTrue(job["if"].startswith("github.ref == 'refs/heads/main'"), name)
         self.assertIn("inputs.live && inputs.part != 'all'", self.wf["jobs"]["read"]["if"])
 
+    def test_each_run_is_named_after_the_story_the_part_and_the_mode(self):
+        name = self.wf["run-name"]
+        self.assertTrue(name.startswith("TAX-102 model-read "), name)
+        self.assertIn("inputs.part", name)
+        self.assertIn("inputs.live && inputs.part != 'all' && 'live' || 'droog'", name)
+        self.assertNotIn("$", name.replace("${{", ""), "no amounts in the name")
+
     def test_the_brakes(self):
         self.assertNotIn("concurrency", self.wf, "no cancel over the whole workflow: it could cut a batch loose")
         for name, job in self.wf["jobs"].items():
