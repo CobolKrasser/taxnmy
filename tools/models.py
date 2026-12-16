@@ -14,6 +14,7 @@ product and the model.
 Usage:
     python tools/models.py resolve NAME [NAME ...]          where a key, alias or model address leads
     python tools/models.py convert PLAN [--write] [--root ROOT]
+    python tools/models.py variant PLAN [--write] [--root ROOT]
     python tools/models.py fills [--root ROOT]               the lookup of every fill tool, per earlier key
 
 PLAN is a CSV file with a semicolon and the header `key;product;mark`: per loose product file the key of the
@@ -28,6 +29,7 @@ the conversion stops before it writes anything. No network, no AI, no keys.
 from __future__ import annotations
 
 import argparse
+import copy
 import csv
 import sys
 from dataclasses import dataclass
@@ -315,6 +317,113 @@ def convert(root: Path, plan: dict[str, list[tuple[str, str]]], write: bool = Fa
     return rows
 
 
+class Variant:
+    """A model that is a variant of another model: it leaves its product, and its keys become aliases of that
+    model. The plan is a CSV file with a semicolon and the header `key;product;basis`, and optionally `into`: an
+    earlier key of the model, its product, the mark of the model it is a variant of, and the product of that model
+    when it is another one. Its identifiers go with it (a code stands once in a product, TK4). Its pages go to the
+    free page field of that model; a page that finds no free field is reported, as are versions and other
+    fields (its lifecycle) that differ."""
+
+    @staticmethod
+    def read(path: Path) -> list[tuple[str, str, str, str]]:
+        with path.open(encoding="utf-8", newline="") as f:
+            return [(r["key"].strip(), r["product"].strip(), r["basis"].strip(),
+                     (r.get("into") or r["product"]).strip())
+                    for r in csv.DictReader(f, delimiter=";")]
+
+    @staticmethod
+    def find(data: dict, key: str) -> int:
+        for i, m in enumerate(data.get("models") or []):
+            if key in (m.get("aliases") or []):
+                return i
+        raise ConvertError(f"{key}: no model of {data['key']} has this key")
+
+    @staticmethod
+    def basis(data: dict, mark: str) -> dict:
+        for m in data.get("models") or []:
+            if part(m["mark"]) == part(mark):
+                return m
+        raise ConvertError(f"{data['key']}: no model {mark!r}")
+
+
+def make_variant(products: dict[str, dict], key: str, product: str, basis: str, into: str | None = None) -> dict:
+    """Make the model with the earlier key `key` a variant of the model `basis` (of `into`, or of its own product).
+    `products` maps a product key to its data and is changed in place. Returns what did not fit: the pages and the
+    versions and other fields of the variant that its basis does not carry."""
+    into = into or product
+    src, dst = products[product], products[into]
+    for field in SAME:
+        if src.get(field) != dst.get(field):
+            raise ConvertError(f"{key}: {field} {src.get(field)!r} is not that of {into} ({dst.get(field)!r})")
+    i = Variant.find(src, key)
+    target = Variant.basis(dst, basis)
+    if target is src["models"][i]:
+        raise ConvertError(f"{key}: a model is no variant of itself")
+    model = src["models"].pop(i)
+    if len(src["models"]) < 2:
+        raise ConvertError(f"{product}: one model is no model; a product with one model has no `models`")
+    names = model.get("aliases") or []
+    target["aliases"] = [*(target.get("aliases") or []), *(a for a in names if a not in (target.get("aliases") or []))]
+    if into != product:
+        src["aliases"] = [a for a in src.get("aliases") or [] if a not in names]
+    dst["aliases"] = [*(dst.get("aliases") or []), *(a for a in names if a not in (dst.get("aliases") or []))]
+    have = {code_of(x) for x in [*(dst.get("identifiers") or []), *(m for t in dst["models"]
+                                                                       for m in t.get("identifiers") or [])]}
+    moved = [x for x in model.get("identifiers") or [] if code_of(x) not in have]
+    if moved:
+        target["identifiers"] = [*(target.get("identifiers") or []), *moved]
+    left = {"pages": [], "versions": None, "lifecycle": None}
+    for field in ("source", "second_source"):
+        page = model.get(field)
+        if not page or page in (target.get("source"), target.get("second_source")):
+            continue
+        if not target.get("second_source"):
+            target["second_source"] = page
+        else:
+            left["pages"].append(page)
+    if model.get("versions") and model["versions"] != target.get("versions"):
+        left["versions"] = model["versions"]
+    def rest(m):
+        return {f: v for f, v in m.items() if f not in ("mark", "name", "aliases", "identifiers", *URLS, "versions")}
+    life = rest(model)
+    if life != rest(target):
+        left["lifecycle"] = life
+    return left
+
+
+def variants(root: Path, plan: list[tuple[str, str, str, str]], write: bool = False) -> list[dict]:
+    """Apply a plan of variants; one report row per variant. Nothing is written unless every row applies and no
+    identifier or alias is lost."""
+    products: dict[str, dict] = {}
+
+    def read(key):
+        if key not in products:
+            path = root / "products" / f"{key}.yaml"
+            if not path.is_file():
+                raise ConvertError(f"{key}: no file {path.relative_to(root)}")
+            products[key] = yaml.safe_load(path.read_text(encoding="utf-8"))
+        return products[key]
+
+    rows = []
+    for key, product, basis, into in plan:
+        before = [copy.deepcopy(read(product))] + ([copy.deepcopy(read(into))] if into != product else [])
+        left = make_variant(products, key, product, basis, into)
+        after = {"identifiers": [], "aliases": [], "models": [m for k in {product, into} for m in products[k]["models"]]}
+        after["identifiers"] = [x for k in {product, into} for x in products[k].get("identifiers") or []]
+        after["aliases"] = [a for k in {product, into} for a in [k, *(products[k].get("aliases") or [])]]
+        gone = lost(before, after)
+        if gone["identifiers"] or gone["aliases"]:
+            raise ConvertError(f"{key}: making it a variant would lose {gone}")
+        rows.append({"key": key, "product": into, "model": basis, "pages_left": len(left["pages"]),
+                     "pages": " ".join(left["pages"]), "versions_differ": int(bool(left["versions"])),
+                     "lifecycle_differs": int(left["lifecycle"] is not None)})
+    if write:
+        for key, data in products.items():
+            (root / "products" / f"{key}.yaml").write_text(dump(data), encoding="utf-8")
+    return rows
+
+
 def earlier_keys(root: Path) -> list[tuple[str, str, str, str]]:
     """(earlier key, product key, publisher, name of the model) for every earlier key of a model in the dataset."""
     out = []
@@ -391,6 +500,10 @@ def main(argv: list[str]) -> int:
     c.add_argument("plan")
     c.add_argument("--write", action="store_true")
     c.add_argument("--root", default=str(REPO))
+    v = sub.add_parser("variant")
+    v.add_argument("plan")
+    v.add_argument("--write", action="store_true")
+    v.add_argument("--root", default=str(REPO))
     f = sub.add_parser("fills")
     f.add_argument("--root", default=str(REPO))
     args = p.parse_args(argv[1:])
@@ -406,6 +519,16 @@ def main(argv: list[str]) -> int:
         for name in args.names:
             hit = index.resolve(name)
             print(f"{name}: {hit if hit else 'not in TAXNMY'}")
+        return 0
+    if args.command == "variant":
+        try:
+            rows = variants(root, Variant.read(Path(args.plan)), args.write)
+        except ConvertError as exc:
+            print(f"not changed: {exc}", file=sys.stderr)
+            return 1
+        for row in rows:
+            print(";".join(f"{k}={v}" for k, v in row.items()))
+        print(f"{len(rows)} variants; pages left: {sum(r['pages_left'] for r in rows)}" + ("" if args.write else " (dry)"))
         return 0
     try:
         rows = convert(root, read_plan(Path(args.plan)), args.write, read_names(Path(args.plan)))
