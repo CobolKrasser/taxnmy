@@ -41,15 +41,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-5-10-1-fhd
-- mark: '7.0'
-  name: G Pad 7.0
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - lg/g-pad-7-0
-  - lg/gpad-7-0
 - mark: '8.0'
   name: G Pad 8.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -58,6 +49,9 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-8-0
+  - lg/g-pad-10-1
+  - lg/g-pad-7-0
+  - lg/gpad-7-0
 - mark: '8.3'
   name: G Pad 8.3
   source: https://wiki.lineageos.org/devices/v500/
@@ -202,14 +196,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/gpad-x-10-1
-- mark: '10.1'
-  name: G Pad 10.1
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - lg/g-pad-10-1
 - mark: Ⅱ 10.1
   name: G Pad Ⅱ 10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv

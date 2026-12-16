@@ -121,8 +121,15 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-j1-mini
+- mark: J1 mini prime
+  name: Galaxy J1 mini prime
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
   - samsung/galaxy-j1-mini-prime
-  second_source: https://endoflife.date/samsung-mobile
 - mark: J1 Nxt
   name: Galaxy J1 Nxt
   source: https://endoflife.date/samsung-mobile
