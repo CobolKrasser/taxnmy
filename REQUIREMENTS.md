@@ -29,12 +29,12 @@ workflows.
 | --- | --- |
 | TP1 | A product is something that can receive updates, and of which a source publishes the versions, or of which the publisher says itself that it gets updates. It carries the names as a source writes them: the publisher, the product and, where it is another name than the publisher's, the brand. |
 | TP2 | A product has one kind: device, operating system or software. |
-| TP3 | A product gets a key of its own if it has an update stream of its own, or can be affected by a vulnerability on its own. Otherwise it is a variant of an existing product. |
-| TP4 | A version is the text a source publishes about this product. Within a product a version is unique. Firmware is the version of a device. |
+| TP3 | A product carries one or more models. A model is an edition of the product that has an update stream of its own, or can be affected by a vulnerability on its own. An edition that is neither is a variant. |
+| TP4 | A version is the text a source publishes about this product. Within a model a version is unique. Firmware is the version of a device. |
 | TP5 | The publisher is whoever publishes the updates, under a name in the Latin script that the publisher uses itself, without its legal form. |
 | TP7 | The AI models of a provider are together one product, with the model names as versions. |
 | TP8 | A product has no required parent. |
-| TP9 | TAXNMY records only this about a product: the names, the kind, the sources and the identifiers. No instances, specifications, prices or composition. |
+| TP9 | TAXNMY records only this about a product: the names, the kind, the models, the sources and the identifiers. No instances, specifications, prices or composition. |
 | TP10 | A product is archived only on a proposal to do so. |
 
 TP6 is decided but not yet in force; see below.
@@ -46,7 +46,7 @@ TP6 is decided but not yet in force; see below.
 | TK1 | How a product is recorded is described unambiguously and generically. The key is simple and readable. |
 | TK2 | The key has the form `brand/product@version` and is derived with the writing rule from the names as the source writes them. The brand is the publisher, unless the product carries another brand. |
 | TK3 | A product has one key. It never changes and is never reused, unless a maintainer has taken the product out. An earlier or other name becomes an alias. |
-| TK4 | An identifier (such as CPE and purl) is a property of a product, with a source of its own. |
+| TK4 | An identifier (such as CPE and purl) is a property of a product or of a model, with a source of its own. |
 
 ## TE — Evidence
 

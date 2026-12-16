@@ -32,8 +32,8 @@ the AI. A code that another register gave a product is an **identifier**.
 | software | what is not a device and not an operating system |
 | version | the text a source publishes about this product (TP4) |
 | firmware | the version of a device. Is not a kind |
-| update stream | the series of versions a publisher publishes for one product |
-| product of its own | a product that meets TP3 |
+| model | an edition of a product that has an update stream of its own (TP3); in the schema `models` |
+| update stream | the series of versions a publisher publishes for one model |
 | variant | an edition without an update stream of its own: colour, size, region, bundle |
 | service | software that runs at a provider |
 | managed service | a service in which the consumer chooses and upgrades the version (TP6) |
@@ -49,8 +49,8 @@ the AI. A code that another register gave a product is an **identifier**.
 | --- | --- |
 | key | `brand/product`, with `@version` after it to point to one version. The brand is the publisher, unless the product carries another brand |
 | writing rule | the fixed steps that turn a name into a part of the key ([README](README.md#the-writing-rule)) |
-| alias | an earlier or other key of the same product |
-| identifier | a code that another register gave the product: CPE, purl, GTIN, winget package identifier, Homebrew token |
+| alias | an earlier or other key of the same product or model |
+| identifier | a code that another register gave the product or model: CPE, purl, GTIN, winget package identifier, Homebrew token |
 | duplicate | a proposal of a product that is already in TAXNMY |
 | signal | an indication that two products may be the same. Does not reject; the referee decides |
 
@@ -61,7 +61,7 @@ the AI. A code that another register gave a product is an **identifier**.
 | source | a web address where a value can be read |
 | provenance | the source with a value |
 | product source | the page where the name and the kind of the product are; in the schema `source`, and a second such page in `second_source` |
-| versions source | the page where the versions of the product are published; in the schema `versions.source` |
+| versions source | the page where the versions of the product or of one model are published; in the schema `versions.source` |
 | publisher source | the page where the publisher or the brand uses its name; in the schema `source` |
 | machine-readable source | a file the publisher publishes for programs and not for people, in a fixed format: an update catalog, AppStream metadata, CSAF; in the schema `machine_sources` |
 | reliable source | a source of which the publisher wrote the value itself (TE3) |

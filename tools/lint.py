@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), a star in the name of any product (TP3, a signal, TAX-100), and a name that starts with the brand of its publisher (rule 8 of the fill, an error; a signal when the name is only the brand, TAX-101).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), a star in the name of any product (TP3, a signal, TAX-100), and a name that starts with the brand of its publisher (rule 8 of the fill, an error; a signal when the name is only the brand, TAX-101), and the models of a product: one mark per model, a source on a model of software, and an earlier key of a model that stands also at its product (TP3, TAX-102).
 
 Usage: python tools/lint.py [ROOT] [--changed FILE [--base REV]]
 
@@ -35,6 +35,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import address  # noqa: E402
 import guard  # noqa: E402
 import keyrule  # noqa: E402
+import models  # noqa: E402
 import parents  # noqa: E402
 import sites  # noqa: E402
 
@@ -160,7 +161,14 @@ def _region_problem(regions) -> str:
     return ""
 
 
+MODEL_VERSIONS = ("needs its own versions source (TP3, TP4): `source`, the page where the versions of this model are "
+                  "published, or `published: false` with `updates`, or, for a device of the first fill, `assumed: true` "
+                  "with `listed`; nothing else")
+
+
 def _one_of(where: str, rec: Record) -> str:
+    if re.fullmatch(r"models/\d+/versions", where):
+        return MODEL_VERSIONS
     if where == "versions":
         versions = rec.data.get("versions")
         if isinstance(versions, dict) and "regions" in versions and ("assumed" in versions or "listed" in versions):
@@ -476,6 +484,47 @@ def check_regions(rec: Record, publishers: dict, findings: list) -> None:
                                     "itself (TAX-80)"))
 
 
+def check_models(rec: Record, findings: list) -> None:
+    """TP3 (TAX-102): the models of a product. Two models do not carry one mark (compared by its key part); a
+    model of software or of an operating system names its own source; an earlier key of a model stands also in
+    the aliases of the product, so that every lookup and every fill round finds the product; one alias points to
+    one model. A model without its own versions source is refused by the schema."""
+    data = rec.data
+    own = set(data.get("aliases") or [])
+    marks: dict = {}
+    pointed: dict = {}
+    for i, model in enumerate(data.get("models") or []):
+        mark = model["mark"]
+        try:
+            mpart = models.part(mark)
+        except keyrule.KeyRuleError as exc:
+            _s2(rec, findings, ("models", i, "mark"), [f"models/{i}: mark {mark!r}: {exc}"])
+            continue
+        problems = keyrule.part_problems(mpart, "model part")
+        _s2(rec, findings, ("models", i, "mark"), [f"models/{i}: {p}" for p in problems])
+        if mpart in marks:
+            findings.append(Finding(rec.file, rec.line("models", i, "mark"), "TP3",
+                                    f"models/{i}: mark {mark!r} is also the mark of model {marks[mpart]} "
+                                    f"({models.address(data['key'], mark)}); two models of one product do not carry one mark"))
+        marks.setdefault(mpart, i)
+        if data["kind"] in ("software", "operating-system") and not model.get("source"):
+            findings.append(Finding(rec.file, rec.line("models", i), "TE1",
+                                    f"models/{i}: model {mark!r} of {data['kind']} has no `source`; a model of software or "
+                                    "of an operating system names the page where its name can be read"))
+        for j, alias in enumerate(model.get("aliases") or []):
+            _s2(rec, findings, ("models", i, "aliases", j), keyrule.key_problems(alias))
+            if alias not in own:
+                findings.append(Finding(rec.file, rec.line("models", i, "aliases", j), "TK3",
+                                        f"models/{i}: alias {alias!r} of model {mark!r} is no alias of the product; an "
+                                        "earlier key of a model stands also in the product's `aliases`, or a lookup "
+                                        "of it does not find the product"))
+            if alias in pointed:
+                findings.append(Finding(rec.file, rec.line("models", i, "aliases", j), "TK3",
+                                        f"models/{i}: alias {alias!r} also points to model {pointed[alias]!r}; an alias "
+                                        "points to one model"))
+            pointed.setdefault(alias, mark)
+
+
 def check_product(rec: Record, publishers: set, findings: list) -> None:
     key, name, publisher = rec.data["key"], rec.data["name"], rec.data["publisher"]
     check_trademark(rec, findings)
@@ -610,10 +659,13 @@ def check_unique_all(records: list, kind: str, findings: list, wanted) -> None:
 
     codes: dict[tuple, list] = {}
     for rec in records:
-        for i, ident in enumerate(rec.data.get("identifiers", [])):
-            for field, norm in (("purl", _norm_purl), ("cpe", _norm_cpe), ("gtin", _norm_gtin), ("winget", str.lower), ("homebrew", str.lower), ("lvfs", str.lower), ("endoflife", str), ("ordernumber", str.upper), ("matter", str.upper), ("cve", _norm_cve)):
-                if field in ident:
-                    codes.setdefault((field, norm(ident[field])), []).append((rec, ("identifiers", i, field)))
+        # The identifiers of the product and of its models (TK4, TAX-102).
+        places = [((), rec.data)] + [(("models", j), m) for j, m in enumerate(rec.data.get("models") or [])]
+        for at, holder in places:
+            for i, ident in enumerate(holder.get("identifiers") or []):
+                for field, norm in (("purl", _norm_purl), ("cpe", _norm_cpe), ("gtin", _norm_gtin), ("winget", str.lower), ("homebrew", str.lower), ("lvfs", str.lower), ("endoflife", str), ("ordernumber", str.upper), ("matter", str.upper), ("cve", _norm_cve)):
+                    if field in ident:
+                        codes.setdefault((field, norm(ident[field])), []).append((rec, at + ("identifiers", i, field)))
     for (field, value), hits in sorted(codes.items()):
         if len({h[0].file for h in hits}) < 2:
             continue
@@ -790,6 +842,8 @@ class Dataset:
                 check_pattern(rec, findings)
                 check_second_source(rec, findings)
                 check_addresses(rec, findings)
+                if rec.data.get("models"):
+                    check_models(rec, findings)
                 if report is not None:  # a new or changed product; the dataset as a whole has been judged (TAX-98)
                     check_variant(rec, findings)
                     if before.get(rec.file) != rec.data["name"]:  # a new name, or a name that changed

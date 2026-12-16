@@ -79,6 +79,14 @@ identifiers:                         # optional; each code with its own source
       product: Example and Example Pro
     source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/0xxx/CVE-2025-0001.json
 aliases: []
+# models:                            # optional, two or more (TP3); see Models in the README
+#   - mark: Android                  # what sets the model apart, as the publisher writes it
+#     name: Firefox for Android      # optional: the whole name as the source writes it
+#     source: https://...            # required for software and operating systems
+#     versions:
+#       source: https://...          # its own versions source
+#     identifiers: []                # codes of this one model
+#     aliases: [mozilla/firefox-for-android]   # earlier keys; each also in the product's aliases
 ```
 
 - `source` is the page where the name and kind of the product can be read.
@@ -97,9 +105,10 @@ aliases: []
 ## How to propose a product
 
 1. **Check that it does not exist yet.** Search `products/` for the key, the aliases and the codes.
-2. **Check that it is a product of its own:** it has its own update stream, or it can be affected
-   by a vulnerability on its own. A colour, region or packaging variant is not a product of its
-   own.
+2. **Check whether it is a product or a model of one (TP3):** an edition with its own update
+   stream, or that can be affected by a vulnerability on its own, of a product that is already in
+   TAXNMY, is a model of that product (README, Models). A colour, region or packaging variant is
+   neither: it is an alias.
 3. **Find the publisher:** whoever publishes the updates. Add `publishers/<publisher>.yaml` if the
    file does not exist yet. A new publisher is taken in on its own evidence: its own site, where
    the product is to be had or where its versions are published (rule TV4). If another page names

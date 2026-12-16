@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/CobolKrasser/taxnmy/schema/product.schema.json",
   "title": "TAXNMY product",
-  "version": "4.4.0",
-  "description": "One product that can receive updates. Stored as products/<brand>/<product>.yaml; the brand is the publisher, unless the product carries another brand (`brand`). The form of the key (rule TK2) and uniqueness (rule TK3) are checked by tools/lint.py, not by this schema. A product has no parent field: software does not need a parent product.",
+  "version": "4.5.0",
+  "description": "One product that can receive updates. Stored as products/<brand>/<product>.yaml; the brand is the publisher, unless the product carries another brand (`brand`). The form of the key (rule TK2) and uniqueness (rule TK3) are checked by tools/lint.py, not by this schema. A product has no parent field: software does not need a parent product. A product with two or more models carries them in `models` (TP3).",
   "type": "object",
   "additionalProperties": false,
   "required": ["key", "publisher", "name", "kind", "source", "versions"],
@@ -90,10 +90,16 @@
       "items": { "$ref": "#/$defs/identifier" }
     },
     "aliases": {
-      "description": "Earlier or other keys of this product.",
+      "description": "Earlier or other keys of this product and of its models. An earlier key of a model stands here and in the `aliases` of that model, so that whoever looks up a key finds the product, and the model with it.",
       "type": "array",
       "uniqueItems": true,
       "items": { "$ref": "#/$defs/alias" }
+    },
+    "models": {
+      "description": "The models of this product (TP3): editions with an update stream of their own, or that can be affected by a vulnerability on their own. At least two: a product with one model has no `models`. A model is designated by the key of the product and the key part of its mark, brand/product/model (tools/models.py). The `versions` and `identifiers` of the product itself are those that hold for the product as a whole, or for the edition that carries the bare name.",
+      "type": "array",
+      "minItems": 2,
+      "items": { "$ref": "#/$defs/model" }
     },
     "archived": {
       "description": "The publisher has ended the product: it gets no more updates (rule TP10). Set only by a change that proposes it. The product keeps its key and its aliases.",
@@ -106,6 +112,79 @@
   },
   "not": { "required": ["archived", "resumed"] },
   "$defs": {
+    "model": {
+      "description": "One model of a product (TP3). Two models of one product do not carry the same mark; that, and what else the schema cannot see, is checked by tools/lint.py.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mark", "versions"],
+      "properties": {
+        "mark": {
+          "description": "What sets this model apart within its product, as the publisher writes it: Android, ESR, 10th generation, 2022. Its key part (the writing rule) designates the model.",
+          "$ref": "#/$defs/name"
+        },
+        "name": {
+          "description": "Optional: the whole name of the model as the source writes it, such as Firefox for Android or iPad (10th generation).",
+          "$ref": "#/$defs/name"
+        },
+        "source": {
+          "description": "The page where the name of the model can be read. Required on a model of software or of an operating system (tools/lint.py); a model of a device without it has the source of its product.",
+          "$ref": "#/$defs/url"
+        },
+        "second_source": {
+          "description": "Optional: a second page where the name of the model can be read.",
+          "$ref": "#/$defs/url"
+        },
+        "versions": {
+          "description": "Where the versions of this model are published: its own versions source (TP4). The same three forms as the versions of a product, without `regions`.",
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["source"],
+              "properties": { "source": { "$ref": "#/$defs/url" } }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["published", "updates"],
+              "properties": {
+                "published": { "const": false },
+                "updates": { "$ref": "#/$defs/url" }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["assumed", "listed"],
+              "properties": {
+                "assumed": { "const": true },
+                "listed": { "$ref": "#/$defs/url" }
+              }
+            }
+          ]
+        },
+        "identifiers": {
+          "description": "Codes of this one model, each with its own source. A code that a source uses for the whole product stands at the product (TK4).",
+          "type": "array",
+          "items": { "$ref": "#/$defs/identifier" }
+        },
+        "aliases": {
+          "description": "Earlier or other keys of this model. Each stands also in the `aliases` of its product (tools/lint.py).",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/alias" }
+        },
+        "archived": {
+          "description": "The publisher has ended this model: it gets no more updates (TP10).",
+          "$ref": "#/$defs/lifecycle"
+        },
+        "resumed": {
+          "description": "The publisher took up an archived model again (TP10). It replaces `archived`.",
+          "$ref": "#/$defs/lifecycle"
+        }
+      },
+      "not": { "required": ["archived", "resumed"] }
+    },
     "regions": {
       "description": "The regions of this product that get updates of their own (TP3, TAX-80). A regional edition of a model is not a product of its own. Each region carries its name as the source writes it (such as EEA or Global) and a page of the publisher itself on which it says that the region gets updates of its own (TE1). One page that names several regions is the source of each of them.",
       "type": "array",
