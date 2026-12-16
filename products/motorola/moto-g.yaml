@@ -541,8 +541,13 @@ models:
   aliases:
   - motorola/moto-g10
   - motorola/moto-g-10
+- mark: g10 power
+  name: moto g10 power
+  source: https://wiki.lineageos.org/devices/capri/variant2/
+  versions:
+    source: https://wiki.lineageos.org/devices/capri/variant2/
+  aliases:
   - motorola/moto-g10-power
-  second_source: https://wiki.lineageos.org/devices/capri/variant2/
 - mark: G13
   name: Moto G13
   source: https://endoflife.date/motorola-mobility
@@ -612,9 +617,14 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-g24
+- mark: G24 Power
+  name: Moto G24 Power
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
   - motorola/moto-g24-power
   - motorola-mobility/moto-g24-power
-  second_source: https://endoflife.date/motorola-mobility
 - mark: g3 turbo
   name: moto g3 turbo
   source: https://wiki.lineageos.org/devices/merlin/
@@ -801,14 +811,15 @@ models:
   aliases:
   - motorola/moto-g7
   - motorola/moto-g-7
+- mark: g7 play
+  name: moto g7 play
+  source: https://wiki.lineageos.org/devices/channel/
+  versions:
+    source: https://wiki.lineageos.org/devices/channel/
+  aliases:
   - motorola/moto-g7-play
   - motorola/moto-g-7-optimo-xt1952dl
   - motorola/moto-g-7-play
-  - motorola/moto-g7-power
-  - motorola/moto-g-7-optimo-maxx-xt1955dl
-  - motorola/moto-g-7-power
-  - motorola/moto-g-7-supra
-  second_source: https://wiki.lineageos.org/devices/channel/
 - mark: g7 plus
   name: moto g7 plus
   source: https://wiki.lineageos.org/devices/lake/
@@ -817,6 +828,16 @@ models:
   aliases:
   - motorola/moto-g7-plus
   - motorola/moto-g-7-plus
+- mark: g7 power
+  name: moto g7 power
+  source: https://wiki.lineageos.org/devices/ocean/
+  versions:
+    source: https://wiki.lineageos.org/devices/ocean/
+  aliases:
+  - motorola/moto-g7-power
+  - motorola/moto-g-7-optimo-maxx-xt1955dl
+  - motorola/moto-g-7-power
+  - motorola/moto-g-7-supra
 - mark: G72
   name: Moto G72
   source: https://endoflife.date/motorola-mobility
@@ -859,10 +880,21 @@ models:
   aliases:
   - motorola/moto-g9
   - motorola/moto-g-9
+- mark: g9 play
+  name: moto g9 play
+  source: https://wiki.lineageos.org/devices/guamp/variant1/
+  versions:
+    source: https://wiki.lineageos.org/devices/guamp/variant1/
+  aliases:
   - motorola/moto-g9-play
   - motorola/moto-g-9-play
+- mark: g9 power
+  name: moto g9 power
+  source: https://wiki.lineageos.org/devices/cebu/
+  versions:
+    source: https://wiki.lineageos.org/devices/cebu/variant1/
+  aliases:
   - motorola/moto-g9-power
   - motorola/lenovo-k12-pro
   - motorola/lenovo-xt2091-7
   - motorola/moto-g-9-power
-  second_source: https://wiki.lineageos.org/devices/guamp/variant1/

@@ -463,9 +463,6 @@ models:
   aliases:
   - samsung/galaxy-s4
   - samsung/galaxy-s4-duos
-  - samsung/galaxy-s4-gt-i9505-sgh-i337m-sgh-m919-v
-  - samsung/galaxy-s4-sch-r970-sph-l720
-  second_source: https://wiki.lineageos.org/devices/jfltexx/
 - mark: S4 Active
   name: Galaxy S4 Active
   source: https://wiki.lineageos.org/devices/jactivelte/
@@ -485,6 +482,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s4_mini&resultsPerPage=1
   aliases:
   - samsung/galaxy-s4-mini
+- mark: S4 (SCH-R970, SPH-L720)
+  name: Galaxy S4 (SCH-R970, SPH-L720)
+  source: https://wiki.lineageos.org/devices/jfltespr/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/jfltespr/
+  aliases:
+  - samsung/galaxy-s4-sch-r970-sph-l720
 - mark: S4 Zoom
   name: Galaxy S4 Zoom
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -708,3 +713,11 @@ models:
   aliases:
   - samsung/galaxy-s9
   - samsung/galaxy-s9-plus
+- mark: S4 (GT-I9505, SGH-I337M, SGH-M919/V)
+  name: Galaxy S4 (GT-I9505, SGH-I337M, SGH-M919/V)
+  source: https://wiki.lineageos.org/devices/jfltexx/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/jfltexx/
+  aliases:
+  - samsung/galaxy-s4-gt-i9505-sgh-i337m-sgh-m919-v

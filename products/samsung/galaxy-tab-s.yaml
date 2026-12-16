@@ -264,11 +264,6 @@ models:
   aliases:
   - samsung/galaxy-tab-s9
   - samsung/galaxy-tab-s9-5g
-  - samsung/galaxy-tab-s9-plus
-  - samsung/galaxy-tab-s9-plus-5g
-  - samsung/galaxy-tab-s9-ultra
-  - samsung/galaxy-tab-s9-ultra-5g
-  second_source: https://endoflife.date/samsung-galaxy-tab
 - mark: S9 FE
   name: Galaxy Tab S9 FE
   source: https://endoflife.date/samsung-galaxy-tab
@@ -279,3 +274,19 @@ models:
   - samsung/galaxy-tab-s9-fe-5g
   - samsung/galaxy-tab-s9-fe-plus
   - samsung/galaxy-tab-s9-fe-plus-5g
+- mark: S9+
+  name: Galaxy Tab S9+
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-s9-plus
+  - samsung/galaxy-tab-s9-plus-5g
+- mark: S9 Ultra
+  name: Galaxy Tab S9 Ultra
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-s9-ultra
+  - samsung/galaxy-tab-s9-ultra-5g
