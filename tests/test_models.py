@@ -97,9 +97,34 @@ class SchemaAndLintTest(unittest.TestCase):
 
     def test_a_model_with_a_wrong_versions_form(self):
         data = converted()
-        data["models"][0]["versions"] = {"regions": [{"name": "EU", "source": "https://www.mozilla.org/"}]}
+        data["models"][0]["versions"] = {"page": "https://www.mozilla.org/"}
         found = self.errors(data)
         self.assertIn("its own versions source", " ".join(f.message for f in found))
+
+    def test_a_model_with_regions(self):
+        data = converted()
+        data["models"][0]["versions"]["regions"] = [{"name": "EU", "source": "https://www.mozilla.org/"}]
+        found = self.errors(data)
+        self.assertEqual(len(found), 1, found)
+        self.assertIn("a model has no regions", found[0].message)
+
+    def test_a_code_at_the_product_and_at_a_model(self):
+        data = converted()
+        data["models"][0]["identifiers"].append(dict(PRODUCT["identifiers"][0]))
+        found = self.errors(data)
+        self.assertEqual([f.rule for f in found], ["TK4"], found)
+        self.assertIn("within one product a code stands once", found[0].message)
+
+    def test_a_code_at_two_models(self):
+        data = converted()
+        data["models"][1]["identifiers"] = [dict(ANDROID["identifiers"][0], source="https://www.mozilla.org/ios")]
+        found = self.errors(data)
+        self.assertEqual([f.rule for f in found], ["TK4"], found)
+
+    def test_a_code_written_otherwise_at_two_models(self):
+        data = converted()
+        data["models"][1]["identifiers"] = [{"purl": "pkg:generic/Firefox-Android", "source": "https://www.mozilla.org/"}]
+        self.assertEqual([f.rule for f in self.errors(data)], ["TK4"])
 
     def test_two_models_with_one_mark(self):
         data = converted()
@@ -219,6 +244,48 @@ class ConvertTest(unittest.TestCase):
         models.convert(root.path, plan, write=True)
         self.assertEqual([p.name for p in (root.path / "products/mozilla").iterdir()], ["firefox.yaml"])
         self.assertEqual([f for f in lint.lint(root.path, REPO / "schema") if f.level == "error"], [])
+
+
+class NewProductTest(unittest.TestCase):
+    """A conversion that makes the product, and a code that two models share."""
+
+    def setUp(self):
+        self.a = dict(copy.deepcopy(ANDROID), kind="device", identifiers=[{"cpe": "cpe:2.3:h:mozilla:phone", "source": "https://a.example.org/"}])
+        self.b = dict(copy.deepcopy(IOS), kind="device", identifiers=[{"cpe": "cpe:2.3:h:mozilla:phone", "source": "https://b.example.org/"}])
+
+    def test_a_new_product_takes_the_sources_of_its_models(self):
+        product = models.new_product("mozilla/phone", "Phone", [self.a, self.b, dict(self.b, key="mozilla/x")])
+        self.assertEqual(product["source"], IOS["source"])  # the most used first
+        self.assertEqual(product["second_source"], ANDROID["source"])
+        self.assertEqual(product["versions"], IOS["versions"])
+        self.assertEqual((product["kind"], product["publisher"], product["name"]), ("device", "mozilla", "Phone"))
+
+    def test_a_code_at_two_models_goes_to_the_product_once(self):
+        after = models.merge(models.new_product("mozilla/phone", "Phone", [self.a, self.b]),
+                             [(self.a, "Android"), (self.b, "iOS")])
+        self.assertEqual(after["identifiers"], [self.a["identifiers"][0]])
+        self.assertTrue(all("identifiers" not in m for m in after["models"]))
+        self.assertEqual(models.lost([self.a, self.b], after)["identifiers"], 0)
+
+    def test_a_code_the_product_carries_leaves_the_model(self):
+        product = copy.deepcopy(PRODUCT)
+        android = dict(copy.deepcopy(ANDROID), identifiers=[dict(PRODUCT["identifiers"][0], source="https://x.example.org/")])
+        after = models.merge(product, [(android, "Android"), (copy.deepcopy(IOS), "iOS")])
+        self.assertEqual(after["identifiers"], PRODUCT["identifiers"])
+        self.assertNotIn("identifiers", after["models"][0])
+
+    def test_convert_makes_the_product_from_the_plan(self):
+        root = Root(self)
+        for d in (self.a, self.b):
+            root.put(f"products/{d['key']}.yaml", d)
+        plan = root.path / "plan.csv"
+        plan.write_text("key;product_key;product_name;mark\nmozilla/firefox-for-android;mozilla/phone;Phone;Android\n"
+                        "mozilla/firefox-for-ios;mozilla/phone;Phone;iOS\n", encoding="utf-8")
+        rows = models.convert(root.path, models.read_plan(plan), True, models.read_names(plan))
+        self.assertEqual((rows[0]["new"], rows[0]["models"]), (1, 2))
+        self.assertEqual([p.name for p in (root.path / "products/mozilla").iterdir()], ["phone.yaml"])
+        self.assertEqual([f for f in lint.lint(root.path, REPO / "schema") if f.level == "error"], [])
+        self.assertEqual({k: v for k, v in models.fills(root.path).items() if v}, {})
 
 
 class FillToolsTest(unittest.TestCase):
