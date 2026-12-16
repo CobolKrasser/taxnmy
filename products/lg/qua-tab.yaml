@@ -1,0 +1,28 @@
+key: lg/qua-tab
+publisher: lg
+name: Qua tab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lg/qua-tab-px
+- lg/qua-tab-pz
+models:
+- mark: PX
+  name: Qua tab PX
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/qua-tab-px
+- mark: PZ
+  name: Qua tab PZ
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/qua-tab-pz

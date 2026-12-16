@@ -6,4 +6,29 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- motorola/milestone2
+- motorola/milestone3
+models:
+- mark: 1st gen
+  name: Milestone (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Milestone2
+  name: Milestone2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/milestone2
+- mark: MILESTONE3
+  name: MILESTONE3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/milestone3

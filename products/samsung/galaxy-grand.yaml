@@ -6,4 +6,100 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- samsung/galaxy-grand-duos
+- samsung/galaxy-grand-max
+- samsung/galaxy-grand-neo
+- samsung/galaxy-grand-neo-plus
+- samsung/galaxy-grand-prime
+- samsung/galaxy-grand-prime-duos-tv
+- samsung/galaxy-grand-prime-plus
+- samsung/galaxy-grand-prime-pro
+- samsung/galaxy-grand2
+- samsung/galaxy-grand-2-duos
+models:
+- mark: 1st gen
+  name: Galaxy Grand (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Duos
+  name: Galaxy Grand Duos
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-grand-duos
+- mark: Max
+  name: Galaxy Grand Max
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-grand-max
+- mark: Neo
+  name: Galaxy Grand Neo
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-grand-neo
+- mark: Neo Plus
+  name: Galaxy Grand Neo Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-grand-neo-plus
+- mark: Prime
+  name: Galaxy Grand Prime
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-grand-prime
+- mark: Prime Duos TV
+  name: Galaxy Grand Prime Duos TV
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-grand-prime-duos-tv
+- mark: Prime Plus
+  name: Galaxy Grand Prime Plus
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-grand-prime-plus
+- mark: Prime Pro
+  name: Galaxy Grand Prime Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-grand-prime-pro
+- mark: Grand2
+  name: Galaxy Grand2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  second_source: https://wiki.lineageos.org/devices/ms013g/
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-grand2
+  - samsung/galaxy-grand-2-duos

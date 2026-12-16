@@ -1,0 +1,28 @@
+key: motorola/moto-tab
+publisher: motorola
+name: moto tab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- motorola/moto-tab-g20
+- motorola/moto-tab-g70
+models:
+- mark: g20
+  name: moto tab g20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/moto-tab-g20
+- mark: g70
+  name: Moto Tab g70
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/moto-tab-g70

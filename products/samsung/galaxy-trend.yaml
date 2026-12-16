@@ -6,4 +6,56 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- samsung/galaxy-trend-duos
+- samsung/galaxy-trend-lite
+- samsung/galaxy-trend-plus
+- samsung/galaxy-trend2
+- samsung/galaxy-trend3
+models:
+- mark: 1st gen
+  name: Galaxy Trend (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Duos
+  name: Galaxy Trend Duos
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-trend-duos
+- mark: Lite
+  name: Galaxy Trend Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-trend-lite
+- mark: Plus
+  name: Galaxy Trend Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-trend-plus
+- mark: Trend2
+  name: Galaxy Trend2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-trend2
+- mark: Trend3
+  name: Galaxy Trend3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-trend3

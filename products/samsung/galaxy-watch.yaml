@@ -5,9 +5,140 @@ kind: device
 source: https://endoflife.date/samsung-galaxy-watch
 versions:
   source: https://endoflife.date/samsung-galaxy-watch
+archived:
+  source: https://endoflife.date/samsung-galaxy-watch
 identifiers:
 - cpe: cpe:2.3:h:samsung:galaxy_watch
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch&resultsPerPage=1
-aliases: []
-archived:
+aliases:
+- samsung/galaxy-watch-fe
+- samsung/galaxy-watch3
+- samsung/galaxy-watch4
+- samsung/galaxy-watch4-classic
+- samsung/galaxy-watch5
+- samsung/galaxy-watch5-pro
+- samsung/galaxy-watch6
+- samsung/galaxy-watch6-classic
+- samsung/galaxy-watch7
+- samsung/galaxy-watch8
+- samsung/galaxy-watch8-classic
+- samsung/galaxy-watch9
+models:
+- mark: 1st gen
+  name: Galaxy Watch (1st gen)
   source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+- mark: FE
+  name: Galaxy Watch FE
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch_fe
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_fe&resultsPerPage=1
+  aliases:
+  - samsung/galaxy-watch-fe
+- mark: Watch3
+  name: Galaxy Watch3
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch_3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_3&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/samsung-galaxy-watch
+  aliases:
+  - samsung/galaxy-watch3
+- mark: Watch4
+  name: Galaxy Watch4
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch_4
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_4&resultsPerPage=1
+  aliases:
+  - samsung/galaxy-watch4
+- mark: Watch4 Classic
+  name: Galaxy Watch4 Classic
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch_4_classic
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_4_classic&resultsPerPage=1
+  aliases:
+  - samsung/galaxy-watch4-classic
+- mark: Watch5
+  name: Galaxy Watch5
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch_5
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_5&resultsPerPage=1
+  aliases:
+  - samsung/galaxy-watch5
+- mark: Watch5 Pro
+  name: Galaxy Watch5 Pro
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch_5_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_5_pro&resultsPerPage=1
+  aliases:
+  - samsung/galaxy-watch5-pro
+- mark: Watch6
+  name: Galaxy Watch6
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch_6
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_6&resultsPerPage=1
+  aliases:
+  - samsung/galaxy-watch6
+- mark: Watch6 Classic
+  name: Galaxy Watch6 Classic
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch_6_classic
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_6_classic&resultsPerPage=1
+  aliases:
+  - samsung/galaxy-watch6-classic
+- mark: Watch7
+  name: Galaxy Watch7
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch_7
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_7&resultsPerPage=1
+  aliases:
+  - samsung/galaxy-watch7
+- mark: Watch8
+  name: Galaxy Watch8
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  aliases:
+  - samsung/galaxy-watch8
+- mark: Watch8 Classic
+  name: Galaxy Watch8 Classic
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  aliases:
+  - samsung/galaxy-watch8-classic
+- mark: Watch9
+  name: Galaxy Watch9
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  aliases:
+  - samsung/galaxy-watch9

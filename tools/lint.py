@@ -166,8 +166,16 @@ MODEL_VERSIONS = ("needs its own versions source (TP3, TP4): `source`, the page 
                   "with `listed`; nothing else")
 
 
+MODEL_REGIONS = ("carries `regions`; a model has no regions: a regional edition of a model is a variant, an alias "
+                 "(TP3). Remove `regions` from the versions of the model")
+
+
 def _one_of(where: str, rec: Record) -> str:
     if re.fullmatch(r"models/\d+/versions", where):
+        i = int(where.split("/")[1])
+        model = (rec.data.get("models") or [{}])[i] if i < len(rec.data.get("models") or []) else {}
+        if isinstance(model, dict) and isinstance(model.get("versions"), dict) and "regions" in model["versions"]:
+            return MODEL_REGIONS
         return MODEL_VERSIONS
     if where == "versions":
         versions = rec.data.get("versions")
@@ -523,6 +531,34 @@ def check_models(rec: Record, findings: list) -> None:
                                         f"models/{i}: alias {alias!r} also points to model {pointed[alias]!r}; an alias "
                                         "points to one model"))
             pointed.setdefault(alias, mark)
+    check_model_codes(rec, findings)
+
+
+def _code(ident: dict) -> tuple | None:
+    """(field, normalized value) of an identifier, as TK4 compares them, or None."""
+    for field, norm in CODE_FIELDS:
+        if field in ident:
+            return field, norm(ident[field])
+    return None
+
+
+def check_model_codes(rec: Record, findings: list) -> None:
+    """TK4 (TAX-102): within one product a code stands once, at the product or at one model. A code at the
+    product and at a model, or at two models, is refused: a code of the whole product stands at the product."""
+    seen: dict = {}
+    places = [(("identifiers",), "the product", rec.data)]
+    places += [(("models", j, "identifiers"), f"model {m.get('mark')!r}", m) for j, m in enumerate(rec.data.get("models") or [])]
+    for at, who, holder in places:
+        for i, ident in enumerate(holder.get("identifiers") or []):
+            code = _code(ident) if isinstance(ident, dict) else None
+            if code is None:
+                continue
+            if code in seen and seen[code] != who:
+                findings.append(Finding(rec.file, rec.line(*at, i), "TK4",
+                                        f"{code[0]} {code[1]!r} of {who} also stands at {seen[code]}; within one product a "
+                                        "code stands once: at the product when it is a code of the whole product, else at "
+                                        "the one model it names"))
+            seen.setdefault(code, who)
 
 
 def check_product(rec: Record, publishers: set, findings: list) -> None:
@@ -584,6 +620,11 @@ def _norm_cve(name) -> str:
     if not isinstance(name, dict):
         return str(name)
     return f"{str(name.get('vendor', '')).casefold()}: {str(name.get('product', '')).casefold()}"
+
+
+# The codes TK4 compares, each with the form in which two codes count as the same.
+CODE_FIELDS = (("purl", _norm_purl), ("cpe", _norm_cpe), ("gtin", _norm_gtin), ("winget", str.lower), ("homebrew", str.lower),
+               ("lvfs", str.lower), ("endoflife", str), ("ordernumber", str.upper), ("matter", str.upper), ("cve", _norm_cve))
 
 
 def check_unique(records: list, kind: str, findings: list, report: set | None = None) -> None:
@@ -663,7 +704,7 @@ def check_unique_all(records: list, kind: str, findings: list, wanted) -> None:
         places = [((), rec.data)] + [(("models", j), m) for j, m in enumerate(rec.data.get("models") or [])]
         for at, holder in places:
             for i, ident in enumerate(holder.get("identifiers") or []):
-                for field, norm in (("purl", _norm_purl), ("cpe", _norm_cpe), ("gtin", _norm_gtin), ("winget", str.lower), ("homebrew", str.lower), ("lvfs", str.lower), ("endoflife", str), ("ordernumber", str.upper), ("matter", str.upper), ("cve", _norm_cve)):
+                for field, norm in CODE_FIELDS:
                     if field in ident:
                         codes.setdefault((field, norm(ident[field])), []).append((rec, at + ("identifiers", i, field)))
     for (field, value), hits in sorted(codes.items()):

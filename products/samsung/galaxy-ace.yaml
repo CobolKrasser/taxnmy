@@ -6,4 +6,144 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- samsung/galaxy-ace-4
+- samsung/galaxy-ace4
+- samsung/galaxy-ace-4-lite
+- samsung/galaxy-ace4-lite
+- samsung/galaxy-ace-advance
+- samsung/galaxy-ace-duos
+- samsung/galaxy-ace-nxt
+- samsung/galaxy-ace-plus
+- samsung/galaxy-ace-q
+- samsung/galaxy-ace-style
+- samsung/galaxy-ace2
+- samsung/galaxy-ace2-x
+- samsung/galaxy-ace3
+- samsung/galaxy-ace3-duos
+- samsung/galaxy-ace3-duos-tv
+- samsung/galaxy-ace4-neo
+models:
+- mark: 1st gen
+  name: Galaxy Ace (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: '4'
+  name: Galaxy Ace 4
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-ace-4
+  - samsung/galaxy-ace4
+- mark: 4 Lite
+  name: Galaxy Ace 4 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-ace-4-lite
+  - samsung/galaxy-ace4-lite
+- mark: Advance
+  name: Galaxy Ace Advance
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-ace-advance
+- mark: Duos
+  name: Galaxy Ace Duos
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-ace-duos
+- mark: NXT
+  name: Galaxy Ace NXT
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-ace-nxt
+- mark: Plus
+  name: Galaxy Ace Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-ace-plus
+- mark: Q
+  name: Galaxy Ace Q
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-ace-q
+- mark: Style
+  name: Galaxy Ace Style
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-ace-style
+- mark: Ace2
+  name: Galaxy Ace2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-ace2
+- mark: Ace2 X
+  name: Galaxy Ace2 X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-ace2-x
+- mark: Ace3
+  name: Galaxy Ace3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-ace3
+- mark: Ace3 Duos
+  name: Galaxy Ace3 Duos
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-ace3-duos
+- mark: Ace3 Duos TV
+  name: Galaxy Ace3 Duos TV
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-ace3-duos-tv
+- mark: Ace4 Neo
+  name: Galaxy Ace4 Neo
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-ace4-neo

@@ -1,0 +1,28 @@
+key: lg/g-pro
+publisher: lg
+name: G Pro
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lg/g-pro-lite
+- lg/g-pro2
+models:
+- mark: Lite
+  name: G Pro Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pro-lite
+- mark: Pro2
+  name: G Pro2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pro2

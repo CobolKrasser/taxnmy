@@ -6,4 +6,94 @@ source: https://wiki.lineageos.org/devices/griffin/
 versions:
   assumed: true
   listed: https://wiki.lineageos.org/devices/griffin/
-aliases: []
+aliases:
+- motorola/moto-z-2018
+- motorola/moto-z-droid
+- motorola/moto-z-play
+- motorola/moto-z-play-droid
+- motorola/moto-z2-force
+- motorola/moto-z-2-force
+- motorola/moto-z2-play
+- motorola/moto-z-2-play
+- motorola/moto-z3
+- motorola/moto-z-3
+- motorola/moto-z3-play
+- motorola/moto-z4
+models:
+- mark: 1st gen
+  name: moto z (1st gen)
+  source: https://wiki.lineageos.org/devices/griffin/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/griffin/
+- mark: (2018)
+  name: moto z (2018)
+  source: https://wiki.lineageos.org/devices/nash/
+  versions:
+    source: https://wiki.lineageos.org/devices/nash/variant2/
+  aliases:
+  - motorola/moto-z-2018
+- mark: Droid
+  name: Moto Z Droid
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/moto-z-droid
+- mark: play
+  name: moto z play
+  source: https://wiki.lineageos.org/devices/addison/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/addison/
+  aliases:
+  - motorola/moto-z-play
+- mark: Play Droid
+  name: Moto Z Play Droid
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/moto-z-play-droid
+- mark: z2 force
+  name: moto z2 force
+  source: https://wiki.lineageos.org/devices/nash/variant1/
+  versions:
+    source: https://wiki.lineageos.org/devices/nash/variant1/
+  aliases:
+  - motorola/moto-z2-force
+  - motorola/moto-z-2-force
+- mark: z2 play
+  name: moto z2 play
+  source: https://wiki.lineageos.org/devices/albus/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/albus/
+  aliases:
+  - motorola/moto-z2-play
+  - motorola/moto-z-2-play
+- mark: z3
+  name: moto z3
+  source: https://wiki.lineageos.org/devices/messi/
+  versions:
+    source: https://wiki.lineageos.org/devices/messi/
+  aliases:
+  - motorola/moto-z3
+  - motorola/moto-z-3
+- mark: z3 play
+  name: moto z3 play
+  source: https://wiki.lineageos.org/devices/beckham/
+  versions:
+    source: https://wiki.lineageos.org/devices/beckham/
+  aliases:
+  - motorola/moto-z3-play
+- mark: z4
+  name: moto z4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/moto-z4

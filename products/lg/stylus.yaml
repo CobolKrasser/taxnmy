@@ -1,0 +1,39 @@
+key: lg/stylus
+publisher: lg
+name: Stylus
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lg/stylus-2
+- lg/stylus2
+- lg/stylus2-plus
+- lg/stylus3
+models:
+- mark: '2'
+  name: Stylus 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/stylus-2
+  - lg/stylus2
+- mark: Stylus2 Plus
+  name: Stylus2 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/stylus2-plus
+- mark: Stylus3
+  name: Stylus3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/stylus3

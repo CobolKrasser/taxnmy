@@ -1,0 +1,28 @@
+key: vivo/xplay
+publisher: vivo
+name: Xplay
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- vivo/xplay5a
+- vivo/xplay6
+models:
+- mark: Xplay5A
+  name: Xplay5A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/xplay5a
+- mark: Xplay6
+  name: Xplay6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/xplay6

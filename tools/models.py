@@ -14,9 +14,12 @@ product and the model.
 Usage:
     python tools/models.py resolve NAME [NAME ...]          where a key, alias or model address leads
     python tools/models.py convert PLAN [--write] [--root ROOT]
+    python tools/models.py fills [--root ROOT]               the lookup of every fill tool, per earlier key
 
 PLAN is a CSV file with a semicolon and the header `key;product;mark`: per loose product file the key of the
-product it becomes a model of, and the mark of that model as the publisher writes it. Without --write the
+product it becomes a model of, and the mark of that model as the publisher writes it. With the columns
+`product_key` and `product_name` instead of `product`, a product that has no file yet is made with that name, and
+the sources of its models as its sources. A code at two or more models of one product goes to the product. Without --write the
 conversion is only counted. With --write the product files are rewritten and the loose files removed. The
 report gives, per product, the models and the number of identifiers, aliases and sources lost: always 0, or
 the conversion stops before it writes anything. No network, no AI, no keys.
@@ -153,17 +156,79 @@ def merge(product: dict, loose: list[tuple[dict, str]]) -> dict:
         aliases += [a for a in model["aliases"] if a not in aliases]
     if len(models) < 2:
         raise ConvertError(f"{product['key']}: one model is no model; a product with one model has no `models`")
-    order = [k for k in out if k != "models"]
+    identifiers = shared_codes(list(product.get("identifiers") or []), models)
+    order = [k for k in out if k not in ("models", "aliases", "identifiers")]
     result = {k: out[k] for k in order}
+    if identifiers:
+        result["identifiers"] = identifiers
     result["aliases"] = aliases
     result["models"] = models
     return result
 
 
+def code_of(ident) -> tuple | None:
+    """(field, value) of an identifier in the form in which the lint compares codes (TK4)."""
+    import lint  # the lint loads this module; its form of a code is the one that counts
+    return lint._code(ident) if isinstance(ident, dict) else None
+
+
+def shared_codes(own: list, models: list) -> list:
+    """The identifiers of the product after a conversion (TK4): a code stands once in a product. A code the product
+    already carries leaves its models; a code at two or more models goes to the product, once, with the source of
+    its first model. The models are changed in place."""
+    at_product = {code_of(i) for i in own}
+    count: dict = {}
+    for m in models:
+        for code in {code_of(i) for i in m.get("identifiers") or []}:
+            count[code] = count.get(code, 0) + 1
+    moved = set()
+    for m in models:
+        kept = []
+        for ident in m.get("identifiers") or []:
+            code = code_of(ident)
+            if code in at_product:
+                continue
+            if count.get(code, 0) > 1:
+                if code not in moved:
+                    own.append(ident)
+                    moved.add(code)
+                continue
+            kept.append(ident)
+        if kept:
+            m["identifiers"] = kept
+        else:
+            m.pop("identifiers", None)
+    return own
+
+
+def new_product(key: str, name: str, loose: list[dict]) -> dict:
+    """A product that is not in TAXNMY yet, made from the files that become its models: their publisher, brand and
+    kind, and as its sources the sources of its models, the most used first; its versions are those most of its
+    models have. Its identifiers and aliases come from the merge."""
+    first = loose[0]
+
+    def most(values):
+        counts: dict = {}
+        for v in values:
+            counts[v] = counts.get(v, 0) + 1
+        return sorted(counts, key=lambda v: -counts[v])
+
+    pages = most(d["source"] for d in loose if d.get("source"))
+    versions = most(yaml.safe_dump(d["versions"], sort_keys=True) for d in loose if d.get("versions"))
+    out = {"key": key, "publisher": first["publisher"]}
+    if first.get("brand"):
+        out["brand"] = first["brand"]
+    out.update({"name": name, "kind": first["kind"], "source": pages[0]})
+    if len(pages) > 1:
+        out["second_source"] = pages[1]
+    out["versions"] = yaml.safe_load(versions[0])
+    return out
+
+
 def values(data: dict) -> dict[str, list]:
     """What a conversion must not lose, as comparable values: identifiers, aliases and keys, and sources."""
     def idents(d):
-        return [yaml.safe_dump(i, sort_keys=True) for i in d.get("identifiers") or []]
+        return [repr(code_of(i)) for i in d.get("identifiers") or []]
 
     def sources(node, field=""):
         """Every page in a product or model, outside its identifiers and models, with the field it is in."""
@@ -196,17 +261,31 @@ def dump(data: dict) -> str:
 
 
 def read_plan(path: Path) -> dict[str, list[tuple[str, str]]]:
-    """product key -> [(loose key, mark)], in the order of the plan."""
+    """product key -> [(loose key, mark)], in the order of the plan. The key of the product stands in the column
+    `product` or `product_key`."""
     out: dict = {}
     with path.open(encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f, delimiter=";"):
-            out.setdefault(row["product"].strip(), []).append((row["key"].strip(), row["mark"].strip()))
+            product = (row.get("product_key") or row["product"]).strip()
+            out.setdefault(product, []).append((row["key"].strip(), row["mark"].strip()))
     return out
 
 
-def convert(root: Path, plan: dict[str, list[tuple[str, str]]], write: bool = False) -> list[dict]:
-    """Convert per the plan; one report row per product. Nothing is written unless every product converts
-    and loses nothing."""
+def read_names(path: Path) -> dict[str, str]:
+    """product key -> the name of a product that is not in TAXNMY yet (column `product_name`), where the plan
+    gives one."""
+    out: dict = {}
+    with path.open(encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f, delimiter=";"):
+            if (row.get("product_name") or "").strip() and row.get("product_key"):
+                out.setdefault(row["product_key"].strip(), row["product_name"].strip())
+    return out
+
+
+def convert(root: Path, plan: dict[str, list[tuple[str, str]]], write: bool = False,
+            names: dict[str, str] | None = None) -> list[dict]:
+    """Convert per the plan; one report row per product. A product that has no file yet is made when `names`
+    gives its name. Nothing is written unless every product converts and loses nothing."""
     def read(key):
         path = root / "products" / f"{key}.yaml"
         if not path.is_file():
@@ -215,22 +294,91 @@ def convert(root: Path, plan: dict[str, list[tuple[str, str]]], write: bool = Fa
 
     rows, writes = [], []
     for key, items in plan.items():
-        product = read(key)
         loose = [(read(k), mark) for k, mark in items]
+        made = not (root / "products" / f"{key}.yaml").is_file() and key in (names or {})
+        product = new_product(key, names[key], [d for d, _ in loose]) if made else read(key)
         if any(d["key"] == key for d, _ in loose):
             raise ConvertError(f"{key}: a product is no model of itself")
         after = merge(product, loose)
         gone = lost([product] + [d for d, _ in loose], after)
         if any(gone.values()):
             raise ConvertError(f"{key}: the conversion would lose {gone}")
-        rows.append({"product": key, "models": len(after["models"]), **{f"lost_{k}": v for k, v in gone.items()}})
+        rows.append({"product": key, "new": int(made), "models": len(after["models"]),
+                     **{f"lost_{k}": v for k, v in gone.items()}})
         writes.append((key, after, [d["key"] for d, _ in loose]))
     if write:
         for key, after, gone_keys in writes:
+            (root / "products" / f"{key}.yaml").parent.mkdir(parents=True, exist_ok=True)
             (root / "products" / f"{key}.yaml").write_text(dump(after), encoding="utf-8")
             for k in gone_keys:
                 (root / "products" / f"{k}.yaml").unlink()
     return rows
+
+
+def earlier_keys(root: Path) -> list[tuple[str, str, str, str]]:
+    """(earlier key, product key, publisher, name of the model) for every earlier key of a model in the dataset."""
+    out = []
+    for path in sorted((root / "products").glob("*/*.yaml")):
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        for model in data.get("models") or []:
+            for alias in model.get("aliases") or []:
+                out.append((alias, data["key"], data["publisher"], str(model.get("name") or model["mark"])))
+    return out
+
+
+def fills(root: Path) -> dict[str, list[str]]:
+    """Per fill tool, the earlier keys of models that its own lookup finds nowhere in TAXNMY: those a round of that
+    tool would write again as a product of its own. A key the lookup leads to another product (the same name under
+    another brand of the publisher) is not written. For winget, a key counts when the round would take it in. A
+    local check on the whole dataset; the tests check the same on a small one."""
+    import csaf
+    import cveround
+    import endoflife
+    import ev
+    import group
+    import homebrew
+    import importer
+    import winget
+
+    keys = earlier_keys(root)
+    tax = csaf.Tax(root)
+    eol = endoflife.Tax(root, [endoflife.PAGE])
+    evs = ev.Tax(root).keys
+    brew = homebrew.Known(root).owner_of
+    cves = cveround.Data(root).keys
+    index = importer.existing_index(root)
+    groups: dict = {}
+    packages = []
+    for old, _, publisher, name in keys:
+        part_ = old.split("/", 1)[1]
+        packages.append(winget.Package(id=f"{publisher}.{part_}", folder=f"manifests/x/{publisher}/{part_}", version="1",
+                                       publisher=publisher, name=name))
+    try:
+        winget.plan(packages, root)
+    except Exception as exc:  # noqa: BLE001 - a fill tool that cannot run here is reported, not hidden
+        packages = [dict(error=str(exc))]
+    out: dict = {k: [] for k in ("csaf and lvfs", "endoflife", "ev", "homebrew", "cveround", "importer", "group", "winget")}
+    for i, (old, _, publisher, name) in enumerate(keys):
+        if not tax.has(old, name, []):
+            out["csaf and lvfs"].append(old)
+        if not eol.has(old, name, publisher):
+            out["endoflife"].append(old)
+        if not evs.get(old):
+            out["ev"].append(old)
+        if not brew.get(old):
+            out["homebrew"].append(old)
+        if not cves.get(old):
+            out["cveround"].append(old)
+        if not index.get(publisher, {}).get(old.split("/", 1)[1]):
+            out["importer"].append(old)
+        if publisher not in groups:
+            groups[publisher] = {a: e["key"] for e in group.existing_products(root, publisher) for a in [e["key"], *e["aliases"]]}
+        if not groups[publisher].get(old):
+            out["group"].append(old)
+        pkg = packages[i] if i < len(packages) and not isinstance(packages[i], dict) else None
+        if pkg is None or pkg.outcome == "taken-in":
+            out["winget"].append(old)
+    return out
 
 
 def main(argv: list[str]) -> int:
@@ -243,8 +391,16 @@ def main(argv: list[str]) -> int:
     c.add_argument("plan")
     c.add_argument("--write", action="store_true")
     c.add_argument("--root", default=str(REPO))
+    f = sub.add_parser("fills")
+    f.add_argument("--root", default=str(REPO))
     args = p.parse_args(argv[1:])
     root = Path(args.root)
+    if args.command == "fills":
+        found = fills(root)
+        print(f"{len(earlier_keys(root))} earlier keys of models")
+        for tool, missed in found.items():
+            print(f"{tool}: {len(missed)} would be written again as a product of its own" + (f": {', '.join(missed[:10])}" if missed else ""))
+        return 1 if any(found.values()) else 0
     if args.command == "resolve":
         index = Index.of(root)
         for name in args.names:
@@ -252,14 +408,14 @@ def main(argv: list[str]) -> int:
             print(f"{name}: {hit if hit else 'not in TAXNMY'}")
         return 0
     try:
-        rows = convert(root, read_plan(Path(args.plan)), args.write)
+        rows = convert(root, read_plan(Path(args.plan)), args.write, read_names(Path(args.plan)))
     except ConvertError as exc:
         print(f"not converted: {exc}", file=sys.stderr)
         return 1
     for row in rows:
         print(";".join(f"{k}={v}" for k, v in row.items()))
     total = {k: sum(r[k] for r in rows) for k in ("models", "lost_identifiers", "lost_aliases", "lost_sources")}
-    print(f"{len(rows)} products, {total['models']} models; lost: {total['lost_identifiers']} identifiers, "
+    print(f"{len(rows)} products ({sum(r['new'] for r in rows)} new), {total['models']} models; lost: {total['lost_identifiers']} identifiers, "
           f"{total['lost_aliases']} aliases, {total['lost_sources']} sources" + ("" if args.write else " (dry)"))
     return 0
 

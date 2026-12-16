@@ -1,0 +1,33 @@
+key: samsung/exynos-w
+publisher: samsung
+name: Exynos W
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+aliases:
+- samsung/exynos-w1000
+- samsung/exynos-w920
+- samsung/exynos-w930
+models:
+- mark: W1000
+  name: Exynos W1000
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-w1000
+- mark: W920
+  name: Exynos W920
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-w920
+- mark: W930
+  name: Exynos W930
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-w930

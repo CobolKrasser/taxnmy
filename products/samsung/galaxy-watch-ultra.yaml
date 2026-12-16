@@ -8,4 +8,18 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:samsung:galaxy_watch_ultra
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_ultra&resultsPerPage=1
-aliases: []
+aliases:
+- samsung/galaxy-watch-ultra2
+models:
+- mark: 1st gen
+  name: Galaxy Watch Ultra (1st gen)
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+- mark: Ultra2
+  name: Galaxy Watch Ultra2
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  aliases:
+  - samsung/galaxy-watch-ultra2

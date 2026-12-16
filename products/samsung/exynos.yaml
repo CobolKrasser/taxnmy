@@ -8,4 +8,119 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:samsung:exynos
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- samsung/exynos-1080
+- samsung/exynos-1280
+- samsung/exynos-1330
+- samsung/exynos-1380
+- samsung/exynos-1480
+- samsung/exynos-1580
+- samsung/exynos-1680
+- samsung/exynos-2100
+- samsung/exynos-2200
+- samsung/samsung-exynos-2200
+- samsung/exynos-2400
+- samsung/exynos-2500
+- samsung/exynos-2600
+- samsung/exynos-850
+- samsung/exynos-9110
+models:
+- mark: '1080'
+  name: Exynos 1080
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-1080
+- mark: '1280'
+  name: Exynos 1280
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-1280
+- mark: '1330'
+  name: Exynos 1330
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-1330
+- mark: '1380'
+  name: Exynos 1380
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-1380
+- mark: '1480'
+  name: Exynos 1480
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-1480
+- mark: '1580'
+  name: Exynos 1580
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-1580
+- mark: '1680'
+  name: Exynos 1680
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-1680
+- mark: '2100'
+  name: Exynos 2100
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-2100
+- mark: '2200'
+  name: Exynos 2200
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - samsung/exynos-2200
+  - samsung/samsung-exynos-2200
+- mark: '2400'
+  name: Exynos 2400
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-2400
+- mark: '2500'
+  name: Exynos 2500
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-2500
+- mark: '2600'
+  name: Exynos 2600
+  source: https://www.cve.org/CVERecord?id=CVE-2026-48178
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-48178
+  aliases:
+  - samsung/exynos-2600
+- mark: '850'
+  name: Exynos 850
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-850
+- mark: '9110'
+  name: Exynos 9110
+  source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-66364
+  aliases:
+  - samsung/exynos-9110

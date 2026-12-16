@@ -1,0 +1,28 @@
+key: lg/style
+publisher: lg
+name: style
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/style3lm/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lg/style2
+- lg/style3
+models:
+- mark: style2
+  name: style2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/style2
+- mark: Style3
+  name: Style3
+  source: https://wiki.lineageos.org/devices/style3lm/
+  versions:
+    source: https://wiki.lineageos.org/devices/style3lm/
+  aliases:
+  - lg/style3

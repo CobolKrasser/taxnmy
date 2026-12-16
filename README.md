@@ -215,6 +215,16 @@ identifiers, aliases and archive state of its file; its key becomes an alias. Th
 what it would lose and stops before it writes anything when that is more than 0. Without `--write`
 it only counts.
 
+A plan with the columns `product_key` and `product_name` makes a product that has no file yet: it
+takes the publisher, brand and kind of its models, as its sources the sources of its models (the
+most used first), and the versions most of its models have. A code stands once in a product (TK4):
+a code the product carries leaves its models, and a code at two or more models goes to the product,
+once. The lint refuses a code that stands at the product and at a model, or at two models.
+
+`python tools/models.py fills` runs, on the whole dataset, the lookup of every fill tool for every
+earlier key of a model, and lists per fill tool the keys a round would write again as a product of
+its own. Every list must be empty. It runs locally, not in CI.
+
 ### Identifiers
 
 Existing codes are identifiers of a product, each with a source of its own (TK4): purl (without

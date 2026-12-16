@@ -1,0 +1,55 @@
+key: lg/tribute
+publisher: lg
+name: Tribute
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lg/tribute-2
+- lg/tribute-5
+- lg/tribute-dynasty
+- lg/tribute-empire
+- lg/tribute-royal
+models:
+- mark: '2'
+  name: Tribute 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/tribute-2
+- mark: '5'
+  name: Tribute 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/tribute-5
+- mark: Dynasty
+  name: Tribute Dynasty
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/tribute-dynasty
+- mark: Empire
+  name: Tribute Empire
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/tribute-empire
+- mark: Royal
+  name: Tribute Royal
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/tribute-royal

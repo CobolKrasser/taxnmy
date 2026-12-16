@@ -9,4 +9,20 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:samsung:chromebook_plus
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:chromebook_plus&resultsPerPage=1
-aliases: []
+aliases:
+- samsung/chromebook-plus-v2
+models:
+- mark: 1st gen
+  name: Chromebook Plus (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: (V2)
+  name: Chromebook Plus (V2)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/chromebook-plus-v2
