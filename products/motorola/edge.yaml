@@ -101,6 +101,31 @@ aliases:
 - motorola/egde-s
 - motorola/moto-g-100
 - motorola/edge-s30
+- motorola/edge-2022
+- motorola-mobility/motorola-edge-2022
+- motorola/motorola-edge-2022
+- motorola/edge-2023
+- motorola-mobility/motorola-edge-2023
+- motorola/motorola-edge-2023
+- motorola/edge-70-fusion
+- motorola-mobility/motorola-edge-70-fusion
+- motorola/motorola-edge-70-fusion
+- motorola/edge-70-fusion-plus
+- motorola-mobility/motorola-edge-70-fusion-plus
+- motorola/motorola-edge-70-fusion-plus
+- motorola/edge-70-pro
+- motorola-mobility/motorola-edge-70-pro
+- motorola/motorola-edge-70-pro
+- motorola/edge-70-pro-plus
+- motorola-mobility/motorola-edge-70-pro-plus
+- motorola/motorola-edge-70-pro-plus
+- motorola/edge-plus-2022
+- motorola-mobility/motorola-edge-plus-2022
+- motorola/motorola-edge-plus-2022
+- motorola/edge-plus-5g-uw-2022
+- motorola/edge-plus-2023
+- motorola-mobility/motorola-edge-plus-2023
+- motorola/motorola-edge-plus-2023
 models:
 - mark: (2020)
   name: edge (2020)
@@ -428,3 +453,82 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/edge-s30
+- mark: (2022)
+  name: Edge (2022)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/edge-2022
+  - motorola-mobility/motorola-edge-2022
+  - motorola/motorola-edge-2022
+- mark: (2023)
+  name: Edge (2023)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/edge-2023
+  - motorola-mobility/motorola-edge-2023
+  - motorola/motorola-edge-2023
+- mark: 70 fusion
+  name: edge 70 fusion
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/edge-70-fusion
+  - motorola-mobility/motorola-edge-70-fusion
+  - motorola/motorola-edge-70-fusion
+- mark: 70 fusion+
+  name: edge 70 fusion+
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/edge-70-fusion-plus
+  - motorola-mobility/motorola-edge-70-fusion-plus
+  - motorola/motorola-edge-70-fusion-plus
+- mark: 70 Pro
+  name: edge 70 Pro
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/edge-70-pro
+  - motorola-mobility/motorola-edge-70-pro
+  - motorola/motorola-edge-70-pro
+- mark: 70 Pro+
+  name: edge 70 Pro+
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/edge-70-pro-plus
+  - motorola-mobility/motorola-edge-70-pro-plus
+  - motorola/motorola-edge-70-pro-plus
+- mark: + (2022)
+  name: Edge+ (2022)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/edge-plus-2022
+  - motorola-mobility/motorola-edge-plus-2022
+  - motorola/motorola-edge-plus-2022
+  - motorola/edge-plus-5g-uw-2022
+- mark: + (2023)
+  name: Edge+ (2023)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/edge-plus-2023
+  - motorola-mobility/motorola-edge-plus-2023
+  - motorola/motorola-edge-plus-2023

@@ -63,6 +63,8 @@ aliases:
 - vivo/x9plus
 - vivo/x9s
 - vivo/x9s-plus
+- vivo/x90-pro
+- vivo/x90-pro-plus
 models:
 - mark: X100
   name: X100
@@ -512,3 +514,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x9s-plus
+- mark: X90 Pro
+  name: X90 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/x90-pro
+- mark: X90 Pro+
+  name: X90 Pro+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/x90-pro-plus

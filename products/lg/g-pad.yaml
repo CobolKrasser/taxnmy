@@ -30,6 +30,8 @@ aliases:
 - lg/g-pad-x2-8-0-plus
 - lg/g-padiii-10-1
 - lg/gpad-x-10-1
+- lg/g-pad-10-1
+- lg/g-pad-ii-10-1
 models:
 - mark: 5 10.1 FHD
   name: G Pad 5 10.1 FHD
@@ -200,3 +202,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/gpad-x-10-1
+- mark: '10.1'
+  name: G Pad 10.1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-10-1
+- mark: Ⅱ 10.1
+  name: G Pad Ⅱ 10.1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-ii-10-1

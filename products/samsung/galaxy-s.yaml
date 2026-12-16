@@ -85,6 +85,28 @@ aliases:
 - samsung/galaxy-s7-active
 - samsung/galaxy-s7-edge
 - samsung/galaxy-s8-active
+- samsung/galaxy-s10
+- samsung/galaxy-s10-plus
+- samsung/galaxy-s20
+- samsung/galaxy-s20-plus
+- samsung/galaxy-s22
+- samsung/galaxy-s22-plus
+- samsung/galaxy-s23
+- samsung/galaxy-s23-plus
+- samsung/galaxy-s24
+- samsung/galaxy-s24-plus
+- samsung/galaxy-s25
+- samsung/galaxy-s25-plus
+- samsung/galaxy-s26
+- samsung/galaxy-s26-plus
+- samsung/galaxy-s6-edge
+- samsung/galaxy-s6-edge-usa
+- samsung/galaxy-s6-edge-plus
+- samsung/galaxy-s6-edge-plus-usa
+- samsung/galaxy-s8
+- samsung/galaxy-s8-plus
+- samsung/galaxy-s9
+- samsung/galaxy-s9-plus
 models:
 - mark: 1st gen
   name: Galaxy S (1st gen)
@@ -696,3 +718,180 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s8-active
+- mark: S10
+  name: Galaxy S10
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_s10
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s10&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s10
+- mark: S10+
+  name: Galaxy S10+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s10-plus
+- mark: S20
+  name: Galaxy S20
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_s20
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s20&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s20
+- mark: S20+
+  name: Galaxy S20+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s20-plus
+- mark: S22
+  name: Galaxy S22
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_s22
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s22&resultsPerPage=1
+  aliases:
+  - samsung/galaxy-s22
+- mark: S22+
+  name: Galaxy S22+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s22-plus
+- mark: S23
+  name: Galaxy S23
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s23
+- mark: S23+
+  name: Galaxy S23+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s23-plus
+- mark: S24
+  name: Galaxy S24
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_s24
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s24&resultsPerPage=1
+  aliases:
+  - samsung/galaxy-s24
+- mark: S24+
+  name: Galaxy S24+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s24-plus
+- mark: S25
+  name: Galaxy S25
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s25
+- mark: S25+
+  name: Galaxy S25+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s25-plus
+- mark: S26
+  name: Galaxy S26
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s26
+- mark: S26+
+  name: Galaxy S26+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s26-plus
+- mark: S6 edge
+  name: Galaxy S6 edge
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s6-edge
+  - samsung/galaxy-s6-edge-usa
+- mark: S6 edge+
+  name: Galaxy S6 edge+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s6-edge-plus
+  - samsung/galaxy-s6-edge-plus-usa
+- mark: S8
+  name: Galaxy S8
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_s8
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s8&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s8
+- mark: S8+
+  name: Galaxy S8+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s8-plus
+- mark: S9
+  name: Galaxy S9
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s9
+- mark: S9+
+  name: Galaxy S9+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s9-plus

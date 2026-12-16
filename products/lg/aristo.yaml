@@ -8,6 +8,8 @@ versions:
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
 aliases:
 - lg/aristo-4-plus
+- lg/aristo-3
+- lg/aristo-3-plus
 models:
 - mark: 1st gen
   name: Aristo (1st gen)
@@ -23,3 +25,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/aristo-4-plus
+- mark: '3'
+  name: Aristo 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/aristo-3
+- mark: 3+
+  name: Aristo 3+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/aristo-3-plus

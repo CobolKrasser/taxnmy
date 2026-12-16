@@ -191,13 +191,6 @@ models:
   - oppo/r5
   - oppo/r8106
   - oppo/r5-international
-- mark: R5s
-  name: R5s
-  source: https://wiki.lineageos.org/devices/r5/variant2/
-  versions:
-    assumed: true
-    listed: https://wiki.lineageos.org/devices/r5/variant2/
-  aliases:
   - oppo/r5s
   - oppo/r5s-international
 - mark: R7
@@ -208,6 +201,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/r7
+  - oppo/r7f
+  - oppo/r7c
 - mark: R7 Lite
   name: R7 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -244,22 +239,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/r7-plusm
-- mark: R7c
-  name: R7c
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oppo/r7c
-- mark: R7f
-  name: R7f
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oppo/r7f
 - mark: R7g
   name: R7g
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -392,6 +371,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/r9s
+  - oppo/r9sk
 - mark: R9s Plus
   name: R9s Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -400,14 +380,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/r9s-plus
-- mark: R9sk
-  name: R9sk
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oppo/r9sk
 - mark: R9st
   name: R9st
   source: https://storage.googleapis.com/play_public/supported_devices.csv

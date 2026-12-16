@@ -44,6 +44,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-on5
+  - samsung/galaxy-on5-pro
 - mark: On5(2016)
   name: Galaxy On5(2016)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -52,15 +53,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-on5-2016
-- mark: On5 Pro
-  name: Galaxy On5 Pro
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-on5-pro
 - mark: On6
   name: Galaxy On6
   source: https://endoflife.date/samsung-mobile

@@ -8,4 +8,33 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:microsoft:surface_hub
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- microsoft/surface-hub-2s
+- microsoft/surface-hub-2s-85
+- microsoft/surface-hub-55
+- microsoft/surface-hub-84
+models:
+- mark: (v1)
+  name: Surface Hub (v1)
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  second_source: https://endoflife.date/surface
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - microsoft/surface-hub-55
+  - microsoft/surface-hub-84
+- mark: 2S
+  name: Surface Hub 2S
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  identifiers:
+  - cpe: cpe:2.3:h:microsoft:surface_hub_2s
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_hub_2s&resultsPerPage=1
+  - cpe: cpe:2.3:h:microsoft:surface_hub_2s_85
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_hub_2s_85&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-hub-2s
+  - microsoft/surface-hub-2s-85

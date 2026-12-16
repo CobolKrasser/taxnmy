@@ -35,6 +35,8 @@ aliases:
 - samsung/galaxy-note4
 - samsung/galaxy-note7
 - samsung/galaxy-note8
+- samsung/galaxy-note10
+- samsung/galaxy-note10-plus
 models:
 - mark: 1st gen
   name: Galaxy Note (1st gen)
@@ -254,3 +256,21 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-note8
+- mark: Note10
+  name: Galaxy Note10
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-note10
+- mark: Note10+
+  name: Galaxy Note10+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-note10-plus

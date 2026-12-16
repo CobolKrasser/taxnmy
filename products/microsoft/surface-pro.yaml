@@ -5,7 +5,190 @@ kind: device
 source: https://endoflife.date/surface
 versions:
   source: https://endoflife.date/surface
-identifiers: []
-aliases: []
-archived:
+aliases:
+- microsoft/surface-pro-10-for-business
+- microsoft/surface-pro-10-with-5g-for-business
+- microsoft/surface-pro-11th-edition-snapdragon
+- microsoft/surface-pro-12-inch-1st-edition-snapdragon
+- microsoft/surface-pro-12-inch-2nd-edition-snapdragon
+- microsoft/surface-pro-12th-edition-snapdragon
+- microsoft/surface-pro-2
+- microsoft/surface-pro-3
+- microsoft/surface-pro-4
+- microsoft/surface-pro-5th-gen
+- microsoft/surface-pro-6
+- microsoft/surface-pro-7
+- microsoft/surface-pro-7-plus
+- microsoft/surface-pro-8
+- microsoft/surface-pro-9
+- microsoft/surface-pro-9-arm
+- microsoft/surface-pro-for-business-11th-edition-intel
+- microsoft/surface-pro-for-business-12th-edition-intel
+- microsoft/surface-pro-with-5g-11th-edition-snapdragon
+- microsoft/surface-pro-with-lte-advanced-5th-gen
+models:
+- mark: (1st Gen)
+  name: Surface Pro (1st Gen)
   source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  archived:
+    source: https://endoflife.date/surface
+- mark: 10 for Business
+  name: Surface Pro 10 for Business
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-10-for-business
+- mark: 10 with 5G for Business
+  name: Surface Pro 10 with 5G for Business
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-10-with-5g-for-business
+- mark: 11th Edition (Snapdragon)
+  name: Surface Pro 11th Edition (Snapdragon)
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-11th-edition-snapdragon
+- mark: 12-inch 1st Edition (Snapdragon)
+  name: Surface Pro 12-inch 1st Edition (Snapdragon)
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-12-inch-1st-edition-snapdragon
+- mark: 12-inch 2nd Edition (Snapdragon)
+  name: Surface Pro 12-inch 2nd Edition (Snapdragon)
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-12-inch-2nd-edition-snapdragon
+- mark: 12th Edition (Snapdragon)
+  name: Surface Pro 12th Edition (Snapdragon)
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-12th-edition-snapdragon
+- mark: '2'
+  name: Surface Pro 2
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  identifiers:
+  - cpe: cpe:2.3:h:microsoft:surface_pro_2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_pro_2&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-2
+- mark: '3'
+  name: Surface Pro 3
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  identifiers:
+  - cpe: cpe:2.3:h:microsoft:surface_pro_3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_pro_3&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-3
+- mark: '4'
+  name: Surface Pro 4
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  identifiers:
+  - cpe: cpe:2.3:h:microsoft:surface_pro_4
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_pro_4&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-4
+- mark: (5th gen)
+  name: Surface Pro (5th gen)
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  archived:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-5th-gen
+  - microsoft/surface-pro-with-lte-advanced-5th-gen
+- mark: '6'
+  name: Surface Pro 6
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  identifiers:
+  - cpe: cpe:2.3:h:microsoft:surface_pro_6
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_pro_6&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-6
+- mark: '7'
+  name: Surface Pro 7
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  archived:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-7
+- mark: 7+
+  name: Surface Pro 7+
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-7-plus
+- mark: '8'
+  name: Surface Pro 8
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  identifiers:
+  - cpe: cpe:2.3:h:microsoft:surface_pro_8
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_pro_8&resultsPerPage=1
+  aliases:
+  - microsoft/surface-pro-8
+- mark: '9'
+  name: Surface Pro 9
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  identifiers:
+  - cpe: cpe:2.3:h:microsoft:surface_pro_9
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_pro_9&resultsPerPage=1
+  aliases:
+  - microsoft/surface-pro-9
+  - microsoft/surface-pro-9-arm
+- mark: for Business 11th Edition (Intel)
+  name: Surface Pro for Business 11th Edition (Intel)
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-for-business-11th-edition-intel
+- mark: for Business 12th Edition (Intel)
+  name: Surface Pro for Business 12th Edition (Intel)
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-for-business-12th-edition-intel
+- mark: with 5G 11th Edition (Snapdragon)
+  name: Surface Pro with 5G 11th Edition (Snapdragon)
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-pro-with-5g-11th-edition-snapdragon

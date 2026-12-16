@@ -32,6 +32,8 @@ aliases:
 - oppo/find-x9-ultra
 - oppo/find-x9s
 - oppo/find-x9s-pro
+- oppo/find-x8s
+- oppo/find-x8s-plus
 models:
 - mark: 1st gen
   name: Find X (1st gen)
@@ -214,3 +216,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x9s-pro
+- mark: X8s
+  name: Find X8s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/find-x8s
+- mark: X8s+
+  name: Find X8s+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/find-x8s-plus

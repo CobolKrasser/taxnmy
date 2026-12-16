@@ -66,6 +66,10 @@ aliases:
 - samsung/galaxy-j7-top
 - samsung/galaxy-j7-v
 - samsung/galaxy-j8
+- samsung/galaxy-j4
+- samsung/galaxy-j4-plus
+- samsung/galaxy-j6
+- samsung/galaxy-j6-plus
 models:
 - mark: 1st gen
   name: Galaxy J (1st gen)
@@ -589,3 +593,45 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-j8
+- mark: J4
+  name: Galaxy J4
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_j4
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_j4&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-j4
+- mark: J4+
+  name: Galaxy J4+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-j4-plus
+- mark: J6
+  name: Galaxy J6
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_j6
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_j6&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-j6
+- mark: J6+
+  name: Galaxy J6+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-j6-plus
