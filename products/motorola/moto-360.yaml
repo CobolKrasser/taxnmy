@@ -6,4 +6,29 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- motorola/moto-360-2nd-gen
+- motorola/moto-360-sport
+models:
+- mark: (1st Gen)
+  name: Moto 360 (1st Gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: (2nd Gen)
+  name: Moto 360 (2nd Gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/moto-360-2nd-gen
+- mark: Sport
+  name: Moto 360 Sport
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/moto-360-sport

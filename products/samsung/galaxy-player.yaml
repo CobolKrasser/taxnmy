@@ -6,4 +6,77 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- samsung/galaxy-player-3-6
+- samsung/galaxy-player-4
+- samsung/galaxy-player-4-0
+- samsung/galaxy-player-4-2
+- samsung/galaxy-player-5
+- samsung/galaxy-player-5-8
+- samsung/galaxy-player-50
+- samsung/galaxy-player-70-plus
+models:
+- mark: '3.6'
+  name: Galaxy Player 3.6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-player-3-6
+- mark: '4'
+  name: Galaxy Player 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-player-4
+- mark: '4.0'
+  name: Galaxy Player 4.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-player-4-0
+- mark: '4.2'
+  name: Galaxy Player 4.2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-player-4-2
+- mark: '5'
+  name: Galaxy Player 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-player-5
+- mark: '5.8'
+  name: Galaxy Player 5.8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-player-5-8
+- mark: '50'
+  name: Galaxy Player 50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-player-50
+- mark: 70 Plus
+  name: Galaxy player 70 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-player-70-plus

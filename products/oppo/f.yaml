@@ -1,0 +1,85 @@
+key: oppo/f
+publisher: oppo
+name: F
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- oppo/f11
+- oppo/f11-pro
+- oppo/f17-pro
+- oppo/f19-pro
+- oppo/f1f
+- oppo/f1fw
+- oppo/f1w
+- oppo/f1-international
+- oppo/f7
+- oppo/f9
+models:
+- mark: F11
+  name: F11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/f11
+- mark: F11 Pro
+  name: F11 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:oppo:oppo_f11_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:oppo:oppo_f11_pro&resultsPerPage=1
+  aliases:
+  - oppo/f11-pro
+- mark: F17 Pro
+  name: F17 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:oppo:f17_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:oppo:f17_pro&resultsPerPage=1
+  aliases:
+  - oppo/f17-pro
+- mark: F19 Pro
+  name: F19 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/f19-pro
+- mark: F1f
+  name: F1f
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/f1f
+  - oppo/f1fw
+  - oppo/f1w
+  - oppo/f1-international
+- mark: F7
+  name: F7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/f7
+- mark: F9
+  name: F9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/f9

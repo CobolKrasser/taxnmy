@@ -8,3 +8,37 @@ versions:
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
 aliases:
 - motorola/xt910
+- motorola/droid-razr-hd
+- motorola/droid-razr-i
+- motorola/droid-razr-m
+models:
+- mark: 1st gen
+  name: DROID RAZR (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: HD
+  name: DROID RAZR HD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/droid-razr-hd
+- mark: i
+  name: DROID RAZR i
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/droid-razr-i
+- mark: M
+  name: DROID RAZR M
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/droid-razr-m

@@ -1,0 +1,37 @@
+key: lg/phoenix
+publisher: lg
+name: Phoenix
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lg/phoenix-2
+- lg/phoenix-3
+- lg/phoenix-4
+models:
+- mark: '2'
+  name: Phoenix 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/phoenix-2
+- mark: '3'
+  name: Phoenix 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/phoenix-3
+- mark: '4'
+  name: Phoenix 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/phoenix-4

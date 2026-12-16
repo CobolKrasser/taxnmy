@@ -1,0 +1,202 @@
+key: lg/g-pad
+publisher: lg
+name: G Pad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/v500/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lg/g-pad-5-10-1-fhd
+- lg/g-pad-7-0
+- lg/gpad-7-0
+- lg/g-pad-8-0
+- lg/g-pad-8-3
+- lg/g-pad-8-plus
+- lg/g-pad-f-8-0
+- lg/g-pad-f-8-0-2nd-gen
+- lg/g-pad-f2-8-0
+- lg/g-pad-f7-0
+- lg/g-pad-ii-10-1-fhd
+- lg/g-pad-ii-8-0
+- lg/g-pad-ii-8-3
+- lg/g-pad-iii-8-0
+- lg/g-pad-iii-8-0-fhd
+- lg/g-pad-iv-8-0
+- lg/g-pad-x-8-0
+- lg/g-pad-x-8-3
+- lg/g-pad-x-ii-10-1
+- lg/g-pad-x2-8-0-plus
+- lg/g-padiii-10-1
+- lg/gpad-x-10-1
+models:
+- mark: 5 10.1 FHD
+  name: G Pad 5 10.1 FHD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-5-10-1-fhd
+- mark: '7.0'
+  name: G Pad 7.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-7-0
+  - lg/gpad-7-0
+- mark: '8.0'
+  name: G Pad 8.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-8-0
+- mark: '8.3'
+  name: G Pad 8.3
+  source: https://wiki.lineageos.org/devices/v500/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/v500/
+  aliases:
+  - lg/g-pad-8-3
+- mark: 8+
+  name: G Pad 8+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-8-plus
+- mark: F 8.0
+  name: G Pad F 8.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-f-8-0
+- mark: F 8.0 2nd Gen
+  name: G Pad F 8.0 2nd Gen
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-f-8-0-2nd-gen
+- mark: F2 8.0
+  name: G Pad F2 8.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-f2-8-0
+- mark: F7.0
+  name: G Pad F7.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-f7-0
+- mark: II 10.1 FHD
+  name: G Pad II 10.1 FHD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-ii-10-1-fhd
+- mark: II 8.0
+  name: G Pad II 8.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-ii-8-0
+- mark: II 8.3
+  name: G Pad II 8.3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-ii-8-3
+- mark: III 8.0
+  name: G Pad III 8.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-iii-8-0
+- mark: III 8.0 FHD
+  name: G Pad III 8.0 FHD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-iii-8-0-fhd
+- mark: IV 8.0
+  name: G Pad IV 8.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-iv-8-0
+- mark: X 8.0
+  name: G Pad X 8.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-x-8-0
+- mark: X 8.3
+  name: G Pad X 8.3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-x-8-3
+- mark: X II 10.1
+  name: G Pad X II 10.1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-x-ii-10-1
+- mark: X2 8.0 PLUS
+  name: G Pad X2 8.0 PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-pad-x2-8-0-plus
+- mark: PADⅢ 10.1
+  name: G PADⅢ 10.1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-padiii-10-1
+- mark: X 10.1
+  name: Gpad X 10.1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/gpad-x-10-1

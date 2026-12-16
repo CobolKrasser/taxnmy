@@ -1,0 +1,82 @@
+key: lg/stylo
+publisher: lg
+name: Stylo
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lg/stylo-2
+- lg/stylo-2-plus
+- lg/stylo-2-v
+- lg/stylo-3-plus
+- lg/stylo-4
+- lg/stylo-6
+- lg/stylo-7
+- lg/stylo3
+models:
+- mark: '2'
+  name: Stylo 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/stylo-2
+- mark: 2 Plus
+  name: Stylo 2 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/stylo-2-plus
+- mark: 2 V
+  name: Stylo 2 V
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/stylo-2-v
+- mark: 3 Plus
+  name: Stylo 3 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/stylo-3-plus
+- mark: '4'
+  name: Stylo 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/stylo-4
+- mark: '6'
+  name: Stylo 6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/stylo-6
+- mark: '7'
+  name: Stylo 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/stylo-7
+- mark: Stylo3
+  name: Stylo3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/stylo3

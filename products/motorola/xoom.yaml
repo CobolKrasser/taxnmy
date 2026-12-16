@@ -9,3 +9,32 @@ versions:
 aliases:
 - motorola/mz604
 - motorola/mz605
+- motorola/xoom-2
+- motorola/mz609
+- motorola/mz617
+- motorola/xoom-2-me
+models:
+- mark: 1st gen
+  name: XOOM (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: '2'
+  name: XOOM 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/xoom-2
+  - motorola/mz609
+  - motorola/mz617
+- mark: 2 ME
+  name: XOOM 2 ME
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/xoom-2-me

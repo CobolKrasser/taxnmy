@@ -1,0 +1,116 @@
+key: samsung/galaxy-on
+publisher: samsung
+name: Galaxy On
+kind: device
+source: https://endoflife.date/samsung-mobile
+second_source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  source: https://endoflife.date/samsung-mobile
+aliases:
+- samsung/galaxy-on-max
+- samsung/galaxy-on-nxt
+- samsung/galaxy-on5
+- samsung/galaxy-on5-2016
+- samsung/galaxy-on5-pro
+- samsung/galaxy-on6
+- samsung/galaxy-on7
+- samsung/galaxy-on7-2016
+- samsung/galaxy-on7-prime
+- samsung/galaxy-on7-pro
+- samsung/galaxy-on8
+models:
+- mark: Max
+  name: Galaxy On Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-on-max
+- mark: Nxt
+  name: Galaxy On Nxt
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-on-nxt
+- mark: On5
+  name: Galaxy On5
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-on5
+- mark: On5(2016)
+  name: Galaxy On5(2016)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-on5-2016
+- mark: On5 Pro
+  name: Galaxy On5 Pro
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-on5-pro
+- mark: On6
+  name: Galaxy On6
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-on6
+- mark: On7
+  name: Galaxy On7
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-on7
+- mark: On7 (2016)
+  name: Galaxy On7 (2016)
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-on7-2016
+- mark: On7 Prime
+  name: Galaxy On7 Prime
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-on7-prime
+- mark: On7 Pro
+  name: Galaxy On7 Pro
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-on7-pro
+- mark: On8
+  name: Galaxy On8
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-on8

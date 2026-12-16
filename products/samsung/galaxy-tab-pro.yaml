@@ -1,0 +1,45 @@
+key: samsung/galaxy-tab-pro
+publisher: samsung
+name: Galaxy Tab Pro
+kind: device
+source: https://wiki.lineageos.org/devices/n2awifi/
+second_source: https://endoflife.date/samsung-galaxy-tab
+versions:
+  assumed: true
+  listed: https://wiki.lineageos.org/devices/n2awifi/
+aliases:
+- samsung/galaxy-tab-pro-10-1
+- samsung/galaxy-tap-pro-10-1
+- samsung/galaxy-tab-pro-12-2
+- samsung/galaxy-tab-pro-8-4
+- samsung/galaxy-tap-pro-8-4
+models:
+- mark: '10.1'
+  name: Galaxy Tab PRO 10.1
+  source: https://wiki.lineageos.org/devices/n2awifi/
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/n2awifi/
+  aliases:
+  - samsung/galaxy-tab-pro-10-1
+  - samsung/galaxy-tap-pro-10-1
+- mark: '12.2'
+  name: Galaxy Tab Pro 12.2
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  archived:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-pro-12-2
+- mark: '8.4'
+  name: Galaxy Tab Pro 8.4
+  source: https://wiki.lineageos.org/devices/mondrianwifi/
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/mondrianwifi/
+  aliases:
+  - samsung/galaxy-tab-pro-8-4
+  - samsung/galaxy-tap-pro-8-4

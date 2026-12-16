@@ -1,0 +1,84 @@
+key: samsung/w
+publisher: samsung
+name: W
+kind: device
+source: https://endoflife.date/samsung-mobile
+second_source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  source: https://endoflife.date/samsung-mobile
+aliases:
+- samsung/w2016
+- samsung/w2017
+- samsung/w23
+- samsung/w23-flip
+- samsung/w24
+- samsung/w24-flip
+- samsung/w25
+- samsung/w25-flip
+- samsung/w26
+models:
+- mark: W2016
+  name: W2016
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/w2016
+- mark: W2017
+  name: W2017
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/w2017
+- mark: W23
+  name: W23
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/w23
+- mark: W23 Flip
+  name: W23 Flip
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/w23-flip
+- mark: W24
+  name: W24
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/w24
+- mark: W24 Flip
+  name: W24 Flip
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/w24-flip
+- mark: W25
+  name: W25
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/w25
+- mark: W25 Flip
+  name: W25 Flip
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/w25-flip
+- mark: W26
+  name: W26
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/w26

@@ -6,4 +6,89 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- samsung/galaxy-core-2
+- samsung/galaxy-core2
+- samsung/galaxy-core-ii
+- samsung/galaxy-core-advance
+- samsung/galaxy-core-lite
+- samsung/galaxy-core-max
+- samsung/galaxy-core-max-duos
+- samsung/galaxy-core-plus
+- samsung/galaxy-core-prime
+- samsung/galaxy-core-safe
+models:
+- mark: 1st gen
+  name: Galaxy Core (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: '2'
+  name: Galaxy Core 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  second_source: https://endoflife.date/samsung-mobile
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-core-2
+  - samsung/galaxy-core2
+  - samsung/galaxy-core-ii
+- mark: Advance
+  name: Galaxy Core Advance
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-core-advance
+- mark: Lite
+  name: Galaxy Core Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-core-lite
+- mark: Max
+  name: Galaxy Core Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-core-max
+- mark: Max Duos
+  name: Galaxy Core Max Duos
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-core-max-duos
+- mark: Plus
+  name: Galaxy Core Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-core-plus
+- mark: Prime
+  name: Galaxy Core Prime
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-core-prime
+- mark: Safe
+  name: Galaxy Core Safe
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-core-safe

@@ -1,0 +1,257 @@
+key: lg/g
+publisher: lg
+name: G
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/g2m/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lg/g2
+- lg/g2-international
+- lg/g2-t-mobile
+- lg/g2-mini
+- lg/g3
+- lg/g3-international
+- lg/g3-t-mobile
+- lg/g3-korea
+- lg/g3-a
+- lg/g3-beat
+- lg/g3-cat-6
+- lg/g3-s
+- lg/g3-screen
+- lg/g3-stylus
+- lg/g3-vigor
+- lg/g4
+- lg/g4-international
+- lg/g4-t-mobile
+- lg/g4-beat
+- lg/g4-stylus
+- lg/g4-vigor
+- lg/g4c
+- lg/g4s
+- lg/g5-se
+- lg/g6fit
+- lg/g7-fit
+- lg/g7-one
+- lg/g7-plus-thinq
+- lg/g8-thinq
+- lg/g8-thinq-korea
+- lg/g8s
+- lg/g8s-thinq
+- lg/g8x-thinq
+models:
+- mark: G2
+  name: G2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  second_source: https://wiki.lineageos.org/devices/d802/
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g2
+  - lg/g2-international
+  - lg/g2-t-mobile
+- mark: G2 Mini
+  name: G2 Mini
+  source: https://wiki.lineageos.org/devices/g2m/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/g2m/
+  aliases:
+  - lg/g2-mini
+- mark: G3
+  name: G3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  second_source: https://wiki.lineageos.org/devices/d855/
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:lg:g3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lg:g3&resultsPerPage=1
+  aliases:
+  - lg/g3
+  - lg/g3-international
+  - lg/g3-t-mobile
+  - lg/g3-korea
+- mark: G3 A
+  name: G3 A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g3-a
+- mark: G3 Beat
+  name: G3 Beat
+  source: https://wiki.lineageos.org/devices/jagnm/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/jagnm/
+  aliases:
+  - lg/g3-beat
+- mark: G3 Cat.6
+  name: G3 Cat.6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g3-cat-6
+- mark: G3 S
+  name: G3 S
+  source: https://wiki.lineageos.org/devices/jag3gds/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/jag3gds/
+  aliases:
+  - lg/g3-s
+- mark: G3 Screen
+  name: G3 Screen
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g3-screen
+- mark: G3 Stylus
+  name: G3 Stylus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g3-stylus
+- mark: G3 Vigor
+  name: G3 Vigor
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g3-vigor
+- mark: G4
+  name: G4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  second_source: https://wiki.lineageos.org/devices/h815/
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g4
+  - lg/g4-international
+  - lg/g4-t-mobile
+- mark: G4 Beat
+  name: G4 Beat
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g4-beat
+- mark: G4 Stylus
+  name: G4 Stylus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g4-stylus
+- mark: G4 vigor
+  name: G4 vigor
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g4-vigor
+- mark: G4c
+  name: G4c
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g4c
+- mark: G4s
+  name: G4s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g4s
+- mark: G5 SE
+  name: G5 SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g5-se
+- mark: G6Fit
+  name: G6Fit
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g6fit
+- mark: G7 fit
+  name: G7 fit
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g7-fit
+- mark: G7 One
+  name: G7 One
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g7-one
+- mark: G7+ ThinQ
+  name: G7+ ThinQ
+  source: https://wiki.lineageos.org/devices/judyln/variant2/
+  versions:
+    source: https://wiki.lineageos.org/devices/judyln/variant2/
+  aliases:
+  - lg/g7-plus-thinq
+- mark: G8 ThinQ
+  name: G8 ThinQ
+  source: https://wiki.lineageos.org/devices/alphaplus/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/alphaplus/
+  aliases:
+  - lg/g8-thinq
+  - lg/g8-thinq-korea
+- mark: G8s
+  name: G8s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g8s
+- mark: G8s ThinQ
+  name: G8s ThinQ
+  source: https://wiki.lineageos.org/devices/betalm/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/betalm/
+  aliases:
+  - lg/g8s-thinq
+- mark: G8X ThinQ
+  name: G8X ThinQ
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g8x-thinq

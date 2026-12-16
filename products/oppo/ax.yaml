@@ -1,0 +1,30 @@
+key: oppo/ax
+publisher: oppo
+name: AX
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- oppo/ax5s
+- oppo/ax7
+- oppo/cph1903
+models:
+- mark: AX5s
+  name: AX5s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/ax5s
+- mark: AX7
+  name: AX7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/ax7
+  - oppo/cph1903

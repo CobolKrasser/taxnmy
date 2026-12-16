@@ -1,0 +1,40 @@
+key: lg/nexus
+publisher: lg
+name: Nexus
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lg/nexus-4
+- lg/nexus-5
+- lg/nexus-5x
+models:
+- mark: '4'
+  name: Nexus 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/nexus-4
+- mark: '5'
+  name: Nexus 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:lg:nexus_5
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lg:nexus_5&resultsPerPage=1
+  aliases:
+  - lg/nexus-5
+- mark: 5X
+  name: Nexus 5X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/nexus-5x
