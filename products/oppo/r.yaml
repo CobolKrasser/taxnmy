@@ -76,37 +76,9 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/r11
-- mark: R11 Plus
-  name: R11 Plus
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - oppo/r11-plus
-- mark: R11 Plusk
-  name: R11 Plusk
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - oppo/r11-plusk
-- mark: R11 Pluskt
-  name: R11 Pluskt
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - oppo/r11-pluskt
-- mark: R11 Plust
-  name: R11 Plust
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - oppo/r11-plust
 - mark: R11s
   name: R11s
@@ -195,26 +167,12 @@ models:
   aliases:
   - oppo/r7
   - oppo/r7f
-- mark: R7 Lite
-  name: R7 Lite
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - oppo/r7-lite
   - oppo/r7kf
   - oppo/r7kc
-- mark: R7 Plus
-  name: R7 Plus
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  second_source: https://wiki.lineageos.org/devices/r7plus/
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - oppo/r7-plus
   - oppo/r7-plus-international
+  second_source: https://wiki.lineageos.org/devices/r7plus/
 - mark: R7 Plusf
   name: R7 Plusf
   source: https://storage.googleapis.com/play_public/supported_devices.csv

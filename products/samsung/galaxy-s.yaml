@@ -350,22 +350,6 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s20-fe-2020
-- mark: S20 Ultra
-  name: Galaxy S20 Ultra
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s20-ultra
-- mark: S22 Ultra
-  name: Galaxy S22 Ultra
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s22-ultra
 - mark: S23 FE
   name: Galaxy S23 FE
   source: https://endoflife.date/samsung-mobile
@@ -373,13 +357,6 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s23-fe
-- mark: S23 Ultra
-  name: Galaxy S23 Ultra
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s23-ultra
 - mark: S24 FE
   name: Galaxy S24 FE
   source: https://endoflife.date/samsung-mobile
@@ -394,13 +371,6 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s24-ultra
-- mark: S25 Edge
-  name: Galaxy S25 Edge
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s25-edge
 - mark: S25 FE
   name: Galaxy S25 FE
   source: https://endoflife.date/samsung-mobile
@@ -408,13 +378,6 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s25-fe
-- mark: S25 Ultra
-  name: Galaxy S25 Ultra
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s25-ultra
 - mark: S26 FE
   name: Galaxy S26 FE
   source: https://endoflife.date/samsung-mobile
@@ -499,6 +462,10 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s4&resultsPerPage=1
   aliases:
   - samsung/galaxy-s4
+  - samsung/galaxy-s4-duos
+  - samsung/galaxy-s4-gt-i9505-sgh-i337m-sgh-m919-v
+  - samsung/galaxy-s4-sch-r970-sph-l720
+  second_source: https://wiki.lineageos.org/devices/jfltexx/
 - mark: S4 Active
   name: Galaxy S4 Active
   source: https://wiki.lineageos.org/devices/jactivelte/
@@ -507,22 +474,6 @@ models:
     listed: https://wiki.lineageos.org/devices/jactivelte/
   aliases:
   - samsung/galaxy-s4-active
-- mark: S4 Duos
-  name: Galaxy S4 Duos
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - samsung/galaxy-s4-duos
-- mark: S4 (GT-I9505, SGH-I337M, SGH-M919/V)
-  name: Galaxy S4 (GT-I9505, SGH-I337M, SGH-M919/V)
-  source: https://wiki.lineageos.org/devices/jfltexx/
-  versions:
-    assumed: true
-    listed: https://wiki.lineageos.org/devices/jfltexx/
-  aliases:
-  - samsung/galaxy-s4-gt-i9505-sgh-i337m-sgh-m919-v
 - mark: S4 Mini
   name: Galaxy S4 Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -534,14 +485,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s4_mini&resultsPerPage=1
   aliases:
   - samsung/galaxy-s4-mini
-- mark: S4 (SCH-R970, SPH-L720)
-  name: Galaxy S4 (SCH-R970, SPH-L720)
-  source: https://wiki.lineageos.org/devices/jfltespr/
-  versions:
-    assumed: true
-    listed: https://wiki.lineageos.org/devices/jfltespr/
-  aliases:
-  - samsung/galaxy-s4-sch-r970-sph-l720
 - mark: S4 Zoom
   name: Galaxy S4 Zoom
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -562,27 +505,12 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s5
-- mark: S5 Active
-  name: Galaxy S5 Active
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-s5-active
-- mark: S5 Duos
-  name: Galaxy S5 Duos
-  source: https://endoflife.date/samsung-mobile
-  second_source: https://wiki.lineageos.org/devices/klteduos/
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-s5-duos
   - samsung/galaxy-s5-dual-sim
   - samsung/galaxy-s5-lte-duos-g900fd-md
+  - samsung/galaxy-s5-sport
+  second_source: https://wiki.lineageos.org/devices/klteduos/
 - mark: S5 K Sport
   name: Galaxy S5 K Sport
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -627,15 +555,6 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s5-plus
-- mark: S5 Sport
-  name: Galaxy S5 Sport
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s5-sport
 - mark: S6
   name: Galaxy S6
   source: https://endoflife.date/samsung-mobile
@@ -649,6 +568,12 @@ models:
   aliases:
   - samsung/galaxy-s6
   - samsung/galaxy-s6-usa
+  - samsung/galaxy-s6-duos
+  - samsung/galaxy-s6-edge
+  - samsung/galaxy-s6-edge-usa
+  - samsung/galaxy-s6-edge-plus
+  - samsung/galaxy-s6-edge-plus-usa
+  - samsung/galaxy-s6-edge-plus-duos
 - mark: S6 active
   name: Galaxy S6 active
   source: https://endoflife.date/samsung-mobile
@@ -658,24 +583,6 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s6-active
-- mark: S6 Duos
-  name: Galaxy S6 Duos
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s6-duos
-- mark: S6 edge+ Duos
-  name: Galaxy S6 edge+ Duos
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s6-edge-plus-duos
 - mark: S7
   name: Galaxy S7
   source: https://endoflife.date/samsung-mobile
@@ -684,10 +591,13 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:samsung:galaxy_s7
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s7&resultsPerPage=1
+  - cpe: cpe:2.3:h:samsung:galaxy_s7_edge
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s7_edge&resultsPerPage=1
   archived:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s7
+  - samsung/galaxy-s7-edge
 - mark: S7 active
   name: Galaxy S7 active
   source: https://endoflife.date/samsung-mobile
@@ -697,27 +607,6 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s7-active
-- mark: S7 edge
-  name: Galaxy S7 edge
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  identifiers:
-  - cpe: cpe:2.3:h:samsung:galaxy_s7_edge
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s7_edge&resultsPerPage=1
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s7-edge
-- mark: S8 Active
-  name: Galaxy S8 Active
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s8-active
 - mark: S10
   name: Galaxy S10
   source: https://endoflife.date/samsung-mobile
@@ -730,14 +619,6 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s10
-- mark: S10+
-  name: Galaxy S10+
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-s10-plus
 - mark: S20
   name: Galaxy S20
@@ -751,15 +632,8 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s20
-- mark: S20+
-  name: Galaxy S20+
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-s20-plus
+  - samsung/galaxy-s20-ultra
 - mark: S22
   name: Galaxy S22
   source: https://endoflife.date/samsung-mobile
@@ -770,13 +644,8 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s22&resultsPerPage=1
   aliases:
   - samsung/galaxy-s22
-- mark: S22+
-  name: Galaxy S22+
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-s22-plus
+  - samsung/galaxy-s22-ultra
 - mark: S23
   name: Galaxy S23
   source: https://endoflife.date/samsung-mobile
@@ -784,13 +653,8 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s23
-- mark: S23+
-  name: Galaxy S23+
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-s23-plus
+  - samsung/galaxy-s23-ultra
 - mark: S24
   name: Galaxy S24
   source: https://endoflife.date/samsung-mobile
@@ -801,12 +665,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s24&resultsPerPage=1
   aliases:
   - samsung/galaxy-s24
-- mark: S24+
-  name: Galaxy S24+
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-s24-plus
 - mark: S25
   name: Galaxy S25
@@ -815,13 +673,9 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s25
-- mark: S25+
-  name: Galaxy S25+
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
+  - samsung/galaxy-s25-edge
   - samsung/galaxy-s25-plus
+  - samsung/galaxy-s25-ultra
 - mark: S26
   name: Galaxy S26
   source: https://endoflife.date/samsung-mobile
@@ -829,33 +683,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s26
-- mark: S26+
-  name: Galaxy S26+
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-s26-plus
-- mark: S6 edge
-  name: Galaxy S6 edge
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s6-edge
-  - samsung/galaxy-s6-edge-usa
-- mark: S6 edge+
-  name: Galaxy S6 edge+
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-s6-edge-plus
-  - samsung/galaxy-s6-edge-plus-usa
 - mark: S8
   name: Galaxy S8
   source: https://endoflife.date/samsung-mobile
@@ -868,14 +696,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s8
-- mark: S8+
-  name: Galaxy S8+
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
+  - samsung/galaxy-s8-active
   - samsung/galaxy-s8-plus
 - mark: S9
   name: Galaxy S9
@@ -886,12 +707,4 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s9
-- mark: S9+
-  name: Galaxy S9+
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-s9-plus

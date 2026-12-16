@@ -121,15 +121,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-j1-mini
-- mark: J1 mini prime
-  name: Galaxy J1 mini prime
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-j1-mini-prime
+  second_source: https://endoflife.date/samsung-mobile
 - mark: J1 Nxt
   name: Galaxy J1 Nxt
   source: https://endoflife.date/samsung-mobile
@@ -148,6 +141,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-j2
+  - samsung/galaxy-j2-2017
 - mark: J2 (2016)
   name: Galaxy J2 (2016)
   source: https://endoflife.date/samsung-mobile
@@ -157,15 +151,6 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-j2-2016
-- mark: J2 (2017)
-  name: Galaxy J2 (2017)
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
-  - samsung/galaxy-j2-2017
 - mark: J2 Core
   name: Galaxy J2 Core
   source: https://endoflife.date/samsung-mobile
@@ -175,14 +160,6 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-j2-core
-- mark: J2 Core (2020)
-  name: Galaxy J2 Core (2020)
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-j2-core-2020
 - mark: J2 Prime
   name: Galaxy J2 Prime

@@ -301,6 +301,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-g-8
+  - motorola/moto-g-8-power
 - mark: (8) play
   name: moto g(8) play
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -317,14 +318,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-g-8-plus
-- mark: (8) power
-  name: moto g(8) power
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - motorola/moto-g-8-power
 - mark: (8) power lite
   name: moto g(8) power lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -450,14 +443,6 @@ models:
   aliases:
   - motorola/moto-g-pure
   - motorola-mobility/moto-g-pure
-- mark: Pure (2021)
-  name: Moto G Pure (2021)
-  source: https://endoflife.date/motorola-mobility
-  versions:
-    source: https://endoflife.date/motorola-mobility
-  archived:
-    source: https://endoflife.date/motorola-mobility
-  aliases:
   - motorola/moto-g-pure-2021
   - motorola-mobility/moto-g-pure-2021
 - mark: stylus
@@ -546,12 +531,6 @@ models:
   aliases:
   - motorola/moto-g06
   - motorola-mobility/moto-g06
-- mark: g06 power
-  name: Moto g06 power
-  source: https://endoflife.date/motorola-mobility
-  versions:
-    source: https://endoflife.date/motorola-mobility
-  aliases:
   - motorola/moto-g06-power
   - motorola-mobility/moto-g06-power
 - mark: g10
@@ -562,13 +541,8 @@ models:
   aliases:
   - motorola/moto-g10
   - motorola/moto-g-10
-- mark: g10 power
-  name: moto g10 power
-  source: https://wiki.lineageos.org/devices/capri/variant2/
-  versions:
-    source: https://wiki.lineageos.org/devices/capri/variant2/
-  aliases:
   - motorola/moto-g10-power
+  second_source: https://wiki.lineageos.org/devices/capri/variant2/
 - mark: G13
   name: Moto G13
   source: https://endoflife.date/motorola-mobility
@@ -598,12 +572,6 @@ models:
   aliases:
   - motorola/moto-g15
   - motorola-mobility/moto-g15
-- mark: G15 Power
-  name: Moto G15 Power
-  source: https://endoflife.date/motorola-mobility
-  versions:
-    source: https://endoflife.date/motorola-mobility
-  aliases:
   - motorola/moto-g15-power
   - motorola-mobility/moto-g15-power
 - mark: G17
@@ -614,12 +582,6 @@ models:
   aliases:
   - motorola/moto-g17
   - motorola-mobility/moto-g17
-- mark: G17 Power
-  name: Moto G17 Power
-  source: https://endoflife.date/motorola-mobility
-  versions:
-    source: https://endoflife.date/motorola-mobility
-  aliases:
   - motorola/moto-g17-power
   - motorola-mobility/moto-g17-power
 - mark: G22
@@ -650,14 +612,9 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-g24
-- mark: G24 Power
-  name: Moto G24 Power
-  source: https://endoflife.date/motorola-mobility
-  versions:
-    source: https://endoflife.date/motorola-mobility
-  aliases:
   - motorola/moto-g24-power
   - motorola-mobility/moto-g24-power
+  second_source: https://endoflife.date/motorola-mobility
 - mark: g3 turbo
   name: moto g3 turbo
   source: https://wiki.lineageos.org/devices/merlin/
@@ -702,14 +659,8 @@ models:
   aliases:
   - motorola/moto-g37
   - motorola-mobility/moto-g37
-- mark: g37 M-51G
-  name: moto g37 M-51G
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - motorola/moto-g37-m-51g
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
 - mark: G37 Power
   name: Moto G37 Power
   source: https://endoflife.date/motorola-mobility
@@ -815,12 +766,6 @@ models:
   aliases:
   - motorola/moto-g57
   - motorola-mobility/moto-g57
-- mark: G57 Power
-  name: Moto G57 Power
-  source: https://endoflife.date/motorola-mobility
-  versions:
-    source: https://endoflife.date/motorola-mobility
-  aliases:
   - motorola/moto-g57-power
   - motorola-mobility/moto-g57-power
 - mark: g5s
@@ -856,15 +801,14 @@ models:
   aliases:
   - motorola/moto-g7
   - motorola/moto-g-7
-- mark: g7 play
-  name: moto g7 play
-  source: https://wiki.lineageos.org/devices/channel/
-  versions:
-    source: https://wiki.lineageos.org/devices/channel/
-  aliases:
   - motorola/moto-g7-play
   - motorola/moto-g-7-optimo-xt1952dl
   - motorola/moto-g-7-play
+  - motorola/moto-g7-power
+  - motorola/moto-g-7-optimo-maxx-xt1955dl
+  - motorola/moto-g-7-power
+  - motorola/moto-g-7-supra
+  second_source: https://wiki.lineageos.org/devices/channel/
 - mark: g7 plus
   name: moto g7 plus
   source: https://wiki.lineageos.org/devices/lake/
@@ -873,16 +817,6 @@ models:
   aliases:
   - motorola/moto-g7-plus
   - motorola/moto-g-7-plus
-- mark: g7 power
-  name: moto g7 power
-  source: https://wiki.lineageos.org/devices/ocean/
-  versions:
-    source: https://wiki.lineageos.org/devices/ocean/
-  aliases:
-  - motorola/moto-g7-power
-  - motorola/moto-g-7-optimo-maxx-xt1955dl
-  - motorola/moto-g-7-power
-  - motorola/moto-g-7-supra
 - mark: G72
   name: Moto G72
   source: https://endoflife.date/motorola-mobility
@@ -925,21 +859,10 @@ models:
   aliases:
   - motorola/moto-g9
   - motorola/moto-g-9
-- mark: g9 play
-  name: moto g9 play
-  source: https://wiki.lineageos.org/devices/guamp/variant1/
-  versions:
-    source: https://wiki.lineageos.org/devices/guamp/variant1/
-  aliases:
   - motorola/moto-g9-play
   - motorola/moto-g-9-play
-- mark: g9 power
-  name: moto g9 power
-  source: https://wiki.lineageos.org/devices/cebu/
-  versions:
-    source: https://wiki.lineageos.org/devices/cebu/variant1/
-  aliases:
   - motorola/moto-g9-power
   - motorola/lenovo-k12-pro
   - motorola/lenovo-xt2091-7
   - motorola/moto-g-9-power
+  second_source: https://wiki.lineageos.org/devices/guamp/variant1/

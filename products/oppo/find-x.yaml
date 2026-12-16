@@ -76,6 +76,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:oppo:oppo_find_x2&resultsPerPage=1
   aliases:
   - oppo/find-x2
+  - oppo/find-x2-pro
 - mark: X2 Lite
   name: Find X2 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -84,14 +85,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x2-lite
-- mark: X2 Pro
-  name: Find X2 Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oppo/find-x2-pro
 - mark: X3 Pro
   name: Find X3 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -160,13 +153,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x8
-- mark: X8 Pro
-  name: Find X8 Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - oppo/find-x8-pro
 - mark: X8 Ultra
   name: Find X8 Ultra
@@ -184,13 +170,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x9
-- mark: X9 Pro
-  name: Find X9 Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - oppo/find-x9-pro
 - mark: X9 Ultra
   name: Find X9 Ultra
@@ -224,11 +203,4 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x8s
-- mark: X8s+
-  name: Find X8s+
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - oppo/find-x8s-plus

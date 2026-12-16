@@ -163,6 +163,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/reno12
+  - oppo/reno12-pro
 - mark: Reno12 F
   name: Reno12 F
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -171,14 +172,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/reno12-f
-- mark: Reno12 Pro
-  name: Reno12 Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oppo/reno12-pro
 - mark: Reno13
   name: Reno13
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -187,6 +180,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/reno13
+  - oppo/reno13-pro
 - mark: Reno13 A
   name: Reno13 A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -203,14 +197,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/reno13-f
-- mark: Reno13 Pro
-  name: Reno13 Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oppo/reno13-pro
 - mark: Reno14
   name: Reno14
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -359,13 +345,6 @@ models:
   - oppo/reno5
   - oppo/cph2159
   - oppo/reno5-a
-- mark: Reno5 A (eSIM)
-  name: Reno5 A (eSIM)
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - oppo/reno5-a-esim
 - mark: Reno5 F
   name: Reno5 F
