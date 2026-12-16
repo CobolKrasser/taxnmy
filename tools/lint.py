@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), a star in the name of any product (TP3, a signal, TAX-100), and a name that starts with the brand of its publisher (rule 8 of the fill, an error; a signal when the name is only the brand, TAX-101), and the models of a product: one mark per model, a source on a model of software, and an earlier key of a model that stands also at its product (TP3, TAX-102).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), a star in the name of any product (TP3, a signal, TAX-100), and a name that starts with the brand of its publisher (rule 8 of the fill, an error; a signal when the name is only the brand, TAX-101), and the models of a product: one mark per model, a source on a model of software, and an earlier key of a model that stands also at its product, and no key of a product as its own alias (TP3, TK3, TAX-102).
 
 Usage: python tools/lint.py [ROOT] [--changed FILE [--base REV]]
 
@@ -492,6 +492,22 @@ def check_regions(rec: Record, publishers: dict, findings: list) -> None:
                                     "itself (TAX-80)"))
 
 
+def check_own_key(rec: Record, findings: list) -> None:
+    """TK3 (TAX-102): the key of a product is no alias of that product or of one of its models; a lookup of the key
+    finds the product, not a model."""
+    key = rec.data.get("key")
+    for i, alias in enumerate(rec.data.get("aliases") or []):
+        if alias == key:
+            findings.append(Finding(rec.file, rec.line("aliases", i), "TK3",
+                                    f"alias {alias!r} is the key of this product; a key is no alias of itself"))
+    for i, model in enumerate(rec.data.get("models") or []):
+        for j, alias in enumerate(model.get("aliases") or []):
+            if alias == key:
+                findings.append(Finding(rec.file, rec.line("models", i, "aliases", j), "TK3",
+                                        f"models/{i}: alias {alias!r} of model {model.get('mark')!r} is the key of the "
+                                        "product; the key stands for the product, not for one of its models"))
+
+
 def check_models(rec: Record, findings: list) -> None:
     """TP3 (TAX-102): the models of a product. Two models do not carry one mark (compared by its key part); a
     model of software or of an operating system names its own source; an earlier key of a model stands also in
@@ -883,6 +899,7 @@ class Dataset:
                 check_pattern(rec, findings)
                 check_second_source(rec, findings)
                 check_addresses(rec, findings)
+                check_own_key(rec, findings)
                 if rec.data.get("models"):
                     check_models(rec, findings)
                 if report is not None:  # a new or changed product; the dataset as a whole has been judged (TAX-98)

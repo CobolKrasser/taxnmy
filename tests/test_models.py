@@ -182,6 +182,14 @@ class SchemaAndLintTest(unittest.TestCase):
         found = [f for f in lint.lint(root.path, REPO / "schema") if f.rule == "TK4"]
         self.assertTrue(any(f.file == "products/mozilla/firefox.yaml" for f in found), found)
 
+    def test_the_key_of_the_product_as_an_alias_is_refused(self):
+        product = converted()
+        product["aliases"].append(product["key"])
+        self.assertEqual(len([f for f in self.errors(product) if "is the key of this product" in f.message]), 1)
+        product = converted()
+        product["models"][1]["aliases"] = [product["key"]]
+        self.assertEqual(len([f for f in self.errors(product) if "is the key of the product" in f.message]), 1)
+
 
 class AddressTest(unittest.TestCase):
     """Criterion 3: one way to designate a model, and an earlier key of a model leads to product and model."""
@@ -407,6 +415,18 @@ class FillToolsTest(unittest.TestCase):
                            version="1.0", publisher="Mozilla", name="Firefox for Android")
         winget.plan([p], self.root.path)
         self.assertEqual((p.outcome, p.product), ("in-tax", "mozilla/firefox"), p.reason)
+
+    def test_the_check_of_all_fill_tools(self):
+        """`models.py fills` looks up every earlier key, also of a model whose name gives another key; with the
+        alias gone, winget too misses it."""
+        data = converted()
+        data["models"][0]["name"] = "Fenix"
+        self.root.put("products/mozilla/firefox.yaml", data)
+        found = models.fills(self.root.path)
+        self.assertEqual({k: v for k, v in found.items() if v}, {})
+        data["aliases"].remove(self.OLD)
+        self.root.put("products/mozilla/firefox.yaml", data)
+        self.assertIn(self.OLD, models.fills(self.root.path)["winget"])
 
 
 class KnownCasesTest(unittest.TestCase):
