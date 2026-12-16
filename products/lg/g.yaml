@@ -152,6 +152,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g4-beat
+  - lg/g4s
 - mark: G4 Stylus
   name: G4 Stylus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -176,14 +177,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g4c
-- mark: G4s
-  name: G4s
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - lg/g4s
 - mark: G5 SE
   name: G5 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv

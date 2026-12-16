@@ -986,14 +986,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y77
-- mark: Y77t
-  name: Y77t
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vivo/y77t
 - mark: Y78m
   name: Y78m
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -1147,6 +1139,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y78
+  - vivo/y77t
 - mark: Y78+
   name: Y78+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
