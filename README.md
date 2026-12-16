@@ -76,8 +76,8 @@ is another name than the publisher's, the brand (`brand`). It is one of three ki
 | `operating-system` | an operating system, including replaceable firmware that runs on devices of others |
 | `software` | software |
 
-When something gets a key of its own is TP3; a router sold in an EU and a US edition with the same
-firmware is one product with two GTINs.
+A product carries one or more models (TP3); see [Models](#models). A router sold in an EU and a US
+edition with the same firmware is one product with two GTINs.
 
 A product names the page where its name and kind can be read in `source`, and may name a second
 such page in `second_source`. A product that came in through a fill source carries the page of the
@@ -157,7 +157,7 @@ lists it. Its updates are assumed, not confirmed. When a source of the versions 
 replaces both with `versions.source`. Only the first fill by the maintainer sets the note; a proposal
 from outside falls under TP1 as it stands.
 
-A regional edition of a model is not a product of its own, also when it gets updates of its own
+A regional edition of a model is not a model of its own, also when it gets updates of its own
 (TP3, TAX-80). When the publisher itself says that a region gets updates of its own, the product
 records it in `versions.regions`: per region its name as the source writes it (such as EEA or
 Global), and the page of the publisher that says so. One page that names several regions is the
@@ -165,6 +165,55 @@ source of each of them. A region stands only next to `versions.source` or `versi
 updates assumed there is none. The lint refuses a region without a name or a source, a region
 whose source is not on a domain of the publisher (or of the brand the product carries), and a
 region next to updates assumed.
+
+### Models
+
+A product is the name its user calls it by; a model is an edition of it with an update stream of its
+own, or that can be affected by a vulnerability on its own (TP3). Firefox is a product; Firefox for
+Android and Firefox ESR are models of it. iPad is a product; iPad (10th generation) is a model of it.
+An edition that differs only in colour, memory, storage or region is a variant: its name is an alias.
+
+A product with one model has no models field: its file stays as it is. A product with two or more
+models lists them in `models`. Each model has:
+
+- `mark`: what sets it apart within the product, as the publisher writes it (`Android`, `ESR`,
+  `10th generation`, `2022`);
+- `versions`: its own versions source, in the same forms as the versions of a product (without
+  `regions`);
+- optional `name` (the whole name as the source writes it), `source` and `second_source` (the page
+  where that name can be read: required for a model of software or of an operating system; a model
+  of a device without it has the source of its product), `identifiers`, `aliases`, and `archived` or
+  `resumed`.
+
+The `versions` and `identifiers` of the product itself hold for the product as a whole, or for the
+edition that carries the bare name (the desktop of Firefox). An identifier that a source uses for
+the whole product stands at the product; an identifier of one model stands at that model (TK4).
+
+**Designating a model.** A model is designated by the key of its product and the key part of its
+mark, written with the writing rule for a product part, joined by a slash:
+
+| model | designated as |
+| --- | --- |
+| Firefox for Android | `mozilla/firefox/android` |
+| iPad (10th generation), version 18.1 | `apple/ipad/10th-generation@18.1` |
+| Windows Server 2008 R2 | `microsoft/windows-server/2008-r2` |
+
+**An earlier key of a model** stands in the `aliases` of the product and in the `aliases` of the
+model. A lookup of `mozilla/firefox-for-android` finds the product `mozilla/firefox` and its model
+Android; every fill round that looks up keys and aliases finds the product, and writes no product of
+its own for that key. `python tools/models.py resolve NAME` shows where a key, an alias or a model
+address leads.
+
+The lint refuses a model without its own versions source, two models of one product with the same
+mark (compared by its key part), a model of software or of an operating system without `source`,
+an alias of a model that is no alias of its product, an alias that points to two models, and, as
+for every key, a key that is a product and also an alias (TK3).
+
+**Converting.** `python tools/models.py convert PLAN` makes loose product files the models of one
+product, from a plan of `key;product;mark` rows. A model takes over the name, sources, versions,
+identifiers, aliases and archive state of its file; its key becomes an alias. The conversion counts
+what it would lose and stops before it writes anything when that is more than 0. Without `--write`
+it only counts.
 
 ### Identifiers
 
@@ -177,8 +226,8 @@ referee, which checks with TP3 whether it is a product of its own.
 
 ### Aliases
 
-An alias is an earlier or other key of the same product. A proposal that matches a key or an alias
-is a duplicate (TK3). A proposal that is a variant of an existing product becomes an alias of it
+An alias is an earlier or other key of the same product or model. A proposal that matches a key or an alias
+is a duplicate (TK3). A proposal that is a variant of an existing product or model becomes an alias of it
 (TP3).
 
 ### Archived products
@@ -229,7 +278,7 @@ rejected on TE1. A change of the scope goes through a pull request, like any oth
 publishers/<publisher>.yaml          one file per publisher
 products/<brand>/<product>.yaml      one file per product
 schema/                              JSON schemas for both files
-tools/                               the lint (writing rule, TE1, TK2 and TK3), the referee harness, the count of candidate sources (`census.py`), the filling from winget (`winget.py`), from Homebrew casks (`homebrew.py`) and from endoflife.date (`endoflife.py`), the references of LVFS and endoflife.date (`references.py`), the CPE and purl names that endoflife.date and the CPE dictionary of the NVD already know of a product in TAX, with the matches on the name alone that a reader judged with `prompts/cpe-name.md` (`knownrefs.py`), the order numbers from CSAF (`ordernumbers.py`) and of electric vehicles from Open EV Data, fueleconomy.gov and the RDW (`ev.py`), and the finders of a source of the publisher itself, for a publisher (`ownsource.py`) and for a product (`ownversions.py`)
+tools/                               the lint (writing rule, TE1, TK2 and TK3), the referee harness, the count of candidate sources (`census.py`), the filling from winget (`winget.py`), from Homebrew casks (`homebrew.py`) and from endoflife.date (`endoflife.py`), the references of LVFS and endoflife.date (`references.py`), the CPE and purl names that endoflife.date and the CPE dictionary of the NVD already know of a product in TAX, with the matches on the name alone that a reader judged with `prompts/cpe-name.md` (`knownrefs.py`), the order numbers from CSAF (`ordernumbers.py`) and of electric vehicles from Open EV Data, fueleconomy.gov and the RDW (`ev.py`), the finders of a source of the publisher itself, for a publisher (`ownsource.py`) and for a product (`ownversions.py`), and the models of a product: designating and converting them (`models.py`)
 tests/                               tests for the lint and the harness
 referee/                             prompt, test set and runs of the referee (TP1, TP3, TP5, TK2 and TE1)
 ```

@@ -11,6 +11,14 @@ The version follows [Semantic Versioning](https://semver.org/):
   a new kind;
 - **patch**: a change that does not change which files are valid, such as a description.
 
+## 4.5.0 — 2026-12-16
+
+- Product: a new optional field `models` (TP3): two or more models, each with `mark` (what sets it
+  apart, as the publisher writes it) and its own `versions`, and optional `name`, `source`,
+  `second_source`, `identifiers`, `aliases`, and `archived` or `resumed`. A product with one model
+  has no `models`; every existing file stays valid. A model is designated as brand/product/model
+  (README, Models). An earlier key of a model stands in the aliases of the product and of the model.
+
 ## 4.4.0 — 2026-12-08
 
 - Product: a new kind of identifier, `cve` (TAX-95): the name of vendor and product as a CVE record
