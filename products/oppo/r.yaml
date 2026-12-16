@@ -195,7 +195,6 @@ models:
   aliases:
   - oppo/r7
   - oppo/r7f
-  - oppo/r7c
 - mark: R7 Lite
   name: R7 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -233,6 +232,14 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/r7-plusm
+- mark: R7c
+  name: R7c
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/r7c
 - mark: R7g
   name: R7g
   source: https://storage.googleapis.com/play_public/supported_devices.csv

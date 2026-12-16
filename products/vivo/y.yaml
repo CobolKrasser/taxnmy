@@ -1115,6 +1115,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y35-plus
+  - vivo/y35m-plus
 - mark: Y35m
   name: Y35m
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -1123,14 +1124,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y35m
-- mark: Y35m+
-  name: Y35m+
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vivo/y35m-plus
 - mark: Y78
   name: Y78
   source: https://storage.googleapis.com/play_public/supported_devices.csv
