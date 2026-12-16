@@ -275,7 +275,7 @@ class KnownCasesTest(unittest.TestCase):
         "apple/ipad": ["1st generation", "2", "3rd generation", "4th generation", "5th generation", "6th generation",
                        "7th generation", "8th generation", "9th generation", "10th generation", "A16"],
         "microsoft/windows-server": ["2003", "2008", "2008 R2", "2012", "2012 R2", "2016", "2019", "2022", "2025"],
-        "mitsubishi-electric/melsec-iq-f-fx5u": ["Serial number 179**** and prior", "Serial number 17X**** and later"],
+        "mitsubishi-electric/melsec-iq-f-fx5u": ["Serial number 179**** and prior", "Serial number 17X**** or later"],
         "mitsubishi-electric/melsec-iq-f-fx5uc": ["Serial number 179**** and prior", "Serial number 17X**** and later"],
     }
 
