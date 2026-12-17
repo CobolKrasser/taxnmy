@@ -1,6 +1,5 @@
 key: honor/play
-publisher: huawei
-brand: honor
+publisher: honor
 name: Play
 kind: device
 source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -13,3 +12,28 @@ identifiers:
 aliases:
 - huawei/honor-play
 - honor/honor-play
+- honor/play9a
+- honor/play9c
+models:
+- mark: 1st gen
+  name: Play (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Play9A
+  name: Play9A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/play9a
+- mark: Play9C
+  name: Play9C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/play9c
