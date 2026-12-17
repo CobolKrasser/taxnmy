@@ -6,9 +6,6 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-identifiers:
-- cpe: cpe:2.3:h:samsung:galaxy_s
-  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s&resultsPerPage=1
 aliases:
 - samsung/galaxy-s-advance
 - samsung/galaxy-s-aviator
@@ -114,6 +111,9 @@ models:
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_s
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s&resultsPerPage=1
 - mark: Advance
   name: Galaxy S Advance
   source: https://storage.googleapis.com/play_public/supported_devices.csv
