@@ -267,6 +267,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-600
+  - htc/desire-609d
 - mark: '601'
   name: Desire 601
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -294,14 +295,6 @@ models:
   aliases:
   - htc/desire-608t
   - htc/608t
-- mark: 609d
-  name: Desire 609d
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - htc/desire-609d
 - mark: '610'
   name: Desire 610
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -521,13 +514,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-v
-- mark: VC
-  name: Desire VC
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - htc/desire-vc
 - mark: X
   name: Desire X

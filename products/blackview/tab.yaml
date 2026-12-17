@@ -23,9 +23,6 @@ aliases:
 - blackview/tab-18
 - blackview/tab-20-kids
 - blackview/tab-3-kids
-- blackview/tab-30-kids
-- blackview/tab-30-kids-eea
-- blackview/tab-30-kids-neu
 - blackview/tab-50-kids
 - blackview/tab-60
 - blackview/tab-60-pro
@@ -135,6 +132,10 @@ models:
   - blackview/tab-15-eu
   - blackview/tab-15-neu
   - blackview/tab-15-ru
+  - blackview/tab15pro
+  - blackview/tab15pro-eea
+  - blackview/tab15pro-neu
+  - blackview/tab15pro-ru
 - mark: 16 Pro
   name: Tab 16 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -167,16 +168,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-3-kids
-- mark: 30_Kids
-  name: Tab_30_Kids
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - blackview/tab-30-kids
-  - blackview/tab-30-kids-eea
-  - blackview/tab-30-kids-neu
 - mark: 50 Kids
   name: Tab 50 Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -299,17 +290,6 @@ models:
   - blackview/tab12pro-eea
   - blackview/tab12pro-neu
   - blackview/tab12pro-ru
-- mark: Tab15Pro
-  name: Tab15Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - blackview/tab15pro
-  - blackview/tab15pro-eea
-  - blackview/tab15pro-neu
-  - blackview/tab15pro-ru
 - mark: Tab16
   name: Tab16
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -331,13 +311,6 @@ models:
   - blackview/tab6
   - blackview/tab6-eea
   - blackview/tab6-neu
-- mark: Tab6Kids
-  name: Tab6Kids
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - blackview/tab6kids
   - blackview/tab6kids-eea
   - blackview/tab6kids-ru

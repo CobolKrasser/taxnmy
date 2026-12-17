@@ -11,7 +11,6 @@ aliases:
 - blu/m10l-pro
 - blu/m6-2021
 - blu/m8l-2022
-- blu/m8l-plus
 models:
 - mark: M10L PLUS
   name: M10L PLUS
@@ -45,11 +44,3 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/m8l-2022
-- mark: M8L PLUS
-  name: M8L PLUS
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - blu/m8l-plus

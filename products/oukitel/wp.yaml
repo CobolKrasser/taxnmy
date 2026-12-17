@@ -9,8 +9,6 @@ versions:
 aliases:
 - oukitel/wp100-plus
 - oukitel/wp100-plus-eea
-- oukitel/wp100-titan
-- oukitel/wp100-titan-eea
 - oukitel/wp12-pro
 - oukitel/wp12-pro-eea
 - oukitel/wp15-s
@@ -21,8 +19,6 @@ aliases:
 - oukitel/wp18-pro-eea
 - oukitel/wp19-pro
 - oukitel/wp19-pro-eea
-- oukitel/wp20-pro
-- oukitel/wp20-pro-eea
 - oukitel/wp200-pro
 - oukitel/wp200-pro-eea
 - oukitel/wp21-u
@@ -81,24 +77,8 @@ aliases:
 - oukitel/wp39-eea
 - oukitel/wp5-pro
 - oukitel/wp5-pro-row
-- oukitel/wp500-ultra
-- oukitel/wp53-pro
-- oukitel/wp53-pro-eea
-- oukitel/wp53-s
-- oukitel/wp53-s-eea
 - oukitel/wp55-s
 - oukitel/wp55-s-eea
-- oukitel/wp55-ultra
-- oukitel/wp55-ultra-eea
-- oukitel/wp58-pro
-- oukitel/wp58-pro-eea
-- oukitel/wp58-pro-row
-- oukitel/wp61-plus
-- oukitel/wp61-plus-eea
-- oukitel/wp61-ti
-- oukitel/wp61-ti-eea
-- oukitel/wp61-ultra
-- oukitel/wp61-ultra-eea
 - oukitel/wp62-a15
 - oukitel/wp62-a15-eea
 - oukitel/wp62-a15-row
@@ -115,15 +95,6 @@ models:
   aliases:
   - oukitel/wp100-plus
   - oukitel/wp100-plus-eea
-- mark: WP100_TITAN
-  name: WP100_TITAN
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/wp100-titan
-  - oukitel/wp100-titan-eea
 - mark: WP12 Pro
   name: WP12 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -169,15 +140,6 @@ models:
   aliases:
   - oukitel/wp19-pro
   - oukitel/wp19-pro-eea
-- mark: WP20_Pro
-  name: WP20_Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/wp20-pro
-  - oukitel/wp20-pro-eea
 - mark: WP200_Pro
   name: WP200_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -362,32 +324,6 @@ models:
   aliases:
   - oukitel/wp5-pro
   - oukitel/wp5-pro-row
-- mark: WP500 Ultra
-  name: WP500 Ultra
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/wp500-ultra
-- mark: WP53_Pro
-  name: WP53_Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/wp53-pro
-  - oukitel/wp53-pro-eea
-- mark: WP53_S
-  name: WP53_S
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/wp53-s
-  - oukitel/wp53-s-eea
 - mark: WP55_S
   name: WP55_S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -397,52 +333,6 @@ models:
   aliases:
   - oukitel/wp55-s
   - oukitel/wp55-s-eea
-- mark: WP55_Ultra
-  name: WP55_Ultra
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/wp55-ultra
-  - oukitel/wp55-ultra-eea
-- mark: WP58_Pro
-  name: WP58_Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/wp58-pro
-  - oukitel/wp58-pro-eea
-  - oukitel/wp58-pro-row
-- mark: WP61_Plus
-  name: WP61_Plus
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/wp61-plus
-  - oukitel/wp61-plus-eea
-- mark: WP61_TI
-  name: WP61_TI
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/wp61-ti
-  - oukitel/wp61-ti-eea
-- mark: WP61_Ultra
-  name: WP61_Ultra
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/wp61-ultra
-  - oukitel/wp61-ultra-eea
 - mark: WP62_A15
   name: WP62_A15
   source: https://storage.googleapis.com/play_public/supported_devices.csv

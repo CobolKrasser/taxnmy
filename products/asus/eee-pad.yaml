@@ -22,6 +22,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/eee-pad-slider
+  - asus/eeepad-slider-sl101
 - mark: TF101
   name: Eee Pad TF101
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -46,11 +47,3 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/eee-pad-transformer-prime
-- mark: Slider SL101
-  name: EeePad Slider SL101
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - asus/eeepad-slider-sl101

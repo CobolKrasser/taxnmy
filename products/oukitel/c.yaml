@@ -7,8 +7,6 @@ versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
 aliases:
-- oukitel/c1-pro
-- oukitel/c1-pro-eea
 - oukitel/c10-pro
 - oukitel/c11-pro
 - oukitel/c11-s
@@ -42,8 +40,6 @@ aliases:
 - oukitel/c27-pro-eea
 - oukitel/c31-pro
 - oukitel/c31-pro-eea
-- oukitel/c32-pro
-- oukitel/c32-pro-eea
 - oukitel/c36-t
 - oukitel/c36-t-eea
 - oukitel/c36-u
@@ -52,14 +48,7 @@ aliases:
 - oukitel/c57-pro-eea
 - oukitel/c57-s
 - oukitel/c57-s-eea
-- oukitel/c58-pro
-- oukitel/c58-pro-eea
-- oukitel/c59-pro
-- oukitel/c59-pro-a15-eea
-- oukitel/c59-pro-eea
 - oukitel/c6-pro
-- oukitel/c60-pro
-- oukitel/c60-pro-eea
 - oukitel/c61-plus
 - oukitel/c61-plus-row
 - oukitel/c61-pro
@@ -91,15 +80,6 @@ aliases:
 - oukitel/c90-pro
 - oukitel/c90-pro-eea
 models:
-- mark: C1_Pro
-  name: C1_Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/c1-pro
-  - oukitel/c1-pro-eea
 - mark: C10 Pro
   name: C10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -287,15 +267,6 @@ models:
   aliases:
   - oukitel/c31-pro
   - oukitel/c31-pro-eea
-- mark: C32_Pro
-  name: C32_Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/c32-pro
-  - oukitel/c32-pro-eea
 - mark: C36_T
   name: C36_T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -323,34 +294,8 @@ models:
   aliases:
   - oukitel/c57-pro
   - oukitel/c57-pro-eea
-- mark: C57_S
-  name: C57_S
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - oukitel/c57-s
   - oukitel/c57-s-eea
-- mark: C58_Pro
-  name: C58_Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/c58-pro
-  - oukitel/c58-pro-eea
-- mark: C59_Pro
-  name: C59_Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/c59-pro
-  - oukitel/c59-pro-a15-eea
-  - oukitel/c59-pro-eea
 - mark: C6 Pro
   name: C6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -359,15 +304,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oukitel/c6-pro
-- mark: C60_Pro
-  name: C60_Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/c60-pro
-  - oukitel/c60-pro-eea
 - mark: C61_Plus
   name: C61_Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv

@@ -9,7 +9,6 @@ versions:
 aliases:
 - blackview/bl6000pro
 - blackview/bl7000-pro
-- blackview/bl8800pro
 - blackview/bl9000-pro
 models:
 - mark: BL6000Pro
@@ -28,14 +27,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bl7000-pro
-- mark: BL8800Pro
-  name: BL8800Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - blackview/bl8800pro
 - mark: BL9000 Pro
   name: BL9000 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv

@@ -14,7 +14,6 @@ aliases:
 - oukitel/k15-pro-eea
 - oukitel/k3-pro
 - oukitel/k6000-plus
-- oukitel/k7-power
 - oukitel/k7-pro
 - oukitel/k9-pro
 models:
@@ -60,14 +59,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oukitel/k6000-plus
-- mark: K7 Power
-  name: K7 Power
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/k7-power
 - mark: K7_Pro
   name: K7_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv

@@ -41,10 +41,8 @@ aliases:
 - tp-link/archer-be805-v1
 - tp-link/archer-c2-ac750
 - tp-link/archer-c2-ac900
-- tp-link/archer-c20-ac750
 - tp-link/archer-c20-v5
 - tp-link/archer-c20-v6
-- tp-link/archer-c5-ac1200
 - tp-link/archer-c5-v6
 - tp-link/archer-c5-v6-8
 - tp-link/archer-c50-v3
@@ -265,13 +263,6 @@ models:
     source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c2_v3
   aliases:
   - tp-link/archer-c2-ac900
-- mark: C20 AC750
-  name: Archer C20 AC750
-  source: https://openwrt.org/toh/tp-link/archer_c20_v1
-  versions:
-    source: https://openwrt.org/toh/tp-link/archer_c20_v1
-  aliases:
-  - tp-link/archer-c20-ac750
 - mark: C20 v5
   name: Archer C20 v5
   source: https://www.cve.org/CVERecord?id=CVE-2025-15551
@@ -286,13 +277,6 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15551
   aliases:
   - tp-link/archer-c20-v6
-- mark: C5 AC1200
-  name: Archer C5 AC1200
-  source: https://openwrt.org/toh/tp-link/archer-c5-c7-wdr7500
-  versions:
-    source: https://openwrt.org/toh/tp-link/archer-c5-c7-wdr7500
-  aliases:
-  - tp-link/archer-c5-ac1200
 - mark: C5 v6
   name: Archer C5 v6
   source: https://www.cve.org/CVERecord?id=CVE-2026-8699
