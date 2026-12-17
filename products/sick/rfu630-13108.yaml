@@ -1,0 +1,13 @@
+key: sick/rfu630-13108
+publisher: sick
+name: RFU630-13108
+kind: device
+source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+identifiers:
+- ordernumber: '1070903'
+  source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+- cpe: cpe:2.3:h:sick:rfu630-13108
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu630-13108&resultsPerPage=1
+aliases: []

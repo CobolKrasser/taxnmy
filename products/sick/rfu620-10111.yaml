@@ -1,0 +1,13 @@
+key: sick/rfu620-10111
+publisher: sick
+name: RFU620-10111
+kind: device
+source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+identifiers:
+- ordernumber: '1084997'
+  source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+- cpe: cpe:2.3:h:sick:rfu620-10111
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu620-10111&resultsPerPage=1
+aliases: []
