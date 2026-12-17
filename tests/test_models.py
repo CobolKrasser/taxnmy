@@ -429,6 +429,17 @@ class FillToolsTest(unittest.TestCase):
         winget.plan([p], self.root.path)
         self.assertEqual((p.outcome, p.product), ("in-tax", "mozilla/firefox"), p.reason)
 
+    def test_winget_looks_up_the_whole_name_first(self):
+        """An earlier key with a year in it is found as it is, before the year is taken off the name."""
+        data = converted()
+        data["models"][0]["aliases"].append("mozilla/fenix-2019")
+        data["aliases"].append("mozilla/fenix-2019")
+        self.root.put("products/mozilla/firefox.yaml", data)
+        p = winget.Package(id="mozilla.fenix-2019", folder="manifests/m/mozilla/fenix-2019", version="1",
+                           publisher="mozilla", name="fenix-2019")
+        winget.plan([p], self.root.path)
+        self.assertEqual((p.outcome, p.product), ("in-tax", "mozilla/firefox"), p.reason)
+
     def test_the_check_of_all_fill_tools(self):
         """`models.py fills` looks up every earlier key, also of a model whose name gives another key; with the
         alias gone, winget too misses it."""
