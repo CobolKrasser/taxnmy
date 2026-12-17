@@ -121,6 +121,19 @@ class SchemaAndLintTest(unittest.TestCase):
         found = self.errors(data)
         self.assertEqual([f.rule for f in found], ["TK4"], found)
 
+    def test_a_code_twice_at_one_model(self):
+        data = converted()
+        data["models"][0]["identifiers"].append(dict(ANDROID["identifiers"][0], source="https://www.mozilla.org/ios"))
+        found = self.errors(data)
+        self.assertEqual([f.rule for f in found], ["TK4"], found)
+        self.assertIn("twice", found[0].message)
+
+    def test_a_code_twice_at_the_product_with_models(self):
+        data = converted()
+        data["identifiers"].append(dict(PRODUCT["identifiers"][0], source="https://www.mozilla.org/"))
+        found = self.errors(data)
+        self.assertEqual([f.rule for f in found], ["TK4"], found)
+
     def test_a_code_written_otherwise_at_two_models(self):
         data = converted()
         data["models"][1]["identifiers"] = [{"purl": "pkg:generic/Firefox-Android", "source": "https://www.mozilla.org/"}]
