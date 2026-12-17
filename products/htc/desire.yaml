@@ -6,9 +6,6 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-identifiers:
-- cpe: cpe:2.3:h:htc:desire
-  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:htc:desire&resultsPerPage=1
 aliases:
 - htc/desire-10-compact
 - htc/desire-10-lifestyle
@@ -50,9 +47,7 @@ aliases:
 - htc/desire626s
 - htc/desire-628
 - htc/desire-650
-- htc/desire-7060
 - htc/desire-7088
-- htc/desire-709d
 - htc/desire-728
 - htc/desire-816
 - htc/desire-820
@@ -84,6 +79,9 @@ models:
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:htc:desire
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:htc:desire&resultsPerPage=1
 - mark: 10 compact
   name: Desire 10 compact
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -362,14 +360,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-650
-- mark: '7060'
-  name: Desire 7060
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - htc/desire-7060
 - mark: '7088'
   name: Desire 7088
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -378,14 +368,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-7088
-- mark: 709d
-  name: Desire 709d
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - htc/desire-709d
 - mark: '728'
   name: Desire 728
   source: https://storage.googleapis.com/play_public/supported_devices.csv

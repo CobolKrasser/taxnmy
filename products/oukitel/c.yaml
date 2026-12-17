@@ -66,10 +66,6 @@ aliases:
 - oukitel/c61-pro-a15-eea
 - oukitel/c61-pro-a15-row
 - oukitel/c61-pro-eea
-- oukitel/c62-pro
-- oukitel/c62-pro-a15-eea
-- oukitel/c62-pro-a15-row
-- oukitel/c62-pro-eea
 - oukitel/c63-pro
 - oukitel/c63-pro-eea
 - oukitel/c65-pro
@@ -392,17 +388,6 @@ models:
   - oukitel/c61-pro-a15-eea
   - oukitel/c61-pro-a15-row
   - oukitel/c61-pro-eea
-- mark: C62_Pro
-  name: C62_Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/c62-pro
-  - oukitel/c62-pro-a15-eea
-  - oukitel/c62-pro-a15-row
-  - oukitel/c62-pro-eea
 - mark: C63_Pro
   name: C63_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv

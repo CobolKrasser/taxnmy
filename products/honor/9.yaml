@@ -7,9 +7,6 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-identifiers:
-- cpe: cpe:2.3:h:huawei:honor_9
-  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_9&resultsPerPage=1
 aliases:
 - huawei/honor-9
 - honor/honor-9
@@ -35,6 +32,9 @@ models:
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_9
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_9&resultsPerPage=1
 - mark: Lite
   name: 9 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
