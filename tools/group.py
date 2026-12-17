@@ -128,12 +128,31 @@ def publisher_key(name: str, index: dict, mapping: dict) -> tuple[str, bool]:
     return derived, False
 
 
+_ELSEWHERE: dict = {}
+
+
+def elsewhere(data_root: Path) -> dict:
+    """Publisher key -> the product files of that publisher in the folder of another key, such as a brand of the
+    publisher. Read once per data root."""
+    if data_root not in _ELSEWHERE:
+        found: dict = {}
+        for path in sorted((data_root / "products").glob("*/*.yaml")):
+            with path.open(encoding="utf-8") as f:
+                head = f.read(300)
+            match = re.search(r"^publisher:\s*['\"]?([^'\"\n]+?)['\"]?\s*$", head, re.M)
+            if match and match.group(1) != path.parent.name:
+                found.setdefault(match.group(1), []).append(path)
+        _ELSEWHERE[data_root] = found
+    return _ELSEWHERE[data_root]
+
+
 def existing_products(data_root: Path, publisher: str, only: list | None = None) -> list:
-    """The products TAX has of this publisher. With `only`, just those keys (a test set freezes what
-    it shows); a key in `only` that TAX does not have is an error."""
+    """The products TAX has of this publisher, also those in the folder of one of its brands. With `only`,
+    just those keys (a test set freezes what it shows); a key in `only` that TAX does not have is an error."""
     out = []
     folder = data_root / "products" / publisher
-    for path in sorted(folder.glob("*.yaml")) if folder.is_dir() else []:
+    paths = sorted(folder.glob("*.yaml")) if folder.is_dir() else []
+    for path in [*paths, *elsewhere(data_root).get(publisher, [])]:
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
         if only is None or data.get("key") in only:
             out.append({"key": data["key"], "name": data.get("name", ""), "aliases": list(data.get("aliases", []))})

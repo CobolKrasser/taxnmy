@@ -429,6 +429,15 @@ class FillToolsTest(unittest.TestCase):
         winget.plan([p], self.root.path)
         self.assertEqual((p.outcome, p.product), ("in-tax", "mozilla/firefox"), p.reason)
 
+    def test_group_in_the_folder_of_a_brand(self):
+        """A product of the publisher in the folder of one of its brands is among its products, with its aliases."""
+        data = converted()
+        data.update(key="focus/firefox", brand="focus", aliases=[*data["aliases"], "focus/fenix"])
+        self.root.put("publishers/focus.yaml", dict(PUBLISHER, key="focus", name="Focus"))
+        self.root.put("products/focus/firefox.yaml", data)
+        found = {e["key"]: e["aliases"] for e in group.existing_products(self.root.path, "mozilla")}
+        self.assertIn("focus/fenix", found.get("focus/firefox", []))
+
     def test_winget_looks_up_the_whole_name_first(self):
         """An earlier key with a year in it is found as it is, before the year is taken off the name."""
         data = converted()
