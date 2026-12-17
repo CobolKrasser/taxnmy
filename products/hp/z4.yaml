@@ -1,0 +1,34 @@
+key: hp/z4
+publisher: hp
+name: Z4
+kind: device
+source: https://fwupd.org/lvfs/devices/com.hp.workstation.P62.firmware
+second_source: https://fwupd.org/lvfs/devices/com.hp.workstation.P61.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.hp.workstation.P62.firmware
+aliases:
+- hp/z4-g4-core-x-workstation
+- hp/z4-g4-xeon-w-workstation
+models:
+- mark: G4 Core-X Workstation
+  name: Z4 G4 Core-X Workstation
+  source: https://fwupd.org/lvfs/devices/com.hp.workstation.P62.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.workstation.P62.firmware
+  identifiers:
+  - lvfs: 37c94477-30f8-42df-96f9-5e417cc49274
+    source: https://fwupd.org/lvfs/devices/com.hp.workstation.P62.firmware
+  - cpe: cpe:2.3:h:hp:z4_g4_core-x_workstation
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:hp:z4_g4_core-x_workstation&resultsPerPage=1
+  aliases:
+  - hp/z4-g4-core-x-workstation
+- mark: G4 Xeon-W Workstation
+  name: Z4 G4 Xeon-W Workstation
+  source: https://fwupd.org/lvfs/devices/com.hp.workstation.P61.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.workstation.P61.firmware
+  identifiers:
+  - lvfs: a5a57425-67ad-4a0f-80d2-1a14830e5f24
+    source: https://fwupd.org/lvfs/devices/com.hp.workstation.P61.firmware
+  aliases:
+  - hp/z4-g4-xeon-w-workstation

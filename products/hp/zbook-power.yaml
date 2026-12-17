@@ -1,0 +1,54 @@
+key: hp/zbook-power
+publisher: hp
+name: ZBook Power
+kind: device
+source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W85.firmware
+second_source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W97.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W85.firmware
+aliases:
+- hp/zbook-power-16-inch-g11-a-mobile-workstation-pc-w85
+- hp/zbook-power-16-inch-g11-mobile-workstation-pc-w97
+- hp/zbook-power-inch-g10-a-mobile-workstation
+- hp/zbook-power-inch-g10-mobile-workstation-pc
+models:
+- mark: 16 inch G11 A Mobile Workstation PC W85
+  name: ZBook Power 16 inch G11 A Mobile Workstation PC W85
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W85.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W85.firmware
+  identifiers:
+  - lvfs: 413b5ec9-fa7e-44cf-b4db-28220ac92bf3
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W85.firmware
+  aliases:
+  - hp/zbook-power-16-inch-g11-a-mobile-workstation-pc-w85
+- mark: 16 inch G11 Mobile Workstation PC W97
+  name: ZBook Power 16 inch G11 Mobile Workstation PC W97
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W97.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W97.firmware
+  identifiers:
+  - lvfs: 8de51b36-0e79-4a52-85f6-1061a9359447
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W97.firmware
+  aliases:
+  - hp/zbook-power-16-inch-g11-mobile-workstation-pc-w97
+- mark: inch G10 A Mobile Workstation
+  name: ZBook Power inch G10 A Mobile Workstation
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V85.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V85.firmware
+  identifiers:
+  - lvfs: cb690b07-99a2-496e-b507-2a3c1cbaf6cd
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V85.firmware
+  aliases:
+  - hp/zbook-power-inch-g10-a-mobile-workstation
+- mark: inch G10 Mobile Workstation PC
+  name: ZBook Power inch G10 Mobile Workstation PC
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V97.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V97.firmware
+  identifiers:
+  - lvfs: 84527469-40a8-0848-a51f-cf07448dbe8e
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V97.firmware
+  aliases:
+  - hp/zbook-power-inch-g10-mobile-workstation-pc

@@ -1,0 +1,27 @@
+key: asus/zenfone-max-pro
+publisher: asus
+name: Zenfone Max Pro
+kind: device
+source: https://wiki.lineageos.org/devices/X00TD/
+second_source: https://wiki.lineageos.org/devices/X01BD/
+versions:
+  source: https://wiki.lineageos.org/devices/X00TD/
+aliases:
+- asus/zenfone-max-pro-m1
+- asus/zenfone-max-pro-m2
+models:
+- mark: M1
+  name: Zenfone Max Pro M1
+  source: https://wiki.lineageos.org/devices/X00TD/
+  versions:
+    source: https://wiki.lineageos.org/devices/X00TD/
+  aliases:
+  - asus/zenfone-max-pro-m1
+- mark: M2
+  name: Zenfone Max Pro M2
+  source: https://wiki.lineageos.org/devices/X01BD/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/X01BD/
+  aliases:
+  - asus/zenfone-max-pro-m2

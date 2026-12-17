@@ -1,0 +1,109 @@
+key: blu/dash
+publisher: blu
+name: Dash
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- blu/dash-4-5
+- blu/dash-g
+- blu/dash-l2
+- blu/dash-l3
+- blu/dash-l4
+- blu/dash-l4x
+- blu/dash-l5x
+- blu/dash-m2
+- blu/dash-x
+- blu/dash-x2
+- blu/dash-xl
+models:
+- mark: '4.5'
+  name: Dash 4.5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-4-5
+- mark: G
+  name: Dash G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-g
+- mark: L2
+  name: DASH L2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-l2
+- mark: L3
+  name: Dash L3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-l3
+- mark: L4
+  name: Dash L4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-l4
+- mark: L4X
+  name: Dash L4X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-l4x
+- mark: L5X
+  name: Dash L5X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-l5x
+- mark: M2
+  name: DASH M2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-m2
+- mark: X
+  name: Dash X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-x
+- mark: X2
+  name: DASH X2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-x2
+- mark: XL
+  name: Dash XL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-xl

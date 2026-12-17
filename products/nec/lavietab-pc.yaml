@@ -1,0 +1,28 @@
+key: nec/lavietab-pc
+publisher: nec
+name: LaVieTab PC
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- nec/lavietab-pc-te508baw
+- nec/lavietab-pc-te510s1l
+models:
+- mark: TE508BAW
+  name: LaVieTab PC-TE508BAW
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/lavietab-pc-te508baw
+- mark: TE510S1L
+  name: LaVieTab PC-TE510S1L
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/lavietab-pc-te510s1l

@@ -1,0 +1,65 @@
+key: hp/zbook-fury
+publisher: hp
+name: ZBook Fury
+kind: device
+source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W96.firmware
+second_source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W98.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W96.firmware
+aliases:
+- hp/zbook-fury-16-g11-mobile-workstation-pc-w96
+- hp/zbook-fury-16-g11-mobile-workstation-pc-w98
+- hp/zbook-fury-g10-mobile-workstation-pc
+- hp/zbook-fury-g8-mobile-workstation-pc-t95
+- hp/zbook-fury-g9-mobile-workstation-pc-u96
+models:
+- mark: 16 G11 Mobile Workstation PC W96
+  name: ZBook Fury 16 G11 Mobile Workstation PC W96
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W96.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W96.firmware
+  identifiers:
+  - lvfs: eb3dae08-800f-485e-b683-834ede872fbf
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W96.firmware
+  aliases:
+  - hp/zbook-fury-16-g11-mobile-workstation-pc-w96
+- mark: 16 G11 Mobile Workstation PC W98
+  name: ZBook Fury 16 G11 Mobile Workstation PC W98
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W98.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W98.firmware
+  identifiers:
+  - lvfs: 1f009a00-68a7-4577-35b6-526da932ef81
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W98.firmware
+  aliases:
+  - hp/zbook-fury-16-g11-mobile-workstation-pc-w98
+- mark: G10 Mobile Workstation PC
+  name: ZBook Fury G10 Mobile Workstation PC
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V96.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V96.firmware
+  identifiers:
+  - lvfs: 599026da-4c00-411b-baf0-ff129d88f4ac
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V96.firmware
+  aliases:
+  - hp/zbook-fury-g10-mobile-workstation-pc
+- mark: G8 Mobile Workstation PC T95
+  name: ZBook Fury G8 Mobile Workstation PC T95
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.T95.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.T95.firmware
+  identifiers:
+  - lvfs: 42b16981-f4bd-4151-abe7-44a47396dad9
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.T95.firmware
+  aliases:
+  - hp/zbook-fury-g8-mobile-workstation-pc-t95
+- mark: G9 Mobile Workstation PC U96
+  name: ZBook Fury G9 Mobile Workstation PC U96
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U96.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U96.firmware
+  identifiers:
+  - lvfs: b43f51ff-54bb-4361-8b32-14babaf17364
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U96.firmware
+  aliases:
+  - hp/zbook-fury-g9-mobile-workstation-pc-u96

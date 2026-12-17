@@ -1,0 +1,37 @@
+key: nec/medias-x
+publisher: nec
+name: MEDIAS X
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- nec/medias-x-n-04e
+- nec/medias-x-n-06e
+- nec/medias-x-n-07d
+models:
+- mark: N-04E
+  name: MEDIAS X N-04E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/medias-x-n-04e
+- mark: N-06E
+  name: MEDIAS X N-06E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/medias-x-n-06e
+- mark: N-07D
+  name: MEDIAS X N-07D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/medias-x-n-07d

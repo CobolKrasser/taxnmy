@@ -13,3 +13,74 @@ identifiers:
 aliases:
 - huawei/honor-9
 - honor/honor-9
+- honor/9-lite
+- huawei/honor-9-lite
+- honor/honor-9-lite
+- honor/9a
+- huawei/honor-9a
+- honor/honor-9a
+- honor/9n
+- huawei/honor-9n
+- honor/honor-9n
+- honor/9x
+- huawei/honor-9x
+- honor/honor-9x
+- honor/9x-lite
+- huawei/honor-9x-lite
+- honor/honor-9x-lite
+models:
+- mark: 1st gen
+  name: 9 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Lite
+  name: 9 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_9_lite
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_9_lite&resultsPerPage=1
+  aliases:
+  - honor/9-lite
+  - huawei/honor-9-lite
+  - honor/honor-9-lite
+- mark: 9A
+  name: 9A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/9a
+  - huawei/honor-9a
+  - honor/honor-9a
+- mark: 9N
+  name: 9N
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/9n
+  - huawei/honor-9n
+  - honor/honor-9n
+- mark: 9X
+  name: 9X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_9x
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_9x&resultsPerPage=1
+  aliases:
+  - honor/9x
+  - huawei/honor-9x
+  - honor/honor-9x
+  - honor/9x-lite
+  - huawei/honor-9x-lite
+  - honor/honor-9x-lite

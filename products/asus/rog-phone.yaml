@@ -6,4 +6,67 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- asus/rog-phone-2-zs660kl
+- asus/rog-phone-3
+- asus/rog-phone-6d-ultimate
+- asus/rog-phone-9
+- asus/rog-phone-9-fe
+- asus/rog-phone-ii
+- asus/rog-phone-9-pro
+models:
+- mark: 1st gen
+  name: ROG Phone (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: 2 (ZS660KL)
+  name: ROG Phone 2 (ZS660KL)
+  source: https://wiki.lineageos.org/devices/I001D/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/I001D/
+  aliases:
+  - asus/rog-phone-2-zs660kl
+- mark: '3'
+  name: ROG Phone 3
+  source: https://wiki.lineageos.org/devices/obiwan/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/obiwan/
+  aliases:
+  - asus/rog-phone-3
+- mark: 6D Ultimate
+  name: ROG Phone 6D Ultimate
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/rog-phone-6d-ultimate
+- mark: '9'
+  name: ROG Phone 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/rog-phone-9
+  - asus/rog-phone-9-pro
+- mark: 9 FE
+  name: ROG Phone 9 FE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/rog-phone-9-fe
+- mark: II
+  name: ROG Phone II
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/rog-phone-ii

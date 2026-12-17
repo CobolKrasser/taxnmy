@@ -1,0 +1,37 @@
+key: blu/r
+publisher: blu
+name: R
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- blu/r1-hd
+- blu/r1-plus
+- blu/r2-plus
+models:
+- mark: R1 HD
+  name: R1 HD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/r1-hd
+- mark: R1 PLUS
+  name: R1 PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/r1-plus
+- mark: R2 Plus
+  name: R2 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/r2-plus

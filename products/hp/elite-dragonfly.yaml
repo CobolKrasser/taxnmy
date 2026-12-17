@@ -1,0 +1,43 @@
+key: hp/elite-dragonfly
+publisher: hp
+name: Elite Dragonfly
+kind: device
+source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U93.firmware
+second_source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U90.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U93.firmware
+aliases:
+- hp/elite-dragonfly-folio-inch-g3-2-in-1-notebook-pc-u93
+- hp/elite-dragonfly-g3-notebook-pc-u90
+- hp/elite-dragonfly-inch-g4-notebook-pc
+models:
+- mark: Folio inch G3 2-in-1 Notebook PC U93
+  name: Elite Dragonfly Folio inch G3 2-in-1 Notebook PC U93
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U93.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U93.firmware
+  identifiers:
+  - lvfs: eefd3a9a-e7a1-4155-853a-15352c451808
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U93.firmware
+  aliases:
+  - hp/elite-dragonfly-folio-inch-g3-2-in-1-notebook-pc-u93
+- mark: G3 Notebook PC U90
+  name: Elite Dragonfly G3 Notebook PC U90
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U90.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U90.firmware
+  identifiers:
+  - lvfs: deb2c70f-a292-49cf-9372-8e572ccdcdda
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U90.firmware
+  aliases:
+  - hp/elite-dragonfly-g3-notebook-pc-u90
+- mark: inch G4 Notebook PC
+  name: Elite Dragonfly inch G4 Notebook PC
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V90.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V90.firmware
+  identifiers:
+  - lvfs: 63703f4b-8ca4-4139-99e2-fe7eedf82aae
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V90.firmware
+  aliases:
+  - hp/elite-dragonfly-inch-g4-notebook-pc

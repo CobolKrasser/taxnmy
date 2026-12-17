@@ -1,0 +1,94 @@
+key: tp-link/vigi
+publisher: tp-link
+name: VIGI
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+second_source: https://www.cve.org/CVERecord?id=CVE-2025-7723
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+aliases:
+- tp-link/vigi-c240-v1
+- tp-link/vigi-c240-1-0
+- tp-link/vigi-c340-v2
+- tp-link/vigi-c340-2-0
+- tp-link/vigi-c440-v2
+- tp-link/vigi-c440-2-0
+- tp-link/vigi-c440-w-v2
+- tp-link/vigi-c440-w-2-0
+- tp-link/vigi-c485-v1
+- tp-link/vigi-c540-v2
+- tp-link/vigi-c540-2-0
+- tp-link/vigi-c540-w-v2
+- tp-link/vigi-c540-w-2-0
+- tp-link/vigi-nvr1104h-4p-v1
+- tp-link/vigi-nvr2016h-16mp-v2
+models:
+- mark: C240 v1
+  name: VIGI C240 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  aliases:
+  - tp-link/vigi-c240-v1
+  - tp-link/vigi-c240-1-0
+- mark: C340 v2
+  name: VIGI C340 v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  aliases:
+  - tp-link/vigi-c340-v2
+  - tp-link/vigi-c340-2-0
+- mark: C440 v2
+  name: VIGI C440 v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  aliases:
+  - tp-link/vigi-c440-v2
+  - tp-link/vigi-c440-2-0
+- mark: C440-W v2
+  name: VIGI C440-W v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  aliases:
+  - tp-link/vigi-c440-w-v2
+  - tp-link/vigi-c440-w-2-0
+- mark: C485 v1
+  name: VIGI C485 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1457
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1457
+  aliases:
+  - tp-link/vigi-c485-v1
+- mark: C540 v2
+  name: VIGI C540 v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  aliases:
+  - tp-link/vigi-c540-v2
+  - tp-link/vigi-c540-2-0
+- mark: C540-W v2
+  name: VIGI C540-W v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  aliases:
+  - tp-link/vigi-c540-w-v2
+  - tp-link/vigi-c540-w-2-0
+- mark: NVR1104H-4P v1
+  name: VIGI NVR1104H-4P v1
+  source: https://www.cve.org/CVERecord?id=CVE-2025-7723
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-7723
+  aliases:
+  - tp-link/vigi-nvr1104h-4p-v1
+- mark: NVR2016H-16MP v2
+  name: VIGI NVR2016H-16MP v2
+  source: https://www.cve.org/CVERecord?id=CVE-2025-7723
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-7723
+  aliases:
+  - tp-link/vigi-nvr2016h-16mp-v2

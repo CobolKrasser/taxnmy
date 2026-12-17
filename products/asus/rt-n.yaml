@@ -1,0 +1,40 @@
+key: asus/rt-n
+publisher: asus
+name: RT-N
+kind: device
+source: https://openwrt.org/toh/asus/rt-n10plus
+second_source: https://openwrt.org/toh/hwdata/asus/asus_rt-n12plus
+versions:
+  assumed: true
+  listed: https://openwrt.org/toh/asus/rt-n10plus
+aliases:
+- asus/rt-n10-plus
+- asus/rt-n12-plus
+- asus/rt-n12-vp
+models:
+- mark: N10+
+  name: RT-N10+
+  source: https://openwrt.org/toh/asus/rt-n10plus
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/rt-n10plus
+  aliases:
+  - asus/rt-n10-plus
+- mark: N12+
+  name: RT-N12+
+  source: https://openwrt.org/toh/hwdata/asus/asus_rt-n12plus
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/asus/asus_rt-n12plus
+  identifiers:
+  - cpe: cpe:2.3:h:asus:rt-n12\+
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n12\+&resultsPerPage=1
+  aliases:
+  - asus/rt-n12-plus
+- mark: N12 VP
+  name: RT-N12 VP
+  source: https://openwrt.org/toh/asus/rt-n12_vp_b1
+  versions:
+    source: https://openwrt.org/toh/asus/rt-n12_vp_b1
+  aliases:
+  - asus/rt-n12-vp

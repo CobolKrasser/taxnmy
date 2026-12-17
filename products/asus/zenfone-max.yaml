@@ -1,0 +1,47 @@
+key: asus/zenfone-max
+publisher: asus
+name: Zenfone Max
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/X00P/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- asus/zenfone-max-m1
+- asus/zenfone-max-m2
+- asus/zenfone-max-shot-zb634kl
+- asus/zenfone-max-zc550kl
+models:
+- mark: M1
+  name: Zenfone Max M1
+  source: https://wiki.lineageos.org/devices/X00P/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/X00P/
+  aliases:
+  - asus/zenfone-max-m1
+- mark: M2
+  name: Zenfone Max M2
+  source: https://wiki.lineageos.org/devices/X01AD/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/X01AD/
+  aliases:
+  - asus/zenfone-max-m2
+- mark: Shot (ZB634KL)
+  name: ZenFone Max Shot (ZB634KL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenfone-max-shot-zb634kl
+- mark: (ZC550KL)
+  name: ZenFone Max (ZC550KL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenfone-max-zc550kl

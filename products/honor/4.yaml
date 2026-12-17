@@ -10,3 +10,36 @@ versions:
 aliases:
 - huawei/honor-4
 - honor/honor-4
+- honor/4a
+- huawei/honor-4a
+- honor/honor-4a
+- honor/4x
+- huawei/honor-4x
+- honor/honor-4x
+models:
+- mark: 1st gen
+  name: 4 (1st gen)
+  source: https://wiki.lineageos.org/devices/cherry/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/cherry/
+- mark: 4A
+  name: 4A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/4a
+  - huawei/honor-4a
+  - honor/honor-4a
+- mark: 4X
+  name: 4X
+  source: https://wiki.lineageos.org/devices/cherry/variant2/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/cherry/variant2/
+  aliases:
+  - honor/4x
+  - huawei/honor-4x
+  - honor/honor-4x

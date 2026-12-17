@@ -1,0 +1,55 @@
+key: logicom/m-bot
+publisher: logicom
+name: M bot
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- logicom/m-bot-51
+- logicom/m-bot-52
+- logicom/m-bot-54
+- logicom/m-bot-551
+- logicom/m-bot-60
+models:
+- mark: '51'
+  name: M bot 51
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/m-bot-51
+- mark: '52'
+  name: M_ bot_ 52
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/m-bot-52
+- mark: '54'
+  name: M bot 54
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/m-bot-54
+- mark: '551'
+  name: M bot 551
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/m-bot-551
+- mark: '60'
+  name: M bot 60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/m-bot-60

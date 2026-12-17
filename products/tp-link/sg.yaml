@@ -1,0 +1,359 @@
+key: tp-link/sg
+publisher: tp-link
+name: SG
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+aliases:
+- tp-link/sg2005p-pd-v1
+- tp-link/sg2005p-pd-1-x
+- tp-link/sg2008-v4
+- tp-link/sg2008-4-2x
+- tp-link/sg2008-4-3x
+- tp-link/sg2008p-v3
+- tp-link/sg2008p-3-2x
+- tp-link/sg2008p-3-3x
+- tp-link/sg2016p-v1
+- tp-link/sg2016p-1-2x
+- tp-link/sg2016p-1-3x
+- tp-link/sg2210mp-v4
+- tp-link/sg2210mp-4-2x
+- tp-link/sg2210mp-v5
+- tp-link/sg2210mp-5-2x
+- tp-link/sg2210mp-5-x
+- tp-link/sg2210p-v5
+- tp-link/sg2210p-5-2x
+- tp-link/sg2210p-5-3x
+- tp-link/sg2210xmp-m2-v1
+- tp-link/sg2210xmp-m2-1-x
+- tp-link/sg2218-v1
+- tp-link/sg2218-1-2x
+- tp-link/sg2218-1-3x
+- tp-link/sg2218p-v1
+- tp-link/sg2218p-1-2x
+- tp-link/sg2218p-v2
+- tp-link/sg2218p-2-2x
+- tp-link/sg2218p-2-x
+- tp-link/sg2428lp-v1
+- tp-link/sg2428lp-1-x
+- tp-link/sg2428p-v5
+- tp-link/sg2428p-5-2x
+- tp-link/sg2428p-5-3x
+- tp-link/sg2452lp-v1
+- tp-link/sg2452lp-1-x
+- tp-link/sg3210-v3
+- tp-link/sg3210-3-2x
+- tp-link/sg3210-3-3x
+- tp-link/sg3210x-m2-v1
+- tp-link/sg3210x-m2-1-2x
+- tp-link/sg3210x-m2-1-x
+- tp-link/sg3210xhp-m2-v3
+- tp-link/sg3210xhp-m2-3-x
+- tp-link/sg3218xp-m2-v1
+- tp-link/sg3218xp-m2-1-x
+- tp-link/sg3428-v2
+- tp-link/sg3428-2-3x
+- tp-link/sg3428-2-4x
+- tp-link/sg3428mp-v6
+- tp-link/sg3428mp-6-2x
+- tp-link/sg3428mp-6-3x
+- tp-link/sg3428x-m2-v1
+- tp-link/sg3428x-m2-1-2x
+- tp-link/sg3428x-v1
+- tp-link/sg3428x-1-3x
+- tp-link/sg3428x-1-4x
+- tp-link/sg3428xf-v1
+- tp-link/sg3428xf-1-2x
+- tp-link/sg3428xf-1-3x
+- tp-link/sg3428xmp-v3
+- tp-link/sg3428xmp-3-2x
+- tp-link/sg3428xmp-3-3x
+- tp-link/sg3428xmpp-v1
+- tp-link/sg3428xmpp-1-2x
+- tp-link/sg3428xmpp-1-x
+- tp-link/sg3428xpp-m2-v1
+- tp-link/sg3428xpp-m2-1-2x
+- tp-link/sg3452-v1
+- tp-link/sg3452-1-2x
+- tp-link/sg3452-1-3x
+- tp-link/sg3452p-v3
+- tp-link/sg3452p-3-3x
+- tp-link/sg3452p-3-4x
+- tp-link/sg3452x-v1
+- tp-link/sg3452x-1-2x
+- tp-link/sg3452x-1-3x
+- tp-link/sg3452xmpp-v1
+- tp-link/sg3452xmpp-1-x
+- tp-link/sg3452xp-v2
+- tp-link/sg3452xp-2-2x
+- tp-link/sg3452xp-2-3x
+models:
+- mark: SG2005P-PD v1
+  name: SG2005P-PD v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2005p-pd-v1
+  - tp-link/sg2005p-pd-1-x
+- mark: SG2008 v4
+  name: SG2008 v4
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2008-v4
+  - tp-link/sg2008-4-2x
+  - tp-link/sg2008-4-3x
+- mark: SG2008P v3
+  name: SG2008P v3
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2008p-v3
+  - tp-link/sg2008p-3-2x
+  - tp-link/sg2008p-3-3x
+- mark: SG2016P v1
+  name: SG2016P v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2016p-v1
+  - tp-link/sg2016p-1-2x
+  - tp-link/sg2016p-1-3x
+- mark: SG2210MP v4
+  name: SG2210MP v4
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2210mp-v4
+  - tp-link/sg2210mp-4-2x
+- mark: SG2210MP v5
+  name: SG2210MP v5
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2210mp-v5
+  - tp-link/sg2210mp-5-2x
+  - tp-link/sg2210mp-5-x
+- mark: SG2210P v5
+  name: SG2210P v5
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2210p-v5
+  - tp-link/sg2210p-5-2x
+  - tp-link/sg2210p-5-3x
+- mark: SG2210XMP-M2 v1
+  name: SG2210XMP-M2 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2210xmp-m2-v1
+  - tp-link/sg2210xmp-m2-1-x
+- mark: SG2218 v1
+  name: SG2218 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2218-v1
+  - tp-link/sg2218-1-2x
+  - tp-link/sg2218-1-3x
+- mark: SG2218P v1
+  name: SG2218P v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2218p-v1
+  - tp-link/sg2218p-1-2x
+- mark: SG2218P v2
+  name: SG2218P v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2218p-v2
+  - tp-link/sg2218p-2-2x
+  - tp-link/sg2218p-2-x
+- mark: SG2428LP v1
+  name: SG2428LP v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2428lp-v1
+  - tp-link/sg2428lp-1-x
+- mark: SG2428P v5
+  name: SG2428P v5
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2428p-v5
+  - tp-link/sg2428p-5-2x
+  - tp-link/sg2428p-5-3x
+- mark: SG2452LP v1
+  name: SG2452LP v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg2452lp-v1
+  - tp-link/sg2452lp-1-x
+- mark: SG3210 v3
+  name: SG3210 v3
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3210-v3
+  - tp-link/sg3210-3-2x
+  - tp-link/sg3210-3-3x
+- mark: SG3210X-M2 v1
+  name: SG3210X-M2 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3210x-m2-v1
+  - tp-link/sg3210x-m2-1-2x
+  - tp-link/sg3210x-m2-1-x
+- mark: SG3210XHP-M2 v3
+  name: SG3210XHP-M2 v3
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3210xhp-m2-v3
+  - tp-link/sg3210xhp-m2-3-x
+- mark: SG3218XP-M2 v1
+  name: SG3218XP-M2 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3218xp-m2-v1
+  - tp-link/sg3218xp-m2-1-x
+- mark: SG3428 v2
+  name: SG3428 v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3428-v2
+  - tp-link/sg3428-2-3x
+  - tp-link/sg3428-2-4x
+- mark: SG3428MP v6
+  name: SG3428MP v6
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3428mp-v6
+  - tp-link/sg3428mp-6-2x
+  - tp-link/sg3428mp-6-3x
+- mark: SG3428X-M2 v1
+  name: SG3428X-M2 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3428x-m2-v1
+  - tp-link/sg3428x-m2-1-2x
+- mark: SG3428X v1
+  name: SG3428X v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3428x-v1
+  - tp-link/sg3428x-1-3x
+  - tp-link/sg3428x-1-4x
+- mark: SG3428XF v1
+  name: SG3428XF v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3428xf-v1
+  - tp-link/sg3428xf-1-2x
+  - tp-link/sg3428xf-1-3x
+- mark: SG3428XMP v3
+  name: SG3428XMP v3
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3428xmp-v3
+  - tp-link/sg3428xmp-3-2x
+  - tp-link/sg3428xmp-3-3x
+- mark: SG3428XMPP v1
+  name: SG3428XMPP v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3428xmpp-v1
+  - tp-link/sg3428xmpp-1-2x
+  - tp-link/sg3428xmpp-1-x
+- mark: SG3428XPP-M2 v1
+  name: SG3428XPP-M2 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3428xpp-m2-v1
+  - tp-link/sg3428xpp-m2-1-2x
+- mark: SG3452 v1
+  name: SG3452 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3452-v1
+  - tp-link/sg3452-1-2x
+  - tp-link/sg3452-1-3x
+- mark: SG3452P v3
+  name: SG3452P v3
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3452p-v3
+  - tp-link/sg3452p-3-3x
+  - tp-link/sg3452p-3-4x
+- mark: SG3452X v1
+  name: SG3452X v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3452x-v1
+  - tp-link/sg3452x-1-2x
+  - tp-link/sg3452x-1-3x
+- mark: SG3452XMPP v1
+  name: SG3452XMPP v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3452xmpp-v1
+  - tp-link/sg3452xmpp-1-x
+- mark: SG3452XP v2
+  name: SG3452XP v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/sg3452xp-v2
+  - tp-link/sg3452xp-2-2x
+  - tp-link/sg3452xp-2-3x

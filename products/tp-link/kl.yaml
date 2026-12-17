@@ -1,0 +1,41 @@
+key: tp-link/kl
+publisher: tp-link
+name: KL
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+aliases:
+- tp-link/kl110-v4
+- tp-link/kl125-v4
+- tp-link/kl135-v2
+- tp-link/kl420l5-v1
+models:
+- mark: KL110 v4
+  name: KL110 v4
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/kl110-v4
+- mark: KL125 v4
+  name: KL125 v4
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/kl125-v4
+- mark: KL135 v2
+  name: KL135 v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/kl135-v2
+- mark: KL420L5 v1
+  name: KL420L5 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/kl420l5-v1

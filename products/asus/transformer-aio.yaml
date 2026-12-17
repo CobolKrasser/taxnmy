@@ -1,0 +1,28 @@
+key: asus/transformer-aio
+publisher: asus
+name: Transformer AiO
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- asus/transformer-aio-p1801
+- asus/transformer-aio-p1802
+models:
+- mark: P1801
+  name: Transformer AiO P1801
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/transformer-aio-p1801
+- mark: P1802
+  name: Transformer AiO P1802
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/transformer-aio-p1802

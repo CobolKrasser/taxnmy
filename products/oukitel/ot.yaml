@@ -1,0 +1,69 @@
+key: oukitel/ot
+publisher: oukitel
+name: OT
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- oukitel/ot13-a16
+- oukitel/ot13-a16-eea
+- oukitel/ot5-s-v
+- oukitel/ot5-s-v-eea
+- oukitel/ot5-s
+- oukitel/ot5-s-eea
+- oukitel/ot6-air
+- oukitel/ot6-air-row
+- oukitel/ot6-air-kids
+- oukitel/ot6-air-kids-row
+- oukitel/ot6-pro
+- oukitel/ot6-pro-eea
+models:
+- mark: OT13_A16
+  name: OT13_A16
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot13-a16
+  - oukitel/ot13-a16-eea
+- mark: OT5_S_V
+  name: OT5_S_V
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot5-s-v
+  - oukitel/ot5-s-v-eea
+  - oukitel/ot5-s
+  - oukitel/ot5-s-eea
+- mark: OT6_Air
+  name: OT6_Air
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot6-air
+  - oukitel/ot6-air-row
+- mark: OT6_Air_Kids
+  name: OT6_Air_Kids
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot6-air-kids
+  - oukitel/ot6-air-kids-row
+- mark: OT6_Pro
+  name: OT6_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot6-pro
+  - oukitel/ot6-pro-eea

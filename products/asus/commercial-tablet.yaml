@@ -1,0 +1,46 @@
+key: asus/commercial-tablet
+publisher: asus
+name: Commercial tablet
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- asus/commercial-tablet-10-m1000m
+- asus/commercial-tablet-10-r1000m
+- asus/commercial-tablet-8-m800m
+- asus/commercial-tablet-8-r800m
+models:
+- mark: 10" (M1000M)
+  name: Commercial tablet 10" (M1000M)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/commercial-tablet-10-m1000m
+- mark: 10" (R1000M)
+  name: Commercial tablet 10" (R1000M)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/commercial-tablet-10-r1000m
+- mark: 8" (M800M)
+  name: Commercial tablet 8" (M800M)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/commercial-tablet-8-m800m
+- mark: 8" (R800M)
+  name: Commercial tablet 8" (R800M)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/commercial-tablet-8-r800m

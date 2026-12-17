@@ -6,4 +6,106 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- logicom/logikids-10
+- logicom/logikids-11p
+- logicom/logikids-3
+- logicom/logikids-4
+- logicom/logikids-5-rev2
+- logicom/logikids-6
+- logicom/logikids-buddy
+- logicom/logikids-star
+- logicom/logikids11
+- logicom/logikids5
+- logicom/logikids-5
+- logicom/logikids7
+models:
+- mark: '10'
+  name: Logikids_10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/logikids-10
+- mark: 11P
+  name: LOGIKIDS_11P
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/logikids-11p
+- mark: '3'
+  name: Logikids 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/logikids-3
+- mark: '4'
+  name: Logikids 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/logikids-4
+- mark: 5_Rev2
+  name: LOGIKIDS_5_Rev2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/logikids-5-rev2
+- mark: '6'
+  name: Logikids_6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/logikids-6
+- mark: Buddy
+  name: Logikids_Buddy
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/logikids-buddy
+- mark: STAR
+  name: LOGIKIDS_STAR
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/logikids-star
+- mark: LOGIKIDS11
+  name: LOGIKIDS11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/logikids11
+- mark: LOGIKIDS5
+  name: LOGIKIDS5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/logikids5
+  - logicom/logikids-5
+- mark: LOGIKIDS7
+  name: LOGIKIDS7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/logikids7

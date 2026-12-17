@@ -1,0 +1,72 @@
+key: honor/6
+publisher: huawei
+brand: honor
+name: '6'
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- honor/6a
+- huawei/honor-6a
+- honor/honor-6a
+- honor/6c
+- huawei/honor-6c
+- honor/honor-6c
+- honor/6c-pro
+- huawei/honor-6c-pro
+- honor/honor-6c-pro
+- honor/6x
+- huawei/honor-6x
+- honor/honor-6x
+- honor/6a-pro
+- huawei/honor-6a-pro
+- honor/honor-6a-pro
+models:
+- mark: 6A
+  name: 6A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/6a
+  - huawei/honor-6a
+  - honor/honor-6a
+  - honor/6a-pro
+  - huawei/honor-6a-pro
+  - honor/honor-6a-pro
+- mark: 6C
+  name: 6C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/6c
+  - huawei/honor-6c
+  - honor/honor-6c
+- mark: 6C Pro
+  name: 6C Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/6c-pro
+  - huawei/honor-6c-pro
+  - honor/honor-6c-pro
+- mark: 6X
+  name: 6X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_6x
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_6x&resultsPerPage=1
+  aliases:
+  - honor/6x
+  - huawei/honor-6x
+  - honor/honor-6x
