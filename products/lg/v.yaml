@@ -12,7 +12,6 @@ aliases:
 - lg/v35-thinq
 - lg/v40-thinq
 - lg/v50-thinq
-- lg/v50s-thinq
 - lg/v60-thinq
 - lg/v60-thinq-5g
 models:
@@ -46,14 +45,6 @@ models:
     listed: https://wiki.lineageos.org/devices/flashlmdd/
   aliases:
   - lg/v50-thinq
-- mark: V50S ThinQ
-  name: V50S ThinQ
-  source: https://wiki.lineageos.org/devices/mh2lm/variant3/
-  versions:
-    assumed: true
-    listed: https://wiki.lineageos.org/devices/mh2lm/variant3/
-  aliases:
-  - lg/v50s-thinq
 - mark: V60 ThinQ
   name: V60 ThinQ
   source: https://wiki.lineageos.org/devices/timelm/

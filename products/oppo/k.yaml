@@ -14,6 +14,8 @@ aliases:
 - oppo/k15s
 - oppo/k3
 - oppo/k5
+- oppo/k15-pro
+- oppo/k15-pro-plus
 models:
 - mark: K1
   name: K1
@@ -71,3 +73,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/k5
+- mark: K15 Pro
+  name: K15 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/k15-pro
+- mark: K15 Pro+
+  name: K15 Pro+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/k15-pro-plus

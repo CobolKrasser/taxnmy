@@ -182,6 +182,14 @@ class SchemaAndLintTest(unittest.TestCase):
         found = [f for f in lint.lint(root.path, REPO / "schema") if f.rule == "TK4"]
         self.assertTrue(any(f.file == "products/mozilla/firefox.yaml" for f in found), found)
 
+    def test_the_key_of_the_product_as_an_alias_is_refused(self):
+        product = converted()
+        product["aliases"].append(product["key"])
+        self.assertEqual(len([f for f in self.errors(product) if "is the key of this product" in f.message]), 1)
+        product = converted()
+        product["models"][1]["aliases"] = [product["key"]]
+        self.assertEqual(len([f for f in self.errors(product) if "is the key of the product" in f.message]), 1)
+
 
 class AddressTest(unittest.TestCase):
     """Criterion 3: one way to designate a model, and an earlier key of a model leads to product and model."""
@@ -243,6 +251,81 @@ class ConvertTest(unittest.TestCase):
         self.assertEqual(sorted(p.name for p in (root.path / "products/mozilla").iterdir()), before)
         models.convert(root.path, plan, write=True)
         self.assertEqual([p.name for p in (root.path / "products/mozilla").iterdir()], ["firefox.yaml"])
+        self.assertEqual([f for f in lint.lint(root.path, REPO / "schema") if f.level == "error"], [])
+
+
+class VariantTest(unittest.TestCase):
+    """A model that is a variant of another model becomes an alias of that model and loses no key or code."""
+
+    def three(self) -> dict:
+        beta = dict(copy.deepcopy(IOS), key="mozilla/firefox-beta", name="Firefox Beta", aliases=[],
+                    identifiers=[{"purl": "pkg:generic/firefox-beta", "source": "https://www.mozilla.org/"}])
+        after = models.merge(copy.deepcopy(PRODUCT), [(copy.deepcopy(ANDROID), "Android"),
+                                                      (copy.deepcopy(IOS), "iOS"), (beta, "Beta")])
+        return {after["key"]: after}
+
+    def test_the_keys_and_codes_go_to_the_basis(self):
+        products = self.three()
+        models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
+        data = products["mozilla/firefox"]
+        self.assertEqual([m["mark"] for m in data["models"]], ["Android", "iOS"])
+        ios = data["models"][1]
+        self.assertIn("mozilla/firefox-beta", ios["aliases"])
+        self.assertIn("mozilla/firefox-beta", data["aliases"])
+        self.assertEqual(ios["identifiers"][0]["purl"], "pkg:generic/firefox-beta")
+        self.assertEqual(models.Index([data]).resolve("mozilla/firefox-beta"), models.Hit("mozilla/firefox", "iOS"))
+
+    def test_a_page_without_a_free_field_is_reported(self):
+        products = self.three()
+        products["mozilla/firefox"]["models"][1]["second_source"] = "https://example.org/"
+        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
+        self.assertEqual(left["pages"], [])  # the page of Beta is that of iOS
+        products = self.three()
+        products["mozilla/firefox"]["models"][2]["source"] = "https://example.org/beta/"
+        products["mozilla/firefox"]["models"][1]["second_source"] = "https://example.org/"
+        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
+        self.assertEqual(left["pages"], ["https://example.org/beta/"])
+        products = self.three()
+        products["mozilla/firefox"]["models"][2]["source"] = "https://example.org/beta/"
+        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
+        self.assertEqual((left["pages"], products["mozilla/firefox"]["models"][1]["second_source"]),
+                         ([], "https://example.org/beta/"))
+
+    def test_another_lifecycle_is_reported(self):
+        products = self.three()
+        products["mozilla/firefox"]["models"][2]["archived"] = {"source": "https://example.org/"}
+        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
+        self.assertEqual(left["lifecycle"], {"archived": {"source": "https://example.org/"}})
+        self.assertIsNone(models.make_variant(self.three(), "mozilla/firefox-beta", "mozilla/firefox", "iOS")["lifecycle"])
+
+    def test_one_model_left_is_refused(self):
+        products = {"mozilla/firefox": converted()}
+        with self.assertRaises(models.ConvertError):
+            models.make_variant(products, "mozilla/firefox-for-ios", "mozilla/firefox", "Android")
+
+    def test_an_unknown_key_or_basis_is_refused(self):
+        with self.assertRaises(models.ConvertError):
+            models.make_variant(self.three(), "mozilla/none", "mozilla/firefox", "iOS")
+        with self.assertRaises(models.ConvertError):
+            models.make_variant(self.three(), "mozilla/firefox-beta", "mozilla/firefox", "None")
+
+    def test_to_another_product_the_alias_moves(self):
+        products = self.three()
+        other = dict(copy.deepcopy(converted()), key="mozilla/thunderbird", aliases=[])
+        for m in other["models"]:
+            m["aliases"] = []
+        products[other["key"]] = other
+        models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS", "mozilla/thunderbird")
+        self.assertNotIn("mozilla/firefox-beta", products["mozilla/firefox"]["aliases"])
+        self.assertIn("mozilla/firefox-beta", products["mozilla/thunderbird"]["aliases"])
+        self.assertIn("mozilla/firefox-beta", products["mozilla/thunderbird"]["models"][1]["aliases"])
+
+    def test_the_plan_writes_a_valid_product(self):
+        root = Root(self)
+        root.put("products/mozilla/firefox.yaml", self.three()["mozilla/firefox"])
+        plan = [("mozilla/firefox-beta", "mozilla/firefox", "iOS", "mozilla/firefox")]
+        rows = models.variants(root.path, plan, write=True)
+        self.assertEqual(rows[0]["pages_left"], 0)
         self.assertEqual([f for f in lint.lint(root.path, REPO / "schema") if f.level == "error"], [])
 
 
@@ -332,6 +415,18 @@ class FillToolsTest(unittest.TestCase):
                            version="1.0", publisher="Mozilla", name="Firefox for Android")
         winget.plan([p], self.root.path)
         self.assertEqual((p.outcome, p.product), ("in-tax", "mozilla/firefox"), p.reason)
+
+    def test_the_check_of_all_fill_tools(self):
+        """`models.py fills` looks up every earlier key, also of a model whose name gives another key; with the
+        alias gone, winget too misses it."""
+        data = converted()
+        data["models"][0]["name"] = "Fenix"
+        self.root.put("products/mozilla/firefox.yaml", data)
+        found = models.fills(self.root.path)
+        self.assertEqual({k: v for k, v in found.items() if v}, {})
+        data["aliases"].remove(self.OLD)
+        self.root.put("products/mozilla/firefox.yaml", data)
+        self.assertIn(self.OLD, models.fills(self.root.path)["winget"])
 
 
 class KnownCasesTest(unittest.TestCase):

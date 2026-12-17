@@ -42,6 +42,24 @@ aliases:
 - samsung/galaxy-tab-s8-ultra-5g
 - samsung/galaxy-tab-s9-ultra
 - samsung/galaxy-tab-s9-ultra-5g
+- samsung/galaxy-tab-s10-fe
+- samsung/galaxy-tab-s10-fe-5g
+- samsung/galaxy-tab-s10-fe-plus
+- samsung/galaxy-tab-s10-fe-plus-5g
+- samsung/galaxy-tab-s7
+- samsung/galaxy-tab-s7-plus
+- samsung/galaxy-tab-s8
+- samsung/galaxy-tab-s8-5g
+- samsung/galaxy-tab-s8-plus
+- samsung/galaxy-tab-s8-plus-5g
+- samsung/galaxy-tab-s9
+- samsung/galaxy-tab-s9-5g
+- samsung/galaxy-tab-s9-fe
+- samsung/galaxy-tab-s9-fe-5g
+- samsung/galaxy-tab-s9-fe-plus
+- samsung/galaxy-tab-s9-fe-plus-5g
+- samsung/galaxy-tab-s9-plus
+- samsung/galaxy-tab-s9-plus-5g
 models:
 - mark: '10.5'
   name: Galaxy Tab S 10.5
@@ -95,12 +113,6 @@ models:
   aliases:
   - samsung/galaxy-tab-s11
   - samsung/galaxy-tab-s11-5g
-- mark: S11 Ultra
-  name: Galaxy Tab S11 Ultra
-  source: https://endoflife.date/samsung-galaxy-tab
-  versions:
-    source: https://endoflife.date/samsung-galaxy-tab
-  aliases:
   - samsung/galaxy-tab-s11-ultra
   - samsung/galaxy-tab-s11-ultra-5g
 - mark: S12+
@@ -212,14 +224,64 @@ models:
   aliases:
   - samsung/galaxy-tab-s7-fe
   - samsung/galaxy-tab-s7-fe-5g
-- mark: S8 Ultra
-  name: Galaxy Tab S8 Ultra
+- mark: S10 FE
+  name: Galaxy Tab S10 FE
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
+  - samsung/galaxy-tab-s10-fe
+  - samsung/galaxy-tab-s10-fe-5g
+  - samsung/galaxy-tab-s10-fe-plus
+  - samsung/galaxy-tab-s10-fe-plus-5g
+- mark: S7
+  name: Galaxy Tab S7
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  archived:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-s7
+  - samsung/galaxy-tab-s7-plus
+- mark: S8
+  name: Galaxy Tab S8
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-s8
+  - samsung/galaxy-tab-s8-5g
+  - samsung/galaxy-tab-s8-plus
+  - samsung/galaxy-tab-s8-plus-5g
   - samsung/galaxy-tab-s8-ultra
   - samsung/galaxy-tab-s8-ultra-5g
+- mark: S9
+  name: Galaxy Tab S9
+  source: https://www.samsung.com/uk/support/model/SM-X710NZAAEUB/
+  versions:
+    source: https://doc.samsungmobile.com/SM-X710/026923230710/eng.html
+  aliases:
+  - samsung/galaxy-tab-s9
+  - samsung/galaxy-tab-s9-5g
+- mark: S9 FE
+  name: Galaxy Tab S9 FE
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-s9-fe
+  - samsung/galaxy-tab-s9-fe-5g
+  - samsung/galaxy-tab-s9-fe-plus
+  - samsung/galaxy-tab-s9-fe-plus-5g
+- mark: S9+
+  name: Galaxy Tab S9+
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-s9-plus
+  - samsung/galaxy-tab-s9-plus-5g
 - mark: S9 Ultra
   name: Galaxy Tab S9 Ultra
   source: https://endoflife.date/samsung-galaxy-tab

@@ -96,13 +96,6 @@ models:
   aliases:
   - motorola/moto-e-4
   - motorola/moto-e4
-- mark: (4) Plus
-  name: Moto E (4) Plus
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - motorola/moto-e-4-plus
 - mark: (5)
   name: Moto E (5)
@@ -113,13 +106,6 @@ models:
   aliases:
   - motorola/moto-e-5
   - motorola/moto-e5
-- mark: (5) cruise
-  name: moto e(5) cruise
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - motorola/moto-e-5-cruise
   - motorola/moto-e-5-play
   - motorola/moto-e5-play
@@ -148,13 +134,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e-7
-- mark: (7) power
-  name: moto e(7) power
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - motorola/moto-e-7-power
 - mark: (7i) power
   name: moto e(7i) power
@@ -225,14 +204,6 @@ models:
   aliases:
   - motorola/moto-e22
   - motorola-mobility/moto-e22
-- mark: E22I
-  name: Moto E22I
-  source: https://endoflife.date/motorola-mobility
-  versions:
-    source: https://endoflife.date/motorola-mobility
-  archived:
-    source: https://endoflife.date/motorola-mobility
-  aliases:
   - motorola/moto-e22i
   - motorola-mobility/moto-e22i
 - mark: E22S
@@ -253,13 +224,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e3
-- mark: E3 Power
-  name: Moto E3 Power
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - motorola/moto-e3-power
 - mark: E30
   name: Moto E30

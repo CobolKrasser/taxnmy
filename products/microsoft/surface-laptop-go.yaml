@@ -8,6 +8,34 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:microsoft:surface_laptop_go
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_laptop_go&resultsPerPage=1
-aliases: []
-archived:
+aliases:
+- microsoft/surface-laptop-go-2
+- microsoft/surface-laptop-go-3
+models:
+- mark: 1st gen
+  name: Surface Laptop Go (1st gen)
   source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  archived:
+    source: https://endoflife.date/surface
+- mark: '2'
+  name: Surface Laptop Go 2
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  identifiers:
+  - cpe: cpe:2.3:h:microsoft:surface_laptop_go_2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_laptop_go_2&resultsPerPage=1
+  aliases:
+  - microsoft/surface-laptop-go-2
+- mark: '3'
+  name: Surface Laptop Go 3
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  identifiers:
+  - cpe: cpe:2.3:h:microsoft:surface_laptop_go_3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_laptop_go_3&resultsPerPage=1
+  aliases:
+  - microsoft/surface-laptop-go-3

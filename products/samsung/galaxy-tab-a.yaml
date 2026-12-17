@@ -32,6 +32,11 @@ aliases:
 - samsung/galaxy-tab-a-8
 - samsung/galaxy-tab-a9-plus-2025
 - samsung/galaxy-taba-plus10-1
+- samsung/galaxy-tab-a11
+- samsung/galaxy-tab-a11-plus
+- samsung/galaxy-tab-a11-plus-5g
+- samsung/galaxy-tab-a9
+- samsung/galaxy-tab-a9-plus
 models:
 - mark: 10.1 (2016)
   name: Galaxy Tab A 10.1 (2016)
@@ -195,3 +200,32 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-taba-plus10-1
+- mark: A11
+  name: Galaxy Tab A11
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-a11
+- mark: A11+
+  name: Galaxy Tab A11+
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-a11-plus
+  - samsung/galaxy-tab-a11-plus-5g
+- mark: A9
+  name: Galaxy Tab A9
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-a9
+- mark: A9+
+  name: Galaxy Tab A9+
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-a9-plus

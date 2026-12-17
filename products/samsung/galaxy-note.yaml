@@ -35,6 +35,8 @@ aliases:
 - samsung/galaxy-note4
 - samsung/galaxy-note7
 - samsung/galaxy-note8
+- samsung/galaxy-note10
+- samsung/galaxy-note10-plus
 models:
 - mark: 1st gen
   name: Galaxy Note (1st gen)
@@ -100,14 +102,6 @@ models:
   - samsung/galaxy-note-5
   - samsung/galaxy-note5
   - samsung/galaxy-note-5-usa
-- mark: 5 Duos
-  name: Galaxy Note 5 Duos
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-note-5-duos
 - mark: '7'
   name: Galaxy Note 7
@@ -193,14 +187,6 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-note20
-- mark: Note20 Ultra
-  name: Galaxy Note20 Ultra
-  source: https://endoflife.date/samsung-mobile
-  versions:
-    source: https://endoflife.date/samsung-mobile
-  archived:
-    source: https://endoflife.date/samsung-mobile
-  aliases:
   - samsung/galaxy-note20-ultra
 - mark: Note3
   name: Galaxy Note3
@@ -213,13 +199,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_note_3&resultsPerPage=1
   aliases:
   - samsung/galaxy-note3
-- mark: Note3 Duos
-  name: Galaxy Note3 Duos
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - samsung/galaxy-note3-duos
 - mark: Note4
   name: Galaxy Note4
@@ -254,3 +233,13 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-note8
+- mark: Note10
+  name: Galaxy Note10
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-note10
+  - samsung/galaxy-note10-plus

@@ -49,14 +49,8 @@ models:
     listed: https://wiki.lineageos.org/devices/addison/
   aliases:
   - motorola/moto-z-play
-- mark: Play Droid
-  name: Moto Z Play Droid
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - motorola/moto-z-play-droid
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
 - mark: z2 force
   name: moto z2 force
   source: https://wiki.lineageos.org/devices/nash/variant1/

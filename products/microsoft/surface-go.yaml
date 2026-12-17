@@ -5,7 +5,51 @@ kind: device
 source: https://endoflife.date/surface
 versions:
   source: https://endoflife.date/surface
-identifiers: []
-aliases: []
-archived:
+aliases:
+- microsoft/surface-go-2
+- microsoft/surface-go-3
+- microsoft/surface-go-4
+- microsoft/surface-go-with-lte-advanced
+models:
+- mark: 1st gen
+  name: Surface Go (1st gen)
   source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  archived:
+    source: https://endoflife.date/surface
+- mark: '2'
+  name: Surface Go 2
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  archived:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-go-2
+- mark: '3'
+  name: Surface Go 3
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  identifiers:
+  - cpe: cpe:2.3:h:microsoft:surface_go_3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_go_3&resultsPerPage=1
+  aliases:
+  - microsoft/surface-go-3
+- mark: '4'
+  name: Surface Go 4
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-go-4
+- mark: with LTE Advanced
+  name: Surface Go with LTE Advanced
+  source: https://endoflife.date/surface
+  versions:
+    source: https://endoflife.date/surface
+  archived:
+    source: https://endoflife.date/surface
+  aliases:
+  - microsoft/surface-go-with-lte-advanced

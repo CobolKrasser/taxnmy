@@ -21,6 +21,8 @@ aliases:
 - lg/q9
 - lg/q9-one
 - lg/q92
+- lg/q7
+- lg/q7-plus
 models:
 - mark: Q31
   name: Q31
@@ -132,3 +134,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/q92
+- mark: Q7
+  name: Q7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/q7
+- mark: Q7+
+  name: Q7+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/q7-plus

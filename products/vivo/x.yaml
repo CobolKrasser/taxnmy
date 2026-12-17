@@ -63,6 +63,8 @@ aliases:
 - vivo/x9plus
 - vivo/x9s
 - vivo/x9s-plus
+- vivo/x90-pro
+- vivo/x90-pro-plus
 models:
 - mark: X100
   name: X100
@@ -96,13 +98,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x100s
-- mark: X100s Pro
-  name: X100s Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - vivo/x100s-pro
 - mark: X20
   name: X20
@@ -120,6 +115,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x200
+  - vivo/x200-pro
+  - vivo/x200-pro-mini
 - mark: X200 FE
   name: X200 FE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -128,22 +125,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x200-fe
-- mark: X200 Pro
-  name: X200 Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vivo/x200-pro
-- mark: X200 Pro mini
-  name: X200 Pro mini
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vivo/x200-pro-mini
 - mark: X200 Ultra
   name: X200 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -176,13 +157,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x20plus
-- mark: X20Plus UD
-  name: X20Plus UD
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - vivo/x20plus-ud
 - mark: X21A
   name: X21A
@@ -216,6 +190,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x300
+  - vivo/x300-pro
 - mark: X300 E
   name: X300 E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -232,14 +207,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x300-fe
-- mark: X300 Pro
-  name: X300 Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vivo/x300-pro
 - mark: X300 Ultra
   name: X300 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -472,6 +439,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x90
+  - vivo/x90-pro
 - mark: X90s
   name: X90s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -512,3 +480,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x9s-plus
+- mark: X90 Pro+
+  name: X90 Pro+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/x90-pro-plus

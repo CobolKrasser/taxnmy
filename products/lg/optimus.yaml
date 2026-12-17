@@ -116,6 +116,7 @@ models:
   - lg/p920
   - lg/p920h
   - lg/p925g
+  - lg/optimus-3d-max
 - mark: 3D Cube
   name: Optimus 3D Cube
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -124,14 +125,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-3d-cube
-- mark: 3D MAX
-  name: Optimus 3D MAX
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - lg/optimus-3d-max
 - mark: 4X HD
   name: Optimus 4X HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv

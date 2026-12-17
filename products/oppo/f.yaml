@@ -26,17 +26,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/f11
-- mark: F11 Pro
-  name: F11 Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  - oppo/f11-pro
   identifiers:
   - cpe: cpe:2.3:h:oppo:oppo_f11_pro
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:oppo:oppo_f11_pro&resultsPerPage=1
-  aliases:
-  - oppo/f11-pro
 - mark: F17 Pro
   name: F17 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv

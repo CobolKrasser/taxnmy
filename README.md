@@ -221,6 +221,14 @@ most used first), and the versions most of its models have. A code stands once i
 a code the product carries leaves its models, and a code at two or more models goes to the product,
 once. The lint refuses a code that stands at the product and at a model, or at two models.
 
+**Variants.** `python tools/models.py variant PLAN` makes a model a variant of another model, from a
+plan of `key;product;basis` rows, with an optional column `into` for a basis in another product. The
+model leaves its product; its keys become aliases of the basis and of the product of the basis, and
+its codes go to the basis unless that product already carries them. Its pages go to a free page
+field of the basis. A page without a free field, other versions and another archive state are
+reported, not kept. A product that would keep one model is refused. Without `--write` it only
+reports.
+
 `python tools/models.py fills` runs, on the whole dataset, the lookup of every fill tool for every
 earlier key of a model, and lists per fill tool the keys a round would write again as a product of
 its own. Every list must be empty. It runs locally, not in CI.

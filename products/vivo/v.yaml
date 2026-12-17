@@ -49,6 +49,8 @@ aliases:
 - vivo/v9
 - vivo/v9-6gb
 - vivo/v9-pro
+- vivo/v3max-a
+- vivo/v3max-plus-a
 models:
 - mark: V1
   name: V1
@@ -235,13 +237,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/v40-se
-- mark: V40 SE 80W
-  name: V40 SE 80W
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - vivo/v40-se-80w
 - mark: V40e
   name: V40e
@@ -379,3 +374,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/v9-pro
+- mark: V3Max A
+  name: V3Max A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v3max-a
+- mark: V3Max + A
+  name: V3Max + A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v3max-plus-a

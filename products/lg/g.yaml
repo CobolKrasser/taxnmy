@@ -41,6 +41,7 @@ aliases:
 - lg/g8s
 - lg/g8s-thinq
 - lg/g8x-thinq
+- lg/v50s-thinq
 models:
 - mark: G2
   name: G2
@@ -151,6 +152,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g4-beat
+  - lg/g4s
 - mark: G4 Stylus
   name: G4 Stylus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -175,14 +177,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g4c
-- mark: G4s
-  name: G4s
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - lg/g4s
 - mark: G5 SE
   name: G5 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -255,3 +249,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g8x-thinq
+- mark: V50S ThinQ
+  name: V50S ThinQ
+  source: https://wiki.lineageos.org/devices/mh2lm/variant3/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/mh2lm/variant3/
+  aliases:
+  - lg/v50s-thinq
