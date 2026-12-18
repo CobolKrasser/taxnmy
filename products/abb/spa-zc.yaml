@@ -1,0 +1,25 @@
+key: abb/spa-zc
+publisher: abb
+name: SPA ZC
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+aliases:
+- abb/spa-zc-400
+- abb/spa-zc-402
+models:
+- mark: '400'
+  name: SPA ZC-400
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  aliases:
+  - abb/spa-zc-400
+- mark: '402'
+  name: SPA ZC-402
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  aliases:
+  - abb/spa-zc-402

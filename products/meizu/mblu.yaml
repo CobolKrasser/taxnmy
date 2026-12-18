@@ -1,0 +1,37 @@
+key: meizu/mblu
+publisher: meizu
+name: Mblu
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- meizu/mblu-21
+- meizu/mblu-22
+- meizu/mblu-22-pro
+models:
+- mark: '21'
+  name: Mblu 21
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/mblu-21
+- mark: '22'
+  name: Mblu 22
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/mblu-22
+- mark: 22 Pro
+  name: Mblu 22 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/mblu-22-pro

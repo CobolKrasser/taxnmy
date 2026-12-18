@@ -1,0 +1,39 @@
+key: zte/zmax
+publisher: zte
+name: Zmax
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- zte/zmax-3
+- zte/zmax-one
+- zte/zmax-pro
+- zte/z981
+models:
+- mark: '3'
+  name: Zmax 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/zmax-3
+- mark: One
+  name: Zmax One
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/zmax-one
+- mark: Pro
+  name: Zmax Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/zmax-pro
+  - zte/z981

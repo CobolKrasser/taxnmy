@@ -1,0 +1,65 @@
+key: endress-plus-hauser/promass
+publisher: endress-plus-hauser
+name: Promass
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- endress-plus-hauser/promass-40
+- endress-plus-hauser/promass-60
+- endress-plus-hauser/promass-63
+- endress-plus-hauser/promass-80
+- endress-plus-hauser/promass-83
+- endress-plus-hauser/promass-83-hart
+- endress-plus-hauser/promass-84
+models:
+- mark: / 40
+  name: Promass / 40
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/promass-40
+- mark: / 60
+  name: Promass / 60
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/promass-60
+- mark: / 63
+  name: Promass / 63
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/promass-63
+- mark: / 80
+  name: Promass / 80
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/promass-80
+- mark: / 83
+  name: Promass / 83
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/promass-83
+- mark: / 83 / HART
+  name: Promass / 83 / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/promass-83-hart
+- mark: / 84
+  name: Promass / 84
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/promass-84

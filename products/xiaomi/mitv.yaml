@@ -6,4 +6,40 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- xiaomi/mitv2
+- xiaomi/mitv3s-55-60
+- xiaomi/mitv3s
+- xiaomi/mitv4c
+models:
+- mark: (2013)
+  name: MiTV (2013)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: MiTV2
+  name: MiTV2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mitv2
+- mark: MITV3S-55/60
+  name: MITV3S-55/60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mitv3s-55-60
+  - xiaomi/mitv3s
+- mark: MiTV4C
+  name: MiTV4C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mitv4c

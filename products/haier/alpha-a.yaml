@@ -1,0 +1,48 @@
+key: haier/alpha-a
+publisher: haier
+name: Alpha A
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- haier/alpha-a1
+- haier/alpha-a2
+- haier/alpha-a3
+- haier/alpha-a6
+- haier/alpha-a3-lite
+models:
+- mark: A1
+  name: Alpha A1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/alpha-a1
+- mark: A2
+  name: Alpha A2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/alpha-a2
+- mark: A3
+  name: Alpha A3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/alpha-a3
+  - haier/alpha-a3-lite
+- mark: A6
+  name: Alpha A6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/alpha-a6

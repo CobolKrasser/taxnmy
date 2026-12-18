@@ -6,4 +6,38 @@ source: https://developer.garmin.com/connect-iq/compatible-devices/
 versions:
   assumed: true
   listed: https://developer.garmin.com/connect-iq/compatible-devices/
-aliases: []
+aliases:
+- garmin/edge-explore-2
+- garmin/edge-explore-3
+- garmin/edge-explore-3-plus
+models:
+- mark: 1st gen
+  name: Edge Explore (1st gen)
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+- mark: '2'
+  name: Edge Explore 2
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/edge-explore-2
+- mark: '3'
+  name: Edge Explore 3
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/edge-explore-3
+- mark: 3 Plus
+  name: Edge Explore 3 Plus
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/edge-explore-3-plus

@@ -1,0 +1,96 @@
+key: phoenix-contact/rfc
+publisher: phoenix-contact
+name: RFC
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- phoenix-contact/rfc-430-eth
+- phoenix-contact/rfc-450-eth
+- phoenix-contact/rfc-460r
+- phoenix-contact/rfc-460r-pn-3tx-s
+- phoenix-contact/rfc-470-pn-3tx
+- phoenix-contact/rfc-470s
+- phoenix-contact/rfc-480s
+- phoenix-contact/rfc-430-eth-ib
+- phoenix-contact/rfc-450-eth-ib
+- phoenix-contact/rfc-460r-pn-3tx
+- phoenix-contact/rfc-470s-pn-3tx
+- phoenix-contact/rfc-480s-pn-4tx
+models:
+- mark: 430 ETH
+  name: RFC 430 ETH
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - phoenix-contact/rfc-430-eth
+  - phoenix-contact/rfc-430-eth-ib
+  identifiers:
+  - cpe: cpe:2.3:h:phoenixcontact:rfc_430_eth-ib
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:rfc_430_eth-ib&resultsPerPage=1
+- mark: 450 ETH
+  name: RFC 450 ETH
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - phoenix-contact/rfc-450-eth
+  - phoenix-contact/rfc-450-eth-ib
+  identifiers:
+  - cpe: cpe:2.3:h:phoenixcontact:rfc_450_eth-ib
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:rfc_450_eth-ib&resultsPerPage=1
+- mark: 460R
+  name: RFC 460R
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - phoenix-contact/rfc-460r
+  - phoenix-contact/rfc-460r-pn-3tx
+  identifiers:
+  - cpe: cpe:2.3:h:phoenixcontact:rfc_460r_pn_3tx
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:rfc_460r_pn_3tx&resultsPerPage=1
+- mark: 460R PN 3TX-S
+  name: RFC 460R PN 3TX-S
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:phoenixcontact:rfc_460r_pn_3tx-s
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:rfc_460r_pn_3tx-s&resultsPerPage=1
+  aliases:
+  - phoenix-contact/rfc-460r-pn-3tx-s
+- mark: 470 PN 3TX
+  name: RFC 470 PN 3TX
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:phoenixcontact:rfc_470_pn_3tx
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:rfc_470_pn_3tx&resultsPerPage=1
+  aliases:
+  - phoenix-contact/rfc-470-pn-3tx
+- mark: 470S
+  name: RFC 470S
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - phoenix-contact/rfc-470s
+  - phoenix-contact/rfc-470s-pn-3tx
+  identifiers:
+  - cpe: cpe:2.3:h:phoenixcontact:rfc_470s_pn_3tx
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:rfc_470s_pn_3tx&resultsPerPage=1
+- mark: 480S
+  name: RFC 480S
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - phoenix-contact/rfc-480s
+  - phoenix-contact/rfc-480s-pn-4tx
+  identifiers:
+  - cpe: cpe:2.3:h:phoenixcontact:rfc_480s_pn_4tx
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:rfc_480s_pn_4tx&resultsPerPage=1

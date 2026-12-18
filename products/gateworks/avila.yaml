@@ -1,0 +1,64 @@
+key: gateworks/avila
+publisher: gateworks
+name: Avila
+kind: device
+source: https://openwrt.org/toh/gateworks/avila_gw2342
+second_source: https://openwrt.org/toh/hwdata/gateworks/gateworks_avilagw2347
+versions:
+  assumed: true
+  listed: https://openwrt.org/toh/gateworks/avila_gw2342
+aliases:
+- gateworks/avila-gw2342
+- gateworks/avila-gw2347
+- gateworks/avila-gw2348-2
+- gateworks/avila-gw2348-4
+- gateworks/avila-gw2355
+- gateworks/avila-gw2357
+models:
+- mark: GW2342
+  name: Avila GW2342
+  source: https://openwrt.org/toh/gateworks/avila_gw2342
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/gateworks/avila_gw2342
+  aliases:
+  - gateworks/avila-gw2342
+- mark: GW2347
+  name: Avila GW2347
+  source: https://openwrt.org/toh/hwdata/gateworks/gateworks_avilagw2347
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/gateworks/gateworks_avilagw2347
+  aliases:
+  - gateworks/avila-gw2347
+- mark: GW2348-2
+  name: Avila GW2348-2
+  source: https://openwrt.org/toh/hwdata/gateworks/gateworks_avilagw2348-2
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/gateworks/gateworks_avilagw2348-2
+  aliases:
+  - gateworks/avila-gw2348-2
+- mark: GW2348-4
+  name: Avila GW2348-4
+  source: https://openwrt.org/toh/hwdata/gateworks/gateworks_avilagw2348-4
+  versions:
+    source: https://openwrt.org/toh/hwdata/gateworks/gateworks_avilagw2348-4
+  aliases:
+  - gateworks/avila-gw2348-4
+- mark: GW2355
+  name: Avila GW2355
+  source: https://openwrt.org/toh/hwdata/gateworks/gateworks_avilagw2355
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/gateworks/gateworks_avilagw2355
+  aliases:
+  - gateworks/avila-gw2355
+- mark: GW2357
+  name: Avila GW2357
+  source: https://openwrt.org/toh/hwdata/gateworks/gateworks_avilagw2357
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/gateworks/gateworks_avilagw2357
+  aliases:
+  - gateworks/avila-gw2357

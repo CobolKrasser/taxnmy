@@ -18,6 +18,8 @@ aliases:
 - blu/dash-x
 - blu/dash-x2
 - blu/dash-xl
+- blu/dash-l4-lte
+- blu/dash-x-lte
 models:
 - mark: '4.5'
   name: Dash 4.5
@@ -107,3 +109,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/dash-xl
+- mark: L4 LTE
+  name: Dash L4 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-l4-lte
+- mark: X LTE
+  name: DASH X LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/dash-x-lte

@@ -6,4 +6,55 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- wiko/tommy2
+- wiko/tommy2-plus
+- wiko/tommy3
+- wiko/w-k600
+- wiko/tommy3-plus
+models:
+- mark: 1st gen
+  name: Tommy (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: TOMMY2
+  name: TOMMY2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/tommy2
+- mark: Tommy2 Plus
+  name: Tommy2 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/tommy2-plus
+- mark: Tommy3
+  name: Tommy3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:wikomobile:tommy_3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:wikomobile:tommy_3&resultsPerPage=1
+  aliases:
+  - wiko/tommy3
+  - wiko/w-k600
+- mark: Tommy3 Plus
+  name: Tommy3 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:wikomobile:tommy_3_plus
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:wikomobile:tommy_3_plus&resultsPerPage=1
+  aliases:
+  - wiko/tommy3-plus

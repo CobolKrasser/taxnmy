@@ -1,0 +1,37 @@
+key: fujitsu/patio
+publisher: fujitsu
+name: Patio
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- fujitsu/patio100
+- fujitsu/patio600
+- fujitsu/patio730
+models:
+- mark: Patio100
+  name: Patio100
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/patio100
+- mark: Patio600
+  name: Patio600
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/patio600
+- mark: Patio730
+  name: Patio730
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/patio730

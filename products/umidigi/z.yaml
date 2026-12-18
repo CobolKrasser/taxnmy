@@ -1,0 +1,28 @@
+key: umidigi/z
+publisher: umidigi
+name: Z
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- umidigi/z2
+- umidigi/z2-pro
+models:
+- mark: Z2
+  name: Z2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/z2
+- mark: Z2 Pro
+  name: Z2 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/z2-pro

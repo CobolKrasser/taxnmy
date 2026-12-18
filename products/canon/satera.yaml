@@ -1,0 +1,50 @@
+key: canon/satera
+publisher: canon
+name: Satera
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-1789
+second_source: https://www.cve.org/CVERecord?id=CVE-2025-2146
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1789
+aliases:
+- canon/satera-mf457dw
+- canon/satera-mf551dw
+- canon/satera-mf7525f
+- canon/satera-mf7625f
+- canon/satera-mf7725f
+models:
+- mark: MF457dw
+  name: Satera MF457dw
+  source: https://www.cve.org/CVERecord?id=CVE-2025-2146
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-2146
+  aliases:
+  - canon/satera-mf457dw
+- mark: MF551dw
+  name: Satera MF551dw
+  source: https://www.cve.org/CVERecord?id=CVE-2025-2146
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-2146
+  aliases:
+  - canon/satera-mf551dw
+- mark: MF7525F
+  name: Satera MF7525F
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1789
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1789
+  aliases:
+  - canon/satera-mf7525f
+- mark: MF7625F
+  name: Satera MF7625F
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1789
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1789
+  aliases:
+  - canon/satera-mf7625f
+- mark: MF7725F
+  name: Satera MF7725F
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1789
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1789
+  aliases:
+  - canon/satera-mf7725f

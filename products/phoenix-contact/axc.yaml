@@ -1,0 +1,48 @@
+key: phoenix-contact/axc
+publisher: phoenix-contact
+name: AXC
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- phoenix-contact/axc-1050
+- phoenix-contact/axc-3050
+- phoenix-contact/axc-f-2152
+- phoenix-contact/axc-1050-xc
+- phoenix-contact/axc-1050xc
+models:
+- mark: '1050'
+  name: AXC 1050
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:phoenixcontact:axc_1050
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:axc_1050&resultsPerPage=1
+  - cpe: cpe:2.3:h:phoenixcontact:axc_1050_xc
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:axc_1050_xc&resultsPerPage=1
+  aliases:
+  - phoenix-contact/axc-1050
+  - phoenix-contact/axc-1050-xc
+  - phoenix-contact/axc-1050xc
+- mark: '3050'
+  name: AXC 3050
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:phoenixcontact:axc_3050
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:axc_3050&resultsPerPage=1
+  aliases:
+  - phoenix-contact/axc-3050
+- mark: F 2152
+  name: AXC F 2152
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:phoenixcontact:axc_f_2152
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:axc_f_2152&resultsPerPage=1
+  aliases:
+  - phoenix-contact/axc-f-2152

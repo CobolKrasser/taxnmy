@@ -1,0 +1,25 @@
+key: sick/bulkscan
+publisher: sick
+name: Bulkscan
+kind: device
+source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+aliases:
+- sick/bulkscan-lms111
+- sick/bulkscan-lms511
+models:
+- mark: LMS111
+  name: Bulkscan LMS111
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - sick/bulkscan-lms111
+- mark: LMS511
+  name: Bulkscan LMS511
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - sick/bulkscan-lms511

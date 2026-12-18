@@ -10,4 +10,51 @@ identifiers:
   source: https://on.dcl.csa-iot.org/dcl/model/models/4999/24700
 - matter: 1387:607D
   source: https://on.dcl.csa-iot.org/dcl/model/models/4999/24701
-aliases: []
+aliases:
+- govee/floor-lamp-2-pro
+- govee/floor-lamp-3
+- govee/floor-lamp-3-lite
+- govee/floor-lamp-basic
+models:
+- mark: 2 Pro
+  name: Floor Lamp 2 Pro
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4999/5792
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/5792
+  identifiers:
+  - matter: 1387:16A0
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/5792
+  aliases:
+  - govee/floor-lamp-2-pro
+- mark: '3'
+  name: Floor Lamp 3
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4999/5808
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/5808
+  identifiers:
+  - matter: 1387:16B0
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/5808
+  aliases:
+  - govee/floor-lamp-3
+- mark: 3 Lite
+  name: Floor Lamp 3 Lite
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4999/5824
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/5824
+  identifiers:
+  - matter: 1387:16C0
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/5824
+  aliases:
+  - govee/floor-lamp-3-lite
+- mark: Basic
+  name: Floor Lamp Basic
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4999/24694
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/24694
+  identifiers:
+  - matter: 1387:6076
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/24694
+  - matter: 1387:8076
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/32886
+  aliases:
+  - govee/floor-lamp-basic

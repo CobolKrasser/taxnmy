@@ -1,0 +1,82 @@
+key: condor/allure
+publisher: condor
+name: Allure
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- condor/allure-a55-plus
+- condor/allure-a8-pro
+- condor/allure-m1
+- condor/allure-m1-plus
+- condor/allure-m2
+- condor/allure-m3
+- condor/allure-m3-lite
+- condor/allure-x
+models:
+- mark: A55 Plus
+  name: Allure A55 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/allure-a55-plus
+- mark: A8_Pro
+  name: Allure_A8_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/allure-a8-pro
+- mark: M1
+  name: Allure M1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/allure-m1
+- mark: M1 Plus
+  name: Allure M1 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/allure-m1-plus
+- mark: M2
+  name: Allure M2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/allure-m2
+- mark: M3
+  name: Allure M3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/allure-m3
+- mark: M3 Lite
+  name: Allure M3 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/allure-m3-lite
+- mark: X
+  name: Allure X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/allure-x

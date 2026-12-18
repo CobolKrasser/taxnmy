@@ -5,4 +5,43 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-aliases: []
+aliases:
+- abb/arc600a2323na
+- abb/arc600a2324na
+- abb/arc600a2325na
+models:
+- mark: 1st gen
+  name: ARC600 (1st gen)
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+- mark: ARC600A2323NA
+  name: ARC600A2323NA
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:abb:arc600a2323na
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:abb:arc600a2323na&resultsPerPage=1
+  aliases:
+  - abb/arc600a2323na
+- mark: ARC600A2324NA
+  name: ARC600A2324NA
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:abb:arc600a2324na
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:abb:arc600a2324na&resultsPerPage=1
+  aliases:
+  - abb/arc600a2324na
+- mark: ARC600A2325NA
+  name: ARC600A2325NA
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:abb:arc600a2325na
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:abb:arc600a2325na&resultsPerPage=1
+  aliases:
+  - abb/arc600a2325na

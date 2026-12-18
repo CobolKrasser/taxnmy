@@ -1,0 +1,33 @@
+key: abb/bcu-knx
+publisher: abb
+name: BCU KNX
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-4008
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-4008
+aliases:
+- abb/bcu-knx-ba-u1-0-1
+- abb/bcu-knx-ba-u1-0-11
+- abb/bcu-knx-ba-u1-0-21
+models:
+- mark: ', BA-U1.0.1'
+  name: BCU KNX, BA-U1.0.1
+  source: https://www.cve.org/CVERecord?id=CVE-2024-4008
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-4008
+  aliases:
+  - abb/bcu-knx-ba-u1-0-1
+- mark: ', BA-U1.0.11'
+  name: BCU KNX, BA-U1.0.11
+  source: https://www.cve.org/CVERecord?id=CVE-2024-4008
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-4008
+  aliases:
+  - abb/bcu-knx-ba-u1-0-11
+- mark: ', BA-U1.0.21'
+  name: BCU KNX, BA-U1.0.21
+  source: https://www.cve.org/CVERecord?id=CVE-2024-4008
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-4008
+  aliases:
+  - abb/bcu-knx-ba-u1-0-21

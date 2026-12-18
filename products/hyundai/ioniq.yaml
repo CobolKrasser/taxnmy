@@ -1,0 +1,43 @@
+key: hyundai/ioniq
+publisher: hyundai
+name: IONIQ
+kind: device
+source: https://www.hyundai.com/au/en/owning/ota-updates
+second_source: https://www.hyundai.com/nl/nl/over-the-air-updates/voertuigsoftware-updates.html
+versions:
+  source: https://www.hyundai.com/au/en/owning/ota-updates
+aliases:
+- hyundai/ioniq-5
+- hyundai/ioniq-5-n
+- hyundai/ioniq-6
+- hyundai/ioniq-9
+models:
+- mark: '5'
+  name: IONIQ 5
+  source: https://www.hyundai.com/au/en/owning/ota-updates
+  versions:
+    source: https://www.hyundai.com/au/en/owning/ota-updates
+  aliases:
+  - hyundai/ioniq-5
+- mark: 5 N
+  name: IONIQ 5 N
+  source: https://www.hyundai.com/au/en/owning/ota-updates
+  versions:
+    source: https://www.hyundai.com/au/en/owning/ota-updates
+  aliases:
+  - hyundai/ioniq-5-n
+- mark: '6'
+  name: IONIQ 6
+  source: https://www.hyundai.com/au/en/owning/ota-updates
+  versions:
+    source: https://www.hyundai.com/au/en/owning/ota-updates
+  aliases:
+  - hyundai/ioniq-6
+- mark: '9'
+  name: IONIQ 9
+  source: https://www.hyundai.com/nl/nl/over-the-air-updates/voertuigsoftware-updates.html
+  versions:
+    published: false
+    updates: https://www.hyundai.com/nl/nl/over-the-air-updates/voertuigsoftware-updates.html
+  aliases:
+  - hyundai/ioniq-9

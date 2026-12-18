@@ -10,3 +10,25 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - hp/hp-officejet
+- hp/officejet-pro-7730-wide-format-all-in-one-printer
+- hp/officejet-pro-8730-all-in-one-printer
+models:
+- mark: 1st gen
+  name: OfficeJet (1st gen)
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- mark: Pro 7730 Wide Format All-in-One Printer
+  name: OfficeJet Pro 7730 Wide Format All-in-One Printer
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1997
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1997
+  aliases:
+  - hp/officejet-pro-7730-wide-format-all-in-one-printer
+- mark: Pro 8730 All-in-One Printer
+  name: OfficeJet Pro 8730 All-in-One Printer
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1997
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1997
+  aliases:
+  - hp/officejet-pro-8730-all-in-one-printer

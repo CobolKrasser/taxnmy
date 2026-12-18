@@ -1,0 +1,25 @@
+key: endress-plus-hauser/t-mass
+publisher: endress-plus-hauser
+name: t-mass
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- endress-plus-hauser/t-mass-65
+- endress-plus-hauser/t-mass-70
+models:
+- mark: / 65
+  name: t-mass / 65
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/t-mass-65
+- mark: / 70
+  name: t-mass / 70
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/t-mass-70

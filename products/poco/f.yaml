@@ -1,0 +1,237 @@
+key: poco/f
+publisher: xiaomi
+brand: poco
+name: F
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/beryllium/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- poco/f1
+- xiaomi/poco-f1
+- poco/poco-f1
+- poco/f2-pro
+- xiaomi/redmi-k30-pro
+- xiaomi/poco-f2-pro
+- poco/poco-f2-pro
+- poco/f3
+- xiaomi/poco-f3
+- poco/poco-f3
+- poco/f3-gt
+- xiaomi/poco-f3-gt
+- poco/poco-f3-gt
+- poco/f4
+- xiaomi/poco-f4
+- poco/poco-f4
+- poco/f4-gt
+- xiaomi/poco-f4-gt
+- poco/poco-f4-gt
+- poco/f5
+- xiaomi/poco-f5-india
+- xiaomi/poco-f5
+- xiaomi/poco-f5-global
+- poco/poco-f5-global
+- poco/f5-global
+- poco/f5-pro
+- xiaomi/poco-f5-pro
+- poco/poco-f5-pro
+- poco/f6
+- xiaomi/redmi-turbo-3
+- xiaomi/poco-f6
+- poco/poco-f6
+- poco/f6-pro
+- xiaomi/redmi-k70
+- xiaomi/poco-f6-pro
+- poco/poco-f6-pro
+- poco/f7
+- xiaomi/poco-f7
+- poco/poco-f7
+- poco/f7-pro
+- xiaomi/poco-f7-pro
+- poco/poco-f7-pro
+- poco/f7-ultra
+- xiaomi/poco-f7-ultra
+- poco/poco-f7-ultra
+- poco/f8-pro
+- xiaomi/poco-f8-pro
+- poco/poco-f8-pro
+- poco/f8-ultra
+- xiaomi/poco-f8-ultra
+- poco/poco-f8-ultra
+- poco/f9-pro
+- xiaomi/poco-f9-pro
+- poco/poco-f9-pro
+- poco/f9-ultra
+- xiaomi/poco-f9-ultra
+- poco/poco-f9-ultra
+models:
+- mark: F1
+  name: F1
+  source: https://wiki.lineageos.org/devices/beryllium/
+  versions:
+    source: https://wiki.lineageos.org/devices/beryllium/
+  aliases:
+  - poco/f1
+  - xiaomi/poco-f1
+  - poco/poco-f1
+- mark: F2 Pro
+  name: F2 Pro
+  source: https://wiki.lineageos.org/devices/lmi/
+  versions:
+    source: https://wiki.lineageos.org/devices/lmi/variant1/
+  aliases:
+  - poco/f2-pro
+  - xiaomi/redmi-k30-pro
+  - xiaomi/poco-f2-pro
+  - poco/poco-f2-pro
+- mark: F3
+  name: F3
+  source: https://wiki.lineageos.org/devices/alioth/variant1/
+  versions:
+    source: https://wiki.lineageos.org/devices/alioth/variant1/
+  aliases:
+  - poco/f3
+  - xiaomi/poco-f3
+  - poco/poco-f3
+- mark: F3 GT
+  name: F3 GT
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/f3-gt
+  - xiaomi/poco-f3-gt
+  - poco/poco-f3-gt
+- mark: F4
+  name: F4
+  source: https://wiki.lineageos.org/devices/munch/
+  versions:
+    source: https://wiki.lineageos.org/devices/munch/variant1/
+  aliases:
+  - poco/f4
+  - xiaomi/poco-f4
+  - poco/poco-f4
+- mark: F4 GT
+  name: F4 GT
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/f4-gt
+  - xiaomi/poco-f4-gt
+  - poco/poco-f4-gt
+- mark: F5
+  name: F5
+  source: https://wiki.lineageos.org/devices/marble/
+  versions:
+    source: https://wiki.lineageos.org/devices/marble/variant1/
+  aliases:
+  - poco/f5
+  - xiaomi/poco-f5-india
+  - xiaomi/poco-f5
+  - xiaomi/poco-f5-global
+  - poco/poco-f5-global
+  - poco/f5-global
+- mark: F5 Pro
+  name: F5 Pro
+  source: https://wiki.lineageos.org/devices/mondrian/
+  versions:
+    source: https://wiki.lineageos.org/devices/mondrian/variant1/
+  aliases:
+  - poco/f5-pro
+  - xiaomi/poco-f5-pro
+  - poco/poco-f5-pro
+- mark: F6
+  name: F6
+  source: https://wiki.lineageos.org/devices/peridot/
+  versions:
+    source: https://wiki.lineageos.org/devices/peridot/variant1/
+  aliases:
+  - poco/f6
+  - xiaomi/redmi-turbo-3
+  - xiaomi/poco-f6
+  - poco/poco-f6
+- mark: F6 Pro
+  name: F6 Pro
+  source: https://wiki.lineageos.org/devices/vermeer/
+  versions:
+    source: https://wiki.lineageos.org/devices/vermeer/variant1/
+  aliases:
+  - poco/f6-pro
+  - xiaomi/redmi-k70
+  - xiaomi/poco-f6-pro
+  - poco/poco-f6-pro
+- mark: F7
+  name: F7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/f7
+  - xiaomi/poco-f7
+  - poco/poco-f7
+- mark: F7 Pro
+  name: F7 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/f7-pro
+  - xiaomi/poco-f7-pro
+  - poco/poco-f7-pro
+- mark: F7 Ultra
+  name: F7 Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/f7-ultra
+  - xiaomi/poco-f7-ultra
+  - poco/poco-f7-ultra
+- mark: F8 Pro
+  name: F8 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/f8-pro
+  - xiaomi/poco-f8-pro
+  - poco/poco-f8-pro
+- mark: F8 Ultra
+  name: F8 Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/f8-ultra
+  - xiaomi/poco-f8-ultra
+  - poco/poco-f8-ultra
+- mark: F9 Pro
+  name: F9 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/f9-pro
+  - xiaomi/poco-f9-pro
+  - poco/poco-f9-pro
+- mark: F9 Ultra
+  name: F9 Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/f9-ultra
+  - xiaomi/poco-f9-ultra
+  - poco/poco-f9-ultra

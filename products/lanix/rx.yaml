@@ -1,0 +1,73 @@
+key: lanix/rx
+publisher: lanix
+name: RX
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lanix/rx10v10
+- lanix/rx10v8
+- lanix/rx10v9
+- lanix/rx11v2
+- lanix/rx7-v3
+- lanix/rx7v4
+- lanix/rx8v7
+models:
+- mark: RX10v10
+  name: RX10v10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/rx10v10
+- mark: RX10v8
+  name: RX10v8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/rx10v8
+- mark: RX10v9
+  name: RX10v9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/rx10v9
+- mark: RX11v2
+  name: RX11v2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/rx11v2
+- mark: RX7_v3
+  name: RX7_v3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/rx7-v3
+- mark: RX7V4
+  name: RX7V4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/rx7v4
+- mark: RX8v7
+  name: RX8v7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/rx8v7

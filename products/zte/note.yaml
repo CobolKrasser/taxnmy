@@ -1,0 +1,28 @@
+key: zte/note
+publisher: zte
+name: Note
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- zte/note-13-pro
+- zte/note14-pro-plus
+models:
+- mark: 13 Pro
+  name: Note 13 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/note-13-pro
+- mark: Note14 Pro+
+  name: Note14 Pro+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/note14-pro-plus

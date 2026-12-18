@@ -12,3 +12,34 @@ identifiers:
 aliases:
 - signify/wiz-p45
 - wiz/wiz-p45
+- wiz/p45-e14
+- signify/wiz-p45-e14
+- wiz/wiz-p45-e14
+- wiz/p45-e27
+- signify/wiz-p45-e27
+- wiz/wiz-p45-e27
+models:
+- mark: .E14
+  name: P45.E14
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4107/8583
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4107/8583
+  identifiers:
+  - matter: 100B:2187
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4107/8583
+  aliases:
+  - wiz/p45-e14
+  - signify/wiz-p45-e14
+  - wiz/wiz-p45-e14
+- mark: .E27
+  name: P45.E27
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4107/8580
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4107/8580
+  identifiers:
+  - matter: 100B:2184
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4107/8580
+  aliases:
+  - wiz/p45-e27
+  - signify/wiz-p45-e27
+  - wiz/wiz-p45-e27

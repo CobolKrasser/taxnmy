@@ -1,0 +1,140 @@
+key: poco/x
+publisher: xiaomi
+brand: poco
+name: X
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/vayu/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- poco/x2
+- xiaomi/poco-x2
+- poco/poco-x2
+- poco/x3
+- xiaomi/poco-x3
+- poco/poco-x3
+- poco/x3-pro
+- xiaomi/poco-x3-pro
+- poco/poco-x3-pro
+- poco/x4-gt
+- xiaomi/poco-x4-gt
+- poco/poco-x4-gt
+- poco/x7
+- xiaomi/poco-x7
+- poco/poco-x7
+- poco/x7-pro
+- xiaomi/poco-x7-pro
+- poco/poco-x7-pro
+- poco/x8
+- xiaomi/poco-x8
+- poco/poco-x8
+- poco/x8-power
+- xiaomi/poco-x8-power
+- poco/poco-x8-power
+- poco/x8-pro
+- xiaomi/poco-x8-pro
+- poco/poco-x8-pro
+- poco/x8-pro-max
+- xiaomi/poco-x8-pro-max
+- poco/poco-x8-pro-max
+models:
+- mark: X2
+  name: X2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/x2
+  - xiaomi/poco-x2
+  - poco/poco-x2
+- mark: X3
+  name: X3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/x3
+  - xiaomi/poco-x3
+  - poco/poco-x3
+- mark: X3 Pro
+  name: X3 Pro
+  source: https://wiki.lineageos.org/devices/vayu/
+  versions:
+    source: https://wiki.lineageos.org/devices/vayu/
+  aliases:
+  - poco/x3-pro
+  - xiaomi/poco-x3-pro
+  - poco/poco-x3-pro
+- mark: X4 GT
+  name: X4 GT
+  source: https://wiki.lineageos.org/devices/xaga/
+  versions:
+    source: https://wiki.lineageos.org/devices/xaga/variant1/
+  aliases:
+  - poco/x4-gt
+  - xiaomi/poco-x4-gt
+  - poco/poco-x4-gt
+- mark: X7
+  name: X7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/x7
+  - xiaomi/poco-x7
+  - poco/poco-x7
+- mark: X7 Pro
+  name: X7 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/x7-pro
+  - xiaomi/poco-x7-pro
+  - poco/poco-x7-pro
+- mark: X8
+  name: X8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/x8
+  - xiaomi/poco-x8
+  - poco/poco-x8
+- mark: X8 Power
+  name: X8 Power
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/x8-power
+  - xiaomi/poco-x8-power
+  - poco/poco-x8-power
+- mark: X8 Pro
+  name: X8 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/x8-pro
+  - xiaomi/poco-x8-pro
+  - poco/poco-x8-pro
+- mark: X8 Pro Max
+  name: X8 Pro Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/x8-pro-max
+  - xiaomi/poco-x8-pro-max
+  - poco/poco-x8-pro-max

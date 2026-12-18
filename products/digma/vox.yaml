@@ -1,0 +1,46 @@
+key: digma/vox
+publisher: digma
+name: VOX
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- digma/vox-g450-3g-vs4001pg
+- digma/vox-s508-3g
+- digma/vox-s509-3g
+- digma/vox-v40-3g-vt4055mg
+models:
+- mark: G450 3G VS4001PG
+  name: VOX G450 3G VS4001PG
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/vox-g450-3g-vs4001pg
+- mark: S508_3G
+  name: VOX_S508_3G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/vox-s508-3g
+- mark: S509_3G
+  name: VOX_S509_3G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/vox-s509-3g
+- mark: V40 3G VT4055MG
+  name: Vox V40 3G VT4055MG
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/vox-v40-3g-vt4055mg

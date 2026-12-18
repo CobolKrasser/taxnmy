@@ -1,0 +1,32 @@
+key: ecovacs/goat
+publisher: ecovacs
+name: GOAT
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- ecovacs/goat-g1
+- ecovacs/goat-gx-600
+- ecovacs/goat-g1-800
+models:
+- mark: G1
+  name: GOAT G1
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:goat_g1
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:goat_g1&resultsPerPage=1
+  - cpe: cpe:2.3:h:ecovacs:goat_g1-800
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:goat_g1-800&resultsPerPage=1
+  aliases:
+  - ecovacs/goat-g1
+  - ecovacs/goat-g1-800
+- mark: GX-600
+  name: GOAT GX-600
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ecovacs/goat-gx-600

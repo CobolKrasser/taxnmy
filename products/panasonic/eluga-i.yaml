@@ -6,4 +6,113 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- panasonic/eluga-i2
+- panasonic/eluga-i2-activ
+- panasonic/eluga-i3
+- panasonic/eluga-i3-mega
+- panasonic/eluga-i4
+- panasonic/eluga-i5
+- panasonic/eluga-i6
+- panasonic/eluga-i7
+- panasonic/eluga-i7-ee
+- panasonic/eluga-i8
+- panasonic/eluga-i9
+models:
+- mark: 1st gen
+  name: ELUGA I (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: I2
+  name: Eluga I2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-i2
+- mark: I2 Activ
+  name: ELUGA I2 Activ
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-i2-activ
+- mark: I3
+  name: Eluga I3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-i3
+- mark: I3 Mega
+  name: ELUGA I3 Mega
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-i3-mega
+- mark: I4
+  name: ELUGA I4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-i4
+- mark: I5
+  name: ELUGA I5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-i5
+- mark: I6
+  name: ELUGA I6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-i6
+- mark: I7
+  name: ELUGA I7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-i7
+- mark: I7 EE
+  name: ELUGA I7 EE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-i7-ee
+- mark: I8
+  name: ELUGA I8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-i8
+- mark: I9
+  name: ELUGA I9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:panasonic:eluga_i9
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:panasonic:eluga_i9&resultsPerPage=1
+  aliases:
+  - panasonic/eluga-i9

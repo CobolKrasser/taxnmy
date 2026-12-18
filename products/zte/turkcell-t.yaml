@@ -1,0 +1,64 @@
+key: zte/turkcell-t
+publisher: zte
+name: TURKCELL T
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- zte/turkcell-t11
+- zte/turkcell-t40
+- zte/turkcell-t50
+- zte/turkcell-t60
+- zte/turkcell-t70
+- zte/turkcell-t80
+models:
+- mark: T11
+  name: Turkcell T11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/turkcell-t11
+- mark: T40
+  name: TURKCELL T40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/turkcell-t40
+- mark: T50
+  name: TURKCELL T50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/turkcell-t50
+- mark: T60
+  name: TURKCELL T60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/turkcell-t60
+- mark: T70
+  name: TURKCELL T70
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/turkcell-t70
+- mark: T80
+  name: TURKCELL T80
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/turkcell-t80

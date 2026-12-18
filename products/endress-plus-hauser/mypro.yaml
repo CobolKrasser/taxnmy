@@ -1,0 +1,33 @@
+key: endress-plus-hauser/mypro
+publisher: endress-plus-hauser
+name: Mypro
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- endress-plus-hauser/mypro-cond-c-clx-431
+- endress-plus-hauser/mypro-cond-i-clx-431
+- endress-plus-hauser/mypro-ph-cpm-431
+models:
+- mark: Cond. C / CLx 431
+  name: Mypro Cond. C / CLx 431
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/mypro-cond-c-clx-431
+- mark: Cond. I / CLx 431
+  name: Mypro Cond. I / CLx 431
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/mypro-cond-i-clx-431
+- mark: PH / CPM 431
+  name: Mypro PH / CPM 431
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/mypro-ph-cpm-431

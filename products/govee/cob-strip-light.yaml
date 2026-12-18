@@ -1,0 +1,38 @@
+key: govee/cob-strip-light
+publisher: govee
+name: COB Strip Light
+kind: device
+source: https://on.dcl.csa-iot.org/dcl/model/models/4999/6833
+second_source: https://on.dcl.csa-iot.org/dcl/model/models/4999/6818
+versions:
+  source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/6833
+aliases:
+- govee/cob-strip-light-2
+- govee/cob-strip-light-2-pro
+models:
+- mark: '2'
+  name: COB Strip Light 2
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4999/6833
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/6833
+  identifiers:
+  - matter: 1387:1AB1
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/6833
+  - matter: 1387:1AB2
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/6834
+  - matter: 1387:1AB3
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/6835
+  aliases:
+  - govee/cob-strip-light-2
+- mark: 2 Pro
+  name: COB Strip Light 2 Pro
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4999/6818
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/6818
+  identifiers:
+  - matter: 1387:1AA2
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/6818
+  - matter: 1387:1AA5
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/6821
+  aliases:
+  - govee/cob-strip-light-2-pro

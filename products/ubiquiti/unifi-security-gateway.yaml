@@ -5,4 +5,26 @@ kind: device
 source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_security_gateway
 versions:
   source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_security_gateway
-aliases: []
+aliases:
+- ubiquiti/unifi-security-gateway-3p
+- ubiquiti/unifi-security-gateway-pro-usg-pro-4
+models:
+- mark: 1st gen
+  name: UniFi Security Gateway (1st gen)
+  source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_security_gateway
+  versions:
+    source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_security_gateway
+- mark: 3P
+  name: UniFi Security Gateway 3P
+  source: https://openwrt.org/toh/ubiquiti/unifi_security_gateway_3p
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/unifi_security_gateway_3p
+  aliases:
+  - ubiquiti/unifi-security-gateway-3p
+- mark: Pro (USG-Pro-4)
+  name: UniFi Security Gateway Pro (USG-Pro-4)
+  source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_usg-pro-4
+  versions:
+    source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_usg-pro-4
+  aliases:
+  - ubiquiti/unifi-security-gateway-pro-usg-pro-4

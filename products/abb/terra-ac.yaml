@@ -1,0 +1,39 @@
+key: abb/terra-ac
+publisher: abb
+name: Terra AC
+kind: device
+source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+aliases:
+- abb/terra-ac-juno-ce
+- abb/terra-ac-wallbox-mid-ce-terra-ac-juno-ce
+- abb/terra-ac-mid
+- abb/terra-ac-wallbox-mid-ce-terra-ac-mid
+- abb/terra-ac-ptb
+- abb/terra-ac-wallbox-mid-ce-terra-ac-ptb
+models:
+- mark: Juno CE
+  name: Terra AC Juno CE
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - abb/terra-ac-juno-ce
+  - abb/terra-ac-wallbox-mid-ce-terra-ac-juno-ce
+- mark: MID
+  name: Terra AC MID
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - abb/terra-ac-mid
+  - abb/terra-ac-wallbox-mid-ce-terra-ac-mid
+- mark: PTB
+  name: Terra AC PTB
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - abb/terra-ac-ptb
+  - abb/terra-ac-wallbox-mid-ce-terra-ac-ptb

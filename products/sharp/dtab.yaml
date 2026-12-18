@@ -1,0 +1,28 @@
+key: sharp/dtab
+publisher: sharp
+name: dtab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- sharp/dtab-d-41a
+- sharp/dtab-d-51c
+models:
+- mark: d-41A
+  name: dtab d-41A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/dtab-d-41a
+- mark: d-51C
+  name: dtab d-51C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/dtab-d-51c

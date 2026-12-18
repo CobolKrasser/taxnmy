@@ -1,0 +1,142 @@
+key: freedompro/light
+publisher: freedompro
+name: Light
+kind: device
+source: https://on.dcl.csa-iot.org/dcl/model/models/5137/1
+second_source: https://on.dcl.csa-iot.org/dcl/model/models/5137/3
+versions:
+  source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/1
+aliases:
+- freedompro/light-lb0104-a
+- freedompro/light-lb0104-b
+- freedompro/light-lb0104-c
+- freedompro/light-lb0104-d
+- freedompro/light-lb0202-a
+- freedompro/light-lb0202-b
+- freedompro/light-lb0202-c
+- freedompro/light-lb0202-d
+- freedompro/light-lb0602-e
+- freedompro/light-lb0602-f
+- freedompro/light-lb0801-e
+- freedompro/light-lb0801-f
+models:
+- mark: (LB0104-A)
+  name: Light (LB0104-A)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/1
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/1
+  identifiers:
+  - matter: 1411:0001
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/1
+  aliases:
+  - freedompro/light-lb0104-a
+- mark: (LB0104-B)
+  name: Light (LB0104-B)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/3
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/3
+  identifiers:
+  - matter: 1411:0003
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/3
+  aliases:
+  - freedompro/light-lb0104-b
+- mark: (LB0104-C)
+  name: Light (LB0104-C)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/2
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/2
+  identifiers:
+  - matter: 1411:0002
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/2
+  aliases:
+  - freedompro/light-lb0104-c
+- mark: (LB0104-D)
+  name: Light (LB0104-D)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/4
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/4
+  identifiers:
+  - matter: 1411:0004
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/4
+  aliases:
+  - freedompro/light-lb0104-d
+- mark: (LB0202-A)
+  name: Light (LB0202-A)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/5
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/5
+  identifiers:
+  - matter: 1411:0005
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/5
+  aliases:
+  - freedompro/light-lb0202-a
+- mark: (LB0202-B)
+  name: Light (LB0202-B)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/7
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/7
+  identifiers:
+  - matter: 1411:0007
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/7
+  aliases:
+  - freedompro/light-lb0202-b
+- mark: (LB0202-C)
+  name: Light (LB0202-C)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/6
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/6
+  identifiers:
+  - matter: 1411:0006
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/6
+  aliases:
+  - freedompro/light-lb0202-c
+- mark: (LB0202-D)
+  name: Light (LB0202-D)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/8
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/8
+  identifiers:
+  - matter: 1411:0008
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/8
+  aliases:
+  - freedompro/light-lb0202-d
+- mark: (LB0602-E)
+  name: Light (LB0602-E)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/9
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/9
+  identifiers:
+  - matter: 1411:0009
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/9
+  aliases:
+  - freedompro/light-lb0602-e
+- mark: (LB0602-F)
+  name: Light (LB0602-F)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/10
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/10
+  identifiers:
+  - matter: 1411:000A
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/10
+  aliases:
+  - freedompro/light-lb0602-f
+- mark: (LB0801-E)
+  name: Light (LB0801-E)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/11
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/11
+  identifiers:
+  - matter: 1411:000B
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/11
+  aliases:
+  - freedompro/light-lb0801-e
+- mark: (LB0801-F)
+  name: Light (LB0801-F)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/12
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/12
+  identifiers:
+  - matter: 1411:000C
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/12
+  aliases:
+  - freedompro/light-lb0801-f

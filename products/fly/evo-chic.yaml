@@ -1,0 +1,28 @@
+key: fly/evo-chic
+publisher: fly
+name: EVO Chic
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- fly/evo-chic-1
+- fly/evo-chic-2
+models:
+- mark: '1'
+  name: EVO Chic 1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/evo-chic-1
+- mark: '2'
+  name: Evo Chic 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/evo-chic-2

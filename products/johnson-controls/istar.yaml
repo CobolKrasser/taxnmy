@@ -1,0 +1,80 @@
+key: johnson-controls/istar
+publisher: johnson-controls
+name: iSTAR
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cve:
+    vendor: Johnson Controls
+    product: iSTAReX, iSTAR Edge, iSTAR Ultra LT, iSTAR Ultra , iSTAR Ultra SE
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/61xxx/CVE-2025-61736.json
+- cve:
+    vendor: Johnson Controls
+    product: iSTAR Ultra G2, iSTAR Ultra G2 SE, iSTAR Edge G2
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/43xxx/CVE-2025-43875.json
+- cve:
+    vendor: Johnson Control
+    product: iSTAR Ultra, iSTAR Ultra SE, iSTAR Ultra G2, iSTAR Ultra G2 SE, iSTAR Edge G2
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/43xxx/CVE-2025-43873.json
+- cve:
+    vendor: Johnson Controls
+    product: iSTAR Ultra, iSTAR Ultra SE
+  source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/43xxx/CVE-2025-43875.json
+aliases:
+- johnson-controls/istar-edge
+- johnson-controls/istar-edge-g2
+- johnson-controls/istar-ex
+- johnson-controls/istar-ultra
+- johnson-controls/istar-ultra-g2
+- johnson-controls/istar-ultra-g2-se
+- johnson-controls/istar-ultra-lt
+- johnson-controls/istar-ultra-se
+models:
+- mark: Edge
+  name: iSTAR Edge
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - johnson-controls/istar-edge
+- mark: Edge G2
+  name: iSTAR Edge G2
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - johnson-controls/istar-edge-g2
+- mark: eX
+  name: iSTAR eX
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - johnson-controls/istar-ex
+- mark: Ultra
+  name: iSTAR Ultra
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:johnsoncontrols:istar_ultra
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:johnsoncontrols:istar_ultra&resultsPerPage=1
+  - cpe: cpe:2.3:h:johnsoncontrols:istar_ultra_lt
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:johnsoncontrols:istar_ultra_lt&resultsPerPage=1
+  aliases:
+  - johnson-controls/istar-ultra
+  - johnson-controls/istar-ultra-lt
+  - johnson-controls/istar-ultra-se
+- mark: Ultra G2
+  name: iSTAR Ultra G2
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:johnsoncontrols:istar_ultra_g2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:johnsoncontrols:istar_ultra_g2&resultsPerPage=1
+  aliases:
+  - johnson-controls/istar-ultra-g2
+  - johnson-controls/istar-ultra-g2-se

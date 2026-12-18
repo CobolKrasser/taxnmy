@@ -1,0 +1,49 @@
+key: xiaomi/mi-a
+publisher: xiaomi
+name: Mi A
+kind: device
+source: https://wiki.lineageos.org/devices/tissot/
+second_source: https://wiki.lineageos.org/devices/jasmine_sprout/
+versions:
+  assumed: true
+  listed: https://wiki.lineageos.org/devices/tissot/
+aliases:
+- xiaomi/mi-a1
+- xiaomi/mi-a2
+- xiaomi/mi-a2-lite
+- xiaomi/mi-a3
+models:
+- mark: A1
+  name: Mi A1
+  source: https://wiki.lineageos.org/devices/tissot/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/tissot/
+  aliases:
+  - xiaomi/mi-a1
+- mark: A2
+  name: Mi A2
+  source: https://wiki.lineageos.org/devices/jasmine_sprout/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/jasmine_sprout/
+  aliases:
+  - xiaomi/mi-a2
+- mark: A2 Lite
+  name: Mi A2 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-a2-lite
+- mark: A3
+  name: Mi A3
+  source: https://wiki.lineageos.org/devices/laurel_sprout/
+  versions:
+    source: https://wiki.lineageos.org/devices/laurel_sprout/
+  identifiers:
+  - cpe: cpe:2.3:h:mi:a3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:a3&resultsPerPage=1
+  aliases:
+  - xiaomi/mi-a3

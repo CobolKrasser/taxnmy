@@ -1,0 +1,28 @@
+key: xiaomi/mi-laser-projector
+publisher: xiaomi
+name: Mi Laser Projector
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- xiaomi/mi-laser-projector-150
+- xiaomi/mi-laser-projector-4k
+models:
+- mark: 150"
+  name: Mi Laser Projector 150"
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-laser-projector-150
+- mark: 4K
+  name: Mi Laser Projector 4K
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-laser-projector-4k

@@ -18,6 +18,9 @@ aliases:
 - blu/grand-mini
 - blu/grand-x
 - blu/grand-xl
+- blu/grand-x-lte
+- blu/grand-xl-lte
+- blu/grand-m2-lte
 models:
 - mark: 5.5 HD
   name: GRAND 5.5 HD
@@ -107,3 +110,27 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/grand-xl
+- mark: X LTE
+  name: Grand X LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/grand-x-lte
+- mark: XL LTE
+  name: Grand XL LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/grand-xl-lte
+- mark: M2 LTE
+  name: Grand M2 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/grand-m2-lte

@@ -1,0 +1,28 @@
+key: sharp/pantone
+publisher: sharp
+name: PANTONE
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- sharp/pantone-5-softbank-107sh
+- sharp/pantone-6-softbank-200sh
+models:
+- mark: 5 SoftBank 107SH
+  name: PANTONE 5 SoftBank 107SH
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/pantone-5-softbank-107sh
+- mark: 6 SoftBank 200SH
+  name: PANTONE 6 SoftBank 200SH
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/pantone-6-softbank-200sh

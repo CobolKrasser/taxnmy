@@ -10,3 +10,20 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - juniper-networks/qfx-series
+- juniper-networks/juniper-qfx-series-10000
+- juniper-networks/juniper-qfx-series-5000
+models:
+- mark: '10000'
+  name: Juniper QFX Series 10000
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - juniper-networks/juniper-qfx-series-10000
+- mark: '5000'
+  name: Juniper QFX Series 5000
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - juniper-networks/juniper-qfx-series-5000

@@ -13,6 +13,7 @@ aliases:
 - blu/neo-x-plus
 - blu/neo-x2
 - blu/neo-xl
+- blu/neo-x-lte
 models:
 - mark: ENERGY MINI
   name: NEO ENERGY MINI
@@ -62,3 +63,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/neo-xl
+- mark: X LTE
+  name: NEO X LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/neo-x-lte

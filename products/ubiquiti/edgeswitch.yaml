@@ -1,0 +1,26 @@
+key: ubiquiti/edgeswitch
+publisher: ubiquiti
+name: EdgeSwitch
+kind: device
+source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_edgeswitch_5xp_es-5xp
+second_source: https://openwrt.org/toh/ubiquiti/edgeswitch_8xp
+versions:
+  source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_edgeswitch_5xp_es-5xp
+aliases:
+- ubiquiti/edgeswitch-5xp-es-5xp
+- ubiquiti/edgeswitch-8xp-es-8xp
+models:
+- mark: 5XP (ES-5XP)
+  name: EdgeSwitch 5XP (ES-5XP)
+  source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_edgeswitch_5xp_es-5xp
+  versions:
+    source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_edgeswitch_5xp_es-5xp
+  aliases:
+  - ubiquiti/edgeswitch-5xp-es-5xp
+- mark: 8XP (ES-8XP)
+  name: EdgeSwitch 8XP (ES-8XP)
+  source: https://openwrt.org/toh/ubiquiti/edgeswitch_8xp
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/edgeswitch_8xp
+  aliases:
+  - ubiquiti/edgeswitch-8xp-es-8xp

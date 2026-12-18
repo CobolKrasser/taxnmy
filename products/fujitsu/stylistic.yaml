@@ -1,0 +1,55 @@
+key: fujitsu/stylistic
+publisher: fujitsu
+name: STYLISTIC
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- fujitsu/stylistic-m350-ca2
+- fujitsu/stylistic-m532
+- fujitsu/stylistic-m702
+- fujitsu/stylistic-mh350
+- fujitsu/stylistic-s01
+models:
+- mark: M350/CA2
+  name: STYLISTIC M350/CA2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/stylistic-m350-ca2
+- mark: M532
+  name: STYLISTIC M532
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/stylistic-m532
+- mark: M702
+  name: STYLISTIC M702
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/stylistic-m702
+- mark: MH350
+  name: STYLISTIC MH350
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/stylistic-mh350
+- mark: S01
+  name: STYLISTIC S01
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/stylistic-s01

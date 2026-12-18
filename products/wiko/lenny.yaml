@@ -6,4 +6,42 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- wiko/lenny2
+- wiko/lenny3
+- wiko/lenny4
+- wiko/lenny3-max
+- wiko/lenny4-plus
+models:
+- mark: 1st gen
+  name: LENNY (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: LENNY2
+  name: LENNY2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/lenny2
+- mark: LENNY3
+  name: LENNY3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/lenny3
+  - wiko/lenny3-max
+- mark: Lenny4
+  name: Lenny4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/lenny4
+  - wiko/lenny4-plus
