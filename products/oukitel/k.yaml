@@ -1,0 +1,77 @@
+key: oukitel/k
+publisher: oukitel
+name: K
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- oukitel/k13-pro
+- oukitel/k15-plus
+- oukitel/k15-plus-ru
+- oukitel/k15-pro
+- oukitel/k15-pro-eea
+- oukitel/k3-pro
+- oukitel/k6000-plus
+- oukitel/k7-pro
+- oukitel/k9-pro
+models:
+- mark: K13 Pro
+  name: K13 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k13-pro
+- mark: K15 Plus
+  name: K15 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k15-plus
+  - oukitel/k15-plus-ru
+- mark: K15_Pro
+  name: K15_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k15-pro
+  - oukitel/k15-pro-eea
+- mark: K3 Pro
+  name: K3 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k3-pro
+- mark: K6000 Plus
+  name: K6000 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k6000-plus
+- mark: K7_Pro
+  name: K7_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k7-pro
+- mark: K9 Pro
+  name: K9 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k9-pro

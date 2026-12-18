@@ -1,0 +1,44 @@
+key: honor/view
+publisher: huawei
+brand: honor
+name: View
+kind: device
+source: https://wiki.lineageos.org/devices/berkeley/
+second_source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://wiki.lineageos.org/devices/berkeley/
+aliases:
+- honor/view-10
+- huawei/honor-view-10
+- honor/honor-view-10
+- honor/view20
+- huawei/honor-view20
+- honor/honor-view20
+models:
+- mark: '10'
+  name: View 10
+  source: https://wiki.lineageos.org/devices/berkeley/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/berkeley/
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_view_10
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_view_10&resultsPerPage=1
+  aliases:
+  - honor/view-10
+  - huawei/honor-view-10
+  - honor/honor-view-10
+- mark: View20
+  name: View20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_view_20
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_view_20&resultsPerPage=1
+  aliases:
+  - honor/view20
+  - huawei/honor-view20
+  - honor/honor-view20

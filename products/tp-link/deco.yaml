@@ -1,0 +1,72 @@
+key: tp-link/deco
+publisher: tp-link
+name: Deco
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-17176
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-0654
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-17176
+aliases:
+- tp-link/deco-be11000-v2
+- tp-link/deco-be25-v1
+- tp-link/deco-be25-v1-0
+- tp-link/deco-be63-v2
+- tp-link/deco-be63-v2-0
+- tp-link/deco-be65-v3
+- tp-link/deco-be68-v1
+- tp-link/deco-m5-v1
+- tp-link/deco-m5-deco-m5-v1
+- tp-link/deco-m9-plus-v2
+models:
+- mark: BE11000 v2
+  name: Deco BE11000 v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-17176
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-17176
+  aliases:
+  - tp-link/deco-be11000-v2
+- mark: BE25 v1
+  name: Deco BE25 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0654
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0654
+  aliases:
+  - tp-link/deco-be25-v1
+  - tp-link/deco-be25-v1-0
+- mark: BE63 v2
+  name: Deco BE63 v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-100420
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-100420
+  aliases:
+  - tp-link/deco-be63-v2
+  - tp-link/deco-be63-v2-0
+- mark: BE65 v3
+  name: Deco BE65 v3
+  source: https://www.cve.org/CVERecord?id=CVE-2026-91138
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-91138
+  aliases:
+  - tp-link/deco-be65-v3
+- mark: BE68 v1
+  name: Deco BE68 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-85785
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-85785
+  aliases:
+  - tp-link/deco-be68-v1
+- mark: M5 v1
+  name: Deco M5 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-5040
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-5040
+  aliases:
+  - tp-link/deco-m5-v1
+  - tp-link/deco-m5-deco-m5-v1
+- mark: M9 Plus v2
+  name: Deco M9 Plus v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-17176
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-17176
+  aliases:
+  - tp-link/deco-m9-plus-v2

@@ -1,0 +1,28 @@
+key: asus/zenpad-s
+publisher: asus
+name: ZenPad S
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- asus/zenpad-s-8-0-z580c
+- asus/zenpad-s-8-0-z580ca
+models:
+- mark: 8.0 (Z580C)
+  name: ZenPad S 8.0 (Z580C)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-s-8-0-z580c
+- mark: 8.0 (Z580CA)
+  name: ZenPad S 8.0 (Z580CA)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-s-8-0-z580ca

@@ -1,0 +1,48 @@
+key: tp-link/tl-sg
+publisher: tp-link
+name: TL-SG
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-34127
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+aliases:
+- tp-link/tl-sg108pe-v5
+- tp-link/tl-sg2428p-v4
+- tp-link/tl-sg2428p-4-x
+- tp-link/tl-sg3428mp-v5
+- tp-link/tl-sg3428mp-5-x
+- tp-link/tl-sg3452p-v3
+- tp-link/tl-sg3452p-3-0
+models:
+- mark: SG108PE v5
+  name: TL-SG108PE v5
+  source: https://www.cve.org/CVERecord?id=CVE-2026-34127
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-34127
+  aliases:
+  - tp-link/tl-sg108pe-v5
+- mark: SG2428P v4
+  name: TL-SG2428P v4
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/tl-sg2428p-v4
+  - tp-link/tl-sg2428p-4-x
+- mark: SG3428MP v5
+  name: TL-SG3428MP v5
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/tl-sg3428mp-v5
+  - tp-link/tl-sg3428mp-5-x
+- mark: SG3452P v3
+  name: TL-SG3452P v3
+  source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-1668
+  aliases:
+  - tp-link/tl-sg3452p-v3
+  - tp-link/tl-sg3452p-3-0

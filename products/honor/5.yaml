@@ -1,0 +1,57 @@
+key: honor/5
+publisher: huawei
+brand: honor
+name: '5'
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/kiwi/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- honor/5a
+- huawei/honor-5a
+- honor/honor-5a
+- honor/5c
+- huawei/honor-5c
+- honor/honor-5c
+- honor/5x
+- huawei/honor-5x
+- honor/honor-5x
+models:
+- mark: 5A
+  name: 5A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_5a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_5a&resultsPerPage=1
+  aliases:
+  - honor/5a
+  - huawei/honor-5a
+  - honor/honor-5a
+- mark: 5C
+  name: 5C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_5c
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_5c&resultsPerPage=1
+  aliases:
+  - honor/5c
+  - huawei/honor-5c
+  - honor/honor-5c
+- mark: 5X
+  name: 5X
+  source: https://wiki.lineageos.org/devices/kiwi/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/kiwi/
+  aliases:
+  - honor/5x
+  - huawei/honor-5x
+  - honor/honor-5x

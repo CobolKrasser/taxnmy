@@ -1,0 +1,42 @@
+key: tp-link/vx
+publisher: tp-link
+name: VX
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2025-30237
+second_source: https://www.cve.org/CVERecord?id=CVE-2025-13399
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2025-30237
+aliases:
+- tp-link/vx1800v-v1
+- tp-link/vx1800v-eu1-v1-0
+- tp-link/vx420-g2h-v3
+- tp-link/vx420-g2h-au-v3-0
+- tp-link/vx800v-v1
+- tp-link/vx800v-de-v1-0
+- tp-link/vx800v-v1-0
+models:
+- mark: VX1800v v1
+  name: VX1800v v1
+  source: https://www.cve.org/CVERecord?id=CVE-2025-30237
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-30237
+  aliases:
+  - tp-link/vx1800v-v1
+  - tp-link/vx1800v-eu1-v1-0
+- mark: VX420-G2h v3
+  name: VX420-G2h v3
+  source: https://www.cve.org/CVERecord?id=CVE-2025-30237
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-30237
+  aliases:
+  - tp-link/vx420-g2h-v3
+  - tp-link/vx420-g2h-au-v3-0
+- mark: VX800v v1
+  name: VX800v v1
+  source: https://www.cve.org/CVERecord?id=CVE-2025-13399
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-13399
+  aliases:
+  - tp-link/vx800v-v1
+  - tp-link/vx800v-de-v1-0
+  - tp-link/vx800v-v1-0

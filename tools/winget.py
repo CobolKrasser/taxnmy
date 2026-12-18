@@ -200,6 +200,17 @@ def plan(packages: list[Package], root: Path = ROOT, scope: str = "all") -> tupl
         if not pub or not part:
             _set(p, "apart", "a name that gives no key (TK2)")
             continue
+        # The whole name first: a key or alias in TAX that carries a year, a v-number or an x.y as part of the name
+        # (an earlier key of a model) is found before those parts are taken off.
+        try:
+            whole = f"{pub}/{keyrule.product_part(p.name, pub)}"
+        except keyrule.KeyRuleError:
+            whole = ""
+        if whole and whole not in owner_of and keyrule.long_form(whole, p.name) in owner_of:
+            whole = keyrule.long_form(whole, p.name)
+        if whole in owner_of:
+            in_tax(p, "its key is a key or alias in TAX (TK3): the product gets the winget id", owner_of[whole])
+            continue
         key = f"{pub}/{part}"
         long = keyrule.long_form(key, base_name(p.name, p.id))
         if key not in owner_of and long in owner_of:  # TAX-54: the long form is a key or alias in TAX

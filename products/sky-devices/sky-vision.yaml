@@ -1,0 +1,37 @@
+key: sky-devices/sky-vision
+publisher: sky-devices
+name: Sky Vision
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- sky-devices/sky-vision1
+- sky-devices/sky-vision2
+- sky-devices/sky-vision2-plus
+models:
+- mark: VISION1
+  name: SKY VISION1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sky-devices/sky-vision1
+- mark: Vision2
+  name: Sky Vision2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sky-devices/sky-vision2
+- mark: Vision2_Plus
+  name: Sky Vision2_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sky-devices/sky-vision2-plus

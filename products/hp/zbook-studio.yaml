@@ -1,0 +1,43 @@
+key: hp/zbook-studio
+publisher: hp
+name: ZBook Studio
+kind: device
+source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W99.firmware
+second_source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V99.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W99.firmware
+aliases:
+- hp/zbook-studio-16-inch-g11-mobile-workstation-pc-w99
+- hp/zbook-studio-g10-mobile-workstation-pc
+- hp/zbook-studio-g9-mobile-workstation-pc-u99
+models:
+- mark: 16 inch G11 Mobile Workstation PC W99
+  name: ZBook Studio 16 inch G11 Mobile Workstation PC W99
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W99.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W99.firmware
+  identifiers:
+  - lvfs: 304d9f20-bab4-40b4-94f1-19051f374a62
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W99.firmware
+  aliases:
+  - hp/zbook-studio-16-inch-g11-mobile-workstation-pc-w99
+- mark: G10 Mobile Workstation PC
+  name: ZBook Studio G10 Mobile Workstation PC
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V99.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V99.firmware
+  identifiers:
+  - lvfs: 6a63209f-fd73-4223-b672-0ee5fdd81220
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V99.firmware
+  aliases:
+  - hp/zbook-studio-g10-mobile-workstation-pc
+- mark: G9 Mobile Workstation PC U99
+  name: ZBook Studio G9 Mobile Workstation PC U99
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U99.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U99.firmware
+  identifiers:
+  - lvfs: 74a43e84-0f76-4153-8422-d52922dd112c
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U99.firmware
+  aliases:
+  - hp/zbook-studio-g9-mobile-workstation-pc-u99

@@ -8,3 +8,42 @@ versions:
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
 aliases:
 - asus/transformer-tf101g
+- asus/eee-pad-slider
+- asus/eee-pad-tf101
+- asus/eee-pad-transformer
+- asus/eee-pad-transformer-prime
+- asus/eeepad-slider-sl101
+models:
+- mark: Slider
+  name: Eee Pad Slider
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/eee-pad-slider
+  - asus/eeepad-slider-sl101
+- mark: TF101
+  name: Eee Pad TF101
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/eee-pad-tf101
+- mark: Transformer
+  name: Eee Pad Transformer
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/eee-pad-transformer
+- mark: Transformer Prime
+  name: Eee Pad Transformer Prime
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/eee-pad-transformer-prime

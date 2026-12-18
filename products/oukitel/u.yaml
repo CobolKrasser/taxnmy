@@ -1,0 +1,64 @@
+key: oukitel/u
+publisher: oukitel
+name: U
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- oukitel/u11-plus
+- oukitel/u16-max
+- oukitel/u20-plus
+- oukitel/u25-pro
+- oukitel/u7-max
+- oukitel/u7-plus
+models:
+- mark: U11_Plus
+  name: U11_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/u11-plus
+- mark: U16 Max
+  name: U16 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/u16-max
+- mark: U20_Plus
+  name: U20_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/u20-plus
+- mark: U25 Pro
+  name: U25 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/u25-pro
+- mark: U7 Max
+  name: U7 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/u7-max
+- mark: U7 Plus
+  name: U7 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/u7-plus

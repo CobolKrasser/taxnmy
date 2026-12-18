@@ -1,0 +1,30 @@
+key: hp/poly-trio
+publisher: hp
+name: Poly Trio
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-0754
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-2891
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0754
+aliases:
+- hp/poly-trio-8300
+- hp/trio-8300
+- hp/poly-trio-c60
+- hp/trio-c60
+models:
+- mark: '8300'
+  name: Poly Trio 8300
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0754
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0754
+  aliases:
+  - hp/poly-trio-8300
+  - hp/trio-8300
+- mark: C60
+  name: Poly Trio C60
+  source: https://www.cve.org/CVERecord?id=CVE-2026-2891
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-2891
+  aliases:
+  - hp/poly-trio-c60
+  - hp/trio-c60

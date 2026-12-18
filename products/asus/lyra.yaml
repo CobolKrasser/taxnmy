@@ -1,0 +1,26 @@
+key: asus/lyra
+publisher: asus
+name: Lyra
+kind: device
+source: https://openwrt.org/toh/asus/lyra_map-ac2200
+second_source: https://openwrt.org/toh/hwdata/asus/asus_lyra_mini_map-ac1300
+versions:
+  source: https://openwrt.org/toh/asus/lyra_map-ac2200
+aliases:
+- asus/lyra-map-ac2200
+- asus/lyra-mini-map-ac1300
+models:
+- mark: (MAP-AC2200)
+  name: Lyra (MAP-AC2200)
+  source: https://openwrt.org/toh/asus/lyra_map-ac2200
+  versions:
+    source: https://openwrt.org/toh/asus/lyra_map-ac2200
+  aliases:
+  - asus/lyra-map-ac2200
+- mark: Mini (MAP-AC1300)
+  name: Lyra Mini (MAP-AC1300)
+  source: https://openwrt.org/toh/hwdata/asus/asus_lyra_mini_map-ac1300
+  versions:
+    source: https://openwrt.org/toh/hwdata/asus/asus_lyra_mini_map-ac1300
+  aliases:
+  - asus/lyra-mini-map-ac1300

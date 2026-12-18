@@ -1,0 +1,37 @@
+key: oukitel/k10000
+publisher: oukitel
+name: K10000
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- oukitel/k10000-max
+- oukitel/k10000-mix
+- oukitel/k10000-pro
+models:
+- mark: Max
+  name: K10000_Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k10000-max
+- mark: Mix
+  name: K10000 Mix
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k10000-mix
+- mark: Pro
+  name: K10000 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k10000-pro

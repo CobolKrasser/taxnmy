@@ -1,0 +1,56 @@
+key: hp/elitedesk
+publisher: hp
+name: EliteDesk
+kind: device
+source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.X26.firmware
+second_source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.X21.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.X26.firmware
+aliases:
+- hp/elitedesk-8-mini-g1a-desktop-next-gen-ai-pc
+- hp/elitedesk-8-mini-g1a-desktop-ai-pc
+- hp/elitedesk-8-mini-g1i-desktop-ai-pc
+- hp/elitedesk-8-mini-g2a-desktop-next-gen-ai-pc
+- hp/elitedesk-800-g6-desktop-mini-pc-s21
+models:
+- mark: 8 Mini G1a Desktop Next Gen AI PC
+  name: EliteDesk 8 Mini G1a Desktop Next Gen AI PC
+  source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.X26.firmware
+  second_source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.X27.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.X26.firmware
+  identifiers:
+  - lvfs: 1fb88d65-1e07-47ab-9ab4-539b2f63656f
+    source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.X26.firmware
+  - lvfs: 82d46d00-1bfc-49a4-8d9a-dc7dc92b28e3
+    source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.X27.firmware
+  aliases:
+  - hp/elitedesk-8-mini-g1a-desktop-next-gen-ai-pc
+  - hp/elitedesk-8-mini-g1a-desktop-ai-pc
+- mark: 8 Mini G1i Desktop AI PC
+  name: EliteDesk 8 Mini G1i Desktop AI PC
+  source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.X21.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.X21.firmware
+  identifiers:
+  - lvfs: 610a43b0-9802-4355-b500-022ee939310b
+    source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.X21.firmware
+  aliases:
+  - hp/elitedesk-8-mini-g1i-desktop-ai-pc
+- mark: 8 Mini G2a Desktop Next Gen AI PC
+  name: EliteDesk 8 Mini G2a Desktop Next Gen AI PC
+  source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.Y26.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.Y26.firmware
+  identifiers:
+  - lvfs: e7689943-9a29-4224-b041-58a968383ac9
+    source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.Y26.firmware
+  aliases:
+  - hp/elitedesk-8-mini-g2a-desktop-next-gen-ai-pc
+- mark: 800 G6 Desktop Mini PC S21
+  name: EliteDesk 800 G6 Desktop Mini PC S21
+  source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.S21.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.S21.firmware
+  aliases:
+  - hp/elitedesk-800-g6-desktop-mini-pc-s21

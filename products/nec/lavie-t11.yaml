@@ -1,0 +1,28 @@
+key: nec/lavie-t11
+publisher: nec
+name: LAVIE T11
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- nec/lavie-t11-112k1
+- nec/lavie-t11-11qhd1
+models:
+- mark: 112K1
+  name: LAVIE T11 112K1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/lavie-t11-112k1
+- mark: 11QHD1
+  name: LAVIE T11 11QHD1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/lavie-t11-11qhd1

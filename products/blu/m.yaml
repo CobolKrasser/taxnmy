@@ -1,0 +1,46 @@
+key: blu/m
+publisher: blu
+name: M
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- blu/m10l-plus
+- blu/m10l-pro
+- blu/m6-2021
+- blu/m8l-2022
+models:
+- mark: M10L PLUS
+  name: M10L PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/m10l-plus
+- mark: M10L Pro
+  name: M10L Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/m10l-pro
+- mark: M6 2021
+  name: M6 2021
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/m6-2021
+- mark: M8L 2022
+  name: M8L 2022
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/m8l-2022

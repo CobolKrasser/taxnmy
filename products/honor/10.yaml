@@ -7,9 +7,45 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-identifiers:
-- cpe: cpe:2.3:h:huawei:honor_10
-  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_10&resultsPerPage=1
 aliases:
 - huawei/honor-10
 - honor/honor-10
+- honor/10-lite
+- huawei/honor-10-lite
+- honor/honor-10-lite
+- honor/10i
+- huawei/honor-10i
+- honor/honor-10i
+models:
+- mark: 1st gen
+  name: 10 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_10
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_10&resultsPerPage=1
+- mark: Lite
+  name: 10 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_10_lite
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_10_lite&resultsPerPage=1
+  aliases:
+  - honor/10-lite
+  - huawei/honor-10-lite
+  - honor/honor-10-lite
+- mark: 10i
+  name: 10i
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/10i
+  - huawei/honor-10i
+  - honor/honor-10i

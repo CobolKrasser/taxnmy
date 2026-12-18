@@ -6,9 +6,6 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-identifiers:
-- cpe: cpe:2.3:h:samsung:galaxy_s
-  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s&resultsPerPage=1
 aliases:
 - samsung/galaxy-s-advance
 - samsung/galaxy-s-aviator
@@ -114,6 +111,9 @@ models:
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_s
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s&resultsPerPage=1
 - mark: Advance
   name: Galaxy S Advance
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -576,6 +576,14 @@ models:
   - samsung/galaxy-s6-duos
   - samsung/galaxy-s6-edge
   - samsung/galaxy-s6-edge-usa
+- mark: S6 edge+
+  name: Galaxy S6 edge+
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
   - samsung/galaxy-s6-edge-plus
   - samsung/galaxy-s6-edge-plus-usa
   - samsung/galaxy-s6-edge-plus-duos
@@ -596,12 +604,21 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:samsung:galaxy_s7
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s7&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s7
+- mark: S7 edge
+  name: Galaxy S7 edge
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  identifiers:
   - cpe: cpe:2.3:h:samsung:galaxy_s7_edge
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s7_edge&resultsPerPage=1
   archived:
     source: https://endoflife.date/samsung-mobile
   aliases:
-  - samsung/galaxy-s7
   - samsung/galaxy-s7-edge
 - mark: S7 active
   name: Galaxy S7 active
@@ -638,6 +655,14 @@ models:
   aliases:
   - samsung/galaxy-s20
   - samsung/galaxy-s20-plus
+- mark: S20 Ultra
+  name: Galaxy S20 Ultra
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
   - samsung/galaxy-s20-ultra
 - mark: S22
   name: Galaxy S22
@@ -678,9 +703,15 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s25
-  - samsung/galaxy-s25-edge
   - samsung/galaxy-s25-plus
   - samsung/galaxy-s25-ultra
+- mark: S25 Edge
+  name: Galaxy S25 Edge
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s25-edge
 - mark: S26
   name: Galaxy S26
   source: https://endoflife.date/samsung-mobile
@@ -701,8 +732,16 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s8
-  - samsung/galaxy-s8-active
   - samsung/galaxy-s8-plus
+- mark: S8 Active
+  name: Galaxy S8 Active
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s8-active
 - mark: S9
   name: Galaxy S9
   source: https://endoflife.date/samsung-mobile

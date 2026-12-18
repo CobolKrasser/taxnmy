@@ -121,6 +121,19 @@ class SchemaAndLintTest(unittest.TestCase):
         found = self.errors(data)
         self.assertEqual([f.rule for f in found], ["TK4"], found)
 
+    def test_a_code_twice_at_one_model(self):
+        data = converted()
+        data["models"][0]["identifiers"].append(dict(ANDROID["identifiers"][0], source="https://www.mozilla.org/ios"))
+        found = self.errors(data)
+        self.assertEqual([f.rule for f in found], ["TK4"], found)
+        self.assertIn("twice", found[0].message)
+
+    def test_a_code_twice_at_the_product_with_models(self):
+        data = converted()
+        data["identifiers"].append(dict(PRODUCT["identifiers"][0], source="https://www.mozilla.org/"))
+        found = self.errors(data)
+        self.assertEqual([f.rule for f in found], ["TK4"], found)
+
     def test_a_code_written_otherwise_at_two_models(self):
         data = converted()
         data["models"][1]["identifiers"] = [{"purl": "pkg:generic/Firefox-Android", "source": "https://www.mozilla.org/"}]
@@ -413,6 +426,26 @@ class FillToolsTest(unittest.TestCase):
     def test_winget(self):
         p = winget.Package(id="Mozilla.FirefoxForAndroid", folder="manifests/m/Mozilla/FirefoxForAndroid",
                            version="1.0", publisher="Mozilla", name="Firefox for Android")
+        winget.plan([p], self.root.path)
+        self.assertEqual((p.outcome, p.product), ("in-tax", "mozilla/firefox"), p.reason)
+
+    def test_group_in_the_folder_of_a_brand(self):
+        """A product of the publisher in the folder of one of its brands is among its products, with its aliases."""
+        data = converted()
+        data.update(key="focus/firefox", brand="focus", aliases=[*data["aliases"], "focus/fenix"])
+        self.root.put("publishers/focus.yaml", dict(PUBLISHER, key="focus", name="Focus"))
+        self.root.put("products/focus/firefox.yaml", data)
+        found = {e["key"]: e["aliases"] for e in group.existing_products(self.root.path, "mozilla")}
+        self.assertIn("focus/fenix", found.get("focus/firefox", []))
+
+    def test_winget_looks_up_the_whole_name_first(self):
+        """An earlier key with a year in it is found as it is, before the year is taken off the name."""
+        data = converted()
+        data["models"][0]["aliases"].append("mozilla/fenix-2019")
+        data["aliases"].append("mozilla/fenix-2019")
+        self.root.put("products/mozilla/firefox.yaml", data)
+        p = winget.Package(id="mozilla.fenix-2019", folder="manifests/m/mozilla/fenix-2019", version="1",
+                           publisher="mozilla", name="fenix-2019")
         winget.plan([p], self.root.path)
         self.assertEqual((p.outcome, p.product), ("in-tax", "mozilla/firefox"), p.reason)
 

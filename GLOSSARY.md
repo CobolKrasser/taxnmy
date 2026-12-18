@@ -32,7 +32,8 @@ the AI. A code that another register gave a product is an **identifier**.
 | software | what is not a device and not an operating system |
 | version | the text a source publishes about this product (TP4) |
 | firmware | the version of a device. Is not a kind |
-| model | an edition of a product that has an update stream of its own (TP3); in the schema `models` |
+| model | an edition of a product that has an update stream of its own (TP3); in the schema `models`. Each type of a device is a model of its line, also where the source of the product names one type only |
+| line | the product of a device: the series under which its types are models |
 | update stream | the series of versions a publisher publishes for one model |
 | variant | an edition without an update stream of its own: colour, size, region, bundle |
 | service | software that runs at a provider |

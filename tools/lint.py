@@ -560,7 +560,8 @@ def _code(ident: dict) -> tuple | None:
 
 def check_model_codes(rec: Record, findings: list) -> None:
     """TK4 (TAX-102): within one product a code stands once, at the product or at one model. A code at the
-    product and at a model, or at two models, is refused: a code of the whole product stands at the product."""
+    product and at a model, at two models, or twice at one place, is refused: a code of the whole product stands
+    at the product."""
     seen: dict = {}
     places = [(("identifiers",), "the product", rec.data)]
     places += [(("models", j, "identifiers"), f"model {m.get('mark')!r}", m) for j, m in enumerate(rec.data.get("models") or [])]
@@ -569,9 +570,10 @@ def check_model_codes(rec: Record, findings: list) -> None:
             code = _code(ident) if isinstance(ident, dict) else None
             if code is None:
                 continue
-            if code in seen and seen[code] != who:
+            if code in seen:
+                where = "twice at " + who if seen[code] == who else f"of {who} also stands at {seen[code]}"
                 findings.append(Finding(rec.file, rec.line(*at, i), "TK4",
-                                        f"{code[0]} {code[1]!r} of {who} also stands at {seen[code]}; within one product a "
+                                        f"{code[0]} {code[1]!r} {where}; within one product a "
                                         "code stands once: at the product when it is a code of the whole product, else at "
                                         "the one model it names"))
             seen.setdefault(code, who)

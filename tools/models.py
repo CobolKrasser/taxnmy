@@ -459,11 +459,11 @@ def fills(root: Path) -> dict[str, list[str]]:
     groups: dict = {}
     packages = []
     for old, _, publisher, name in keys:
-        part_ = old.split("/", 1)[1]
-        # The package carries the earlier key as its name, so that winget looks up that key, as its own round does
-        # for a package of that name.
-        packages.append(winget.Package(id=f"{publisher}.{part_}", folder=f"manifests/x/{publisher}/{part_}", version="1",
-                                       publisher=publisher, name=part_))
+        head, part_ = old.split("/", 1)
+        # The package carries the earlier key: its first part as publisher (the publisher, or a brand of it) and the
+        # rest as its name, so that winget looks up that key, as its own round does for a package of that name.
+        packages.append(winget.Package(id=f"{head}.{part_}", folder=f"manifests/x/{head}/{part_}", version="1",
+                                       publisher=head, name=part_))
     try:
         winget.plan(packages, root)
     except Exception as exc:  # noqa: BLE001 - a fill tool that cannot run here is reported, not hidden

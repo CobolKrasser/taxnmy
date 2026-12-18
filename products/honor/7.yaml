@@ -7,9 +7,84 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-identifiers:
-- cpe: cpe:2.3:h:huawei:honor_7
-  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_7&resultsPerPage=1
 aliases:
 - huawei/honor-7
 - honor/honor-7
+- honor/7a
+- huawei/honor-7a
+- honor/honor-7a
+- honor/7c
+- huawei/honor-7c
+- honor/honor-7c
+- honor/7i
+- huawei/honor-7i
+- honor/honor-7i
+- honor/7s
+- huawei/honor-7s
+- honor/honor-7s
+- honor/7x
+- huawei/honor-7x
+- honor/honor-7x
+models:
+- mark: 1st gen
+  name: 7 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_7
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_7&resultsPerPage=1
+- mark: 7A
+  name: 7A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:honor_7a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_7a&resultsPerPage=1
+  aliases:
+  - honor/7a
+  - huawei/honor-7a
+  - honor/honor-7a
+- mark: 7C
+  name: 7C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/7c
+  - huawei/honor-7c
+  - honor/honor-7c
+- mark: 7i
+  name: 7i
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/7i
+  - huawei/honor-7i
+  - honor/honor-7i
+- mark: 7S
+  name: 7S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/7s
+  - huawei/honor-7s
+  - honor/honor-7s
+- mark: 7X
+  name: 7X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/7x
+  - huawei/honor-7x
+  - honor/honor-7x

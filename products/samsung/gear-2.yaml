@@ -7,9 +7,6 @@ versions:
   source: https://endoflife.date/samsung-mobile
 archived:
   source: https://endoflife.date/samsung-mobile
-identifiers:
-- cpe: cpe:2.3:h:samsung:gear_2
-  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:gear_2&resultsPerPage=1
 aliases:
 - samsung/gear-2-neo
 models:
@@ -18,6 +15,9 @@ models:
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:gear_2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:gear_2&resultsPerPage=1
 - mark: Neo
   name: Gear 2 Neo
   source: https://endoflife.date/samsung-mobile

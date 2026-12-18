@@ -1,0 +1,64 @@
+key: blu/neo
+publisher: blu
+name: NEO
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- blu/neo-energy-mini
+- blu/neo-x
+- blu/neo-x-mini
+- blu/neo-x-plus
+- blu/neo-x2
+- blu/neo-xl
+models:
+- mark: ENERGY MINI
+  name: NEO ENERGY MINI
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/neo-energy-mini
+- mark: X
+  name: NEO X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/neo-x
+- mark: X MINI
+  name: NEO X MINI
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/neo-x-mini
+- mark: X PLUS
+  name: NEO X PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/neo-x-plus
+- mark: X2
+  name: Neo X2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/neo-x2
+- mark: XL
+  name: NEO XL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/neo-xl

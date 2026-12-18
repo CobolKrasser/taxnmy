@@ -1,0 +1,54 @@
+key: hp/zbook
+publisher: hp
+name: ZBook
+kind: device
+source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X84.firmware
+second_source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X89.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X84.firmware
+aliases:
+- hp/zbook-8-g1as-ak-14-inch-mobile-workstation-pc-x84
+- hp/zbook-ultra-g1a-14-inch-mobile-workstation-pc-x89
+- hp/zbook-x-g1i-16-inch-mobile-workstation-pc-x97
+- hp/zbook-x-g2i-16-inch-mobile-workstation-pc-y97
+models:
+- mark: 8 G1as/ak 14 inch Mobile Workstation PC X84
+  name: ZBook 8 G1as/ak 14 inch Mobile Workstation PC X84
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X84.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X84.firmware
+  identifiers:
+  - lvfs: 957866d8-4068-4ab5-f5bd-2ab87df64d2b
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X84.firmware
+  aliases:
+  - hp/zbook-8-g1as-ak-14-inch-mobile-workstation-pc-x84
+- mark: Ultra G1a 14 inch Mobile Workstation PC X89
+  name: ZBook Ultra G1a 14 inch Mobile Workstation PC X89
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X89.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X89.firmware
+  identifiers:
+  - lvfs: 6b887c32-2e1f-462a-a1bc-2d08ce9ffac5
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X89.firmware
+  aliases:
+  - hp/zbook-ultra-g1a-14-inch-mobile-workstation-pc-x89
+- mark: X G1i 16 inch Mobile Workstation PC X97
+  name: ZBook X G1i 16 inch Mobile Workstation PC X97
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X97.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X97.firmware
+  identifiers:
+  - lvfs: 4af379ff-3e2f-451a-aa86-a2abf4e58946
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X97.firmware
+  aliases:
+  - hp/zbook-x-g1i-16-inch-mobile-workstation-pc-x97
+- mark: X G2i 16 inch Mobile Workstation PC Y97
+  name: ZBook X G2i 16 inch Mobile Workstation PC Y97
+  source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.Y97.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.Y97.firmware
+  identifiers:
+  - lvfs: 77819e9c-4a37-4421-a5ac-4d852fbdcdf5
+    source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.Y97.firmware
+  aliases:
+  - hp/zbook-x-g2i-16-inch-mobile-workstation-pc-y97

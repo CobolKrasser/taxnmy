@@ -7,9 +7,6 @@ versions:
   source: https://endoflife.date/samsung-galaxy-watch
 archived:
   source: https://endoflife.date/samsung-galaxy-watch
-identifiers:
-- cpe: cpe:2.3:h:samsung:galaxy_watch
-  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch&resultsPerPage=1
 aliases:
 - samsung/galaxy-watch-fe
 - samsung/galaxy-watch3
@@ -29,6 +26,9 @@ models:
   source: https://endoflife.date/samsung-galaxy-watch
   versions:
     source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch&resultsPerPage=1
 - mark: FE
   name: Galaxy Watch FE
   source: https://endoflife.date/samsung-galaxy-watch

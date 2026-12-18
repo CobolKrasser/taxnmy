@@ -1,0 +1,68 @@
+key: tp-link/kp
+publisher: tp-link
+name: KP
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+second_source: https://www.cve.org/CVERecord?id=CVE-2025-8627
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+aliases:
+- tp-link/kp115-v1
+- tp-link/kp200-v3
+- tp-link/kp303-smartplug
+- tp-link/kp303-us-smartplug
+- tp-link/kp303-v2
+- tp-link/kp400-v3
+- tp-link/kp401-v1
+- tp-link/kp405-v1
+models:
+- mark: KP115 v1
+  name: KP115 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/kp115-v1
+- mark: KP200 v3
+  name: KP200 v3
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/kp200-v3
+- mark: KP303 Smartplug
+  name: KP303 Smartplug
+  source: https://www.cve.org/CVERecord?id=CVE-2025-8627
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-8627
+  aliases:
+  - tp-link/kp303-smartplug
+  - tp-link/kp303-us-smartplug
+- mark: KP303 v2
+  name: KP303 v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/kp303-v2
+- mark: KP400 v3
+  name: KP400 v3
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/kp400-v3
+- mark: KP401 v1
+  name: KP401 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/kp401-v1
+- mark: KP405 v1
+  name: KP405 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/kp405-v1

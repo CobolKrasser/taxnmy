@@ -1,0 +1,43 @@
+key: hp/usb-c
+publisher: hp
+name: USB-C
+kind: device
+source: https://fwupd.org/lvfs/devices/com.hp.USBCG6.firmware.usbcg6
+second_source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_A_Universal_G2.ccgx.dmc.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.hp.USBCG6.firmware.usbcg6
+aliases:
+- hp/usb-c-100w-g6
+- hp/usb-c-a-universal-g2
+- hp/usb-c-g5
+models:
+- mark: 100W G6
+  name: USB-C 100W G6
+  source: https://fwupd.org/lvfs/devices/com.hp.USBCG6.firmware.usbcg6
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.USBCG6.firmware.usbcg6
+  identifiers:
+  - lvfs: 1a69e41d-ab02-569e-819a-b0aed2b175bd
+    source: https://fwupd.org/lvfs/devices/com.hp.USBCG6.firmware.usbcg6
+  aliases:
+  - hp/usb-c-100w-g6
+- mark: /A Universal G2
+  name: USB-C/A Universal G2
+  source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_A_Universal_G2.ccgx.dmc.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_A_Universal_G2.ccgx.dmc.firmware
+  identifiers:
+  - lvfs: 731ccdb9-233b-570d-b3e3-2a2d2dad8460
+    source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_A_Universal_G2.ccgx.dmc.firmware
+  aliases:
+  - hp/usb-c-a-universal-g2
+- mark: G5
+  name: USB-C G5
+  source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_G5.ccgx.dmc.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_G5.ccgx.dmc.firmware
+  identifiers:
+  - lvfs: 9434f89a-3351-536d-a281-f70203326833
+    source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_G5.ccgx.dmc.firmware
+  aliases:
+  - hp/usb-c-g5
