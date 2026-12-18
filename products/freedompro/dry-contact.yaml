@@ -1,0 +1,98 @@
+key: freedompro/dry-contact
+publisher: freedompro
+name: Dry Contact
+kind: device
+source: https://on.dcl.csa-iot.org/dcl/model/models/5137/27
+second_source: https://on.dcl.csa-iot.org/dcl/model/models/5137/29
+versions:
+  source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/27
+aliases:
+- freedompro/dry-contact-sw0302-a
+- freedompro/dry-contact-sw0302-b
+- freedompro/dry-contact-sw0302-c
+- freedompro/dry-contact-sw0302-d
+- freedompro/dry-contact-sw0702-e
+- freedompro/dry-contact-sw0702-f
+- freedompro/dry-contact-sw0901-e
+- freedompro/dry-contact-sw0901-f
+models:
+- mark: (SW0302-A)
+  name: Dry Contact (SW0302-A)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/27
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/27
+  identifiers:
+  - matter: 1411:001B
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/27
+  aliases:
+  - freedompro/dry-contact-sw0302-a
+- mark: (SW0302-B)
+  name: Dry Contact (SW0302-B)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/29
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/29
+  identifiers:
+  - matter: 1411:001D
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/29
+  aliases:
+  - freedompro/dry-contact-sw0302-b
+- mark: (SW0302-C)
+  name: Dry Contact (SW0302-C)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/28
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/28
+  identifiers:
+  - matter: 1411:001C
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/28
+  aliases:
+  - freedompro/dry-contact-sw0302-c
+- mark: (SW0302-D)
+  name: Dry Contact (SW0302-D)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/30
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/30
+  identifiers:
+  - matter: 1411:001E
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/30
+  aliases:
+  - freedompro/dry-contact-sw0302-d
+- mark: (SW0702-E)
+  name: Dry Contact (SW0702-E)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/33
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/33
+  identifiers:
+  - matter: 1411:0021
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/33
+  aliases:
+  - freedompro/dry-contact-sw0702-e
+- mark: (SW0702-F)
+  name: Dry Contact (SW0702-F)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/34
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/34
+  identifiers:
+  - matter: 1411:0022
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/34
+  aliases:
+  - freedompro/dry-contact-sw0702-f
+- mark: (SW0901-E)
+  name: Dry Contact (SW0901-E)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/37
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/37
+  identifiers:
+  - matter: 1411:0025
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/37
+  aliases:
+  - freedompro/dry-contact-sw0901-e
+- mark: (SW0901-F)
+  name: Dry Contact (SW0901-F)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/38
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/38
+  identifiers:
+  - matter: 1411:0026
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/38
+  aliases:
+  - freedompro/dry-contact-sw0901-f

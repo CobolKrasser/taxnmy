@@ -1,0 +1,25 @@
+key: endress-plus-hauser/gammapilot
+publisher: endress-plus-hauser
+name: Gammapilot
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- endress-plus-hauser/gammapilot-m-fmg-60
+- endress-plus-hauser/gammapilot-m-fmg-60-hart
+models:
+- mark: M / FMG 60
+  name: Gammapilot M / FMG 60
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/gammapilot-m-fmg-60
+- mark: M / FMG 60 / HART
+  name: Gammapilot M / FMG 60 / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/gammapilot-m-fmg-60-hart

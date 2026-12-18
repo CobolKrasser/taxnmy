@@ -1,0 +1,49 @@
+key: endress-plus-hauser/itemp
+publisher: endress-plus-hauser
+name: iTemp
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- endress-plus-hauser/itemp-tmt-122
+- endress-plus-hauser/itemp-tmt-142
+- endress-plus-hauser/itemp-tmt-162
+- endress-plus-hauser/itemp-tmt-182
+- endress-plus-hauser/itemp-tmt82-hart
+models:
+- mark: / TMT 122
+  name: iTemp / TMT 122
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/itemp-tmt-122
+- mark: / TMT 142
+  name: iTemp / TMT 142
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/itemp-tmt-142
+- mark: / TMT 162
+  name: iTemp / TMT 162
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/itemp-tmt-162
+- mark: / TMT 182
+  name: iTemp / TMT 182
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/itemp-tmt-182
+- mark: / TMT82 / HART
+  name: iTEMP / TMT82 / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/itemp-tmt82-hart

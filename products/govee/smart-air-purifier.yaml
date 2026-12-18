@@ -1,0 +1,32 @@
+key: govee/smart-air-purifier
+publisher: govee
+name: Smart Air Purifier
+kind: device
+source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28972
+second_source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28968
+versions:
+  source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/28972
+aliases:
+- govee/smart-air-purifier-2
+- govee/smart-air-purifier-2-pro
+models:
+- mark: '2'
+  name: Smart Air Purifier 2
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28972
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/28972
+  identifiers:
+  - matter: 1387:712C
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28972
+  aliases:
+  - govee/smart-air-purifier-2
+- mark: 2 Pro
+  name: Smart Air Purifier 2 Pro
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28968
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/28968
+  identifiers:
+  - matter: 1387:7128
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28968
+  aliases:
+  - govee/smart-air-purifier-2-pro

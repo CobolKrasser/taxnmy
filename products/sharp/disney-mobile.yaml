@@ -1,0 +1,55 @@
+key: sharp/disney-mobile
+publisher: sharp
+name: Disney Mobile
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- sharp/disney-mobile-dm014sh
+- sharp/disney-mobile-on-docomo-dm-01h
+- sharp/disney-mobile-on-docomo-dm-01j
+- sharp/disney-mobile-on-docomo-sh-02g
+- sharp/disney-mobile-on-docomo-sh-05f
+models:
+- mark: DM014SH
+  name: Disney Mobile DM014SH
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/disney-mobile-dm014sh
+- mark: on docomo DM-01H
+  name: Disney Mobile on docomo DM-01H
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/disney-mobile-on-docomo-dm-01h
+- mark: on docomo DM-01J
+  name: Disney Mobile on docomo DM-01J
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/disney-mobile-on-docomo-dm-01j
+- mark: on docomo SH-02G
+  name: Disney Mobile on docomo SH-02G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/disney-mobile-on-docomo-sh-02g
+- mark: on docomo SH-05F
+  name: Disney Mobile on docomo SH-05F
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/disney-mobile-on-docomo-sh-05f

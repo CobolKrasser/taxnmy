@@ -6,4 +6,29 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- xiaomi/tv-stick-4k
+- xiaomi/tv-stick-4k-2nd-gen
+models:
+- mark: 1st gen
+  name: TV stick (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: 4K
+  name: TV stick 4K
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/tv-stick-4k
+- mark: 4K (2nd Gen)
+  name: TV Stick 4K (2nd Gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/tv-stick-4k-2nd-gen

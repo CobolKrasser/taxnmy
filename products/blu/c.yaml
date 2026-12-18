@@ -10,6 +10,7 @@ aliases:
 - blu/c4-2019
 - blu/c5-2019
 - blu/c5-max
+- blu/c5-plus
 - blu/c5l-2020
 - blu/c5l-2021
 - blu/c5l-iw
@@ -53,6 +54,14 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/c5-max
+- mark: C5 PLUS
+  name: C5 PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/c5-plus
 - mark: C5L 2020
   name: C5L 2020
   source: https://storage.googleapis.com/play_public/supported_devices.csv

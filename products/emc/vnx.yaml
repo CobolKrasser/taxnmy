@@ -10,3 +10,24 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - emc/emc-vnx
+- emc/vnx1
+- emc/emc-vnx1
+- emc/vnx2
+- emc/emc-vnx2
+models:
+- mark: VNX1
+  name: VNX1
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - emc/vnx1
+  - emc/emc-vnx1
+- mark: VNX2
+  name: VNX2
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - emc/vnx2
+  - emc/emc-vnx2

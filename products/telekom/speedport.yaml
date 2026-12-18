@@ -10,3 +10,93 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - telekom/telekom-speedport
+- telekom/speedport-w-303v-typ-b
+- telekom/speedport-w-500v
+- telekom/speedport-w-502v
+- telekom/speedport-w-504v
+- telekom/speedport-w-700v
+- telekom/speedport-w-701v
+- telekom/speedport-w-722v-typ-b
+- telekom/speedport-w-723v-typ-b
+- telekom/speedport-w900v
+- telekom/speedport-w921v
+models:
+- mark: W 303V Typ B
+  name: Speedport W 303V Typ B
+  source: https://openwrt.org/toh/t-com/spw303v-b
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/t-com/spw303v-b
+  aliases:
+  - telekom/speedport-w-303v-typ-b
+- mark: W 500V
+  name: Speedport W 500V
+  source: https://openwrt.org/toh/t-com/spw500v
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/t-com/spw500v
+  aliases:
+  - telekom/speedport-w-500v
+- mark: W 502V
+  name: Speedport W 502V
+  source: https://openwrt.org/toh/t-com/spw502v
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/t-com/spw502v
+  aliases:
+  - telekom/speedport-w-502v
+- mark: W 504V
+  name: Speedport W 504V
+  source: https://openwrt.org/toh/t-com/speedport_w_504v
+  versions:
+    source: https://openwrt.org/toh/t-com/speedport_w_504v
+  aliases:
+  - telekom/speedport-w-504v
+- mark: W 700V
+  name: Speedport W 700V
+  source: https://openwrt.org/toh/t-com/spw700v
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/t-com/spw700v
+  aliases:
+  - telekom/speedport-w-700v
+- mark: W 701V
+  name: Speedport W 701V
+  source: https://openwrt.org/toh/t-com/spw701v
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/t-com/spw701v
+  aliases:
+  - telekom/speedport-w-701v
+- mark: W 722V Typ B
+  name: Speedport W 722V Typ B
+  source: https://openwrt.org/toh/t-com/spw722vtypb
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/t-com/spw722vtypb
+  aliases:
+  - telekom/speedport-w-722v-typ-b
+- mark: W 723V Typ B
+  name: Speedport W 723V Typ B
+  source: https://openwrt.org/toh/t-com/spw723vtypb
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/t-com/spw723vtypb
+  aliases:
+  - telekom/speedport-w-723v-typ-b
+- mark: W900V
+  name: Speedport W900V
+  source: https://openwrt.org/toh/hwdata/t-comtelekom/t-com_telekom_speedport_w900v
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/t-comtelekom/t-com_telekom_speedport_w900v
+  aliases:
+  - telekom/speedport-w900v
+- mark: W921V
+  name: Speedport W921V
+  source: https://openwrt.org/toh/t-com/spw921v
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/t-com/spw921v
+  aliases:
+  - telekom/speedport-w921v

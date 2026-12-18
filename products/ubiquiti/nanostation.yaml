@@ -1,0 +1,99 @@
+key: ubiquiti/nanostation
+publisher: ubiquiti
+name: NanoStation
+kind: device
+source: https://openwrt.org/toh/ubiquiti/nanostation
+second_source: https://openwrt.org/toh/ubiquiti/picostation5
+versions:
+  assumed: true
+  listed: https://openwrt.org/toh/ubiquiti/nanostation
+aliases:
+- ubiquiti/nanostation-2
+- ubiquiti/nanostation-5
+- ubiquiti/nanostation-ac
+- ubiquiti/nanostation-loco-m
+- ubiquiti/nanostation-loco-m2
+- ubiquiti/nanostation-loco-m5
+- ubiquiti/nanostation-loco2
+- ubiquiti/nanostation-loco5
+- ubiquiti/nanostation-m2
+- ubiquiti/nanostation-m5
+- ubiquiti/nanostation-ac-loco
+models:
+- mark: '2'
+  name: NanoStation 2
+  source: https://openwrt.org/toh/ubiquiti/nanostation
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/ubiquiti/nanostation
+  aliases:
+  - ubiquiti/nanostation-2
+- mark: '5'
+  name: NanoStation 5
+  source: https://openwrt.org/toh/ubiquiti/picostation5
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/ubiquiti/picostation5
+  aliases:
+  - ubiquiti/nanostation-5
+- mark: AC
+  name: NanoStation AC
+  source: https://openwrt.org/toh/ubiquiti/nanostation_ac
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/nanostation_ac
+  aliases:
+  - ubiquiti/nanostation-ac
+  - ubiquiti/nanostation-ac-loco
+  second_source: https://openwrt.org/toh/ubiquiti/nanostation_ac_loco
+- mark: Loco M
+  name: NanoStation Loco M
+  source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_nanostation_loco_m_xw_v2
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_nanostation_loco_m_xw_v2
+  aliases:
+  - ubiquiti/nanostation-loco-m
+- mark: Loco M2
+  name: NanoStation Loco M2
+  source: https://openwrt.org/toh/ubiquiti/nanostationm2
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/nanostationm2
+  aliases:
+  - ubiquiti/nanostation-loco-m2
+- mark: Loco M5
+  name: NanoStation Loco M5
+  source: https://openwrt.org/toh/ubiquiti/nanostationm5
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/nanostationm5
+  aliases:
+  - ubiquiti/nanostation-loco-m5
+- mark: Loco2
+  name: NanoStation Loco2
+  source: https://openwrt.org/toh/ubiquiti/nanostation
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/ubiquiti/nanostation
+  aliases:
+  - ubiquiti/nanostation-loco2
+- mark: Loco5
+  name: NanoStation Loco5
+  source: https://openwrt.org/toh/ubiquiti/picostation5
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/ubiquiti/picostation5
+  aliases:
+  - ubiquiti/nanostation-loco5
+- mark: M2
+  name: NanoStation M2
+  source: https://openwrt.org/toh/ubiquiti/nanostationm2
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/nanostationm2
+  aliases:
+  - ubiquiti/nanostation-m2
+- mark: M5
+  name: NanoStation M5
+  source: https://openwrt.org/toh/ubiquiti/nanostationm5
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/nanostationm5
+  aliases:
+  - ubiquiti/nanostation-m5

@@ -1,0 +1,95 @@
+key: sick/rfu610
+publisher: sick
+name: RFU610
+kind: device
+source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+aliases:
+- sick/rfu610-10600
+- sick/rfu610-10601
+- sick/rfu610-10603
+- sick/rfu610-10604
+- sick/rfu610-10605
+- sick/rfu610-10607
+- sick/rfu610-10609
+- sick/rfu610-10610
+- sick/rfu610-10613
+- sick/rfu610-10614
+- sick/rfu610-10618
+- sick/rfu610-10700
+models:
+- mark: '10600'
+  name: RFU610-10600
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1091102'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10600
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10600&resultsPerPage=1
+  - ordernumber: '1099890'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10601
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10601&resultsPerPage=1
+  - ordernumber: '1104443'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10603
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10603&resultsPerPage=1
+  - ordernumber: '1104444'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10604
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10604&resultsPerPage=1
+  - ordernumber: '1101394'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10605
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10605&resultsPerPage=1
+  - ordernumber: '1104447'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10607
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10607&resultsPerPage=1
+  - ordernumber: '1104449'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10609
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10609&resultsPerPage=1
+  - ordernumber: '1104446'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10610
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10610&resultsPerPage=1
+  - ordernumber: '1104445'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10613
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10613&resultsPerPage=1
+  - ordernumber: '1104441'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10614
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10614&resultsPerPage=1
+  - ordernumber: '1104448'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10618
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10618&resultsPerPage=1
+  aliases:
+  - sick/rfu610-10600
+  - sick/rfu610-10601
+  - sick/rfu610-10603
+  - sick/rfu610-10604
+  - sick/rfu610-10605
+  - sick/rfu610-10607
+  - sick/rfu610-10609
+  - sick/rfu610-10610
+  - sick/rfu610-10613
+  - sick/rfu610-10614
+  - sick/rfu610-10618
+- mark: '10700'
+  name: RFU610-10700
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1115779'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0015.json
+  - cpe: cpe:2.3:h:sick:rfu610-10700
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:rfu610-10700&resultsPerPage=1
+  aliases:
+  - sick/rfu610-10700

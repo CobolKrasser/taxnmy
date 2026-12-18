@@ -1,0 +1,27 @@
+key: gateworks/cambria
+publisher: gateworks
+name: Cambria
+kind: device
+source: https://openwrt.org/toh/gateworks/start
+versions:
+  assumed: true
+  listed: https://openwrt.org/toh/gateworks/start
+aliases:
+- gateworks/cambria-gw2350
+- gateworks/cambria-gw2358-4
+models:
+- mark: GW2350
+  name: Cambria GW2350
+  source: https://openwrt.org/toh/gateworks/start
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/gateworks/start
+  aliases:
+  - gateworks/cambria-gw2350
+- mark: GW2358-4
+  name: Cambria GW2358-4
+  source: https://openwrt.org/toh/gateworks/start
+  versions:
+    source: https://openwrt.org/toh/gateworks/start
+  aliases:
+  - gateworks/cambria-gw2358-4

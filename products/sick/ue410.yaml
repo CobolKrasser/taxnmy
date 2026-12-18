@@ -1,0 +1,53 @@
+key: sick/ue410
+publisher: sick
+name: UE410
+kind: device
+source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+aliases:
+- sick/ue410-en1-flexi-ethernet-gatew
+- sick/ue410-en3-flexi-ethernet-gatew
+- sick/ue410-en3s04-flexi-ethernet-gatew
+- sick/ue410-en4-flexi-ethernet-gatew
+models:
+- mark: EN1 FLEXI ETHERNET GATEW.
+  name: UE410-EN1 FLEXI ETHERNET GATEW.
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1042964'
+    source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0002.json
+  aliases:
+  - sick/ue410-en1-flexi-ethernet-gatew
+- mark: EN3 FLEXI ETHERNET GATEW.
+  name: UE410-EN3 FLEXI ETHERNET GATEW.
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1042193'
+    source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0002.json
+  aliases:
+  - sick/ue410-en3-flexi-ethernet-gatew
+- mark: EN3S04 FLEXI ETHERNET GATEW.
+  name: UE410-EN3S04 FLEXI ETHERNET GATEW.
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1123789'
+    source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0002.json
+  aliases:
+  - sick/ue410-en3s04-flexi-ethernet-gatew
+- mark: EN4 FLEXI ETHERNET GATEW.
+  name: UE410-EN4 FLEXI ETHERNET GATEW.
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1044078'
+    source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0002.json
+  aliases:
+  - sick/ue410-en4-flexi-ethernet-gatew

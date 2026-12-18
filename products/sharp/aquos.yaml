@@ -1,0 +1,43 @@
+key: sharp/aquos
+publisher: sharp
+name: AQUOS
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- sharp/aquos-sh-m01
+- sharp/aquos-sh-m02
+- sharp/aquos-sh-rm02
+models:
+- mark: SH-M01
+  name: AQUOS SH-M01
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-sh-m01
+- mark: SH-M02
+  name: AQUOS SH-M02
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:sharp:aquos_sh-m02
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sharp:aquos_sh-m02&resultsPerPage=1
+  aliases:
+  - sharp/aquos-sh-m02
+- mark: SH-RM02
+  name: AQUOS SH-RM02
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:sharp:aquos_sh-rm02
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sharp:aquos_sh-rm02&resultsPerPage=1
+  aliases:
+  - sharp/aquos-sh-rm02

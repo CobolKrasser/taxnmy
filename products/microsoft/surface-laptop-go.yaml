@@ -5,9 +5,6 @@ kind: device
 source: https://endoflife.date/surface
 versions:
   source: https://endoflife.date/surface
-identifiers:
-- cpe: cpe:2.3:h:microsoft:surface_laptop_go
-  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_laptop_go&resultsPerPage=1
 aliases:
 - microsoft/surface-laptop-go-2
 - microsoft/surface-laptop-go-3
@@ -17,6 +14,9 @@ models:
   source: https://endoflife.date/surface
   versions:
     source: https://endoflife.date/surface
+  identifiers:
+  - cpe: cpe:2.3:h:microsoft:surface_laptop_go
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:microsoft:surface_laptop_go&resultsPerPage=1
   archived:
     source: https://endoflife.date/surface
 - mark: '2'

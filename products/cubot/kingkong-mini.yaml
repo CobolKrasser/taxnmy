@@ -6,4 +6,47 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- cubot/kingkong-mini-3
+- cubot/kingkong-mini-4
+- cubot/kingkong-mini2
+- cubot/kingkong-mini2-pro
+models:
+- mark: 1st gen
+  name: KINGKONG_MINI (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: '3'
+  name: KINGKONG MINI 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/kingkong-mini-3
+- mark: '4'
+  name: KINGKONG MINI 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/kingkong-mini-4
+- mark: MINI2
+  name: KINGKONG MINI2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/kingkong-mini2
+- mark: MINI2 Pro
+  name: KINGKONG MINI2 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/kingkong-mini2-pro

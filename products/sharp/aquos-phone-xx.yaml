@@ -1,0 +1,46 @@
+key: sharp/aquos-phone-xx
+publisher: sharp
+name: AQUOS PHONE Xx
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- sharp/aquos-phone-xx-206sh
+- sharp/aquos-phone-xx-302sh
+- sharp/aquos-phone-xx-mini-303sh
+- sharp/aquos-phone-xx-softbank-106sh
+models:
+- mark: 206SH
+  name: AQUOS PHONE Xx 206SH
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-phone-xx-206sh
+- mark: 302SH
+  name: AQUOS PHONE Xx 302SH
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-phone-xx-302sh
+- mark: mini 303SH
+  name: AQUOS PHONE Xx mini 303SH
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-phone-xx-mini-303sh
+- mark: SoftBank 106SH
+  name: AQUOS PHONE Xx SoftBank 106SH
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-phone-xx-softbank-106sh

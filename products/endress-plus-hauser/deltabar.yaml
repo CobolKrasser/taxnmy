@@ -1,0 +1,49 @@
+key: endress-plus-hauser/deltabar
+publisher: endress-plus-hauser
+name: Deltabar
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- endress-plus-hauser/deltabar-fmd-7x-hart
+- endress-plus-hauser/deltabar-m-5x-pmd-55
+- endress-plus-hauser/deltabar-s-xmd-7x
+- endress-plus-hauser/deltabar-s-xmd-7x-hart
+- endress-plus-hauser/deltabar-s-xmd-x3x
+models:
+- mark: / FMD 7x / HART
+  name: Deltabar / FMD 7x / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/deltabar-fmd-7x-hart
+- mark: M 5x / PMD 55
+  name: Deltabar M 5x / PMD 55
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/deltabar-m-5x-pmd-55
+- mark: S / xMD 7x
+  name: Deltabar S / xMD 7x
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/deltabar-s-xmd-7x
+- mark: S / xMD 7x / HART
+  name: Deltabar S / xMD 7x / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/deltabar-s-xmd-7x-hart
+- mark: S / xMD x3x
+  name: Deltabar S / xMD x3x
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/deltabar-s-xmd-x3x

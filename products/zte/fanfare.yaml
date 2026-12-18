@@ -1,0 +1,28 @@
+key: zte/fanfare
+publisher: zte
+name: Fanfare
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- zte/fanfare-2
+- zte/fanfare-3
+models:
+- mark: '2'
+  name: Fanfare 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/fanfare-2
+- mark: '3'
+  name: Fanfare 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/fanfare-3

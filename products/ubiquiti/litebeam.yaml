@@ -1,0 +1,34 @@
+key: ubiquiti/litebeam
+publisher: ubiquiti
+name: LiteBeam
+kind: device
+source: https://openwrt.org/toh/ubiquiti/liteap_ac
+second_source: https://openwrt.org/toh/ubiquiti/litebeam_5ac_gen2
+versions:
+  source: https://openwrt.org/toh/ubiquiti/liteap_ac
+aliases:
+- ubiquiti/litebeam-5ac-16-120
+- ubiquiti/litebeam-5ac-gen2
+- ubiquiti/litebeam-m5
+models:
+- mark: 5AC 16 120
+  name: LiteBeam 5AC 16 120
+  source: https://openwrt.org/toh/ubiquiti/liteap_ac
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/liteap_ac
+  aliases:
+  - ubiquiti/litebeam-5ac-16-120
+- mark: 5AC Gen2
+  name: LiteBeam 5AC Gen2
+  source: https://openwrt.org/toh/ubiquiti/litebeam_5ac_gen2
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/litebeam_5ac_gen2
+  aliases:
+  - ubiquiti/litebeam-5ac-gen2
+- mark: M5
+  name: LiteBeam M5
+  source: https://openwrt.org/toh/ubiquiti/litebeam_m5
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/litebeam_m5
+  aliases:
+  - ubiquiti/litebeam-m5

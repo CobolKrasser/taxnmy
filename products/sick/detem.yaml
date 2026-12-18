@@ -1,0 +1,54 @@
+key: sick/detem
+publisher: sick
+name: deTem
+kind: device
+source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+aliases:
+- sick/detem4-a-p
+- sick/detem4-core-a-p
+- sick/detem4-lt-muting-a-p
+models:
+- mark: deTem4 A/P
+  name: deTem4 A/P
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1102633'
+    source: https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0003.json
+  - ordernumber: '1102634'
+    source: https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0003.json
+  - ordernumber: '1102635'
+    source: https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0003.json
+  - ordernumber: '1102636'
+    source: https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0003.json
+  aliases:
+  - sick/detem4-a-p
+- mark: deTem4 Core A/P
+  name: deTem4 Core A/P
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1102644'
+    source: https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0003.json
+  - ordernumber: '1102645'
+    source: https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0003.json
+  aliases:
+  - sick/detem4-core-a-p
+- mark: deTem4 LT Muting A/P
+  name: deTem4 LT Muting A/P
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1108691'
+    source: https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0003.json
+  - ordernumber: '1108692'
+    source: https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0003.json
+  - ordernumber: '1110584'
+    source: https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0003.json
+  aliases:
+  - sick/detem4-lt-muting-a-p

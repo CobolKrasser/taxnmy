@@ -1,0 +1,263 @@
+key: sick/mics3
+publisher: sick
+name: MICS3
+kind: device
+source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+aliases:
+- sick/mics3-abaz40en1
+- sick/mics3-abaz55en1
+- sick/mics3-abaz90en1
+- sick/mics3-abaz40iz1
+- sick/mics3-abaz55iz1
+- sick/mics3-abaz90iz1
+- sick/mics3-abaz40pz1
+- sick/mics3-abaz55pz1
+- sick/mics3-abaz90pz1
+- sick/mics3-abaz40za1
+- sick/mics3-abaz55za1
+- sick/mics3-abaz90za1
+- sick/mics3-acaz40lz1
+- sick/mics3-acaz55lz1
+- sick/mics3-acaz90lz1
+- sick/mics3-acaz40pz1
+- sick/mics3-acaz55pz1
+- sick/mics3-acaz90pz1
+- sick/mics3-cbaz40en1
+- sick/mics3-cbaz55en1
+- sick/mics3-cbaz90en1
+- sick/mics3-cbaz40iz1
+- sick/mics3-cbaz55iz1
+- sick/mics3-cbaz90iz1
+- sick/mics3-cbaz40pz1
+- sick/mics3-cbaz55pz1
+- sick/mics3-cbaz90pz1
+- sick/mics3-cbaz40za1
+- sick/mics3-cbaz55za1
+- sick/mics3-cbaz90za1
+- sick/mics3-cbuz40iz1
+- sick/mics3-ccaz40aa1
+- sick/mics3-ccaz55aa1
+- sick/mics3-ccaz90aa1
+- sick/mics3-ccaz40lz1
+- sick/mics3-ccaz55lz1
+- sick/mics3-ccaz90lz1
+- sick/mics3-ccaz40pz1
+- sick/mics3-ccaz55pz1
+- sick/mics3-ccaz90pz1
+models:
+- mark: ABAZ40EN1
+  name: MICS3-ABAZ40EN1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1108231'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1108233'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1108235'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-abaz40en1
+  - sick/mics3-abaz55en1
+  - sick/mics3-abaz90en1
+- mark: ABAZ40IZ1
+  name: MICS3-ABAZ40IZ1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1075845'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1075848'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1094456'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-abaz40iz1
+  - sick/mics3-abaz55iz1
+  - sick/mics3-abaz90iz1
+- mark: ABAZ40PZ1
+  name: MICS3-ABAZ40PZ1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1100403'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1100405'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1100407'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-abaz40pz1
+  - sick/mics3-abaz55pz1
+  - sick/mics3-abaz90pz1
+- mark: ABAZ40ZA1
+  name: MICS3-ABAZ40ZA1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1092539'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1092538'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1094455'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-abaz40za1
+  - sick/mics3-abaz55za1
+  - sick/mics3-abaz90za1
+- mark: ACAZ40LZ1
+  name: MICS3-ACAZ40LZ1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1100383'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1100385'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1100387'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-acaz40lz1
+  - sick/mics3-acaz55lz1
+  - sick/mics3-acaz90lz1
+- mark: ACAZ40PZ1
+  name: MICS3-ACAZ40PZ1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1083011'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1083009'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1094458'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-acaz40pz1
+  - sick/mics3-acaz55pz1
+  - sick/mics3-acaz90pz1
+- mark: CBAZ40EN1
+  name: MICS3-CBAZ40EN1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1108227'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1104317'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1108229'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-cbaz40en1
+  - sick/mics3-cbaz55en1
+  - sick/mics3-cbaz90en1
+- mark: CBAZ40IZ1
+  name: MICS3-CBAZ40IZ1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1092540'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1092541'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1094460'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-cbaz40iz1
+  - sick/mics3-cbaz55iz1
+  - sick/mics3-cbaz90iz1
+- mark: CBAZ40PZ1
+  name: MICS3-CBAZ40PZ1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - sick/mics3-cbaz40pz1
+  - sick/mics3-cbaz55pz1
+  - sick/mics3-cbaz90pz1
+  identifiers:
+  - ordernumber: '1094462'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+- mark: CBAZ40ZA1
+  name: MICS3-CBAZ40ZA1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1091037'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1091038'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1094465'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-cbaz40za1
+  - sick/mics3-cbaz55za1
+  - sick/mics3-cbaz90za1
+- mark: CBUZ40IZ1
+  name: MICS3-CBUZ40IZ1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1094472'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-cbuz40iz1
+- mark: CCAZ40AA1
+  name: MICS3-CCAZ40AA1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1110035'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1110033'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1110037'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-ccaz40aa1
+  - sick/mics3-ccaz55aa1
+  - sick/mics3-ccaz90aa1
+- mark: CCAZ40LZ1
+  name: MICS3-CCAZ40LZ1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1100397'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1100399'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1100401'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-ccaz40lz1
+  - sick/mics3-ccaz55lz1
+  - sick/mics3-ccaz90lz1
+- mark: CCAZ40PZ1
+  name: MICS3-CCAZ40PZ1
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1100389'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1100391'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  - ordernumber: '1100393'
+    source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0008.json
+  aliases:
+  - sick/mics3-ccaz40pz1
+  - sick/mics3-ccaz55pz1
+  - sick/mics3-ccaz90pz1

@@ -1,0 +1,42 @@
+key: ubiquiti/rocket
+publisher: ubiquiti
+name: Rocket
+kind: device
+source: https://openwrt.org/toh/ubiquiti/nanostationm2
+second_source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_rocket_ac
+versions:
+  source: https://openwrt.org/toh/ubiquiti/nanostationm2
+aliases:
+- ubiquiti/rocket-ac
+- ubiquiti/rocket-m
+- ubiquiti/rocket-m2
+- ubiquiti/rocket-m5
+models:
+- mark: AC
+  name: Rocket AC
+  source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_rocket_ac
+  versions:
+    source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_rocket_ac
+  aliases:
+  - ubiquiti/rocket-ac
+- mark: M
+  name: Rocket M
+  source: https://openwrt.org/toh/ubiquiti/bullet
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/bullet
+  aliases:
+  - ubiquiti/rocket-m
+- mark: M2
+  name: Rocket M2
+  source: https://openwrt.org/toh/ubiquiti/nanostationm2
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/nanostationm2
+  aliases:
+  - ubiquiti/rocket-m2
+- mark: M5
+  name: Rocket M5
+  source: https://openwrt.org/toh/ubiquiti/nanostationm2
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/nanostationm2
+  aliases:
+  - ubiquiti/rocket-m5

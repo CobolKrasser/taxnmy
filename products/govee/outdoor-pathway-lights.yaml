@@ -1,0 +1,34 @@
+key: govee/outdoor-pathway-lights
+publisher: govee
+name: Outdoor Pathway Lights
+kind: device
+source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28758
+second_source: https://on.dcl.csa-iot.org/dcl/model/models/4999/13568
+versions:
+  source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/28758
+aliases:
+- govee/outdoor-pathway-lights-2
+- govee/outdoor-pathway-lights-2-lite
+models:
+- mark: '2'
+  name: Outdoor Pathway Lights 2
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28758
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/28758
+  identifiers:
+  - matter: 1387:7056
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28758
+  aliases:
+  - govee/outdoor-pathway-lights-2
+- mark: 2 Lite
+  name: Outdoor Pathway Lights 2 Lite
+  source: https://on.dcl.csa-iot.org/dcl/model/models/4999/13568
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/13568
+  identifiers:
+  - matter: 1387:3500
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/13568
+  - matter: 1387:3501
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/13569
+  aliases:
+  - govee/outdoor-pathway-lights-2-lite

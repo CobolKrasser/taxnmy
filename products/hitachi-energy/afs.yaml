@@ -8,4 +8,21 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:abb:afs
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- hitachi-energy/afs-655
+- hitachi-energy/afs670v2
+models:
+- mark: '655'
+  name: AFS 655
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - hitachi-energy/afs-655
+- mark: AFS670v2
+  name: AFS670v2
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - hitachi-energy/afs670v2

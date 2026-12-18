@@ -1,0 +1,35 @@
+key: sick/nanoscan3
+publisher: sick
+name: nanoScan3
+kind: device
+source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+aliases:
+- sick/nanoscan3-core-i-o
+- sick/nanoscan3-pro-i-o
+models:
+- mark: Core I/O
+  name: nanoScan3 Core I/O
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1100333'
+    source: https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0003.json
+  aliases:
+  - sick/nanoscan3-core-i-o
+- mark: Pro I/O
+  name: nanoScan3 Pro I/O
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1100334'
+    source: https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0003.json
+  - ordernumber: '1137779'
+    source: https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0003.json
+  - ordernumber: '1137780'
+    source: https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0003.json
+  aliases:
+  - sick/nanoscan3-pro-i-o

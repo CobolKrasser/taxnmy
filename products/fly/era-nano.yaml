@@ -1,0 +1,46 @@
+key: fly/era-nano
+publisher: fly
+name: Era Nano
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- fly/era-nano-6
+- fly/era-nano-7
+- fly/era-nano-8
+- fly/era-nano-9
+models:
+- mark: '6'
+  name: Era Nano 6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/era-nano-6
+- mark: '7'
+  name: ERA Nano 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/era-nano-7
+- mark: '8'
+  name: Era Nano 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/era-nano-8
+- mark: '9'
+  name: Era Nano 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/era-nano-9

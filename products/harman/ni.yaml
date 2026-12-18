@@ -7,3 +7,24 @@ versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 aliases:
 - harman-international/ni
+- harman/ni-3100-256
+- harman-international/ni-3100-256
+- harman/ni-4100-256
+- harman-international/ni-4100-256
+models:
+- mark: 3100/256
+  name: NI-3100/256
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - harman/ni-3100-256
+  - harman-international/ni-3100-256
+- mark: 4100/256
+  name: NI-4100/256
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - harman/ni-4100-256
+  - harman-international/ni-4100-256

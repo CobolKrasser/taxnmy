@@ -1,0 +1,36 @@
+key: xiaomi/mi-cc
+publisher: xiaomi
+name: Mi CC
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/vela/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- xiaomi/mi-cc-9e
+- xiaomi/mi-cc9-meitu-edition
+- xiaomi/mi-cc9-pro
+models:
+- mark: 9e
+  name: MI CC 9e
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-cc-9e
+- mark: CC9 Meitu Edition
+  name: Mi CC9 Meitu Edition
+  source: https://wiki.lineageos.org/devices/vela/
+  versions:
+    source: https://wiki.lineageos.org/devices/vela/
+  aliases:
+  - xiaomi/mi-cc9-meitu-edition
+- mark: CC9 Pro
+  name: Mi CC9 Pro
+  source: https://wiki.lineageos.org/devices/tucana/
+  versions:
+    source: https://wiki.lineageos.org/devices/tucana/variant3/
+  aliases:
+  - xiaomi/mi-cc9-pro

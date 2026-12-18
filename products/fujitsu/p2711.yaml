@@ -1,0 +1,43 @@
+key: fujitsu/p2711
+publisher: fujitsu
+name: P2711
+kind: device
+source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.PD.firmware
+second_source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.tier2.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.PD.firmware
+aliases:
+- fujitsu/p2711-tx-pd
+- fujitsu/p2711-tx-usb-hub-2
+- fujitsu/p2711-tx-usb-hub1-conj-pd
+models:
+- mark: Tx PD
+  name: P2711 Tx PD
+  source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.PD.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.PD.firmware
+  identifiers:
+  - lvfs: 23cc9378-6811-5cb3-9a22-1002499522dc
+    source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.PD.firmware
+  aliases:
+  - fujitsu/p2711-tx-pd
+- mark: TX USB Hub 2
+  name: P2711 TX USB Hub 2
+  source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.tier2.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.tier2.firmware
+  identifiers:
+  - lvfs: 83b475c4-d1bc-53a7-b7bd-4e62a57a2eea
+    source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.tier2.firmware
+  aliases:
+  - fujitsu/p2711-tx-usb-hub-2
+- mark: TX USB Hub1 [conj PD]
+  name: P2711 TX USB Hub1 [conj PD]
+  source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.tier1.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.tier1.firmware
+  identifiers:
+  - lvfs: 529aef05-17f0-5578-8a60-9af55aac0beb
+    source: https://fwupd.org/lvfs/devices/com.fujitsu.P2711.tier1.firmware
+  aliases:
+  - fujitsu/p2711-tx-usb-hub1-conj-pd

@@ -1,0 +1,31 @@
+key: fujitsu/arrows-kiss
+publisher: fujitsu
+name: ARROWS Kiss
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- fujitsu/arrows-kiss-f-03d
+- fujitsu/arrows-kiss-f-03e
+models:
+- mark: F-03D
+  name: ARROWS Kiss F-03D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:fujitsu:arrows_kiss_f-03d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:fujitsu:arrows_kiss_f-03d&resultsPerPage=1
+  aliases:
+  - fujitsu/arrows-kiss-f-03d
+- mark: F-03E
+  name: ARROWS Kiss F-03E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/arrows-kiss-f-03e

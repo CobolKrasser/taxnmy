@@ -8,4 +8,82 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:moxa:nport
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-aliases: []
+aliases:
+- moxa/nport-5110
+- moxa/nport-5130
+- moxa/nport-5150
+- moxa/nport-ia5450a
+- moxa/nport-p5150a
+- moxa/nport-w2150a
+- moxa/nport-w2250a
+models:
+- mark: '5110'
+  name: NPort 5110
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:nport_5110
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_5110&resultsPerPage=1
+  aliases:
+  - moxa/nport-5110
+- mark: '5130'
+  name: NPort 5130
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:nport_5130
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_5130&resultsPerPage=1
+  aliases:
+  - moxa/nport-5130
+- mark: '5150'
+  name: NPort 5150
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:nport_5150
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_5150&resultsPerPage=1
+  aliases:
+  - moxa/nport-5150
+- mark: IA5450A
+  name: NPort IA5450A
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:nport_ia5450a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_ia5450a&resultsPerPage=1
+  aliases:
+  - moxa/nport-ia5450a
+- mark: P5150A
+  name: NPort P5150A
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:nport_p5150a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_p5150a&resultsPerPage=1
+  aliases:
+  - moxa/nport-p5150a
+- mark: W2150A
+  name: NPort W2150A
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:nport_w2150a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_w2150a&resultsPerPage=1
+  aliases:
+  - moxa/nport-w2150a
+- mark: W2250A
+  name: NPort W2250A
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:nport_w2250a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_w2250a&resultsPerPage=1
+  aliases:
+  - moxa/nport-w2250a

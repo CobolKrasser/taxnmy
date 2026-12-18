@@ -10,3 +10,42 @@ identifiers:
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:watch_ultra&resultsPerPage=1
 aliases:
 - apple/apple-watch-ultra
+- apple/watch-ultra-2
+- apple/apple-watch-ultra-2
+- apple/watch-ultra-3
+- apple/apple-watch-ultra-3
+- apple/watch-ultra-4
+- apple/apple-watch-ultra-4
+models:
+- mark: 1st gen
+  name: Watch Ultra (1st gen)
+  source: https://support.apple.com/en-us/108056
+  versions:
+    source: https://support.apple.com/en-us/100100
+- mark: '2'
+  name: Watch Ultra 2
+  source: https://endoflife.date/apple-watch
+  versions:
+    source: https://endoflife.date/apple-watch
+  identifiers:
+  - cpe: cpe:2.3:h:apple:watch_ultra_2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:watch_ultra_2&resultsPerPage=1
+  aliases:
+  - apple/watch-ultra-2
+  - apple/apple-watch-ultra-2
+- mark: '3'
+  name: Watch Ultra 3
+  source: https://endoflife.date/apple-watch
+  versions:
+    source: https://endoflife.date/apple-watch
+  aliases:
+  - apple/watch-ultra-3
+  - apple/apple-watch-ultra-3
+- mark: '4'
+  name: Watch Ultra 4
+  source: https://endoflife.date/apple-watch
+  versions:
+    source: https://endoflife.date/apple-watch
+  aliases:
+  - apple/watch-ultra-4
+  - apple/apple-watch-ultra-4

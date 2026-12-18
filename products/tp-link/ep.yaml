@@ -1,0 +1,58 @@
+key: tp-link/ep
+publisher: tp-link
+name: EP
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-76784
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+aliases:
+- tp-link/ep10-v1
+- tp-link/ep25-v2
+- tp-link/ep40-v1
+- tp-link/ep40a
+- tp-link/ep40a-v1
+- tp-link/ep40m
+models:
+- mark: EP10 v1
+  name: EP10 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/ep10-v1
+- mark: EP25 v2
+  name: EP25 v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-76784
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-76784
+  aliases:
+  - tp-link/ep25-v2
+- mark: EP40 v1
+  name: EP40 v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/ep40-v1
+- mark: EP40A
+  name: EP40A
+  source: https://www.cve.org/CVERecord?id=CVE-2026-76784
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-76784
+  aliases:
+  - tp-link/ep40a
+- mark: EP40A v1
+  name: EP40A v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-108473
+  aliases:
+  - tp-link/ep40a-v1
+- mark: EP40M
+  name: EP40M
+  source: https://www.cve.org/CVERecord?id=CVE-2026-76784
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-76784
+  aliases:
+  - tp-link/ep40m

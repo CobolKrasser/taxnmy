@@ -1,0 +1,37 @@
+key: sharp/leitz-phone
+publisher: sharp
+name: Leitz Phone
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- sharp/leitz-phone-2
+- sharp/leitz-phone-3
+- sharp/leitz-phone1
+models:
+- mark: '2'
+  name: Leitz Phone 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/leitz-phone-2
+- mark: '3'
+  name: Leitz Phone 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/leitz-phone-3
+- mark: Phone1
+  name: Leitz Phone1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/leitz-phone1

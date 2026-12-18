@@ -1,0 +1,49 @@
+key: endress-plus-hauser/cerabar
+publisher: endress-plus-hauser
+name: Cerabar
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- endress-plus-hauser/cerabar-m-5x-pmx-5x
+- endress-plus-hauser/cerabar-m-pmx-4x
+- endress-plus-hauser/cerabar-s-pmx-7x
+- endress-plus-hauser/cerabar-s-pmx-7x-hart
+- endress-plus-hauser/cerabar-s-pmx-x3x
+models:
+- mark: M 5x / PMx 5x
+  name: Cerabar M 5x / PMx 5x
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/cerabar-m-5x-pmx-5x
+- mark: M / PMx 4x
+  name: Cerabar M / PMx 4x
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/cerabar-m-pmx-4x
+- mark: S / PMx 7x
+  name: Cerabar S / PMx 7x
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/cerabar-s-pmx-7x
+- mark: S / PMx 7x / HART
+  name: Cerabar S / PMx 7x / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/cerabar-s-pmx-7x-hart
+- mark: S / PMx x3x
+  name: Cerabar S / PMx x3x
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/cerabar-s-pmx-x3x

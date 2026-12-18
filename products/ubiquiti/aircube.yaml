@@ -1,0 +1,25 @@
+key: ubiquiti/aircube
+publisher: ubiquiti
+name: airCube
+kind: device
+source: https://openwrt.org/toh/ubiquiti/aircube_isp
+versions:
+  source: https://openwrt.org/toh/ubiquiti/aircube_isp
+aliases:
+- ubiquiti/aircube-ac
+- ubiquiti/aircube-isp
+models:
+- mark: AC
+  name: airCube AC
+  source: https://openwrt.org/toh/ubiquiti/aircube_isp
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/aircube_isp
+  aliases:
+  - ubiquiti/aircube-ac
+- mark: ISP
+  name: airCube ISP
+  source: https://openwrt.org/toh/ubiquiti/aircube_isp
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/aircube_isp
+  aliases:
+  - ubiquiti/aircube-isp

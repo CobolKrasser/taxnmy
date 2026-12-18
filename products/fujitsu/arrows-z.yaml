@@ -1,0 +1,37 @@
+key: fujitsu/arrows-z
+publisher: fujitsu
+name: ARROWS Z
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- fujitsu/arrows-z-fjl22
+- fujitsu/arrows-z-isw11f
+- fujitsu/arrows-z-isw13f
+models:
+- mark: FJL22
+  name: ARROWS Z FJL22
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/arrows-z-fjl22
+- mark: ISW11F
+  name: ARROWS Z ISW11F
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/arrows-z-isw11f
+- mark: ISW13F
+  name: ARROWS Z ISW13F
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/arrows-z-isw13f

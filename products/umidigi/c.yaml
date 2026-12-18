@@ -1,0 +1,54 @@
+key: umidigi/c
+publisher: umidigi
+name: C
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- umidigi/c1
+- umidigi/c1-eea
+- umidigi/c1-max
+- umidigi/c1-max-eea
+- umidigi/c1-plus
+- umidigi/c1-plus-eea
+- umidigi/c2
+- umidigi/c2-eea
+models:
+- mark: C1
+  name: C1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/c1
+  - umidigi/c1-eea
+- mark: C1 Max
+  name: C1 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/c1-max
+  - umidigi/c1-max-eea
+- mark: C1 Plus
+  name: C1 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/c1-plus
+  - umidigi/c1-plus-eea
+- mark: C2
+  name: C2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/c2
+  - umidigi/c2-eea

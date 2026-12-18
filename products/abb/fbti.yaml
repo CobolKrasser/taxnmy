@@ -5,4 +5,21 @@ kind: device
 source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- abb/fbti-6t1-1u1r
+- abb/fbti-7t7-1u1r
+models:
+- mark: 6T1-1U1R
+  name: FBTi-6T1-1U1R
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - abb/fbti-6t1-1u1r
+- mark: 7T7-1U1R
+  name: FBTi-7T7-1U1R
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - abb/fbti-7t7-1u1r

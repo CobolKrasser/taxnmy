@@ -1,0 +1,89 @@
+key: endress-plus-hauser/liquiline
+publisher: endress-plus-hauser
+name: Liquiline
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- endress-plus-hauser/liquiline-cond-cm-42-hart
+- endress-plus-hauser/liquiline-m-cci-cm-42
+- endress-plus-hauser/liquiline-m-cci-cm-42-hart
+- endress-plus-hauser/liquiline-m-cm44x
+- endress-plus-hauser/liquiline-m-do-cm-42
+- endress-plus-hauser/liquiline-m-do-cm-42-hart
+- endress-plus-hauser/liquiline-m-ph-orp-cm-42
+- endress-plus-hauser/liquiline-m-ph-orp-cm-42-hart
+- endress-plus-hauser/liquiline-oxygen-cm-42-hart
+- endress-plus-hauser/liquiline-phorp-cm-42-hart
+models:
+- mark: Cond / CM 42 / HART
+  name: Liquiline Cond / CM 42 / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/liquiline-cond-cm-42-hart
+- mark: M Cci / CM 42
+  name: Liquiline M Cci / CM 42
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/liquiline-m-cci-cm-42
+- mark: M Cci / CM 42 / HART
+  name: Liquiline M Cci / CM 42 / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/liquiline-m-cci-cm-42-hart
+- mark: M / CM44x
+  name: Liquiline M / CM44x
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/liquiline-m-cm44x
+- mark: M DO / CM 42
+  name: Liquiline M DO / CM 42
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/liquiline-m-do-cm-42
+- mark: M DO / CM 42 / HART
+  name: Liquiline M DO / CM 42 / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/liquiline-m-do-cm-42-hart
+- mark: M pH-ORP / CM 42
+  name: Liquiline M pH-ORP / CM 42
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/liquiline-m-ph-orp-cm-42
+- mark: M pH-ORP / CM 42 / HART
+  name: Liquiline M pH-ORP / CM 42 / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/liquiline-m-ph-orp-cm-42-hart
+- mark: Oxygen / CM 42 / HART
+  name: Liquiline Oxygen / CM 42 / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/liquiline-oxygen-cm-42-hart
+- mark: pHORP / CM 42 / HART
+  name: Liquiline pHORP / CM 42 / HART
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - endress-plus-hauser/liquiline-phorp-cm-42-hart

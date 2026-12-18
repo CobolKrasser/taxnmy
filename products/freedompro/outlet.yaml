@@ -1,0 +1,98 @@
+key: freedompro/outlet
+publisher: freedompro
+name: Outlet
+kind: device
+source: https://on.dcl.csa-iot.org/dcl/model/models/5137/23
+second_source: https://on.dcl.csa-iot.org/dcl/model/models/5137/25
+versions:
+  source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/23
+aliases:
+- freedompro/outlet-ol0202-a
+- freedompro/outlet-ol0202-b
+- freedompro/outlet-ol0202-c
+- freedompro/outlet-ol0202-d
+- freedompro/outlet-ol0602-e
+- freedompro/outlet-ol0602-f
+- freedompro/outlet-ol0801-e
+- freedompro/outlet-ol0801-f
+models:
+- mark: (OL0202-A)
+  name: Outlet (OL0202-A)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/23
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/23
+  identifiers:
+  - matter: 1411:0017
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/23
+  aliases:
+  - freedompro/outlet-ol0202-a
+- mark: (OL0202-B)
+  name: Outlet (OL0202-B)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/25
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/25
+  identifiers:
+  - matter: 1411:0019
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/25
+  aliases:
+  - freedompro/outlet-ol0202-b
+- mark: (OL0202-C)
+  name: Outlet (OL0202-C)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/24
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/24
+  identifiers:
+  - matter: 1411:0018
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/24
+  aliases:
+  - freedompro/outlet-ol0202-c
+- mark: (OL0202-D)
+  name: Outlet (OL0202-D)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/26
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/26
+  identifiers:
+  - matter: 1411:001A
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/26
+  aliases:
+  - freedompro/outlet-ol0202-d
+- mark: (OL0602-E)
+  name: Outlet (OL0602-E)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/31
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/31
+  identifiers:
+  - matter: 1411:001F
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/31
+  aliases:
+  - freedompro/outlet-ol0602-e
+- mark: (OL0602-F)
+  name: Outlet (OL0602-F)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/32
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/32
+  identifiers:
+  - matter: 1411:0020
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/32
+  aliases:
+  - freedompro/outlet-ol0602-f
+- mark: (OL0801-E)
+  name: Outlet (OL0801-E)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/35
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/35
+  identifiers:
+  - matter: 1411:0023
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/35
+  aliases:
+  - freedompro/outlet-ol0801-e
+- mark: (OL0801-F)
+  name: Outlet (OL0801-F)
+  source: https://on.dcl.csa-iot.org/dcl/model/models/5137/36
+  versions:
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/5137/36
+  identifiers:
+  - matter: 1411:0024
+    source: https://on.dcl.csa-iot.org/dcl/model/models/5137/36
+  aliases:
+  - freedompro/outlet-ol0801-f

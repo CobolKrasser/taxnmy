@@ -8,3 +8,60 @@ versions:
   listed: https://developer.garmin.com/connect-iq/compatible-devices/
 aliases:
 - garmin/epixtm
+- garmin/epix-gen-2
+- garmin/epix-gen-2-quatix-7-sapphire
+- garmin/epixtm-gen-2-quatix-7-sapphire
+- garmin/epix-pro-gen-2-42mm
+- garmin/epixtm-pro-gen-2-42mm
+- garmin/epix-pro-gen-2-47mm
+- garmin/epix-pro-gen-2-47mm-quatix-7-pro
+- garmin/epixtm-pro-gen-2-47mm-quatix-7-pro
+- garmin/epix-pro-gen-2-51mm
+- garmin/epix-pro-gen-2-51mm-d2-mach-1-pro-tactix-7-amoled-edition
+- garmin/epixtm-pro-gen-2-51mm-d2tm-mach-1-pro-tactix-7-amoled-edition
+models:
+- mark: 1st gen
+  name: epix (1st gen)
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+- mark: (Gen 2)
+  name: epix (Gen 2)
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/epix-gen-2
+  - garmin/epix-gen-2-quatix-7-sapphire
+  - garmin/epixtm-gen-2-quatix-7-sapphire
+- mark: Pro (Gen 2) 42mm
+  name: epix Pro (Gen 2) 42mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/epix-pro-gen-2-42mm
+  - garmin/epixtm-pro-gen-2-42mm
+- mark: Pro (Gen 2) 47mm
+  name: epix Pro (Gen 2) 47mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/epix-pro-gen-2-47mm
+  - garmin/epix-pro-gen-2-47mm-quatix-7-pro
+  - garmin/epixtm-pro-gen-2-47mm-quatix-7-pro
+- mark: Pro (Gen 2) 51mm
+  name: epix Pro (Gen 2) 51mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/epix-pro-gen-2-51mm
+  - garmin/epix-pro-gen-2-51mm-d2-mach-1-pro-tactix-7-amoled-edition
+  - garmin/epixtm-pro-gen-2-51mm-d2tm-mach-1-pro-tactix-7-amoled-edition

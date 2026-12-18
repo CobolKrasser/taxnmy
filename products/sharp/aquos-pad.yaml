@@ -1,0 +1,55 @@
+key: sharp/aquos-pad
+publisher: sharp
+name: AQUOS PAD
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- sharp/aquos-pad-sh-05g
+- sharp/aquos-pad-sh-06f
+- sharp/aquos-pad-sh-08e
+- sharp/aquos-pad-sht21
+- sharp/aquos-pad-sht22
+models:
+- mark: SH-05G
+  name: AQUOS PAD SH-05G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-pad-sh-05g
+- mark: SH-06F
+  name: AQUOS PAD SH-06F
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-pad-sh-06f
+- mark: SH-08E
+  name: AQUOS PAD SH-08E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-pad-sh-08e
+- mark: SHT21
+  name: AQUOS PAD SHT21
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-pad-sht21
+- mark: SHT22
+  name: AQUOS PAD SHT22
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-pad-sht22

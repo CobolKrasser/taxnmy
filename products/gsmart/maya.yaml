@@ -1,0 +1,28 @@
+key: gsmart/maya
+publisher: gsmart
+name: Maya
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- gsmart/maya-m1
+- gsmart/maya-m1-v2
+models:
+- mark: M1
+  name: Maya M1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gsmart/maya-m1
+- mark: M1 v2
+  name: Maya M1 v2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gsmart/maya-m1-v2

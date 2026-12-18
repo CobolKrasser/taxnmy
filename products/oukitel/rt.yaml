@@ -7,8 +7,6 @@ versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
 aliases:
-- oukitel/rt10-pro
-- oukitel/rt10-pro-eea
 - oukitel/rt3-plus
 - oukitel/rt3-plus-eea
 - oukitel/rt3-pro
@@ -20,15 +18,6 @@ aliases:
 - oukitel/rt7-titan
 - oukitel/rt7-titan-eea
 models:
-- mark: RT10_Pro
-  name: RT10_Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oukitel/rt10-pro
-  - oukitel/rt10-pro-eea
 - mark: RT3_Plus
   name: RT3_Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
