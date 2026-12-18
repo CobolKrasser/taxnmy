@@ -1,0 +1,37 @@
+key: zuum/hidra
+publisher: zuum
+name: Hidra
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- zuum/hidra-807
+- zuum/hidra-max
+- zuum/hidra-plus
+models:
+- mark: '807'
+  name: HIDRA 807
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/hidra-807
+- mark: Max
+  name: Hidra Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/hidra-max
+- mark: Plus
+  name: Hidra Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/hidra-plus

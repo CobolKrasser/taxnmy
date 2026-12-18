@@ -1,0 +1,37 @@
+key: hyundai/seoul
+publisher: hyundai
+name: Seoul
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- hyundai/seoul-9
+- hyundai/seoul-s8
+- hyundai/seoul-x
+models:
+- mark: '9'
+  name: Seoul 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/seoul-9
+- mark: S8
+  name: Seoul_S8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/seoul-s8
+- mark: X
+  name: Seoul X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/seoul-x

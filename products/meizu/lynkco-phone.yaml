@@ -1,0 +1,28 @@
+key: meizu/lynkco-phone
+publisher: meizu
+name: LynkCo Phone
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- meizu/lynkco-phone-note
+- meizu/lynkco-phone-pro
+models:
+- mark: Note
+  name: LynkCo Phone Note
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/lynkco-phone-note
+- mark: Pro
+  name: LynkCo Phone Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/lynkco-phone-pro

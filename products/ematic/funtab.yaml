@@ -1,0 +1,37 @@
+key: ematic/funtab
+publisher: ematic
+name: FunTab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- ematic/funtab-2
+- ematic/funtab-3
+- ematic/funtab4
+models:
+- mark: '2'
+  name: FunTab 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ematic/funtab-2
+- mark: '3'
+  name: FunTab 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ematic/funtab-3
+- mark: FunTab4
+  name: FunTab4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ematic/funtab4

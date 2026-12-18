@@ -1,0 +1,28 @@
+key: spc/l52
+publisher: spc
+name: L52
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- spc/l52-pro
+- spc/l52-steel-plus
+models:
+- mark: PRO
+  name: L52 PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/l52-pro
+- mark: STEEL+
+  name: L52 STEEL+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/l52-steel-plus

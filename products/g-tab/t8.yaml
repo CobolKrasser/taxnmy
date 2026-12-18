@@ -1,0 +1,28 @@
+key: g-tab/t8
+publisher: g-tab
+name: T8
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- g-tab/t8-1
+- g-tab/t8s-1
+models:
+- mark: '1'
+  name: T8_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - g-tab/t8-1
+- mark: T8S_1
+  name: T8S_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - g-tab/t8s-1

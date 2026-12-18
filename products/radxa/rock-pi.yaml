@@ -1,0 +1,34 @@
+key: radxa/rock-pi
+publisher: radxa
+name: ROCK Pi
+kind: device
+source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_pi_4
+second_source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_pi_e
+versions:
+  source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_pi_4
+aliases:
+- radxa/rock-pi-4
+- radxa/rock-pi-e
+- radxa/rock-pi-s
+models:
+- mark: '4'
+  name: ROCK Pi 4
+  source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_pi_4
+  versions:
+    source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_pi_4
+  aliases:
+  - radxa/rock-pi-4
+- mark: E
+  name: ROCK Pi E
+  source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_pi_e
+  versions:
+    source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_pi_e
+  aliases:
+  - radxa/rock-pi-e
+- mark: S
+  name: ROCK Pi S
+  source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_pi_s
+  versions:
+    source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_pi_s
+  aliases:
+  - radxa/rock-pi-s

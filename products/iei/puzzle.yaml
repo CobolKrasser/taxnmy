@@ -1,0 +1,26 @@
+key: iei/puzzle
+publisher: iei
+name: PUZZLE
+kind: device
+source: https://openwrt.org/toh/iei/puzzle-m901
+second_source: https://openwrt.org/toh/iei/puzzle-m902
+versions:
+  source: https://openwrt.org/toh/iei/puzzle-m901
+aliases:
+- iei/puzzle-m901
+- iei/puzzle-m902
+models:
+- mark: M901
+  name: PUZZLE-M901
+  source: https://openwrt.org/toh/iei/puzzle-m901
+  versions:
+    source: https://openwrt.org/toh/iei/puzzle-m901
+  aliases:
+  - iei/puzzle-m901
+- mark: M902
+  name: PUZZLE-M902
+  source: https://openwrt.org/toh/iei/puzzle-m902
+  versions:
+    source: https://openwrt.org/toh/iei/puzzle-m902
+  aliases:
+  - iei/puzzle-m902

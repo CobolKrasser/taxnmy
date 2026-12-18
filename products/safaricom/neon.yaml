@@ -1,0 +1,28 @@
+key: safaricom/neon
+publisher: safaricom
+name: NEON
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- safaricom/neon-lite
+- safaricom/neon-plus
+models:
+- mark: LITE
+  name: NEON LITE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - safaricom/neon-lite
+- mark: PLUS
+  name: NEON PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - safaricom/neon-plus

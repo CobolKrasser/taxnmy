@@ -1,0 +1,41 @@
+key: invens/ultra
+publisher: invens
+name: ULTRA
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- invens/ultra-13p
+- invens/ultra-s25
+- invens/ultra-s25-eea
+- invens/ultra-s26
+- invens/ultra-s26-row
+models:
+- mark: 13P
+  name: ULTRA 13P
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - invens/ultra-13p
+- mark: S25
+  name: ULTRA_S25
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - invens/ultra-s25
+  - invens/ultra-s25-eea
+- mark: S26
+  name: ULTRA_S26
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - invens/ultra-s26
+  - invens/ultra-s26-row

@@ -1,0 +1,37 @@
+key: acer/iconia
+publisher: acer
+name: Iconia
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- acer/iconia-im11-22m5g
+- acer/iconia-t10-21m
+- acer/iconia-talktab-7
+models:
+- mark: iM11-22M5G
+  name: Iconia iM11-22M5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/iconia-im11-22m5g
+- mark: T10-21M
+  name: Iconia T10-21M
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/iconia-t10-21m
+- mark: TalkTab 7
+  name: Iconia TalkTab 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/iconia-talktab-7

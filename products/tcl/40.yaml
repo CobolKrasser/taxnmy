@@ -1,0 +1,46 @@
+key: tcl/40
+publisher: tcl
+name: '40'
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- tcl/40-nxtpaper
+- tcl/40-se
+- tcl/40t
+- tcl/40xl
+models:
+- mark: NXTPAPER
+  name: 40 NXTPAPER
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/40-nxtpaper
+- mark: SE
+  name: 40 SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/40-se
+- mark: 40T
+  name: 40T
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/40t
+- mark: 40XL
+  name: 40XL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/40xl

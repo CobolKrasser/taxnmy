@@ -1,0 +1,28 @@
+key: fcnt/arrows-bz
+publisher: fcnt
+name: arrows BZ
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- fcnt/arrows-bz02
+- fcnt/arrows-bz03
+models:
+- mark: BZ02
+  name: arrows BZ02
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fcnt/arrows-bz02
+- mark: BZ03
+  name: arrows BZ03
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fcnt/arrows-bz03

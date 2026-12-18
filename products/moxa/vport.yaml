@@ -1,0 +1,52 @@
+key: moxa/vport
+publisher: moxa
+name: VPort
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- moxa/vport-351
+- moxa/vport-354
+- moxa/vport-451
+- moxa/vport-461
+- moxa/vport-p06-1mp-m12
+models:
+- mark: '351'
+  name: VPort 351
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/vport-351
+- mark: '354'
+  name: VPort 354
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/vport-354
+- mark: '451'
+  name: VPort 451
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/vport-451
+- mark: '461'
+  name: VPort 461
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:vport_461
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:vport_461&resultsPerPage=1
+  aliases:
+  - moxa/vport-461
+- mark: P06-1MP-M12
+  name: VPort P06-1MP-M12
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/vport-p06-1mp-m12

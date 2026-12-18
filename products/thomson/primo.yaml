@@ -1,0 +1,28 @@
+key: thomson/primo
+publisher: thomson
+name: PRIMO
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- thomson/primo7-tablet
+- thomson/primo8-tablet
+models:
+- mark: PRIMO7 Tablet
+  name: PRIMO7 Tablet
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - thomson/primo7-tablet
+- mark: PRIMO8 Tablet
+  name: PRIMO8 Tablet
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - thomson/primo8-tablet

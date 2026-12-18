@@ -1,0 +1,28 @@
+key: infinix/race
+publisher: infinix
+name: RACE
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- infinix/race-blot2
+- infinix/race-bolt-3
+models:
+- mark: Blot2
+  name: RACE Blot2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/race-blot2
+- mark: Bolt 3
+  name: RACE Bolt 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/race-bolt-3

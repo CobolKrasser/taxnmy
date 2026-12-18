@@ -1,0 +1,25 @@
+key: nvidia/metrox
+publisher: nvidia
+name: MetroX
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-0101
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-0101
+aliases:
+- nvidia/metrox-2
+- nvidia/metrox-3-xc
+models:
+- mark: '2'
+  name: MetroX-2
+  source: https://www.cve.org/CVERecord?id=CVE-2024-0101
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-0101
+  aliases:
+  - nvidia/metrox-2
+- mark: 3 XC
+  name: MetroX-3 XC
+  source: https://www.cve.org/CVERecord?id=CVE-2024-0101
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-0101
+  aliases:
+  - nvidia/metrox-3-xc

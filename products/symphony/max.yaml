@@ -1,0 +1,64 @@
+key: symphony/max
+publisher: symphony
+name: MAX
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- symphony/max-20
+- symphony/max-30
+- symphony/max-5
+- symphony/max-50
+- symphony/max-60
+- symphony/max-70
+models:
+- mark: '20'
+  name: MAX 20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - symphony/max-20
+- mark: '30'
+  name: MAX 30
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - symphony/max-30
+- mark: '5'
+  name: MAX_5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - symphony/max-5
+- mark: '50'
+  name: MAX_50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - symphony/max-50
+- mark: '60'
+  name: MAX_60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - symphony/max-60
+- mark: '70'
+  name: MAX_70
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - symphony/max-70

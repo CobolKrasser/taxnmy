@@ -1,0 +1,45 @@
+key: suaat/s10
+publisher: suaat
+name: S10
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- suaat/s10-e
+- suaat/s10-u
+- suaat/s10-u-eea
+- suaat/s10-u-us
+- suaat/s10-v
+- suaat/s10-v-eea
+- suaat/s10-v-us
+models:
+- mark: E
+  name: S10_E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - suaat/s10-e
+- mark: U
+  name: S10_U
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - suaat/s10-u
+  - suaat/s10-u-eea
+  - suaat/s10-u-us
+- mark: V
+  name: S10_V
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - suaat/s10-v
+  - suaat/s10-v-eea
+  - suaat/s10-v-us

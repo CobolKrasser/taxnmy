@@ -1,0 +1,39 @@
+key: phoenix-contact/vmt
+publisher: phoenix-contact
+name: VMT
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- phoenix-contact/vmt-30xx
+- phoenix-contact-innominate-security-technologies/vmt-30xx
+- phoenix-contact/vmt-50xx
+- phoenix-contact-innominate-security-technologies/vmt-50xx
+- phoenix-contact/vmt-70xx
+- phoenix-contact-innominate-security-technologies/vmt-70xx
+models:
+- mark: 30xx
+  name: VMT 30xx
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - phoenix-contact/vmt-30xx
+  - phoenix-contact-innominate-security-technologies/vmt-30xx
+- mark: 50xx
+  name: VMT 50xx
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - phoenix-contact/vmt-50xx
+  - phoenix-contact-innominate-security-technologies/vmt-50xx
+- mark: 70xx
+  name: VMT 70xx
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - phoenix-contact/vmt-70xx
+  - phoenix-contact-innominate-security-technologies/vmt-70xx

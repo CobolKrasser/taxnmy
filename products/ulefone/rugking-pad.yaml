@@ -1,0 +1,28 @@
+key: ulefone/rugking-pad
+publisher: ulefone
+name: RugKing Pad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- ulefone/rugking-pad-2-pro
+- ulefone/rugking-pad-pro
+models:
+- mark: 2 Pro
+  name: RugKing Pad 2 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/rugking-pad-2-pro
+- mark: Pro
+  name: RugKing Pad Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/rugking-pad-pro

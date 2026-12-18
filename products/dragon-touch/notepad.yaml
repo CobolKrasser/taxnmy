@@ -1,0 +1,61 @@
+key: dragon-touch/notepad
+publisher: dragon-touch
+name: NotePad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- dragon-touch/notepad-101-b
+- dragon-touch/notepad-101-b-eea
+- dragon-touch/notepad-102
+- dragon-touch/notepad102
+- dragon-touch/notepad102-eea
+- dragon-touch/notepad-go-803
+- dragon-touch/notepad-k10
+- dragon-touch/notepad-y80
+models:
+- mark: 101_B
+  name: NotePad_101_B
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dragon-touch/notepad-101-b
+  - dragon-touch/notepad-101-b-eea
+- mark: '102'
+  name: NotePad_102
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dragon-touch/notepad-102
+  - dragon-touch/notepad102
+  - dragon-touch/notepad102-eea
+- mark: Go_803
+  name: Notepad_Go_803
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dragon-touch/notepad-go-803
+- mark: K10
+  name: Notepad-K10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dragon-touch/notepad-k10
+- mark: Y80
+  name: NotePad_Y80
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dragon-touch/notepad-y80

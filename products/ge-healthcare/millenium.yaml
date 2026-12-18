@@ -1,0 +1,41 @@
+key: ge-healthcare/millenium
+publisher: ge-healthcare
+name: Millenium
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- ge-healthcare/millenium-mg
+- ge-healthcare/millenium-myosight
+- ge-healthcare/millenium-nc
+- ge-healthcare/millenium-vg
+models:
+- mark: MG
+  name: Millenium MG
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ge-healthcare/millenium-mg
+- mark: MyoSIGHT
+  name: Millenium MyoSIGHT
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ge-healthcare/millenium-myosight
+- mark: NC
+  name: Millenium NC
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ge-healthcare/millenium-nc
+- mark: VG
+  name: Millenium VG
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ge-healthcare/millenium-vg

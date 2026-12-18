@@ -1,0 +1,87 @@
+key: adlink/cexpress
+publisher: adlink
+name: cExpress
+kind: device
+source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-ALN.firmware
+second_source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-AR.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-ALN.firmware
+aliases:
+- adlink/cexpress-aln
+- adlink/cexpress-ar
+- adlink/cexpress-el
+- adlink/cexpress-kl-lt2
+- adlink/cexpress-mtl
+- adlink/cexpress-rlp
+- adlink/cexpress-wl
+models:
+- mark: ALN
+  name: cExpress-ALN
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-ALN.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-ALN.firmware
+  identifiers:
+  - lvfs: 7f3bc53e-0702-43d9-9261-1585ab856199
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-ALN.firmware
+  aliases:
+  - adlink/cexpress-aln
+- mark: AR
+  name: cExpress-AR
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-AR.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-AR.firmware
+  identifiers:
+  - lvfs: f7f42bf4-b500-4311-b4ca-c5d6cf168078
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-AR.firmware
+  aliases:
+  - adlink/cexpress-ar
+- mark: EL
+  name: cExpress-EL
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-EL.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-EL.firmware
+  identifiers:
+  - lvfs: be676c67-69bb-4028-b07f-d53fb397d9d7
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-EL.firmware
+  aliases:
+  - adlink/cexpress-el
+- mark: KL-LT2
+  name: cExpress-KL-LT2
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-KL-LT2.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-KL-LT2.firmware
+  identifiers:
+  - lvfs: 893c7086-c319-493c-81b4-de5baaa1963e
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-KL-LT2.firmware
+  aliases:
+  - adlink/cexpress-kl-lt2
+- mark: MTL
+  name: cExpress-MTL
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-MTL.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-MTL.firmware
+  identifiers:
+  - lvfs: d20b789e-42fb-43b2-9d7d-62cdbbd285c1
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-MTL.firmware
+  aliases:
+  - adlink/cexpress-mtl
+- mark: RLP
+  name: cExpress-RLP
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-RLP-R3.1.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-RLP-R3.1.firmware
+  identifiers:
+  - lvfs: 2118fe64-ba1b-479c-8d18-347da5ecc169
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-RLP-R3.1.firmware
+  aliases:
+  - adlink/cexpress-rlp
+- mark: WL
+  name: cExpress-WL
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-WL.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-WL.firmware
+  identifiers:
+  - lvfs: e27fb89e-707c-4c0c-8c7f-d288c6ca03d9
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.cExpress-WL.firmware
+  aliases:
+  - adlink/cexpress-wl

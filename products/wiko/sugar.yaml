@@ -1,0 +1,28 @@
+key: wiko/sugar
+publisher: wiko
+name: SUGAR
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- wiko/sugar-f7-mini
+- wiko/sugar-s9
+models:
+- mark: F7 mini
+  name: SUGAR F7 mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/sugar-f7-mini
+- mark: S9
+  name: SUGAR S9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/sugar-s9

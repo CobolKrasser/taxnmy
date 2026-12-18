@@ -1,0 +1,61 @@
+key: micromax/bharat
+publisher: micromax
+name: Bharat
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- micromax/bharat-2-plus
+- micromax/q402-plus
+- micromax/bharat-4
+- micromax/q440
+- micromax/bharat-5-infinity-edition
+- micromax/bharat-5-plus
+- micromax/bharat-go
+- micromax/q437
+models:
+- mark: 2 Plus
+  name: Bharat 2 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/bharat-2-plus
+  - micromax/q402-plus
+- mark: '4'
+  name: Bharat 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/bharat-4
+  - micromax/q440
+- mark: 5 Infinity Edition
+  name: Bharat 5 Infinity Edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/bharat-5-infinity-edition
+- mark: 5 Plus
+  name: Bharat 5 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/bharat-5-plus
+- mark: Go
+  name: Bharat Go
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/bharat-go
+  - micromax/q437

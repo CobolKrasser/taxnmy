@@ -1,0 +1,28 @@
+key: spc/l70
+publisher: spc
+name: L70
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- spc/l70-lite
+- spc/l70-pro
+models:
+- mark: Lite
+  name: L70_Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/l70-lite
+- mark: PRO
+  name: L70_PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/l70-pro

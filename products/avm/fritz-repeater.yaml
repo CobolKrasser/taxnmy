@@ -1,0 +1,26 @@
+key: avm/fritz-repeater
+publisher: avm
+name: FRITZ!Repeater
+kind: device
+source: https://openwrt.org/toh/avm/avm_fritz_repeater_1200
+second_source: https://openwrt.org/toh/avm/fritz_repeater_3000
+versions:
+  source: https://openwrt.org/toh/avm/avm_fritz_repeater_1200
+aliases:
+- avm/fritz-repeater-1200
+- avm/fritz-repeater-3000
+models:
+- mark: '1200'
+  name: FRITZ!Repeater 1200
+  source: https://openwrt.org/toh/avm/avm_fritz_repeater_1200
+  versions:
+    source: https://openwrt.org/toh/avm/avm_fritz_repeater_1200
+  aliases:
+  - avm/fritz-repeater-1200
+- mark: '3000'
+  name: FRITZ!Repeater 3000
+  source: https://openwrt.org/toh/avm/fritz_repeater_3000
+  versions:
+    source: https://openwrt.org/toh/avm/fritz_repeater_3000
+  aliases:
+  - avm/fritz-repeater-3000

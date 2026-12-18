@@ -1,0 +1,26 @@
+key: shift/shiftphone
+publisher: shift
+name: SHIFTphone
+kind: device
+source: https://wiki.lineageos.org/devices/otter/
+second_source: https://wiki.lineageos.org/devices/otter/variant2/
+versions:
+  source: https://wiki.lineageos.org/devices/otter/variant1/
+aliases:
+- shift/shiftphone-8-0
+- shift/shiftphone-8-1
+models:
+- mark: '8.0'
+  name: SHIFTphone 8.0
+  source: https://wiki.lineageos.org/devices/otter/
+  versions:
+    source: https://wiki.lineageos.org/devices/otter/variant1/
+  aliases:
+  - shift/shiftphone-8-0
+- mark: '8.1'
+  name: SHIFTphone 8.1
+  source: https://wiki.lineageos.org/devices/otter/variant2/
+  versions:
+    source: https://wiki.lineageos.org/devices/otter/variant2/
+  aliases:
+  - shift/shiftphone-8-1

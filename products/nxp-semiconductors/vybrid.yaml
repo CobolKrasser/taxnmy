@@ -1,0 +1,39 @@
+key: nxp-semiconductors/vybrid
+publisher: nxp-semiconductors
+name: Vybrid
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- nxp-semiconductors/vybrid-vf3xx
+- i-mx/vybrid-vf3xx
+- nxp-semiconductors/vybrid-vf5xx
+- i-mx/vybrid-vf5xx
+- nxp-semiconductors/vybrid-vf6xx
+- i-mx/vybrid-vf6xx
+models:
+- mark: VF3xx
+  name: Vybrid VF3xx
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - nxp-semiconductors/vybrid-vf3xx
+  - i-mx/vybrid-vf3xx
+- mark: VF5xx
+  name: Vybrid VF5xx
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - nxp-semiconductors/vybrid-vf5xx
+  - i-mx/vybrid-vf5xx
+- mark: VF6xx
+  name: Vybrid VF6xx
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - nxp-semiconductors/vybrid-vf6xx
+  - i-mx/vybrid-vf6xx

@@ -1,0 +1,28 @@
+key: tcl/60
+publisher: tcl
+name: '60'
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- tcl/60-nxtpaper
+- tcl/60-se
+models:
+- mark: NXTPAPER
+  name: 60 NXTPAPER
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/60-nxtpaper
+- mark: SE
+  name: 60 SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/60-se

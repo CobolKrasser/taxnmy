@@ -1,0 +1,43 @@
+key: adlink/com-hpc
+publisher: adlink
+name: COM-HPC
+kind: device
+source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-cRLS.firmware
+second_source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mMTL.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-cRLS.firmware
+aliases:
+- adlink/com-hpc-crls
+- adlink/com-hpc-mmtl
+- adlink/com-hpc-mptl
+models:
+- mark: cRLS
+  name: COM-HPC-cRLS
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-cRLS.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-cRLS.firmware
+  identifiers:
+  - lvfs: 91b1d0be-8a4f-4ae3-881d-3f30a0e740f2
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-cRLS.firmware
+  aliases:
+  - adlink/com-hpc-crls
+- mark: mMTL
+  name: COM-HPC-mMTL
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mMTL.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mMTL.firmware
+  identifiers:
+  - lvfs: 9fd7657a-3ee4-4849-9657-e7a135b49bd7
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mMTL.firmware
+  aliases:
+  - adlink/com-hpc-mmtl
+- mark: mPTL
+  name: COM-HPC-mPTL
+  source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mPTL.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mPTL.firmware
+  identifiers:
+  - lvfs: 3be7e558-cc36-4507-8577-4059388d1bcf
+    source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mPTL.firmware
+  aliases:
+  - adlink/com-hpc-mptl

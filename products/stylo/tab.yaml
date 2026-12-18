@@ -1,0 +1,28 @@
+key: stylo/tab
+publisher: stylo
+name: TAB
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- stylo/tab2
+- stylo/tab4
+models:
+- mark: TAB2
+  name: TAB2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - stylo/tab2
+- mark: TAB4
+  name: TAB4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - stylo/tab4

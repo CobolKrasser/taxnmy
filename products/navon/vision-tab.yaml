@@ -1,0 +1,28 @@
+key: navon/vision-tab
+publisher: navon
+name: Vision Tab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- navon/vision-tab-10
+- navon/vision-tab-7
+models:
+- mark: '10'
+  name: Vision Tab 10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - navon/vision-tab-10
+- mark: '7'
+  name: Vision_Tab_7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - navon/vision-tab-7

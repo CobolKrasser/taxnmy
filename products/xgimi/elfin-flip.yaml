@@ -1,0 +1,46 @@
+key: xgimi/elfin-flip
+publisher: xgimi
+name: Elfin Flip
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- xgimi/elfin-flip-4k
+- xgimi/elfin-flip-laser
+- xgimi/elfin-flip-plus
+- xgimi/elfin-flip-pro
+models:
+- mark: 4K
+  name: Elfin Flip 4K
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/elfin-flip-4k
+- mark: Laser
+  name: Elfin Flip Laser
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/elfin-flip-laser
+- mark: Plus
+  name: Elfin Flip Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/elfin-flip-plus
+- mark: Pro
+  name: Elfin Flip Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/elfin-flip-pro

@@ -1,0 +1,45 @@
+key: bt/home-hub
+publisher: bt
+name: Home Hub
+kind: device
+source: https://openwrt.org/toh/bt/homehub_v1
+second_source: https://openwrt.org/toh/bt/homehub_v2a
+versions:
+  assumed: true
+  listed: https://openwrt.org/toh/bt/homehub_v1
+aliases:
+- bt/home-hub-1
+- bt/home-hub-2
+- bt/home-hub-3
+- bt/home-hub-5
+models:
+- mark: '1'
+  name: Home Hub 1
+  source: https://openwrt.org/toh/bt/homehub_v1
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/bt/homehub_v1
+  aliases:
+  - bt/home-hub-1
+- mark: '2'
+  name: Home Hub 2
+  source: https://openwrt.org/toh/bt/homehub_v2a
+  versions:
+    source: https://openwrt.org/toh/bt/homehub_v2a
+  aliases:
+  - bt/home-hub-2
+- mark: '3'
+  name: Home Hub 3
+  source: https://openwrt.org/toh/bt/homehub_v3a
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/bt/homehub_v3a
+  aliases:
+  - bt/home-hub-3
+- mark: '5'
+  name: Home Hub 5
+  source: https://openwrt.org/toh/bt/homehub_v5a
+  versions:
+    source: https://openwrt.org/toh/bt/homehub_v5a
+  aliases:
+  - bt/home-hub-5

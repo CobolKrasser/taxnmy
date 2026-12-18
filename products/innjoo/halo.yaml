@@ -1,0 +1,28 @@
+key: innjoo/halo
+publisher: innjoo
+name: Halo
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- innjoo/halo-5-3-g
+- innjoo/halo2-3g
+models:
+- mark: 5 3 G
+  name: Halo 5 3 G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - innjoo/halo-5-3-g
+- mark: Halo2 3G
+  name: Halo2 3G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - innjoo/halo2-3g

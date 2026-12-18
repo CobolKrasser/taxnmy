@@ -1,0 +1,28 @@
+key: condor/nova
+publisher: condor
+name: NOVA
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- condor/nova-80
+- condor/nova60
+models:
+- mark: '80'
+  name: NOVA 80
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/nova-80
+- mark: NOVA60
+  name: NOVA60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/nova60

@@ -1,0 +1,39 @@
+key: umidigi/s
+publisher: umidigi
+name: S
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- umidigi/s2pro
+- umidigi/s3-pro
+- umidigi/s5-pro
+- umidigi/s5-pro-eea
+models:
+- mark: S2PRO
+  name: S2PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/s2pro
+- mark: S3_Pro
+  name: S3_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/s3-pro
+- mark: S5 Pro
+  name: S5 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/s5-pro
+  - umidigi/s5-pro-eea

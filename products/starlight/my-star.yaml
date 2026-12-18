@@ -1,0 +1,37 @@
+key: starlight/my-star
+publisher: starlight
+name: My_star
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- starlight/my-star-18
+- starlight/my-star-19
+- starlight/my-star-x
+models:
+- mark: '18'
+  name: My_star_18
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - starlight/my-star-18
+- mark: '19'
+  name: My_star_19
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - starlight/my-star-19
+- mark: X
+  name: My_Star_X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - starlight/my-star-x

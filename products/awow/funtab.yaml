@@ -1,0 +1,76 @@
+key: awow/funtab
+publisher: awow
+name: Funtab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- awow/funtab-1001
+- awow/funtab-1001-eea
+- awow/funtab-1002
+- awow/funtab-1002-eea
+- awow/funtab-1003
+- awow/funtab-1003-eea
+- awow/funtab-1003-us
+- awow/funtab-1005
+- awow/funtab-1005-eea
+- awow/funtab-1005-us
+- awow/funtab-801-i
+- awow/funtab-801-k
+models:
+- mark: '1001'
+  name: Funtab_1001
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/funtab-1001
+  - awow/funtab-1001-eea
+- mark: '1002'
+  name: Funtab_1002
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/funtab-1002
+  - awow/funtab-1002-eea
+- mark: '1003'
+  name: Funtab_1003
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/funtab-1003
+  - awow/funtab-1003-eea
+  - awow/funtab-1003-us
+- mark: '1005'
+  name: Funtab_1005
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/funtab-1005
+  - awow/funtab-1005-eea
+  - awow/funtab-1005-us
+- mark: 801_I
+  name: Funtab_801_I
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/funtab-801-i
+- mark: 801_K
+  name: Funtab_801_K
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/funtab-801-k

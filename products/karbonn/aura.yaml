@@ -1,0 +1,64 @@
+key: karbonn/aura
+publisher: karbonn
+name: Aura
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- karbonn/aura-champ
+- karbonn/aura-note-2
+- karbonn/aura-note-play
+- karbonn/aura-power
+- karbonn/aura-seek-plus
+- karbonn/aura-storm
+models:
+- mark: Champ
+  name: Aura Champ
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/aura-champ
+- mark: Note 2
+  name: Aura Note 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/aura-note-2
+- mark: Note Play
+  name: Aura Note Play
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/aura-note-play
+- mark: Power
+  name: Aura Power
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/aura-power
+- mark: Seek Plus
+  name: Aura Seek Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/aura-seek-plus
+- mark: Storm
+  name: Aura Storm
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/aura-storm

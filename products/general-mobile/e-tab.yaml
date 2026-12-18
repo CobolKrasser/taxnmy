@@ -1,0 +1,46 @@
+key: general-mobile/e-tab
+publisher: general-mobile
+name: e-tab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- general-mobile/e-tab-20
+- general-mobile/e-tab-4
+- general-mobile/e-tab10
+- general-mobile/etab5
+models:
+- mark: '20'
+  name: e-tab 20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - general-mobile/e-tab-20
+- mark: '4'
+  name: E-tab 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - general-mobile/e-tab-4
+- mark: Tab10
+  name: E-Tab10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - general-mobile/e-tab10
+- mark: Etab5
+  name: Etab5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - general-mobile/etab5

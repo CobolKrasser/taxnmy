@@ -1,0 +1,37 @@
+key: nubia/neo
+publisher: zte
+brand: nubia
+name: Neo
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- nubia/neo-3
+- zte/nubia-neo-3
+- nubia/nubia-neo-3
+- nubia/neo-5-max
+- zte/nubia-neo-5-max
+- nubia/nubia-neo-5-max
+models:
+- mark: '3'
+  name: Neo 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nubia/neo-3
+  - zte/nubia-neo-3
+  - nubia/nubia-neo-3
+- mark: 5 Max
+  name: Neo 5 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nubia/neo-5-max
+  - zte/nubia-neo-5-max
+  - nubia/nubia-neo-5-max

@@ -6,4 +6,40 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- lexibook/lt10-01
+- lexibook/lt10-01-eea
+- lexibook/lt10-10
+- lexibook/lt10en-09
+models:
+- mark: 1st gen
+  name: LT10 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: '01'
+  name: LT10_01
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lexibook/lt10-01
+  - lexibook/lt10-01-eea
+- mark: '10'
+  name: LT10_10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lexibook/lt10-10
+- mark: LT10EN_09
+  name: LT10EN_09
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lexibook/lt10en-09

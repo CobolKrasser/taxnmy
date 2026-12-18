@@ -1,0 +1,37 @@
+key: rca/reno
+publisher: rca
+name: Reno
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- rca/reno-max
+- rca/reno-napa
+- rca/reno-pro
+models:
+- mark: Max
+  name: Reno Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - rca/reno-max
+- mark: NAPA
+  name: RENO_NAPA
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - rca/reno-napa
+- mark: Pro
+  name: Reno_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - rca/reno-pro

@@ -1,0 +1,46 @@
+key: qmobile/v
+publisher: qmobile
+name: V
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- qmobile/v2-2018
+- qmobile/v6-metal
+- qmobile/v7-metal
+- qmobile/v8-plus
+models:
+- mark: V2 2018
+  name: V2 2018
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/v2-2018
+- mark: V6 Metal
+  name: V6 Metal
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/v6-metal
+- mark: V7 Metal
+  name: V7 Metal
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/v7-metal
+- mark: V8 Plus
+  name: V8 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/v8-plus

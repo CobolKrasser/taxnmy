@@ -1,0 +1,32 @@
+key: star-labs/labtop
+publisher: star-labs
+name: LabTop
+kind: device
+source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.kbl
+second_source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.cml
+versions:
+  source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.kbl
+aliases:
+- star-labs/labtop-mkiii-coreboot
+- star-labs/labtop-mkiv-coreboot
+models:
+- mark: MkIII coreboot
+  name: LabTop MkIII coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.kbl
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.kbl
+  identifiers:
+  - lvfs: 9f84eb61-f9c5-489a-baf4-c9ad13d72060
+    source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.kbl
+  aliases:
+  - star-labs/labtop-mkiii-coreboot
+- mark: MkIV coreboot
+  name: LabTop MkIV coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.cml
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.cml
+  identifiers:
+  - lvfs: d33fbe7d-90b9-493e-9a94-2a63dc915044
+    source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.cml
+  aliases:
+  - star-labs/labtop-mkiv-coreboot

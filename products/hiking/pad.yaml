@@ -1,0 +1,28 @@
+key: hiking/pad
+publisher: hiking
+name: PAD
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- hiking/pad-1
+- hiking/pad-pro-1
+models:
+- mark: '1'
+  name: PAD_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hiking/pad-1
+- mark: PRO_1
+  name: PAD_PRO_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hiking/pad-pro-1

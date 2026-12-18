@@ -1,0 +1,55 @@
+key: kia/ev
+publisher: kia
+name: EV
+kind: device
+source: https://www.kia.com/uk/owners/ota-controller-updates/
+versions:
+  published: false
+  updates: https://www.kia.com/uk/owners/ota-controller-updates/
+aliases:
+- kia/ev3
+- kia/ev4
+- kia/ev5
+- kia/ev6
+- kia/ev9
+models:
+- mark: EV3
+  name: EV3
+  source: https://www.kia.com/uk/owners/ota-controller-updates/
+  versions:
+    published: false
+    updates: https://www.kia.com/uk/owners/ota-controller-updates/
+  aliases:
+  - kia/ev3
+- mark: EV4
+  name: EV4
+  source: https://www.kia.com/uk/owners/ota-controller-updates/
+  versions:
+    published: false
+    updates: https://www.kia.com/uk/owners/ota-controller-updates/
+  aliases:
+  - kia/ev4
+- mark: EV5
+  name: EV5
+  source: https://www.kia.com/uk/owners/ota-controller-updates/
+  versions:
+    published: false
+    updates: https://www.kia.com/uk/owners/ota-controller-updates/
+  aliases:
+  - kia/ev5
+- mark: EV6
+  name: EV6
+  source: https://www.kia.com/uk/owners/ota-controller-updates/
+  versions:
+    published: false
+    updates: https://www.kia.com/uk/owners/ota-controller-updates/
+  aliases:
+  - kia/ev6
+- mark: EV9
+  name: EV9
+  source: https://www.kia.com/uk/owners/ota-controller-updates/
+  versions:
+    published: false
+    updates: https://www.kia.com/uk/owners/ota-controller-updates/
+  aliases:
+  - kia/ev9

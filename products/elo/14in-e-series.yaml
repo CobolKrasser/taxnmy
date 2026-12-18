@@ -1,0 +1,28 @@
+key: elo/14in-e-series
+publisher: elo
+name: 14in-E-Series
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- elo/14in-e-series-1
+- elo/14in-e-series-5
+models:
+- mark: '1'
+  name: 14in-E-Series-1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - elo/14in-e-series-1
+- mark: '5'
+  name: 14in-E-Series-5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - elo/14in-e-series-5

@@ -1,0 +1,37 @@
+key: cloudfone/cloudpad-one
+publisher: cloudfone
+name: Cloudpad One
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- cloudfone/cloudpad-one-6-95
+- cloudfone/cloudpad-one-7-0
+- cloudfone/cloudpad-one-8-0
+models:
+- mark: '6.95'
+  name: Cloudpad One 6.95
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cloudfone/cloudpad-one-6-95
+- mark: '7.0'
+  name: Cloudpad One 7.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cloudfone/cloudpad-one-7-0
+- mark: '8.0'
+  name: Cloudpad One 8.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cloudfone/cloudpad-one-8-0

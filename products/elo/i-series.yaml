@@ -1,0 +1,28 @@
+key: elo/i-series
+publisher: elo
+name: I-Series
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- elo/i-series-3-0-for-android
+- elo/i-series-pay-7
+models:
+- mark: 3.0 for Android
+  name: I-Series 3.0 for Android
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - elo/i-series-3-0-for-android
+- mark: Pay 7"
+  name: I-Series Pay 7"
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - elo/i-series-pay-7

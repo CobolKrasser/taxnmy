@@ -1,0 +1,55 @@
+key: mobicel/epic
+publisher: mobicel
+name: EPIC
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- mobicel/epic-1
+- mobicel/epic-2
+- mobicel/epic-max
+- mobicel/epic-pro-1
+- mobicel/epic-pro-2
+models:
+- mark: '1'
+  name: EPIC_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/epic-1
+- mark: '2'
+  name: EPIC_2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/epic-2
+- mark: MAX
+  name: EPIC MAX
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/epic-max
+- mark: PRO 1
+  name: EPIC PRO 1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/epic-pro-1
+- mark: PRO_2
+  name: EPIC PRO_2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/epic-pro-2

@@ -1,0 +1,26 @@
+key: nvidia/igx
+publisher: nvidia
+name: IGX
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-0112
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-65135
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-0112
+aliases:
+- nvidia/igx-orin
+- nvidia/igx-thor
+models:
+- mark: Orin
+  name: IGX Orin
+  source: https://www.cve.org/CVERecord?id=CVE-2024-0112
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-0112
+  aliases:
+  - nvidia/igx-orin
+- mark: Thor
+  name: IGX Thor
+  source: https://www.cve.org/CVERecord?id=CVE-2026-65135
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-65135
+  aliases:
+  - nvidia/igx-thor

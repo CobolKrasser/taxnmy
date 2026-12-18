@@ -1,0 +1,46 @@
+key: myphone/hammer-iron
+publisher: myphone
+name: Hammer IRON
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- myphone/hammer-iron-2
+- myphone/hammer-iron-3
+- myphone/hammer-iron-4
+- myphone/hammer-iron-v
+models:
+- mark: '2'
+  name: Hammer_Iron_2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/hammer-iron-2
+- mark: '3'
+  name: Hammer IRON 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/hammer-iron-3
+- mark: '4'
+  name: Hammer IRON 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/hammer-iron-4
+- mark: V
+  name: HAMMER IRON V
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/hammer-iron-v

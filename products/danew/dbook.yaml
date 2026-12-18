@@ -1,0 +1,50 @@
+key: danew/dbook
+publisher: danew
+name: Dbook
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- danew/dbook-110
+- danew/dbook-110-eea
+- danew/dbook-111
+- danew/dbook-121
+- danew/dbook112
+- danew/dbook112-eea
+models:
+- mark: '110'
+  name: Dbook_110
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - danew/dbook-110
+  - danew/dbook-110-eea
+- mark: '111'
+  name: Dbook_111
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - danew/dbook-111
+- mark: '121'
+  name: Dbook_121
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - danew/dbook-121
+- mark: Dbook112
+  name: Dbook112
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - danew/dbook112
+  - danew/dbook112-eea

@@ -1,0 +1,28 @@
+key: alldocube/smile
+publisher: alldocube
+name: Smile
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- alldocube/smile-1
+- alldocube/smile-x
+models:
+- mark: '1'
+  name: Smile_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/smile-1
+- mark: X
+  name: Smile_X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/smile-x

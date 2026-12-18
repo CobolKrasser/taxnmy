@@ -1,0 +1,28 @@
+key: ag-mobile/freedom
+publisher: ag-mobile
+name: Freedom
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- ag-mobile/freedom-access
+- ag-mobile/freedom-e
+models:
+- mark: Access
+  name: Freedom Access
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ag-mobile/freedom-access
+- mark: E
+  name: Freedom E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ag-mobile/freedom-e

@@ -1,0 +1,28 @@
+key: alcatel/one-touch-evo
+publisher: alcatel
+name: ONE TOUCH EVO
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- alcatel/one-touch-evo7hd
+- alcatel/one-touch-evo8hd
+models:
+- mark: EVO7HD
+  name: ONE TOUCH EVO7HD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-evo7hd
+- mark: EVO8HD
+  name: ONE TOUCH EVO8HD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-evo8hd

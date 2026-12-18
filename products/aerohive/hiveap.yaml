@@ -1,0 +1,25 @@
+key: aerohive/hiveap
+publisher: aerohive
+name: HiveAP
+kind: device
+source: https://openwrt.org/toh/aerohive/hiveap-330
+versions:
+  source: https://openwrt.org/toh/aerohive/hiveap-330
+aliases:
+- aerohive/hiveap-330
+- aerohive/hiveap-350
+models:
+- mark: '330'
+  name: HiveAP-330
+  source: https://openwrt.org/toh/aerohive/hiveap-330
+  versions:
+    source: https://openwrt.org/toh/aerohive/hiveap-330
+  aliases:
+  - aerohive/hiveap-330
+- mark: '350'
+  name: HiveAP-350
+  source: https://openwrt.org/toh/aerohive/hiveap-330
+  versions:
+    source: https://openwrt.org/toh/aerohive/hiveap-330
+  aliases:
+  - aerohive/hiveap-350

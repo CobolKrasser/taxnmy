@@ -1,0 +1,28 @@
+key: bmobile/orbit
+publisher: bmobile
+name: ORBIT
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- bmobile/orbit-67
+- bmobile/orbit-max
+models:
+- mark: '67'
+  name: ORBIT_67
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/orbit-67
+- mark: MAX
+  name: ORBIT_MAX
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/orbit-max

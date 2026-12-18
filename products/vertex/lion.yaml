@@ -1,0 +1,28 @@
+key: vertex/lion
+publisher: vertex
+name: Lion
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- vertex/lion-dc
+- vertex/lion-dual
+models:
+- mark: DC
+  name: Lion_DC
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vertex/lion-dc
+- mark: Dual
+  name: Lion_Dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vertex/lion-dual

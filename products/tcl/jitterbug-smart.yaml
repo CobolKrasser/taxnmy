@@ -1,0 +1,28 @@
+key: tcl/jitterbug-smart
+publisher: tcl
+name: Jitterbug Smart
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- tcl/jitterbug-smart4
+- tcl/jitterbug-smart5
+models:
+- mark: Smart4
+  name: Jitterbug Smart4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/jitterbug-smart4
+- mark: Smart5
+  name: Jitterbug Smart5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/jitterbug-smart5

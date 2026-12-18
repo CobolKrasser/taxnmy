@@ -1,0 +1,46 @@
+key: kazam/trooper2
+publisher: kazam
+name: Trooper2
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- kazam/trooper2-40
+- kazam/trooper2-45
+- kazam/trooper2-50
+- kazam/trooper2-60
+models:
+- mark: '40'
+  name: Trooper2 40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kazam/trooper2-40
+- mark: '45'
+  name: Trooper2 45
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kazam/trooper2-45
+- mark: '50'
+  name: Trooper2 50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kazam/trooper2-50
+- mark: '60'
+  name: Trooper2 60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kazam/trooper2-60

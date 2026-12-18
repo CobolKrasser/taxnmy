@@ -1,0 +1,37 @@
+key: meraki/go
+publisher: meraki
+name: Go
+kind: device
+source: https://openwrt.org/toh/hwdata/meraki/meraki_go_gr10
+second_source: https://openwrt.org/toh/hwdata/meraki/meraki_go_gr60
+versions:
+  assumed: true
+  listed: https://openwrt.org/toh/hwdata/meraki/meraki_go_gr10
+aliases:
+- meraki/go-gr10
+- meraki/go-gr60
+- meraki/go-gx20
+models:
+- mark: GR10
+  name: Go GR10
+  source: https://openwrt.org/toh/hwdata/meraki/meraki_go_gr10
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/meraki/meraki_go_gr10
+  aliases:
+  - meraki/go-gr10
+- mark: GR60
+  name: Go GR60
+  source: https://openwrt.org/toh/hwdata/meraki/meraki_go_gr60
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/meraki/meraki_go_gr60
+  aliases:
+  - meraki/go-gr60
+- mark: GX20
+  name: Go GX20
+  source: https://openwrt.org/toh/hwdata/meraki/meraki_go_gx20
+  versions:
+    source: https://openwrt.org/toh/hwdata/meraki/meraki_go_gx20
+  aliases:
+  - meraki/go-gx20

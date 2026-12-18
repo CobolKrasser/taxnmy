@@ -1,0 +1,48 @@
+key: lexibook/lexitab
+publisher: lexibook
+name: LexiTab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lexibook/lexitab-10
+- lexibook/lexitab-7
+- lexibook/lexitab-deluxe
+- lexibook/lexitab-master
+- lexibook/mfc149
+models:
+- mark: 10"
+  name: LexiTab 10"
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lexibook/lexitab-10
+- mark: 7"
+  name: LexiTab 7"
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lexibook/lexitab-7
+- mark: Deluxe
+  name: LexiTab Deluxe
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lexibook/lexitab-deluxe
+- mark: Master
+  name: LexiTab Master
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lexibook/lexitab-master
+  - lexibook/mfc149

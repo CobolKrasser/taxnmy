@@ -1,0 +1,32 @@
+key: umidigi/ablepad
+publisher: umidigi
+name: AblePad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- umidigi/ablepad-pro
+- umidigi/ablepad-pro-eea
+- umidigi/ablepad-s
+- umidigi/ablepad-s-eea
+models:
+- mark: Pro
+  name: AblePad_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/ablepad-pro
+  - umidigi/ablepad-pro-eea
+- mark: S
+  name: AblePad S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/ablepad-s
+  - umidigi/ablepad-s-eea

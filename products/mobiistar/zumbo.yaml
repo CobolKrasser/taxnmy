@@ -1,0 +1,37 @@
+key: mobiistar/zumbo
+publisher: mobiistar
+name: ZUMBO
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- mobiistar/zumbo-j2
+- mobiistar/zumbo-power
+- mobiistar/zumbo-s2
+models:
+- mark: J2
+  name: ZUMBO J2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiistar/zumbo-j2
+- mark: Power
+  name: ZUMBO Power
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiistar/zumbo-power
+- mark: S2
+  name: ZUMBO S2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiistar/zumbo-s2

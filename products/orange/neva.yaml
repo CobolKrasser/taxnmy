@@ -1,0 +1,73 @@
+key: orange/neva
+publisher: orange
+name: Neva
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- orange/neva-80
+- orange/neva-leaf
+- orange/neva-play
+- orange/neva-rise-s1
+- orange/neva-sparkle
+- orange/neva-start
+- orange/neva-zen
+models:
+- mark: '80'
+  name: Neva 80
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/neva-80
+- mark: leaf
+  name: Neva leaf
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/neva-leaf
+- mark: play
+  name: Neva play
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/neva-play
+- mark: Rise S1
+  name: Neva Rise S1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/neva-rise-s1
+- mark: sparkle
+  name: Neva sparkle
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/neva-sparkle
+- mark: start
+  name: Neva start
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/neva-start
+- mark: zen
+  name: Neva zen
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/neva-zen

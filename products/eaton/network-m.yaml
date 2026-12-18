@@ -1,0 +1,26 @@
+key: eaton/network-m
+publisher: eaton
+name: Network M
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2025-22495
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-22613
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2025-22495
+aliases:
+- eaton/network-m2
+- eaton/network-m3
+models:
+- mark: M2
+  name: Network M2
+  source: https://www.cve.org/CVERecord?id=CVE-2025-22495
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-22495
+  aliases:
+  - eaton/network-m2
+- mark: M3
+  name: Network M3
+  source: https://www.cve.org/CVERecord?id=CVE-2026-22613
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-22613
+  aliases:
+  - eaton/network-m3

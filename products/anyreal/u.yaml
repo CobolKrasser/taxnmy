@@ -1,0 +1,37 @@
+key: anyreal/u
+publisher: anyreal
+name: U
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- anyreal/u12
+- anyreal/u13-pro
+- anyreal/u14
+models:
+- mark: U12
+  name: U12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - anyreal/u12
+- mark: U13 Pro
+  name: U13 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - anyreal/u13-pro
+- mark: U14
+  name: U14
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - anyreal/u14

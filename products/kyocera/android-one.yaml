@@ -1,0 +1,37 @@
+key: kyocera/android-one
+publisher: kyocera
+name: Android One
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- kyocera/android-one-s10
+- kyocera/android-one-s2
+- kyocera/android-one-s9
+models:
+- mark: S10
+  name: Android One S10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/android-one-s10
+- mark: S2
+  name: Android One S2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/android-one-s2
+- mark: S9
+  name: Android One S9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/android-one-s9

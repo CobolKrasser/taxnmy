@@ -1,0 +1,46 @@
+key: qmobile/i6-metal
+publisher: qmobile
+name: i6 Metal
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- qmobile/i6-metal-2017
+- qmobile/i6-metal-2018
+- qmobile/i6-metal-hd
+- qmobile/i6-metal-one
+models:
+- mark: '2017'
+  name: i6 Metal 2017
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/i6-metal-2017
+- mark: '2018'
+  name: i6 Metal 2018
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/i6-metal-2018
+- mark: HD
+  name: i6 Metal HD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/i6-metal-hd
+- mark: ONE
+  name: i6 Metal ONE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/i6-metal-one

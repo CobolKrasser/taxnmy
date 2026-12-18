@@ -1,0 +1,34 @@
+key: cubitech/cubieboard
+publisher: cubitech
+name: CubieBoard
+kind: device
+source: https://openwrt.org/toh/cubietech/cubieboard
+second_source: https://openwrt.org/toh/cubietech/cubieboard2
+versions:
+  source: https://openwrt.org/toh/cubietech/cubieboard
+aliases:
+- cubitech/cubieboard1
+- cubitech/cubieboard2
+- cubitech/cubieboard3-cubietruck
+models:
+- mark: CubieBoard1
+  name: CubieBoard1
+  source: https://openwrt.org/toh/cubietech/cubieboard
+  versions:
+    source: https://openwrt.org/toh/cubietech/cubieboard
+  aliases:
+  - cubitech/cubieboard1
+- mark: CubieBoard2
+  name: CubieBoard2
+  source: https://openwrt.org/toh/cubietech/cubieboard2
+  versions:
+    source: https://openwrt.org/toh/cubietech/cubieboard2
+  aliases:
+  - cubitech/cubieboard2
+- mark: CubieBoard3 (Cubietruck)
+  name: CubieBoard3 (Cubietruck)
+  source: https://openwrt.org/toh/cubietech/cubietruck
+  versions:
+    source: https://openwrt.org/toh/cubietech/cubietruck
+  aliases:
+  - cubitech/cubieboard3-cubietruck

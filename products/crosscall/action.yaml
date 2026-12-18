@@ -1,0 +1,28 @@
+key: crosscall/action
+publisher: crosscall
+name: Action
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- crosscall/action-x3
+- crosscall/action-x5
+models:
+- mark: X3
+  name: Action-X3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - crosscall/action-x3
+- mark: X5
+  name: Action-X5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - crosscall/action-x5

@@ -1,0 +1,43 @@
+key: star-labs/starlite
+publisher: star-labs
+name: StarLite
+kind: device
+source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glk
+second_source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glkr
+versions:
+  source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glk
+aliases:
+- star-labs/starlite-mkiii-coreboot
+- star-labs/starlite-mkiv-coreboot
+- star-labs/starlite-mkv-coreboot
+models:
+- mark: MkIII coreboot
+  name: StarLite MkIII coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glk
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glk
+  identifiers:
+  - lvfs: 5070631a-0521-4177-bb78-1672c6716a03
+    source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glk
+  aliases:
+  - star-labs/starlite-mkiii-coreboot
+- mark: MkIV coreboot
+  name: StarLite MkIV coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glkr
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glkr
+  identifiers:
+  - lvfs: a0382981-b0e3-4ae5-98c4-cbf6c7a16860
+    source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glkr
+  aliases:
+  - star-labs/starlite-mkiv-coreboot
+- mark: MkV coreboot
+  name: StarLite MkV coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.lite.adl
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.lite.adl
+  identifiers:
+  - lvfs: 975cd0e6-c540-4e2b-906c-72c0d0d1e40d
+    source: https://fwupd.org/lvfs/devices/com.starlabs.lite.adl
+  aliases:
+  - star-labs/starlite-mkv-coreboot

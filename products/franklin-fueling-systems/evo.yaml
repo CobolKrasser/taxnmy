@@ -1,0 +1,29 @@
+key: franklin-fueling-systems/evo
+publisher: franklin-fueling-systems
+name: EVO
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- franklin-fueling-systems/evo-5000
+- franklin-fueling-system/evo-5000
+- franklin-fueling-systems/evo-550
+- franklin-fueling-system/evo-550
+models:
+- mark: '5000'
+  name: EVO 5000
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - franklin-fueling-systems/evo-5000
+  - franklin-fueling-system/evo-5000
+- mark: '550'
+  name: EVO 550
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - franklin-fueling-systems/evo-550
+  - franklin-fueling-system/evo-550
