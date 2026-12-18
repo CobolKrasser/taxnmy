@@ -29,6 +29,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blaupunkt/sl-02
+  - blaupunkt/slplus02
 - mark: '04'
   name: SL 04
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -45,11 +46,3 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blaupunkt/sl05
-- mark: SLplus02
-  name: SLplus02
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - blaupunkt/slplus02
