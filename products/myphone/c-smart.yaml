@@ -1,0 +1,37 @@
+key: myphone/c-smart
+publisher: myphone
+name: C-Smart
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- myphone/c-smart-glam
+- myphone/c-smart-iiis
+- myphone/c-smart-pix
+models:
+- mark: Glam
+  name: C-Smart Glam
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/c-smart-glam
+- mark: IIIS
+  name: C-Smart IIIS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/c-smart-iiis
+- mark: pix
+  name: C-Smart pix
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/c-smart-pix

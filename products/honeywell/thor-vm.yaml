@@ -1,0 +1,28 @@
+key: honeywell/thor-vm
+publisher: honeywell
+name: Thor VM
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- honeywell/thor-vm1a
+- honeywell/thor-vm3a
+models:
+- mark: VM1A
+  name: Thor VM1A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honeywell/thor-vm1a
+- mark: VM3A
+  name: Thor VM3A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honeywell/thor-vm3a

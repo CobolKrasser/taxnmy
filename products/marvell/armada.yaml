@@ -1,0 +1,42 @@
+key: marvell/armada
+publisher: marvell
+name: Armada
+kind: device
+source: https://openwrt.org/toh/hwdata/marvell/marvell_marvell_armada_385_reference_design
+second_source: https://openwrt.org/toh/hwdata/marvell/marvell_armada_a370_db
+versions:
+  source: https://openwrt.org/toh/hwdata/marvell/marvell_marvell_armada_385_reference_design
+aliases:
+- marvell/armada-385-reference-design
+- marvell/armada-a370-db
+- marvell/armada-a385-db-ap
+- marvell/armada-xp-evaluation-board
+models:
+- mark: 385 Reference Design
+  name: Armada 385 Reference Design
+  source: https://openwrt.org/toh/hwdata/marvell/marvell_marvell_armada_385_reference_design
+  versions:
+    source: https://openwrt.org/toh/hwdata/marvell/marvell_marvell_armada_385_reference_design
+  aliases:
+  - marvell/armada-385-reference-design
+- mark: A370 DB
+  name: Armada A370 DB
+  source: https://openwrt.org/toh/hwdata/marvell/marvell_armada_a370_db
+  versions:
+    source: https://openwrt.org/toh/hwdata/marvell/marvell_armada_a370_db
+  aliases:
+  - marvell/armada-a370-db
+- mark: A385 DB AP
+  name: Armada A385 DB AP
+  source: https://openwrt.org/toh/hwdata/marvell/marvell_armada_a385_db_ap
+  versions:
+    source: https://openwrt.org/toh/hwdata/marvell/marvell_armada_a385_db_ap
+  aliases:
+  - marvell/armada-a385-db-ap
+- mark: XP Evaluation Board
+  name: Armada XP Evaluation Board
+  source: https://openwrt.org/toh/hwdata/marvell/marvell_marvell_armada_xp_evaluation_board_db-78460-bp
+  versions:
+    source: https://openwrt.org/toh/hwdata/marvell/marvell_marvell_armada_xp_evaluation_board_db-78460-bp
+  aliases:
+  - marvell/armada-xp-evaluation-board

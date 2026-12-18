@@ -1,0 +1,28 @@
+key: future-mobile-technology/netsurfer
+publisher: future-mobile-technology
+name: Netsurfer
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- future-mobile-technology/netsurfer-storm
+- future-mobile-technology/netsurfer-typhoon
+models:
+- mark: STORM
+  name: Netsurfer STORM
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - future-mobile-technology/netsurfer-storm
+- mark: TYPHOON
+  name: Netsurfer TYPHOON
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - future-mobile-technology/netsurfer-typhoon

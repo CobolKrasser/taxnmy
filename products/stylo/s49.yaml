@@ -1,0 +1,37 @@
+key: stylo/s49
+publisher: stylo
+name: S49
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- stylo/s49-cobalt
+- stylo/s49-eco
+- stylo/s49-mono
+models:
+- mark: Cobalt
+  name: S49_Cobalt
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - stylo/s49-cobalt
+- mark: ECO
+  name: S49 ECO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - stylo/s49-eco
+- mark: MONO
+  name: S49 MONO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - stylo/s49-mono

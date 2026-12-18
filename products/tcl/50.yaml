@@ -1,0 +1,28 @@
+key: tcl/50
+publisher: tcl
+name: '50'
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- tcl/50-le
+- tcl/50-se
+models:
+- mark: LE
+  name: 50 LE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/50-le
+- mark: SE
+  name: 50 SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/50-se

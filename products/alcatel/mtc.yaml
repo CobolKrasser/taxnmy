@@ -1,0 +1,46 @@
+key: alcatel/mtc
+publisher: alcatel
+name: MTC
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- alcatel/mtc-960
+- alcatel/mtc-962
+- alcatel/mtc-970
+- alcatel/mtc975
+models:
+- mark: '960'
+  name: MTC 960
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/mtc-960
+- mark: '962'
+  name: MTC-962
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/mtc-962
+- mark: '970'
+  name: MTC 970
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/mtc-970
+- mark: MTC975
+  name: MTC975
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/mtc975

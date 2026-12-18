@@ -1,0 +1,28 @@
+key: intex/staari
+publisher: intex
+name: STAARi
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- intex/staari-10
+- intex/staari-12
+models:
+- mark: '10'
+  name: STAARi 10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - intex/staari-10
+- mark: '12'
+  name: STAARi 12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - intex/staari-12

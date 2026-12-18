@@ -1,0 +1,28 @@
+key: kazam/thunder2
+publisher: kazam
+name: Thunder2
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- kazam/thunder2-45l
+- kazam/thunder2-50
+models:
+- mark: 45L
+  name: Thunder2 45L
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kazam/thunder2-45l
+- mark: '50'
+  name: Thunder2 50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kazam/thunder2-50

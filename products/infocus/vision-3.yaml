@@ -1,0 +1,28 @@
+key: infocus/vision-3
+publisher: infocus
+name: Vision 3
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- infocus/vision-3-lite
+- infocus/vision-3-pro
+models:
+- mark: Lite
+  name: Vision 3 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/vision-3-lite
+- mark: Pro
+  name: Vision 3 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/vision-3-pro

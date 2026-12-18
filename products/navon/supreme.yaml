@@ -1,0 +1,28 @@
+key: navon/supreme
+publisher: navon
+name: Supreme
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- navon/supreme-chief
+- navon/supreme-pro
+models:
+- mark: Chief
+  name: Supreme Chief
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - navon/supreme-chief
+- mark: Pro
+  name: Supreme Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - navon/supreme-pro

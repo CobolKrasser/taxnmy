@@ -1,0 +1,50 @@
+key: iqoo/9
+publisher: vivo
+brand: iqoo
+name: '9'
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- iqoo/9-pro
+- vivo/iqoo-9-pro
+- iqoo/iqoo-9-pro
+- iqoo/9-se
+- vivo/iqoo-9-se
+- iqoo/iqoo-9-se
+- iqoo/9t
+- vivo/iqoo-9t
+- iqoo/iqoo-9t
+models:
+- mark: Pro
+  name: 9 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/9-pro
+  - vivo/iqoo-9-pro
+  - iqoo/iqoo-9-pro
+- mark: SE
+  name: 9 SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/9-se
+  - vivo/iqoo-9-se
+  - iqoo/iqoo-9-se
+- mark: 9T
+  name: 9T
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/9t
+  - vivo/iqoo-9t
+  - iqoo/iqoo-9t

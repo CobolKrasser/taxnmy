@@ -1,0 +1,28 @@
+key: reeder/s23
+publisher: reeder
+name: S23
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- reeder/s23-pro-max
+- reeder/s23-se
+models:
+- mark: Pro Max
+  name: S23 Pro Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - reeder/s23-pro-max
+- mark: SE
+  name: S23 SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - reeder/s23-se

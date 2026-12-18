@@ -1,0 +1,48 @@
+key: kruger-and-matz/move
+publisher: kruger-and-matz
+name: MOVE
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- kruger-and-matz/move-7
+- kruger-and-matz/move-8-1
+- kruger-and-matz/move8
+- kruger-and-matz/move8mini
+- kruger-and-matz/move9
+models:
+- mark: '7'
+  name: MOVE 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/move-7
+- mark: '8.1'
+  name: MOVE_8.1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/move-8-1
+  - kruger-and-matz/move8
+- mark: MOVE8mini
+  name: MOVE8mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/move8mini
+- mark: MOVE9
+  name: MOVE9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/move9

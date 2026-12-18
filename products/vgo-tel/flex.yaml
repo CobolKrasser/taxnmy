@@ -1,0 +1,28 @@
+key: vgo-tel/flex
+publisher: vgo-tel
+name: Flex
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- vgo-tel/flex-2
+- vgo-tel/flex-3
+models:
+- mark: '2'
+  name: Flex_2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vgo-tel/flex-2
+- mark: '3'
+  name: Flex_3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vgo-tel/flex-3

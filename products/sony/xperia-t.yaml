@@ -6,4 +6,29 @@ source: https://wiki.lineageos.org/devices/mint/
 versions:
   assumed: true
   listed: https://wiki.lineageos.org/devices/mint/
-aliases: []
+aliases:
+- sony/xperia-t2-ultra
+- sony/xperia-t3
+models:
+- mark: 1st gen
+  name: Xperia T (1st gen)
+  source: https://wiki.lineageos.org/devices/mint/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/mint/
+- mark: T2 Ultra
+  name: Xperia T2 Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-t2-ultra
+- mark: T3
+  name: Xperia T3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-t3

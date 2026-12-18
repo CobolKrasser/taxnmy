@@ -1,0 +1,28 @@
+key: thomson/teo
+publisher: thomson
+name: TEO
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- thomson/teo-8
+- thomson/teo10
+models:
+- mark: '8'
+  name: TEO 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - thomson/teo-8
+- mark: TEO10
+  name: TEO10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - thomson/teo10

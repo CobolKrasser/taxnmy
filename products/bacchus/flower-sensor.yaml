@@ -1,0 +1,29 @@
+key: bacchus/flower-sensor
+publisher: bacchus
+name: Flower_Sensor
+kind: device
+source: https://www.zigbee2mqtt.io/devices/Flower_Sensor_v2.html
+second_source: https://www.zigbee2mqtt.io/devices/Flower_Sensor_v4.html
+versions:
+  assumed: true
+  listed: https://www.zigbee2mqtt.io/devices/Flower_Sensor_v2.html
+aliases:
+- bacchus/flower-sensor-v2
+- bacchus/flower-sensor-v4
+models:
+- mark: v2
+  name: Flower_Sensor_v2
+  source: https://www.zigbee2mqtt.io/devices/Flower_Sensor_v2.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/Flower_Sensor_v2.html
+  aliases:
+  - bacchus/flower-sensor-v2
+- mark: v4
+  name: Flower_Sensor_v4
+  source: https://www.zigbee2mqtt.io/devices/Flower_Sensor_v4.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/Flower_Sensor_v4.html
+  aliases:
+  - bacchus/flower-sensor-v4

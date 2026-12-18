@@ -1,0 +1,47 @@
+key: moes/sfl02-z
+publisher: moes
+name: SFL02-Z
+kind: device
+source: https://www.zigbee2mqtt.io/devices/SFL02-Z-1.html
+second_source: https://www.zigbee2mqtt.io/devices/SFL02-Z-2.html
+versions:
+  assumed: true
+  listed: https://www.zigbee2mqtt.io/devices/SFL02-Z-1.html
+aliases:
+- moes/sfl02-z-1
+- moes/sfl02-z-2
+- moes/sfl02-z-3
+- moes/sfl02-z-4
+models:
+- mark: '1'
+  name: SFL02-Z-1
+  source: https://www.zigbee2mqtt.io/devices/SFL02-Z-1.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/SFL02-Z-1.html
+  aliases:
+  - moes/sfl02-z-1
+- mark: '2'
+  name: SFL02-Z-2
+  source: https://www.zigbee2mqtt.io/devices/SFL02-Z-2.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/SFL02-Z-2.html
+  aliases:
+  - moes/sfl02-z-2
+- mark: '3'
+  name: SFL02-Z-3
+  source: https://www.zigbee2mqtt.io/devices/SFL02-Z-3.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/SFL02-Z-3.html
+  aliases:
+  - moes/sfl02-z-3
+- mark: '4'
+  name: SFL02-Z-4
+  source: https://www.zigbee2mqtt.io/devices/SFL02-Z-4.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/SFL02-Z-4.html
+  aliases:
+  - moes/sfl02-z-4

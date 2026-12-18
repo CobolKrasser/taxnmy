@@ -1,0 +1,47 @@
+key: moes/zts-eu
+publisher: moes
+name: ZTS-EU
+kind: device
+source: https://www.zigbee2mqtt.io/devices/ZTS-EU_1gang.html
+second_source: https://www.zigbee2mqtt.io/devices/ZTS-EU_2gang.html
+versions:
+  assumed: true
+  listed: https://www.zigbee2mqtt.io/devices/ZTS-EU_1gang.html
+aliases:
+- moes/zts-eu-1gang
+- moes/zts-eu-2gang
+- moes/zts-eu-3gang
+- moes/zts-eu-4gang
+models:
+- mark: 1gang
+  name: ZTS-EU_1gang
+  source: https://www.zigbee2mqtt.io/devices/ZTS-EU_1gang.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ZTS-EU_1gang.html
+  aliases:
+  - moes/zts-eu-1gang
+- mark: 2gang
+  name: ZTS-EU_2gang
+  source: https://www.zigbee2mqtt.io/devices/ZTS-EU_2gang.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ZTS-EU_2gang.html
+  aliases:
+  - moes/zts-eu-2gang
+- mark: 3gang
+  name: ZTS-EU_3gang
+  source: https://www.zigbee2mqtt.io/devices/ZTS-EU_3gang.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ZTS-EU_3gang.html
+  aliases:
+  - moes/zts-eu-3gang
+- mark: 4gang
+  name: ZTS-EU_4gang
+  source: https://www.zigbee2mqtt.io/devices/ZTS-EU_4gang.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ZTS-EU_4gang.html
+  aliases:
+  - moes/zts-eu-4gang

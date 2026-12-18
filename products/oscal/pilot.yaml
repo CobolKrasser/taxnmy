@@ -1,0 +1,64 @@
+key: oscal/pilot
+publisher: oscal
+name: PILOT
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- oscal/pilot-1
+- oscal/pilot-2
+- oscal/pilot-3
+- oscal/pilot-5
+- oscal/pilot-6
+- oscal/pilot-8
+models:
+- mark: '1'
+  name: PILOT 1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pilot-1
+- mark: '2'
+  name: PILOT 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pilot-2
+- mark: '3'
+  name: PILOT 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pilot-3
+- mark: '5'
+  name: PILOT 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pilot-5
+- mark: '6'
+  name: PILOT 6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pilot-6
+- mark: '8'
+  name: PILOT 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pilot-8

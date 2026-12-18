@@ -8,4 +8,51 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:fortinet:fortigate
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- fortinet/fortigate-30e
+- fortinet/fortigate-50e
+- fortinet/fortigate-51e
+- fortinet/fortigate-52e
+- fortinet/fortigate-60f
+models:
+- mark: 30E
+  name: FortiGate 30E
+  source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortigate_30e
+  versions:
+    source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortigate_30e
+  aliases:
+  - fortinet/fortigate-30e
+- mark: 50E
+  name: FortiGate 50E
+  source: https://openwrt.org/toh/fortinet/fortinet_fortigate_50e
+  versions:
+    source: https://openwrt.org/toh/fortinet/fortinet_fortigate_50e
+  identifiers:
+  - cpe: cpe:2.3:h:fortinet:fortigate_50e
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:fortinet:fortigate_50e&resultsPerPage=1
+  aliases:
+  - fortinet/fortigate-50e
+- mark: 51E
+  name: FortiGate 51E
+  source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortigate_51e
+  versions:
+    source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortigate_51e
+  aliases:
+  - fortinet/fortigate-51e
+- mark: 52E
+  name: FortiGate 52E
+  source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortigate_52e
+  versions:
+    source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortigate_52e
+  aliases:
+  - fortinet/fortigate-52e
+- mark: 60F
+  name: FortiGate 60F
+  source: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortigate-fortiwifi-60f-series.pdf
+  versions:
+    source: https://docs.fortinet.com/document/fortigate/7.4.4/fortios-release-notes
+  identifiers:
+  - cpe: cpe:2.3:h:fortinet:fortigate_60f
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:fortinet:fortigate_60f&resultsPerPage=1
+  aliases:
+  - fortinet/fortigate-60f

@@ -1,0 +1,28 @@
+key: stylo/sirius
+publisher: stylo
+name: Sirius
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- stylo/sirius-plus-tab-10
+- stylo/sirius-tab-8
+models:
+- mark: Plus_Tab_10
+  name: Sirius_Plus_Tab_10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - stylo/sirius-plus-tab-10
+- mark: TAB_8
+  name: SIRIUS_TAB_8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - stylo/sirius-tab-8

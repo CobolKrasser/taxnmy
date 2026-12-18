@@ -1,0 +1,38 @@
+key: tuya/zy-m100-s
+publisher: tuya
+name: ZY-M100-S
+kind: device
+source: https://www.zigbee2mqtt.io/devices/ZY-M100-S_1.html
+second_source: https://www.zigbee2mqtt.io/devices/ZY-M100-S_2.html
+versions:
+  assumed: true
+  listed: https://www.zigbee2mqtt.io/devices/ZY-M100-S_1.html
+aliases:
+- tuya/zy-m100-s-1
+- tuya/zy-m100-s-2
+- tuya/zy-m100-s-3
+models:
+- mark: '1'
+  name: ZY-M100-S_1
+  source: https://www.zigbee2mqtt.io/devices/ZY-M100-S_1.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ZY-M100-S_1.html
+  aliases:
+  - tuya/zy-m100-s-1
+- mark: '2'
+  name: ZY-M100-S_2
+  source: https://www.zigbee2mqtt.io/devices/ZY-M100-S_2.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ZY-M100-S_2.html
+  aliases:
+  - tuya/zy-m100-s-2
+- mark: '3'
+  name: ZY-M100-S_3
+  source: https://www.zigbee2mqtt.io/devices/ZY-M100-S_3.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ZY-M100-S_3.html
+  aliases:
+  - tuya/zy-m100-s-3

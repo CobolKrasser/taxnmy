@@ -1,0 +1,37 @@
+key: sourcing-creation/wooze
+publisher: sourcing-creation
+name: Wooze
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- sourcing-creation/wooze-l
+- sourcing-creation/wooze-xl
+- sourcing-creation/woozei45
+models:
+- mark: L
+  name: Wooze L
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sourcing-creation/wooze-l
+- mark: XL
+  name: Wooze XL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sourcing-creation/wooze-xl
+- mark: WoozeI45
+  name: WoozeI45
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sourcing-creation/woozei45

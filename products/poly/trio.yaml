@@ -1,0 +1,42 @@
+key: poly/trio
+publisher: poly
+name: Trio
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-0826
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-5922
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0826
+aliases:
+- poly/trio-8300
+- poly/trio-8500
+- poly/trio-8800
+- poly/trio-c60
+models:
+- mark: '8300'
+  name: Trio 8300
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0826
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0826
+  aliases:
+  - poly/trio-8300
+- mark: '8500'
+  name: Trio 8500
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0826
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0826
+  aliases:
+  - poly/trio-8500
+- mark: '8800'
+  name: Trio 8800
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0826
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0826
+  aliases:
+  - poly/trio-8800
+- mark: C60
+  name: Trio C60
+  source: https://www.cve.org/CVERecord?id=CVE-2026-5922
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-5922
+  aliases:
+  - poly/trio-c60

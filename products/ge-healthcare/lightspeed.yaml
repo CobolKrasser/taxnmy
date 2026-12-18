@@ -1,0 +1,42 @@
+key: ge-healthcare/lightspeed
+publisher: ge-healthcare
+name: LightSpeed
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- ge-healthcare/lightspeed-pro16
+- ge-healthcare/lightspeed-rt16
+- ge-healthcare/lightspeed-vct
+models:
+- mark: Pro16
+  name: LightSpeed Pro16
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:lightspeed_pro16
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:lightspeed_pro16&resultsPerPage=1
+  aliases:
+  - ge-healthcare/lightspeed-pro16
+- mark: RT16
+  name: LightSpeed RT16
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:lightspeed_rt16
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:lightspeed_rt16&resultsPerPage=1
+  aliases:
+  - ge-healthcare/lightspeed-rt16
+- mark: VCT
+  name: LightSpeed VCT
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:lightspeed_vct
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:lightspeed_vct&resultsPerPage=1
+  aliases:
+  - ge-healthcare/lightspeed-vct

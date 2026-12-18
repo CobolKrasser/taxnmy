@@ -10,3 +10,92 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - cisco/cisco-nexus
+- cisco/nexus-1000v
+- cisco/cisco-nexus-1000v
+- cisco/nexus-3000
+- cisco/cisco-nexus-3000
+- cisco/nexus-3550
+- cisco/nexus-3550-system-software
+- cisco/nexus-5000
+- cisco/cisco-nexus-5000
+- cisco/nexus-6000
+- cisco/cisco-nexus-6000
+- cisco/nexus-7000
+- cisco/cisco-nexus-7000
+- cisco/nexus-9000
+- cisco/cisco-nexus-9000
+models:
+- mark: 1000V
+  name: Nexus 1000V
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:cisco:nexus_1000v
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - cisco/nexus-1000v
+  - cisco/cisco-nexus-1000v
+- mark: '3000'
+  name: Nexus 3000
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:cisco:nexus_3000
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - cisco/nexus-3000
+  - cisco/cisco-nexus-3000
+- mark: '3550'
+  name: Nexus 3550
+  source: https://www.cve.org/CVERecord?id=CVE-2024-20371
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-20371
+  aliases:
+  - cisco/nexus-3550
+  - cisco/nexus-3550-system-software
+- mark: '5000'
+  name: Nexus 5000
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:cisco:nexus_5000
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - cisco/nexus-5000
+  - cisco/cisco-nexus-5000
+- mark: '6000'
+  name: Nexus 6000
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:cisco:nexus_6000
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - cisco/nexus-6000
+  - cisco/cisco-nexus-6000
+- mark: '7000'
+  name: Nexus 7000
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:cisco:nexus_7000
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - cisco/nexus-7000
+  - cisco/cisco-nexus-7000
+- mark: '9000'
+  name: Nexus 9000
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:cisco:nexus_9000
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - cisco/nexus-9000
+  - cisco/cisco-nexus-9000

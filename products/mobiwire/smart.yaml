@@ -1,0 +1,73 @@
+key: mobiwire/smart
+publisher: mobiwire
+name: Smart
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- mobiwire/smart-c11
+- mobiwire/smart-e11
+- mobiwire/smart-e25
+- mobiwire/smart-n11
+- mobiwire/smart-n12
+- mobiwire/smart-p24
+- mobiwire/smart-v25
+models:
+- mark: C11
+  name: Smart C11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/smart-c11
+- mark: E11
+  name: Smart E11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/smart-e11
+- mark: E25
+  name: Smart E25
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/smart-e25
+- mark: N11
+  name: Smart N11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/smart-n11
+- mark: N12
+  name: Smart N12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/smart-n12
+- mark: P24
+  name: Smart P24
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/smart-p24
+- mark: V25
+  name: Smart V25
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/smart-v25

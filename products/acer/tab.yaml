@@ -1,0 +1,28 @@
+key: acer/tab
+publisher: acer
+name: Tab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- acer/tab-7
+- acer/tab-v9-22
+models:
+- mark: '7'
+  name: Tab 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/tab-7
+- mark: V9-22
+  name: TAB V9-22
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/tab-v9-22

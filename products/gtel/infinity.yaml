@@ -1,0 +1,46 @@
+key: gtel/infinity
+publisher: gtel
+name: Infinity
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- gtel/infinity-13
+- gtel/infinity-7-plus
+- gtel/infinity-7-pro
+- gtel/infinity-8s
+models:
+- mark: '13'
+  name: Infinity_13
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gtel/infinity-13
+- mark: 7 Plus
+  name: Infinity 7 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gtel/infinity-7-plus
+- mark: 7 Pro
+  name: Infinity 7 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gtel/infinity-7-pro
+- mark: 8s
+  name: Infinity 8s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gtel/infinity-8s

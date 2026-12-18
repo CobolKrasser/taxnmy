@@ -1,0 +1,50 @@
+key: suaat/s11
+publisher: suaat
+name: S11
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- suaat/s11-c
+- suaat/s11-e
+- suaat/s11-u
+- suaat/s11-v
+- suaat/s11-v-eea
+- suaat/s11-v-us
+models:
+- mark: C
+  name: S11_C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - suaat/s11-c
+- mark: E
+  name: S11_E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - suaat/s11-e
+- mark: U
+  name: S11_U
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - suaat/s11-u
+- mark: V
+  name: S11_V
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - suaat/s11-v
+  - suaat/s11-v-eea
+  - suaat/s11-v-us

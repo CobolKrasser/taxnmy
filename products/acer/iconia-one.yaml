@@ -1,0 +1,47 @@
+key: acer/iconia-one
+publisher: acer
+name: Iconia One
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- acer/iconia-one-10
+- acer/b3-a32
+- acer/iconia-one-7
+- acer/b1-730
+- acer/b1-790
+- acer/icona-one-7
+- acer/b1-730hd
+- acer/iconia-one-8
+models:
+- mark: '10'
+  name: Iconia One 10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/iconia-one-10
+  - acer/b3-a32
+- mark: '7'
+  name: Iconia One 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/iconia-one-7
+  - acer/b1-730
+  - acer/b1-790
+  - acer/icona-one-7
+  - acer/b1-730hd
+- mark: '8'
+  name: Iconia One 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/iconia-one-8

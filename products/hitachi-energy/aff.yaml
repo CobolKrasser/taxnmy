@@ -1,0 +1,25 @@
+key: hitachi-energy/aff
+publisher: hitachi-energy
+name: AFF
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- hitachi-energy/aff-660
+- hitachi-energy/aff-665
+models:
+- mark: '660'
+  name: AFF 660
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - hitachi-energy/aff-660
+- mark: '665'
+  name: AFF 665
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - hitachi-energy/aff-665

@@ -1,0 +1,42 @@
+key: philips/brilliance
+publisher: philips
+name: Brilliance
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- philips/brilliance-64
+- philips/brilliance-ct-big-bore
+- philips/brilliance-ict
+models:
+- mark: '64'
+  name: Brilliance 64
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:philips:brilliance_64
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:philips:brilliance_64&resultsPerPage=1
+  aliases:
+  - philips/brilliance-64
+- mark: CT Big Bore
+  name: Brilliance CT Big Bore
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:philips:brilliance_ct_big_bore
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:philips:brilliance_ct_big_bore&resultsPerPage=1
+  aliases:
+  - philips/brilliance-ct-big-bore
+- mark: iCT
+  name: Brilliance iCT
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:philips:brilliance_ict
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:philips:brilliance_ict&resultsPerPage=1
+  aliases:
+  - philips/brilliance-ict

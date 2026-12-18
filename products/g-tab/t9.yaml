@@ -1,0 +1,28 @@
+key: g-tab/t9
+publisher: g-tab
+name: T9
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- g-tab/t9-1
+- g-tab/t9-pro
+models:
+- mark: '1'
+  name: T9_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - g-tab/t9-1
+- mark: PRO
+  name: T9_PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - g-tab/t9-pro

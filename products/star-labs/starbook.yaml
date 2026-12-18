@@ -1,0 +1,98 @@
+key: star-labs/starbook
+publisher: star-labs
+name: StarBook
+kind: device
+source: https://fwupd.org/lvfs/devices/com.starlabs.adl.horizon
+second_source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.rpl.u
+versions:
+  source: https://fwupd.org/lvfs/devices/com.starlabs.adl.horizon
+aliases:
+- star-labs/starbook-horizon-coreboot
+- star-labs/starbook-horizon-plus-coreboot
+- star-labs/starbook-mkv-coreboot
+- star-labs/starbook-mkvi-amd-coreboot
+- star-labs/starbook-mkvi-intel-coreboot
+- star-labs/starbook-mkvii-n-coreboot
+- star-labs/starbook-mkvii-u-coreboot
+- star-labs/starbook-mkvir2-intel-coreboot
+models:
+- mark: Horizon coreboot
+  name: StarBook Horizon coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.adl.horizon
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.adl.horizon
+  identifiers:
+  - lvfs: 634fefb2-7099-4e5c-8b85-bd458132f51e
+    source: https://fwupd.org/lvfs/devices/com.starlabs.adl.horizon
+  aliases:
+  - star-labs/starbook-horizon-coreboot
+- mark: Horizon Plus coreboot
+  name: StarBook Horizon Plus coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.rpl.u
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.rpl.u
+  identifiers:
+  - lvfs: 41627bd8-70a0-490d-b834-5de90ccfb56d
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.rpl.u
+  aliases:
+  - star-labs/starbook-horizon-plus-coreboot
+- mark: MkV coreboot
+  name: StarBook MkV coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.tgl
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.tgl
+  identifiers:
+  - lvfs: 78681eee-2edc-4575-a861-d593f8145ce0
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.tgl
+  aliases:
+  - star-labs/starbook-mkv-coreboot
+- mark: MkVI-AMD coreboot
+  name: StarBook MkVI-AMD coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.cezanne
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.cezanne
+  identifiers:
+  - lvfs: 2ef5db2f-2791-4e62-bd7b-fdb23f83c615
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.cezanne
+  aliases:
+  - star-labs/starbook-mkvi-amd-coreboot
+- mark: MkVI-Intel coreboot
+  name: StarBook MkVI-Intel coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.adl
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.adl
+  identifiers:
+  - lvfs: d86dddc7-8e8e-45b8-a830-d5d602467bcc
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.adl
+  aliases:
+  - star-labs/starbook-mkvi-intel-coreboot
+- mark: MkVII-N coreboot
+  name: StarBook MkVII-N coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.adl.n
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.adl.n
+  identifiers:
+  - lvfs: 231fcee3-2374-416d-8218-088c90199a77
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.adl.n
+  aliases:
+  - star-labs/starbook-mkvii-n-coreboot
+- mark: MkVII-U coreboot
+  name: StarBook MkVII-U coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.mtl
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.mtl
+  identifiers:
+  - lvfs: 85584837-7b03-4b6c-940c-8b6186cbf7a1
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.mtl
+  aliases:
+  - star-labs/starbook-mkvii-u-coreboot
+- mark: MkVIr2-Intel coreboot
+  name: StarBook MkVIr2-Intel coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.rpl
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.rpl
+  identifiers:
+  - lvfs: 6d5381ba-53ea-426e-bf5d-a9c722b1f45f
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starbook.rpl
+  aliases:
+  - star-labs/starbook-mkvir2-intel-coreboot

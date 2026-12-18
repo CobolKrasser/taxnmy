@@ -1,0 +1,37 @@
+key: bush/mytablet
+publisher: archos
+brand: bush
+name: Mytablet
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- bush/mytablet-2
+- archos/bush-mytablet-2
+- bush/bush-mytablet-2
+- bush/mytablet-7
+- archos/bush-mytablet-7
+- bush/bush-mytablet-7
+models:
+- mark: '2'
+  name: Mytablet 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bush/mytablet-2
+  - archos/bush-mytablet-2
+  - bush/bush-mytablet-2
+- mark: '7'
+  name: MyTablet 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bush/mytablet-7
+  - archos/bush-mytablet-7
+  - bush/bush-mytablet-7

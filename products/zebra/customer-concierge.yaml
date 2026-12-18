@@ -1,0 +1,28 @@
+key: zebra/customer-concierge
+publisher: zebra
+name: Customer Concierge
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- zebra/customer-concierge-600
+- zebra/customer-concierge-6000
+models:
+- mark: '600'
+  name: Customer Concierge 600
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zebra/customer-concierge-600
+- mark: '6000'
+  name: Customer Concierge 6000
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zebra/customer-concierge-6000

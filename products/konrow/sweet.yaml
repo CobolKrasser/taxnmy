@@ -1,0 +1,28 @@
+key: konrow/sweet
+publisher: konrow
+name: SWEET
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- konrow/sweet-55
+- konrow/sweet5
+models:
+- mark: '55'
+  name: SWEET_55
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - konrow/sweet-55
+- mark: SWEET5
+  name: SWEET5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - konrow/sweet5

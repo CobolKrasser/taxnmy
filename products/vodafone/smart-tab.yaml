@@ -1,0 +1,28 @@
+key: vodafone/smart-tab
+publisher: vodafone
+name: Smart Tab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- vodafone/smart-tab-4
+- vodafone/smart-tab-n8
+models:
+- mark: '4'
+  name: Smart Tab 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vodafone/smart-tab-4
+- mark: N8
+  name: Smart Tab N8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vodafone/smart-tab-n8

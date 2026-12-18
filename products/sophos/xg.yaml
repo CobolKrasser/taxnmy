@@ -1,0 +1,42 @@
+key: sophos/xg
+publisher: sophos
+name: XG
+kind: device
+source: https://openwrt.org/toh/hwdata/sophos/sophos_xg105_rev_2
+second_source: https://openwrt.org/toh/hwdata/sophos/sophos_xg_125w_rev_2
+versions:
+  source: https://openwrt.org/toh/hwdata/sophos/sophos_xg105_rev_2
+aliases:
+- sophos/xg-105
+- sophos/xg-125w
+- sophos/xg-85w
+- sophos/xg-86
+models:
+- mark: '105'
+  name: XG 105
+  source: https://openwrt.org/toh/hwdata/sophos/sophos_xg105_rev_2
+  versions:
+    source: https://openwrt.org/toh/hwdata/sophos/sophos_xg105_rev_2
+  aliases:
+  - sophos/xg-105
+- mark: 125w
+  name: XG 125w
+  source: https://openwrt.org/toh/hwdata/sophos/sophos_xg_125w_rev_2
+  versions:
+    source: https://openwrt.org/toh/hwdata/sophos/sophos_xg_125w_rev_2
+  aliases:
+  - sophos/xg-125w
+- mark: 85w
+  name: XG 85w
+  source: https://openwrt.org/toh/hwdata/sophos/sophos_xg_85w_rev_1
+  versions:
+    source: https://openwrt.org/toh/hwdata/sophos/sophos_xg_85w_rev_1
+  aliases:
+  - sophos/xg-85w
+- mark: '86'
+  name: XG 86
+  source: https://openwrt.org/toh/hwdata/sophos/sophos_xg_86_rev_1
+  versions:
+    source: https://openwrt.org/toh/hwdata/sophos/sophos_xg_86_rev_1
+  aliases:
+  - sophos/xg-86

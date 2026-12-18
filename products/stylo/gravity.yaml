@@ -1,0 +1,28 @@
+key: stylo/gravity
+publisher: stylo
+name: GRAVITY
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- stylo/gravity-plus-tab-10
+- stylo/gravity-tab-8
+models:
+- mark: PLUS_TAB_10
+  name: GRAVITY_PLUS_TAB_10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - stylo/gravity-plus-tab-10
+- mark: TAB_8
+  name: GRAVITY_TAB_8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - stylo/gravity-tab-8

@@ -1,0 +1,46 @@
+key: cricket-wireless/cricket-icon
+publisher: cricket-wireless
+name: Cricket Icon
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- cricket-wireless/cricket-icon-3
+- cricket-wireless/cricket-icon-4
+- cricket-wireless/cricket-icon-6
+- cricket-wireless/cricket-icon-pro-2026
+models:
+- mark: '3'
+  name: Cricket Icon 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cricket-wireless/cricket-icon-3
+- mark: '4'
+  name: Cricket Icon 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cricket-wireless/cricket-icon-4
+- mark: '6'
+  name: Cricket Icon 6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cricket-wireless/cricket-icon-6
+- mark: Pro - 2026
+  name: Cricket Icon Pro - 2026
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cricket-wireless/cricket-icon-pro-2026

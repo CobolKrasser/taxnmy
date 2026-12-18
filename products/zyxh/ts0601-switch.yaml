@@ -1,0 +1,29 @@
+key: zyxh/ts0601-switch
+publisher: zyxh
+name: TS0601_switch
+kind: device
+source: https://www.zigbee2mqtt.io/devices/TS0601_switch_12.html
+second_source: https://www.zigbee2mqtt.io/devices/TS0601_switch_8.html
+versions:
+  assumed: true
+  listed: https://www.zigbee2mqtt.io/devices/TS0601_switch_12.html
+aliases:
+- zyxh/ts0601-switch-12
+- zyxh/ts0601-switch-8
+models:
+- mark: '12'
+  name: TS0601_switch_12
+  source: https://www.zigbee2mqtt.io/devices/TS0601_switch_12.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0601_switch_12.html
+  aliases:
+  - zyxh/ts0601-switch-12
+- mark: '8'
+  name: TS0601_switch_8
+  source: https://www.zigbee2mqtt.io/devices/TS0601_switch_8.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0601_switch_8.html
+  aliases:
+  - zyxh/ts0601-switch-8

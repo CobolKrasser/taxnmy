@@ -1,0 +1,28 @@
+key: zuum/pad
+publisher: zuum
+name: PAD
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- zuum/pad-kids
+- zuum/pad-lightyear
+models:
+- mark: Kids
+  name: PAD Kids
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/pad-kids
+- mark: Lightyear
+  name: PAD Lightyear
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/pad-lightyear

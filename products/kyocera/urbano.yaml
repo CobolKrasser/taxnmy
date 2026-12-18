@@ -1,0 +1,82 @@
+key: kyocera/urbano
+publisher: kyocera
+name: URBANO
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- kyocera/urbano-l01
+- kyocera/urbano-l02
+- kyocera/urbano-l03
+- kyocera/urbano-progresso
+- kyocera/urbano-v01
+- kyocera/urbano-v02
+- kyocera/urbano-v03
+- kyocera/urbano-v04
+models:
+- mark: L01
+  name: URBANO L01
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/urbano-l01
+- mark: L02
+  name: URBANO L02
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/urbano-l02
+- mark: L03
+  name: URBANO L03
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/urbano-l03
+- mark: PROGRESSO
+  name: URBANO PROGRESSO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/urbano-progresso
+- mark: V01
+  name: URBANO V01
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/urbano-v01
+- mark: V02
+  name: URBANO V02
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/urbano-v02
+- mark: V03
+  name: URBANO V03
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/urbano-v03
+- mark: V04
+  name: URBANO V04
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/urbano-v04

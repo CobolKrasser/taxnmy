@@ -1,0 +1,28 @@
+key: general-mobile/discovery
+publisher: general-mobile
+name: Discovery
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- general-mobile/discovery-air
+- general-mobile/discovery-ii-mini
+models:
+- mark: Air
+  name: Discovery Air
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - general-mobile/discovery-air
+- mark: II Mini
+  name: Discovery II Mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - general-mobile/discovery-ii-mini

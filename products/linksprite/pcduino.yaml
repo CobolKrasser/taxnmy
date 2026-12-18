@@ -1,0 +1,34 @@
+key: linksprite/pcduino
+publisher: linksprite
+name: pcDuino
+kind: device
+source: https://openwrt.org/toh/linksprite/pcduino
+second_source: https://openwrt.org/toh/linksprite/pcduino3
+versions:
+  source: https://openwrt.org/toh/linksprite/pcduino
+aliases:
+- linksprite/pcduino1
+- linksprite/pcduino2
+- linksprite/pcduino3
+models:
+- mark: pcDuino1
+  name: pcDuino1
+  source: https://openwrt.org/toh/linksprite/pcduino
+  versions:
+    source: https://openwrt.org/toh/linksprite/pcduino
+  aliases:
+  - linksprite/pcduino1
+- mark: pcDuino2
+  name: pcDuino2
+  source: https://openwrt.org/toh/linksprite/pcduino
+  versions:
+    source: https://openwrt.org/toh/linksprite/pcduino
+  aliases:
+  - linksprite/pcduino2
+- mark: pcDuino3
+  name: pcDuino3
+  source: https://openwrt.org/toh/linksprite/pcduino3
+  versions:
+    source: https://openwrt.org/toh/linksprite/pcduino3
+  aliases:
+  - linksprite/pcduino3

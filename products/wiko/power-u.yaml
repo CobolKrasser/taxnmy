@@ -1,0 +1,37 @@
+key: wiko/power-u
+publisher: wiko
+name: Power U
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- wiko/power-u10
+- wiko/power-u20
+- wiko/power-u30
+models:
+- mark: U10
+  name: Power U10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/power-u10
+- mark: U20
+  name: Power U20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/power-u20
+- mark: U30
+  name: Power U30
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/power-u30

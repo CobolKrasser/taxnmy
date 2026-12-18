@@ -1,0 +1,29 @@
+key: emerson/rosemount-metran
+publisher: emerson
+name: Rosemount Metran
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- emerson/rosemount-metran-150-pressure-transmitter
+- emerson-process-management/rosemount-metran-150-pressure-transmitter
+- emerson/rosemount-metran-75-pressure-transmitter
+- emerson-process-management/rosemount-metran-75-pressure-transmitter
+models:
+- mark: 150 Pressure Transmitter
+  name: Rosemount Metran 150 Pressure Transmitter
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - emerson/rosemount-metran-150-pressure-transmitter
+  - emerson-process-management/rosemount-metran-150-pressure-transmitter
+- mark: 75 Pressure Transmitter
+  name: Rosemount Metran 75 Pressure Transmitter
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - emerson/rosemount-metran-75-pressure-transmitter
+  - emerson-process-management/rosemount-metran-75-pressure-transmitter

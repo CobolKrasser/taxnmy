@@ -1,0 +1,46 @@
+key: symphony/roar
+publisher: symphony
+name: Roar
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- symphony/roar-a50
+- symphony/roar-v150
+- symphony/roar-v78
+- symphony/roarv95
+models:
+- mark: A50
+  name: Roar A50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - symphony/roar-a50
+- mark: V150
+  name: roar_V150
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - symphony/roar-v150
+- mark: V78
+  name: Roar_V78
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - symphony/roar-v78
+- mark: roarV95
+  name: roarV95
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - symphony/roarv95

@@ -1,0 +1,28 @@
+key: inhand-networks/inrouter
+publisher: inhand-networks
+name: InRouter
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- inhand-networks/inrouter-302
+- inhand-networks/inrouter-615
+models:
+- mark: '302'
+  name: InRouter 302
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:inhandnetworks:inrouter302
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:inhandnetworks:inrouter302&resultsPerPage=1
+  aliases:
+  - inhand-networks/inrouter-302
+- mark: '615'
+  name: InRouter 615
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - inhand-networks/inrouter-615

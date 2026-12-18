@@ -1,0 +1,32 @@
+key: star-labs/starfighter
+publisher: star-labs
+name: StarFighter
+kind: device
+source: https://fwupd.org/lvfs/devices/com.starlabs.starfighter.rpl
+second_source: https://fwupd.org/lvfs/devices/com.starlabs.starfighter.mtl
+versions:
+  source: https://fwupd.org/lvfs/devices/com.starlabs.starfighter.rpl
+aliases:
+- star-labs/starfighter-mki-coreboot
+- star-labs/starfighter-mkii-coreboot
+models:
+- mark: MkI coreboot
+  name: StarFighter MkI coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.starfighter.rpl
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starfighter.rpl
+  identifiers:
+  - lvfs: ac75492e-18ad-477d-a719-710a0ddb6c2c
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starfighter.rpl
+  aliases:
+  - star-labs/starfighter-mki-coreboot
+- mark: MkII coreboot
+  name: StarFighter MkII coreboot
+  source: https://fwupd.org/lvfs/devices/com.starlabs.starfighter.mtl
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starfighter.mtl
+  identifiers:
+  - lvfs: 75b29ff6-e882-41c7-903f-5af89e004113
+    source: https://fwupd.org/lvfs/devices/com.starlabs.starfighter.mtl
+  aliases:
+  - star-labs/starfighter-mkii-coreboot

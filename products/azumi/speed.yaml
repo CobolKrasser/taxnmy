@@ -1,0 +1,37 @@
+key: azumi/speed
+publisher: azumi
+name: Speed
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- azumi/speed-4
+- azumi/speed-5
+- azumi/speed-55
+models:
+- mark: '4'
+  name: Speed 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/speed-4
+- mark: '5'
+  name: Speed 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/speed-5
+- mark: '55'
+  name: Speed 55
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/speed-55

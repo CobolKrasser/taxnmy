@@ -1,0 +1,37 @@
+key: ihunt/s60-discovery
+publisher: ihunt
+name: S60 Discovery
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- ihunt/s60-discovery-2019
+- ihunt/s60-discovery-plus
+- ihunt/s60-discovery-pro-2021
+models:
+- mark: '2019'
+  name: S60_Discovery_2019
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ihunt/s60-discovery-2019
+- mark: Plus
+  name: S60 Discovery Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ihunt/s60-discovery-plus
+- mark: Pro 2021
+  name: S60 Discovery Pro 2021
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ihunt/s60-discovery-pro-2021

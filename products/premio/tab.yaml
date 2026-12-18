@@ -1,0 +1,46 @@
+key: premio/tab
+publisher: premio
+name: TAB
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- premio/tab-7-1
+- premio/tab-8-1
+- premio/tab7
+- premio/tab8
+models:
+- mark: '7_1'
+  name: TAB_7_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - premio/tab-7-1
+- mark: '8.1'
+  name: TAB_8.1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - premio/tab-8-1
+- mark: TAB7
+  name: TAB7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - premio/tab7
+- mark: TAB8
+  name: TAB8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - premio/tab8

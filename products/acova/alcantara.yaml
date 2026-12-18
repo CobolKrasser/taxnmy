@@ -1,0 +1,29 @@
+key: acova/alcantara
+publisher: acova
+name: ALCANTARA
+kind: device
+source: https://www.zigbee2mqtt.io/devices/ALCANTARA2.html
+second_source: https://www.zigbee2mqtt.io/devices/ALCANTARA3.html
+versions:
+  assumed: true
+  listed: https://www.zigbee2mqtt.io/devices/ALCANTARA2.html
+aliases:
+- acova/alcantara2
+- acova/alcantara3
+models:
+- mark: ALCANTARA2
+  name: ALCANTARA2
+  source: https://www.zigbee2mqtt.io/devices/ALCANTARA2.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ALCANTARA2.html
+  aliases:
+  - acova/alcantara2
+- mark: ALCANTARA3
+  name: ALCANTARA3
+  source: https://www.zigbee2mqtt.io/devices/ALCANTARA3.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ALCANTARA3.html
+  aliases:
+  - acova/alcantara3

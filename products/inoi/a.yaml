@@ -1,0 +1,28 @@
+key: inoi/a
+publisher: inoi
+name: A
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- inoi/a35-adventure
+- inoi/a75-elegance
+models:
+- mark: A35 Adventure
+  name: A35 Adventure
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - inoi/a35-adventure
+- mark: A75 Elegance
+  name: A75 Elegance
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - inoi/a75-elegance

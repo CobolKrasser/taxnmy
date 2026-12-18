@@ -1,0 +1,55 @@
+key: wacom/cintiq-pro
+publisher: wacom
+name: Cintiq Pro
+kind: device
+source: https://fwupd.org/lvfs/devices/com.wacom.DTH-172.main.firmware
+second_source: https://fwupd.org/lvfs/devices/com.wacom.DTH-227.main.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.wacom.DTH-172.main.firmware
+aliases:
+- wacom/cintiq-pro-17
+- wacom-technology/cintiq-pro-17
+- wacom/cintiq-pro-22
+- wacom-technology/cintiq-pro-22
+- wacom/cintiq-pro-27
+- wacom-technology/cintiq-pro-27
+models:
+- mark: '17'
+  name: Cintiq Pro 17
+  source: https://fwupd.org/lvfs/devices/com.wacom.DTH-172.main.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTH-172.main.firmware
+  identifiers:
+  - lvfs: 7919fced-aa8c-5582-8986-4d8849ba4c8d
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTH-172.main.firmware
+  - lvfs: df818df7-67b7-5047-a23e-322cbc1ef3bf
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTH-172.scaler.firmware
+  aliases:
+  - wacom/cintiq-pro-17
+  - wacom-technology/cintiq-pro-17
+- mark: '22'
+  name: Cintiq Pro 22
+  source: https://fwupd.org/lvfs/devices/com.wacom.DTH-227.main.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTH-227.main.firmware
+  identifiers:
+  - lvfs: 84ff21d4-9219-5c13-acf2-a74a503604e4
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTH-227.main.firmware
+  - lvfs: 99f428f6-96db-5d80-b64a-17e6c86764ff
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTH-227.scaler.firmware
+  aliases:
+  - wacom/cintiq-pro-22
+  - wacom-technology/cintiq-pro-22
+- mark: '27'
+  name: Cintiq Pro 27
+  source: https://fwupd.org/lvfs/devices/com.wacom.DTH-271.main.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTH-271.main.firmware
+  identifiers:
+  - lvfs: 6495c6bc-bda9-54bc-b89f-f6657c2414f9
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTH-271.main.firmware
+  - lvfs: fbc89165-0eb1-5365-95b4-c9cc76d5ce24
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTH-271.scaler.firmware
+  aliases:
+  - wacom/cintiq-pro-27
+  - wacom-technology/cintiq-pro-27

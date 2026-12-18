@@ -1,0 +1,37 @@
+key: micromax/evok
+publisher: micromax
+name: Evok
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- micromax/evok-dual-note
+- micromax/evok-note
+- micromax/evok-power
+models:
+- mark: DUAL NOTE
+  name: EVOK DUAL NOTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/evok-dual-note
+- mark: Note
+  name: Evok Note
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/evok-note
+- mark: Power
+  name: Evok Power
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/evok-power

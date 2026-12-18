@@ -1,0 +1,48 @@
+key: blaupunkt/sl
+publisher: blaupunkt
+name: SL
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- blaupunkt/sl-01
+- blaupunkt/sl-02
+- blaupunkt/sl-04
+- blaupunkt/sl05
+- blaupunkt/slplus02
+models:
+- mark: '01'
+  name: SL 01
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blaupunkt/sl-01
+- mark: '02'
+  name: SL 02
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blaupunkt/sl-02
+  - blaupunkt/slplus02
+- mark: '04'
+  name: SL 04
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blaupunkt/sl-04
+- mark: SL05
+  name: SL05
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blaupunkt/sl05

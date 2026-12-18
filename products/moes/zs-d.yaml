@@ -1,0 +1,38 @@
+key: moes/zs-d
+publisher: moes
+name: ZS-D
+kind: device
+source: https://www.zigbee2mqtt.io/devices/ZS-D1.html
+second_source: https://www.zigbee2mqtt.io/devices/ZS-D2.html
+versions:
+  assumed: true
+  listed: https://www.zigbee2mqtt.io/devices/ZS-D1.html
+aliases:
+- moes/zs-d1
+- moes/zs-d2
+- moes/zs-d3
+models:
+- mark: D1
+  name: ZS-D1
+  source: https://www.zigbee2mqtt.io/devices/ZS-D1.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ZS-D1.html
+  aliases:
+  - moes/zs-d1
+- mark: D2
+  name: ZS-D2
+  source: https://www.zigbee2mqtt.io/devices/ZS-D2.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ZS-D2.html
+  aliases:
+  - moes/zs-d2
+- mark: D3
+  name: ZS-D3
+  source: https://www.zigbee2mqtt.io/devices/ZS-D3.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/ZS-D3.html
+  aliases:
+  - moes/zs-d3

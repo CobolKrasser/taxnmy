@@ -1,0 +1,39 @@
+key: plaisio/rubik
+publisher: plaisio
+name: Rubik
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- plaisio/rubik-10-iii
+- plaisio/rubik-ii
+- plaisio/rubikii-10
+- plaisio/rubik10-1-ii
+models:
+- mark: 10_III
+  name: Rubik_10_III
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - plaisio/rubik-10-iii
+- mark: II
+  name: Rubik-II
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - plaisio/rubik-ii
+- mark: RubikII 10"
+  name: RubikII 10"
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - plaisio/rubikii-10
+  - plaisio/rubik10-1-ii
