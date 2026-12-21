@@ -1,0 +1,37 @@
+key: sony/bravia-ae
+publisher: sony
+name: BRAVIA AE
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- sony/bravia-ae-m6l
+- sony/bravia-ae2
+- sony/bravia-ae3
+models:
+- mark: M6L
+  name: BRAVIA AE M6L
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/bravia-ae-m6l
+- mark: AE2
+  name: BRAVIA AE2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/bravia-ae2
+- mark: AE3
+  name: BRAVIA AE3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/bravia-ae3

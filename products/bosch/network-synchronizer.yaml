@@ -1,0 +1,25 @@
+key: bosch/network-synchronizer
+publisher: bosch
+name: Network Synchronizer
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-25002
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-25002
+aliases:
+- bosch/network-synchronizer-enterprise
+- bosch/network-synchronizer-standard
+models:
+- mark: Enterprise
+  name: Network Synchronizer Enterprise
+  source: https://www.cve.org/CVERecord?id=CVE-2024-25002
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-25002
+  aliases:
+  - bosch/network-synchronizer-enterprise
+- mark: Standard
+  name: Network Synchronizer Standard
+  source: https://www.cve.org/CVERecord?id=CVE-2024-25002
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-25002
+  aliases:
+  - bosch/network-synchronizer-standard

@@ -1,0 +1,26 @@
+key: arm/neoverse-n
+publisher: arm
+name: Neoverse N
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2025-10263
+second_source: https://www.cve.org/CVERecord?id=CVE-2024-5660
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2025-10263
+aliases:
+- arm/neoverse-n1
+- arm/neoverse-n2
+models:
+- mark: N1
+  name: Neoverse N1
+  source: https://www.cve.org/CVERecord?id=CVE-2025-10263
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-10263
+  aliases:
+  - arm/neoverse-n1
+- mark: N2
+  name: Neoverse N2
+  source: https://www.cve.org/CVERecord?id=CVE-2024-5660
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-5660
+  aliases:
+  - arm/neoverse-n2

@@ -1,0 +1,28 @@
+key: ngm/e
+publisher: ngm
+name: E
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- ngm/e505-plus
+- ngm/e506plus
+models:
+- mark: E505 Plus
+  name: E505 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ngm/e505-plus
+- mark: E506plus
+  name: E506plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ngm/e506plus

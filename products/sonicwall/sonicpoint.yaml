@@ -1,0 +1,26 @@
+key: sonicwall/sonicpoint
+publisher: sonicwall
+name: SonicPoint
+kind: device
+source: https://openwrt.org/toh/hwdata/sonicwall/sonicwall_sonicpoint-ace
+second_source: https://openwrt.org/toh/hwdata/sonicwall/sonicwall_sonicpoint_aci_apl27-0b1
+versions:
+  source: https://openwrt.org/toh/hwdata/sonicwall/sonicwall_sonicpoint-ace
+aliases:
+- sonicwall/sonicpoint-ace-apl26-0ae
+- sonicwall/sonicpoint-aci-apl27-0b1
+models:
+- mark: ACe (APL26-0AE)
+  name: SonicPoint ACe (APL26-0AE)
+  source: https://openwrt.org/toh/hwdata/sonicwall/sonicwall_sonicpoint-ace
+  versions:
+    source: https://openwrt.org/toh/hwdata/sonicwall/sonicwall_sonicpoint-ace
+  aliases:
+  - sonicwall/sonicpoint-ace-apl26-0ae
+- mark: ACi (APL27-0B1)
+  name: SonicPoint ACi (APL27-0B1)
+  source: https://openwrt.org/toh/hwdata/sonicwall/sonicwall_sonicpoint_aci_apl27-0b1
+  versions:
+    source: https://openwrt.org/toh/hwdata/sonicwall/sonicwall_sonicpoint_aci_apl27-0b1
+  aliases:
+  - sonicwall/sonicpoint-aci-apl27-0b1

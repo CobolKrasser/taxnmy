@@ -1,0 +1,56 @@
+key: moxa/oncell
+publisher: moxa
+name: OnCell
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- moxa/oncell-g3110-hsdpa
+- moxa/oncell-g3110-hspa
+- moxa/oncell-g3150-hsdpa
+- moxa/oncell-gateway-models-g3111
+- moxa/oncell-gateway-models-g3151
+- moxa/oncell-gateway-models-g3211
+- moxa/oncell-gateway-models-g3251
+models:
+- mark: G3110-HSDPA
+  name: OnCell G3110-HSDPA
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:oncell_g3110-hsdpa
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:oncell_g3110-hsdpa&resultsPerPage=1
+  aliases:
+  - moxa/oncell-g3110-hsdpa
+- mark: G3110-HSPA
+  name: OnCell G3110-HSPA
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:oncell_g3110-hspa
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:oncell_g3110-hspa&resultsPerPage=1
+  aliases:
+  - moxa/oncell-g3110-hspa
+- mark: G3150-HSDPA
+  name: OnCell G3150-HSDPA
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:oncell_g3150-hsdpa
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:oncell_g3150-hsdpa&resultsPerPage=1
+  aliases:
+  - moxa/oncell-g3150-hsdpa
+- mark: Gateway models G3111
+  name: OnCell Gateway models G3111
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/oncell-gateway-models-g3111
+  - moxa/oncell-gateway-models-g3151
+  - moxa/oncell-gateway-models-g3211
+  - moxa/oncell-gateway-models-g3251

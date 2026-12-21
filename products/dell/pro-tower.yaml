@@ -1,0 +1,73 @@
+key: dell/pro-tower
+publisher: dell
+name: Pro Tower
+kind: device
+source: https://fwupd.org/lvfs/devices/com.dell.uefi02e60b29.firmware
+second_source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+versions:
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi02e60b29.firmware
+aliases:
+- dell/pro-tower-essential-qvt1260
+- dell/pro-slim-essential-qvs1260
+- dell/pro-tower-plus-qbt1250
+- dell/pro-tower-plus-qbt1250-dell-pro-tower-qct1250
+- dell/pro-tower-plus-qbt1250-pro-tower-qct1250
+- dell/pro-tower-qct1250
+- dell/pro-micro-qcm1250
+- dell/pro-slim-qcs1250
+- dell/pro-tower-qct1255
+- dell/pro-micro-qcm1255
+- dell/pro-slim-qcs1255
+models:
+- mark: Essential QVT1260
+  name: Pro Tower Essential QVT1260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi02e60b29.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi02e60b29.firmware
+  identifiers:
+  - lvfs: 02e60b29-9624-45b6-8850-a7736be484de
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi02e60b29.firmware
+  - lvfs: b350e6c8-a5c4-4a26-952f-1f309d08757b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib350e6c8.firmware
+  aliases:
+  - dell/pro-tower-essential-qvt1260
+  - dell/pro-slim-essential-qvs1260
+- mark: Plus QBT1250
+  name: Pro Tower Plus QBT1250
+  source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  aliases:
+  - dell/pro-tower-plus-qbt1250
+  - dell/pro-tower-plus-qbt1250-dell-pro-tower-qct1250
+  - dell/pro-tower-plus-qbt1250-pro-tower-qct1250
+- mark: QCT1250
+  name: Pro Tower QCT1250
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi3490edef.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi3490edef.firmware
+  identifiers:
+  - lvfs: 3490edef-2dc7-4245-8174-8491bc127c8b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi3490edef.firmware
+  - cpe: cpe:2.3:h:dell:pro_tower_qct1250
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:pro_tower_qct1250&resultsPerPage=1
+  aliases:
+  - dell/pro-tower-qct1250
+  - dell/pro-micro-qcm1250
+  - dell/pro-slim-qcs1250
+- mark: QCT1255
+  name: Pro Tower QCT1255
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi8882d275.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8882d275.firmware
+  identifiers:
+  - lvfs: 72aaa44b-328b-4e08-b38b-7055291f044d
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi72aaa44b.firmware
+  - lvfs: 8882d275-cfb3-42da-9015-0bb5ccdfe6cc
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8882d275.firmware
+  - lvfs: f33f748e-258b-4281-bd33-649f37108414
+    source: https://fwupd.org/lvfs/devices/com.dell.uefif33f748e.firmware_2.1.2
+  aliases:
+  - dell/pro-tower-qct1255
+  - dell/pro-micro-qcm1255
+  - dell/pro-slim-qcs1255

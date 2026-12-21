@@ -1,0 +1,200 @@
+key: intel/arc-battlemage
+publisher: intel
+name: Arc Battlemage
+kind: device
+source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
+second_source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.fwcode.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
+aliases:
+- intel/arc-battlemage-b50
+- intel/arc-battlemage-b570
+- intel/arc-battlemage-b580
+- intel/arc-battlemage-b60
+- intel/arc-battlemage-b65
+- intel/arc-battlemage-b70
+models:
+- mark: B50
+  name: Arc Battlemage B50
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
+  identifiers:
+  - lvfs: 0c368909-cf04-582d-a3f1-633cee05a2ba
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwdata.firmware
+  - lvfs: 2ed103ab-1ef4-577e-be9e-2b3071d9de6d
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
+  - lvfs: 4c90bcf4-af0c-53cc-b459-ca0c3158cb00
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwdata.firmware
+  - lvfs: 50f25ec7-8993-5f49-878f-eb81f90a8767
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.intel.ibc.opromcode.firmware
+  - lvfs: 57e40ed0-ab71-54be-8eac-6106bb8f5704
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
+  - lvfs: e74e2f8a-ec9d-5b85-bd63-bae4b2473070
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.intel.ibc.opromdata.firmware
+  - lvfs: eb15b8fb-c2e9-5668-99ef-7b749b4cd89a
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.intel.ibc.opromcode.firmware
+  - lvfs: ebf06010-7c93-5ef0-b73b-6febcb7a95fe
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.intel.ibc.opromdata.firmware
+  aliases:
+  - intel/arc-battlemage-b50
+- mark: B570
+  name: Arc Battlemage B570
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.fwcode.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.fwcode.firmware
+  identifiers:
+  - lvfs: 085c3551-4bc9-5b74-b949-b0e4bf0c900c
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.fwcode.firmware
+  - lvfs: 08ec06fb-f099-5e09-ab65-2f4a893ffe2b
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.fwdata.firmware
+  - lvfs: 0d268407-c789-5f33-9145-41932996a235
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.intel.ibc.opromcode.firmware
+  - lvfs: 2973b012-a097-5daa-8437-5579070c3864
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.intel.ibc.opromdata.firmware
+  - lvfs: 2e53c2ac-73b0-5d4d-9c99-9fff2d444a15
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.fwdata.firmware
+  - lvfs: 31be5459-e6b1-5109-8cb2-e8fe829b41bf
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.intel.ibc.opromdata.firmware
+  - lvfs: 7278589b-3b33-5ef2-8f2c-e309a79e0fe9
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.intel.ibc.opromcode.firmware
+  - lvfs: eee12644-3474-5dcd-a97f-43a0f06a380c
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.fwcode.firmware
+  aliases:
+  - intel/arc-battlemage-b570
+- mark: B580
+  name: Arc Battlemage B580
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.fwcode.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.fwcode.firmware
+  identifiers:
+  - lvfs: 08e5617d-8afe-5114-a885-70cb1a162dcf
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.fwdata.firmware
+  - lvfs: 11045dca-fadd-55fc-bfa5-f984aaae0802
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.intel.ibc.opromcode.firmware
+  - lvfs: 2cf2083c-2906-5d65-acdc-ac29cb04df42
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.intel.ibc.opromdata.firmware
+  - lvfs: 3d59f8fc-ea5f-5660-896c-3c52a3d63184
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.fwdata.firmware
+  - lvfs: 3ef75a3f-7174-5426-a43a-91fd6d2c9b9f
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.intel.ibc.opromcode.firmware
+  - lvfs: 8bc35097-5175-5cb0-a456-c800a5e88519
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.intel.ibc.opromdata.firmware
+  - lvfs: 9c4662c3-c689-5e08-99bc-1be0b245bff1
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.fwcode.firmware
+  - lvfs: c3808bdf-c31b-5c03-905f-6f223848cae0
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.fwcode.firmware
+  aliases:
+  - intel/arc-battlemage-b580
+- mark: B60
+  name: Arc Battlemage B60
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.fwcode.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.fwcode.firmware
+  identifiers:
+  - lvfs: 0a29a691-5386-53bf-97b5-a839896fa2af
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.sparkle.ig50gc-ss4b.fwdata.firmware
+  - lvfs: 0c1d1f60-9458-5fb7-a3d2-9703135e1a78
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.fwdata.firmware
+  - lvfs: 14ef02a7-931e-5168-a3dd-4a03d32c9203
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.fwcode.firmware
+  - lvfs: 2cf95d64-d305-566f-ab8f-71c3d2c6f814
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.sparkle.ig50gc-ss4b.fwdata.firmware
+  - lvfs: 2feb2e8f-71da-5197-bbe8-c0f42236ea82
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.sparkle.ig50gc-ss4w.fwdata.firmware
+  - lvfs: 31df8b14-da0e-544f-adf5-e70c38b72393
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.onix.lumi.fwdata.firmware
+  - lvfs: 3509b989-7ee2-51b1-9463-8bf7bcdd84db
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.asrock.passive.fwdata.firmware
+  - lvfs: 3b595296-b4c6-56cf-9d67-eb24eba7460f
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.intel.ibc.opromdata.firmware
+  - lvfs: 3b689a88-9d7f-5e08-845b-44cb6eca7f8a
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.sparkle.ig50gc-ss4w.fwdata.firmware
+  - lvfs: 68e0c69a-81df-5c28-b84d-f3abd84a2db5
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.asrock.creator.fwdata.firmware
+  - lvfs: 75d7c2af-7c1d-5d2c-8533-1e35a34c3359
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.maxsun.k2btmg4_p5dual_gpu2.fwdata.firmware
+  - lvfs: 80d2f7d1-2ba9-5b49-b84d-81f7aa913faa
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.fwcode.firmware
+  - lvfs: 85637fbc-2983-5788-ac7f-3ded152a020f
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.onix.lumi.fwdata.firmware
+  - lvfs: 8fd515ed-5fcc-5cfb-9a59-e670e659f06a
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.asrock.creator.fwdata.firmware
+  - lvfs: 969d7406-66f5-5fed-8bba-0b43c5304028
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.sparkle.ib50gx2-su2b.fwdata.update.firmware
+  - lvfs: a72cdf59-da1f-57ad-a42a-39283ed11732
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.sparkle.ib50gx2-su2b.fwdata.recovery.firmware
+  - lvfs: a8e19ce5-089f-5969-b8b7-006c7daab9eb
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.maxsun.k2btmg4_p5dual_gpu1.fwdata.firmware
+  - lvfs: c17ad72b-bace-5f82-ba30-b53bc7371069
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.maxsun.k2btmg4_p5dual_gpu1.fwdata.firmware
+  - lvfs: c9c90294-08bd-5b12-b379-5992896664c5
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.fwdata.firmware
+  - lvfs: d2f06b33-d727-56e8-9dc6-a48fed76fac6
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.intel.ibc.opromdata.firmware
+  - lvfs: d42d7bba-034c-5220-9d53-6731360356fd
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.maxsun.k2btmg5_1gpu.fwdata.firmware
+  - lvfs: e4f4ff3b-6fa1-5e60-a9d9-ae20439afeae
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.maxsun.k2btmg5_1gpu.fwdata.firmware
+  - lvfs: e70fe1ae-5789-56d8-b859-46be927c7c59
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.intel.ibc.opromcode.firmware
+  - lvfs: e9bc7f34-18cd-5473-a2ee-04337b9c7ec0
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.intel.ibc.opromcode.firmware
+  - lvfs: edf5b9ec-f283-52dc-b38a-6dbd9f9f493e
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.asrock.passive.fwdata.firmware
+  - lvfs: f2246380-ef7f-5b5d-9bc8-b158df998c59
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.maxsun.k2btmg4_p5dual_gpu2.fwdata.firmware
+  aliases:
+  - intel/arc-battlemage-b60
+- mark: B65
+  name: Arc Battlemage B65
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b65.intel.ibc.fwcode.update.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b65.intel.ibc.fwcode.update.firmware
+  identifiers:
+  - lvfs: 360572a2-9683-51f0-86e2-d5d96dce39c4
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b65.intel.ibc.fwcode.update.firmware
+  - lvfs: 01e346f2-2a19-52a7-bcc1-1808a40f67a1
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b65.asrock.creator.fwdata.update.firmware
+  - lvfs: 24fa9dc9-c6fb-5b79-bfd5-05c615ff04f1
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b65.intel.ibc.fwcode.recovery.firmware
+  - lvfs: 72e1abea-dc91-5b07-8618-29ca23625fc2
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b65.asrock.creator.fwdata.recovery.firmware
+  - lvfs: da9496a0-e894-5538-9428-89629448b21c
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b65.intel.ibc.opromcode.recovery.firmware
+  - lvfs: f324cc79-a98f-539a-9ac4-90ae388b3056
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b65.intel.ibc.opromcode.update.firmware
+  aliases:
+  - intel/arc-battlemage-b65
+- mark: B70
+  name: Arc Battlemage B70
+  source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.fwcode.update.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.fwcode.update.firmware
+  identifiers:
+  - lvfs: eb0805bf-ba03-57d4-a2d8-017517b22058
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.fwcode.update.firmware
+  - lvfs: 34751024-2173-50f5-a719-2a7dfe9e7def
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.fwcode.recovery.firmware
+  - lvfs: 788c6c6e-fd75-5737-9fe7-e571ec0086c7
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.opromdata.recovery.firmware
+  - lvfs: 840e4374-e5e1-5228-84a7-ba0a45a8b53d
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.fwdata.recovery.firmware
+  - lvfs: 8447e558-fbae-5bb7-90d1-5e43f28f33af
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.opromdata.update.firmware
+  - lvfs: 91d3830f-49b4-52dd-ab8b-2284499a86d0
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c31.asrock.creator.fwdata.recovery.firmware
+  - lvfs: aa8dcf31-8aa5-55de-8d3e-96a02b545ded
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c31.sparkle.ib70ga-sv4b.fwdata.update.firmware
+  - lvfs: b9ea3ae0-8038-5766-9445-cf821ccfc05a
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.fwdata.update.firmware
+  - lvfs: c421fd4a-289f-5862-a9e6-9db01b24b1d5
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.opromcode.recovery.firmware
+  - lvfs: d46ce660-5eb9-537a-8769-96a5615f0791
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c31.asrock.creator.fwdata.update.firmware
+  - lvfs: fa1ccd2e-a628-544c-9460-559353685921
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c31.sparkle.ib70ga-sv4b.fwdata.recovery.firmware
+  - lvfs: fec7a573-8677-5466-9fbb-938839db90be
+    source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.opromcode.update.firmware
+  aliases:
+  - intel/arc-battlemage-b70

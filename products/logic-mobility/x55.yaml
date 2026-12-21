@@ -1,0 +1,28 @@
+key: logic-mobility/x55
+publisher: logic-mobility
+name: X55
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- logic-mobility/x55-plus-b125
+- logic-mobility/x55-plus-b18
+models:
+- mark: PLUS_B125
+  name: X55_PLUS_B125
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logic-mobility/x55-plus-b125
+- mark: PLUS_B18
+  name: X55_PLUS_B18
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logic-mobility/x55-plus-b18

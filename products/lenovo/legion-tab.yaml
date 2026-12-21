@@ -9,3 +9,34 @@ versions:
 aliases:
 - lenovo/legion-tab-tb320fc
 - lenovo/legion-tab-y700
+- lenovo/legion-tab-8-8-3
+- lenovo/legion-tab-8-8-3-tb321fu
+- lenovo/legion-tab-8-8-tb321fu
+- lenovo/legion-tab-tb321fu
+- lenovo/legion-tab-8-8-5
+models:
+- mark: 1st gen
+  name: Legion Tab (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: (8.8'',3)
+  name: Legion Tab (8.8'',3)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/legion-tab-8-8-3
+  - lenovo/legion-tab-8-8-3-tb321fu
+  - lenovo/legion-tab-8-8-tb321fu
+  - lenovo/legion-tab-tb321fu
+- mark: (8.8",5)
+  name: Legion Tab (8.8",5)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/legion-tab-8-8-5

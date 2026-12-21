@@ -1,0 +1,39 @@
+key: johnson-controls/quantum-hd-unity
+publisher: johnson-controls
+name: Quantum HD Unity
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- johnson-controls/quantum-hd-unity-acuair-control-panels
+- johnson-controls/quantum-hd-unity-compressor-control-panels
+- johnson-controls/quantum-hd-unity-condenser-vessel-control-panels
+- johnson-controls/quantum-hd-unity-engine-room-control-panels
+- johnson-controls/quantum-hd-unity-evaporator-control-panels
+- johnson-controls/quantum-hd-unity-interface-control-panels
+models:
+- mark: AcuAir control panels
+  name: Quantum HD Unity AcuAir control panels
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - johnson-controls/quantum-hd-unity-acuair-control-panels
+- mark: Compressor control panels
+  name: Quantum HD Unity Compressor control panels
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - johnson-controls/quantum-hd-unity-compressor-control-panels
+- mark: Condenser/Vessel control panels
+  name: Quantum HD Unity Condenser/Vessel control panels
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - johnson-controls/quantum-hd-unity-condenser-vessel-control-panels
+  - johnson-controls/quantum-hd-unity-engine-room-control-panels
+  - johnson-controls/quantum-hd-unity-evaporator-control-panels
+  - johnson-controls/quantum-hd-unity-interface-control-panels

@@ -1,0 +1,46 @@
+key: atozee/cp
+publisher: atozee
+name: CP
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- atozee/cp10-pro
+- atozee/cp20-gold
+- atozee/cp20-max
+- atozee/cp20-pro
+models:
+- mark: CP10_Pro
+  name: CP10_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - atozee/cp10-pro
+- mark: CP20_GOLD
+  name: CP20_GOLD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - atozee/cp20-gold
+- mark: CP20_MAX
+  name: CP20_MAX
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - atozee/cp20-max
+- mark: CP20_PRO
+  name: CP20_PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - atozee/cp20-pro

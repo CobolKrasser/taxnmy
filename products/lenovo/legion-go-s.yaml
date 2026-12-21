@@ -1,0 +1,32 @@
+key: lenovo/legion-go-s
+publisher: lenovo
+name: Legion Go S
+kind: device
+source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8APU1.BIOS.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8ARP1.BIOS.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8APU1.BIOS.firmware
+aliases:
+- lenovo/legion-go-s-8apu1
+- lenovo/legion-go-s-8arp1
+models:
+- mark: 8APU1
+  name: Legion Go S 8APU1
+  source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8APU1.BIOS.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8APU1.BIOS.firmware
+  identifiers:
+  - lvfs: 3a30c6b4-208f-2382-2481-8a7b5fa77f7e
+    source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8APU1.BIOS.firmware
+  aliases:
+  - lenovo/legion-go-s-8apu1
+- mark: 8ARP1
+  name: Legion Go S 8ARP1
+  source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8ARP1.BIOS.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8ARP1.BIOS.firmware
+  identifiers:
+  - lvfs: 36a4e61a-b574-4c07-b1e1-761f40d358ce
+    source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8ARP1.BIOS.firmware
+  aliases:
+  - lenovo/legion-go-s-8arp1

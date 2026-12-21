@@ -1,0 +1,28 @@
+key: caixun/apollo-premium
+publisher: caixun
+name: Apollo Premium
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- caixun/apollo-premium-tv
+- caixun/apollo-premium4k-tv
+models:
+- mark: TV
+  name: Apollo Premium TV
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - caixun/apollo-premium-tv
+- mark: Premium4K TV
+  name: Apollo Premium4K TV
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - caixun/apollo-premium4k-tv

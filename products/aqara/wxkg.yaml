@@ -1,0 +1,47 @@
+key: aqara/wxkg
+publisher: aqara
+name: WXKG
+kind: device
+source: https://www.zigbee2mqtt.io/devices/WXKG02LM_rev1.html
+second_source: https://www.zigbee2mqtt.io/devices/WXKG02LM_rev2.html
+versions:
+  assumed: true
+  listed: https://www.zigbee2mqtt.io/devices/WXKG02LM_rev1.html
+aliases:
+- aqara/wxkg02lm-rev1
+- aqara/wxkg02lm-rev2
+- aqara/wxkg03lm-rev1
+- aqara/wxkg03lm-rev2
+models:
+- mark: WXKG02LM_rev1
+  name: WXKG02LM_rev1
+  source: https://www.zigbee2mqtt.io/devices/WXKG02LM_rev1.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG02LM_rev1.html
+  aliases:
+  - aqara/wxkg02lm-rev1
+- mark: WXKG02LM_rev2
+  name: WXKG02LM_rev2
+  source: https://www.zigbee2mqtt.io/devices/WXKG02LM_rev2.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG02LM_rev2.html
+  aliases:
+  - aqara/wxkg02lm-rev2
+- mark: WXKG03LM_rev1
+  name: WXKG03LM_rev1
+  source: https://www.zigbee2mqtt.io/devices/WXKG03LM_rev1.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG03LM_rev1.html
+  aliases:
+  - aqara/wxkg03lm-rev1
+- mark: WXKG03LM_rev2
+  name: WXKG03LM_rev2
+  source: https://www.zigbee2mqtt.io/devices/WXKG03LM_rev2.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG03LM_rev2.html
+  aliases:
+  - aqara/wxkg03lm-rev2

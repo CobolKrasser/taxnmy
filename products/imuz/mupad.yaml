@@ -1,0 +1,55 @@
+key: imuz/mupad
+publisher: imuz
+name: muPAD
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- imuz/mupad-k10
+- imuz/mupad-l10
+- imuz/mupad102
+- imuz/mupad104
+- imuz/mupadt7
+models:
+- mark: K10
+  name: muPAD_K10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - imuz/mupad-k10
+- mark: L10
+  name: muPAD L10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - imuz/mupad-l10
+- mark: muPAD102
+  name: muPAD102
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - imuz/mupad102
+- mark: muPAD104
+  name: muPAD104
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - imuz/mupad104
+- mark: muPADT7
+  name: muPADT7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - imuz/mupadt7

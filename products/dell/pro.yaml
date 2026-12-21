@@ -1,0 +1,243 @@
+key: dell/pro
+publisher: dell
+name: Pro
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+second_source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+aliases:
+- dell/pro-13-plus-pb13255
+- dell/pro-14-plus-pb14255
+- dell/pro-16-plus-pb16255
+- dell/pro-13-premium-pa13250
+- dell/pro-14-essential-pv14250
+- dell/pro-14-essential-pv14255
+- dell/pro-14-pc14250
+- dell/pro-16-pc16250
+- dell/pro-laptop-pc14250
+- dell/pro-14-pc14255
+- dell/pro-16-pc16255
+- dell/pc14255
+- dell/pro-14-plus-pb14250
+- dell/pro-16-plus-pb16250
+- dell/pro-13-plus-pb13250
+- dell/pro-14-premium-pa14250
+- dell/pro-14-premium-pa14260
+- dell/pro-15-essential-pv15255
+- dell/pro-24-all-in-one-plus-qb24250
+- dell/pro-24-all-in-one-plus-dell-pro-24-all-in-one
+- dell/pro-24-all-in-one-qc24251
+- dell/pro-24-all-in-one-qc24251-china-hdd-protection
+- dell/pro-3-14-p314260
+- dell/pro-3-16-p316260
+- dell/pro-5-14-p514260
+- dell/pro-5-16-p516260
+- dell/pro-5-micro-p5m1260
+- dell/pro-essential-15-pv15260
+- dell/pro-p51x265
+- dell/pro-p31x265
+- dell/pro-pv15265
+- dell/pro-slim-plus-qbs1250
+- dell/pro-slim-plus-qbs1250-dell-pro-slim-qcs1250
+- dell/pro-slim-plus-qbs1250-pro-slim-qcs1250
+models:
+- mark: 13 Plus PB13255
+  name: Pro 13 Plus PB13255
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi002e46e7.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi002e46e7.firmware
+  identifiers:
+  - lvfs: 002e46e7-009b-4f49-00f0-6a2f00617eaa
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi002e46e7.firmware
+  - lvfs: 6c3facb4-990a-4621-b904-0002a8398fb0
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6c3facb4.firmware
+  aliases:
+  - dell/pro-13-plus-pb13255
+  - dell/pro-14-plus-pb14255
+  - dell/pro-16-plus-pb16255
+- mark: 13 Premium PA13250
+  name: Pro 13 Premium PA13250
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/pro-13-premium-pa13250
+- mark: 14 Essential PV14250
+  name: Pro 14 Essential PV14250
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/pro-14-essential-pv14250
+- mark: 14 Essential PV14255
+  name: Pro 14 Essential PV14255
+  source: https://fwupd.org/lvfs/devices/com.dell.uefid2c6a308c.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid2c6a308c.firmware
+  identifiers:
+  - lvfs: 2c6a308c-f018-44a5-72be-6748a86420e0
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid2c6a308c.firmware
+  - lvfs: cb46a21a-94c0-3200-219f-4495c6633315
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidcb46a21a.firmware
+  aliases:
+  - dell/pro-14-essential-pv14255
+- mark: 14 PC14250
+  name: Pro 14 PC14250
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi9a5670e3.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi9a5670e3.firmware
+  identifiers:
+  - lvfs: 9a5670e3-f05e-45be-a427-626fc54bc958
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi9a5670e3.firmware
+  - lvfs: ab2318e5-9818-4e09-be5c-82e29b7401a8
+    source: https://fwupd.org/lvfs/devices/com.dell.uefiab2318e5.firmware
+  - cpe: cpe:2.3:h:dell:pro_14_pc14250
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:pro_14_pc14250&resultsPerPage=1
+  aliases:
+  - dell/pro-14-pc14250
+  - dell/pro-16-pc16250
+  - dell/pro-laptop-pc14250
+- mark: 14 PC14255
+  name: Pro 14 PC14255
+  source: https://fwupd.org/lvfs/devices/com.dell.uefid25c2263.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid25c2263.firmware
+  identifiers:
+  - lvfs: d25c2263-5073-41bc-8b29-2f3fed3ea1a1
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid25c2263.firmware
+  - lvfs: 700241c9-fcf0-44bc-aa7d-16e484d65848
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi700241c9.firmware
+  aliases:
+  - dell/pro-14-pc14255
+  - dell/pro-16-pc16255
+  - dell/pc14255
+- mark: 14 Plus PB14250
+  name: Pro 14 Plus PB14250
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi6f7e3aed.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6f7e3aed.firmware
+  identifiers:
+  - lvfs: 6f7e3aed-fd32-42fb-a3ad-74189864a599
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6f7e3aed.firmware
+  - lvfs: 6e5267a0-fbe0-49e7-a1ca-759e5068150b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6e5267a0.firmware
+  - cpe: cpe:2.3:h:dell:pro_14_plus_pb14250
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:pro_14_plus_pb14250&resultsPerPage=1
+  aliases:
+  - dell/pro-14-plus-pb14250
+  - dell/pro-16-plus-pb16250
+  - dell/pro-13-plus-pb13250
+- mark: 14 Premium PA14250
+  name: Pro 14 Premium PA14250
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/pro-14-premium-pa14250
+- mark: 14 Premium PA14260
+  name: Pro 14 Premium PA14260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefib7ee91ad.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib7ee91ad.firmware
+  identifiers:
+  - lvfs: b7ee91ad-c3fe-4332-89b2-7b7bd08c8ed0
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib7ee91ad.firmware
+  aliases:
+  - dell/pro-14-premium-pa14260
+- mark: 15 Essential PV15255
+  name: Pro 15 Essential PV15255
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi989fc8aa.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi989fc8aa.firmware
+  identifiers:
+  - lvfs: 989fc8aa-f24c-4e32-9a68-10b732a912da
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi989fc8aa.firmware
+  aliases:
+  - dell/pro-15-essential-pv15255
+- mark: 24 All-in-One Plus QB24250
+  name: Pro 24 All-in-One Plus QB24250
+  source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  aliases:
+  - dell/pro-24-all-in-one-plus-qb24250
+  - dell/pro-24-all-in-one-plus-dell-pro-24-all-in-one
+- mark: 24 All-in-One QC24251
+  name: Pro 24 All-in-One QC24251
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi0c3b3fc3.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi0c3b3fc3.firmware
+  identifiers:
+  - lvfs: 0c3b3fc3-e083-40de-9439-06ad06f27328
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi0c3b3fc3.firmware
+  - lvfs: 089fc445-825f-4c1e-ba19-b121430dcf3c
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi089fc445.firmware
+  aliases:
+  - dell/pro-24-all-in-one-qc24251
+  - dell/pro-24-all-in-one-qc24251-china-hdd-protection
+- mark: 3 14 P314260
+  name: Pro 3 14 P314260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi104ae1b7.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi104ae1b7.firmware
+  identifiers:
+  - lvfs: 104ae1b7-9984-4702-b65a-22223271da94
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi104ae1b7.firmware
+  aliases:
+  - dell/pro-3-14-p314260
+  - dell/pro-3-16-p316260
+  - dell/pro-5-14-p514260
+  - dell/pro-5-16-p516260
+- mark: 5 Micro P5M1260
+  name: Pro 5 Micro P5M1260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie8730f7c.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie8730f7c.firmware
+  identifiers:
+  - lvfs: e8730f7c-d3c4-40a9-9474-667fbf0fdfac
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie8730f7c.firmware
+  aliases:
+  - dell/pro-5-micro-p5m1260
+- mark: Essential 15 PV15260
+  name: Pro Essential 15 PV15260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefib320d0c9.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib320d0c9.firmware
+  identifiers:
+  - lvfs: b320d0c9-fd12-571c-8189-5bafc4b93bc5
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib320d0c9.firmware
+  aliases:
+  - dell/pro-essential-15-pv15260
+- mark: P51x265
+  name: Pro P51x265
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi1d07da58.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1d07da58.firmware
+  identifiers:
+  - lvfs: 1d07da58-67e1-4feb-a74c-50ffb7a70776
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1d07da58.firmware
+  - lvfs: 88da1989-f1f4-4c86-81d7-72e4565c8c46
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi88da1989.firmware
+  aliases:
+  - dell/pro-p51x265
+  - dell/pro-p31x265
+- mark: PV15265
+  name: Pro_PV15265
+  source: https://fwupd.org/lvfs/devices/com.dell.uefiafccc088.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefiafccc088.firmware
+  identifiers:
+  - lvfs: afccc088-0349-453d-b3b0-c323a2f4fcca
+    source: https://fwupd.org/lvfs/devices/com.dell.uefiafccc088.firmware
+  aliases:
+  - dell/pro-pv15265
+- mark: Slim Plus QBS1250
+  name: Pro Slim Plus QBS1250
+  source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  aliases:
+  - dell/pro-slim-plus-qbs1250
+  - dell/pro-slim-plus-qbs1250-dell-pro-slim-qcs1250
+  - dell/pro-slim-plus-qbs1250-pro-slim-qcs1250

@@ -1,0 +1,55 @@
+key: becton-dickinson-and-company-bd/bd-pyxis-anesthesia
+publisher: becton-dickinson-and-company-bd
+name: BD Pyxis Anesthesia
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- becton-dickinson-and-company-bd/bd-pyxis-anesthesia-es
+- becton-dickinson-and-company-bd/bd-pyxis-anesthesia-station-4000
+- becton-dickinson-and-company-bd/bd-pyxis-anesthesia-station-es
+- becton-dickinson-and-company-bd/bd-pyxis-anesthesia-system-3500
+- becton-dickinson-and-company-bd/bd-pyxis-anesthesia-system-4000
+models:
+- mark: ES
+  name: BD Pyxis Anesthesia ES
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - becton-dickinson-and-company-bd/bd-pyxis-anesthesia-es
+- mark: Station 4000
+  name: BD Pyxis Anesthesia Station 4000
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:bd:pyxis_anesthesia_station_4000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:bd:pyxis_anesthesia_station_4000&resultsPerPage=1
+  aliases:
+  - becton-dickinson-and-company-bd/bd-pyxis-anesthesia-station-4000
+- mark: Station ES
+  name: BD Pyxis Anesthesia Station ES
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:bd:pyxis_anesthesia_station_es
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:bd:pyxis_anesthesia_station_es&resultsPerPage=1
+  aliases:
+  - becton-dickinson-and-company-bd/bd-pyxis-anesthesia-station-es
+- mark: System 3500
+  name: BD Pyxis Anesthesia System 3500
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - becton-dickinson-and-company-bd/bd-pyxis-anesthesia-system-3500
+- mark: System 4000
+  name: BD Pyxis Anesthesia System 4000
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - becton-dickinson-and-company-bd/bd-pyxis-anesthesia-system-4000

@@ -1,0 +1,46 @@
+key: hotwav/x
+publisher: hotwav
+name: X
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- hotwav/x100-gt
+- hotwav/x100-mecha
+- hotwav/x100-se
+- hotwav/x26-ultra
+models:
+- mark: X100 GT
+  name: X100 GT
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/x100-gt
+- mark: X100 Mecha
+  name: X100 Mecha
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/x100-mecha
+- mark: X100 SE
+  name: X100 SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/x100-se
+- mark: X26 Ultra
+  name: X26 Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/x26-ultra

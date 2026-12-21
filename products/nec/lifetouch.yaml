@@ -1,0 +1,66 @@
+key: nec/lifetouch
+publisher: nec
+name: LifeTouch
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- nec/lifetouch-b
+- nec/lifetouch-l
+- nec/lifetouch-l-d000-000035-001
+- nec/lifetouch-note
+- nec/lifetouch-s
+- nec/lifetouch-w
+- nec/lifetouch-l-d000-000035-002
+models:
+- mark: B
+  name: LifeTouch B
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/lifetouch-b
+- mark: L
+  name: LifeTouch L
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/lifetouch-l
+  - nec/lifetouch-l-d000-000035-002
+- mark: L D000-000035-001
+  name: LifeTouch L D000-000035-001
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/lifetouch-l-d000-000035-001
+- mark: Note
+  name: LifeTouch Note
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/lifetouch-note
+- mark: S
+  name: LifeTouch S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/lifetouch-s
+- mark: W
+  name: LifeTouch W
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/lifetouch-w

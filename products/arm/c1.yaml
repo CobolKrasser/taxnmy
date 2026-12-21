@@ -1,0 +1,25 @@
+key: arm/c1
+publisher: arm
+name: C1
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-7881
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-7881
+aliases:
+- arm/c1-premium
+- arm/c1-ultra
+models:
+- mark: Premium
+  name: C1-Premium
+  source: https://www.cve.org/CVERecord?id=CVE-2024-7881
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-7881
+  aliases:
+  - arm/c1-premium
+- mark: Ultra
+  name: C1-Ultra
+  source: https://www.cve.org/CVERecord?id=CVE-2024-7881
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-7881
+  aliases:
+  - arm/c1-ultra

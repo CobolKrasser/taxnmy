@@ -1,0 +1,34 @@
+key: fortinet/fortiwifi
+publisher: fortinet
+name: FortiWifi
+kind: device
+source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortiwifi_30e
+second_source: https://openwrt.org/toh/fortinet/fortinet_fortiwifi_50e-2r
+versions:
+  source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortiwifi_30e
+aliases:
+- fortinet/fortiwifi-30e-fwf-30e
+- fortinet/fortiwifi-50e-2r
+- fortinet/fortiwifi-51e
+models:
+- mark: 30E (FWF-30E)
+  name: FortiWifi 30E (FWF-30E)
+  source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortiwifi_30e
+  versions:
+    source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortiwifi_30e
+  aliases:
+  - fortinet/fortiwifi-30e-fwf-30e
+- mark: 50E-2R
+  name: FortiWifi 50E-2R
+  source: https://openwrt.org/toh/fortinet/fortinet_fortiwifi_50e-2r
+  versions:
+    source: https://openwrt.org/toh/fortinet/fortinet_fortiwifi_50e-2r
+  aliases:
+  - fortinet/fortiwifi-50e-2r
+- mark: 51E
+  name: FortiWifi 51E
+  source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortiwifi_51e
+  versions:
+    source: https://openwrt.org/toh/hwdata/fortinet/fortinet_fortiwifi_51e
+  aliases:
+  - fortinet/fortiwifi-51e

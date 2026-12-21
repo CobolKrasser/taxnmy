@@ -1,0 +1,84 @@
+key: x-tigi/hope
+publisher: x-tigi
+name: Hope
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- x-tigi/hope10-mate
+- x-tigi/hope10-plus
+- x-tigi/hope10pro
+- x-tigi/hope10-pro
+- x-tigi/hope7-mate
+- x-tigi/hope7-max
+- x-tigi/hope7-plus
+- x-tigi/hope7-pro
+- x-tigi/hope8-mate
+models:
+- mark: Hope10_Mate
+  name: Hope10_Mate
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/hope10-mate
+- mark: Hope10_Plus
+  name: Hope10_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/hope10-plus
+- mark: Hope10Pro
+  name: Hope10Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/hope10pro
+  - x-tigi/hope10-pro
+- mark: Hope7_Mate
+  name: Hope7_Mate
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/hope7-mate
+- mark: Hope7_Max
+  name: Hope7_Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/hope7-max
+- mark: Hope7_Plus
+  name: Hope7_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/hope7-plus
+- mark: Hope7_Pro
+  name: Hope7_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/hope7-pro
+- mark: Hope8_Mate
+  name: Hope8_Mate
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/hope8-mate

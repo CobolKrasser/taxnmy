@@ -1,0 +1,37 @@
+key: vgo-tel/venture
+publisher: vgo-tel
+name: Venture
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- vgo-tel/venture-v12
+- vgo-tel/venture-v8
+- vgo-tel/venturev10
+models:
+- mark: V12
+  name: VENTURE V12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vgo-tel/venture-v12
+- mark: V8
+  name: Venture V8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vgo-tel/venture-v8
+- mark: VentureV10
+  name: VentureV10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vgo-tel/venturev10

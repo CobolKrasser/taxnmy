@@ -1,0 +1,46 @@
+key: fcnt/arrows-alpha
+publisher: fcnt
+name: arrows Alpha
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- fcnt/arrows-alpha-f-51f
+- fcnt/arrows-alpha-m08
+- fcnt/arrows-alpha2-f-51g
+- fcnt/arrows-alpha2-m10
+models:
+- mark: F-51F
+  name: arrows Alpha F-51F
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fcnt/arrows-alpha-f-51f
+- mark: M08
+  name: arrows Alpha M08
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fcnt/arrows-alpha-m08
+- mark: Alpha2 F-51G
+  name: arrows Alpha2 F-51G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fcnt/arrows-alpha2-f-51g
+- mark: Alpha2 M10
+  name: arrows Alpha2 M10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fcnt/arrows-alpha2-m10

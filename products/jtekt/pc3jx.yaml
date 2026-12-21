@@ -1,0 +1,25 @@
+key: jtekt/pc3jx
+publisher: jtekt
+name: PC3JX
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- jtekt/pc3jx-d-type-tcc-6902
+- jtekt/pc3jx-type-tcc-6901
+models:
+- mark: D Type=TCC-6902
+  name: PC3JX-D Type=TCC-6902
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - jtekt/pc3jx-d-type-tcc-6902
+- mark: Type=TCC-6901
+  name: PC3JX Type=TCC-6901
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - jtekt/pc3jx-type-tcc-6901
