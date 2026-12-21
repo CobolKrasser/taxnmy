@@ -1,0 +1,110 @@
+key: lenovo/thinkbook
+publisher: lenovo
+name: ThinkBook
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+aliases:
+- lenovo/thinkbook-13s-g4-arb
+- lenovo/thinkbook-13s-g4-arb-bios
+- lenovo/thinkbook-13s-g4-iap
+- lenovo/thinkbook-13s-g4-iap-bios
+- lenovo/thinkbook-13x-g2-iap
+- lenovo/thinkbook-13x-g2-iap-laptop-bios
+- lenovo/thinkbook-14-g6-abp
+- lenovo/thinkbook-14-g6-abp-bios
+- lenovo/thinkbook-14-g6-irl
+- lenovo/thinkbook-14-g6-irl-bios
+- lenovo/thinkbook-16-g6-abp
+- lenovo/thinkbook-16-g6-abp-bios
+- lenovo/thinkbook-16-g6-irl
+- lenovo/thinkbook-16-g6-irl-bios
+- lenovo/thinkbook-16p-g5-irx
+- lenovo/thinkbook-16p-g5-irx-bios
+- lenovo/thinkbook-16p-g6-adr
+- lenovo/thinkbook-16p-g6-adr-bios
+- lenovo/thinkbook-16p-g6-iax
+- lenovo/thinkbook-16p-g6-iax-bios
+models:
+- mark: 13s G4 ARB
+  name: ThinkBook 13s G4 ARB
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/thinkbook-13s-g4-arb
+  - lenovo/thinkbook-13s-g4-arb-bios
+- mark: 13s G4 IAP
+  name: ThinkBook 13s G4 IAP
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/thinkbook-13s-g4-iap
+  - lenovo/thinkbook-13s-g4-iap-bios
+- mark: 13x G2 IAP
+  name: ThinkBook 13x G2 IAP
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/thinkbook-13x-g2-iap
+  - lenovo/thinkbook-13x-g2-iap-laptop-bios
+- mark: 14 G6 ABP
+  name: ThinkBook 14 G6 ABP
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/thinkbook-14-g6-abp
+  - lenovo/thinkbook-14-g6-abp-bios
+- mark: 14 G6 IRL
+  name: ThinkBook 14 G6 IRL
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/thinkbook-14-g6-irl
+  - lenovo/thinkbook-14-g6-irl-bios
+- mark: 16 G6 ABP
+  name: ThinkBook 16 G6 ABP
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/thinkbook-16-g6-abp
+  - lenovo/thinkbook-16-g6-abp-bios
+- mark: 16 G6 IRL
+  name: ThinkBook 16 G6 IRL
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/thinkbook-16-g6-irl
+  - lenovo/thinkbook-16-g6-irl-bios
+- mark: 16p G5 IRX
+  name: ThinkBook 16p G5 IRX
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  aliases:
+  - lenovo/thinkbook-16p-g5-irx
+  - lenovo/thinkbook-16p-g5-irx-bios
+- mark: 16p G6 ADR
+  name: ThinkBook 16p G6 ADR
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  aliases:
+  - lenovo/thinkbook-16p-g6-adr
+  - lenovo/thinkbook-16p-g6-adr-bios
+- mark: 16p G6 IAX
+  name: ThinkBook 16p G6 IAX
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  aliases:
+  - lenovo/thinkbook-16p-g6-iax
+  - lenovo/thinkbook-16p-g6-iax-bios

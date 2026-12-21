@@ -1,0 +1,33 @@
+key: systemk/nvr
+publisher: systemk
+name: NVR
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- systemk/nvr-504
+- systemk/nvr-508
+- systemk/nvr-516
+models:
+- mark: '504'
+  name: NVR 504
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - systemk/nvr-504
+- mark: '508'
+  name: NVR 508
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - systemk/nvr-508
+- mark: '516'
+  name: NVR 516
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - systemk/nvr-516

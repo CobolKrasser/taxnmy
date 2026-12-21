@@ -1,0 +1,741 @@
+key: dell/optiplex
+publisher: dell
+name: OptiPlex
+kind: device
+source: https://fwupd.org/lvfs/devices/com.dell.uefibdaa7a9d.firmware
+second_source: https://fwupd.org/lvfs/devices/com.dell.uefi5a8604b3.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.dell.uefibdaa7a9d.firmware
+aliases:
+- dell/optiplex-3000
+- dell/optiplex-3000-china-hdd-protection
+- dell/optiplex-3000-thin-client
+- dell/optiplex-3040
+- dell/optiplex-3050
+- dell/optiplex-3050-aio
+- dell/optiplex-3050-aio-china-hdd-protection
+- dell/optiplex-3060
+- dell/optiplex-3060-hdp
+- dell/optiplex-3070
+- dell/optiplex-3080
+- dell/optiplex-3080-hdp
+- dell/optiplex-3090
+- dell/optiplex-3090-hdp
+- dell/optiplex-3090-uff
+- dell/optiplex-3090-ultra
+- dell/optiplex-3090-uff-china-hdd-protection
+- dell/optiplex-3240-aio
+- dell/optiplex-3280-aio
+- dell/optiplex-3280-aio-china-hdd-protection
+- dell/optiplex-5000
+- dell/optiplex-5000-china-hdd-protection
+- dell/optiplex-5040
+- dell/optiplex-5050
+- dell/optiplex-5055-a-series
+- dell/optiplex-5055-ryzen-apu
+- dell/optiplex-5055-ryzen-cpu
+- dell/optiplex-5060
+- dell/optiplex-5060-hdp
+- dell/optiplex-5070
+- dell/optiplex-5080
+- dell/optiplex-5080-hdp
+- dell/optiplex-5090
+- dell/optiplex-5090-china-hdd-protection
+- dell/optiplex-5250-aio
+- dell/optiplex-5250-aio-china-hdd-protection
+- dell/optiplex-5260-aio
+- dell/optiplex-5260-aio-china-hdd-protection
+- dell/optiplex-5270-aio
+- dell/optiplex-5270-aio-china-hdd-protection
+- dell/optiplex-5480-aio
+- dell/optiplex-5480-aio-china-hdd-protection
+- dell/optiplex-5490-aio
+- dell/optiplex-5490-aio-china-hdd-protection
+- dell/optiplex-7000
+- dell/optiplex-xe4-series
+- dell/optiplex-7000-oem-mt-plus
+- dell/optiplex-7040
+- dell/optiplex-7050
+- dell/optiplex-7060
+- dell/optiplex-7060-hdp
+- dell/optiplex-7070
+- dell/optiplex-7070-ultra
+- dell/optiplex-7070-ultra-hdp
+- dell/optiplex-7071
+- dell/optiplex-7080
+- dell/optiplex-7090
+- dell/optiplex-7090-tower
+- dell/optiplex-7090-china-hdd-protection
+- dell/optiplex-7090-uff
+- dell/optiplex-7090-ultra
+- dell/optiplex-7090-uff-china-hdd-protection
+- dell/optiplex-7400-aio
+- dell/optiplex-5400-aio
+- dell/optiplex-7400-all-in-one
+- dell/optiplex-7440-aio
+- dell/optiplex-7450-aio
+- dell/optiplex-7450-aio-china-hdd-protection
+- dell/optiplex-7460-aio
+- dell/optiplex-7490-aio
+- dell/optiplex-7490-aio-china-hdd-protection
+- dell/optiplex-7780-aio
+- dell/optiplex-7780-aio-china-hdd-protection
+- dell/optiplex-xe4
+- dell/optiplex-xe4-sff
+models:
+- mark: '3000'
+  name: OptiPlex 3000
+  source: https://fwupd.org/lvfs/devices/com.dell.uefibdaa7a9d.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefibdaa7a9d.firmware
+  identifiers:
+  - lvfs: bdaa7a9d-96db-dc5d-8be4-4d3cd2a0a3ce
+    source: https://fwupd.org/lvfs/devices/com.dell.uefibdaa7a9d.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3000&resultsPerPage=1
+  - lvfs: 42b5ed89-89a0-48ae-8bf0-45282c640143
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi42b5ed89.firmware
+  aliases:
+  - dell/optiplex-3000
+  - dell/optiplex-3000-china-hdd-protection
+- mark: 3000 Thin Client
+  name: OptiPlex 3000 Thin Client
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi5a8604b3.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5a8604b3.firmware
+  identifiers:
+  - lvfs: 5a8604b3-b1fd-48d9-907d-4aeb355f3895
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5a8604b3.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3000_thin_client
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3000_thin_client&resultsPerPage=1
+  aliases:
+  - dell/optiplex-3000-thin-client
+- mark: '3040'
+  name: OptiPlex 3040
+  source: https://fwupd.org/lvfs/devices/com.dell.uefid63450d6.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid63450d6.firmware
+  identifiers:
+  - lvfs: d63450d6-d611-48ac-8f3b-8d29bad80248
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid63450d6.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3040
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3040&resultsPerPage=1
+  aliases:
+  - dell/optiplex-3040
+- mark: '3050'
+  name: OptiPlex 3050
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi0e6ac702.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi0e6ac702.firmware
+  identifiers:
+  - lvfs: 0e6ac702-2b37-4b20-8c01-c31f0801aa7a
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi0e6ac702.firmware
+  - lvfs: 293af847-1181-443c-8dd4-5d935d9f8ee5
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi293af847.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3050
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3050&resultsPerPage=1
+  aliases:
+  - dell/optiplex-3050
+- mark: 3050 AIO
+  name: OptiPlex 3050 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefid69fed57.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid69fed57.firmware
+  identifiers:
+  - lvfs: d69fed57-d865-43f6-b7f4-26405b40b646
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid69fed57.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3050_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3050_aio&resultsPerPage=1
+  - lvfs: 78db8ddd-e4d9-4074-9ae7-57134f8ff096
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi78db8ddd.firmware
+  aliases:
+  - dell/optiplex-3050-aio
+  - dell/optiplex-3050-aio-china-hdd-protection
+- mark: '3060'
+  name: OptiPlex 3060
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi603297b5.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi603297b5.firmware
+  identifiers:
+  - lvfs: 603297b5-9cc4-49fa-be2a-c14f6e8c1fb1
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi603297b5.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3060
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3060&resultsPerPage=1
+  aliases:
+  - dell/optiplex-3060
+- mark: 3060 HDP
+  name: OptiPlex 3060 HDP
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi4d33b142.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi4d33b142.firmware
+  identifiers:
+  - lvfs: 4d33b142-9848-42d7-9613-d890f4d4a760
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi4d33b142.firmware
+  aliases:
+  - dell/optiplex-3060-hdp
+- mark: '3070'
+  name: OptiPlex 3070
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi56ced47d.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi56ced47d.firmware
+  identifiers:
+  - lvfs: 56ced47d-4844-4209-b97b-a6c5f0114b5b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi56ced47d.firmware
+  - lvfs: f96619f3-92ad-4bed-8af1-d2b8440e84a1
+    source: https://fwupd.org/lvfs/devices/com.dell.uefif96619f3.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3070
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3070&resultsPerPage=1
+  aliases:
+  - dell/optiplex-3070
+- mark: '3080'
+  name: OptiPlex 3080
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi10d19ee4.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi10d19ee4.firmware
+  identifiers:
+  - lvfs: 10d19ee4-5cdc-43d6-9909-5ffb2e91f317
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi10d19ee4.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3080
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3080&resultsPerPage=1
+  aliases:
+  - dell/optiplex-3080
+- mark: 3080 HDP
+  name: OptiPlex 3080 HDP
+  source: https://fwupd.org/lvfs/devices/com.dell.uefic8923fa6.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefic8923fa6.firmware
+  identifiers:
+  - lvfs: c8923fa6-74f0-49cd-a79b-800729696194
+    source: https://fwupd.org/lvfs/devices/com.dell.uefic8923fa6.firmware
+  aliases:
+  - dell/optiplex-3080-hdp
+- mark: '3090'
+  name: OptiPlex 3090
+  source: https://fwupd.org/lvfs/devices/com.dell.uefic9284bf6.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefic9284bf6.firmware
+  identifiers:
+  - lvfs: c9284bf6-b973-4983-ba83-9acf1915a69d
+    source: https://fwupd.org/lvfs/devices/com.dell.uefic9284bf6.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3090
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3090&resultsPerPage=1
+  aliases:
+  - dell/optiplex-3090
+- mark: 3090 HDP
+  name: OptiPlex 3090 HDP
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi9e8a7319.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi9e8a7319.firmware
+  identifiers:
+  - lvfs: 9e8a7319-093d-40c8-b373-cc29f73e2d8c
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi9e8a7319.firmware
+  aliases:
+  - dell/optiplex-3090-hdp
+- mark: 3090 UFF
+  name: OptiPlex 3090 UFF
+  source: https://fwupd.org/lvfs/devices/com.dell.uefibc0a94e3.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefibc0a94e3.firmware
+  identifiers:
+  - lvfs: bc0a94e3-c7b0-4924-a085-2ae54636b2a1
+    source: https://fwupd.org/lvfs/devices/com.dell.uefibc0a94e3.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3090_uff
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3090_uff&resultsPerPage=1
+  - lvfs: 7beaa546-9186-480f-a5d2-ebe5a3b86820
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7beaa546.firmware
+  aliases:
+  - dell/optiplex-3090-uff
+  - dell/optiplex-3090-ultra
+  - dell/optiplex-3090-uff-china-hdd-protection
+- mark: 3240 AIO
+  name: OptiPlex 3240 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia81a55fe.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia81a55fe.firmware
+  identifiers:
+  - lvfs: a81a55fe-7418-4244-bfba-c5bad95efec2
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia81a55fe.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3240_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3240_aio&resultsPerPage=1
+  aliases:
+  - dell/optiplex-3240-aio
+- mark: 3280 AIO
+  name: OptiPlex 3280 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi1de8ec66.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1de8ec66.firmware
+  identifiers:
+  - lvfs: 1de8ec66-3267-4e3e-983d-635d5ff272bc
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1de8ec66.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_3280_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_3280_aio&resultsPerPage=1
+  - lvfs: e4fa1f1c-5f70-4f24-b35d-7eab9bc12f75
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie4fa1f1c.firmware
+  aliases:
+  - dell/optiplex-3280-aio
+  - dell/optiplex-3280-aio-china-hdd-protection
+- mark: '5000'
+  name: OptiPlex 5000
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi7557a0f4.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7557a0f4.firmware
+  identifiers:
+  - lvfs: 7557a0f4-8020-4905-9bee-c989b82855a7
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7557a0f4.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5000&resultsPerPage=1
+  - lvfs: 6bdb5472-fedd-4336-8032-4243d04e1a25
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6bdb5472.firmware
+  aliases:
+  - dell/optiplex-5000
+  - dell/optiplex-5000-china-hdd-protection
+- mark: '5040'
+  name: OptiPlex 5040
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi6bd3c333.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6bd3c333.firmware
+  identifiers:
+  - lvfs: 6bd3c333-c311-4cb6-9d6d-bb1ca96edc04
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6bd3c333.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5040
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5040&resultsPerPage=1
+  aliases:
+  - dell/optiplex-5040
+- mark: '5050'
+  name: OptiPlex 5050
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi1367a91a.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1367a91a.firmware
+  identifiers:
+  - lvfs: 1367a91a-5560-4d8e-aa56-6f32ca80719b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1367a91a.firmware
+  - lvfs: 8080d214-49e3-4d1a-b6d3-586c2703a0a2
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8080d214.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5050
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5050&resultsPerPage=1
+  aliases:
+  - dell/optiplex-5050
+- mark: 5055 A-Series
+  name: OptiPlex 5055 A-Series
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie3f7bc02.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie3f7bc02.firmware
+  identifiers:
+  - lvfs: e3f7bc02-51ff-4562-b1b3-97351c18e420
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie3f7bc02.firmware
+  aliases:
+  - dell/optiplex-5055-a-series
+- mark: 5055 Ryzen APU
+  name: OptiPlex 5055 Ryzen APU
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi1615a963.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1615a963.firmware
+  identifiers:
+  - lvfs: 1615a963-8806-490d-aaa3-a9ed02c6c6b6
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1615a963.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5055_ryzen_apu
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5055_ryzen_apu&resultsPerPage=1
+  aliases:
+  - dell/optiplex-5055-ryzen-apu
+- mark: 5055 Ryzen CPU
+  name: OptiPlex 5055 Ryzen CPU
+  source: https://fwupd.org/lvfs/devices/com.dell.uefic8ccf733.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefic8ccf733.firmware
+  identifiers:
+  - lvfs: c8ccf733-dd28-4101-b723-8426c538fafa
+    source: https://fwupd.org/lvfs/devices/com.dell.uefic8ccf733.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5055_ryzen_cpu
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5055_ryzen_cpu&resultsPerPage=1
+  aliases:
+  - dell/optiplex-5055-ryzen-cpu
+- mark: '5060'
+  name: OptiPlex 5060
+  source: https://fwupd.org/lvfs/devices/com.dell.uefifcd78f90.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefifcd78f90.firmware
+  identifiers:
+  - lvfs: fcd78f90-860a-4dcd-83bd-c088854a01fc
+    source: https://fwupd.org/lvfs/devices/com.dell.uefifcd78f90.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5060
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5060&resultsPerPage=1
+  aliases:
+  - dell/optiplex-5060
+- mark: 5060 HDP
+  name: OptiPlex 5060 HDP
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi33f0b913.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi33f0b913.firmware
+  identifiers:
+  - lvfs: 33f0b913-78bf-445e-8a74-5a2c79496946
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi33f0b913.firmware
+  aliases:
+  - dell/optiplex-5060-hdp
+- mark: '5070'
+  name: OptiPlex 5070
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia4d0dd43.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia4d0dd43.firmware
+  identifiers:
+  - lvfs: a4d0dd43-2490-4ff1-a62e-5fa9790c68ec
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia4d0dd43.firmware
+  - lvfs: caa22c0d-b9cd-4b74-b78c-980297eb3756
+    source: https://fwupd.org/lvfs/devices/com.dell.ueficaa22c0d.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5070
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5070&resultsPerPage=1
+  aliases:
+  - dell/optiplex-5070
+- mark: '5080'
+  name: OptiPlex 5080
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi459b329f.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi459b329f.firmware
+  identifiers:
+  - lvfs: 459b329f-c828-4000-b4af-73347b3bcd10
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi459b329f.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5080
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5080&resultsPerPage=1
+  aliases:
+  - dell/optiplex-5080
+- mark: 5080 HDP
+  name: OptiPlex 5080 HDP
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi15363fe9.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi15363fe9.firmware
+  identifiers:
+  - lvfs: 15363fe9-d86b-43a6-8929-1e67b0ac4fd8
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi15363fe9.firmware
+  aliases:
+  - dell/optiplex-5080-hdp
+- mark: '5090'
+  name: OptiPlex 5090
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi9e83f146.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi9e83f146.firmware
+  identifiers:
+  - lvfs: 9e83f146-512a-47af-9540-f0d07c39cfc9
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi9e83f146.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5090
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5090&resultsPerPage=1
+  - lvfs: 27c33193-22e6-4c13-a873-c41466633a81
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi27c33193.firmware
+  aliases:
+  - dell/optiplex-5090
+  - dell/optiplex-5090-china-hdd-protection
+- mark: 5250 AIO
+  name: OptiPlex 5250 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefib566a9b1.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib566a9b1.firmware
+  identifiers:
+  - lvfs: b566a9b1-af40-41cd-84df-865cc703a631
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib566a9b1.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5250_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5250_aio&resultsPerPage=1
+  - lvfs: 416d1c90-66ba-4f26-af1c-dcc056073c4f
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi416d1c90.firmware
+  aliases:
+  - dell/optiplex-5250-aio
+  - dell/optiplex-5250-aio-china-hdd-protection
+- mark: 5260 AIO
+  name: OptiPlex 5260 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi1b2d092c.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1b2d092c.firmware
+  identifiers:
+  - lvfs: 1c8a585b-294f-41f1-9162-0f4a51ef8335
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1c8a585b.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5260_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5260_aio&resultsPerPage=1
+  aliases:
+  - dell/optiplex-5260-aio
+  - dell/optiplex-5260-aio-china-hdd-protection
+- mark: 5270 AIO
+  name: OptiPlex 5270 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi0e978706.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi0e978706.firmware
+  identifiers:
+  - lvfs: 0e978706-3ba8-4f46-b09b-9ea14e6eefa3
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi0e978706.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5270_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5270_aio&resultsPerPage=1
+  - lvfs: 51b5f98c-650b-49e4-b5e1-4a42d161d7bf
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi51b5f98c.firmware
+  aliases:
+  - dell/optiplex-5270-aio
+  - dell/optiplex-5270-aio-china-hdd-protection
+- mark: 5480 AIO
+  name: OptiPlex 5480 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefif5d534f4.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefif5d534f4.firmware
+  identifiers:
+  - lvfs: f5d534f4-f4c3-4821-a863-285d9dd3e013
+    source: https://fwupd.org/lvfs/devices/com.dell.uefif5d534f4.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5480_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5480_aio&resultsPerPage=1
+  - lvfs: 079a47ec-bfbc-456b-bfff-125fe9306717
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi079a47ec.firmware
+  aliases:
+  - dell/optiplex-5480-aio
+  - dell/optiplex-5480-aio-china-hdd-protection
+- mark: 5490 AIO
+  name: OptiPlex 5490 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi09c795fe.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi09c795fe.firmware
+  identifiers:
+  - lvfs: 09c795fe-2667-4ae8-a2b3-87dfbcd08f8f
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi09c795fe.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_5490_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_5490_aio&resultsPerPage=1
+  - lvfs: 9b78ac82-5844-4e88-934c-261d617f697c
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi9b78ac82.firmware
+  aliases:
+  - dell/optiplex-5490-aio
+  - dell/optiplex-5490-aio-china-hdd-protection
+- mark: '7000'
+  name: OptiPlex 7000
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi896e9574.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi896e9574.firmware
+  identifiers:
+  - lvfs: 896e9574-be96-4884-fcc8-259e3cf60a2d
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi896e9574.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7000&resultsPerPage=1
+  aliases:
+  - dell/optiplex-7000
+  - dell/optiplex-xe4-series
+  - dell/optiplex-7000-oem-mt-plus
+- mark: '7040'
+  name: OptiPlex 7040
+  source: https://fwupd.org/lvfs/devices/com.dell.uefib950d63c.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib950d63c.firmware
+  identifiers:
+  - lvfs: b950d63c-f9a5-4823-b48d-395e960ab468
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib950d63c.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7040
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7040&resultsPerPage=1
+  aliases:
+  - dell/optiplex-7040
+- mark: '7050'
+  name: OptiPlex 7050
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi10c40550.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi10c40550.firmware
+  identifiers:
+  - lvfs: 10c40550-3da1-44aa-8332-74d09bd1b14f
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi10c40550.firmware
+  - lvfs: 4fed6c9d-22b0-4731-a074-084ba68b492a
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi4fed6c9d.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7050
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7050&resultsPerPage=1
+  aliases:
+  - dell/optiplex-7050
+- mark: '7060'
+  name: OptiPlex 7060
+  source: https://fwupd.org/lvfs/devices/com.dell.uefidf35f706.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidf35f706.firmware
+  identifiers:
+  - lvfs: df35f706-c014-49e1-81e7-029945a45b12
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidf35f706.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7060
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7060&resultsPerPage=1
+  aliases:
+  - dell/optiplex-7060
+- mark: 7060 HDP
+  name: OptiPlex 7060 HDP
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi6be075d2.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6be075d2.firmware
+  identifiers:
+  - lvfs: 6be075d2-2679-45a3-8036-6567e5c97ba1
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6be075d2.firmware
+  aliases:
+  - dell/optiplex-7060-hdp
+- mark: '7070'
+  name: OptiPlex 7070
+  source: https://fwupd.org/lvfs/devices/com.dell.uefiaecf8a53.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefiaecf8a53.firmware
+  identifiers:
+  - lvfs: aecf8a53-cd41-4c16-8744-bd8e3725e28e
+    source: https://fwupd.org/lvfs/devices/com.dell.uefiaecf8a53.firmware
+  - lvfs: b7006d41-67dc-47af-9e38-cc64e2898c02
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib7006d41.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7070
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7070&resultsPerPage=1
+  aliases:
+  - dell/optiplex-7070
+- mark: 7070 Ultra
+  name: OptiPlex 7070 Ultra
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi7c44fa93.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7c44fa93.firmware
+  identifiers:
+  - lvfs: 7c44fa93-aa42-452e-ad31-606da382bdf6
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7c44fa93.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7070_ultra
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7070_ultra&resultsPerPage=1
+  aliases:
+  - dell/optiplex-7070-ultra
+- mark: 7070 Ultra HDP
+  name: OptiPlex 7070 Ultra HDP
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie4753daa.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie4753daa.firmware
+  aliases:
+  - dell/optiplex-7070-ultra-hdp
+- mark: '7071'
+  name: OptiPlex 7071
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi25ea881d.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi25ea881d.firmware
+  identifiers:
+  - lvfs: 25ea881d-237b-44bc-8ad0-402d7a925125
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi25ea881d.firmware
+  - lvfs: 65abd1ae-94b9-414d-a28b-0451bee59324
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi65abd1ae.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7071
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7071&resultsPerPage=1
+  aliases:
+  - dell/optiplex-7071
+- mark: '7080'
+  name: OptiPlex 7080
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi98fd31dc.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi98fd31dc.firmware
+  identifiers:
+  - lvfs: 98fd31dc-3933-4b36-bd2d-28d890059388
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi98fd31dc.firmware
+  - lvfs: bbad132a-1ed0-4311-aeed-abdc8d95dbb4
+    source: https://fwupd.org/lvfs/devices/com.dell.uefibbad132a.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7080
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7080&resultsPerPage=1
+  aliases:
+  - dell/optiplex-7080
+- mark: '7090'
+  name: OptiPlex 7090
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi397a840c.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi397a840c.firmware
+  identifiers:
+  - lvfs: 397a840c-6321-49b9-a4f4-f48bcf973686
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi397a840c.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7090
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7090&resultsPerPage=1
+  - lvfs: 672e8100-aa11-4e6f-92e9-9d17ac6a5031
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi672e8100.firmware
+  aliases:
+  - dell/optiplex-7090
+  - dell/optiplex-7090-tower
+  - dell/optiplex-7090-china-hdd-protection
+- mark: 7090 UFF
+  name: OptiPlex 7090 UFF
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi41706ea5.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi41706ea5.firmware
+  identifiers:
+  - lvfs: 41706ea5-8430-4b2e-9813-5a8b3176cc26
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi41706ea5.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7090_uff
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7090_uff&resultsPerPage=1
+  - lvfs: 705c552a-d986-4b76-ba4d-b0c42a74e50e
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi705c552a.firmware
+  aliases:
+  - dell/optiplex-7090-uff
+  - dell/optiplex-7090-ultra
+  - dell/optiplex-7090-uff-china-hdd-protection
+- mark: 7400 AIO
+  name: OptiPlex 7400 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefif6e92d90.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefif6e92d90.firmware
+  identifiers:
+  - lvfs: f6e92d90-57f0-4e51-8bc3-94ed447a2f3f
+    source: https://fwupd.org/lvfs/devices/com.dell.uefif6e92d90.firmware
+  - lvfs: d5711e27-384b-4041-b64f-9cbd474430ee
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid5711e27.firmware
+  aliases:
+  - dell/optiplex-7400-aio
+  - dell/optiplex-5400-aio
+  - dell/optiplex-7400-all-in-one
+- mark: 7440 AIO
+  name: OptiPlex 7440 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi43ca3264.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi43ca3264.firmware
+  identifiers:
+  - lvfs: 43ca3264-d791-4df8-9695-7b13a7361a0d
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi43ca3264.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7440_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7440_aio&resultsPerPage=1
+  aliases:
+  - dell/optiplex-7440-aio
+- mark: 7450 AIO
+  name: OptiPlex 7450 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi3c20b9e1.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi3c20b9e1.firmware
+  identifiers:
+  - lvfs: 3c20b9e1-eddd-4507-acd8-aa0d263f8cf6
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi3c20b9e1.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7450_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7450_aio&resultsPerPage=1
+  - lvfs: 8ae34f14-d8af-4d12-82e3-81f2b8dc8820
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8ae34f14.firmware
+  aliases:
+  - dell/optiplex-7450-aio
+  - dell/optiplex-7450-aio-china-hdd-protection
+- mark: 7460 AIO
+  name: OptiPlex 7460 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefiad1841ab.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefiad1841ab.firmware
+  identifiers:
+  - cpe: cpe:2.3:h:dell:optiplex_7460_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7460_aio&resultsPerPage=1
+  aliases:
+  - dell/optiplex-7460-aio
+- mark: 7490 AIO
+  name: OptiPlex 7490 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi7839b795.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7839b795.firmware
+  identifiers:
+  - lvfs: 7839b795-806a-41d8-9710-bc5dbf2913d3
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7839b795.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7490_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7490_aio&resultsPerPage=1
+  - lvfs: 1c6b780a-c405-444d-b103-64198fb50ef9
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1c6b780a.firmware
+  aliases:
+  - dell/optiplex-7490-aio
+  - dell/optiplex-7490-aio-china-hdd-protection
+- mark: 7780 AIO
+  name: OptiPlex 7780 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia3ef064d.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia3ef064d.firmware
+  identifiers:
+  - lvfs: a3ef064d-9979-4473-86d0-bb593da48c74
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia3ef064d.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_7780_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_7780_aio&resultsPerPage=1
+  - lvfs: dbfb23b4-e24f-4c3b-a0c7-83699addd37e
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidbfb23b4.firmware
+  aliases:
+  - dell/optiplex-7780-aio
+  - dell/optiplex-7780-aio-china-hdd-protection
+- mark: XE4
+  name: OptiPlex XE4
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/optiplex-xe4
+  - dell/optiplex-xe4-sff

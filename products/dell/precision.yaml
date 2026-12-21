@@ -1,0 +1,537 @@
+key: dell/precision
+publisher: dell
+name: Precision
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+second_source: https://fwupd.org/lvfs/devices/com.dell.uefi091104a6.firmware
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+aliases:
+- dell/precision-3240-compact
+- dell/precision-3260
+- dell/precision-3260-xe-compact-precision-3260-compact
+- dell/precision-3260-china-hdd-protection
+- dell/precision-3280-compact
+- dell/precision-3280-cff
+- dell/precision-3440
+- dell/precision-3450
+- dell/precision-3450-china-hdd-protection
+- dell/precision-3460
+- dell/precision-3460-china-hdd-protection
+- dell/precision-3490
+- dell/precision-3560
+- dell/precision-3570
+- dell/precision-3581
+- dell/precision-3590
+- dell/precision-3591
+- dell/precision-3630-tower
+- dell/precision-3630-tower-china-hdd-protection
+- dell/precision-3640-tower
+- dell/precision-3640-tower-china-hdd-protection
+- dell/precision-3650-tower
+- dell/precision-3650-mt
+- dell/precision-3650-tower-china-hdd-protection
+- dell/precision-3660
+- dell/precision-3660-china-hdd-protection
+- dell/precision-3680
+- dell/precision-3680-tower
+- dell/precision-3680-china-hdd-protection
+- dell/precision-3930-rack
+- dell/precision-5470
+- dell/precision-5480
+- dell/precision-5490
+- dell/precision-5510
+- dell/precision-5520
+- dell/precision-5530
+- dell/precision-5540
+- dell/precision-5550
+- dell/precision-5680
+- dell/precision-5690
+- dell/precision-5720-aio
+- dell/precision-5820-tower
+- dell/precision-5820-tower-x-series
+- dell/precision-5860-tower
+- dell/precision-7530-thunderbolt
+- dell/precision-7560
+- dell/precision-7760
+- dell/precision-7670
+- dell/precision-7770
+- dell/precision-7680
+- dell/precision-7780
+- dell/precision-7865-tower
+- dell/precision-tower-7865
+- dell/precision-7875-tower
+- dell/precision-7920-tower
+- dell/precision-7960-tower
+models:
+- mark: 3240 Compact
+  name: Precision 3240 Compact
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi091104a6.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi091104a6.firmware
+  identifiers:
+  - lvfs: 091104a6-815c-4025-89fa-c75ed23f9f09
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi091104a6.firmware
+  - cpe: cpe:2.3:h:dell:precision_3240_compact
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3240_compact&resultsPerPage=1
+  aliases:
+  - dell/precision-3240-compact
+- mark: '3260'
+  name: Precision 3260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi7c55be7e.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7c55be7e.firmware
+  identifiers:
+  - lvfs: 7c55be7e-7ed2-4c4d-bd37-3d405bbc21f9
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7c55be7e.firmware
+  - lvfs: 643c862d-501e-49fd-ad2b-6056e17a12fe
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi643c862d.firmware
+  aliases:
+  - dell/precision-3260
+  - dell/precision-3260-xe-compact-precision-3260-compact
+  - dell/precision-3260-china-hdd-protection
+- mark: 3280 Compact
+  name: Precision 3280 Compact
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia5b76ea1.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia5b76ea1.firmware
+  identifiers:
+  - lvfs: a5b76ea1-d8fa-4f04-a3d3-67127eb7226d
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia5b76ea1.firmware
+  aliases:
+  - dell/precision-3280-compact
+  - dell/precision-3280-cff
+- mark: '3440'
+  name: Precision 3440
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia21f7979.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia21f7979.firmware
+  identifiers:
+  - lvfs: a21f7979-2da3-42b4-b909-399b74a5159e
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia21f7979.firmware
+  - lvfs: fbe7fe50-b71a-407d-81d2-c64ebc6bbabc
+    source: https://fwupd.org/lvfs/devices/com.dell.uefifbe7fe50.firmware
+  - cpe: cpe:2.3:h:dell:precision_3440
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3440&resultsPerPage=1
+  aliases:
+  - dell/precision-3440
+- mark: '3450'
+  name: Precision 3450
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie3a5a6e2.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie3a5a6e2.firmware
+  identifiers:
+  - lvfs: e3a5a6e2-0e14-43cc-9674-d78d7d5e63d4
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie3a5a6e2.firmware
+  - cpe: cpe:2.3:h:dell:precision_3450
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3450&resultsPerPage=1
+  - lvfs: 970662a5-ab9b-4400-81bb-6d26eab61abb
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi970662a5.firmware
+  aliases:
+  - dell/precision-3450
+  - dell/precision-3450-china-hdd-protection
+- mark: '3460'
+  name: Precision 3460
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi77a95b5b.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi77a95b5b.firmware
+  identifiers:
+  - lvfs: 77a95b5b-c666-41d7-8c90-67b9e63d2e43
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi77a95b5b.firmware
+  - cpe: cpe:2.3:h:dell:precision_3460
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3460&resultsPerPage=1
+  - lvfs: a1b334de-aa3c-4358-ba0d-31c91df1a856
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia1b334de.firmware
+  aliases:
+  - dell/precision-3460
+  - dell/precision-3460-china-hdd-protection
+- mark: '3490'
+  name: Precision 3490
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/precision-3490
+- mark: '3560'
+  name: Precision 3560
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/precision-3560
+- mark: '3570'
+  name: Precision 3570
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/precision-3570
+- mark: '3581'
+  name: Precision 3581
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi8090f0af.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8090f0af.firmware
+  identifiers:
+  - lvfs: 8090f0af-74b9-4137-b238-a4e40c686a38
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8090f0af.firmware
+  - cpe: cpe:2.3:h:dell:precision_3581
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3581&resultsPerPage=1
+  aliases:
+  - dell/precision-3581
+- mark: '3590'
+  name: Precision 3590
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/precision-3590
+- mark: '3591'
+  name: Precision 3591
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/precision-3591
+- mark: 3630 Tower
+  name: Precision 3630 Tower
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia6780bae.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia6780bae.firmware
+  identifiers:
+  - lvfs: c0745fac-f5a5-46c9-b716-3cc5781e876e
+    source: https://fwupd.org/lvfs/devices/com.dell.uefic0745fac.firmware
+  - cpe: cpe:2.3:h:dell:precision_3630_tower
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3630_tower&resultsPerPage=1
+  aliases:
+  - dell/precision-3630-tower
+  - dell/precision-3630-tower-china-hdd-protection
+- mark: 3640 Tower
+  name: Precision 3640 Tower
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi8c955858.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8c955858.firmware
+  identifiers:
+  - lvfs: 8c955858-9aa7-4d74-bbab-4f00c443442e
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8c955858.firmware
+  - cpe: cpe:2.3:h:dell:precision_3640_tower
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3640_tower&resultsPerPage=1
+  - lvfs: 4fdb9ce7-2d94-4cc5-970e-c311dad2fdf3
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi4fdb9ce7.firmware
+  aliases:
+  - dell/precision-3640-tower
+  - dell/precision-3640-tower-china-hdd-protection
+- mark: 3650 Tower
+  name: Precision 3650 Tower
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi175345c0.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi175345c0.firmware
+  identifiers:
+  - lvfs: 175345c0-d1ea-4b55-b0fe-2311689a45cc
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi175345c0.firmware
+  - cpe: cpe:2.3:h:dell:precision_3650_tower
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3650_tower&resultsPerPage=1
+  - lvfs: e5b48636-52b5-412a-86a1-c32d05c99b07
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie5b48636.firmware
+  aliases:
+  - dell/precision-3650-tower
+  - dell/precision-3650-mt
+  - dell/precision-3650-tower-china-hdd-protection
+- mark: '3660'
+  name: Precision 3660
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi6d19b883.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6d19b883.firmware
+  identifiers:
+  - lvfs: 6d19b883-e482-4475-b470-decefec7ee18
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6d19b883.firmware
+  - cpe: cpe:2.3:h:dell:precision_3660
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3660&resultsPerPage=1
+  - lvfs: d6b43c3b-6542-476c-86de-f9bf24abfac6
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid6b43c3b.firmware
+  aliases:
+  - dell/precision-3660
+  - dell/precision-3660-china-hdd-protection
+- mark: '3680'
+  name: Precision 3680
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie428af72.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie428af72.firmware
+  identifiers:
+  - lvfs: e428af72-e060-4eb0-9dc7-b0699960816d
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie428af72.firmware
+  - lvfs: a3239d87-7ded-41ce-8ee4-1e437ccc477c
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia3239d87.firmware
+  aliases:
+  - dell/precision-3680
+  - dell/precision-3680-tower
+  - dell/precision-3680-china-hdd-protection
+- mark: 3930 Rack
+  name: Precision 3930 Rack
+  source: https://fwupd.org/lvfs/devices/com.dell.uefibc10e9f2.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefibc10e9f2.firmware
+  identifiers:
+  - lvfs: bc10e9f2-44e6-47b7-9756-eed2fd2964b9
+    source: https://fwupd.org/lvfs/devices/com.dell.uefibc10e9f2.firmware
+  - cpe: cpe:2.3:h:dell:precision_3930_rack
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_3930_rack&resultsPerPage=1
+  aliases:
+  - dell/precision-3930-rack
+- mark: '5470'
+  name: Precision 5470
+  source: https://fwupd.org/lvfs/devices/com.dell.uefid84ec47c.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid84ec47c.firmware
+  identifiers:
+  - lvfs: d84ec47c-e955-429a-9f2f-5e0dfcae27fb
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid84ec47c.firmware
+  - cpe: cpe:2.3:h:dell:precision_5470
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5470&resultsPerPage=1
+  aliases:
+  - dell/precision-5470
+- mark: '5480'
+  name: Precision 5480
+  source: https://fwupd.org/lvfs/devices/com.dell.uefic8696514.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefic8696514.firmware
+  identifiers:
+  - lvfs: c8696514-e460-4713-b407-a5e5cc09324d
+    source: https://fwupd.org/lvfs/devices/com.dell.uefic8696514.firmware
+  - cpe: cpe:2.3:h:dell:precision_5480
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5480&resultsPerPage=1
+  aliases:
+  - dell/precision-5480
+- mark: '5490'
+  name: Precision 5490
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi95bfa901.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi95bfa901.firmware
+  identifiers:
+  - lvfs: 95bfa901-77dd-4c44-b191-4f2836c9e1f8
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi95bfa901.firmware
+  - cpe: cpe:2.3:h:dell:precision_5490
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5490&resultsPerPage=1
+  aliases:
+  - dell/precision-5490
+- mark: '5510'
+  name: Precision 5510
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi124c207d_precision5510.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi124c207d_precision5510.firmware
+  identifiers:
+  - lvfs: d98dc575-9143-5a8f-a620-9440ef640c8d
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi124c207d_precision5510.firmware
+  - cpe: cpe:2.3:h:dell:precision_5510
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5510&resultsPerPage=1
+  aliases:
+  - dell/precision-5510
+- mark: '5520'
+  name: Precision 5520
+  source: https://fwupd.org/lvfs/devices/com.dell.Precision5520.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.Precision5520.firmware
+  identifiers:
+  - cpe: cpe:2.3:h:dell:precision_5520
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5520&resultsPerPage=1
+  aliases:
+  - dell/precision-5520
+- mark: '5530'
+  name: Precision 5530
+  source: https://fwupd.org/lvfs/devices/com.dell.Precison5530.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.Precison5530.firmware
+  identifiers:
+  - cpe: cpe:2.3:h:dell:precision_5530
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5530&resultsPerPage=1
+  aliases:
+  - dell/precision-5530
+- mark: '5540'
+  name: Precision 5540
+  source: https://fwupd.org/lvfs/devices/com.dell.Precision5540.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.Precision5540.firmware
+  identifiers:
+  - cpe: cpe:2.3:h:dell:precision_5540
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5540&resultsPerPage=1
+  aliases:
+  - dell/precision-5540
+- mark: '5550'
+  name: Precision 5550
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi57bd7271.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi57bd7271.firmware
+  identifiers:
+  - lvfs: 57bd7271-c958-4190-a032-4d879ed219ce
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi57bd7271.firmware
+  - cpe: cpe:2.3:h:dell:precision_5550
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5550&resultsPerPage=1
+  aliases:
+  - dell/precision-5550
+- mark: '5680'
+  name: Precision 5680
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi8194ecd8.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8194ecd8.firmware
+  identifiers:
+  - lvfs: 8194ecd8-ab79-405e-be45-7e9a642ff8a6
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8194ecd8.firmware
+  - cpe: cpe:2.3:h:dell:precision_5680
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5680&resultsPerPage=1
+  aliases:
+  - dell/precision-5680
+- mark: '5690'
+  name: Precision 5690
+  source: https://fwupd.org/lvfs/devices/com.dell.uefif7c93273.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefif7c93273.firmware
+  identifiers:
+  - lvfs: f7c93273-73bb-4a0a-9c1f-d2c9c59191c1
+    source: https://fwupd.org/lvfs/devices/com.dell.uefif7c93273.firmware
+  - cpe: cpe:2.3:h:dell:precision_5690
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5690&resultsPerPage=1
+  aliases:
+  - dell/precision-5690
+- mark: 5720 AIO
+  name: Precision 5720 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia5d83d78.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia5d83d78.firmware
+  identifiers:
+  - lvfs: a5d83d78-dcba-46c0-9ec4-b5d333574bd3
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia5d83d78.firmware
+  - cpe: cpe:2.3:h:dell:precision_5720_aio
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5720_aio&resultsPerPage=1
+  aliases:
+  - dell/precision-5720-aio
+- mark: 5820 Tower
+  name: Precision 5820 Tower
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi9f1ecab8.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi9f1ecab8.firmware
+  identifiers:
+  - lvfs: 9f1ecab8-a9d1-4d01-9bf8-b91cb116b641
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi9f1ecab8.firmware
+  - cpe: cpe:2.3:h:dell:precision_5820_tower
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5820_tower&resultsPerPage=1
+  aliases:
+  - dell/precision-5820-tower
+- mark: 5820 Tower X-Series
+  name: Precision 5820 Tower X-Series
+  source: https://fwupd.org/lvfs/devices/com.dell.uefife8873de.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefife8873de.firmware
+  identifiers:
+  - lvfs: fe8873de-d500-4cb8-a075-cb8eb73fcfa4
+    source: https://fwupd.org/lvfs/devices/com.dell.uefife8873de.firmware
+  aliases:
+  - dell/precision-5820-tower-x-series
+- mark: 5860 Tower
+  name: Precision 5860 Tower
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi2ffcf080.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi2ffcf080.firmware
+  identifiers:
+  - lvfs: 2ffcf080-056d-5aaa-a4bf-5ae48b3ff226
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi2ffcf080.firmware
+  - cpe: cpe:2.3:h:dell:precision_5860_tower
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_5860_tower&resultsPerPage=1
+  aliases:
+  - dell/precision-5860-tower
+- mark: 7530 Thunderbolt
+  name: Precision 7530 Thunderbolt
+  source: https://fwupd.org/lvfs/devices/com.dell.tbtc50677e2.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.tbtc50677e2.firmware
+  identifiers:
+  - lvfs: c50677e2-fbcb-5f7a-b109-cd3de11a6401
+    source: https://fwupd.org/lvfs/devices/com.dell.tbtc50677e2.firmware
+  aliases:
+  - dell/precision-7530-thunderbolt
+- mark: '7560'
+  name: Precision 7560
+  source: https://fwupd.org/lvfs/devices/com.dell.uefib9870160.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib9870160.firmware
+  identifiers:
+  - lvfs: b9870160-dd98-4ab8-a855-a3e8e5e30978
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib9870160.firmware
+  - cpe: cpe:2.3:h:dell:precision_7560
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_7560&resultsPerPage=1
+  aliases:
+  - dell/precision-7560
+  - dell/precision-7760
+- mark: '7670'
+  name: Precision 7670
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie54a6096.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie54a6096.firmware
+  identifiers:
+  - lvfs: e54a6096-69cd-49f5-8715-f9a4f61455cc
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie54a6096.firmware
+  - cpe: cpe:2.3:h:dell:precision_7670
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_7670&resultsPerPage=1
+  aliases:
+  - dell/precision-7670
+  - dell/precision-7770
+- mark: '7680'
+  name: Precision 7680
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi2a1fbc19.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi2a1fbc19.firmware
+  identifiers:
+  - lvfs: 2a1fbc19-7ecd-4f08-b2d6-0191f048d66b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi2a1fbc19.firmware
+  - cpe: cpe:2.3:h:dell:precision_7680
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_7680&resultsPerPage=1
+  aliases:
+  - dell/precision-7680
+  - dell/precision-7780
+- mark: 7865 Tower
+  name: Precision 7865 Tower
+  source: https://fwupd.org/lvfs/devices/com.dell.uefibd1de7bc.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefibd1de7bc.firmware
+  identifiers:
+  - lvfs: bd1de7bc-f2bd-4f0c-948c-1b5ec65c60a5
+    source: https://fwupd.org/lvfs/devices/com.dell.uefibd1de7bc.firmware
+  - cpe: cpe:2.3:h:dell:precision_7865_tower
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_7865_tower&resultsPerPage=1
+  aliases:
+  - dell/precision-7865-tower
+  - dell/precision-tower-7865
+- mark: 7875 Tower
+  name: Precision 7875 Tower
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi22531a12.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi22531a12.firmware
+  identifiers:
+  - lvfs: 22531a12-b56c-49e3-8db6-1e6385c56470
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi22531a12.firmware
+  - cpe: cpe:2.3:h:dell:precision_7875_tower
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_7875_tower&resultsPerPage=1
+  aliases:
+  - dell/precision-7875-tower
+- mark: 7920 Tower
+  name: Precision 7920 Tower
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia93d4a5b.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia93d4a5b.firmware
+  identifiers:
+  - lvfs: a93d4a5b-9ea6-4b38-b118-bd11484e3f6a
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia93d4a5b.firmware
+  - cpe: cpe:2.3:h:dell:precision_7920_tower
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_7920_tower&resultsPerPage=1
+  aliases:
+  - dell/precision-7920-tower
+- mark: 7960 Tower
+  name: Precision 7960 Tower
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi66636034.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi66636034.firmware
+  identifiers:
+  - lvfs: 66636034-66a1-4875-a368-473a00bba713
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi66636034.firmware
+  - cpe: cpe:2.3:h:dell:precision_7960_tower
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_7960_tower&resultsPerPage=1
+  aliases:
+  - dell/precision-7960-tower

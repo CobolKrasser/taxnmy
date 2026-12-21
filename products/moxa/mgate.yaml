@@ -1,0 +1,35 @@
+key: moxa/mgate
+publisher: moxa
+name: MGate
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- moxa/mgate-mb3170
+- moxa/mgate-mb3170-series
+- moxa/mgate-mb3270
+- moxa/mgate-mb3270-series
+models:
+- mark: MB3170
+  name: MGate MB3170
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:mgate_mb3170
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:mgate_mb3170&resultsPerPage=1
+  aliases:
+  - moxa/mgate-mb3170
+  - moxa/mgate-mb3170-series
+- mark: MB3270
+  name: MGate MB3270
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:mgate_mb3270
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:mgate_mb3270&resultsPerPage=1
+  aliases:
+  - moxa/mgate-mb3270
+  - moxa/mgate-mb3270-series

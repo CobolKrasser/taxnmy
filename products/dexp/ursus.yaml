@@ -1,0 +1,82 @@
+key: dexp/ursus
+publisher: dexp
+name: Ursus
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- dexp/ursus-n169
+- dexp/ursus-p210
+- dexp/ursus-p310
+- dexp/ursus-p380
+- dexp/ursus-s169
+- dexp/ursus-s170i
+- dexp/ursus-s180i
+- dexp/ursus-s270
+models:
+- mark: N169
+  name: Ursus N169
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dexp/ursus-n169
+- mark: P210
+  name: Ursus P210
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dexp/ursus-p210
+- mark: P310
+  name: Ursus P310
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dexp/ursus-p310
+- mark: P380
+  name: Ursus P380
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dexp/ursus-p380
+- mark: S169
+  name: Ursus S169
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dexp/ursus-s169
+- mark: S170i
+  name: Ursus S170i
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dexp/ursus-s170i
+- mark: S180i
+  name: URSUS S180i
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dexp/ursus-s180i
+- mark: S270
+  name: Ursus S270
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dexp/ursus-s270

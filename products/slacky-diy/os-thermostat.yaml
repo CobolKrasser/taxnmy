@@ -1,0 +1,34 @@
+key: slacky-diy/os-thermostat
+publisher: slacky-diy
+name: OS_Thermostat
+kind: device
+source: https://www.zigbee2mqtt.io/devices/OS_Thermostat_r01.html
+second_source: https://www.zigbee2mqtt.io/devices/OS_Thermostat_r0b.html
+versions:
+  source: https://www.zigbee2mqtt.io/devices/OS_Thermostat_r01.html
+aliases:
+- slacky-diy/os-thermostat-r01
+- slacky-diy/os-thermostat-r0b
+- slacky-diy/os-thermostat-rk1
+models:
+- mark: r01
+  name: OS_Thermostat_r01
+  source: https://www.zigbee2mqtt.io/devices/OS_Thermostat_r01.html
+  versions:
+    source: https://www.zigbee2mqtt.io/devices/OS_Thermostat_r01.html
+  aliases:
+  - slacky-diy/os-thermostat-r01
+- mark: r0b
+  name: OS_Thermostat_r0b
+  source: https://www.zigbee2mqtt.io/devices/OS_Thermostat_r0b.html
+  versions:
+    source: https://www.zigbee2mqtt.io/devices/OS_Thermostat_r0b.html
+  aliases:
+  - slacky-diy/os-thermostat-r0b
+- mark: rK1
+  name: OS_Thermostat_rK1
+  source: https://www.zigbee2mqtt.io/devices/OS_Thermostat_rK1.html
+  versions:
+    source: https://www.zigbee2mqtt.io/devices/OS_Thermostat_rK1.html
+  aliases:
+  - slacky-diy/os-thermostat-rk1

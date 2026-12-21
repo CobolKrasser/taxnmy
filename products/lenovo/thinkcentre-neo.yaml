@@ -1,0 +1,67 @@
+key: lenovo/thinkcentre-neo
+publisher: lenovo
+name: ThinkCentre Neo
+kind: device
+source: https://fwupd.org/lvfs/devices/com.lenovo.M4Y.BIOS.firmware
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.M6D.BIOS.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.lenovo.M4Y.BIOS.firmware
+aliases:
+- lenovo/thinkcentre-neo-50q-gen-4
+- lenovo/ideacentre-mini-5i
+- lenovo/thinkcentre-neo-50q-gen-6
+- lenovo/thinkcentre-neo-55q-gen-6-hpt
+- lenovo/thinkcentre-neo-55q-gen-6-krk
+- lenovo/thinkcentre-neo-tiny-gen5
+models:
+- mark: 50q Gen 4
+  name: ThinkCentre Neo 50q Gen 4
+  source: https://fwupd.org/lvfs/devices/com.lenovo.M4Y.BIOS.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.M4Y.BIOS.firmware
+  identifiers:
+  - lvfs: c964ad86-b3ea-43ce-940c-6f4870aa8d61
+    source: https://fwupd.org/lvfs/devices/com.lenovo.M4Y.BIOS.firmware
+  aliases:
+  - lenovo/thinkcentre-neo-50q-gen-4
+  - lenovo/ideacentre-mini-5i
+- mark: 50q Gen 6
+  name: ThinkCentre Neo 50q Gen 6
+  source: https://fwupd.org/lvfs/devices/com.lenovo.M6D.BIOS.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.M6D.BIOS.firmware
+  identifiers:
+  - lvfs: a4ef6350-fbbf-4156-a6c1-2bc6ddecf13a
+    source: https://fwupd.org/lvfs/devices/com.lenovo.M6D.BIOS.firmware
+  aliases:
+  - lenovo/thinkcentre-neo-50q-gen-6
+- mark: 55q Gen 6 HPT
+  name: ThinkCentre neo 55q Gen 6 HPT
+  source: https://fwupd.org/lvfs/devices/com.lenovo.M66.BIOS.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.M66.BIOS.firmware
+  identifiers:
+  - lvfs: e7ce5aa9-a997-4259-9c51-93e3e965b6d6
+    source: https://fwupd.org/lvfs/devices/com.lenovo.M66.BIOS.firmware
+  aliases:
+  - lenovo/thinkcentre-neo-55q-gen-6-hpt
+- mark: 55q Gen 6 KRK
+  name: ThinkCentre neo 55q Gen 6 KRK
+  source: https://fwupd.org/lvfs/devices/com.lenovo.M65.BIOS.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.M65.BIOS.firmware
+  identifiers:
+  - lvfs: 29d37d09-0134-4ac7-97b8-3b7feffad242
+    source: https://fwupd.org/lvfs/devices/com.lenovo.M65.BIOS.firmware
+  aliases:
+  - lenovo/thinkcentre-neo-55q-gen-6-krk
+- mark: Tiny Gen5
+  name: ThinkCentre Neo Tiny Gen5
+  source: https://fwupd.org/lvfs/devices/com.lenovo.M5X.BIOS.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.M5X.BIOS.firmware
+  identifiers:
+  - lvfs: 4f9fb5c1-51bd-4aec-8eeb-b751bf8f0c0f
+    source: https://fwupd.org/lvfs/devices/com.lenovo.M5X.BIOS.firmware
+  aliases:
+  - lenovo/thinkcentre-neo-tiny-gen5

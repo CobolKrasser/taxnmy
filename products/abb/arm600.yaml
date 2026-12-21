@@ -5,4 +5,58 @@ kind: device
 source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- abb/arm600a2500na
+- abb/arm600a2505na
+- abb/arm600b2500na
+- abb/arm600b2505na
+- abb/arm600c2500na
+- abb/arm600c2505na
+models:
+- mark: 1st gen
+  name: ARM600 (1st gen)
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+- mark: ARM600A2500NA
+  name: ARM600A2500NA
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - abb/arm600a2500na
+- mark: ARM600A2505NA
+  name: ARM600A2505NA
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - abb/arm600a2505na
+- mark: ARM600B2500NA
+  name: ARM600B2500NA
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - abb/arm600b2500na
+- mark: ARM600B2505NA
+  name: ARM600B2505NA
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - abb/arm600b2505na
+- mark: ARM600C2500NA
+  name: ARM600C2500NA
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - abb/arm600c2500na
+- mark: ARM600C2505NA
+  name: ARM600C2505NA
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - abb/arm600c2505na

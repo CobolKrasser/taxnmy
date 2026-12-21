@@ -1,0 +1,58 @@
+key: moxa/miineport
+publisher: moxa
+name: MiiNePort
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- moxa/miineport-e1
+- moxa/miineport-e2
+- moxa/miineport-e3
+- moxa/miineport-e1-4641
+- moxa/miineport-e1-7080
+- moxa/miineport-e2-1242
+- moxa/miineport-e2-4561
+models:
+- mark: E1
+  name: MiiNePort E1
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:miineport_e1
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:miineport_e1&resultsPerPage=1
+  - cpe: cpe:2.3:h:moxa:miineport_e1_4641
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:miineport_e1_4641&resultsPerPage=1
+  - cpe: cpe:2.3:h:moxa:miineport_e1_7080
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:miineport_e1_7080&resultsPerPage=1
+  aliases:
+  - moxa/miineport-e1
+  - moxa/miineport-e1-4641
+  - moxa/miineport-e1-7080
+- mark: E2
+  name: MiiNePort E2
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:miineport_e2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:miineport_e2&resultsPerPage=1
+  - cpe: cpe:2.3:h:moxa:miineport_e2_1242
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:miineport_e2_1242&resultsPerPage=1
+  - cpe: cpe:2.3:h:moxa:miineport_e2_4561
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:miineport_e2_4561&resultsPerPage=1
+  aliases:
+  - moxa/miineport-e2
+  - moxa/miineport-e2-1242
+  - moxa/miineport-e2-4561
+- mark: E3
+  name: MiiNePort E3
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:miineport_e3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:miineport_e3&resultsPerPage=1
+  aliases:
+  - moxa/miineport-e3

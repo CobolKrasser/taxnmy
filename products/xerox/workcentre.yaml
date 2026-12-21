@@ -1,0 +1,47 @@
+key: xerox/workcentre
+publisher: xerox
+name: WorkCentre
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-6333
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-6333
+aliases:
+- xerox/workcentre-3550
+- xerox/xerox-workcentre-3550
+- xerox/workcentre-6515
+- xerox/workcentre-ec7836
+- xerox/workcentre-ec7856
+models:
+- mark: '3550'
+  name: WorkCentre 3550
+  source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:xerox:workcentre
+    source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+  aliases:
+  - xerox/workcentre-3550
+  - xerox/xerox-workcentre-3550
+- mark: '6515'
+  name: WorkCentre 6515
+  source: https://www.cve.org/CVERecord?id=CVE-2024-12510
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-12510
+  aliases:
+  - xerox/workcentre-6515
+- mark: EC7836
+  name: WorkCentre EC7836
+  source: https://www.cve.org/CVERecord?id=CVE-2024-6333
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-6333
+  aliases:
+  - xerox/workcentre-ec7836
+- mark: EC7856
+  name: WorkCentre EC7856
+  source: https://www.cve.org/CVERecord?id=CVE-2024-6333
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-6333
+  aliases:
+  - xerox/workcentre-ec7856

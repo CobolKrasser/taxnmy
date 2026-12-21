@@ -1,0 +1,26 @@
+key: honeywell/c300
+publisher: honeywell
+name: C300
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2025-2520
+second_source: https://www.cve.org/CVERecord?id=CVE-2025-2521
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2025-2520
+aliases:
+- honeywell/c300-pcnt02
+- honeywell/c300-pcnt05
+models:
+- mark: PCNT02
+  name: C300 PCNT02
+  source: https://www.cve.org/CVERecord?id=CVE-2025-2520
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-2520
+  aliases:
+  - honeywell/c300-pcnt02
+- mark: PCNT05
+  name: C300 PCNT05
+  source: https://www.cve.org/CVERecord?id=CVE-2025-2521
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-2521
+  aliases:
+  - honeywell/c300-pcnt05

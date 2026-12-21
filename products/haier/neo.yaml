@@ -1,0 +1,46 @@
+key: haier/neo
+publisher: haier
+name: NEO
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- haier/neo10-1
+- haier/neo7-1
+- haier/neo7-2
+- haier/neo8-1
+models:
+- mark: NEO10-1
+  name: NEO10-1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/neo10-1
+- mark: NEO7-1
+  name: NEO7-1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/neo7-1
+- mark: NEO7-2
+  name: NEO7-2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/neo7-2
+- mark: NEO8-1
+  name: NEO8-1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/neo8-1

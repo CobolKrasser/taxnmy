@@ -1,0 +1,71 @@
+key: korenix/jetwave
+publisher: korenix
+name: JetWave
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- korenix/jetwave-2211c
+- korenix/korenix-jetwave-2211c
+- korenix/jetwave-2212g
+- korenix/korenix-jetwave-2212g
+- korenix/jetwave-2424
+- korenix/korenix-jetwave-2424
+- korenix/jetwave-2460
+- korenix/korenix-jetwave-2460
+- korenix/jetwave4221-hp-e
+- korenix/korenix-jetwave4221-hp-e
+models:
+- mark: 2211C
+  name: JetWave 2211C
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:korenix:jetwave_2211c
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:korenix:jetwave_2211c&resultsPerPage=1
+  aliases:
+  - korenix/jetwave-2211c
+  - korenix/korenix-jetwave-2211c
+- mark: 2212G
+  name: JetWave 2212G
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:korenix:jetwave_2212g
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:korenix:jetwave_2212g&resultsPerPage=1
+  aliases:
+  - korenix/jetwave-2212g
+  - korenix/korenix-jetwave-2212g
+- mark: '2424'
+  name: JetWave 2424
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - korenix/jetwave-2424
+  - korenix/korenix-jetwave-2424
+- mark: '2460'
+  name: JetWave 2460
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:korenix:jetwave_2460
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:korenix:jetwave_2460&resultsPerPage=1
+  aliases:
+  - korenix/jetwave-2460
+  - korenix/korenix-jetwave-2460
+- mark: JetWave4221 HP-E
+  name: JetWave4221 HP-E
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:korenix:jetwave_4221hp-e
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:korenix:jetwave_4221hp-e&resultsPerPage=1
+  aliases:
+  - korenix/jetwave4221-hp-e
+  - korenix/korenix-jetwave4221-hp-e

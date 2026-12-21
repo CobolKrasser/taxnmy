@@ -1,0 +1,130 @@
+key: lenovo/ideapad
+publisher: lenovo
+name: IdeaPad
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+aliases:
+- lenovo/ideapad-1-11igl05
+- lenovo/ideapad-1-11igl05-laptop-bios
+- lenovo/ideapad-1-14alc7
+- lenovo/ideapad-1-14alc7-laptop-bios
+- lenovo/ideapad-1-14igl05
+- lenovo/ideapad-1-14igl05-laptop-bios
+- lenovo/ideapad-1-15alc7
+- lenovo/ideapad-1-15alc7-laptop-bios
+- lenovo/ideapad-3-14aba7
+- lenovo/ideapad-3-14aba7-laptop-bios
+- lenovo/ideapad-3-14alc6
+- lenovo/ideapad-3-14alc6-laptop-bios
+- lenovo/ideapad-3-15aba7
+- lenovo/ideapad-3-15aba7-laptop-bios
+- lenovo/ideapad-3-15alc6
+- lenovo/ideapad-3-15alc6-laptop-bios
+- lenovo/ideapad-3-17aba7
+- lenovo/ideapad-3-17aba7-laptop-bios
+- lenovo/ideapad-3-17alc6
+- lenovo/ideapad-3-17alc6-laptop-bios
+- lenovo/ideapad-5-15aba7
+- lenovo/ideapad-5-15aba7-bios
+- lenovo/ideapad-5-15alc05
+- lenovo/ideapad-5-15alc05-laptop-bios
+models:
+- mark: 1 11IGL05
+  name: IdeaPad 1 11IGL05
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/ideapad-1-11igl05
+  - lenovo/ideapad-1-11igl05-laptop-bios
+- mark: 1 14ALC7
+  name: IdeaPad 1 14ALC7
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/ideapad-1-14alc7
+  - lenovo/ideapad-1-14alc7-laptop-bios
+- mark: 1 14IGL05
+  name: IdeaPad 1 14IGL05
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/ideapad-1-14igl05
+  - lenovo/ideapad-1-14igl05-laptop-bios
+- mark: 1 15ALC7
+  name: IdeaPad 1 15ALC7
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/ideapad-1-15alc7
+  - lenovo/ideapad-1-15alc7-laptop-bios
+- mark: 3 14ABA7
+  name: IdeaPad 3 14ABA7
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/ideapad-3-14aba7
+  - lenovo/ideapad-3-14aba7-laptop-bios
+- mark: 3 14ALC6
+  name: IdeaPad 3 14ALC6
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/ideapad-3-14alc6
+  - lenovo/ideapad-3-14alc6-laptop-bios
+- mark: 3 15ABA7
+  name: IdeaPad 3 15ABA7
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/ideapad-3-15aba7
+  - lenovo/ideapad-3-15aba7-laptop-bios
+- mark: 3 15ALC6
+  name: IdeaPad 3 15ALC6
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/ideapad-3-15alc6
+  - lenovo/ideapad-3-15alc6-laptop-bios
+- mark: 3 17ABA7
+  name: IdeaPad 3 17ABA7
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/ideapad-3-17aba7
+  - lenovo/ideapad-3-17aba7-laptop-bios
+- mark: 3 17ALC6
+  name: IdeaPad 3 17ALC6
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/ideapad-3-17alc6
+  - lenovo/ideapad-3-17alc6-laptop-bios
+- mark: 5 15ABA7
+  name: IdeaPad 5 15ABA7
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  aliases:
+  - lenovo/ideapad-5-15aba7
+  - lenovo/ideapad-5-15aba7-bios
+- mark: 5-15ALC05
+  name: IdeaPad 5-15ALC05
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/ideapad-5-15alc05
+  - lenovo/ideapad-5-15alc05-laptop-bios

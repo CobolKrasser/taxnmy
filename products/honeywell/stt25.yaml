@@ -1,0 +1,39 @@
+key: honeywell/stt25
+publisher: honeywell
+name: STT25
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- honeywell/stt25h-hart-5-transmitter
+- honeywell/honeywell-stt25h-hart-5-transmitter
+- honeywell/stt25s-hart-5-transmitter
+- honeywell/honeywell-stt25s-hart-5-transmitter
+- honeywell/stt25t-hart-5-transmitter
+- honeywell/honeywell-stt25t-hart-5-transmitter
+models:
+- mark: STT25H HART 5 Transmitter
+  name: STT25H HART 5 Transmitter
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - honeywell/stt25h-hart-5-transmitter
+  - honeywell/honeywell-stt25h-hart-5-transmitter
+- mark: STT25S HART 5 Transmitter
+  name: STT25S HART 5 Transmitter
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - honeywell/stt25s-hart-5-transmitter
+  - honeywell/honeywell-stt25s-hart-5-transmitter
+- mark: STT25T HART 5 Transmitter
+  name: STT25T HART 5 Transmitter
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - honeywell/stt25t-hart-5-transmitter
+  - honeywell/honeywell-stt25t-hart-5-transmitter

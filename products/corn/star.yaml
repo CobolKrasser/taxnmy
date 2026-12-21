@@ -1,0 +1,73 @@
+key: corn/star
+publisher: corn
+name: Star
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- corn/star10-3g
+- corn/star10-pro
+- corn/star7-3g
+- corn/star8
+- corn/star8-3g
+- corn/star9-max
+- corn/star9-pro
+models:
+- mark: Star10_3G
+  name: Star10_3G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - corn/star10-3g
+- mark: Star10_Pro
+  name: Star10_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - corn/star10-pro
+- mark: Star7_3G
+  name: Star7_3G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - corn/star7-3g
+- mark: Star8
+  name: Star8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - corn/star8
+- mark: Star8_3G
+  name: Star8_3G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - corn/star8-3g
+- mark: Star9_Max
+  name: Star9_Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - corn/star9-max
+- mark: Star9_Pro
+  name: Star9_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - corn/star9-pro

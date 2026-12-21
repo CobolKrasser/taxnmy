@@ -1,0 +1,28 @@
+key: vsmart/vintv
+publisher: vsmart
+name: VINTV
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- vsmart/vintv-2k
+- vsmart/vintv-4k
+models:
+- mark: 2K
+  name: VINTV 2K
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vsmart/vintv-2k
+- mark: 4K
+  name: VINTV 4K
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vsmart/vintv-4k

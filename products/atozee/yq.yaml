@@ -1,0 +1,37 @@
+key: atozee/yq
+publisher: atozee
+name: YQ
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- atozee/yq10s-gold
+- atozee/yq10s-max
+- atozee/yq10s-pro
+models:
+- mark: YQ10S_Gold
+  name: YQ10S_Gold
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - atozee/yq10s-gold
+- mark: YQ10S_MAX
+  name: YQ10S_MAX
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - atozee/yq10s-max
+- mark: YQ10S_PRO
+  name: YQ10S_PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - atozee/yq10s-pro

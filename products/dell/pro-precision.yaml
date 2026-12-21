@@ -1,0 +1,75 @@
+key: dell/pro-precision
+publisher: dell
+name: Pro Precision
+kind: device
+source: https://fwupd.org/lvfs/devices/com.dell.uefidcd4ec12.firmware
+second_source: https://fwupd.org/lvfs/devices/com.dell.uefi5c67b0ac.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.dell.uefidcd4ec12.firmware
+aliases:
+- dell/pro-precision-5-14-pw514261
+- dell/pro-precision-5-16-pw516261
+- dell/pro-precision-7-14-pw714260
+- dell/pro-precision-7-16-pw716260
+- dell/pro-precision-7-r1-pw7r1260
+- dell/pro-precision-7-t1-pw7t1260
+- dell/pro-precision-7-t1
+- dell/pro-precision-9-t4-pw9t4260
+- dell/pro-precision-9-t6-pw9t6260
+- dell/pro-precision-9-t2-pw9t2260
+models:
+- mark: 5 14 PW514261
+  name: Pro Precision 5 14 PW514261
+  source: https://fwupd.org/lvfs/devices/com.dell.uefidcd4ec12.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidcd4ec12.firmware
+  identifiers:
+  - lvfs: dcd4ec12-2264-4507-86a4-bc79bf3a78eb
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidcd4ec12.firmware
+  aliases:
+  - dell/pro-precision-5-14-pw514261
+  - dell/pro-precision-5-16-pw516261
+- mark: 7 14 PW714260
+  name: Pro Precision 7 14 PW714260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi5c67b0ac.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5c67b0ac.firmware
+  identifiers:
+  - lvfs: 5c67b0ac-7c24-450d-8783-f9a5599ea034
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5c67b0ac.firmware
+  aliases:
+  - dell/pro-precision-7-14-pw714260
+  - dell/pro-precision-7-16-pw716260
+- mark: 7 R1 PW7R1260
+  name: Pro Precision 7 R1 PW7R1260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi92399f5d.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi92399f5d.firmware
+  identifiers:
+  - lvfs: 92399f5d-6a19-421b-a639-70fbf4cfbbc9
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi92399f5d.firmware
+  aliases:
+  - dell/pro-precision-7-r1-pw7r1260
+- mark: 7 T1 PW7T1260
+  name: Pro Precision 7 T1 PW7T1260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi5f7147b5.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5f7147b5.firmware
+  identifiers:
+  - lvfs: 5f7147b5-b213-4c6f-955c-2e536bca686f
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5f7147b5.firmware
+  aliases:
+  - dell/pro-precision-7-t1-pw7t1260
+  - dell/pro-precision-7-t1
+- mark: 9 T4 PW9T4260
+  name: Pro Precision 9 T4 PW9T4260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie7fa581f.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie7fa581f.firmware
+  identifiers:
+  - lvfs: e7fa581f-dac6-4845-a419-1d99f0256ae6
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie7fa581f.firmware
+  aliases:
+  - dell/pro-precision-9-t4-pw9t4260
+  - dell/pro-precision-9-t6-pw9t6260
+  - dell/pro-precision-9-t2-pw9t2260

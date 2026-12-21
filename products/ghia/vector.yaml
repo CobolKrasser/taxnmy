@@ -1,0 +1,46 @@
+key: ghia/vector
+publisher: ghia
+name: VECTOR
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- ghia/vector-slim
+- ghia/vector-slim2
+- ghia/vector10-1
+- ghia/vector10plus
+models:
+- mark: SLIM
+  name: VECTOR_SLIM
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ghia/vector-slim
+- mark: SLIM2
+  name: VECTOR_SLIM2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ghia/vector-slim2
+- mark: VECTOR10.1
+  name: VECTOR10.1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ghia/vector10-1
+- mark: VECTOR10Plus
+  name: VECTOR10Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ghia/vector10plus

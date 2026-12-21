@@ -1,0 +1,64 @@
+key: xgimi/horizon
+publisher: xgimi
+name: HORIZON
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- xgimi/horizon-20
+- xgimi/horizon-20-max
+- xgimi/horizon-20-pro
+- xgimi/horizon-30-max
+- xgimi/horizon-30-pro
+- xgimi/horizon-30-ultra-max
+models:
+- mark: '20'
+  name: HORIZON 20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/horizon-20
+- mark: 20 Max
+  name: HORIZON 20 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/horizon-20-max
+- mark: 20 Pro
+  name: HORIZON 20 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/horizon-20-pro
+- mark: 30 Max
+  name: HORIZON 30 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/horizon-30-max
+- mark: 30 Pro
+  name: HORIZON 30 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/horizon-30-pro
+- mark: 30 Ultra Max
+  name: HORIZON 30 Ultra Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/horizon-30-ultra-max

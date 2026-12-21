@@ -1,0 +1,33 @@
+key: johnson-controls/kantech
+publisher: johnson-controls
+name: Kantech
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- johnson-controls/kantech-kt1-door-controller-rev01
+- johnson-controls/kantech-kt2-door-controller-rev01
+- johnson-controls/kantech-kt400-door-controller-rev01
+models:
+- mark: KT1 Door Controller, Rev01
+  name: Kantech KT1 Door Controller, Rev01
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - johnson-controls/kantech-kt1-door-controller-rev01
+- mark: KT2 Door Controller, Rev01
+  name: Kantech KT2 Door Controller, Rev01
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - johnson-controls/kantech-kt2-door-controller-rev01
+- mark: KT400 Door Controller, Rev01
+  name: Kantech KT400 Door Controller, Rev01
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - johnson-controls/kantech-kt400-door-controller-rev01

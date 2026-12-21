@@ -5,4 +5,43 @@ kind: device
 source: https://www.sick.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- sick/fx0-gpnt00000
+- sick/fx0-gpnt00000-flexisoft-pnet-gatew
+- sick/fx0-gpnt00030
+- sick/fx0-gpnt00030-flexisoft-pnet-gatew-v2
+- sick/fx0-gpnt00010
+- sick/fx0-gpnt00010-flexisoft-pnet-gw-c
+models:
+- mark: GPNT00000
+  name: FX0-GPNT00000
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1044074'
+    source: https://www.sick.com/.well-known/csaf/white/2019/sca-2019-0002.json
+  - cpe: cpe:2.3:h:sick:fx0-gpnt00000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:fx0-gpnt00000&resultsPerPage=1
+  - ordernumber: '1121597'
+    source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0001.json
+  - cpe: cpe:2.3:h:sick:fx0-gpnt00010
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:fx0-gpnt00010&resultsPerPage=1
+  aliases:
+  - sick/fx0-gpnt00000
+  - sick/fx0-gpnt00000-flexisoft-pnet-gatew
+  - sick/fx0-gpnt00010
+  - sick/fx0-gpnt00010-flexisoft-pnet-gw-c
+- mark: GPNT00030
+  name: FX0-GPNT00030
+  source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.sick.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: '1099832'
+    source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0011.json
+  - cpe: cpe:2.3:h:sick:fx0-gpnt00030
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:fx0-gpnt00030&resultsPerPage=1
+  aliases:
+  - sick/fx0-gpnt00030
+  - sick/fx0-gpnt00030-flexisoft-pnet-gatew-v2
