@@ -40,13 +40,8 @@ models:
     source: https://openwrt.org/toh/hwdata/watchguard/watchguard_firebox_t10
   aliases:
   - watchguard/firebox-t10-ds1ae3
-- mark: T10-W (DS3AE3)
-  name: Firebox T10-W (DS3AE3)
-  source: https://openwrt.org/toh/hwdata/watchguard/watchguard_firebox_t10-w_ds3ae3
-  versions:
-    source: https://openwrt.org/toh/hwdata/watchguard/watchguard_firebox_t10-w_ds3ae3
-  aliases:
   - watchguard/firebox-t10-w-ds3ae3
+  second_source: https://openwrt.org/toh/hwdata/watchguard/watchguard_firebox_t10-w_ds3ae3
 - mark: T15 (MS1AE3)
   name: Firebox T15 (MS1AE3)
   source: https://openwrt.org/toh/hwdata/watchguard/watchguard_t15_ms1ae3
