@@ -1,0 +1,64 @@
+key: skyworth/leap
+publisher: skyworth
+name: Leap
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- skyworth/leap-l1
+- skyworth/leap-s1
+- skyworth/leap-s2
+- skyworth/leap-s3
+- skyworth/leap-s3pro
+- skyworth/leap-s4
+models:
+- mark: L1
+  name: Leap-L1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - skyworth/leap-l1
+- mark: S1
+  name: LEAP-S1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - skyworth/leap-s1
+- mark: S2
+  name: Leap-S2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - skyworth/leap-s2
+- mark: S3
+  name: Leap-S3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - skyworth/leap-s3
+- mark: S3pro
+  name: LEAP-S3pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - skyworth/leap-s3pro
+- mark: S4
+  name: Leap-S4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - skyworth/leap-s4

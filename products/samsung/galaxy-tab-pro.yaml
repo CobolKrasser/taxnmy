@@ -13,6 +13,8 @@ aliases:
 - samsung/galaxy-tab-pro-12-2
 - samsung/galaxy-tab-pro-8-4
 - samsung/galaxy-tap-pro-8-4
+- samsung/galaxy-tab-pro-12-2-lte
+- samsung/galaxy-tab-pro-10-1-chef-collection
 models:
 - mark: '10.1'
   name: Galaxy Tab PRO 10.1
@@ -43,3 +45,20 @@ models:
   aliases:
   - samsung/galaxy-tab-pro-8-4
   - samsung/galaxy-tap-pro-8-4
+- mark: 12.2 LTE
+  name: Galaxy Tab Pro 12.2 LTE
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  archived:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-pro-12-2-lte
+- mark: 10.1 Chef Collection
+  name: Galaxy Tab Pro 10.1 Chef Collection
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-tab-pro-10-1-chef-collection

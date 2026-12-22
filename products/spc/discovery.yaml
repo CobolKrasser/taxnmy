@@ -6,4 +6,65 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- spc/discovery-2
+- spc/discovery-2-eea
+- spc/discovery-2-me
+- spc/discovery-2-me-eea
+- spc/discovery-3
+- spc/discovery-3-pro
+- spc/discovery-3-pro-eea
+- spc/discovery-pro
+- spc/discovery-se
+models:
+- mark: 1st gen
+  name: DISCOVERY (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/discovery-se
+- mark: '2'
+  name: DISCOVERY_2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/discovery-2
+  - spc/discovery-2-eea
+- mark: 2_ME
+  name: DISCOVERY_2_ME
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/discovery-2-me
+  - spc/discovery-2-me-eea
+- mark: '3'
+  name: DISCOVERY_3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/discovery-3
+- mark: 3_PRO
+  name: DISCOVERY_3_PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/discovery-3-pro
+  - spc/discovery-3-pro-eea
+- mark: Pro
+  name: Discovery Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/discovery-pro

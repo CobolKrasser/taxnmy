@@ -51,6 +51,17 @@ aliases:
 - vivo/v9-pro
 - vivo/v3max-a
 - vivo/v3max-plus-a
+- vivo/v50-lite-5g
+- vivo/v2202a
+- vivo/v60-lite-5g
+- vivo/v80-lite-5g
+- vivo/v29-lite-5g
+- vivo/v40-se-5g
+- vivo/v70-lite-5g
+- vivo/v30-lite-5g
+- vivo/v40-lite-5g
+- vivo/v2417
+- vivo/v29e-5g
 models:
 - mark: V1
   name: V1
@@ -133,6 +144,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/v29e
+  - vivo/v29e-5g
 - mark: V3
   name: V3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -390,3 +402,76 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/v3max-plus-a
+- mark: V50 Lite 5G
+  name: V50 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v50-lite-5g
+- mark: V2202A
+  name: V2202A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v2202a
+- mark: V60 Lite 5G
+  name: V60 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v60-lite-5g
+- mark: V80 Lite 5G
+  name: V80 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v80-lite-5g
+- mark: V29 Lite 5G
+  name: V29 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v29-lite-5g
+- mark: V40 SE 5G
+  name: V40 SE 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v40-se-5g
+- mark: V70 Lite 5G
+  name: V70 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v70-lite-5g
+- mark: V30 Lite 5G
+  name: V30 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v30-lite-5g
+- mark: V40 Lite 5G
+  name: V40 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v40-lite-5g
+  - vivo/v2417

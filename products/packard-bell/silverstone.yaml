@@ -1,0 +1,46 @@
+key: packard-bell/silverstone
+publisher: packard-bell
+name: SILVERSTONE
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- packard-bell/silverstone-t10
+- packard-bell/silverstone-t10x
+- packard-bell/silverstone-t11
+- packard-bell/silverstone-t18
+models:
+- mark: T10
+  name: SILVERSTONE-T10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - packard-bell/silverstone-t10
+- mark: T10X
+  name: Silverstone-T10X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - packard-bell/silverstone-t10x
+- mark: T11
+  name: SILVERSTONE-T11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - packard-bell/silverstone-t11
+- mark: T18
+  name: SILVERSTONE-T18
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - packard-bell/silverstone-t18

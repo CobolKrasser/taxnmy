@@ -1,0 +1,76 @@
+key: google/chromecast
+publisher: google
+name: Chromecast
+kind: device
+source: https://endoflife.date/chromecast
+second_source: https://wiki.lineageos.org/devices/sabrina/
+versions:
+  source: https://endoflife.date/chromecast
+aliases:
+- google/chromecast-1st-gen
+- google/chromecast-2nd-gen
+- google/chromecast-3rd-gen
+- google/chromecast-audio
+- google/chromecast-ultra
+- google/chromecast-w-google-tv-hd
+- google/chromecast-google-tv-hd
+- google/chromecast-with-google-tv-4k
+- google/chromecast-google-tv
+- google/chromecast-w-google-tv-4k
+models:
+- mark: (1st gen)
+  name: Chromecast (1st gen)
+  source: https://endoflife.date/chromecast
+  versions:
+    source: https://endoflife.date/chromecast
+  archived:
+    source: https://endoflife.date/chromecast
+  aliases:
+  - google/chromecast-1st-gen
+- mark: (2nd gen)
+  name: Chromecast (2nd gen)
+  source: https://endoflife.date/chromecast
+  versions:
+    source: https://endoflife.date/chromecast
+  aliases:
+  - google/chromecast-2nd-gen
+- mark: (3rd gen)
+  name: Chromecast (3rd gen)
+  source: https://endoflife.date/chromecast
+  versions:
+    source: https://endoflife.date/chromecast
+  aliases:
+  - google/chromecast-3rd-gen
+- mark: Audio
+  name: Chromecast Audio
+  source: https://endoflife.date/chromecast
+  versions:
+    source: https://endoflife.date/chromecast
+  aliases:
+  - google/chromecast-audio
+- mark: Ultra
+  name: Chromecast Ultra
+  source: https://endoflife.date/chromecast
+  versions:
+    source: https://endoflife.date/chromecast
+  aliases:
+  - google/chromecast-ultra
+- mark: w/Google TV (HD)
+  name: Chromecast w/Google TV (HD)
+  source: https://endoflife.date/chromecast
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    source: https://endoflife.date/chromecast
+  aliases:
+  - google/chromecast-w-google-tv-hd
+  - google/chromecast-google-tv-hd
+- mark: with Google TV (4K)
+  name: Chromecast with Google TV (4K)
+  source: https://wiki.lineageos.org/devices/sabrina/
+  second_source: https://endoflife.date/chromecast
+  versions:
+    source: https://wiki.lineageos.org/devices/sabrina/
+  aliases:
+  - google/chromecast-with-google-tv-4k
+  - google/chromecast-google-tv
+  - google/chromecast-w-google-tv-4k

@@ -10,3 +10,54 @@ aliases:
 - xiaomi/redmi-9-prime
 - xiaomi/redmi-9
 - redmi/redmi-9
+- redmi/9a
+- xiaomi/redmi-9a
+- redmi/redmi-9a
+- redmi/9c
+- xiaomi/redmi-9c
+- redmi/redmi-9c
+- redmi/9t
+- xiaomi/redmi-9t
+- redmi/redmi-9t
+- redmi/9-power
+- xiaomi/redmi-9-power
+- redmi/redmi-9-power
+models:
+- mark: 1st gen
+  name: 9 (1st gen)
+  source: https://wiki.lineageos.org/devices/lancelot/
+  versions:
+    source: https://wiki.lineageos.org/devices/lancelot/
+- mark: 9A
+  name: 9A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/9a
+  - xiaomi/redmi-9a
+  - redmi/redmi-9a
+- mark: 9C
+  name: 9C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/9c
+  - xiaomi/redmi-9c
+  - redmi/redmi-9c
+- mark: 9T
+  name: 9T
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/9t
+  - xiaomi/redmi-9t
+  - redmi/redmi-9t
+  - redmi/9-power
+  - xiaomi/redmi-9-power
+  - redmi/redmi-9-power

@@ -1,0 +1,28 @@
+key: qmobile/m
+publisher: qmobile
+name: M
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- qmobile/m350-pro
+- qmobile/m6-lite
+models:
+- mark: M350 Pro
+  name: M350 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/m350-pro
+- mark: M6 Lite
+  name: M6 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/m6-lite

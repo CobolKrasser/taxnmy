@@ -9,6 +9,7 @@ versions:
 aliases:
 - sony/xperia-t2-ultra
 - sony/xperia-t3
+- sony/xperia-t2-ultra-dual
 models:
 - mark: 1st gen
   name: Xperia T (1st gen)
@@ -32,3 +33,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-t3
+- mark: Xperia T2 Ultra dual
+  name: Xperia T2 Ultra dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-t2-ultra-dual

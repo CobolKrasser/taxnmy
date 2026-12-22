@@ -6,4 +6,65 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- sharp/aquos-wish2
+- sharp/aquos-wish3
+- sharp/aquos-wish4
+- sharp/aquos-wish5
+- sharp/aquos-wish5s
+- sharp/aquos-wish6
+models:
+- mark: 1st gen
+  name: AQUOS wish (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: wish2
+  name: AQUOS wish2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-wish2
+- mark: wish3
+  name: AQUOS wish3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-wish3
+- mark: wish4
+  name: AQUOS wish4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-wish4
+- mark: wish5
+  name: AQUOS wish5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-wish5
+- mark: wish5s
+  name: AQUOS wish5s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-wish5s
+- mark: wish6
+  name: AQUOS wish6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-wish6

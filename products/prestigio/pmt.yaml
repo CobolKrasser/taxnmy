@@ -81,6 +81,8 @@ aliases:
 - prestigio/pmt7177-3g
 - prestigio/pmt7287-3g
 - prestigio/pmt7787-3g
+- prestigio/pmt7287c3g
+- prestigio/pmt3151-3g-d-cis
 models:
 - mark: PMT1177_3G
   name: PMT1177_3G
@@ -213,6 +215,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - prestigio/pmt3151-3g
+  - prestigio/pmt3151-3g-d-cis
 - mark: PMT3157_3G
   name: PMT3157_3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -569,3 +572,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - prestigio/pmt7787-3g
+- mark: PMT7287C3G
+  name: PMT7287C3G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt7287c3g

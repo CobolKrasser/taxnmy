@@ -13,3 +13,152 @@ aliases:
 - pritom/p7-a11-eea
 - pritom/p7-a11-row
 - pritom/p7-eea
+- pritom/p7-a03
+- pritom/p7-a03-eea
+- pritom/p7-a04
+- pritom/p7-a04-eea
+- pritom/p7-a05
+- pritom/p7-a06
+- pritom/p7-a06-eea
+- pritom/p7-a07
+- pritom/p7-a07-eea
+- pritom/p7-a08
+- pritom/p7-a10-eea-01
+- pritom/p7-a10-m
+- pritom/p7-a10k
+- pritom/p7-a10k-eea
+- pritom/p7-a10k-w
+- pritom/p7-a11k
+- pritom/p7-a11k-row
+- pritom/p7plus
+- pritom/p7plus-eea
+- pritom/p7pro
+- pritom/p7pro-eea
+- pritom/p7pro-1
+models:
+- mark: 1st gen
+  name: P7 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: A03
+  name: P7_A03
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7-a03
+  - pritom/p7-a03-eea
+- mark: A04
+  name: P7_A04
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7-a04
+  - pritom/p7-a04-eea
+- mark: A05
+  name: P7_A05
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7-a05
+- mark: A06
+  name: P7_A06
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7-a06
+  - pritom/p7-a06-eea
+- mark: A07
+  name: P7_A07
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7-a07
+  - pritom/p7-a07-eea
+- mark: A08
+  name: P7_A08
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7-a08
+- mark: A10_EEA_01
+  name: P7_A10_EEA_01
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7-a10-eea-01
+- mark: A10_M
+  name: P7_A10_M
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7-a10-m
+- mark: A10K
+  name: P7_A10K
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7-a10k
+  - pritom/p7-a10k-eea
+- mark: A10K_W
+  name: P7_A10K_W
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7-a10k-w
+- mark: A11K
+  name: P7_A11K
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7-a11k
+  - pritom/p7-a11k-row
+- mark: P7PLUS
+  name: P7PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7plus
+  - pritom/p7plus-eea
+- mark: P7PRO
+  name: P7PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7pro
+  - pritom/p7pro-eea
+- mark: P7PRO_1
+  name: P7PRO_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pritom/p7pro-1

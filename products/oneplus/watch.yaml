@@ -1,0 +1,46 @@
+key: oneplus/watch
+publisher: oneplus
+name: Watch
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- oneplus/watch-2
+- oneplus/watch-2r
+- oneplus/watch-3
+- oneplus/watch-4
+models:
+- mark: '2'
+  name: Watch 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oneplus/watch-2
+- mark: 2R
+  name: Watch 2R
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oneplus/watch-2r
+- mark: '3'
+  name: Watch 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oneplus/watch-3
+- mark: '4'
+  name: Watch 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oneplus/watch-4

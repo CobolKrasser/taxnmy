@@ -9,3 +9,34 @@ versions:
   listed: https://wiki.lineageos.org/devices/nx609j/
 aliases:
 - nubia/red-magic
+- redmagic/red-magic-5s
+- nubia/red-magic-5s-china
+- nubia/red-magic-5s-global
+- redmagic/red-magic-5s-global
+- redmagic/red-magic-mars
+- nubia/red-magic-mars
+models:
+- mark: 1st gen
+  name: Red Magic (1st gen)
+  source: https://wiki.lineageos.org/devices/nx609j/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/nx609j/
+- mark: 5S
+  name: Red Magic 5S
+  source: https://wiki.lineageos.org/devices/nx659j/variant3/
+  versions:
+    source: https://wiki.lineageos.org/devices/nx659j/variant3/
+  aliases:
+  - redmagic/red-magic-5s
+  - nubia/red-magic-5s-china
+  - nubia/red-magic-5s-global
+  - redmagic/red-magic-5s-global
+- mark: Mars
+  name: Red Magic Mars
+  source: https://wiki.lineageos.org/devices/nx619j/
+  versions:
+    source: https://wiki.lineageos.org/devices/nx619j/
+  aliases:
+  - redmagic/red-magic-mars
+  - nubia/red-magic-mars

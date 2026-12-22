@@ -17,6 +17,7 @@ aliases:
 - wiko/cink-plus
 - enspert/wiko-cink-plus
 - wiko/wiko-cink-plus
+- wiko/cink-slim-2
 models:
 - mark: FIVE
   name: CINK FIVE
@@ -48,3 +49,11 @@ models:
   - wiko/cink-plus
   - enspert/wiko-cink-plus
   - wiko/wiko-cink-plus
+- mark: SLIM 2
+  name: CINK SLIM 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/cink-slim-2

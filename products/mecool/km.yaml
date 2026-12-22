@@ -1,0 +1,37 @@
+key: mecool/km
+publisher: mecool
+name: KM
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- mecool/km2-plus
+- mecool/km7-plus
+- mecool/km9pro-max
+models:
+- mark: KM2 PLUS
+  name: KM2 PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mecool/km2-plus
+- mark: KM7 PLUS
+  name: KM7 PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mecool/km7-plus
+- mark: KM9PRO MAX
+  name: KM9PRO MAX
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mecool/km9pro-max

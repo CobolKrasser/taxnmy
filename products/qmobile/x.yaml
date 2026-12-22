@@ -1,0 +1,46 @@
+key: qmobile/x
+publisher: qmobile
+name: X
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- qmobile/x32-power
+- qmobile/x700-pro
+- qmobile/x700-pro-ii
+- qmobile/x700-pro-lite
+models:
+- mark: X32 Power
+  name: X32 Power
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/x32-power
+- mark: X700 PRO
+  name: X700 PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/x700-pro
+- mark: X700 PRO II
+  name: X700 PRO II
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/x700-pro-ii
+- mark: X700 PRO Lite
+  name: X700 PRO Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/x700-pro-lite

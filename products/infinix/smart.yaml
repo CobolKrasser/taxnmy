@@ -31,6 +31,10 @@ aliases:
 - infinix/smart-2-pro
 - infinix/smart-3-plus
 - infinix/smart-6-hd
+- infinix/smart-7
+- tecno/infinix-smart-7
+- infinix/infinix-smart-7
+- infinix/smart-7-hd
 models:
 - mark: 1st gen
   name: SMART (1st gen)
@@ -202,3 +206,21 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-hd
+- mark: '7'
+  name: SMART 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/smart-7
+  - tecno/infinix-smart-7
+  - infinix/infinix-smart-7
+- mark: 7 HD
+  name: SMART 7 HD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/smart-7-hd

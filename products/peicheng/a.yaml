@@ -1,0 +1,28 @@
+key: peicheng/a
+publisher: peicheng
+name: A
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- peicheng/a3-max
+- peicheng/a5-air
+models:
+- mark: A3_MAX
+  name: A3_MAX
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - peicheng/a3-max
+- mark: A5_Air
+  name: A5_Air
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - peicheng/a5-air

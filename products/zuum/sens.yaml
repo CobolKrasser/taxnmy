@@ -1,0 +1,64 @@
+key: zuum/sens
+publisher: zuum
+name: SENS
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- zuum/sens-curve
+- zuum/sens-g
+- zuum/sens-g-ultra
+- zuum/sens-plus
+- zuum/sens-plus1
+- zuum/sens-pro
+models:
+- mark: CURVE
+  name: SENS_CURVE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/sens-curve
+- mark: G
+  name: SENS_G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/sens-g
+- mark: G_Ultra
+  name: Sens_G_Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/sens-g-ultra
+- mark: PLUS
+  name: SENS_PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/sens-plus
+- mark: PLUS1
+  name: SENS_PLUS1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/sens-plus1
+- mark: PRO
+  name: SENS PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/sens-pro

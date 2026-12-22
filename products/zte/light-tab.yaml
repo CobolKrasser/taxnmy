@@ -1,0 +1,28 @@
+key: zte/light-tab
+publisher: zte
+name: Light Tab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- zte/light-tab-2
+- zte/light-tab-2w
+models:
+- mark: '2'
+  name: Light Tab 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/light-tab-2
+- mark: 2W
+  name: Light Tab 2W
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/light-tab-2w

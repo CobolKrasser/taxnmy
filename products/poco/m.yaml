@@ -1,0 +1,127 @@
+key: poco/m
+publisher: xiaomi
+brand: poco
+name: M
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/miatoll/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- poco/m2
+- xiaomi/poco-m2
+- poco/poco-m2
+- poco/m2-pro
+- xiaomi/poco-m2-pro
+- poco/poco-m2-pro
+- poco/m3
+- xiaomi/poco-m3
+- poco/poco-m3
+- poco/m4-pro
+- xiaomi/poco-m4-pro
+- poco/poco-m4-pro
+- poco/m5
+- xiaomi/poco-m5
+- poco/poco-m5
+- poco/m5s
+- xiaomi/poco-m5s
+- poco/poco-m5s
+- poco/m6
+- xiaomi/poco-m6
+- poco/poco-m6
+- poco/m6-pro
+- xiaomi/poco-m6-pro
+- poco/poco-m6-pro
+- poco/m7
+- xiaomi/poco-m7
+- poco/poco-m7
+models:
+- mark: M2
+  name: M2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m2
+  - xiaomi/poco-m2
+  - poco/poco-m2
+- mark: M2 Pro
+  name: M2 Pro
+  source: https://wiki.lineageos.org/devices/miatoll/
+  versions:
+    source: https://wiki.lineageos.org/devices/miatoll/variant1/
+  aliases:
+  - poco/m2-pro
+  - xiaomi/poco-m2-pro
+  - poco/poco-m2-pro
+- mark: M3
+  name: M3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m3
+  - xiaomi/poco-m3
+  - poco/poco-m3
+- mark: M4 Pro
+  name: M4 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m4-pro
+  - xiaomi/poco-m4-pro
+  - poco/poco-m4-pro
+- mark: M5
+  name: M5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m5
+  - xiaomi/poco-m5
+  - poco/poco-m5
+- mark: M5s
+  name: M5s
+  source: https://wiki.lineageos.org/devices/rosemary/
+  versions:
+    source: https://wiki.lineageos.org/devices/rosemary/variant4/
+  aliases:
+  - poco/m5s
+  - xiaomi/poco-m5s
+  - poco/poco-m5s
+- mark: M6
+  name: M6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m6
+  - xiaomi/poco-m6
+  - poco/poco-m6
+- mark: M6 Pro
+  name: M6 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m6-pro
+  - xiaomi/poco-m6-pro
+  - poco/poco-m6-pro
+- mark: M7
+  name: M7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m7
+  - xiaomi/poco-m7
+  - poco/poco-m7

@@ -31,6 +31,7 @@ aliases:
 - oppo/find-x9s-pro
 - oppo/find-x8s
 - oppo/find-x8s-plus
+- oppo/find-x2-neo-reno3-pro
 models:
 - mark: 1st gen
   name: Find X (1st gen)
@@ -204,3 +205,11 @@ models:
   aliases:
   - oppo/find-x8s
   - oppo/find-x8s-plus
+- mark: Find X2 Neo/Reno3 Pro
+  name: Find X2 Neo/Reno3 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/find-x2-neo-reno3-pro

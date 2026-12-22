@@ -10,3 +10,43 @@ versions:
 aliases:
 - xiaomi/redmi-3
 - redmi/redmi-3
+- redmi/3-prime
+- xiaomi/redmi-3-prime
+- redmi/redmi-3-prime
+- redmi/3s
+- xiaomi/redmi-3s
+- redmi/redmi-3s
+- redmi/3x
+- xiaomi/redmi-3x
+- redmi/redmi-3x
+models:
+- mark: 1st gen
+  name: 3 (1st gen)
+  source: https://wiki.lineageos.org/devices/ido/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/ido/
+- mark: Prime
+  name: 3 Prime
+  source: https://wiki.lineageos.org/devices/ido/variant2/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/ido/variant2/
+  aliases:
+  - redmi/3-prime
+  - xiaomi/redmi-3-prime
+  - redmi/redmi-3-prime
+- mark: 3S
+  name: 3S
+  source: https://wiki.lineageos.org/devices/Mi8937/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/Mi8937/
+  aliases:
+  - redmi/3s
+  - xiaomi/redmi-3s
+  - redmi/redmi-3s
+  - redmi/3x
+  - xiaomi/redmi-3x
+  - redmi/redmi-3x
+  second_source: https://wiki.lineageos.org/devices/Mi8937/variant2/

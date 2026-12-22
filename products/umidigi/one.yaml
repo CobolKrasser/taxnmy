@@ -6,4 +6,34 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- umidigi/one-max
+- umidigi/one-max-ru
+- umidigi/one-max-e
+- umidigi/one-pro
+models:
+- mark: 1st gen
+  name: One (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/one-pro
+- mark: Max
+  name: One Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/one-max
+  - umidigi/one-max-ru
+- mark: Max E
+  name: One Max E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/one-max-e

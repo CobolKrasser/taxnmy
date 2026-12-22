@@ -1,0 +1,64 @@
+key: ulefone/s
+publisher: ulefone
+name: S
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- ulefone/s10-pro
+- ulefone/s11-pro
+- ulefone/s7
+- ulefone/s8
+- ulefone/s8-pro
+- ulefone/s9-pro
+models:
+- mark: S10_Pro
+  name: S10_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/s10-pro
+- mark: S11_Pro
+  name: S11_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/s11-pro
+- mark: S7
+  name: S7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/s7
+- mark: S8
+  name: S8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/s8
+- mark: S8 Pro
+  name: S8 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/s8-pro
+- mark: S9_Pro
+  name: S9_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/s9-pro

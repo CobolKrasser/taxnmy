@@ -10,3 +10,32 @@ versions:
 aliases:
 - oppo/realme-3
 - realme/realme-3
+- realme/3-pro
+- realme/3pro
+- oppo/realme-3pro
+- realme/realme-3pro
+- realme/3i
+- oppo/realme-3i
+- realme/realme-3i
+models:
+- mark: 1st gen
+  name: 3 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/3i
+  - oppo/realme-3i
+  - realme/realme-3i
+- mark: Pro
+  name: 3 Pro
+  source: https://wiki.lineageos.org/devices/RMX1851/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/RMX1851/
+  aliases:
+  - realme/3-pro
+  - realme/3pro
+  - oppo/realme-3pro
+  - realme/realme-3pro

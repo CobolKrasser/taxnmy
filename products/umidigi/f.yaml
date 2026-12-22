@@ -1,0 +1,74 @@
+key: umidigi/f
+publisher: umidigi
+name: F
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- umidigi/f1
+- umidigi/f1-eea
+- umidigi/f2
+- umidigi/f3
+- umidigi/f3-eea
+- umidigi/f3-pro
+- umidigi/f3-pro-eea
+- umidigi/f3-se
+- umidigi/f3-se-eea
+- umidigi/f3s
+- umidigi/f3s-eea
+models:
+- mark: F1
+  name: F1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/f1
+  - umidigi/f1-eea
+- mark: F2
+  name: F2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/f2
+- mark: F3
+  name: F3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/f3
+  - umidigi/f3-eea
+- mark: F3 Pro
+  name: F3 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/f3-pro
+  - umidigi/f3-pro-eea
+- mark: F3 SE
+  name: F3 SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/f3-se
+  - umidigi/f3-se-eea
+- mark: F3S
+  name: F3S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/f3s
+  - umidigi/f3s-eea

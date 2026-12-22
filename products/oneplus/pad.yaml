@@ -5,8 +5,60 @@ kind: device
 source: https://endoflife.date/oneplus
 versions:
   source: https://endoflife.date/oneplus
-identifiers: []
-aliases:
-- oneplus/oneplus-pad
 archived:
   source: https://endoflife.date/oneplus
+aliases:
+- oneplus/oneplus-pad
+- oneplus/pad-2
+- oneplus/oneplus-pad-2
+- oneplus/pad2
+- oneplus/pad-3
+- oneplus/oneplus-pad-3
+- oneplus/pad-3-pro
+- oneplus/pad-4
+- oneplus/pad-lite
+models:
+- mark: 1st gen
+  name: Pad (1st gen)
+  source: https://endoflife.date/oneplus
+  versions:
+    source: https://endoflife.date/oneplus
+- mark: '2'
+  name: Pad 2
+  source: https://endoflife.date/oneplus
+  versions:
+    source: https://endoflife.date/oneplus
+  aliases:
+  - oneplus/pad-2
+  - oneplus/oneplus-pad-2
+  - oneplus/pad2
+- mark: '3'
+  name: Pad 3
+  source: https://endoflife.date/oneplus
+  versions:
+    source: https://endoflife.date/oneplus
+  aliases:
+  - oneplus/pad-3
+  - oneplus/oneplus-pad-3
+- mark: 3 Pro
+  name: Pad 3 Pro
+  source: https://wiki.lineageos.org/devices/iceland/
+  versions:
+    source: https://wiki.lineageos.org/devices/iceland/variant1/
+  aliases:
+  - oneplus/pad-3-pro
+- mark: '4'
+  name: Pad 4
+  source: https://wiki.lineageos.org/devices/iceland/variant2/
+  versions:
+    source: https://wiki.lineageos.org/devices/iceland/variant2/
+  aliases:
+  - oneplus/pad-4
+- mark: Lite
+  name: Pad Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oneplus/pad-lite

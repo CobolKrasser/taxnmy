@@ -6,4 +6,28 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- nokia/c1-2nd-edition
+- hmd-global/nokia-c1-2nd-edition
+- nokia/nokia-c1-2nd-edition
+- nokia/c12-pro
+models:
+- mark: 1st gen
+  name: C12 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nokia/c12-pro
+- mark: 2nd Edition
+  name: C1 2nd Edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    source: https://endoflife.date/nokia
+  archived:
+    source: https://endoflife.date/nokia
+  aliases:
+  - nokia/c1-2nd-edition
+  - hmd-global/nokia-c1-2nd-edition
+  - nokia/nokia-c1-2nd-edition

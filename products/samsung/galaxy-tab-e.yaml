@@ -10,6 +10,8 @@ aliases:
 - samsung/galaxy-tab-e8-0
 - samsung/galaxy-tabe-8-0
 - samsung/galaxy-tab-e-9-6
+- samsung/galaxy-tab-e-9-6-wifi
+- samsung/galaxy-tab-e-8-0-lte-sprint
 models:
 - mark: '8.0'
   name: Galaxy Tab E 8.0
@@ -31,3 +33,19 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-e-9-6
+- mark: 9.6 (WiFi)
+  name: Galaxy Tab E 9.6 (WiFi)
+  source: https://wiki.lineageos.org/devices/gtelwifiue/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/gtelwifiue/
+  aliases:
+  - samsung/galaxy-tab-e-9-6-wifi
+- mark: 8.0 LTE (Sprint)
+  name: Galaxy Tab E 8.0 LTE (Sprint)
+  source: https://wiki.lineageos.org/devices/gtesqltespr/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/gtesqltespr/
+  aliases:
+  - samsung/galaxy-tab-e-8-0-lte-sprint

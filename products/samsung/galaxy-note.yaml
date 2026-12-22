@@ -37,6 +37,16 @@ aliases:
 - samsung/galaxy-note8
 - samsung/galaxy-note10
 - samsung/galaxy-note10-plus
+- samsung/galaxy-note-10-1-wi-fi-2014
+- samsung/galaxy-note4-s-lte
+- samsung/galaxy-note10-plus-5g
+- samsung/galaxy-note-3-lte-n900t-v-w8
+- samsung/galaxy-note-3-lte-n900k-l-s
+- samsung/galaxy-note-3-international-3g
+- samsung/galaxy-note-8-0-wi-fi
+- samsung/galaxy-note-3-lte-n9005-p
+- samsung/galaxy-note-2-lte
+- samsung/galaxy-note20-ultra-5g
 models:
 - mark: 1st gen
   name: Galaxy Note (1st gen)
@@ -121,6 +131,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-note-8-0
+  - samsung/galaxy-note-8-0-wi-fi
+  second_source: https://wiki.lineageos.org/devices/n5110/
 - mark: '9'
   name: Galaxy Note 9
   source: https://endoflife.date/samsung-mobile
@@ -175,6 +187,8 @@ models:
   aliases:
   - samsung/galaxy-note2
   - samsung/galaxy-note-ii
+  - samsung/galaxy-note-2-lte
+  second_source: https://wiki.lineageos.org/devices/t0lte/
 - mark: Note20
   name: Galaxy Note20
   source: https://endoflife.date/samsung-mobile
@@ -188,6 +202,7 @@ models:
   aliases:
   - samsung/galaxy-note20
   - samsung/galaxy-note20-ultra
+  - samsung/galaxy-note20-ultra-5g
 - mark: Note3
   name: Galaxy Note3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -200,6 +215,8 @@ models:
   aliases:
   - samsung/galaxy-note3
   - samsung/galaxy-note3-duos
+  - samsung/galaxy-note-3-lte-n9005-p
+  second_source: https://wiki.lineageos.org/devices/hlte/
 - mark: Note4
   name: Galaxy Note4
   source: https://endoflife.date/samsung-mobile
@@ -243,3 +260,52 @@ models:
   aliases:
   - samsung/galaxy-note10
   - samsung/galaxy-note10-plus
+- mark: 10.1 Wi-Fi (2014)
+  name: Galaxy Note 10.1 Wi-Fi (2014)
+  source: https://wiki.lineageos.org/devices/n1awifi/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/n1awifi/
+  aliases:
+  - samsung/galaxy-note-10-1-wi-fi-2014
+- mark: Galaxy Note4 S-LTE
+  name: Galaxy Note4 S-LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-note4-s-lte
+- mark: Galaxy Note10+ 5G
+  name: Galaxy Note10+ 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-note10-plus-5g
+- mark: 3 LTE (N900T/V/W8)
+  name: Galaxy Note 3 LTE (N900T/V/W8)
+  source: https://wiki.lineageos.org/devices/hltetmo/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/hltetmo/
+  aliases:
+  - samsung/galaxy-note-3-lte-n900t-v-w8
+- mark: 3 LTE (N900K/L/S)
+  name: Galaxy Note 3 LTE (N900K/L/S)
+  source: https://wiki.lineageos.org/devices/hltekor/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/hltekor/
+  aliases:
+  - samsung/galaxy-note-3-lte-n900k-l-s
+- mark: 3 (International 3G)
+  name: Galaxy Note 3 (International 3G)
+  source: https://wiki.lineageos.org/devices/ha3g/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/ha3g/
+  aliases:
+  - samsung/galaxy-note-3-international-3g

@@ -1,0 +1,46 @@
+key: nuu/a
+publisher: nuu
+name: A
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- nuu/a23-plus
+- nuu/a5l-plus
+- nuu/a6l-c
+- nuu/a6l-g
+models:
+- mark: A23 Plus
+  name: A23 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/a23-plus
+- mark: A5L+
+  name: A5L+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/a5l-plus
+- mark: A6L-C
+  name: A6L-C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/a6l-c
+- mark: A6L-G
+  name: A6L-G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/a6l-g

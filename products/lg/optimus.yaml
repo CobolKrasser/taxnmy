@@ -85,6 +85,15 @@ aliases:
 - lg/optimus-zip
 - lg/optimus-zone
 - lg/optimus-zone-2
+- lg/optimus-net-dual
+- lg/p698
+- lg/p698f
+- lg/optimus-pad-lte
+- lg/optimus-l9-nfc
+- lg/optimus-l5-dual
+- lg/optimus-l3-dual
+- lg/optimus-l4-ii-dual
+- lg/optimus-l4-ii-tri
 models:
 - mark: '2'
   name: Optimus 2
@@ -314,6 +323,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-l3
+  - lg/optimus-l3-dual
 - mark: L3 II
   name: Optimus L3 II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -330,6 +340,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-l4-ii
+  - lg/optimus-l4-ii-dual
+  - lg/optimus-l4-ii-tri
 - mark: L40
   name: Optimus L40
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -346,6 +358,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-l5
+  - lg/optimus-l5-dual
 - mark: L5 II
   name: Optimus L5 II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -387,6 +400,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-l9
+  - lg/optimus-l9-nfc
 - mark: L9 II
   name: Optimus L9 II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -576,3 +590,21 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-zone-2
+- mark: Net Dual
+  name: Optimus Net Dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/optimus-net-dual
+  - lg/p698
+  - lg/p698f
+- mark: PAD LTE
+  name: Optimus PAD LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/optimus-pad-lte

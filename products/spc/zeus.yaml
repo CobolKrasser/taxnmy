@@ -1,0 +1,50 @@
+key: spc/zeus
+publisher: spc
+name: ZEUS
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- spc/zeus-2
+- spc/zeus-2-elite
+- spc/zeus-2-elite-eea
+- spc/zeus-2-pro
+- spc/zeus-halo
+- spc/zeus-halo-eea
+models:
+- mark: '2'
+  name: ZEUS 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/zeus-2
+- mark: 2_ELITE
+  name: ZEUS_2_ELITE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/zeus-2-elite
+  - spc/zeus-2-elite-eea
+- mark: 2 PRO
+  name: ZEUS 2 PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/zeus-2-pro
+- mark: HALO
+  name: ZEUS_HALO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/zeus-halo
+  - spc/zeus-halo-eea

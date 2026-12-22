@@ -1,0 +1,37 @@
+key: reeder/m8
+publisher: reeder
+name: M8
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- reeder/m8-go
+- reeder/m8-plus
+- reeder/m8go2020
+models:
+- mark: Go
+  name: M8 Go
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - reeder/m8-go
+- mark: Plus
+  name: M8 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - reeder/m8-plus
+- mark: M8Go2020
+  name: M8Go2020
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - reeder/m8go2020

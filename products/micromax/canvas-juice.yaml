@@ -6,4 +6,56 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- micromax/canvas-juice-3-plus
+- micromax/canvas-juice-4
+- micromax/canvas-juice-6
+- micromax/canvas-juice2
+- micromax/canvas-juice3
+models:
+- mark: 1st gen
+  name: Canvas Juice (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: 3+
+  name: Canvas Juice 3+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/canvas-juice-3-plus
+- mark: '4'
+  name: Canvas Juice 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/canvas-juice-4
+- mark: '6'
+  name: Canvas Juice 6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/canvas-juice-6
+- mark: Juice2
+  name: Canvas Juice2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/canvas-juice2
+- mark: Juice3
+  name: Canvas Juice3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/canvas-juice3

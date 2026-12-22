@@ -12,6 +12,12 @@ aliases:
 - orange/nola-play-plus
 - orange/nola-xl
 - orange/nola-xl-2
+- orange/nola-fun-3
+- itel/orange-nola-fun-3
+- orange/orange-nola-fun-3
+- orange/nola-up
+- itel/orange-nola-up
+- orange/orange-nola-up
 models:
 - mark: fun
   name: Nola fun
@@ -53,3 +59,23 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orange/nola-xl-2
+- mark: fun 3
+  name: Nola fun 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/nola-fun-3
+  - itel/orange-nola-fun-3
+  - orange/orange-nola-fun-3
+- mark: Up
+  name: Nola Up
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/nola-up
+  - itel/orange-nola-up
+  - orange/orange-nola-up

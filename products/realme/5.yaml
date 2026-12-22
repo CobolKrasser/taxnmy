@@ -10,3 +10,28 @@ versions:
 aliases:
 - oppo/realme-5
 - realme/realme-5
+- realme/5i
+- realme/5pro
+models:
+- mark: 1st gen
+  name: 5 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: 5i
+  name: 5i
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/5i
+- mark: 5Pro
+  name: 5Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/5pro

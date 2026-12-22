@@ -10,6 +10,7 @@ aliases:
 - mobiistar/zumbo-j2
 - mobiistar/zumbo-power
 - mobiistar/zumbo-s2
+- mobiistar/zumbo-s2-dual
 models:
 - mark: J2
   name: ZUMBO J2
@@ -35,3 +36,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobiistar/zumbo-s2
+- mark: S2_Dual
+  name: ZUMBO_S2_Dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiistar/zumbo-s2-dual

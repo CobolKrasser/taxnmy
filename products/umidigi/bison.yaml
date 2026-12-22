@@ -6,4 +6,124 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- umidigi/bison-2
+- umidigi/bison-2-eea
+- umidigi/bison-gt
+- umidigi/bison-gt-eea
+- umidigi/bison-gt2
+- umidigi/bison-pro
+- umidigi/bison-pro-eea
+- umidigi/bison-pro-ru
+- umidigi/bison-pro-tr
+- umidigi/bison-r
+- umidigi/bison-r-eea
+- umidigi/bison-x10
+- umidigi/bison-x10-eea
+- umidigi/bison-x10-ru
+- umidigi/bison-x10-tr
+- umidigi/bison-x10g
+- umidigi/bison-x10g-eea
+- umidigi/bison-x10s
+- umidigi/bison-x10s-eea
+- umidigi/bison-x20
+- umidigi/bison-x20-eea
+- umidigi/bison-x10-pro
+- umidigi/bison-x10-pro-eea
+- umidigi/bison-x10-pro-ru
+- umidigi/bison-x10-pro-tr
+models:
+- mark: 1st gen
+  name: BISON (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: '2'
+  name: BISON 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/bison-2
+  - umidigi/bison-2-eea
+- mark: GT
+  name: BISON GT
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/bison-gt
+  - umidigi/bison-gt-eea
+- mark: GT2
+  name: BISON_GT2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/bison-gt2
+- mark: Pro
+  name: BISON Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/bison-pro
+  - umidigi/bison-pro-eea
+  - umidigi/bison-pro-ru
+  - umidigi/bison-pro-tr
+- mark: R
+  name: BISON R
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/bison-r
+  - umidigi/bison-r-eea
+- mark: X10
+  name: BISON X10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/bison-x10
+  - umidigi/bison-x10-eea
+  - umidigi/bison-x10-ru
+  - umidigi/bison-x10-tr
+  - umidigi/bison-x10-pro
+  - umidigi/bison-x10-pro-eea
+  - umidigi/bison-x10-pro-ru
+  - umidigi/bison-x10-pro-tr
+- mark: X10G
+  name: BISON X10G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/bison-x10g
+  - umidigi/bison-x10g-eea
+- mark: X10S
+  name: BISON X10S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/bison-x10s
+  - umidigi/bison-x10s-eea
+- mark: X20
+  name: BISON X20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/bison-x20
+  - umidigi/bison-x20-eea

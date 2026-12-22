@@ -1,0 +1,70 @@
+key: veidoo/t
+publisher: veidoo
+name: T
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- veidoo/t20-play
+- veidoo/t20-play-eea
+- veidoo/t20-plus
+- veidoo/t30-plus
+- veidoo/t30-plus-eea
+- veidoo/t50-plus
+- veidoo/t60-plus
+- veidoo/t60-plus-eea
+- veidoo/t80-plus
+models:
+- mark: T20_Play
+  name: T20_Play
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t20-play
+  - veidoo/t20-play-eea
+- mark: T20-Plus
+  name: T20-Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t20-plus
+- mark: T30_PLUS
+  name: T30_PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t30-plus
+  - veidoo/t30-plus-eea
+- mark: T50_PLUS
+  name: T50_PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t50-plus
+- mark: T60_PLUS
+  name: T60_PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t60-plus
+  - veidoo/t60-plus-eea
+- mark: T80_PLUS
+  name: T80_PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t80-plus

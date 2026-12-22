@@ -60,6 +60,14 @@ aliases:
 - samsung/galaxy-tab-s9-fe-plus-5g
 - samsung/galaxy-tab-s9-plus
 - samsung/galaxy-tab-s9-plus-5g
+- samsung/galaxy-tab-s-8-4-lte
+- samsung/galaxy-tab-s2-9-7-wi-fi-2016
+- samsung/galaxy-tab-s2-8-0-wi-fi-2016
+- samsung/galaxy-tab-s-8-4-wi-fi
+- samsung/galaxy-tab-s6-lite-2024-wi-fi
+- samsung/galaxy-tab-s12-ultra-5g
+- samsung/galaxy-tab-s12-plus-5g
+- samsung/galaxy-tab-s-10-5-lte
 models:
 - mark: '10.5'
   name: Galaxy Tab S 10.5
@@ -71,6 +79,7 @@ models:
   aliases:
   - samsung/galaxy-tab-s-10-5
   - samsung/galaxy-tabs-10-5
+  - samsung/galaxy-tab-s-10-5-lte
 - mark: '8.4'
   name: Galaxy Tab S 8.4
   source: https://endoflife.date/samsung-galaxy-tab
@@ -123,6 +132,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-s12-plus
+  - samsung/galaxy-tab-s12-plus-5g
 - mark: S12 Ultra
   name: Galaxy Tab S12 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -131,6 +141,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-s12-ultra
+  - samsung/galaxy-tab-s12-ultra-5g
 - mark: S2 8.0
   name: Galaxy Tab S2 8.0
   source: https://endoflife.date/samsung-galaxy-tab
@@ -214,6 +225,8 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-s6-lite-2024
+  - samsung/galaxy-tab-s6-lite-2024-wi-fi
+  second_source: https://wiki.lineageos.org/devices/gta4xlswifi/
 - mark: S7 FE
   name: Galaxy Tab S7 FE
   source: https://endoflife.date/samsung-galaxy-tab
@@ -296,3 +309,36 @@ models:
   aliases:
   - samsung/galaxy-tab-s9-ultra
   - samsung/galaxy-tab-s9-ultra-5g
+- mark: 8.4 LTE
+  name: Galaxy Tab S 8.4 LTE
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  archived:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-s-8-4-lte
+- mark: Galaxy Tab S2 9.7 Wi-Fi (2016)
+  name: Galaxy Tab S2 9.7 Wi-Fi (2016)
+  source: https://wiki.lineageos.org/devices/gts210vewifi/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/gts210vewifi/
+  aliases:
+  - samsung/galaxy-tab-s2-9-7-wi-fi-2016
+- mark: Galaxy Tab S2 8.0 Wi-Fi (2016)
+  name: Galaxy Tab S2 8.0 Wi-Fi (2016)
+  source: https://wiki.lineageos.org/devices/gts28vewifi/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/gts28vewifi/
+  aliases:
+  - samsung/galaxy-tab-s2-8-0-wi-fi-2016
+- mark: 8.4 Wi-Fi
+  name: Galaxy Tab S 8.4 Wi-Fi
+  source: https://wiki.lineageos.org/devices/klimtwifi/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/klimtwifi/
+  aliases:
+  - samsung/galaxy-tab-s-8-4-wi-fi

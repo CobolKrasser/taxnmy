@@ -1,0 +1,57 @@
+key: mobicel/r
+publisher: mobicel
+name: R
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- mobicel/r1-plus
+- mobicel/r1plus
+- mobicel/r6-plus
+- mobicel/r7-2
+- mobicel/r9-lite
+- mobicel/r9-pro
+models:
+- mark: R1 Plus
+  name: R1 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/r1-plus
+  - mobicel/r1plus
+- mark: R6_PLUS
+  name: R6_PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/r6-plus
+- mark: R7_2
+  name: R7_2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/r7-2
+- mark: R9_LITE
+  name: R9_LITE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/r9-lite
+- mark: R9 Pro
+  name: R9 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/r9-pro

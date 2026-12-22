@@ -17,6 +17,13 @@ aliases:
 - vivo/t5
 - vivo/t5-pro
 - vivo/t5e
+- vivo/t5-lite-44w-5g
+- vivo/v2143a
+- vivo/t1-pro-5g
+- vivo/t5x-5g
+- vivo/t2x-5g
+- vivo/t2-pro-5g
+- vivo/t5-pro-5g
 models:
 - mark: T1
   name: T1
@@ -83,6 +90,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t5-pro
+  - vivo/t5-pro-5g
 - mark: T5e
   name: T5e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -91,3 +99,51 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t5e
+- mark: T5 Lite 44W 5G
+  name: T5 Lite 44W 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/t5-lite-44w-5g
+- mark: V2143A
+  name: V2143A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/v2143a
+- mark: T1 Pro 5G
+  name: T1 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/t1-pro-5g
+- mark: T5x 5G
+  name: T5x 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/t5x-5g
+- mark: T2x 5G
+  name: T2x 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/t2x-5g
+- mark: T2 Pro 5G
+  name: T2 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/t2-pro-5g

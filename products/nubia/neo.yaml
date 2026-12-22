@@ -14,6 +14,10 @@ aliases:
 - nubia/neo-5-max
 - zte/nubia-neo-5-max
 - nubia/nubia-neo-5-max
+- nubia/neo-3-gt-5g
+- zte/z2465n
+- zte/nubia-neo-3-gt-5g
+- nubia/nubia-neo-3-gt-5g
 models:
 - mark: '3'
   name: Neo 3
@@ -35,3 +39,14 @@ models:
   - nubia/neo-5-max
   - zte/nubia-neo-5-max
   - nubia/nubia-neo-5-max
+- mark: 3 GT 5G
+  name: Neo 3 GT 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nubia/neo-3-gt-5g
+  - zte/z2465n
+  - zte/nubia-neo-3-gt-5g
+  - nubia/nubia-neo-3-gt-5g

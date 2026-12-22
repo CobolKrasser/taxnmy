@@ -42,6 +42,13 @@ aliases:
 - lg/g8s-thinq
 - lg/g8x-thinq
 - lg/v50s-thinq
+- lg/g3-sprint
+- lg/g3-verizon
+- lg/g2-canadian
+- lg/g2-mini-4g-lte
+- lg/g2-at-and-t
+- lg/g8x-thinq-g850em-emw
+- lg/g8x-thinq-g850qm-um
 models:
 - mark: G2
   name: G2
@@ -249,6 +256,9 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g8x-thinq
+  - lg/g8x-thinq-g850em-emw
+  - lg/g8x-thinq-g850qm-um
+  second_source: https://wiki.lineageos.org/devices/mh2lm/
 - mark: V50S ThinQ
   name: V50S ThinQ
   source: https://wiki.lineageos.org/devices/mh2lm/variant3/
@@ -257,3 +267,43 @@ models:
     listed: https://wiki.lineageos.org/devices/mh2lm/variant3/
   aliases:
   - lg/v50s-thinq
+- mark: G3 (Sprint)
+  name: G3 (Sprint)
+  source: https://wiki.lineageos.org/devices/ls990/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/ls990/
+  aliases:
+  - lg/g3-sprint
+- mark: G3 (Verizon)
+  name: G3 (Verizon)
+  source: https://wiki.lineageos.org/devices/vs985/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/vs985/
+  aliases:
+  - lg/g3-verizon
+- mark: G2 (Canadian)
+  name: G2 (Canadian)
+  source: https://wiki.lineageos.org/devices/d803/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/d803/
+  aliases:
+  - lg/g2-canadian
+- mark: G2 mini 4G LTE
+  name: G2 mini 4G LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g2-mini-4g-lte
+- mark: G2 (AT&T)
+  name: G2 (AT&T)
+  source: https://wiki.lineageos.org/devices/d800/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/d800/
+  aliases:
+  - lg/g2-at-and-t

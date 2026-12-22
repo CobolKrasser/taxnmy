@@ -18,6 +18,9 @@ aliases:
 - lg/l70
 - lg/l90
 - lg/l95g
+- lg/l70-cdma
+- lg/l7-ii-dual
+- lg/l90-dual
 models:
 - mark: L20
   name: L20
@@ -91,6 +94,8 @@ models:
     listed: https://wiki.lineageos.org/devices/w7/
   aliases:
   - lg/l90
+  - lg/l90-dual
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
 - mark: L95G
   name: L95G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -99,3 +104,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/l95g
+- mark: L70 CDMA
+  name: L70 CDMA
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/l70-cdma
+- mark: L7 II Dual
+  name: L7 II Dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/l7-ii-dual

@@ -1,0 +1,28 @@
+key: mobicel/vx
+publisher: mobicel
+name: VX
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- mobicel/vx18-1
+- mobicel/vx20-pro
+models:
+- mark: VX18_1
+  name: VX18_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/vx18-1
+- mark: VX20 PRO
+  name: VX20 PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/vx20-pro

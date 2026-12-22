@@ -11,6 +11,7 @@ aliases:
 - tcl/40-se
 - tcl/40t
 - tcl/40xl
+- tcl/40-nxtpaper-5g
 models:
 - mark: NXTPAPER
   name: 40 NXTPAPER
@@ -44,3 +45,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/40xl
+- mark: NXTPAPER 5G
+  name: 40 NXTPAPER 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/40-nxtpaper-5g

@@ -10,3 +10,75 @@ versions:
 aliases:
 - oppo/realme-x
 - realme/realme-x
+- realme/x2
+- realme/x2pro
+- realme/x3
+- realme/x50-pro
+- realme/x7-max
+- realme/x7-pro
+- realme/x7pro-ultra
+- realme/x50-pro-play
+models:
+- mark: 1st gen
+  name: X (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: X2
+  name: X2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/x2
+- mark: X2Pro
+  name: X2Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/x2pro
+- mark: X3
+  name: X3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/x3
+- mark: X50 Pro
+  name: X50 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/x50-pro
+  - realme/x50-pro-play
+- mark: X7 Max
+  name: X7 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/x7-max
+- mark: X7 Pro
+  name: X7 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/x7-pro
+- mark: X7Pro Ultra
+  name: X7Pro Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/x7pro-ultra

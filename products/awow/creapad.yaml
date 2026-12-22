@@ -1,0 +1,65 @@
+key: awow/creapad
+publisher: awow
+name: CreaPad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- awow/creapad-1002a
+- awow/creapad-1002a-eea
+- awow/creapad-1005
+- awow/creapad-1005-eea
+- awow/creapad-1009
+- awow/creapad-1009-eea
+- awow/creapad-1009a
+- awow/creapad-1009a-eea
+- awow/creapad-1009s
+- awow/creapad-1009s-eea
+models:
+- mark: 1002A
+  name: CreaPad_1002A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/creapad-1002a
+  - awow/creapad-1002a-eea
+- mark: '1005'
+  name: CreaPad_1005
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/creapad-1005
+  - awow/creapad-1005-eea
+- mark: '1009'
+  name: CreaPad_1009
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/creapad-1009
+  - awow/creapad-1009-eea
+- mark: 1009A
+  name: CreaPad_1009A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/creapad-1009a
+  - awow/creapad-1009a-eea
+- mark: 1009S
+  name: CreaPad_1009S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/creapad-1009s
+  - awow/creapad-1009s-eea

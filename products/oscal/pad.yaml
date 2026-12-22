@@ -1,0 +1,178 @@
+key: oscal/pad
+publisher: oscal
+name: Pad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- oscal/pad-10
+- oscal/pad-10-eea
+- oscal/pad-10-neu
+- oscal/pad-10-ru
+- oscal/pad-100
+- oscal/pad-15
+- oscal/pad-16
+- oscal/pad-18
+- oscal/pad-200
+- oscal/pad-5
+- oscal/pad-50-kids
+- oscal/pad-50-kids-eea
+- oscal/pad-50-kids-neu
+- oscal/pad-50-kids-ru
+- oscal/pad-60-kids
+- oscal/pad-7
+- oscal/pad-70
+- oscal/pad-9
+- oscal/pad-90
+- oscal/pad-90-pro
+- oscal/pad13
+- oscal/pad13-eea
+- oscal/pad13-neu
+- oscal/pad13-ru
+- oscal/pad60
+- oscal/pad60-eea
+- oscal/pad60-neu
+- oscal/pad-5-kids
+models:
+- mark: '10'
+  name: Pad_10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-10
+  - oscal/pad-10-eea
+  - oscal/pad-10-neu
+  - oscal/pad-10-ru
+- mark: '100'
+  name: Pad 100
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-100
+- mark: '15'
+  name: Pad 15
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-15
+- mark: '16'
+  name: Pad 16
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-16
+- mark: '18'
+  name: Pad 18
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-18
+- mark: '200'
+  name: Pad 200
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-200
+- mark: '5'
+  name: Pad 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-5
+  - oscal/pad-5-kids
+- mark: 50_Kids
+  name: Pad_50_Kids
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-50-kids
+  - oscal/pad-50-kids-eea
+  - oscal/pad-50-kids-neu
+  - oscal/pad-50-kids-ru
+- mark: 60 Kids
+  name: Pad 60 Kids
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-60-kids
+- mark: '7'
+  name: Pad 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-7
+- mark: '70'
+  name: Pad 70
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-70
+- mark: '9'
+  name: Pad 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-9
+- mark: '90'
+  name: Pad 90
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-90
+- mark: 90 Pro
+  name: Pad 90 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-90-pro
+- mark: Pad13
+  name: Pad13
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad13
+  - oscal/pad13-eea
+  - oscal/pad13-neu
+  - oscal/pad13-ru
+- mark: Pad60
+  name: Pad60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad60
+  - oscal/pad60-eea
+  - oscal/pad60-neu

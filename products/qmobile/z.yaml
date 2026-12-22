@@ -1,0 +1,28 @@
+key: qmobile/z
+publisher: qmobile
+name: Z
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- qmobile/z12-pro
+- qmobile/z9-plus
+models:
+- mark: Z12 PRO
+  name: Z12 PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/z12-pro
+- mark: Z9 Plus
+  name: Z9 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/z9-plus

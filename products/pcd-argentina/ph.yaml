@@ -1,0 +1,28 @@
+key: pcd-argentina/ph
+publisher: pcd-argentina
+name: PH
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- pcd-argentina/ph4003-go
+- pcd-argentina/ph5003-go
+models:
+- mark: PH4003 GO
+  name: PH4003 GO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pcd-argentina/ph4003-go
+- mark: PH5003 Go
+  name: PH5003 Go
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pcd-argentina/ph5003-go

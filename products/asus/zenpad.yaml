@@ -1,0 +1,184 @@
+key: asus/zenpad
+publisher: asus
+name: ZenPad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/P024/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- asus/zenpad-10-z300c
+- asus/zenpad-10-z300cg
+- asus/zenpad-10-z300cl
+- asus/zenpad-10-z300m
+- asus/zenpad-10-z301m
+- asus/zenpad-10-z301mf
+- asus/zenpad-10-z301mfl
+- asus/zenpad-10-z301ml
+- asus/zenpad-3-8-0
+- asus/zenpad-3-8-0-z581kl
+- asus/zenpad-3s-10-z500m
+- asus/zenpad-7-0-z370c
+- asus/zenpad-7-0-z370cg
+- asus/zenpad-7-0-z370kl
+- asus/zenpad-8-0-z380c
+- asus/zenpad-8-0-z380kl
+- asus/zenpad-8-0-z380m
+- asus/zenpad-z10
+- asus/zenpad-z8
+- asus/zenpad-z8s
+models:
+- mark: 10 (Z300C)
+  name: ZenPad 10 (Z300C)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-10-z300c
+- mark: 10 (Z300CG)
+  name: ZenPad 10 (Z300CG)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-10-z300cg
+- mark: 10 (Z300CL)
+  name: ZenPad 10 (Z300CL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-10-z300cl
+- mark: 10 (Z300M)
+  name: ZenPad 10 (Z300M)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-10-z300m
+- mark: 10 (Z301M)
+  name: ZenPad 10 (Z301M)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-10-z301m
+- mark: 10 (Z301MF)
+  name: ZenPad 10 (Z301MF)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-10-z301mf
+- mark: 10 (Z301MFL)
+  name: ZenPad 10 (Z301MFL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-10-z301mfl
+- mark: 10 (Z301ML)
+  name: ZenPad 10 (Z301ML)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-10-z301ml
+- mark: 3 8.0
+  name: ZenPad 3 8.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-3-8-0
+  - asus/zenpad-3-8-0-z581kl
+- mark: 3S 10 (Z500M)
+  name: ZenPad 3S 10 (Z500M)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-3s-10-z500m
+- mark: 7.0 (Z370C)
+  name: ZenPad 7.0 (Z370C)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-7-0-z370c
+- mark: 7.0 (Z370CG)
+  name: ZenPad 7.0 (Z370CG)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-7-0-z370cg
+- mark: 7.0 (Z370KL)
+  name: ZenPad 7.0 (Z370KL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-7-0-z370kl
+- mark: 8.0 (Z380C)
+  name: Zenpad 8.0 (Z380C)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-8-0-z380c
+- mark: 8.0 (Z380KL)
+  name: ZenPad 8.0 (Z380KL)
+  source: https://wiki.lineageos.org/devices/P024/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/P024/
+  aliases:
+  - asus/zenpad-8-0-z380kl
+- mark: 8.0 (Z380M)
+  name: ZenPad 8.0 (Z380M)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-8-0-z380m
+- mark: Z10
+  name: ZenPad Z10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-z10
+- mark: Z8
+  name: ZenPad Z8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-z8
+- mark: Z8s
+  name: ZenPad Z8s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-z8s
