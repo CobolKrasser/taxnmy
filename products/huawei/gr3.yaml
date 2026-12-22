@@ -6,4 +6,29 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- huawei/gr3-2017
+- huawei/gr3-smart-touch
+models:
+- mark: 1st gen
+  name: GR3 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: '2017'
+  name: GR3 2017
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/gr3-2017
+- mark: Smart touch
+  name: GR3 Smart touch
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/gr3-smart-touch

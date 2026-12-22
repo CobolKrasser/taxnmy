@@ -1,0 +1,30 @@
+key: lava/r
+publisher: lava
+name: R
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lava/r1lite
+- lava/r3-prime
+- lava/iris90
+models:
+- mark: R1LITE
+  name: R1LITE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/r1lite
+- mark: R3 Prime
+  name: R3 Prime
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/r3-prime
+  - lava/iris90

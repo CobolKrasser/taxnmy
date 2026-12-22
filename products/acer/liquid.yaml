@@ -6,4 +6,62 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- acer/liquid-200
+- acer/liquid-c1
+- acer/i110
+- acer/liquid-gallant-e350
+- acer/e350
+- acer/liquid-mini
+- acer/e310
+- acer/liquid-t2
+models:
+- mark: 1st gen
+  name: Liquid (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: '200'
+  name: Liquid 200
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-200
+- mark: C1
+  name: Liquid C1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-c1
+  - acer/i110
+- mark: Gallant E350
+  name: Liquid Gallant E350
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-gallant-e350
+  - acer/e350
+- mark: Mini
+  name: Liquid Mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-mini
+  - acer/e310
+- mark: T2
+  name: Liquid T2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-t2

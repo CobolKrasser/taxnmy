@@ -1,0 +1,55 @@
+key: allview/e
+publisher: allview
+name: E
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- allview/e2-jump
+- allview/e3-jump
+- allview/e3-living
+- allview/e3-sign
+- allview/e4-lite
+models:
+- mark: E2 Jump
+  name: E2 Jump
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/e2-jump
+- mark: E3 Jump
+  name: E3 Jump
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/e3-jump
+- mark: E3 Living
+  name: E3 Living
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/e3-living
+- mark: E3 Sign
+  name: E3 Sign
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/e3-sign
+- mark: E4 Lite
+  name: E4 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/e4-lite

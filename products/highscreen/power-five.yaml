@@ -6,4 +6,29 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- highscreen/powerfivemax2
+- highscreen/powerfivemaxlite
+models:
+- mark: 1st gen
+  name: Power Five (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: PowerFiveMax2
+  name: PowerFiveMax2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - highscreen/powerfivemax2
+- mark: PowerFiveMaxLite
+  name: PowerFiveMaxLite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - highscreen/powerfivemaxlite

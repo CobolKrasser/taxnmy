@@ -1,0 +1,39 @@
+key: accent/camelon
+publisher: accent
+name: Camelon
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- accent/camelon-c5
+- accent/cameleon-c5
+- accent/camelon-c6
+- accent/camelon-c6-plus
+models:
+- mark: C5
+  name: Camelon C5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - accent/camelon-c5
+  - accent/cameleon-c5
+- mark: C6
+  name: Camelon C6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - accent/camelon-c6
+- mark: C6 Plus
+  name: Camelon C6 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - accent/camelon-c6-plus

@@ -1,0 +1,64 @@
+key: sourcing-creation/webpad
+publisher: sourcing-creation
+name: WebPad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- sourcing-creation/web-pad-1002-02
+- sourcing-creation/webpad-1003
+- sourcing-creation/webpad-7005
+- sourcing-creation/webpad1004
+- sourcing-creation/webpad7006
+- sourcing-creation/webpad7007
+models:
+- mark: '1002_02'
+  name: Web'Pad_1002_02
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sourcing-creation/web-pad-1002-02
+- mark: '1003'
+  name: WebPad_1003
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sourcing-creation/webpad-1003
+- mark: '7005'
+  name: webpad_7005
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sourcing-creation/webpad-7005
+- mark: WebPad1004
+  name: WebPad1004
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sourcing-creation/webpad1004
+- mark: Webpad7006
+  name: Webpad7006
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sourcing-creation/webpad7006
+- mark: WebPad7007
+  name: WebPad7007
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sourcing-creation/webpad7007

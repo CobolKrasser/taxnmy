@@ -1,0 +1,64 @@
+key: hyundai/hytab
+publisher: hyundai
+name: Hytab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- hyundai/hytab-plus
+- hyundai/hytab-plus-10lc2
+- hyundai/hytab-plus-7wa1
+- hyundai/hytab-plus-8lb1
+- hyundai/hytab-pro
+- hyundai/hytab-pro-10lc1
+models:
+- mark: Plus
+  name: Hytab_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/hytab-plus
+- mark: Plus_10LC2
+  name: HyTab_Plus_10LC2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/hytab-plus-10lc2
+- mark: Plus_7WA1
+  name: HyTab_Plus_7WA1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/hytab-plus-7wa1
+- mark: Plus 8LB1
+  name: Hytab Plus 8LB1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/hytab-plus-8lb1
+- mark: Pro
+  name: Hytab_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/hytab-pro
+- mark: Pro 10LC1
+  name: HyTab Pro 10LC1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/hytab-pro-10lc1

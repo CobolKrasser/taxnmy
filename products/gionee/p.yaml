@@ -1,0 +1,46 @@
+key: gionee/p
+publisher: gionee
+name: P
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- gionee/p15-pro
+- gionee/p5-mini
+- gionee/p7-max
+- gionee/p8-max
+models:
+- mark: P15 Pro
+  name: P15 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/p15-pro
+- mark: P5 mini
+  name: P5 mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/p5-mini
+- mark: P7 Max
+  name: P7 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/p7-max
+- mark: P8 Max
+  name: P8 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/p8-max

@@ -1,0 +1,82 @@
+key: ibrit/max
+publisher: ibrit
+name: MAX
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- ibrit/max10
+- ibrit/max10-1
+- ibrit/max12
+- ibrit/max12pro
+- ibrit/max15
+- ibrit/max4
+- ibrit/max7
+- ibrit/max8
+models:
+- mark: MAX10
+  name: MAX10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ibrit/max10
+- mark: MAX10-1
+  name: MAX10-1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ibrit/max10-1
+- mark: MAX12
+  name: MAX12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ibrit/max12
+- mark: Max12pro
+  name: Max12pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ibrit/max12pro
+- mark: MAX15
+  name: MAX15
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ibrit/max15
+- mark: MAX4
+  name: MAX4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ibrit/max4
+- mark: MAX7
+  name: MAX7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ibrit/max7
+- mark: MAX8
+  name: MAX8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ibrit/max8

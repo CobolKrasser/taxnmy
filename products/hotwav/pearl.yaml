@@ -1,0 +1,48 @@
+key: hotwav/pearl
+publisher: hotwav
+name: Pearl
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- hotwav/pearl-k1
+- hotwav/pearl-k2
+- hotwav/pearl-k2-prime
+- hotwav/pearl-k3-lite
+- hotwav/pearl-k3
+models:
+- mark: K1
+  name: Pearl K1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pearl-k1
+- mark: K2
+  name: Pearl K2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pearl-k2
+- mark: K2_Prime
+  name: Pearl_K2_Prime
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pearl-k2-prime
+- mark: K3_Lite
+  name: Pearl_K3_Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pearl-k3-lite
+  - hotwav/pearl-k3

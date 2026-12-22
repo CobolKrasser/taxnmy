@@ -1,0 +1,28 @@
+key: cellon/i-style
+publisher: cellon
+name: i-STYLE
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- cellon/i-style7
+- cellon/i-style7a
+models:
+- mark: STYLE7
+  name: i-STYLE7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cellon/i-style7
+- mark: STYLE7A
+  name: i-STYLE7A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cellon/i-style7a

@@ -1,0 +1,84 @@
+key: alcatel/pixi
+publisher: alcatel
+name: PIXI
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- alcatel/pixi-4
+- alcatel/pixi-4-5
+- alcatel/5045a
+- alcatel/pixi-4-5-5
+- alcatel/pixi-5-hd
+- alcatel/pixi3-3-5-tf
+- alcatel/pixi3-4
+- alcatel/pixi3-4-tf
+- alcatel/pixi4-3-5
+models:
+- mark: '4'
+  name: PIXI 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pixi-4
+- mark: 4 (5)
+  name: PIXI 4 (5)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pixi-4-5
+  - alcatel/5045a
+- mark: 4 (5.5)
+  name: PIXI 4 (5.5)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pixi-4-5-5
+- mark: 5 HD
+  name: PIXI 5 HD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pixi-5-hd
+- mark: Pixi3-3.5 TF
+  name: Pixi3-3.5 TF
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pixi3-3-5-tf
+- mark: PIXI3(4)
+  name: PIXI3(4)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pixi3-4
+- mark: Pixi3-4 TF
+  name: Pixi3-4 TF
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pixi3-4-tf
+- mark: PIXI4 (3.5)
+  name: PIXI4 (3.5)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pixi4-3-5

@@ -1,0 +1,46 @@
+key: myphone/prime
+publisher: myphone
+name: Prime
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- myphone/prime-18x9
+- myphone/prime-3
+- myphone/prime-3-lite
+- myphone/prime-4-lite
+models:
+- mark: 18x9
+  name: Prime 18x9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/prime-18x9
+- mark: '3'
+  name: Prime 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/prime-3
+- mark: 3 Lite
+  name: Prime 3 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/prime-3-lite
+- mark: 4 Lite
+  name: Prime 4 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/prime-4-lite

@@ -1,0 +1,435 @@
+key: casper/via
+publisher: casper
+name: VIA
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- casper/via-a1
+- casper/via-a1-1
+- casper/via-a1-plus
+- casper/via-a2
+- casper/via-a3
+- casper/via-a3-plus
+- casper/via-a4
+- casper/via-a40
+- casper/via-e3
+- casper/via-e3-0
+- casper/via-e4
+- casper/via-f20
+- casper/via-f3
+- casper/via-f30
+- casper/via-f30-plus
+- casper/via-g1
+- casper/via-g1-plus
+- casper/via-g3
+- casper/via-g5
+- casper/via-l30
+- casper/via-l30-0
+- casper/via-l40
+- casper/via-l50
+- casper/via-m3
+- casper/via-m30
+- casper/via-m30-plus
+- casper/via-m35
+- casper/via-m4
+- casper/via-m45
+- casper/via-p2
+- casper/via-p3
+- casper/via-s
+- casper/via-s10
+- casper/via-s17
+- casper/via-s18
+- casper/via-s30
+- casper/via-s30-0
+- casper/via-s40
+- casper/via-s48
+- casper/via-s48-0
+- casper/via-s50
+- casper/via-t41
+- casper/via-t7d
+- casper/via-x20
+- casper/via-x30
+- casper/via-x40
+- casper/via-x45
+- casper/via-x30-plus
+models:
+- mark: A1
+  name: VIA_A1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-a1
+- mark: A1_1
+  name: VIA_A1_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-a1-1
+- mark: A1_Plus
+  name: VIA_A1_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-a1-plus
+- mark: A2
+  name: VIA A2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-a2
+- mark: A3
+  name: VIA_A3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-a3
+- mark: A3 Plus
+  name: VIA A3 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-a3-plus
+- mark: A4
+  name: VIA A4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-a4
+- mark: A40
+  name: VIA A40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-a40
+- mark: E3
+  name: VIA_E3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-e3
+- mark: E3_0
+  name: VIA_E3_0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-e3-0
+- mark: E4
+  name: VIA_E4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-e4
+- mark: F20
+  name: VIA_F20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-f20
+- mark: F3
+  name: VIA_F3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-f3
+- mark: F30
+  name: VIA F30
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-f30
+- mark: F30 Plus
+  name: VIA F30 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-f30-plus
+- mark: G1
+  name: VIA G1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-g1
+- mark: G1 Plus
+  name: VIA G1 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-g1-plus
+- mark: G3
+  name: VIA_ G3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-g3
+- mark: G5
+  name: VIA G5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-g5
+- mark: L30
+  name: VIA_L30
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-l30
+- mark: L30_0
+  name: VIA_L30_0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-l30-0
+- mark: L40
+  name: VIA_L40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-l40
+- mark: L50
+  name: VIA L50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-l50
+- mark: M3
+  name: VIA M3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-m3
+- mark: M30
+  name: VIA M30
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-m30
+- mark: M30 Plus
+  name: VIA M30 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-m30-plus
+- mark: M35
+  name: VIA M35
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-m35
+- mark: M4
+  name: VIA_M4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-m4
+- mark: M45
+  name: VIA M45
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-m45
+- mark: P2
+  name: VIA_P2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-p2
+- mark: P3
+  name: VIA P3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-p3
+- mark: S
+  name: VIA_S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-s
+- mark: S10
+  name: VIA_S10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-s10
+- mark: S17
+  name: VIA_S17
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-s17
+- mark: S18
+  name: VIA_S18
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-s18
+- mark: S30
+  name: VIA_S30
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-s30
+- mark: S30_0
+  name: VIA_S30_0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-s30-0
+- mark: S40
+  name: VIA_S40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-s40
+- mark: S48
+  name: VIA S48
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-s48
+- mark: S48_0
+  name: VIA_S48_0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-s48-0
+- mark: S50
+  name: VIA S50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-s50
+- mark: T41
+  name: VIA_T41
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-t41
+- mark: T7D
+  name: VIA T7D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-t7d
+- mark: X20
+  name: VIA X20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-x20
+- mark: X30
+  name: VIA X30
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-x30
+  - casper/via-x30-plus
+- mark: X40
+  name: VIA_X40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-x40
+- mark: X45
+  name: VIA X45
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-x45

@@ -1,0 +1,28 @@
+key: gigaset/gs
+publisher: gigaset
+name: GS
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- gigaset/gs5-lite
+- gigaset/gs5-senior
+models:
+- mark: GS5 LITE
+  name: GS5 LITE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs5-lite
+- mark: GS5 Senior
+  name: GS5 Senior
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs5-senior

@@ -1,0 +1,55 @@
+key: foxxd/a
+publisher: foxxd
+name: A
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- foxxd/a5pro
+- foxxd/a6-plus
+- foxxd/a65plus
+- foxxd/a67l-gen2
+- foxxd/a67w-lite
+models:
+- mark: A5Pro
+  name: A5Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a5pro
+- mark: A6_Plus
+  name: A6_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a6-plus
+- mark: A65Plus
+  name: A65Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a65plus
+- mark: A67L Gen2
+  name: A67L Gen2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a67l-gen2
+- mark: A67W_Lite
+  name: A67W_Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a67w-lite

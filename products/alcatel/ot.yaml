@@ -1,0 +1,73 @@
+key: alcatel/ot
+publisher: alcatel
+name: OT
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- alcatel/ot-918
+- alcatel/ot-919
+- alcatel/ot-919-hellokitty
+- alcatel/ot-980
+- alcatel/ot-980a
+- alcatel/ot-981a
+- alcatel/ot-990c
+models:
+- mark: '918'
+  name: OT 918
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/ot-918
+- mark: '919'
+  name: OT 919
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/ot-919
+- mark: 919 HelloKitty
+  name: OT 919 HelloKitty
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/ot-919-hellokitty
+- mark: '980'
+  name: OT-980
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/ot-980
+- mark: 980A
+  name: OT-980A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/ot-980a
+- mark: 981A
+  name: OT-981A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/ot-981a
+- mark: 990C
+  name: OT-990C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/ot-990c

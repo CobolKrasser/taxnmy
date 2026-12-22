@@ -1,0 +1,93 @@
+key: azumi/iro
+publisher: azumi
+name: IRO
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- azumi/iro-a4-q-pro
+- azumi/iro-a4q
+- azumi/iro-a5-ql
+- azumi/iro-a5ql
+- azumi/iro-a5-qlt
+- azumi/iro-a55-q
+- azumi/iro-a55-q-pro
+- azumi/iro-a55-ql
+- azumi/iro-a5q
+- azumi/iro-a6-q
+models:
+- mark: A4_Q_Pro
+  name: IRO_A4_Q_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/iro-a4-q-pro
+- mark: A4Q
+  name: IRO A4Q
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/iro-a4q
+- mark: A5 QL
+  name: IRO A5 QL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/iro-a5-ql
+  - azumi/iro-a5ql
+- mark: A5 QLT
+  name: IRO A5 QLT
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/iro-a5-qlt
+- mark: A55 Q
+  name: IRO A55 Q
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/iro-a55-q
+- mark: A55_Q_Pro
+  name: IRO_A55_Q_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/iro-a55-q-pro
+- mark: A55 QL
+  name: IRO A55 QL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/iro-a55-ql
+- mark: A5Q
+  name: IRO A5Q
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/iro-a5q
+- mark: A6_Q
+  name: IRO_A6_Q
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/iro-a6-q

@@ -1,0 +1,39 @@
+key: imin/falcon
+publisher: imin
+name: Falcon
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- imin/falcon-1
+- imin/falcon-1-pro
+- imin/falcon-2
+- imin/falcon2
+models:
+- mark: '1'
+  name: Falcon 1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - imin/falcon-1
+- mark: 1 Pro
+  name: Falcon 1 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - imin/falcon-1-pro
+- mark: '2'
+  name: Falcon 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - imin/falcon-2
+  - imin/falcon2

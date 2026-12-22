@@ -1,0 +1,82 @@
+key: alcatel/pop
+publisher: alcatel
+name: POP
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- alcatel/pop-2
+- alcatel/pop-2-5
+- alcatel/pop-4s
+- alcatel/pop-s3
+- alcatel/pop-s9
+- alcatel/pop2-4
+- alcatel/pop2-4-5
+- alcatel/pop4
+models:
+- mark: '2'
+  name: POP 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pop-2
+- mark: 2 (5)
+  name: POP 2 (5)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pop-2-5
+- mark: 4S
+  name: POP 4S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pop-4s
+- mark: S3
+  name: POP S3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pop-s3
+- mark: S9
+  name: POP S9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pop-s9
+- mark: POP2 (4)
+  name: POP2 (4)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pop2-4
+- mark: POP2 (4.5)
+  name: POP2 (4.5)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pop2-4-5
+- mark: Pop4
+  name: Pop4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/pop4

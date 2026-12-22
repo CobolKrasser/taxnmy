@@ -1,0 +1,59 @@
+key: meizu/note
+publisher: meizu
+name: Note
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- meizu/note-21
+- meizu/note21
+- meizu/note-21-pro
+- meizu/note21-pro
+- meizu/note-22
+- meizu/note8
+- meizu/note9
+models:
+- mark: '21'
+  name: Note 21
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/note-21
+  - meizu/note21
+- mark: 21 Pro
+  name: Note 21 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/note-21-pro
+  - meizu/note21-pro
+- mark: '22'
+  name: Note 22
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/note-22
+- mark: note8
+  name: note8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/note8
+- mark: Note9
+  name: Note9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/note9

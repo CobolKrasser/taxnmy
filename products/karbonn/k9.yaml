@@ -1,0 +1,73 @@
+key: karbonn/k9
+publisher: karbonn
+name: K9
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- karbonn/k9-smart-eco
+- karbonn/k9-smart-eco-plus
+- karbonn/k9-smart-grand
+- karbonn/k9-smart-plus
+- karbonn/k9-smart-selfie
+- karbonn/k9-smart-yuva
+- karbonn/k9-viraat-plus
+models:
+- mark: Smart Eco
+  name: K9 Smart Eco
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/k9-smart-eco
+- mark: Smart Eco Plus
+  name: K9 Smart Eco Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/k9-smart-eco-plus
+- mark: Smart Grand
+  name: K9 Smart Grand
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/k9-smart-grand
+- mark: Smart_Plus
+  name: K9_Smart_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/k9-smart-plus
+- mark: Smart Selfie
+  name: K9 Smart Selfie
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/k9-smart-selfie
+- mark: Smart Yuva
+  name: K9 Smart Yuva
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/k9-smart-yuva
+- mark: Viraat_Plus
+  name: K9_Viraat_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/k9-viraat-plus

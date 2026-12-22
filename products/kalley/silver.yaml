@@ -1,0 +1,55 @@
+key: kalley/silver
+publisher: kalley
+name: Silver
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- kalley/silver-max
+- kalley/silver-max-lite
+- kalley/silver-max-pro
+- kalley/silver-max-pro-2
+- kalley/silver-p5
+models:
+- mark: MAX
+  name: SILVER_MAX
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kalley/silver-max
+- mark: Max Lite
+  name: Silver Max Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kalley/silver-max-lite
+- mark: Max Pro
+  name: Silver Max Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kalley/silver-max-pro
+- mark: Max_Pro_2
+  name: Silver_Max_Pro_2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kalley/silver-max-pro-2
+- mark: P5
+  name: Silver P5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kalley/silver-p5

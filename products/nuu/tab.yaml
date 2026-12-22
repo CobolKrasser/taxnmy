@@ -1,0 +1,64 @@
+key: nuu/tab
+publisher: nuu
+name: Tab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- nuu/tab-10
+- nuu/tab-10-plus
+- nuu/tab-5
+- nuu/tab-8
+- nuu/tab-8-plus
+- nuu/tab-9
+models:
+- mark: '10'
+  name: Tab 10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/tab-10
+- mark: 10 Plus
+  name: Tab 10 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/tab-10-plus
+- mark: '5'
+  name: Tab 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/tab-5
+- mark: '8'
+  name: Tab 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/tab-8
+- mark: 8 Plus
+  name: Tab 8 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/tab-8-plus
+- mark: '9'
+  name: Tab 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/tab-9

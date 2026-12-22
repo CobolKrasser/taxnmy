@@ -1,0 +1,55 @@
+key: orange/nola
+publisher: orange
+name: Nola
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- orange/nola-fun
+- orange/nola-play
+- orange/nola-play-plus
+- orange/nola-xl
+- orange/nola-xl-2
+models:
+- mark: fun
+  name: Nola fun
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/nola-fun
+- mark: play
+  name: Nola play
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/nola-play
+- mark: play plus
+  name: Nola play plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/nola-play-plus
+- mark: XL
+  name: Nola XL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/nola-xl
+- mark: XL 2
+  name: Nola XL 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/nola-xl-2

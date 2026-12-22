@@ -1,0 +1,55 @@
+key: masstel/juno
+publisher: masstel
+name: Juno
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- masstel/juno-q5
+- masstel/juno-q5-plus
+- masstel/juno-q6
+- masstel/juno-q7
+- masstel/juno-s6
+models:
+- mark: Q5
+  name: Juno Q5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - masstel/juno-q5
+- mark: Q5 Plus
+  name: Juno Q5 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - masstel/juno-q5-plus
+- mark: Q6
+  name: Juno_Q6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - masstel/juno-q6
+- mark: Q7
+  name: Juno Q7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - masstel/juno-q7
+- mark: S6
+  name: Juno S6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - masstel/juno-s6

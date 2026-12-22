@@ -1,0 +1,39 @@
+key: lava/x
+publisher: lava
+name: X
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lava/x28-plus
+- lava/x28plus
+- lava/x41plus
+- lava/x50-plus
+models:
+- mark: X28 Plus
+  name: X28 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/x28-plus
+  - lava/x28plus
+- mark: X41Plus
+  name: X41Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/x41plus
+- mark: X50 Plus
+  name: X50 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/x50-plus

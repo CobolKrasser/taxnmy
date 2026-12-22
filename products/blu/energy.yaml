@@ -13,6 +13,7 @@ aliases:
 - blu/energy-x-plus-2
 - blu/energy-xl
 - blu/energy-diamond-mini
+- blu/energy-x-lte
 models:
 - mark: DIAMOND
   name: ENERGY DIAMOND
@@ -55,3 +56,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/energy-xl
+- mark: X LTE
+  name: Energy X LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/energy-x-lte

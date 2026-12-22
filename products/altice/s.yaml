@@ -1,0 +1,28 @@
+key: altice/s
+publisher: altice
+name: S
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- altice/s32-nfc
+- altice/s32-plus
+models:
+- mark: S32_NFC
+  name: S32_NFC
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s32-nfc
+- mark: S32_Plus
+  name: S32_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s32-plus

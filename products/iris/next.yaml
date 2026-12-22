@@ -1,0 +1,28 @@
+key: iris/next
+publisher: iris
+name: NEXT
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- iris/next-p-plus
+- iris/next-p-pro
+models:
+- mark: P+
+  name: NEXT P+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iris/next-p-plus
+- mark: P_PRO
+  name: Next_P_PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iris/next-p-pro

@@ -1,0 +1,37 @@
+key: micromax/selfie
+publisher: micromax
+name: Selfie
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- micromax/selfie-2
+- micromax/selfie-2-note
+- micromax/selfie-3
+models:
+- mark: '2'
+  name: Selfie 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/selfie-2
+- mark: 2 Note
+  name: Selfie 2 Note
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/selfie-2-note
+- mark: '3'
+  name: Selfie 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/selfie-3

@@ -1,0 +1,657 @@
+key: cherry-mobile/flare
+publisher: cherry-mobile
+name: Flare
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- cherry-mobile/flare-5
+- cherry-mobile/flare-a1
+- cherry-mobile/flare-a1-roam
+- cherry-mobile/flare-a2
+- cherry-mobile/flare-a2-lite
+- cherry-mobile/flare-a5
+- cherry-mobile/flare-hd-3
+- cherry-mobile/flare-hd-4
+- cherry-mobile/flare-hd-5
+- cherry-mobile/flare-hd-max
+- cherry-mobile/flare-j1-lite
+- cherry-mobile/flare-j2-2018
+- cherry-mobile/flare-j2-lite
+- cherry-mobile/flare-j2-max
+- cherry-mobile/flare-j2-mini
+- cherry-mobile/flare-j2-prime
+- cherry-mobile/flare-j2s
+- cherry-mobile/flare-j3
+- cherry-mobile/flare-j3-2019
+- cherry-mobile/flare-j3-lite
+- cherry-mobile/flare-j3-max
+- cherry-mobile/flare-j3-mini
+- cherry-mobile/flare-j3-plus
+- cherry-mobile/flare-j3s
+- cherry-mobile/flare-j5-mini
+- cherry-mobile/flare-j5s
+- cherry-mobile/flare-j6
+- cherry-mobile/flare-j6-plus
+- cherry-mobile/flare-j6s
+- cherry-mobile/flare-j7
+- cherry-mobile/flare-j8
+- cherry-mobile/flare-lite-3s
+- cherry-mobile/flare-p1
+- cherry-mobile/flare-p1-lite
+- cherry-mobile/flare-p1-mini
+- cherry-mobile/flare-p1-plus
+- cherry-mobile/flare-p3
+- cherry-mobile/flare-s5
+- cherry-mobile/flare-s5-lite-dtv
+- cherry-mobile/flare-s5-max
+- cherry-mobile/flare-s6
+- cherry-mobile/flare-s6-lite
+- cherry-mobile/flare-s6-max
+- cherry-mobile/flare-s6-plus
+- cherry-mobile/flare-s6-power
+- cherry-mobile/flare-s6-selfie
+- cherry-mobile/flare-s7
+- cherry-mobile/flare-s7-lite
+- cherry-mobile/flare-s7-max
+- cherry-mobile/flare-s7-mini
+- cherry-mobile/flare-s7-plus
+- cherry-mobile/flare-s7-power
+- cherry-mobile/flare-s7-prime
+- cherry-mobile/flare-s8
+- cherry-mobile/flare-s8-2020
+- cherry-mobile/flare-s8-plus
+- cherry-mobile/flare-s8-prime
+- cherry-mobile/flare-s8-pro
+- cherry-mobile/flare-s8e
+- cherry-mobile/flare-x
+- cherry-mobile/flare-x3
+- cherry-mobile/flare-y20
+- cherry-mobile/flare-y3
+- cherry-mobile/flare-y3-mini
+- cherry-mobile/flare-y3-pro
+- cherry-mobile/flare-y5
+- cherry-mobile/flare-y6
+- cherry-mobile/flare-y6-pro
+- cherry-mobile/flare-y7
+- cherry-mobile/flare-y7-pro
+- cherry-mobile/flare-j6-mini
+- cherry-mobile/flare-p3-lite
+- cherry-mobile/flare-p3-plus
+- cherry-mobile/flare-s5-plus
+- cherry-mobile/flare-s7-deluxe
+- cherry-mobile/flare-s8-lite
+- cherry-mobile/flare-s8-max
+models:
+- mark: '5'
+  name: Flare 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-5
+- mark: A1
+  name: Flare A1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-a1
+- mark: A1_Roam
+  name: Flare_A1_Roam
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-a1-roam
+- mark: A2
+  name: Flare A2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-a2
+- mark: A2 Lite
+  name: Flare A2 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-a2-lite
+- mark: A5
+  name: Flare A5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-a5
+- mark: HD 3
+  name: Flare HD 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-hd-3
+- mark: HD 4
+  name: Flare HD 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-hd-4
+- mark: HD_5
+  name: Flare_HD_5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-hd-5
+- mark: HD Max
+  name: Flare HD Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-hd-max
+- mark: J1 Lite
+  name: Flare J1 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j1-lite
+- mark: J2 2018
+  name: Flare J2 2018
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j2-2018
+- mark: J2 Lite
+  name: Flare J2 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j2-lite
+- mark: J2 Max
+  name: Flare J2 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j2-max
+- mark: J2 Mini
+  name: Flare J2 Mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j2-mini
+- mark: J2 Prime
+  name: Flare J2 Prime
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j2-prime
+- mark: J2S
+  name: Flare J2S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j2s
+- mark: J3
+  name: Flare J3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j3
+- mark: J3 2019
+  name: Flare J3 2019
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j3-2019
+- mark: J3_Lite
+  name: Flare_J3_Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j3-lite
+- mark: J3 Max
+  name: Flare J3 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j3-max
+- mark: J3 mini
+  name: Flare J3 mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j3-mini
+- mark: J3 Plus
+  name: Flare J3 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j3-plus
+- mark: J3s
+  name: Flare J3s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j3s
+- mark: J5 Mini
+  name: Flare J5 Mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j5-mini
+- mark: J5s
+  name: Flare J5s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j5s
+- mark: J6
+  name: Flare J6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j6
+  - cherry-mobile/flare-j6-mini
+- mark: J6 Plus
+  name: Flare J6 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j6-plus
+- mark: J6S
+  name: Flare J6S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j6s
+- mark: J7
+  name: Flare J7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j7
+- mark: J8
+  name: Flare J8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-j8
+- mark: Lite 3S
+  name: Flare Lite 3S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-lite-3s
+- mark: P1
+  name: Flare P1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-p1
+- mark: P1 Lite
+  name: Flare P1 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-p1-lite
+- mark: P1 Mini
+  name: Flare P1 Mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-p1-mini
+- mark: P1 Plus
+  name: Flare P1 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-p1-plus
+- mark: P3
+  name: Flare P3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-p3
+  - cherry-mobile/flare-p3-lite
+  - cherry-mobile/flare-p3-plus
+- mark: S5
+  name: Flare S5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s5
+  - cherry-mobile/flare-s5-plus
+- mark: S5 Lite DTV
+  name: Flare S5 Lite DTV
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s5-lite-dtv
+- mark: S5 Max
+  name: Flare S5 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s5-max
+- mark: S6
+  name: Flare S6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s6
+- mark: S6 Lite
+  name: FLARE S6 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s6-lite
+- mark: S6 Max
+  name: Flare S6 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s6-max
+- mark: S6 Plus
+  name: Flare S6 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s6-plus
+- mark: S6 Power
+  name: Flare S6 Power
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s6-power
+- mark: S6 Selfie
+  name: Flare S6 Selfie
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s6-selfie
+- mark: S7
+  name: Flare S7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:cherrymobile:flare_s7
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:cherrymobile:flare_s7&resultsPerPage=1
+  aliases:
+  - cherry-mobile/flare-s7
+  - cherry-mobile/flare-s7-deluxe
+- mark: S7 Lite
+  name: Flare S7 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s7-lite
+- mark: S7 Max
+  name: Flare S7 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s7-max
+- mark: S7 Mini
+  name: Flare S7 Mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s7-mini
+- mark: S7 Plus
+  name: Flare S7 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s7-plus
+- mark: S7 Power
+  name: Flare S7 Power
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s7-power
+- mark: S7_Prime
+  name: Flare_S7_Prime
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s7-prime
+- mark: S8
+  name: Flare S8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s8
+  - cherry-mobile/flare-s8-lite
+  - cherry-mobile/flare-s8-max
+- mark: S8 2020
+  name: Flare S8 2020
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s8-2020
+- mark: S8_Plus
+  name: Flare_S8_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s8-plus
+- mark: S8_Prime
+  name: Flare_S8_Prime
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s8-prime
+- mark: S8_Pro
+  name: Flare_S8_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s8-pro
+- mark: S8e
+  name: Flare S8e
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-s8e
+- mark: X
+  name: Flare X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-x
+- mark: X3
+  name: Flare X3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-x3
+- mark: Y20
+  name: Flare Y20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-y20
+- mark: Y3
+  name: Flare Y3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-y3
+- mark: Y3 mini
+  name: Flare Y3 mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-y3-mini
+- mark: Y3 Pro
+  name: Flare Y3 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-y3-pro
+- mark: Y5
+  name: Flare Y5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-y5
+- mark: Y6
+  name: Flare Y6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-y6
+- mark: Y6_Pro
+  name: Flare_Y6_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-y6-pro
+- mark: Y7
+  name: Flare Y7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-y7
+- mark: Y7 Pro
+  name: Flare Y7 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-y7-pro

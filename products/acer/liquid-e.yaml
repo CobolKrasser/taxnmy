@@ -1,0 +1,66 @@
+key: acer/liquid-e
+publisher: acer
+name: Liquid E
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- acer/liquid-e1
+- acer/liquid-e2
+- acer/liquid-e3
+- acer/e380
+- acer/liquid-e3s
+- acer/liquid-e600
+- acer/liquid-e700
+models:
+- mark: E1
+  name: Liquid E1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-e1
+- mark: E2
+  name: Liquid E2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-e2
+- mark: E3
+  name: Liquid E3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-e3
+  - acer/e380
+- mark: E3S
+  name: Liquid E3S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-e3s
+- mark: E600
+  name: Liquid E600
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-e600
+- mark: E700
+  name: Liquid E700
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-e700

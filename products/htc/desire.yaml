@@ -72,6 +72,31 @@ aliases:
 - htc/desire-x
 - htc/desire19-plus
 - htc/desire815g
+- htc/desire-728g-dual-sim
+- htc/desire-820q-dual-sim
+- htc/desire-626g-plus-dual-sim
+- htc/desire-620g-dual-sim
+- htc/desire-628-dual-sim
+- htc/desire-601-dual-sim
+- htc/desire-820g-plus-dual-sim
+- htc/desire-526g-plus-dual-sim
+- htc/desire-600c-dual-sim
+- htc/desire-x-dual-sim
+- htc/desire-501-dual-sim
+- htc/desire-516-dual-sim
+- htc/desire-816g-dual
+- htc/desire-816g-dual-sim
+- htc/desire-xc-dual-sim
+- htc/desire-620-dual-sim
+- htc/desire-816-dual-sim
+- htc/0p9c8
+- htc/desire-828-dual-sim
+- htc/desire-826-dual-sim
+- htc/desire-825-dual-sim
+- htc/desire-600-dual-sim
+- htc/desire-820-dual-sim
+- htc/desire-830-dual-sim
+- htc/desire-650-dual-sim
 models:
 - mark: 1st gen
   name: Desire (1st gen)
@@ -268,6 +293,7 @@ models:
   aliases:
   - htc/desire-600
   - htc/desire-609d
+  - htc/desire-600-dual-sim
 - mark: '601'
   name: Desire 601
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -353,6 +379,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-650
+  - htc/desire-650-dual-sim
 - mark: '7088'
   name: Desire 7088
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -377,6 +404,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-816
+  - htc/desire-816-dual-sim
+  - htc/0p9c8
 - mark: '820'
   name: Desire 820
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -385,6 +414,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-820
+  - htc/desire-820-dual-sim
 - mark: 820s
   name: Desire 820s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -402,6 +432,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-825
+  - htc/desire-825-dual-sim
 - mark: '826'
   name: Desire 826
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -410,6 +441,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-826
+  - htc/desire-826-dual-sim
 - mark: '828'
   name: Desire 828
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -418,6 +450,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-828
+  - htc/desire-828-dual-sim
 - mark: '830'
   name: Desire 830
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -426,6 +459,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-830
+  - htc/desire-830-dual-sim
 - mark: C
   name: Desire C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -539,3 +573,124 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire815g
+- mark: 728G dual sim
+  name: Desire 728G dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-728g-dual-sim
+- mark: 820q dual sim
+  name: Desire 820q dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-820q-dual-sim
+- mark: 626G+ dual sim
+  name: Desire 626G+ dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-626g-plus-dual-sim
+- mark: 620G dual sim
+  name: Desire 620G dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-620g-dual-sim
+- mark: 628 dual sim
+  name: Desire 628 dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-628-dual-sim
+- mark: 601 dual sim
+  name: Desire 601 dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-601-dual-sim
+- mark: 820G PLUS dual sim
+  name: Desire 820G PLUS dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-820g-plus-dual-sim
+- mark: 526G+ dual sim
+  name: Desire 526G+ dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-526g-plus-dual-sim
+- mark: 600c Dual SIM
+  name: Desire 600c Dual SIM
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-600c-dual-sim
+- mark: X dual sim
+  name: Desire X dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-x-dual-sim
+- mark: 501 dual sim
+  name: Desire 501 dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-501-dual-sim
+- mark: 516 dual sim
+  name: Desire 516 dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-516-dual-sim
+- mark: 816G dual
+  name: Desire 816G dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-816g-dual
+  - htc/desire-816g-dual-sim
+- mark: XC dual sim
+  name: Desire XC dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-xc-dual-sim
+- mark: 620 dual sim
+  name: Desire 620 dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-620-dual-sim

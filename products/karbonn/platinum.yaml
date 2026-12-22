@@ -1,0 +1,28 @@
+key: karbonn/platinum
+publisher: karbonn
+name: Platinum
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- karbonn/platinum-p9
+- karbonn/platinum-p9-pro
+models:
+- mark: P9
+  name: Platinum P9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/platinum-p9
+- mark: P9 Pro
+  name: Platinum P9 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/platinum-p9-pro

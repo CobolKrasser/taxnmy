@@ -1,0 +1,28 @@
+key: leagoo/m
+publisher: leagoo
+name: M
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- leagoo/m9-pro
+- leagoo/m9a-pro
+models:
+- mark: M9 Pro
+  name: M9 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - leagoo/m9-pro
+- mark: M9A Pro
+  name: M9A Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - leagoo/m9a-pro

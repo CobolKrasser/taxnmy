@@ -27,6 +27,8 @@ aliases:
 - honor/magic6-pro
 - honor/magic7-pro
 - honor/magic4-lite-5g
+- honor/magic6-lite-5g
+- honor/magic5-lite-5g
 models:
 - mark: 1st gen
   name: Magic (1st gen)
@@ -136,3 +138,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic9-pro-max
+- mark: Magic6 Lite 5G
+  name: Magic6 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/magic6-lite-5g
+- mark: Magic5 Lite 5G
+  name: Magic5 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/magic5-lite-5g

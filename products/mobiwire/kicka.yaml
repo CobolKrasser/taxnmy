@@ -1,0 +1,55 @@
+key: mobiwire/kicka
+publisher: mobiwire
+name: Kicka
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- mobiwire/kicka-4-plus
+- mobiwire/kicka-5
+- mobiwire/kicka-5-plus
+- mobiwire/kicka-zoom
+- mobiwire/kicka6
+models:
+- mark: 4 Plus
+  name: Kicka 4 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/kicka-4-plus
+- mark: '5'
+  name: Kicka 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/kicka-5
+- mark: 5 Plus
+  name: Kicka 5 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/kicka-5-plus
+- mark: Zoom
+  name: Kicka Zoom
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/kicka-zoom
+- mark: Kicka6
+  name: Kicka6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/kicka6

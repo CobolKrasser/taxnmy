@@ -1,0 +1,64 @@
+key: ktctv/ecotv
+publisher: ktctv
+name: EcoTV
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- ktctv/ecotv-plus
+- ktctv/ecotv-plus-a
+- ktctv/ecotv-plus-c
+- ktctv/ecotv-plus-d
+- ktctv/ecotv1
+- ktctv/ecotv2
+models:
+- mark: Plus
+  name: EcoTV Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ktctv/ecotv-plus
+- mark: Plus A
+  name: EcoTV Plus A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ktctv/ecotv-plus-a
+- mark: Plus C
+  name: EcoTV Plus C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ktctv/ecotv-plus-c
+- mark: Plus D
+  name: EcoTV Plus D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ktctv/ecotv-plus-d
+- mark: EcoTV1
+  name: EcoTV1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ktctv/ecotv1
+- mark: EcoTV2
+  name: EcoTV2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ktctv/ecotv2

@@ -1,0 +1,55 @@
+key: black-shark/pad
+publisher: black-shark
+name: Pad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- black-shark/pad-7-pro-ue
+- black-shark/pad-air7
+- black-shark/pad6
+- black-shark/pad7
+- black-shark/pad7-pro
+models:
+- mark: 7_Pro_UE
+  name: Pad_7_Pro_UE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - black-shark/pad-7-pro-ue
+- mark: Air7
+  name: Pad_Air7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - black-shark/pad-air7
+- mark: Pad6
+  name: Pad6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - black-shark/pad6
+- mark: Pad7
+  name: Pad7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - black-shark/pad7
+- mark: Pad7_Pro
+  name: Pad7_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - black-shark/pad7-pro

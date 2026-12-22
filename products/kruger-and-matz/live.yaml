@@ -1,0 +1,114 @@
+key: kruger-and-matz/live
+publisher: kruger-and-matz
+name: LIVE
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- kruger-and-matz/live-11-nn
+- kruger-and-matz/live-11-nn-eea
+- kruger-and-matz/live-11
+- kruger-and-matz/live-11-eea
+- kruger-and-matz/live-12
+- kruger-and-matz/live-12-eea
+- kruger-and-matz/live-5
+- kruger-and-matz/live-5-plus
+- kruger-and-matz/live-6plus
+- kruger-and-matz/live-7
+- kruger-and-matz/live-7s
+- kruger-and-matz/live-8
+- kruger-and-matz/live-8-eea
+- kruger-and-matz/live-9
+- kruger-and-matz/live-9-eea
+- kruger-and-matz/live-9s
+- kruger-and-matz/live-9s-eea
+models:
+- mark: 11_NN
+  name: LIVE_11_NN
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/live-11-nn
+  - kruger-and-matz/live-11-nn-eea
+  - kruger-and-matz/live-11
+  - kruger-and-matz/live-11-eea
+- mark: '12'
+  name: LIVE_12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/live-12
+  - kruger-and-matz/live-12-eea
+- mark: '5'
+  name: LIVE 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/live-5
+- mark: 5 PLUS
+  name: LIVE 5 PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/live-5-plus
+- mark: 6plus
+  name: LIVE_6plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/live-6plus
+- mark: '7'
+  name: LIVE 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/live-7
+- mark: 7S
+  name: LIVE 7S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/live-7s
+- mark: '8'
+  name: Live 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/live-8
+  - kruger-and-matz/live-8-eea
+- mark: '9'
+  name: Live 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/live-9
+  - kruger-and-matz/live-9-eea
+- mark: 9S
+  name: Live 9S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kruger-and-matz/live-9s
+  - kruger-and-matz/live-9s-eea

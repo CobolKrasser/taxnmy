@@ -1,0 +1,173 @@
+key: condor/plume
+publisher: condor
+name: Plume
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- condor/plume-a8-plus
+- condor/pgn612
+- condor/plume-h1
+- condor/plume-l1
+- condor/plume-l1-plus
+- condor/plume-l2
+- condor/plume-l2-pro
+- condor/plume-l2-pro-eea
+- condor/plume-l3
+- condor/plume-l3-plus
+- condor/plume-l4
+- condor/plume-l4-pro-te
+- condor/plume-l4-pro
+- condor/plume-l4-pro-eea
+- condor/plume-l5
+- condor/plume-l5-pro
+- condor/plume-l6-pro
+- condor/plume-l8-pro
+- condor/plume-p4-plus
+- condor/plume-p8-lite
+- condor/pgn610
+- condor/plume-p8-pro
+models:
+- mark: A8 Plus
+  name: Plume A8 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-a8-plus
+  - condor/pgn612
+- mark: H1
+  name: Plume H1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-h1
+- mark: L1
+  name: Plume L1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l1
+- mark: L1 Plus
+  name: Plume L1 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l1-plus
+- mark: L2
+  name: Plume L2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l2
+- mark: L2 Pro
+  name: Plume L2 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l2-pro
+  - condor/plume-l2-pro-eea
+- mark: L3
+  name: Plume L3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l3
+- mark: L3_Plus
+  name: Plume_L3_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l3-plus
+- mark: L4
+  name: Plume L4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l4
+- mark: L4_Pro_TE
+  name: Plume_L4_Pro_TE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l4-pro-te
+  - condor/plume-l4-pro
+  - condor/plume-l4-pro-eea
+- mark: L5
+  name: Plume L5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l5
+- mark: L5_Pro
+  name: Plume_L5_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l5-pro
+- mark: L6 Pro
+  name: Plume L6 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l6-pro
+- mark: L8 Pro
+  name: Plume L8 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-l8-pro
+- mark: P4 Plus
+  name: Plume P4 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-p4-plus
+- mark: P8 Lite
+  name: Plume P8 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-p8-lite
+  - condor/pgn610
+- mark: P8 Pro
+  name: Plume P8 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-p8-pro

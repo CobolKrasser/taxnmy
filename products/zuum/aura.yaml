@@ -1,0 +1,91 @@
+key: zuum/aura
+publisher: zuum
+name: AURA
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- zuum/aura-m1
+- zuum/aura-m2
+- zuum/aura-plus-jlo
+- zuum/aura-pro
+- zuum/aura-pro-jlo
+- zuum/aura-x
+- zuum/aura-x1
+- zuum/aura-z
+- zuum/aura-z1
+models:
+- mark: M1
+  name: Aura M1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/aura-m1
+- mark: M2
+  name: AURA M2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/aura-m2
+- mark: PLUS JLO
+  name: AURA PLUS JLO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/aura-plus-jlo
+- mark: PRO
+  name: AURA PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/aura-pro
+- mark: PRO JLO
+  name: AURA PRO JLO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/aura-pro-jlo
+- mark: X
+  name: AURA X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/aura-x
+- mark: X1
+  name: Aura_X1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/aura-x1
+- mark: Z
+  name: AURA Z
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/aura-z
+- mark: Z1
+  name: AURA Z1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/aura-z1

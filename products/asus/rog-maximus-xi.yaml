@@ -18,6 +18,8 @@ aliases:
 - asus/motherboard-rog-maximus-xi-gene
 - asus/rog-maximus-xi-hero
 - asus/motherboard-rog-maximus-xi-hero
+- asus/rog-maximus-xi-hero-wi-fi
+- asus/motherboard-rog-maximus-xi-hero-wi-fi
 models:
 - mark: APEX
   name: ROG MAXIMUS XI APEX
@@ -67,3 +69,11 @@ models:
   aliases:
   - asus/rog-maximus-xi-hero
   - asus/motherboard-rog-maximus-xi-hero
+- mark: HERO (WI-FI)
+  name: ROG MAXIMUS XI HERO (WI-FI)
+  source: https://www.cve.org/CVERecord?id=CVE-2026-93495
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-93495
+  aliases:
+  - asus/rog-maximus-xi-hero-wi-fi
+  - asus/motherboard-rog-maximus-xi-hero-wi-fi

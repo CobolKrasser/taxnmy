@@ -1,0 +1,30 @@
+key: meizu/pro
+publisher: meizu
+name: PRO
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- meizu/pro-7
+- meizu/pro7s
+- meizu/pro-7-plus
+models:
+- mark: '7'
+  name: PRO 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/pro-7
+  - meizu/pro7s
+- mark: 7 Plus
+  name: PRO 7 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - meizu/pro-7-plus

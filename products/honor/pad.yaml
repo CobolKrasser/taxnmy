@@ -13,6 +13,7 @@ aliases:
 - honor/pad-8
 - honor/pad-9
 - honor/pad-v9
+- honor/pad-10-papermatte-display-wifi
 models:
 - mark: '10'
   name: Pad 10
@@ -62,3 +63,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/pad-v9
+- mark: 10 Papermatte Display WIFI
+  name: Pad 10 Papermatte Display WIFI
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/pad-10-papermatte-display-wifi
