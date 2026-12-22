@@ -16,6 +16,7 @@ aliases:
 - gionee/m6-plus
 - gionee/m7-power
 - gionee/m7plus
+- gionee/m5-lite
 models:
 - mark: M2mini
   name: M2mini
@@ -89,3 +90,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/m7plus
+- mark: M5 Lite
+  name: M5 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/m5-lite

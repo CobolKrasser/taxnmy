@@ -29,11 +29,11 @@ aliases:
 - huawei/p9-lite-mini
 - huawei/p9-lite-premium
 - huawei/p9-lite-smart
-- huawei/p10-plus
+- huawei/p9-plus
 - huawei/p20-pro
 - huawei/p20pro
 - huawei/p30-pro
-- huawei/p9-plus
+- huawei/p10-plus
 models:
 - mark: P10
   name: P10
@@ -96,13 +96,8 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:huawei:p20
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p20&resultsPerPage=1
-  - cpe: cpe:2.3:h:huawei:p20_pro
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p20_pro&resultsPerPage=1
   aliases:
   - huawei/p20
-  - huawei/p20-pro
-  - huawei/p20pro
-  second_source: https://wiki.lineageos.org/devices/charlotte/
 - mark: P20 Lite
   name: P20 Lite
   source: https://wiki.lineageos.org/devices/anne/
@@ -123,11 +118,8 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:huawei:p30
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p30&resultsPerPage=1
-  - cpe: cpe:2.3:h:huawei:p30_pro
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p30_pro&resultsPerPage=1
   aliases:
   - huawei/p30
-  - huawei/p30-pro
 - mark: P30 lite
   name: P30 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -209,7 +201,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p9&resultsPerPage=1
   aliases:
   - huawei/p9
-  - huawei/p9-plus
 - mark: P9 lite
   name: P9 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -245,3 +236,34 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p9-lite-smart
+- mark: P9 Plus
+  name: P9 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/p9-plus
+- mark: P20 Pro
+  name: P20 Pro
+  source: https://wiki.lineageos.org/devices/charlotte/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/charlotte/
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:p20_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p20_pro&resultsPerPage=1
+  aliases:
+  - huawei/p20-pro
+  - huawei/p20pro
+- mark: P30 Pro
+  name: P30 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:p30_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p30_pro&resultsPerPage=1
+  aliases:
+  - huawei/p30-pro
