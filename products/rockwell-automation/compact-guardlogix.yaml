@@ -36,7 +36,6 @@ models:
     source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/9xxx/CVE-2026-9636.json
   aliases:
   - rockwell-automation/compact-guardlogix-5380
-  - rockwell-automation/compact-guardlogix-5380-5069-l3zs2
 - mark: 5380 SIL 2
   name: Compact GuardLogix 5380 SIL 2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -47,6 +46,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compact_guardlogix_5380_sil_2&resultsPerPage=1
   aliases:
   - rockwell-automation/compact-guardlogix-5380-sil-2
+  - rockwell-automation/compact-guardlogix-5380-5069-l3zs2
 - mark: 5380 SIL 3
   name: Compact GuardLogix 5380 SIL 3
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

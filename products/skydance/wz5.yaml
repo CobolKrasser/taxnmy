@@ -2,64 +2,11 @@ key: skydance/wz5
 publisher: skydance
 name: WZ5
 kind: device
-source: https://www.zigbee2mqtt.io/devices/WZ5_cct.html
-second_source: https://www.zigbee2mqtt.io/devices/WZ5_dim_1.html
+source: https://www.zigbee2mqtt.io/devices/WZ5_rgbcct.html
 versions:
   assumed: true
-  listed: https://www.zigbee2mqtt.io/devices/WZ5_cct.html
+  listed: https://www.zigbee2mqtt.io/devices/WZ5_rgbcct.html
+second_source: https://www.zigbee2mqtt.io/devices/WZ5_rgbw.html
 aliases:
-- skydance/wz5-cct
-- skydance/wz5-dim-1
-- skydance/wz5-dim-2
-- skydance/wz5-rgb
 - skydance/wz5-rgbcct
 - skydance/wz5-rgbw
-models:
-- mark: cct
-  name: WZ5_cct
-  source: https://www.zigbee2mqtt.io/devices/WZ5_cct.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/WZ5_cct.html
-  aliases:
-  - skydance/wz5-cct
-- mark: dim_1
-  name: WZ5_dim_1
-  source: https://www.zigbee2mqtt.io/devices/WZ5_dim_1.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/WZ5_dim_1.html
-  aliases:
-  - skydance/wz5-dim-1
-- mark: dim_2
-  name: WZ5_dim_2
-  source: https://www.zigbee2mqtt.io/devices/WZ5_dim_2.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/WZ5_dim_2.html
-  aliases:
-  - skydance/wz5-dim-2
-- mark: rgb
-  name: WZ5_rgb
-  source: https://www.zigbee2mqtt.io/devices/WZ5_rgb.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/WZ5_rgb.html
-  aliases:
-  - skydance/wz5-rgb
-- mark: rgbcct
-  name: WZ5_rgbcct
-  source: https://www.zigbee2mqtt.io/devices/WZ5_rgbcct.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/WZ5_rgbcct.html
-  aliases:
-  - skydance/wz5-rgbcct
-- mark: rgbw
-  name: WZ5_rgbw
-  source: https://www.zigbee2mqtt.io/devices/WZ5_rgbw.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/WZ5_rgbw.html
-  aliases:
-  - skydance/wz5-rgbw

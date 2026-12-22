@@ -9,11 +9,8 @@ versions:
 aliases:
 - garmin/instinct-2
 - garmin/instinct-2-solar-dual-power-dezl-edition
-- garmin/instinct-2-dezl-edition
-- garmin/instinct-2-dual-power
 - garmin/instinct-2s
 - garmin/instinct-2s-solar-dual-power
-- garmin/instinct-2s-dual-power
 - garmin/instinct-2x-solar
 - garmin/instinct-3-amoled-45mm
 - garmin/instinct-3-amoled-50mm
@@ -24,6 +21,9 @@ aliases:
 - garmin/instinct-2-solar
 - garmin/instinct-2s-solar
 - garmin/instinct-3-solar-50mm
+- garmin/instinct-2-dezl-edition
+- garmin/instinct-2-dual-power
+- garmin/instinct-2s-dual-power
 models:
 - mark: '2'
   name: Instinct 2
@@ -35,21 +35,7 @@ models:
   - garmin/instinct-2
   - garmin/instinct-2-solar-dual-power-dezl-edition
   - garmin/instinct-2-solar
-- mark: 2 dēzl Edition
-  name: Instinct 2 dēzl Edition
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/instinct-2-dezl-edition
-- mark: 2 Dual Power
-  name: Instinct 2 Dual Power
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/instinct-2-dual-power
 - mark: 2S
   name: Instinct 2S
@@ -61,13 +47,6 @@ models:
   - garmin/instinct-2s
   - garmin/instinct-2s-solar-dual-power
   - garmin/instinct-2s-solar
-- mark: 2S Dual Power
-  name: Instinct 2S Dual Power
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/instinct-2s-dual-power
 - mark: 2X Solar
   name: Instinct 2X Solar

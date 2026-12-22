@@ -20,20 +20,13 @@ aliases:
 - garmin/fenix-5x-plus
 - garmin/fenix-6
 - garmin/fenix-6-6-solar-6-dual-power
-- garmin/fenix-6-dual-power
 - garmin/fenix-6-pro
 - garmin/fenix-6-pro-6-sapphire-6-pro-solar-6-pro-dual-power-quatix-6
-- garmin/fenix-6-pro-dual-power
-- garmin/fenix-6-sapphire
 - garmin/fenix-6s
 - garmin/fenix-6s-6s-solar-6s-dual-power
-- garmin/fenix-6s-dual-power
 - garmin/fenix-6s-pro
 - garmin/fenix-6s-pro-6s-sapphire-6s-pro-solar-6s-pro-dual-power
-- garmin/fenix-6s-pro-dual-power
-- garmin/fenix-6s-sapphire
 - garmin/fenix-6x-pro
-- garmin/fenix-6x-sapphire
 - garmin/fenix-7
 - garmin/fenix-7-quatix-7
 - garmin/fenix-7-pro
@@ -48,7 +41,6 @@ aliases:
 - garmin/fenix-8-47mm-51mm-tactix-8-47mm-51mm-quatix-8-47mm-51mm
 - garmin/fenix-8-pro-47mm
 - garmin/fenix-8-pro-47mm-51mm-microled-quatix-8-pro-47mm-51mm
-- garmin/fenix-8-pro-microled
 - garmin/fenix-8-solar-47mm
 - garmin/fenix-8-solar-51mm
 - garmin/fenix-8-solar-51mm-tactix-8-solar-51mm
@@ -70,6 +62,14 @@ aliases:
 - garmin/fenix-8-51mm
 - garmin/fenix-8-pro-51mm
 - garmin/fenix-9-51mm
+- garmin/fenix-6-dual-power
+- garmin/fenix-6-pro-dual-power
+- garmin/fenix-6-sapphire
+- garmin/fenix-6s-dual-power
+- garmin/fenix-6s-pro-dual-power
+- garmin/fenix-6s-sapphire
+- garmin/fenix-6x-sapphire
+- garmin/fenix-8-pro-microled
 models:
 - mark: '3'
   name: fēnix 3
@@ -148,13 +148,6 @@ models:
   - garmin/fenix-6
   - garmin/fenix-6-6-solar-6-dual-power
   - garmin/fenix-6-solar
-- mark: 6 Dual Power
-  name: fēnix 6 Dual Power
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/fenix-6-dual-power
 - mark: 6 Pro
   name: fēnix 6 Pro
@@ -166,21 +159,7 @@ models:
   - garmin/fenix-6-pro
   - garmin/fenix-6-pro-6-sapphire-6-pro-solar-6-pro-dual-power-quatix-6
   - garmin/fenix-6-pro-solar
-- mark: 6 Pro Dual Power
-  name: fēnix 6 Pro Dual Power
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/fenix-6-pro-dual-power
-- mark: 6 Sapphire
-  name: fēnix 6 Sapphire
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/fenix-6-sapphire
 - mark: 6S
   name: fēnix 6S
@@ -192,13 +171,6 @@ models:
   - garmin/fenix-6s
   - garmin/fenix-6s-6s-solar-6s-dual-power
   - garmin/fenix-6s-solar
-- mark: 6S Dual Power
-  name: fēnix 6S Dual Power
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/fenix-6s-dual-power
 - mark: 6S Pro
   name: fēnix 6S Pro
@@ -210,21 +182,7 @@ models:
   - garmin/fenix-6s-pro
   - garmin/fenix-6s-pro-6s-sapphire-6s-pro-solar-6s-pro-dual-power
   - garmin/fenix-6s-pro-solar
-- mark: 6S Pro Dual Power
-  name: fēnix 6S Pro Dual Power
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/fenix-6s-pro-dual-power
-- mark: 6S Sapphire
-  name: fēnix 6S Sapphire
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/fenix-6s-sapphire
 - mark: 6X Pro
   name: fēnix 6X Pro
@@ -235,13 +193,6 @@ models:
   aliases:
   - garmin/fenix-6x-pro
   - garmin/fenix-6x-pro-solar
-- mark: 6X Sapphire
-  name: fēnix 6X Sapphire
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/fenix-6x-sapphire
 - mark: '7'
   name: fēnix 7
@@ -322,13 +273,6 @@ models:
   - garmin/fenix-8-pro-47mm
   - garmin/fenix-8-pro-47mm-51mm-microled-quatix-8-pro-47mm-51mm
   - garmin/fenix-8-pro-51mm
-- mark: 8 Pro MicroLED
-  name: fēnix 8 Pro MicroLED
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/fenix-8-pro-microled
 - mark: 8 Solar 47mm
   name: fēnix 8 Solar 47mm

@@ -29,6 +29,10 @@ aliases:
 - siemens/simatic-s7-400-cpu-416f-3-pn-dp
 - siemens/simatic-s7-400-cpu-416f-3-pn-dp-v7-6es7416-3fs07-0ab0
 - siemens/simatic-s7-400-cpu-417-4-dp
+- siemens/siplus-s7-400-cpu-414-3-pn-dp
+- siemens/siplus-s7-400-cpu-414-3-pn-dp-v7-6ag1414-3em07-7ab0
+- siemens/siplus-s7-400-cpu-416-3-pn-dp
+- siemens/siplus-s7-400-cpu-416-3-pn-dp-v7-6ag1416-3es07-7ab0
 models:
 - mark: CPU 412-1 DP
   name: SIMATIC S7-400 CPU 412-1 DP
@@ -90,9 +94,13 @@ models:
   identifiers:
   - ordernumber: 6ES7414-3EM07-0AB0
     source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  - ordernumber: 6AG1414-3EM07-7AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
   aliases:
   - siemens/simatic-s7-400-cpu-414-3-pn-dp
   - siemens/simatic-s7-400-cpu-414-3-pn-dp-v7-6es7414-3em07-0ab0
+  - siemens/siplus-s7-400-cpu-414-3-pn-dp
+  - siemens/siplus-s7-400-cpu-414-3-pn-dp-v7-6ag1414-3em07-7ab0
 - mark: CPU 414F-3 PN/DP
   name: SIMATIC S7-400 CPU 414F-3 PN/DP
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -132,9 +140,13 @@ models:
   identifiers:
   - ordernumber: 6ES7416-3ES07-0AB0
     source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  - ordernumber: 6AG1416-3ES07-7AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
   aliases:
   - siemens/simatic-s7-400-cpu-416-3-pn-dp
   - siemens/simatic-s7-400-cpu-416-3-pn-dp-v7-6es7416-3es07-0ab0
+  - siemens/siplus-s7-400-cpu-416-3-pn-dp
+  - siemens/siplus-s7-400-cpu-416-3-pn-dp-v7-6ag1416-3es07-7ab0
 - mark: CPU 416F-2 DP
   name: SIMATIC S7-400 CPU 416F-2 DP
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

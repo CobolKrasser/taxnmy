@@ -10,7 +10,6 @@ aliases:
 - garmin/descent-g1
 - garmin/descent-g1-g1-solar
 - garmin/descenttm-g1-g1-solar
-- garmin/descent-g1-solar
 - garmin/descent-g2
 - garmin/descenttm-g2
 - garmin/descent-mk1
@@ -27,6 +26,7 @@ aliases:
 - garmin/descenttm-mk3i-51mm
 - garmin/descent-mk2i
 - garmin/descent-mk3i-43mm
+- garmin/descent-g1-solar
 models:
 - mark: G1
   name: Descent G1
@@ -38,13 +38,6 @@ models:
   - garmin/descent-g1
   - garmin/descent-g1-g1-solar
   - garmin/descenttm-g1-g1-solar
-- mark: G1 Solar
-  name: Descent G1 Solar
-  source: https://developer.garmin.com/connect-iq/compatible-devices/
-  versions:
-    assumed: true
-    listed: https://developer.garmin.com/connect-iq/compatible-devices/
-  aliases:
   - garmin/descent-g1-solar
 - mark: G2
   name: Descent G2
