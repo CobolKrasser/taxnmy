@@ -1,0 +1,46 @@
+key: haier/titan
+publisher: haier
+name: Titan
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- haier/titan-t1
+- haier/titan-t3
+- haier/titan-t3-pro
+- haier/titan-t5
+models:
+- mark: T1
+  name: Titan_T1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/titan-t1
+- mark: T3
+  name: Titan_T3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/titan-t3
+- mark: T3 Pro
+  name: Titan T3 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/titan-t3-pro
+- mark: T5
+  name: Titan T5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/titan-t5

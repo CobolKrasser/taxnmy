@@ -1,0 +1,70 @@
+key: nvidia/jetson
+publisher: nvidia
+name: Jetson
+kind: device
+source: https://wiki.lineageos.org/devices/porg/variant1/
+second_source: https://wiki.lineageos.org/devices/foster/
+versions:
+  source: https://wiki.lineageos.org/devices/porg/variant1/
+aliases:
+- nvidia/jetson-nano
+- nvidia/jetson-nano-android-tv
+- nvidia/jetson-nano-tablet
+- nvidia/jetson-tx1
+- nvidia/jetson-tx1-android-tv
+- nvidia/jetson-tx1-tablet
+- nvidia/jetson-tx2
+- nvidia/jetson-tx2-android-tv
+- nvidia/jetson-tx2-tablet
+- nvidia/jetson-tx2-nx
+- nvidia/jetson-tx2-nx-android-tv
+- nvidia/jetson-tx2-nx-tablet
+models:
+- mark: Nano
+  name: Jetson Nano
+  source: https://wiki.lineageos.org/devices/porg/variant1/
+  versions:
+    source: https://wiki.lineageos.org/devices/porg/variant1/
+  identifiers:
+  - cpe: cpe:2.3:h:nvidia:jetson_nano
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:nvidia:jetson_nano&resultsPerPage=1
+  aliases:
+  - nvidia/jetson-nano
+  - nvidia/jetson-nano-android-tv
+  - nvidia/jetson-nano-tablet
+- mark: TX1
+  name: Jetson TX1
+  source: https://wiki.lineageos.org/devices/foster/
+  versions:
+    source: https://wiki.lineageos.org/devices/foster/variant2/
+  identifiers:
+  - cpe: cpe:2.3:h:nvidia:jetson_tx1
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:nvidia:jetson_tx1&resultsPerPage=1
+  aliases:
+  - nvidia/jetson-tx1
+  - nvidia/jetson-tx1-android-tv
+  - nvidia/jetson-tx1-tablet
+- mark: TX2
+  name: Jetson TX2
+  source: https://wiki.lineageos.org/devices/quill/variant1/
+  versions:
+    source: https://wiki.lineageos.org/devices/quill/variant1/
+  identifiers:
+  - cpe: cpe:2.3:h:nvidia:jetson_tx2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:nvidia:jetson_tx2&resultsPerPage=1
+  aliases:
+  - nvidia/jetson-tx2
+  - nvidia/jetson-tx2-android-tv
+  - nvidia/jetson-tx2-tablet
+- mark: TX2 NX
+  name: Jetson TX2 NX
+  source: https://wiki.lineageos.org/devices/quill/
+  versions:
+    source: https://wiki.lineageos.org/devices/quill/variant2/
+  identifiers:
+  - cpe: cpe:2.3:h:nvidia:jetson_tx2_nx
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:nvidia:jetson_tx2_nx&resultsPerPage=1
+  aliases:
+  - nvidia/jetson-tx2-nx
+  - nvidia/jetson-tx2-nx-android-tv
+  - nvidia/jetson-tx2-nx-tablet

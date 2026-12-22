@@ -6,4 +6,40 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- alcatel/1-se-lite
+- alcatel/1se-elite-edition
+- alcatel/1se-light
+- alcatel/1se-lite-edition
+models:
+- mark: (2020)
+  name: 1SE (2020)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Lite
+  name: 1 SE Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/1-se-lite
+  - alcatel/1se-lite-edition
+- mark: elite edition
+  name: 1SE elite edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/1se-elite-edition
+- mark: light
+  name: 1SE light
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/1se-light

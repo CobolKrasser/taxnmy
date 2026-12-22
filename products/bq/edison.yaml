@@ -1,0 +1,28 @@
+key: bq/edison
+publisher: bq
+name: Edison
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- bq/edison-3
+- bq/edison-3-mini
+models:
+- mark: '3'
+  name: Edison 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bq/edison-3
+- mark: 3_mini
+  name: Edison_3_mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bq/edison-3-mini

@@ -1,0 +1,66 @@
+key: archos/alba
+publisher: archos
+name: Alba
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- archos/alba-10
+- archos/alba-4-android
+- archos/alba-5
+- archos/alba-7
+- archos/alba-8
+- archos/alba4
+- archos/alba-4
+models:
+- mark: '10'
+  name: Alba 10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - archos/alba-10
+- mark: 4" Android
+  name: Alba 4" Android
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - archos/alba-4-android
+- mark: '5'
+  name: ALBA 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - archos/alba-5
+- mark: '7'
+  name: Alba 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - archos/alba-7
+- mark: '8'
+  name: Alba 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - archos/alba-8
+- mark: ALBA4
+  name: ALBA4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - archos/alba4
+  - archos/alba-4

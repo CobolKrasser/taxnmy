@@ -10,3 +10,36 @@ versions:
 aliases:
 - vivo/iqoo-11
 - iqoo/iqoo-11
+- iqoo/11-pro
+- vivo/iqoo-11-pro
+- iqoo/iqoo-11-pro
+- iqoo/11s
+- vivo/iqoo-11s
+- iqoo/iqoo-11s
+models:
+- mark: 1st gen
+  name: 11 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Pro
+  name: 11 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/11-pro
+  - vivo/iqoo-11-pro
+  - iqoo/iqoo-11-pro
+- mark: 11S
+  name: 11S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/11s
+  - vivo/iqoo-11s
+  - iqoo/iqoo-11s

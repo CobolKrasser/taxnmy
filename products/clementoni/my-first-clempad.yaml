@@ -1,0 +1,64 @@
+key: clementoni/my-first-clempad
+publisher: clementoni
+name: My First Clempad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- clementoni/my-first-clempad-4-4-basic-special
+- clementoni/my-first-clempad-4-4-plus
+- clementoni/my-first-clempad-6-0
+- clementoni/my-first-clempad-7
+- clementoni/my-first-clempad-hr
+- clementoni/my-first-clempad-hr-plus
+models:
+- mark: 4.4 Basic Special
+  name: My first Clempad 4.4 Basic Special
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - clementoni/my-first-clempad-4-4-basic-special
+- mark: 4.4 Plus
+  name: My first Clempad 4.4 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - clementoni/my-first-clempad-4-4-plus
+- mark: '6.0'
+  name: My First Clempad 6.0
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - clementoni/my-first-clempad-6-0
+- mark: '7'
+  name: My First Clempad 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - clementoni/my-first-clempad-7
+- mark: HR
+  name: My First Clempad HR
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - clementoni/my-first-clempad-hr
+- mark: HR Plus
+  name: My First Clempad HR Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - clementoni/my-first-clempad-hr-plus

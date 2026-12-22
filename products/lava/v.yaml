@@ -1,0 +1,28 @@
+key: lava/v
+publisher: lava
+name: V
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lava/v7-prime
+- lava/v7s-prime
+models:
+- mark: V7 Prime
+  name: V7 Prime
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/v7-prime
+- mark: V7s Prime
+  name: V7s Prime
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/v7s-prime

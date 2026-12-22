@@ -1,0 +1,28 @@
+key: hyundai/e
+publisher: hyundai
+name: E
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- hyundai/e435-plus
+- hyundai/e551-lite
+models:
+- mark: E435 Plus
+  name: E435 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/e435-plus
+- mark: e551 Lite
+  name: e551 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/e551-lite

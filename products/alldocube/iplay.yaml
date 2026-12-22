@@ -1,0 +1,405 @@
+key: alldocube/iplay
+publisher: alldocube
+name: iPlay
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- alldocube/iplay-20
+- alldocube/iplay-20p
+- alldocube/iplay-20s
+- alldocube/iplay-30
+- alldocube/iplay-40
+- alldocube/iplay-40h
+- alldocube/iplay-50
+- alldocube/iplay50
+- alldocube/iplay-50-mini
+- alldocube/iplay-50s
+- alldocube/iplay50s
+- alldocube/iplay-60
+- alldocube/iplay-60-lite
+- alldocube/iplay-60-pad-pro
+- alldocube/iplay-60-se
+- alldocube/iplay-70-max
+- alldocube/iplay-70-max-pro
+- alldocube/iplay-70-mini-ultra
+- alldocube/iplay-70-pad-pro
+- alldocube/iplay-70-pro
+- alldocube/iplay-70-se
+- alldocube/iplay-70-ultra
+- alldocube/iplay-70e
+- alldocube/iplay-8-pro
+- alldocube/iplay-80-mini-pro
+- alldocube/iplay-80-miniultra
+- alldocube/iplay-80-se
+- alldocube/iplay-8t
+- alldocube/iplay50-lite
+- alldocube/iplay50-mini-lite
+- alldocube/iplay50-mini-pro
+- alldocube/iplay50-pro
+- alldocube/iplay-50-pro
+- alldocube/iplay50-se
+- alldocube/iplay50-upgraded
+- alldocube/iplay60-mini
+- alldocube/iplay60-mini-pro
+- alldocube/iplay60-mini-turbo
+- alldocube/iplay60-pro
+- alldocube/iplay60-s
+- alldocube/iplay70
+- alldocube/iplay70-mini-turbo
+- alldocube/iplay70-s
+- alldocube/iplay-70-s
+- alldocube/iplay80mini
+- alldocube/iplay80miniturbo
+- alldocube/iplay9t
+models:
+- mark: '20'
+  name: iPlay_20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-20
+- mark: 20P
+  name: iPlay 20P
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-20p
+- mark: 20S
+  name: iPlay 20S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-20s
+- mark: '30'
+  name: iPlay_30
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-30
+- mark: '40'
+  name: iPlay_40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-40
+- mark: 40H
+  name: iPlay 40H
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-40h
+- mark: '50'
+  name: iPlay 50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-50
+  - alldocube/iplay50
+- mark: 50 mini
+  name: iPlay 50 mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-50-mini
+- mark: 50S
+  name: iPlay 50S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-50s
+  - alldocube/iplay50s
+- mark: '60'
+  name: iPlay_60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-60
+- mark: 60_Lite
+  name: iPlay_60_Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-60-lite
+- mark: 60 Pad Pro
+  name: iPlay 60 Pad Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-60-pad-pro
+- mark: 60_SE
+  name: iPlay_60_SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-60-se
+- mark: 70_Max
+  name: iPlay_70_Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-70-max
+- mark: 70 Max Pro
+  name: iPlay 70 Max Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-70-max-pro
+- mark: 70_mini_Ultra
+  name: iPlay_70_mini_Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-70-mini-ultra
+- mark: 70_Pad_Pro
+  name: iPlay_70_Pad_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-70-pad-pro
+- mark: 70_Pro
+  name: iPlay_70_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-70-pro
+- mark: 70 SE
+  name: iPlay 70 SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-70-se
+- mark: 70_Ultra
+  name: iPlay_70_Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-70-ultra
+- mark: 70E
+  name: iPlay 70E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-70e
+- mark: 8 Pro
+  name: iPlay 8 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-8-pro
+- mark: 80 mini Pro
+  name: iPlay 80 mini Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-80-mini-pro
+- mark: 80 miniUltra
+  name: iPlay 80 miniUltra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-80-miniultra
+- mark: 80 SE
+  name: iPlay 80 SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-80-se
+- mark: 8T
+  name: iPlay 8T
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay-8t
+- mark: iPlay50_Lite
+  name: iPlay50_Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay50-lite
+- mark: iPlay50_Mini_Lite
+  name: iPlay50_Mini_Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay50-mini-lite
+- mark: iPlay50_mini_Pro
+  name: iPlay50_mini_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay50-mini-pro
+- mark: iPlay50 Pro
+  name: iPlay50 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay50-pro
+  - alldocube/iplay-50-pro
+- mark: iPlay50_SE
+  name: iPlay50_SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay50-se
+- mark: iPlay50 Upgraded
+  name: iPlay50 Upgraded
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay50-upgraded
+- mark: iPlay60_mini
+  name: iPlay60_mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay60-mini
+- mark: iPlay60_mini_Pro
+  name: iPlay60_mini_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay60-mini-pro
+- mark: iPlay60_mini_Turbo
+  name: iPlay60_mini_Turbo
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay60-mini-turbo
+- mark: iPlay60_Pro
+  name: iPlay60_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay60-pro
+- mark: iPlay60_S
+  name: iPlay60_S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay60-s
+- mark: iPlay70
+  name: iPlay70
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay70
+- mark: iPlay70_mini_Turbo
+  name: iPlay70_mini_Turbo
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay70-mini-turbo
+- mark: iPlay70_S
+  name: iPlay70_S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay70-s
+  - alldocube/iplay-70-s
+- mark: iPlay80Mini
+  name: iPlay80Mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay80mini
+- mark: iPlay80miniTurbo
+  name: iPlay80miniTurbo
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay80miniturbo
+- mark: iPlay9T
+  name: iPlay9T
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alldocube/iplay9t

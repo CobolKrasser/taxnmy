@@ -1,0 +1,37 @@
+key: crosscall/stellar
+publisher: crosscall
+name: Stellar
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- crosscall/stellar-m6
+- crosscall/stellar-m6e
+- crosscall/stellar-x5
+models:
+- mark: M6
+  name: Stellar-M6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - crosscall/stellar-m6
+- mark: M6E
+  name: Stellar-M6E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - crosscall/stellar-m6e
+- mark: X5
+  name: Stellar-X5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - crosscall/stellar-x5

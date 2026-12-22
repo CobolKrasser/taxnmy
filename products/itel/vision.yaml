@@ -1,0 +1,91 @@
+key: itel/vision
+publisher: itel
+name: Vision
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- itel/vision-3
+- itel/vision-3-plus
+- itel/vision-3-plus-p38-pro
+- itel/vision-5
+- itel/vision-5-plus
+- itel/vision1
+- itel/vision1-p36-play
+- itel/vision1pro
+- itel/vision2s
+models:
+- mark: '3'
+  name: Vision 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/vision-3
+- mark: 3 Plus
+  name: Vision 3 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/vision-3-plus
+- mark: 3 Plus(P38 Pro)
+  name: Vision 3 Plus(P38 Pro)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/vision-3-plus-p38-pro
+- mark: '5'
+  name: Vision 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/vision-5
+- mark: 5 Plus
+  name: VISION 5 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/vision-5-plus
+- mark: Vision1
+  name: Vision1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/vision1
+- mark: Vision1(P36 Play)
+  name: Vision1(P36 Play)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/vision1-p36-play
+- mark: Vision1Pro
+  name: Vision1Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/vision1pro
+- mark: Vision2s
+  name: Vision2s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/vision2s

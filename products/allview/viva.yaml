@@ -23,6 +23,7 @@ aliases:
 - allview/viva-i7g
 - allview/viva-play-804
 - allview/viva-play-804-eea
+- allview/viva-h801-lte
 models:
 - mark: 1001G
   name: Viva 1001G
@@ -145,3 +146,11 @@ models:
   aliases:
   - allview/viva-play-804
   - allview/viva-play-804-eea
+- mark: H801 LTE
+  name: Viva H801 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/viva-h801-lte

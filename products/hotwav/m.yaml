@@ -1,0 +1,37 @@
+key: hotwav/m
+publisher: hotwav
+name: M
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- hotwav/m5-2021
+- hotwav/m5-plus
+- hotwav/m5i
+models:
+- mark: M5_2021
+  name: M5_2021
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/m5-2021
+- mark: M5 Plus
+  name: M5 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/m5-plus
+- mark: M5i
+  name: M5i
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/m5i

@@ -1,0 +1,37 @@
+key: estar/mid
+publisher: estar
+name: MID
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- estar/mid7399-bm
+- estar/mid7399-hp
+- estar/mid7399-sd
+models:
+- mark: MID7399_BM
+  name: MID7399_BM
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - estar/mid7399-bm
+- mark: MID7399_HP
+  name: MID7399_HP
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - estar/mid7399-hp
+- mark: MID7399_SD
+  name: MID7399_SD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - estar/mid7399-sd

@@ -1,0 +1,55 @@
+key: headwolf/hpad
+publisher: headwolf
+name: Hpad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- headwolf/hpad1
+- headwolf/hpad1a
+- headwolf/hpad2
+- headwolf/hpad5
+- headwolf/hpad6
+models:
+- mark: Hpad1
+  name: Hpad1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - headwolf/hpad1
+- mark: HPAD1A
+  name: HPAD1A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - headwolf/hpad1a
+- mark: Hpad2
+  name: Hpad2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - headwolf/hpad2
+- mark: Hpad5
+  name: Hpad5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - headwolf/hpad5
+- mark: HPAD6
+  name: HPAD6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - headwolf/hpad6

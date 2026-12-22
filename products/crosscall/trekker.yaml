@@ -1,0 +1,46 @@
+key: crosscall/trekker
+publisher: crosscall
+name: Trekker
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- crosscall/trekker-m1
+- crosscall/trekker-m1-core
+- crosscall/trekker-x3
+- crosscall/trekker-x4
+models:
+- mark: M1
+  name: Trekker- M1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - crosscall/trekker-m1
+- mark: M1 CORE
+  name: TREKKER-M1 CORE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - crosscall/trekker-m1-core
+- mark: X3
+  name: TREKKER- X3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - crosscall/trekker-x3
+- mark: X4
+  name: Trekker- X4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - crosscall/trekker-x4

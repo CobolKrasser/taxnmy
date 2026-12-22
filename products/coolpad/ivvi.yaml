@@ -1,0 +1,28 @@
+key: coolpad/ivvi
+publisher: coolpad
+name: ivvi
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- coolpad/ivvi-i1-s
+- coolpad/ivvi-sk5-s
+models:
+- mark: i1-S
+  name: ivvi i1-S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - coolpad/ivvi-i1-s
+- mark: SK5_S
+  name: ivvi SK5_S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - coolpad/ivvi-sk5-s

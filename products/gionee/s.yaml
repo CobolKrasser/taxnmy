@@ -1,0 +1,41 @@
+key: gionee/s
+publisher: gionee
+name: S
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- gionee/s-plus
+- gionee/s12-lite
+- gionee/s6-pro
+- gionee/s6pro
+- gionee/gn9012
+models:
+- mark: plus
+  name: S plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/s-plus
+- mark: S12 Lite
+  name: S12 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/s12-lite
+- mark: S6 Pro
+  name: S6 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/s6-pro
+  - gionee/s6pro
+  - gionee/gn9012

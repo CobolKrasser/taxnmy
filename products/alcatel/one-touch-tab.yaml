@@ -1,0 +1,37 @@
+key: alcatel/one-touch-tab
+publisher: alcatel
+name: ONE TOUCH TAB
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- alcatel/one-touch-tab-7
+- alcatel/one-touch-tab-7hd
+- alcatel/one-touch-tab-8hd
+models:
+- mark: '7'
+  name: ONE TOUCH TAB 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-tab-7
+- mark: 7HD
+  name: ONE TOUCH TAB 7HD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-tab-7hd
+- mark: 8HD
+  name: ONE TOUCH TAB 8HD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-tab-8hd

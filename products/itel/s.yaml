@@ -1,0 +1,91 @@
+key: itel/s
+publisher: itel
+name: S
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- itel/s11-plus
+- itel/s11-pro
+- itel/s15-pro-vision
+- itel/s16-pro
+- itel/s16-pro-vision-2
+- itel/s18-pro
+- itel/s23-plus
+- itel/s25-ultra
+- itel/s32-mini
+models:
+- mark: S11 Plus
+  name: S11 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/s11-plus
+- mark: S11 Pro
+  name: S11 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/s11-pro
+- mark: S15 Pro(VISION)
+  name: S15 Pro(VISION)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/s15-pro-vision
+- mark: S16 Pro
+  name: S16 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/s16-pro
+- mark: S16 Pro（Vision 2）
+  name: S16 Pro（Vision 2）
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/s16-pro-vision-2
+- mark: S18 Pro
+  name: S18 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/s18-pro
+- mark: S23+
+  name: S23+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/s23-plus
+- mark: S25 Ultra
+  name: S25 Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/s25-ultra
+- mark: S32 Mini
+  name: S32 Mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/s32-mini

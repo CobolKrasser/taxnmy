@@ -1,0 +1,46 @@
+key: elephone/a
+publisher: elephone
+name: A
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- elephone/a3-pro
+- elephone/a4-pro
+- elephone/a6-max
+- elephone/a6-mini
+models:
+- mark: A3_Pro
+  name: A3_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - elephone/a3-pro
+- mark: A4_Pro
+  name: A4_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - elephone/a4-pro
+- mark: A6_Max
+  name: A6_Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - elephone/a6-max
+- mark: A6_mini
+  name: A6_mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - elephone/a6-mini

@@ -1,0 +1,37 @@
+key: allview/eplay
+publisher: allview
+name: eplay
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- allview/eplay-2ktv
+- allview/eplay-4ktv
+- allview/eplay-4ktv-ff
+models:
+- mark: 2KTV
+  name: eplay 2KTV
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/eplay-2ktv
+- mark: 4KTV
+  name: eplay 4KTV
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/eplay-4ktv
+- mark: 4KTV FF
+  name: eplay 4KTV FF
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/eplay-4ktv-ff

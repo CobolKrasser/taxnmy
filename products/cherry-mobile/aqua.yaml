@@ -1,0 +1,57 @@
+key: cherry-mobile/aqua
+publisher: cherry-mobile
+name: Aqua
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- cherry-mobile/aqua-s10
+- cherry-mobile/aqua-s10-pro
+- cherry-mobile/aqua-s9
+- cherry-mobile/aqua-s9-max
+- cherry-mobile/aqua-sv
+- cherry-mobile/aqua-s9-lite
+models:
+- mark: S10
+  name: Aqua S10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/aqua-s10
+- mark: S10 Pro
+  name: Aqua S10 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/aqua-s10-pro
+- mark: S9
+  name: Aqua S9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/aqua-s9
+  - cherry-mobile/aqua-s9-lite
+- mark: S9 Max
+  name: Aqua S9 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/aqua-s9-max
+- mark: SV
+  name: Aqua SV
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/aqua-sv

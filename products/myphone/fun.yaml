@@ -1,0 +1,57 @@
+key: myphone/fun
+publisher: myphone
+name: Fun
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- myphone/fun-18x9
+- myphone/fun-5
+- myphone/fun5
+- myphone/fun-6
+- myphone/fun-6-lite
+- myphone/fun-9
+models:
+- mark: 18x9
+  name: FUN_18x9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/fun-18x9
+- mark: '5'
+  name: Fun 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/fun-5
+  - myphone/fun5
+- mark: '6'
+  name: Fun 6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/fun-6
+- mark: 6 Lite
+  name: Fun 6 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/fun-6-lite
+- mark: '9'
+  name: Fun 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/fun-9

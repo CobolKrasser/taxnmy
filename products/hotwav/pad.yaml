@@ -1,0 +1,84 @@
+key: hotwav/pad
+publisher: hotwav
+name: Pad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- hotwav/pad-11
+- hotwav/pad-12
+- hotwav/pad-12-pro
+- hotwav/pad-13-pro
+- hotwav/pad-15-pro
+- hotwav/pad-17-pro
+- hotwav/pad-8
+- hotwav/pad13
+- hotwav/pad-13
+models:
+- mark: '11'
+  name: Pad 11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pad-11
+- mark: '12'
+  name: Pad 12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pad-12
+- mark: 12 Pro
+  name: Pad 12 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pad-12-pro
+- mark: 13_Pro
+  name: Pad_13_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pad-13-pro
+- mark: 15 Pro
+  name: Pad 15 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pad-15-pro
+- mark: 17 Pro
+  name: Pad 17 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pad-17-pro
+- mark: '8'
+  name: Pad_8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pad-8
+- mark: Pad13
+  name: Pad13
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/pad13
+  - hotwav/pad-13

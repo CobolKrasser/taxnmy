@@ -1,0 +1,39 @@
+key: infocus/m
+publisher: infocus
+name: M
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- infocus/m2-plus
+- infocus/m535-00ww
+- infocus/m535
+- infocus/m7-lite
+models:
+- mark: M2+
+  name: M2+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m2-plus
+- mark: M535_00WW
+  name: M535_00WW
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m535-00ww
+  - infocus/m535
+- mark: M7 Lite
+  name: M7 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m7-lite

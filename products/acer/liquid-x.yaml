@@ -1,0 +1,28 @@
+key: acer/liquid-x
+publisher: acer
+name: Liquid X
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- acer/liquid-x1
+- acer/liquid-x2
+models:
+- mark: X1
+  name: Liquid X1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-x1
+- mark: X2
+  name: Liquid X2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-x2

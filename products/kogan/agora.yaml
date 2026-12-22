@@ -1,0 +1,64 @@
+key: kogan/agora
+publisher: kogan
+name: Agora
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- kogan/agora-6-plus
+- kogan/agora-8-plus
+- kogan/agora-9
+- kogan/agora-go
+- kogan/agora-xi
+- kogan/agora-xs
+models:
+- mark: 6 Plus
+  name: Agora 6 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kogan/agora-6-plus
+- mark: 8 Plus
+  name: Agora 8 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kogan/agora-8-plus
+- mark: '9'
+  name: Agora 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kogan/agora-9
+- mark: Go
+  name: Agora Go
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kogan/agora-go
+- mark: XI
+  name: Agora XI
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kogan/agora-xi
+- mark: XS
+  name: Agora XS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kogan/agora-xs

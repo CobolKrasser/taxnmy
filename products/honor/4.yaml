@@ -16,6 +16,9 @@ aliases:
 - honor/4x
 - huawei/honor-4x
 - honor/honor-4x
+- honor/4x-china-telecom
+- huawei/honor-4x-china-telecom
+- honor/honor-4x-china-telecom
 models:
 - mark: 1st gen
   name: 4 (1st gen)
@@ -43,3 +46,13 @@ models:
   - honor/4x
   - huawei/honor-4x
   - honor/honor-4x
+- mark: 4x (China Telecom)
+  name: 4x (China Telecom)
+  source: https://wiki.lineageos.org/devices/che10/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/che10/
+  aliases:
+  - honor/4x-china-telecom
+  - huawei/honor-4x-china-telecom
+  - honor/honor-4x-china-telecom

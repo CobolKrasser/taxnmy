@@ -1,0 +1,64 @@
+key: g-tab/pad
+publisher: g-tab
+name: PAD
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- g-tab/pad10
+- g-tab/pad10-pro
+- g-tab/pad10-pro-neo
+- g-tab/pad11
+- g-tab/pad11-1
+- g-tab/pad7
+models:
+- mark: PAD10
+  name: PAD10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - g-tab/pad10
+- mark: PAD10_PRO
+  name: PAD10_PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - g-tab/pad10-pro
+- mark: PAD10_PRO_NEO
+  name: PAD10_PRO_NEO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - g-tab/pad10-pro-neo
+- mark: PAD11
+  name: PAD11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - g-tab/pad11
+- mark: PAD11_1
+  name: PAD11_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - g-tab/pad11-1
+- mark: PAD7
+  name: PAD7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - g-tab/pad7

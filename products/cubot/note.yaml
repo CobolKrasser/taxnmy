@@ -1,0 +1,120 @@
+key: cubot/note
+publisher: cubot
+name: NOTE
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- cubot/note-20
+- cubot/note-20-pro
+- cubot/note-30
+- cubot/note-40
+- cubot/note-50
+- cubot/note-60
+- cubot/note-7
+- cubot/note-7p
+- cubot/note-8
+- cubot/note-9
+- cubot/note-plus
+- cubot/note-s
+- cubot/cheetah-2
+models:
+- mark: '20'
+  name: NOTE 20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-20
+- mark: 20 PRO
+  name: NOTE 20 PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-20-pro
+- mark: '30'
+  name: NOTE 30
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-30
+- mark: '40'
+  name: NOTE 40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-40
+- mark: '50'
+  name: NOTE 50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-50
+- mark: '60'
+  name: NOTE 60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-60
+- mark: '7'
+  name: NOTE 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-7
+- mark: 7P
+  name: NOTE_7P
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-7p
+- mark: '8'
+  name: NOTE 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-8
+- mark: '9'
+  name: NOTE 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-9
+- mark: Plus
+  name: NOTE Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-plus
+- mark: S
+  name: NOTE S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/note-s
+  - cubot/cheetah-2

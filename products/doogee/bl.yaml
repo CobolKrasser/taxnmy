@@ -1,0 +1,28 @@
+key: doogee/bl
+publisher: doogee
+name: BL
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- doogee/bl12000-pro
+- doogee/bl5500-lite
+models:
+- mark: BL12000 PRO
+  name: BL12000 PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/bl12000-pro
+- mark: BL5500_Lite
+  name: BL5500_Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/bl5500-lite

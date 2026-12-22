@@ -1,0 +1,55 @@
+key: doogee/u
+publisher: doogee
+name: U
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- doogee/u10kid
+- doogee/u11-kid
+- doogee/u11-pro-kid
+- doogee/u8-kid
+- doogee/u9pro
+models:
+- mark: U10KID
+  name: U10KID
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u10kid
+- mark: U11 Kid
+  name: U11 Kid
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u11-kid
+- mark: U11 Pro Kid
+  name: U11 Pro Kid
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u11-pro-kid
+- mark: U8 Kid
+  name: U8 Kid
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u8-kid
+- mark: U9Pro
+  name: U9Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u9pro

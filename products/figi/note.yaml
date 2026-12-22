@@ -1,0 +1,73 @@
+key: figi/note
+publisher: figi
+name: Note
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- figi/note-1
+- figi/note-1-lite
+- figi/note-11-pro
+- figi/note-1c
+- figi/note-3-pro
+- figi/note-5
+- figi/note-7-pro
+models:
+- mark: '1'
+  name: Note 1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - figi/note-1
+- mark: 1_Lite
+  name: Note_1_Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - figi/note-1-lite
+- mark: 11_Pro
+  name: Note_11_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - figi/note-11-pro
+- mark: 1C
+  name: Note_1C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - figi/note-1c
+- mark: 3_Pro
+  name: Note_3_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - figi/note-3-pro
+- mark: '5'
+  name: Note_5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - figi/note-5
+- mark: 7_Pro
+  name: Note_7_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - figi/note-7-pro

@@ -33,6 +33,17 @@ aliases:
 - htc/one-x10
 - htc/one-x9
 - htc/one-xl
+- htc/one-sv-blk
+- htc/one-e8-dual
+- htc/one-verizon
+- htc/onex-x
+- htc/one-max-verizon
+- htc/one-e8-dual-sim
+- htc/one-m8-dual-sim
+- htc/one-max-gsm
+- htc/one-x9-dual-sim
+- htc/one-s-special-edition
+- htc/one-m8-eye-4g-lte
 models:
 - mark: 1st gen
   name: One (1st gen)
@@ -80,6 +91,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/one-m8-eye
+  - htc/one-m8-eye-4g-lte
 - mark: M8s
   name: ONE M8s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -96,6 +108,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/one-max
+  - htc/one-max-gsm
+  second_source: https://wiki.lineageos.org/devices/t6/
 - mark: mini
   name: One mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -129,6 +143,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/one-s
+  - htc/one-s-special-edition
 - mark: S9
   name: One S9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -208,6 +223,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/one-x9
+  - htc/one-x9-dual-sim
 - mark: XL
   name: One XL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -216,3 +232,59 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/one-xl
+- mark: SV BLK
+  name: One SV BLK
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/one-sv-blk
+- mark: E8 dual
+  name: One E8 dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/one-e8-dual
+- mark: (Verizon)
+  name: One (Verizon)
+  source: https://wiki.lineageos.org/devices/m7vzw/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/m7vzw/
+  aliases:
+  - htc/one-verizon
+- mark: Onex X
+  name: Onex X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/onex-x
+- mark: Max (Verizon)
+  name: One Max (Verizon)
+  source: https://wiki.lineageos.org/devices/t6vzw/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/t6vzw/
+  aliases:
+  - htc/one-max-verizon
+- mark: (E8) dual sim
+  name: One (E8) dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/one-e8-dual-sim
+- mark: (M8) Dual SIM
+  name: One (M8) Dual SIM
+  source: https://wiki.lineageos.org/devices/m8d/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/m8d/
+  aliases:
+  - htc/one-m8-dual-sim

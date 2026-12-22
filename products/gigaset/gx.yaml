@@ -1,0 +1,46 @@
+key: gigaset/gx
+publisher: gigaset
+name: GX
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- gigaset/gx30-ep
+- gigaset/gx4-pro
+- gigaset/gx50-ep
+- gigaset/gx6-pro
+models:
+- mark: GX30 EP
+  name: GX30 EP
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gx30-ep
+- mark: GX4 PRO
+  name: GX4 PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gx4-pro
+- mark: GX50 EP
+  name: GX50 EP
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gx50-ep
+- mark: GX6 PRO
+  name: GX6 PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gx6-pro

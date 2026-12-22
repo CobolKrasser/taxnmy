@@ -1,0 +1,28 @@
+key: highscreen/power
+publisher: highscreen
+name: Power
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- highscreen/power-four
+- highscreen/power-ice-evo
+models:
+- mark: Four
+  name: Power Four
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - highscreen/power-four
+- mark: Ice EVO
+  name: Power Ice EVO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - highscreen/power-ice-evo

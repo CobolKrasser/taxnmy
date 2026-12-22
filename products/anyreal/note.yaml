@@ -1,0 +1,84 @@
+key: anyreal/note
+publisher: anyreal
+name: Note
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- anyreal/note-56
+- anyreal/note56-lite
+- anyreal/note56-plus
+- anyreal/note56-pro
+- anyreal/note56-x
+- anyreal/note56x-pro
+- anyreal/note59-pro
+- anyreal/note60
+- anyreal/note56-x-lite
+models:
+- mark: '56'
+  name: Note 56
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - anyreal/note-56
+- mark: Note56 Lite
+  name: Note56 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - anyreal/note56-lite
+- mark: Note56 Plus
+  name: Note56 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - anyreal/note56-plus
+- mark: Note56 Pro
+  name: Note56 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - anyreal/note56-pro
+- mark: Note56 X
+  name: Note56 X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - anyreal/note56-x
+  - anyreal/note56-x-lite
+- mark: Note56X Pro
+  name: Note56X Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - anyreal/note56x-pro
+- mark: Note59 Pro
+  name: Note59 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - anyreal/note59-pro
+- mark: Note60
+  name: Note60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - anyreal/note60

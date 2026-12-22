@@ -1,0 +1,64 @@
+key: iris/vox
+publisher: iris
+name: VOX
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- iris/vox-4s
+- iris/vox-5s
+- iris/vox-alpha-plus
+- iris/vox-pop-plus
+- iris/vox-pop-pro
+- iris/vox-steel-plus
+models:
+- mark: 4s
+  name: VOX 4s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iris/vox-4s
+- mark: 5S
+  name: Vox_5S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iris/vox-5s
+- mark: Alpha Plus
+  name: VOX Alpha Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iris/vox-alpha-plus
+- mark: POP plus
+  name: VOX POP plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iris/vox-pop-plus
+- mark: POP Pro
+  name: VOX POP Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iris/vox-pop-pro
+- mark: STEEL Plus
+  name: VOX STEEL Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iris/vox-steel-plus

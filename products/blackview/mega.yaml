@@ -13,6 +13,7 @@ aliases:
 - blackview/mega-3
 - blackview/mega-5
 - blackview/mega-8
+- blackview/mega-2-wifi
 models:
 - mark: '1'
   name: MEGA 1
@@ -62,3 +63,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/mega-8
+- mark: 2 WIFI
+  name: MEGA 2 WIFI
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/mega-2-wifi

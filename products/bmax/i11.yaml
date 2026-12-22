@@ -8,3 +8,48 @@ versions:
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
 aliases:
 - bmax/i11-eea
+- bmax/i11-power
+- bmax/i11-pro
+- bmax/i11-s
+- bmax/i11-s-eea
+- bmax/i11-s-pro
+models:
+- mark: 1st gen
+  name: I11 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Power
+  name: I11_Power
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmax/i11-power
+- mark: Pro
+  name: I11_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmax/i11-pro
+- mark: S
+  name: I11_S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmax/i11-s
+  - bmax/i11-s-eea
+- mark: S_Pro
+  name: I11_S_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmax/i11-s-pro

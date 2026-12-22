@@ -84,6 +84,21 @@ aliases:
 - blackview/tab-60-kids
 - blackview/tab-60-pro-kids
 - blackview/tab-80-kids
+- blackview/tab-7-wifi
+- blackview/tab-7-wifi-eea
+- blackview/tab-7-wifi-neu
+- blackview/tab-9-wifi
+- blackview/tab-10-wifi
+- blackview/tab-60-wifi
+- blackview/tab-60-wifi-eea
+- blackview/tab11wifi
+- blackview/tab11wifi-eea
+- blackview/tab11wifi-neu
+- blackview/tab11wifi-ru
+- blackview/tab-8-wifi
+- blackview/tab-90-wifi
+- blackview/tab-90-wifi-eea
+- blackview/tab-90-wifi-neu
 models:
 - mark: '10'
   name: Tab 10
@@ -228,6 +243,9 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-90
+  - blackview/tab-90-wifi
+  - blackview/tab-90-wifi-eea
+  - blackview/tab-90-wifi-neu
 - mark: A5 Kids
   name: Tab A5 Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -358,3 +376,57 @@ models:
   - blackview/tab9-eea
   - blackview/tab9-neu
   - blackview/tab9-ru
+- mark: 7_WiFi
+  name: Tab_7_WiFi
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/tab-7-wifi
+  - blackview/tab-7-wifi-eea
+  - blackview/tab-7-wifi-neu
+- mark: 9 WiFi
+  name: Tab 9 WiFi
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/tab-9-wifi
+- mark: 10 WiFi
+  name: Tab 10 WiFi
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/tab-10-wifi
+- mark: 60 WiFi
+  name: Tab 60 WiFi
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/tab-60-wifi
+  - blackview/tab-60-wifi-eea
+- mark: Tab11WiFi
+  name: Tab11WiFi
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/tab11wifi
+  - blackview/tab11wifi-eea
+  - blackview/tab11wifi-neu
+  - blackview/tab11wifi-ru
+- mark: 8 WiFi
+  name: Tab 8 WiFi
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/tab-8-wifi

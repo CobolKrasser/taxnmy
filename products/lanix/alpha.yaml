@@ -1,0 +1,111 @@
+key: lanix/alpha
+publisher: lanix
+name: Alpha
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lanix/alpha-1r
+- lanix/alpha-1vplus
+- lanix/alpha-1v
+- lanix/alpha-2
+- lanix/alpha-3r
+- lanix/alpha-3v
+- lanix/alpha-5v
+- lanix/alpha-6
+- lanix/alpha-950
+- lanix/alpha-950xl
+- lanix/alpha-9v
+- lanix/alpha4
+models:
+- mark: 1R
+  name: Alpha 1R
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/alpha-1r
+- mark: 1VPlus
+  name: Alpha_1VPlus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/alpha-1vplus
+  - lanix/alpha-1v
+- mark: '2'
+  name: ALPHA 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/alpha-2
+- mark: 3R
+  name: Alpha 3R
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/alpha-3r
+- mark: 3V
+  name: Alpha_3V
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/alpha-3v
+- mark: 5V
+  name: Alpha 5V
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/alpha-5v
+- mark: '6'
+  name: ALPHA 6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/alpha-6
+- mark: '950'
+  name: Alpha_950
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/alpha-950
+- mark: 950XL
+  name: Alpha_950XL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/alpha-950xl
+- mark: 9V
+  name: Alpha 9V
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/alpha-9v
+- mark: ALPHA4
+  name: ALPHA4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/alpha4
