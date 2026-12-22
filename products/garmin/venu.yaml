@@ -6,4 +6,96 @@ source: https://developer.garmin.com/connect-iq/compatible-devices/
 versions:
   assumed: true
   listed: https://developer.garmin.com/connect-iq/compatible-devices/
-aliases: []
+aliases:
+- garmin/venu-2
+- garmin/venu-2-plus
+- garmin/venu-2s
+- garmin/venu-3
+- garmin/venu-3s
+- garmin/venu-4-41mm
+- garmin/venu-4-45mm
+- garmin/venu-4-45mm-d2-air-x15
+- garmin/venu-4-45mm-d2tm-air-x15
+- garmin/venu-mercedes-benz-collection
+- garmin/venu-x1
+models:
+- mark: 1st gen
+  name: Venu (1st gen)
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+- mark: '2'
+  name: Venu 2
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/venu-2
+- mark: 2 Plus
+  name: Venu 2 Plus
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/venu-2-plus
+- mark: 2S
+  name: Venu 2S
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/venu-2s
+- mark: '3'
+  name: Venu 3
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/venu-3
+- mark: 3S
+  name: Venu 3S
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/venu-3s
+- mark: 4 41mm
+  name: Venu 4 41mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/venu-4-41mm
+- mark: 4 45mm
+  name: Venu 4 45mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/venu-4-45mm
+  - garmin/venu-4-45mm-d2-air-x15
+  - garmin/venu-4-45mm-d2tm-air-x15
+- mark: Mercedes-Benz Collection
+  name: Venu Mercedes-Benz Collection
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/venu-mercedes-benz-collection
+- mark: X1
+  name: Venu X1
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/venu-x1

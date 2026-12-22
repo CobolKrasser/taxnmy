@@ -10,3 +10,46 @@ versions:
 aliases:
 - motorola/lenovo-k14
 - lenovo/lenovo-k14
+- lenovo/k14-g2-iru
+- lenovo/k14-g2-iru-bios
+- lenovo/k14-note
+- motorola/lenovo-k14-note
+- lenovo/lenovo-k14-note
+- lenovo/k14-plus
+- motorola/lenovo-k14-plus
+- lenovo/lenovo-k14-plus
+models:
+- mark: 1st gen
+  name: K14 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: G2 IRU
+  name: K14 G2 IRU
+  source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-3100
+  aliases:
+  - lenovo/k14-g2-iru
+  - lenovo/k14-g2-iru-bios
+- mark: Note
+  name: K14 Note
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/k14-note
+  - motorola/lenovo-k14-note
+  - lenovo/lenovo-k14-note
+- mark: Plus
+  name: K14 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/k14-plus
+  - motorola/lenovo-k14-plus
+  - lenovo/lenovo-k14-plus

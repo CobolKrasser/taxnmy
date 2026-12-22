@@ -37,8 +37,8 @@ aliases:
 - htc/wildfire-s
 - htc/wildfire-s-a515c
 - htc/wildfire-x
-- htc/wildfire-e-ultra
 - htc/wildfire-e1-plus
+- htc/wildfire-e-ultra
 - htc/wildfire-e4-plus
 models:
 - mark: 1st gen
@@ -55,7 +55,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e
-  - htc/wildfire-e-ultra
 - mark: E Lite
   name: Wildfire E Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -137,7 +136,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e4
-  - htc/wildfire-e4-plus
 - mark: E5
   name: Wildfire E5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -290,3 +288,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-x
+- mark: E ultra
+  name: Wildfire E ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/wildfire-e-ultra
+- mark: E4 Plus
+  name: Wildfire E4 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/wildfire-e4-plus

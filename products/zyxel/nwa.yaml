@@ -1,0 +1,38 @@
+key: zyxel/nwa
+publisher: zyxel
+name: NWA
+kind: device
+source: https://openwrt.org/toh/zyxel/nwa50ax_pro
+second_source: https://www.cve.org/CVERecord?id=CVE-2024-7261
+versions:
+  source: https://openwrt.org/toh/zyxel/nwa50ax_pro
+aliases:
+- zyxel/nwa1123acv3
+- zyxel/nwa1123acv3-firmware
+- zyxel/nwa50ax-pro
+- zyxel/nwa50ax-pro-firmware
+- zyxel/nwa90ax-pro
+models:
+- mark: NWA1123ACv3
+  name: NWA1123ACv3
+  source: https://www.cve.org/CVERecord?id=CVE-2024-7261
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-7261
+  aliases:
+  - zyxel/nwa1123acv3
+  - zyxel/nwa1123acv3-firmware
+- mark: NWA50AX Pro
+  name: NWA50AX Pro
+  source: https://openwrt.org/toh/zyxel/nwa50ax_pro
+  versions:
+    source: https://openwrt.org/toh/zyxel/nwa50ax_pro
+  aliases:
+  - zyxel/nwa50ax-pro
+  - zyxel/nwa50ax-pro-firmware
+- mark: NWA90AX Pro
+  name: NWA90AX Pro
+  source: https://openwrt.org/toh/zyxel/nwa50ax_pro
+  versions:
+    source: https://openwrt.org/toh/zyxel/nwa50ax_pro
+  aliases:
+  - zyxel/nwa90ax-pro

@@ -15,6 +15,8 @@ aliases:
 - thomson/teo8m2bk32lte
 - thomson/teo8m4bk64
 - thomson/teo10-kid2bl32
+- thomson/teo104g
+- thomson/teo84g
 models:
 - mark: '8'
   name: TEO 8
@@ -80,3 +82,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - thomson/teo10-kid2bl32
+- mark: TEO104G
+  name: TEO104G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - thomson/teo104g
+- mark: TEO84G
+  name: TEO84G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - thomson/teo84g

@@ -35,7 +35,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/lenny3
-  - wiko/lenny3-max
 - mark: Lenny4
   name: Lenny4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -44,4 +43,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/lenny4
+- mark: LENNY3 MAX
+  name: LENNY3 MAX
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - wiko/lenny3-max
+- mark: Lenny4 Plus
+  name: Lenny4 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
   - wiko/lenny4-plus

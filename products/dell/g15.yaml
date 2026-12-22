@@ -1,0 +1,59 @@
+key: dell/g15
+publisher: dell
+name: G15
+kind: device
+source: https://fwupd.org/lvfs/devices/com.dell.uefi49cd5d71.firmware
+second_source: https://fwupd.org/lvfs/devices/com.dell.uefi0320a545.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi49cd5d71.firmware
+aliases:
+- dell/g15-5510
+- dell/g15-5511
+- dell/g15-5520
+- dell/g15-5521
+- dell/g15-5530
+models:
+- mark: '5510'
+  name: G15 5510
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi49cd5d71.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi49cd5d71.firmware
+  identifiers:
+  - lvfs: 49cd5d71-41cc-283f-9efc-8b9740edc2f0
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi49cd5d71.firmware
+  - cpe: cpe:2.3:h:dell:g15_5510
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:g15_5510&resultsPerPage=1
+  aliases:
+  - dell/g15-5510
+- mark: '5511'
+  name: G15 5511
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi0320a545.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi0320a545.firmware
+  identifiers:
+  - lvfs: 0320a545-48ca-986d-d52b-c28c648bf8d7
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi0320a545.firmware
+  - cpe: cpe:2.3:h:dell:g15_5511
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:g15_5511&resultsPerPage=1
+  aliases:
+  - dell/g15-5511
+- mark: '5520'
+  name: G15 5520
+  source: https://fwupd.org/lvfs/devices/com.dell.uefib94a01c2.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib94a01c2.firmware
+  identifiers:
+  - lvfs: b94a01c2-67f9-4e92-9805-0e446a413939
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib94a01c2.firmware
+  - cpe: cpe:2.3:h:dell:g15_5520
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:g15_5520&resultsPerPage=1
+  aliases:
+  - dell/g15-5520
+  - dell/g15-5521
+- mark: '5530'
+  name: G15 5530
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/g15-5530

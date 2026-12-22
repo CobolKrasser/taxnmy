@@ -8,4 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:jtekt:pc10p-dp-io
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:jtekt:pc10p-dp-io&resultsPerPage=1
-aliases: []
+- cpe: cpe:2.3:h:jtekt:pc10p-dp-io_tcc-6752
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:jtekt:pc10p-dp-io_tcc-6752&resultsPerPage=1
+aliases:
+- jtekt/pc10p-dp-io-tcc-6752
+- jtekt/pc10p-dp-io-type-tcc-6752

@@ -1,0 +1,52 @@
+key: ge-healthcare/signa
+publisher: ge-healthcare
+name: Signa
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- ge-healthcare/signa-hdi
+- ge-healthcare/signa-hdx
+- ge-healthcare/signa-hdxt
+- ge-healthcare/signa-hdxx
+- ge-healthcare/signa-vibrant
+models:
+- mark: Hdi
+  name: Signa Hdi
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ge-healthcare/signa-hdi
+- mark: Hdx
+  name: Signa Hdx
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ge-healthcare/signa-hdx
+- mark: Hdxt
+  name: Signa Hdxt
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ge-healthcare/signa-hdxt
+- mark: HDXx
+  name: Signa HDXx
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ge-healthcare/signa-hdxx
+- mark: VIBRANT
+  name: Signa VIBRANT
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:signa_vibrant
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:signa_vibrant&resultsPerPage=1
+  aliases:
+  - ge-healthcare/signa-vibrant

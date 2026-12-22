@@ -8,4 +8,31 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:siemens:simotion_c
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simotion_c&resultsPerPage=1
-aliases: []
+aliases:
+- siemens/simotion-c240
+- siemens/simotion-c240-pn
+models:
+- mark: C240
+  name: SIMOTION C240
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AU1240-1AA00-0AA0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-166-04.json
+  - cpe: cpe:2.3:h:siemens:simotion_c240
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simotion_c240&resultsPerPage=1
+  aliases:
+  - siemens/simotion-c240
+- mark: C240 PN
+  name: SIMOTION C240 PN
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AU1240-1AB00-0AA0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-166-04.json
+  - cpe: cpe:2.3:h:siemens:simotion_c240_pn
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simotion_c240_pn&resultsPerPage=1
+  aliases:
+  - siemens/simotion-c240-pn

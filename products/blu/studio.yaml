@@ -319,7 +319,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-x5
-  - blu/studio-x5-max
 - mark: X8 HD
   name: Studio X8 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -336,3 +335,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-xl-2
+- mark: X5 Max
+  name: Studio X5 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/studio-x5-max

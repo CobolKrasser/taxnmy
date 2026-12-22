@@ -1,0 +1,25 @@
+key: schneider-electric/acti9-powertag-link
+publisher: schneider-electric
+name: Acti9 PowerTag Link
+kind: device
+source: https://www.se.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+aliases:
+- schneider-electric/acti9-powertag-link-c
+- schneider-electric/acti9-powertag-link-c-formerly-named-acti9-smartlink-el-d
+models:
+- mark: C
+  name: Acti9 PowerTag Link C
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/acti9-powertag-link-c
+- mark: C (Formerly named Acti9 Smartlink EL D)
+  name: Acti9 PowerTag Link C (Formerly named Acti9 Smartlink EL D)
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/acti9-powertag-link-c-formerly-named-acti9-smartlink-el-d

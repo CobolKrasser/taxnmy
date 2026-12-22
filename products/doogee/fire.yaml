@@ -18,8 +18,8 @@ aliases:
 - doogee/fire-6-max
 - doogee/fire-7
 - doogee/fire-7-max
-- doogee/fire-6-power
 - doogee/fire-7-pro
+- doogee/fire-6-power
 models:
 - mark: '3'
   name: Fire 3
@@ -85,7 +85,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/fire-6
-  - doogee/fire-6-power
 - mark: 6 Max
   name: Fire 6 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -111,3 +110,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/fire-7-max
+- mark: 6 Power
+  name: Fire 6 Power
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/fire-6-power

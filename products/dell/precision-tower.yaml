@@ -1,0 +1,58 @@
+key: dell/precision-tower
+publisher: dell
+name: Precision Tower
+kind: device
+source: https://fwupd.org/lvfs/devices/com.dell.uefi222e3362.firmware
+second_source: https://fwupd.org/lvfs/devices/com.dell.uefi46166434.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi222e3362.firmware
+aliases:
+- dell/precision-tower-3420
+- dell/precision-tower-3430
+- dell/precision-tower-3431
+- dell/precision-tower-3620
+models:
+- mark: '3420'
+  name: Precision Tower 3420
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi222e3362.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi222e3362.firmware
+  identifiers:
+  - lvfs: 222e3362-f59a-4f6f-9c37-d456608db631
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi222e3362.firmware
+  aliases:
+  - dell/precision-tower-3420
+- mark: '3430'
+  name: Precision Tower 3430
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi46166434.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi46166434.firmware
+  identifiers:
+  - lvfs: 46166434-dfc6-4f43-b64b-2d12e8997f79
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi46166434.firmware
+  - lvfs: d5e264f9-03aa-4a78-aabd-8eb28147d326
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid5e264f9.firmware
+  aliases:
+  - dell/precision-tower-3430
+- mark: '3431'
+  name: Precision Tower 3431
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi2712bb02.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi2712bb02.firmware
+  identifiers:
+  - lvfs: 2712bb02-7cb3-41c0-9ba9-a47d71f5c0c9
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi2712bb02.firmware
+  - lvfs: 93a87665-ee99-45de-a436-87b0f594b386
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi93a87665.firmware
+  aliases:
+  - dell/precision-tower-3431
+- mark: '3620'
+  name: Precision Tower 3620
+  source: https://fwupd.org/lvfs/devices/com.dell.uefic915b5a4.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefic915b5a4.firmware
+  identifiers:
+  - lvfs: c915b5a4-945b-4392-b7e2-29a5fab13d3c
+    source: https://fwupd.org/lvfs/devices/com.dell.uefic915b5a4.firmware
+  aliases:
+  - dell/precision-tower-3620

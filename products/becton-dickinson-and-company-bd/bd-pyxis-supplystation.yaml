@@ -5,7 +5,43 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-identifiers:
-- cpe: cpe:2.3:h:bd:pyxis_supplystation
-  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:bd:pyxis_supplystation&resultsPerPage=1
-aliases: []
+aliases:
+- becton-dickinson-and-company-bd/bd-pyxis-supplystation-ec
+- becton-dickinson-and-company-bd/bd-pyxis-supplystation-including-rf-ec-cp
+- becton-dickinson-and-company-bd/bd-pyxis-supplystation-rf-auxiliary
+models:
+- mark: 1st gen
+  name: BD Pyxis SupplyStation (1st gen)
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:bd:pyxis_supplystation
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:bd:pyxis_supplystation&resultsPerPage=1
+- mark: EC
+  name: BD Pyxis SupplyStation EC
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:bd:pyxis_supplystation_ec
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:bd:pyxis_supplystation_ec&resultsPerPage=1
+  aliases:
+  - becton-dickinson-and-company-bd/bd-pyxis-supplystation-ec
+- mark: (including RF, EC, CP)
+  name: BD Pyxis SupplyStation (including RF, EC, CP)
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - becton-dickinson-and-company-bd/bd-pyxis-supplystation-including-rf-ec-cp
+- mark: RF auxiliary
+  name: BD Pyxis SupplyStation RF auxiliary
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:bd:pyxis_supplystation_rf_auxiliary
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:bd:pyxis_supplystation_rf_auxiliary&resultsPerPage=1
+  aliases:
+  - becton-dickinson-and-company-bd/bd-pyxis-supplystation-rf-auxiliary

@@ -1,0 +1,34 @@
+key: cudy/ap
+publisher: cudy
+name: AP
+kind: device
+source: https://openwrt.org/toh/hwdata/cudy/cudy_ap_3000_wall_1
+second_source: https://openwrt.org/toh/hwdata/cudy/cudy_ap1300_outdoor_v1
+versions:
+  source: https://openwrt.org/toh/hwdata/cudy/cudy_ap_3000_wall_1
+aliases:
+- cudy/ap-3000-wall
+- cudy/ap1300-outdoor
+- cudy/ap3000-outdoor
+models:
+- mark: 3000 Wall
+  name: AP 3000 Wall
+  source: https://openwrt.org/toh/hwdata/cudy/cudy_ap_3000_wall_1
+  versions:
+    source: https://openwrt.org/toh/hwdata/cudy/cudy_ap_3000_wall_1
+  aliases:
+  - cudy/ap-3000-wall
+- mark: AP1300 Outdoor
+  name: AP1300 Outdoor
+  source: https://openwrt.org/toh/hwdata/cudy/cudy_ap1300_outdoor_v1
+  versions:
+    source: https://openwrt.org/toh/hwdata/cudy/cudy_ap1300_outdoor_v1
+  aliases:
+  - cudy/ap1300-outdoor
+- mark: AP3000 Outdoor
+  name: AP3000 Outdoor
+  source: https://openwrt.org/toh/cudy/ap3000_outdoor
+  versions:
+    source: https://openwrt.org/toh/cudy/ap3000_outdoor
+  aliases:
+  - cudy/ap3000-outdoor

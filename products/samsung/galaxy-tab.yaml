@@ -46,6 +46,15 @@ aliases:
 - samsung/sm-t230nz
 - samsung/galaxy-tab4-active
 - samsung/galaxy-tab4-nook-10-1
+- samsung/galaxy-tab-2-10-1-wi-fi-wi-fi-plus-ir
+- samsung/galaxy-tab-3-lite-7-0-3g
+- samsung/galaxy-tab-4-8-0-lte
+- samsung/galaxy-tab-2-7-0-wi-fi-wi-fi-plus-ir
+- samsung/galaxy-tab-2-7-0-gsm
+- samsung/galaxy-tab-4-7-0-lte
+- samsung/galaxy-tab-3-7-0-lte
+- samsung/galaxy-tab-4-10-1-lte
+- samsung/galaxy-tab-2-10-1-gsm
 models:
 - mark: 1st gen
   name: Galaxy Tab (1st gen)
@@ -111,6 +120,7 @@ models:
   - samsung/galaxy-tab-4-10-1
   - samsung/galaxy-tab4-10-1
   - samsung/galaxy-tab4
+  - samsung/galaxy-tab-4-10-1-lte
 - mark: 4 7.0
   name: Galaxy Tab 4 7.0
   source: https://endoflife.date/samsung-galaxy-tab
@@ -213,6 +223,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab2-10-1
+  - samsung/galaxy-tab-2-10-1-gsm
+  second_source: https://wiki.lineageos.org/devices/espresso3g/
 - mark: Tab2 7.0
   name: Galaxy Tab2 7.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -303,3 +315,62 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab4-nook-10-1
+- mark: 2 10.1 (Wi-Fi / Wi-Fi + IR)
+  name: Galaxy Tab 2 10.1 (Wi-Fi / Wi-Fi + IR)
+  source: https://wiki.lineageos.org/devices/espressowifi/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/espressowifi/
+  aliases:
+  - samsung/galaxy-tab-2-10-1-wi-fi-wi-fi-plus-ir
+- mark: 3 Lite 7.0 3G
+  name: Galaxy Tab 3 Lite 7.0 3G
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  archived:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-3-lite-7-0-3g
+- mark: 4 8.0 LTE
+  name: Galaxy Tab 4 8.0 LTE
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  archived:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-4-8-0-lte
+- mark: 2 7.0 (Wi-Fi / Wi-Fi + IR)
+  name: Galaxy Tab 2 7.0 (Wi-Fi / Wi-Fi + IR)
+  source: https://wiki.lineageos.org/devices/espressowifi/variant1/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/espressowifi/variant1/
+  aliases:
+  - samsung/galaxy-tab-2-7-0-wi-fi-wi-fi-plus-ir
+- mark: 2 7.0 (GSM)
+  name: Galaxy Tab 2 7.0 (GSM)
+  source: https://wiki.lineageos.org/devices/espresso3g/variant1/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/espresso3g/variant1/
+  aliases:
+  - samsung/galaxy-tab-2-7-0-gsm
+- mark: 4 7.0 LTE
+  name: Galaxy Tab 4 7.0 LTE
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  archived:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-4-7-0-lte
+- mark: 3 7.0 LTE
+  name: Galaxy Tab 3 7.0 LTE
+  source: https://wiki.lineageos.org/devices/lt02ltespr/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/lt02ltespr/
+  aliases:
+  - samsung/galaxy-tab-3-7-0-lte

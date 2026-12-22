@@ -1,0 +1,43 @@
+key: ubiquiti/unifi-6
+publisher: ubiquiti
+name: UniFi 6
+kind: device
+source: https://openwrt.org/toh/ubiquiti/unifi_6_lite
+second_source: https://openwrt.org/toh/ubiquiti/unifi_6_lr
+versions:
+  source: https://openwrt.org/toh/ubiquiti/unifi_6_lite
+aliases:
+- ubiquiti/unifi-6-lite
+- ubiquiti/unifi-6-lr
+- ubiquiti/unifi-6-plus
+- ubiquiti/unifi-6-pro-u6-pro
+models:
+- mark: Lite
+  name: UniFi 6 Lite
+  source: https://openwrt.org/toh/ubiquiti/unifi_6_lite
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/unifi_6_lite
+  aliases:
+  - ubiquiti/unifi-6-lite
+- mark: LR
+  name: UniFi 6 LR
+  source: https://openwrt.org/toh/ubiquiti/unifi_6_lr
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/unifi_6_lr
+  aliases:
+  - ubiquiti/unifi-6-lr
+- mark: Plus
+  name: UniFi 6 Plus
+  source: https://openwrt.org/toh/ubiquiti/unifi_6_plus
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/unifi_6_plus
+  aliases:
+  - ubiquiti/unifi-6-plus
+- mark: Pro (U6-Pro)
+  name: UniFi 6 Pro (U6-Pro)
+  source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_6_pro_u6-pro
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_6_pro_u6-pro
+  aliases:
+  - ubiquiti/unifi-6-pro-u6-pro

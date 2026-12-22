@@ -5,8 +5,6 @@ kind: device
 source: https://endoflife.date/samsung-galaxy-tab
 versions:
   source: https://endoflife.date/samsung-galaxy-tab
-archived:
-  source: https://endoflife.date/samsung-galaxy-tab
 aliases:
 - samsung/galaxy-tab-active-pro
 - samsung/galaxy-tab-active2
@@ -22,6 +20,8 @@ models:
   name: Galaxy Tab Active (1st gen)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  archived:
     source: https://endoflife.date/samsung-galaxy-tab
 - mark: Pro
   name: Galaxy Tab Active Pro

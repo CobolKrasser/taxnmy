@@ -1,0 +1,44 @@
+key: emerson/roc
+publisher: emerson
+name: ROC
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- emerson/roc800l
+- emerson-process-management/roc800l
+- emerson/roc809l
+- emerson/roc827l
+models:
+- mark: ROC800L
+  name: ROC800L
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:emerson:roc800l
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:emerson:roc800l&resultsPerPage=1
+  aliases:
+  - emerson/roc800l
+  - emerson-process-management/roc800l
+- mark: ROC809L
+  name: ROC809L
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:emerson:roc809l
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:emerson:roc809l&resultsPerPage=1
+  aliases:
+  - emerson/roc809l
+- mark: ROC827L
+  name: ROC827L
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:emerson:roc827l
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:emerson:roc827l&resultsPerPage=1
+  aliases:
+  - emerson/roc827l

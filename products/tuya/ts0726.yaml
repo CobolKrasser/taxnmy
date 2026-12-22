@@ -1,0 +1,128 @@
+key: tuya/ts0726
+publisher: tuya
+name: TS0726
+kind: device
+source: https://www.zigbee2mqtt.io/devices/TS0726_1_gang.html
+second_source: https://www.zigbee2mqtt.io/devices/TS0726_1_gang_scene_switch.html
+versions:
+  assumed: true
+  listed: https://www.zigbee2mqtt.io/devices/TS0726_1_gang.html
+aliases:
+- tuya/ts0726-1-gang
+- tuya/ts0726-1-gang-scene-switch
+- tuya/ts0726-2-gang
+- tuya/ts0726-2-gang-scene-switch
+- tuya/ts0726-3-gang
+- tuya/ts0726-3-gang-scene-switch
+- tuya/ts0726-4-gang
+- tuya/ts0726-4-gang-scene-switch
+- tuya/ts0726-4-gang-switch-and-2-scene
+- tuya/ts0726-4-gang-switch-and-4-scene
+- tuya/ts0726-multi-1-gang
+- tuya/ts0726-multi-3-gang
+- tuya/ts0726-multi-4-gang
+models:
+- mark: 1_gang
+  name: TS0726_1_gang
+  source: https://www.zigbee2mqtt.io/devices/TS0726_1_gang.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_1_gang.html
+  aliases:
+  - tuya/ts0726-1-gang
+- mark: 1_gang_scene_switch
+  name: TS0726_1_gang_scene_switch
+  source: https://www.zigbee2mqtt.io/devices/TS0726_1_gang_scene_switch.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_1_gang_scene_switch.html
+  aliases:
+  - tuya/ts0726-1-gang-scene-switch
+- mark: 2_gang
+  name: TS0726_2_gang
+  source: https://www.zigbee2mqtt.io/devices/TS0726_2_gang.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_2_gang.html
+  aliases:
+  - tuya/ts0726-2-gang
+- mark: 2_gang_scene_switch
+  name: TS0726_2_gang_scene_switch
+  source: https://www.zigbee2mqtt.io/devices/TS0726_2_gang_scene_switch.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_2_gang_scene_switch.html
+  aliases:
+  - tuya/ts0726-2-gang-scene-switch
+- mark: 3_gang
+  name: TS0726_3_gang
+  source: https://www.zigbee2mqtt.io/devices/TS0726_3_gang.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_3_gang.html
+  aliases:
+  - tuya/ts0726-3-gang
+- mark: 3_gang_scene_switch
+  name: TS0726_3_gang_scene_switch
+  source: https://www.zigbee2mqtt.io/devices/TS0726_3_gang_scene_switch.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_3_gang_scene_switch.html
+  aliases:
+  - tuya/ts0726-3-gang-scene-switch
+- mark: 4_gang
+  name: TS0726_4_gang
+  source: https://www.zigbee2mqtt.io/devices/TS0726_4_gang.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_4_gang.html
+  aliases:
+  - tuya/ts0726-4-gang
+- mark: 4_gang_scene_switch
+  name: TS0726_4_gang_scene_switch
+  source: https://www.zigbee2mqtt.io/devices/TS0726_4_gang_scene_switch.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_4_gang_scene_switch.html
+  aliases:
+  - tuya/ts0726-4-gang-scene-switch
+- mark: 4_gang_switch_and_2_scene
+  name: TS0726_4_gang_switch_and_2_scene
+  source: https://www.zigbee2mqtt.io/devices/TS0726_4_gang_switch_and_2_scene.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_4_gang_switch_and_2_scene.html
+  aliases:
+  - tuya/ts0726-4-gang-switch-and-2-scene
+- mark: 4_gang_switch_and_4_scene
+  name: TS0726_4_gang_switch_and_4_scene
+  source: https://www.zigbee2mqtt.io/devices/TS0726_4_gang_switch_and_4_scene.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_4_gang_switch_and_4_scene.html
+  aliases:
+  - tuya/ts0726-4-gang-switch-and-4-scene
+- mark: multi_1_gang
+  name: TS0726_multi_1_gang
+  source: https://www.zigbee2mqtt.io/devices/TS0726_multi_1_gang.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_multi_1_gang.html
+  aliases:
+  - tuya/ts0726-multi-1-gang
+- mark: multi_3_gang
+  name: TS0726_multi_3_gang
+  source: https://www.zigbee2mqtt.io/devices/TS0726_multi_3_gang.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_multi_3_gang.html
+  aliases:
+  - tuya/ts0726-multi-3-gang
+- mark: multi_4_gang
+  name: TS0726_multi_4_gang
+  source: https://www.zigbee2mqtt.io/devices/TS0726_multi_4_gang.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_multi_4_gang.html
+  aliases:
+  - tuya/ts0726-multi-4-gang

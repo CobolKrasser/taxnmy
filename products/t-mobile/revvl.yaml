@@ -15,9 +15,6 @@ aliases:
 - t-mobile/revvl-7
 - t-mobile/revvl-8
 - t-mobile/revvl-v
-- t-mobile/revvl-6-pro
-- t-mobile/revvl-7-pro
-- t-mobile/revvl-8-pro
 - t-mobile/revvl-tab-2
 - tcl/t-mobile-revvl-tab-2
 - t-mobile/t-mobile-revvl-tab-2
@@ -26,6 +23,9 @@ aliases:
 - t-mobile/tmrv06p5g
 - t-mobile/revvl-6x-5g
 - t-mobile/tmrv065g
+- t-mobile/revvl-6-pro
+- t-mobile/revvl-7-pro
+- t-mobile/revvl-8-pro
 models:
 - mark: '2'
   name: REVVL 2
@@ -67,7 +67,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - t-mobile/revvl-6
-  - t-mobile/revvl-6-pro
 - mark: '7'
   name: REVVL 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -76,7 +75,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - t-mobile/revvl-7
-  - t-mobile/revvl-7-pro
 - mark: '8'
   name: Revvl 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -85,7 +83,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - t-mobile/revvl-8
-  - t-mobile/revvl-8-pro
 - mark: V
   name: REVVL V
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -130,3 +127,27 @@ models:
   aliases:
   - t-mobile/revvl-6x-5g
   - t-mobile/tmrv065g
+- mark: 6 Pro
+  name: REVVL 6 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - t-mobile/revvl-6-pro
+- mark: 7 Pro
+  name: REVVL 7 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - t-mobile/revvl-7-pro
+- mark: 8 Pro
+  name: Revvl 8 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - t-mobile/revvl-8-pro

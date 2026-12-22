@@ -1,0 +1,25 @@
+key: schneider-electric/powerlogic-egx
+publisher: schneider-electric
+name: PowerLogic EGX
+kind: device
+source: https://www.se.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+aliases:
+- schneider-electric/powerlogic-egx100-ethernet-gateway
+- schneider-electric/powerlogic-egx300-ethernet-gateway
+models:
+- mark: EGX100 Ethernet Gateway
+  name: PowerLogic EGX100 Ethernet Gateway
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/powerlogic-egx100-ethernet-gateway
+- mark: EGX300 Ethernet Gateway
+  name: PowerLogic EGX300 Ethernet Gateway
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/powerlogic-egx300-ethernet-gateway

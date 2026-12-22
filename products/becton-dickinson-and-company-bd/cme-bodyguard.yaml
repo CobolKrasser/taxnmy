@@ -1,0 +1,33 @@
+key: becton-dickinson-and-company-bd/cme-bodyguard
+publisher: becton-dickinson-and-company-bd
+name: CME BodyGuard
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- becton-dickinson-and-company-bd/cme-bodyguard-323
+- becton-dickinson-and-company-bd/cme-bodyguard-323-color-vision
+- becton-dickinson-and-company-bd/cme-bodyguard-twins
+models:
+- mark: '323'
+  name: CME BodyGuard 323
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - becton-dickinson-and-company-bd/cme-bodyguard-323
+- mark: 323 Color Vision
+  name: CME BodyGuard 323 Color Vision
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - becton-dickinson-and-company-bd/cme-bodyguard-323-color-vision
+- mark: Twins
+  name: CME BodyGuard Twins
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - becton-dickinson-and-company-bd/cme-bodyguard-twins

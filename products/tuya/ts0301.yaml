@@ -6,4 +6,47 @@ source: https://www.zigbee2mqtt.io/devices/TS0301.html
 versions:
   assumed: true
   listed: https://www.zigbee2mqtt.io/devices/TS0301.html
-aliases: []
+aliases:
+- tuya/ts0301-cover-1
+- tuya/ts0301-cover-2
+- tuya/ts0301-dual-rail
+- tuya/ts0301-dual-rail-2
+models:
+- mark: 1st gen
+  name: TS0301 (1st gen)
+  source: https://www.zigbee2mqtt.io/devices/TS0301.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0301.html
+- mark: cover_1
+  name: TS0301_cover_1
+  source: https://www.zigbee2mqtt.io/devices/TS0301_cover_1.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0301_cover_1.html
+  aliases:
+  - tuya/ts0301-cover-1
+- mark: cover_2
+  name: TS0301_cover_2
+  source: https://www.zigbee2mqtt.io/devices/TS0301_cover_2.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0301_cover_2.html
+  aliases:
+  - tuya/ts0301-cover-2
+- mark: dual_rail
+  name: TS0301_dual_rail
+  source: https://www.zigbee2mqtt.io/devices/TS0301_dual_rail.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0301_dual_rail.html
+  aliases:
+  - tuya/ts0301-dual-rail
+- mark: dual_rail_2
+  name: TS0301_dual_rail_2
+  source: https://www.zigbee2mqtt.io/devices/TS0301_dual_rail_2.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0301_dual_rail_2.html
+  aliases:
+  - tuya/ts0301-dual-rail-2

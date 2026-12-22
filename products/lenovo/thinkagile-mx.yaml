@@ -1,0 +1,52 @@
+key: lenovo/thinkagile-mx
+publisher: lenovo
+name: ThinkAgile MX
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+second_source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+aliases:
+- lenovo/thinkagile-mx1020
+- lenovo/mx-edge-appliance-mx1020-thinkagile-xcc
+- lenovo/thinkagile-mx630-v3-certified-node
+- lenovo/mx630-v3-certified-node-thinkagile-bios
+- lenovo/thinkagile-mx650-v3-certified-node
+- lenovo/mx650-v3-certified-node-thinkagile-bios
+- lenovo/thinkagile-mx1021
+- lenovo/thinkagile-mx1021-on-se350-xcc
+- lenovo/thinkagile-mx630-v3-integrated-system
+- lenovo/mx630-v3-integrated-system-thinkagile-bios
+- lenovo/thinkagile-mx650-v3-integrated-system
+- lenovo/mx650-v3-integrated-system-thinkagile-bios
+models:
+- mark: MX1020
+  name: ThinkAgile MX1020
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-mx1020
+  - lenovo/mx-edge-appliance-mx1020-thinkagile-xcc
+  - lenovo/thinkagile-mx1021
+  - lenovo/thinkagile-mx1021-on-se350-xcc
+- mark: MX630 V3 Certified Node
+  name: ThinkAgile MX630 V3 Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  aliases:
+  - lenovo/thinkagile-mx630-v3-certified-node
+  - lenovo/mx630-v3-certified-node-thinkagile-bios
+  - lenovo/thinkagile-mx630-v3-integrated-system
+  - lenovo/mx630-v3-integrated-system-thinkagile-bios
+- mark: MX650 V3 Certified Node
+  name: ThinkAgile MX650 V3 Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  aliases:
+  - lenovo/thinkagile-mx650-v3-certified-node
+  - lenovo/mx650-v3-certified-node-thinkagile-bios
+  - lenovo/thinkagile-mx650-v3-integrated-system
+  - lenovo/mx650-v3-integrated-system-thinkagile-bios

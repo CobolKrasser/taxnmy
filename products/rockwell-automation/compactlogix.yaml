@@ -1,0 +1,96 @@
+key: rockwell-automation/compactlogix
+publisher: rockwell-automation
+name: CompactLogix
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- rockwell-automation/compactlogix-5370
+- rockwell-automation/compactlogix-5370-l1
+- rockwell-automation/compactlogix-5370-l2
+- rockwell-automation/compactlogix-5370-l3
+- rockwell-automation/compactlogix-5380
+- rockwell-automation/compactlogix-5380-process
+- rockwell-automation/compactlogix-5480
+- rockwell-automation/compactlogix-5480-5069-l4
+models:
+- mark: '5370'
+  name: CompactLogix 5370
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:compactlogix_5370
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5370&resultsPerPage=1
+  aliases:
+  - rockwell-automation/compactlogix-5370
+- mark: 5370 L1
+  name: CompactLogix 5370 L1
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:compactlogix_5370_l1
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5370_l1&resultsPerPage=1
+  aliases:
+  - rockwell-automation/compactlogix-5370-l1
+- mark: 5370 L2
+  name: CompactLogix 5370 L2
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:compactlogix_5370_l2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5370_l2&resultsPerPage=1
+  aliases:
+  - rockwell-automation/compactlogix-5370-l2
+- mark: 5370 L3
+  name: CompactLogix 5370 L3
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:compactlogix_5370_l3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5370_l3&resultsPerPage=1
+  aliases:
+  - rockwell-automation/compactlogix-5370-l3
+- mark: '5380'
+  name: CompactLogix 5380
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:compactlogix_5380
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5380&resultsPerPage=1
+  - cve:
+      vendor: Rockwell Automation
+      product: CompactLogix® 5380 / ControlLogix® 5580
+    source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/9xxx/CVE-2026-9637.json
+  - cve:
+      vendor: Rockwell Automation
+      product: ControlLogix® 5580, CompactLogix® 5380, GuardLogix® 5580, Compact GuardLogix® 5380, 1756-EN4TR
+    source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/9xxx/CVE-2026-9636.json
+  aliases:
+  - rockwell-automation/compactlogix-5380
+- mark: 5380 Process
+  name: CompactLogix 5380 Process
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:compactlogix_5380_process
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5380_process&resultsPerPage=1
+  aliases:
+  - rockwell-automation/compactlogix-5380-process
+- mark: '5480'
+  name: CompactLogix 5480
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:compactlogix_5480
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5480&resultsPerPage=1
+  aliases:
+  - rockwell-automation/compactlogix-5480
+  - rockwell-automation/compactlogix-5480-5069-l4

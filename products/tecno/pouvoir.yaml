@@ -31,7 +31,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pouvoir-2
-  - tecno/pouvoir-2-pro
 - mark: '3'
   name: Pouvoir 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -64,3 +63,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pouvoir-4-pro
+- mark: 2 Pro
+  name: Pouvoir 2 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/pouvoir-2-pro

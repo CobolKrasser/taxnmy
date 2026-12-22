@@ -1,0 +1,71 @@
+key: raspberry-pi/compute-module
+publisher: raspberry-pi
+name: Compute Module
+kind: device
+source: https://endoflife.date/raspberry-pi
+versions:
+  source: https://endoflife.date/raspberry-pi
+aliases:
+- raspberry-pi/compute-module-1
+- raspberry-pi/raspberry-pi-compute-module-1
+- raspberry-pi/compute-module-3
+- raspberry-pi/raspberry-pi-compute-module-3
+- raspberry-pi/compute-module-3-plus
+- raspberry-pi/raspberry-pi-compute-module-3-plus
+- raspberry-pi/compute-module-4
+- raspberry-pi/raspberry-pi-compute-module-4
+- raspberry-pi/compute-module-4s
+- raspberry-pi/raspberry-pi-compute-module-4s
+- raspberry-pi/compute-module-5
+- raspberry-pi/raspberry-pi-compute-module-5
+models:
+- mark: '1'
+  name: Compute Module 1
+  source: https://endoflife.date/raspberry-pi
+  versions:
+    source: https://endoflife.date/raspberry-pi
+  aliases:
+  - raspberry-pi/compute-module-1
+  - raspberry-pi/raspberry-pi-compute-module-1
+- mark: '3'
+  name: Compute Module 3
+  source: https://endoflife.date/raspberry-pi
+  versions:
+    source: https://endoflife.date/raspberry-pi
+  archived:
+    source: https://endoflife.date/raspberry-pi
+  aliases:
+  - raspberry-pi/compute-module-3
+  - raspberry-pi/raspberry-pi-compute-module-3
+- mark: 3+
+  name: Compute Module 3+
+  source: https://endoflife.date/raspberry-pi
+  versions:
+    source: https://endoflife.date/raspberry-pi
+  aliases:
+  - raspberry-pi/compute-module-3-plus
+  - raspberry-pi/raspberry-pi-compute-module-3-plus
+- mark: '4'
+  name: Compute Module 4
+  source: https://endoflife.date/raspberry-pi
+  versions:
+    source: https://endoflife.date/raspberry-pi
+  aliases:
+  - raspberry-pi/compute-module-4
+  - raspberry-pi/raspberry-pi-compute-module-4
+- mark: 4S
+  name: Compute Module 4S
+  source: https://endoflife.date/raspberry-pi
+  versions:
+    source: https://endoflife.date/raspberry-pi
+  aliases:
+  - raspberry-pi/compute-module-4s
+  - raspberry-pi/raspberry-pi-compute-module-4s
+- mark: '5'
+  name: Compute Module 5
+  source: https://endoflife.date/raspberry-pi
+  versions:
+    source: https://endoflife.date/raspberry-pi
+  aliases:
+  - raspberry-pi/compute-module-5
+  - raspberry-pi/raspberry-pi-compute-module-5

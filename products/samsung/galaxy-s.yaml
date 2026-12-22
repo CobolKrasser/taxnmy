@@ -104,6 +104,44 @@ aliases:
 - samsung/galaxy-s8-plus
 - samsung/galaxy-s9
 - samsung/galaxy-s9-plus
+- samsung/galaxy-s5-international-3g
+- samsung/galaxy-s5-lte-duos-g9006w-8w
+- samsung/galaxy-s-iii-international
+- samsung/galaxy-s4-value-edition-gt-i9515-l
+- samsung/galaxy-s20-fe-exynos
+- samsung/galaxy-s5-active-g870f
+- samsung/galaxy-s4-google-play-edition
+- samsung/galaxy-s-iii-t-mobile
+- samsung/galaxy-s5-lte-a
+- samsung/galaxy-s2-wimax
+- samsung/galaxy-s5-lte-g900az-s902l
+- samsung/galaxy-s4-sch-i545
+- samsung/galaxy-s2-hd-lte
+- samsung/galaxy-s3-mini-value-edition
+- samsung/galaxy-s-iii-neo-samsung-camera
+- samsung/galaxy-s5-google-play-edition
+- samsung/galaxy-s5-lte-sc-04f-scl23
+- samsung/galaxy-s-iii-neo-sony-camera
+- samsung/galaxy-s-iii-sprint
+- samsung/galaxy-s5-lte-a-g901f
+- samsung/galaxy-s-iii-verizon
+- samsung/galaxy-s4-mini-i9195i
+- samsung/galaxy-s-iii-at-and-t
+- samsung/galaxy-s10-plus-olympic-games-edition
+- samsung/galaxy-s-iii-lte-international
+- samsung/galaxy-s-iii-neo-dual-sim
+- samsung/galaxy-s5-lte-a-g906s
+- samsung/galaxy-s5-octa-core
+- samsung/galaxy-s5-lte-g900i-p
+- samsung/galaxy-s2-lte
+- samsung/galaxy-s5-lte-g900k-l-s
+- samsung/galaxy-s4-lte-a
+- samsung/galaxy-s4-lte-a-gt-i9506
+- samsung/galaxy-s20-fe-5g
+- samsung/galaxy-s4-mini-international-3g
+- samsung/galaxy-s20-ultra-5g
+- samsung/galaxy-s4-sgh-i337
+- samsung/galaxy-s20-plus-5g
 models:
 - mark: 1st gen
   name: Galaxy S (1st gen)
@@ -463,6 +501,8 @@ models:
   aliases:
   - samsung/galaxy-s4
   - samsung/galaxy-s4-duos
+  - samsung/galaxy-s4-sgh-i337
+  second_source: https://wiki.lineageos.org/devices/jflteatt/
 - mark: S4 Active
   name: Galaxy S4 Active
   source: https://wiki.lineageos.org/devices/jactivelte/
@@ -482,6 +522,8 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s4_mini&resultsPerPage=1
   aliases:
   - samsung/galaxy-s4-mini
+  - samsung/galaxy-s4-mini-international-3g
+  second_source: https://wiki.lineageos.org/devices/serrano3gxx/
 - mark: S4 (SCH-R970, SPH-L720)
   name: Galaxy S4 (SCH-R970, SPH-L720)
   source: https://wiki.lineageos.org/devices/jfltespr/
@@ -655,6 +697,7 @@ models:
   aliases:
   - samsung/galaxy-s20
   - samsung/galaxy-s20-plus
+  - samsung/galaxy-s20-plus-5g
 - mark: S20 Ultra
   name: Galaxy S20 Ultra
   source: https://endoflife.date/samsung-mobile
@@ -664,6 +707,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s20-ultra
+  - samsung/galaxy-s20-ultra-5g
 - mark: S22
   name: Galaxy S22
   source: https://endoflife.date/samsung-mobile
@@ -760,3 +804,273 @@ models:
     listed: https://wiki.lineageos.org/devices/jfltexx/
   aliases:
   - samsung/galaxy-s4-gt-i9505-sgh-i337m-sgh-m919-v
+- mark: Galaxy S5 (International 3G)
+  name: Galaxy S5 (International 3G)
+  source: https://wiki.lineageos.org/devices/k3gxx/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/k3gxx/
+  aliases:
+  - samsung/galaxy-s5-international-3g
+- mark: Galaxy S5 LTE Duos (G9006W/8W)
+  name: Galaxy S5 LTE Duos (G9006W/8W)
+  source: https://wiki.lineageos.org/devices/kltechnduo/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/kltechnduo/
+  aliases:
+  - samsung/galaxy-s5-lte-duos-g9006w-8w
+- mark: III (International)
+  name: Galaxy S III (International)
+  source: https://wiki.lineageos.org/devices/i9300/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/i9300/
+  aliases:
+  - samsung/galaxy-s-iii-international
+- mark: Galaxy S4 Value Edition (GT-I9515/L)
+  name: Galaxy S4 Value Edition (GT-I9515/L)
+  source: https://wiki.lineageos.org/devices/jfvelte/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/jfvelte/
+  aliases:
+  - samsung/galaxy-s4-value-edition-gt-i9515-l
+- mark: Galaxy S20 FE (Exynos)
+  name: Galaxy S20 FE (Exynos)
+  source: https://wiki.lineageos.org/devices/r8s/
+  versions:
+    source: https://wiki.lineageos.org/devices/r8s/
+  aliases:
+  - samsung/galaxy-s20-fe-exynos
+- mark: Galaxy S5 Active (G870F)
+  name: Galaxy S5 Active (G870F)
+  source: https://wiki.lineageos.org/devices/klteactivexx/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/klteactivexx/
+  aliases:
+  - samsung/galaxy-s5-active-g870f
+- mark: Galaxy S4 Google Play Edition
+  name: Galaxy S4 Google Play Edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-s4-google-play-edition
+- mark: III (T-Mobile)
+  name: Galaxy S III (T-Mobile)
+  source: https://wiki.lineageos.org/devices/d2tmo/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/d2tmo/
+  aliases:
+  - samsung/galaxy-s-iii-t-mobile
+- mark: Galaxy S5 LTE-A
+  name: Galaxy S5 LTE-A
+  source: https://wiki.lineageos.org/devices/lentislte/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/lentislte/
+  aliases:
+  - samsung/galaxy-s5-lte-a
+- mark: Galaxy S2 Wimax
+  name: Galaxy S2 Wimax
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-s2-wimax
+- mark: Galaxy S5 LTE (G900AZ/S902L)
+  name: Galaxy S5 LTE (G900AZ/S902L)
+  source: https://wiki.lineageos.org/devices/klteaio/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/klteaio/
+  aliases:
+  - samsung/galaxy-s5-lte-g900az-s902l
+- mark: Galaxy S4 (SCH-I545)
+  name: Galaxy S4 (SCH-I545)
+  source: https://wiki.lineageos.org/devices/jfltevzw/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/jfltevzw/
+  aliases:
+  - samsung/galaxy-s4-sch-i545
+- mark: Galaxy S2 HD LTE
+  name: Galaxy S2 HD LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-s2-hd-lte
+- mark: Galaxy S3 Mini Value Edition
+  name: Galaxy S3 Mini Value Edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-s3-mini-value-edition
+- mark: III Neo (Samsung Camera)
+  name: Galaxy S III Neo (Samsung Camera)
+  source: https://wiki.lineageos.org/devices/s3ve3gjv/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/s3ve3gjv/
+  aliases:
+  - samsung/galaxy-s-iii-neo-samsung-camera
+- mark: Galaxy S5 Google Play Edition
+  name: Galaxy S5 Google Play Edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-s5-google-play-edition
+- mark: Galaxy S5 LTE (SC-04F/SCL23)
+  name: Galaxy S5 LTE (SC-04F/SCL23)
+  source: https://wiki.lineageos.org/devices/kltekdi/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/kltekdi/
+  aliases:
+  - samsung/galaxy-s5-lte-sc-04f-scl23
+- mark: III Neo (Sony Camera)
+  name: Galaxy S III Neo (Sony Camera)
+  source: https://wiki.lineageos.org/devices/s3ve3gxx/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/s3ve3gxx/
+  aliases:
+  - samsung/galaxy-s-iii-neo-sony-camera
+- mark: III (Sprint)
+  name: Galaxy S III (Sprint)
+  source: https://wiki.lineageos.org/devices/d2spr/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/d2spr/
+  aliases:
+  - samsung/galaxy-s-iii-sprint
+- mark: Galaxy S5 LTE-A G901F
+  name: Galaxy S5 LTE-A G901F
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s5-lte-a-g901f
+- mark: III (Verizon)
+  name: Galaxy S III (Verizon)
+  source: https://wiki.lineageos.org/devices/d2vzw/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/d2vzw/
+  aliases:
+  - samsung/galaxy-s-iii-verizon
+- mark: Galaxy S4 mini I9195I
+  name: Galaxy S4 mini I9195I
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s4-mini-i9195i
+- mark: III (AT&T)
+  name: Galaxy S III (AT&T)
+  source: https://wiki.lineageos.org/devices/d2att/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/d2att/
+  aliases:
+  - samsung/galaxy-s-iii-at-and-t
+- mark: Galaxy S10+ Olympic Games Edition
+  name: Galaxy S10+ Olympic Games Edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-s10-plus-olympic-games-edition
+- mark: III (LTE / International)
+  name: Galaxy S III (LTE / International)
+  source: https://wiki.lineageos.org/devices/i9305/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/i9305/
+  aliases:
+  - samsung/galaxy-s-iii-lte-international
+- mark: III Neo (Dual SIM)
+  name: Galaxy S III Neo (Dual SIM)
+  source: https://wiki.lineageos.org/devices/s3ve3gds/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/s3ve3gds/
+  aliases:
+  - samsung/galaxy-s-iii-neo-dual-sim
+- mark: Galaxy S5 LTE-A G906S
+  name: Galaxy S5 LTE-A G906S
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s5-lte-a-g906s
+- mark: Galaxy S5 (octa-core)
+  name: Galaxy S5 (octa-core)
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s5-octa-core
+- mark: Galaxy S5 LTE (G900I/P)
+  name: Galaxy S5 LTE (G900I/P)
+  source: https://wiki.lineageos.org/devices/kltedv/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/kltedv/
+  aliases:
+  - samsung/galaxy-s5-lte-g900i-p
+- mark: Galaxy S2 LTE
+  name: Galaxy S2 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-s2-lte
+- mark: Galaxy S5 LTE (G900K/L/S)
+  name: Galaxy S5 LTE (G900K/L/S)
+  source: https://wiki.lineageos.org/devices/kltekor/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/kltekor/
+  aliases:
+  - samsung/galaxy-s5-lte-g900k-l-s
+- mark: Galaxy S4 LTE-A
+  name: Galaxy S4 LTE-A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  second_source: https://wiki.lineageos.org/devices/ks01lte/
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-s4-lte-a
+  - samsung/galaxy-s4-lte-a-gt-i9506
+- mark: Galaxy S20 FE 5G
+  name: Galaxy S20 FE 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s20-fe-5g

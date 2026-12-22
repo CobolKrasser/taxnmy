@@ -23,8 +23,8 @@ aliases:
 - huawei/nova-lite-2
 - huawei/nova-lite-3
 - huawei/nova-plus
-- huawei/nova-2-plus
 - huawei/nova-lite-3-plus
+- huawei/nova-2-plus
 models:
 - mark: 1st gen
   name: nova (1st gen)
@@ -41,11 +41,8 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:huawei:nova_2
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:nova_2&resultsPerPage=1
-  - cpe: cpe:2.3:h:huawei:nova_2_plus
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:nova_2_plus&resultsPerPage=1
   aliases:
   - huawei/nova-2
-  - huawei/nova-2-plus
 - mark: 2 lite
   name: nova 2 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -184,3 +181,14 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/nova-plus
+- mark: 2 Plus
+  name: nova 2 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:nova_2_plus
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:nova_2_plus&resultsPerPage=1
+  aliases:
+  - huawei/nova-2-plus

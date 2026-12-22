@@ -12,8 +12,8 @@ aliases:
 - blu/energy-x-2
 - blu/energy-x-plus-2
 - blu/energy-xl
-- blu/energy-diamond-mini
 - blu/energy-x-lte
+- blu/energy-diamond-mini
 models:
 - mark: DIAMOND
   name: ENERGY DIAMOND
@@ -23,7 +23,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/energy-diamond
-  - blu/energy-diamond-mini
 - mark: M
   name: ENERGY M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -64,3 +63,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/energy-x-lte
+- mark: DIAMOND MINI
+  name: ENERGY DIAMOND MINI
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/energy-diamond-mini

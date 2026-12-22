@@ -1,0 +1,285 @@
+key: garmin/forerunner
+publisher: garmin
+name: Forerunner
+kind: device
+source: https://developer.garmin.com/connect-iq/compatible-devices/
+versions:
+  assumed: true
+  listed: https://developer.garmin.com/connect-iq/compatible-devices/
+aliases:
+- garmin/forerunner-165
+- garmin/forerunner-165-music
+- garmin/forerunner-170
+- garmin/forerunner-170-music
+- garmin/forerunner-230
+- garmin/forerunner-235
+- garmin/forerunner-245
+- garmin/forerunner-245-music
+- garmin/forerunner-255
+- garmin/forerunner-255-music
+- garmin/forerunner-255s
+- garmin/forerunner-255s-music
+- garmin/forerunner-265
+- garmin/forerunner-265s
+- garmin/forerunner-45
+- garmin/forerunner-55
+- garmin/forerunner-570-42mm
+- garmin/forerunner-570-47mm
+- garmin/forerunner-630
+- garmin/forerunner-645
+- garmin/forerunner-645-music
+- garmin/forerunner-70
+- garmin/forerunner-735xt
+- garmin/forerunner-745
+- garmin/forerunner-920xt
+- garmin/forerunner-935
+- garmin/forerunner-945
+- garmin/forerunner-955
+- garmin/forerunner-965
+- garmin/forerunner-970
+- garmin/forerunner-955-solar
+models:
+- mark: '165'
+  name: Forerunner 165
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-165
+- mark: 165 Music
+  name: Forerunner 165 Music
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-165-music
+- mark: '170'
+  name: Forerunner 170
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-170
+- mark: 170 Music
+  name: Forerunner 170 Music
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-170-music
+- mark: '230'
+  name: Forerunner 230
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-230
+- mark: '235'
+  name: Forerunner 235
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  identifiers:
+  - cpe: cpe:2.3:h:garmin:forerunner_235
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:garmin:forerunner_235&resultsPerPage=1
+  aliases:
+  - garmin/forerunner-235
+- mark: '245'
+  name: Forerunner 245
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-245
+- mark: 245 Music
+  name: Forerunner 245 Music
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-245-music
+- mark: '255'
+  name: Forerunner 255
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-255
+- mark: 255 Music
+  name: Forerunner 255 Music
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-255-music
+- mark: 255s
+  name: Forerunner 255s
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-255s
+- mark: 255s Music
+  name: Forerunner 255s Music
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-255s-music
+- mark: '265'
+  name: Forerunner 265
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-265
+- mark: 265s
+  name: Forerunner 265s
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-265s
+- mark: '45'
+  name: Forerunner 45
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-45
+- mark: '55'
+  name: Forerunner 55
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-55
+- mark: 570 42mm
+  name: Forerunner 570 42mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-570-42mm
+- mark: 570 47mm
+  name: Forerunner 570 47mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-570-47mm
+- mark: '630'
+  name: Forerunner 630
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-630
+- mark: '645'
+  name: Forerunner 645
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-645
+- mark: 645 Music
+  name: Forerunner 645 Music
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-645-music
+- mark: '70'
+  name: Forerunner 70
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-70
+- mark: 735xt
+  name: Forerunner 735xt
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-735xt
+- mark: '745'
+  name: Forerunner 745
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-745
+- mark: 920XT
+  name: Forerunner 920XT
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-920xt
+- mark: '935'
+  name: Forerunner 935
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-935
+- mark: '945'
+  name: Forerunner 945
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-945
+- mark: '955'
+  name: Forerunner 955
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-955
+  - garmin/forerunner-955-solar
+- mark: '965'
+  name: Forerunner 965
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-965
+- mark: '970'
+  name: Forerunner 970
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/forerunner-970

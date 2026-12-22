@@ -1,0 +1,57 @@
+key: siemens/sinamics-g120
+publisher: siemens
+name: SINAMICS G120
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/sinamics-g120-incl-siplus-variants
+- siemens/sinamics-g120-c-p-d-w-pn-incl-siplus-variants
+- siemens/sinamics-g120c
+- siemens/sinamics-g120d
+- siemens/sinamics-g120x
+- siemens/sinamics-g120xa
+models:
+- mark: (incl. SIPLUS variants)
+  name: SINAMICS G120 (incl. SIPLUS variants)
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/sinamics-g120-incl-siplus-variants
+  - siemens/sinamics-g120-c-p-d-w-pn-incl-siplus-variants
+- mark: G120C
+  name: SINAMICS G120C
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sinamics_g120c
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sinamics_g120c&resultsPerPage=1
+  aliases:
+  - siemens/sinamics-g120c
+- mark: G120D
+  name: SINAMICS G120D
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sinamics_g120d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sinamics_g120d&resultsPerPage=1
+  aliases:
+  - siemens/sinamics-g120d
+- mark: G120X
+  name: SINAMICS G120X
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/sinamics-g120x
+- mark: G120XA
+  name: SINAMICS G120XA
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/sinamics-g120xa

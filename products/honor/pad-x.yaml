@@ -41,7 +41,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/pad-x8
-  - honor/pad-x8-lite
 - mark: X8a
   name: Pad X8a
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -82,3 +81,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/pad-x9b-max
+- mark: X8 Lite
+  name: Pad X8 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/pad-x8-lite

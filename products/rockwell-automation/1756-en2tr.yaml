@@ -5,4 +5,61 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-aliases: []
+aliases:
+- rockwell-automation/1756-en2tr-series-c
+- rockwell-automation/1756-en2tr-c
+- rockwell-automation/1756-en2tr-series-a
+- rockwell-automation/1756-en2tr-series-a-b-signed-version
+- rockwell-automation/1756-en2tr-series-a-b-unsigned-version
+- rockwell-automation/1756-en2tr-series-b
+- rockwell-automation/1756-en2trk-series-a
+- rockwell-automation/1756-en2trk-series-b
+- rockwell-automation/1756-en2trk-series-c
+- rockwell-automation/1756-en2trxt-series-a
+- rockwell-automation/1756-en2trxt-series-b
+- rockwell-automation/1756-en2trxt-series-c
+models:
+- mark: 1st gen
+  name: 1756-EN2TR (1st gen)
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/1756-en2tr-series-a
+  - rockwell-automation/1756-en2tr-series-a-b-signed-version
+  - rockwell-automation/1756-en2tr-series-a-b-unsigned-version
+  - rockwell-automation/1756-en2tr-series-b
+  - rockwell-automation/1756-en2trk-series-a
+  - rockwell-automation/1756-en2trk-series-b
+  - rockwell-automation/1756-en2trxt-series-a
+  - rockwell-automation/1756-en2trxt-series-b
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2tr_series_a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2tr_series_a&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2tr_series_b
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2tr_series_b&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2trk_series_a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2trk_series_a&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2trk_series_b
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2trk_series_b&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2trxt_series_a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2trxt_series_a&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2trxt_series_b
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2trxt_series_b&resultsPerPage=1
+- mark: Series C
+  name: 1756-EN2TR Series C
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2tr_series_c
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2tr_series_c&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2trk_series_c
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2trk_series_c&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2trxt_series_c
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2trxt_series_c&resultsPerPage=1
+  aliases:
+  - rockwell-automation/1756-en2tr-series-c
+  - rockwell-automation/1756-en2tr-c
+  - rockwell-automation/1756-en2trk-series-c
+  - rockwell-automation/1756-en2trxt-series-c

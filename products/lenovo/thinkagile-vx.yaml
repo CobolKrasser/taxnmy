@@ -1,0 +1,261 @@
+key: lenovo/thinkagile-vx
+publisher: lenovo
+name: ThinkAgile VX
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+second_source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+aliases:
+- lenovo/thinkagile-vx-1se-certified-node
+- lenovo/vx-1se-certified-node-thinkagile-xcc
+- lenovo/thinkagile-vx-2u4n-certified-node
+- lenovo/vx-2u4n-certified-node-thinkagile-xcc
+- lenovo/thinkagile-vx-4u-certified-node
+- lenovo/vx-4u-certified-node-thinkagile-xcc
+- lenovo/thinkagile-vx2320
+- lenovo/vx2320-thinkagile-xcc
+- lenovo/thinkagile-vx2330
+- lenovo/vx2330-appliance-thinkagile-xcc
+- lenovo/vx2330-appliance-thinkagile-bios
+- lenovo/thinkagile-vx3520-g
+- lenovo/vx3520-g-thinkagile-xcc
+- lenovo/thinkagile-vx3530-g
+- lenovo/vx3530-g-appliance-thinkagile-xcc
+- lenovo/vx3530-g-appliance-thinkagile-bios
+- lenovo/thinkagile-vx630-v3-certified-node
+- lenovo/vx630-v3-certified-node-thinkagile-bios
+- lenovo/thinkagile-vx635-v3-certified-node
+- lenovo/vx635-v3-certified-node-thinkagile-bios
+- lenovo/thinkagile-vx645-v3-certified-node
+- lenovo/vx645-v3-certified-node-thinkagile-xcc
+- lenovo/vx645-v3-certified-node-thinkagile-bios
+- lenovo/thinkagile-vx650-v3-certified-node
+- lenovo/vx650-v3-certified-node-thinkagile-bios
+- lenovo/thinkagile-vx650-v3-dpu-certified-node
+- lenovo/vx650-v3-dpu-certified-node-thinkagile-bios
+- lenovo/thinkagile-vx655-v3-certified-node
+- lenovo/vx655-v3-certified-node-thinkagile-xcc
+- lenovo/vx655-v3-certified-node-thinkagile-bios
+- lenovo/thinkagile-vx665-v3-certified-node
+- lenovo/vx665-v3-certified-node-thinkagile-xcc
+- lenovo/vx665-v3-certified-node-thinkagile-bios
+- lenovo/thinkagile-vx1320
+- lenovo/vx1320-thinkagile-xcc
+- lenovo/thinkagile-vx3320
+- lenovo/vx3320-thinkagile-xcc
+- lenovo/thinkagile-vx3330
+- lenovo/vx3330-appliance-thinkagile-xcc
+- lenovo/vx3330-appliance-thinkagile-bios
+- lenovo/thinkagile-vx3331
+- lenovo/vx3331-certified-node-thinkagile-xcc
+- lenovo/vx3331-certified-node-thinkagile-bios
+- lenovo/thinkagile-vx3720
+- lenovo/vx3720-thinkagile-xcc
+- lenovo/thinkagile-vx5520
+- lenovo/vx5520-thinkagile-xcc
+- lenovo/thinkagile-vx5530
+- lenovo/vx5530-appliance-thinkagile-xcc
+- lenovo/vx5530-appliance-thinkagile-bios
+- lenovo/thinkagile-vx635-v3-integrated-system
+- lenovo/vx635-v3-integrated-system-thinkagile-xcc
+- lenovo/vx635-v3-integrated-system-thinkagile-bios
+- lenovo/thinkagile-vx645-v3-integrated-system
+- lenovo/vx645-v3-integrated-system-thinkagile-xcc
+- lenovo/vx645-v3-integrated-system-thinkagile-bios
+- lenovo/thinkagile-vx650-v3-dpu-integrated-system
+- lenovo/vx650-v3-dpu-integrated-system-thinkagile-bios
+- lenovo/thinkagile-vx650-v3-dpu-sap-hana-certified-node
+- lenovo/vx650-v3-dpu-sap-hana-certified-node-thinkagile-bios
+- lenovo/thinkagile-vx650-v3-integrated-system
+- lenovo/vx650-v3-integrated-system-thinkagile-bios
+- lenovo/thinkagile-vx650-v3-sap-hana-certified-node
+- lenovo/vx650-v3-sap-hana-certified-node-thinkagile-bios
+- lenovo/thinkagile-vx655-v3-integrated-system
+- lenovo/vx655-v3-integrated-system-thinkagile-xcc
+- lenovo/vx655-v3-integrated-system-thinkagile-bios
+- lenovo/thinkagile-vx665-v3-integrated-system
+- lenovo/vx665-v3-integrated-system-thinkagile-xcc
+- lenovo/vx665-v3-integrated-system-thinkagile-bios
+- lenovo/thinkagile-vx7330
+- lenovo/vx7330-appliance-thinkagile-xcc
+- lenovo/vx7330-appliance-thinkagile-bios
+- lenovo/thinkagile-vx7520
+- lenovo/vx7520-thinkagile-xcc
+- lenovo/thinkagile-vx7530
+- lenovo/vx7530-appliance-thinkagile-xcc
+- lenovo/vx7530-appliance-thinkagile-bios
+- lenovo/thinkagile-vx7531
+- lenovo/vx7531-certified-node-thinkagile-xcc
+- lenovo/vx7531-certified-node-thinkagile-bios
+- lenovo/thinkagile-vx7820
+- lenovo/vx7820-thinkagile-xcc
+models:
+- mark: 1SE Certified Node
+  name: ThinkAgile VX 1SE Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx-1se-certified-node
+  - lenovo/vx-1se-certified-node-thinkagile-xcc
+  - lenovo/thinkagile-vx1320
+  - lenovo/vx1320-thinkagile-xcc
+- mark: 2U4N Certified Node
+  name: ThinkAgile VX 2U4N Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx-2u4n-certified-node
+  - lenovo/vx-2u4n-certified-node-thinkagile-xcc
+  - lenovo/thinkagile-vx3720
+  - lenovo/vx3720-thinkagile-xcc
+- mark: 4U Certified Node
+  name: ThinkAgile VX 4U Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx-4u-certified-node
+  - lenovo/vx-4u-certified-node-thinkagile-xcc
+  - lenovo/thinkagile-vx7820
+  - lenovo/vx7820-thinkagile-xcc
+- mark: VX2320
+  name: ThinkAgile VX2320
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx2320
+  - lenovo/vx2320-thinkagile-xcc
+  - lenovo/thinkagile-vx3320
+  - lenovo/vx3320-thinkagile-xcc
+- mark: VX2330
+  name: ThinkAgile VX2330
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx2330
+  - lenovo/vx2330-appliance-thinkagile-xcc
+  - lenovo/vx2330-appliance-thinkagile-bios
+  - lenovo/thinkagile-vx3330
+  - lenovo/vx3330-appliance-thinkagile-xcc
+  - lenovo/vx3330-appliance-thinkagile-bios
+  - lenovo/thinkagile-vx3331
+  - lenovo/vx3331-certified-node-thinkagile-xcc
+  - lenovo/vx3331-certified-node-thinkagile-bios
+  - lenovo/thinkagile-vx7330
+  - lenovo/vx7330-appliance-thinkagile-xcc
+  - lenovo/vx7330-appliance-thinkagile-bios
+- mark: VX3520-G
+  name: ThinkAgile VX3520-G
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx3520-g
+  - lenovo/vx3520-g-thinkagile-xcc
+  - lenovo/thinkagile-vx5520
+  - lenovo/vx5520-thinkagile-xcc
+  - lenovo/thinkagile-vx7520
+  - lenovo/vx7520-thinkagile-xcc
+- mark: VX3530-G
+  name: ThinkAgile VX3530-G
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx3530-g
+  - lenovo/vx3530-g-appliance-thinkagile-xcc
+  - lenovo/vx3530-g-appliance-thinkagile-bios
+  - lenovo/thinkagile-vx5530
+  - lenovo/vx5530-appliance-thinkagile-xcc
+  - lenovo/vx5530-appliance-thinkagile-bios
+  - lenovo/thinkagile-vx7530
+  - lenovo/vx7530-appliance-thinkagile-xcc
+  - lenovo/vx7530-appliance-thinkagile-bios
+  - lenovo/thinkagile-vx7531
+  - lenovo/vx7531-certified-node-thinkagile-xcc
+  - lenovo/vx7531-certified-node-thinkagile-bios
+- mark: VX630 V3 Certified Node
+  name: ThinkAgile VX630 V3 Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  aliases:
+  - lenovo/thinkagile-vx630-v3-certified-node
+  - lenovo/vx630-v3-certified-node-thinkagile-bios
+- mark: VX635 V3 Certified Node
+  name: ThinkAgile VX635 V3 Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  aliases:
+  - lenovo/thinkagile-vx635-v3-certified-node
+  - lenovo/vx635-v3-certified-node-thinkagile-bios
+  - lenovo/thinkagile-vx635-v3-integrated-system
+  - lenovo/vx635-v3-integrated-system-thinkagile-xcc
+  - lenovo/vx635-v3-integrated-system-thinkagile-bios
+  second_source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+- mark: VX645 V3 Certified Node
+  name: ThinkAgile VX645 V3 Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx645-v3-certified-node
+  - lenovo/vx645-v3-certified-node-thinkagile-xcc
+  - lenovo/vx645-v3-certified-node-thinkagile-bios
+  - lenovo/thinkagile-vx645-v3-integrated-system
+  - lenovo/vx645-v3-integrated-system-thinkagile-xcc
+  - lenovo/vx645-v3-integrated-system-thinkagile-bios
+- mark: VX650 V3 Certified Node
+  name: ThinkAgile VX650 V3 Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  aliases:
+  - lenovo/thinkagile-vx650-v3-certified-node
+  - lenovo/vx650-v3-certified-node-thinkagile-bios
+  - lenovo/thinkagile-vx650-v3-integrated-system
+  - lenovo/vx650-v3-integrated-system-thinkagile-bios
+  - lenovo/thinkagile-vx650-v3-sap-hana-certified-node
+  - lenovo/vx650-v3-sap-hana-certified-node-thinkagile-bios
+- mark: VX650 V3 DPU Certified Node
+  name: ThinkAgile VX650 V3 DPU Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-45105
+  aliases:
+  - lenovo/thinkagile-vx650-v3-dpu-certified-node
+  - lenovo/vx650-v3-dpu-certified-node-thinkagile-bios
+  - lenovo/thinkagile-vx650-v3-dpu-integrated-system
+  - lenovo/vx650-v3-dpu-integrated-system-thinkagile-bios
+  - lenovo/thinkagile-vx650-v3-dpu-sap-hana-certified-node
+  - lenovo/vx650-v3-dpu-sap-hana-certified-node-thinkagile-bios
+- mark: VX655 V3 Certified Node
+  name: ThinkAgile VX655 V3 Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx655-v3-certified-node
+  - lenovo/vx655-v3-certified-node-thinkagile-xcc
+  - lenovo/vx655-v3-certified-node-thinkagile-bios
+  - lenovo/thinkagile-vx655-v3-integrated-system
+  - lenovo/vx655-v3-integrated-system-thinkagile-xcc
+  - lenovo/vx655-v3-integrated-system-thinkagile-bios
+- mark: VX665 V3 Certified Node
+  name: ThinkAgile VX665 V3 Certified Node
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx665-v3-certified-node
+  - lenovo/vx665-v3-certified-node-thinkagile-xcc
+  - lenovo/vx665-v3-certified-node-thinkagile-bios
+  - lenovo/thinkagile-vx665-v3-integrated-system
+  - lenovo/vx665-v3-integrated-system-thinkagile-xcc
+  - lenovo/vx665-v3-integrated-system-thinkagile-bios

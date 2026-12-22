@@ -1,0 +1,112 @@
+key: amd/instinct
+publisher: amd
+name: Instinct
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-0481
+second_source: https://www.cve.org/CVERecord?id=CVE-2021-26383
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0481
+aliases:
+- amd/instinct-mi100
+- amd/mi-100
+- amd/instinct-mi210
+- amd/instinct-mi250
+- amd/instinct-mi250x
+- amd/instinct-mi300a
+- amd/instinct-mi300a-series-processors
+- amd/instinct-mi300c
+- amd/instinct-mi300c-series-processors
+- amd/instinct-mi300x
+- amd/instinct-mi308
+- amd/instinct-mi308x
+- amd/instinct-mi325x
+- amd/instinct-mi350x
+- amd/instinct-mi355x
+models:
+- mark: MI100
+  name: Instinct MI100
+  source: https://www.cve.org/CVERecord?id=CVE-2022-23817
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2022-23817
+  aliases:
+  - amd/instinct-mi100
+  - amd/mi-100
+- mark: MI210
+  name: Instinct MI210
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26383
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26383
+  aliases:
+  - amd/instinct-mi210
+- mark: MI250
+  name: Instinct MI250
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26383
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26383
+  aliases:
+  - amd/instinct-mi250
+- mark: MI250X
+  name: Instinct MI250X
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0481
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0481
+  aliases:
+  - amd/instinct-mi250x
+- mark: MI300A
+  name: Instinct MI300A
+  source: https://www.cve.org/CVERecord?id=CVE-2023-20508
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2023-20508
+  aliases:
+  - amd/instinct-mi300a
+  - amd/instinct-mi300a-series-processors
+- mark: MI300C
+  name: Instinct MI300C
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0436
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0436
+  aliases:
+  - amd/instinct-mi300c
+  - amd/instinct-mi300c-series-processors
+- mark: MI300X
+  name: Instinct MI300X
+  source: https://www.cve.org/CVERecord?id=CVE-2023-20508
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2023-20508
+  aliases:
+  - amd/instinct-mi300x
+- mark: MI308
+  name: Instinct MI308
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36344
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36344
+  aliases:
+  - amd/instinct-mi308
+- mark: MI308X
+  name: Instinct MI308X
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21950
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21950
+  aliases:
+  - amd/instinct-mi308x
+- mark: MI325X
+  name: Instinct MI325X
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21950
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21950
+  aliases:
+  - amd/instinct-mi325x
+- mark: MI350X
+  name: Instinct MI350X
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0481
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0481
+  aliases:
+  - amd/instinct-mi350x
+- mark: MI355X
+  name: Instinct MI355X
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0481
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0481
+  aliases:
+  - amd/instinct-mi355x

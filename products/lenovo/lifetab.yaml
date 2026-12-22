@@ -1,0 +1,37 @@
+key: lenovo/lifetab
+publisher: lenovo
+name: LIFETAB
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lenovo/lifetab-e10310
+- lenovo/lifetab-e7310
+- lenovo/lifetab-s9512
+models:
+- mark: E10310
+  name: LIFETAB E10310
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/lifetab-e10310
+- mark: E7310
+  name: LIFETAB E7310
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/lifetab-e7310
+- mark: S9512
+  name: LIFETAB_S9512
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/lifetab-s9512

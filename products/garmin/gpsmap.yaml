@@ -1,0 +1,112 @@
+key: garmin/gpsmap
+publisher: garmin
+name: GPSMAP
+kind: device
+source: https://developer.garmin.com/connect-iq/compatible-devices/
+versions:
+  assumed: true
+  listed: https://developer.garmin.com/connect-iq/compatible-devices/
+aliases:
+- garmin/gpsmap-66i
+- garmin/gpsmap-66s
+- garmin/gpsmap-66s-66i-66sr-66st
+- garmin/gpsmap-66sr
+- garmin/gpsmap-67
+- garmin/gpsmap-67-67i
+- garmin/gpsmap-67i
+- garmin/gpsmap-86i
+- garmin/gpsmap-86s
+- garmin/gpsmap-86s-86sc-86i-86sci
+- garmin/gpsmap-86sci
+- garmin/gpsmap-h1
+- garmin/gpsmap-h1-h1i-plus
+- garmin/gpsmap-h1i-plus
+- garmin/gpsmap-66st
+- garmin/gpsmap-86sc
+models:
+- mark: 66i
+  name: GPSMAP 66i
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/gpsmap-66i
+- mark: 66s
+  name: GPSMAP 66s
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/gpsmap-66s
+  - garmin/gpsmap-66s-66i-66sr-66st
+  - garmin/gpsmap-66st
+- mark: 66sr
+  name: GPSMAP 66sr
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/gpsmap-66sr
+- mark: '67'
+  name: GPSMAP 67
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/gpsmap-67
+  - garmin/gpsmap-67-67i
+- mark: 67i
+  name: GPSMAP 67i
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/gpsmap-67i
+- mark: 86i
+  name: GPSMAP 86i
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/gpsmap-86i
+- mark: 86s
+  name: GPSMAP 86s
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/gpsmap-86s
+  - garmin/gpsmap-86s-86sc-86i-86sci
+  - garmin/gpsmap-86sc
+- mark: 86sci
+  name: GPSMAP 86sci
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/gpsmap-86sci
+- mark: H1
+  name: GPSMAP H1
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/gpsmap-h1
+  - garmin/gpsmap-h1-h1i-plus
+- mark: H1i Plus
+  name: GPSMAP H1i Plus
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/gpsmap-h1i-plus

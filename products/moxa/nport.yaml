@@ -16,6 +16,7 @@ aliases:
 - moxa/nport-p5150a
 - moxa/nport-w2150a
 - moxa/nport-w2250a
+- moxa/nport-5150ai-m12-series
 models:
 - mark: '5110'
   name: NPort 5110
@@ -87,3 +88,10 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_w2250a&resultsPerPage=1
   aliases:
   - moxa/nport-w2250a
+- mark: 5150AI-M12 Series
+  name: NPort 5150AI-M12 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-5150ai-m12-series

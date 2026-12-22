@@ -1,0 +1,102 @@
+key: ge-healthcare/revolution
+publisher: ge-healthcare
+name: Revolution
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- ge-healthcare/revolution-acts
+- ge-healthcare/revolution-ct
+- ge-healthcare/revolution-discover-ct
+- ge-healthcare/revolution-evo
+- ge-healthcare/revolution-frontier
+- ge-healthcare/revolution-frontier-es
+- ge-healthcare/revolution-hact
+- ge-healthcare/revolution-hd
+- ge-healthcare/revolution-xq-i
+models:
+- mark: ACTs
+  name: Revolution ACTs
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:revolution_acts
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:revolution_acts&resultsPerPage=1
+  aliases:
+  - ge-healthcare/revolution-acts
+- mark: CT
+  name: Revolution CT
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:revolution_ct
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:revolution_ct&resultsPerPage=1
+  aliases:
+  - ge-healthcare/revolution-ct
+- mark: Discover CT
+  name: Revolution Discover CT
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ge-healthcare/revolution-discover-ct
+- mark: EVO
+  name: Revolution EVO
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:revolution_evo
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:revolution_evo&resultsPerPage=1
+  aliases:
+  - ge-healthcare/revolution-evo
+- mark: Frontier
+  name: Revolution Frontier
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:revolution_frontier
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:revolution_frontier&resultsPerPage=1
+  aliases:
+  - ge-healthcare/revolution-frontier
+- mark: Frontier ES
+  name: Revolution Frontier ES
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:revolution_frontier_es
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:revolution_frontier_es&resultsPerPage=1
+  aliases:
+  - ge-healthcare/revolution-frontier-es
+- mark: HACT
+  name: Revolution HACT
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ge-healthcare/revolution-hact
+- mark: HD
+  name: Revolution HD
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:revolution_hd
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:revolution_hd&resultsPerPage=1
+  aliases:
+  - ge-healthcare/revolution-hd
+- mark: XQ/i
+  name: Revolution XQ/i
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:revolution_xq\/i
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:revolution_xq\/i&resultsPerPage=1
+  aliases:
+  - ge-healthcare/revolution-xq-i

@@ -1,0 +1,161 @@
+key: siemens/siplus-s7-1200
+publisher: siemens
+name: SIPLUS S7-1200
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/siplus-s7-1200-cp-1243-1
+- siemens/siplus-s7-1200-cpu-1212-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1212c-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1214-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1214c-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1214fc-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1215-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1215c-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1215fc-dc-dc-dc
+- siemens/siplus-s7-1200-cp-1243-1-rail
+- siemens/siplus-s7-1200-cpu-1212-dc-dc-rly
+- siemens/siplus-s7-1200-cpu-1212c-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1212c-dc-dc-dc-rail
+- siemens/siplus-s7-1200-cpu-1214-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1214c-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1214-dc-dc-rly
+- siemens/siplus-s7-1200-cpu-1214c-dc-dc-rly
+- siemens/siplus-s7-1200-cpu-1214c-dc-dc-dc-rail
+- siemens/siplus-s7-1200-cpu-1214fc-dc-dc-rly
+- siemens/siplus-s7-1200-cpu-1215-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1215-dc-dc-rly
+- siemens/siplus-s7-1200-cpu-1215c-dc-dc-dc
+models:
+- mark: CP 1243-1
+  name: SIPLUS S7-1200 CP 1243-1
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1243-1BX30-2AX0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - cpe: cpe:2.3:h:siemens:siplus_s7-1200_cp_1243-1
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:siplus_s7-1200_cp_1243-1&resultsPerPage=1
+  - ordernumber: 6AG2243-1BX30-1XE0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - cpe: cpe:2.3:h:siemens:siplus_s7-1200_cp_1243-1_rail
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:siplus_s7-1200_cp_1243-1_rail&resultsPerPage=1
+  aliases:
+  - siemens/siplus-s7-1200-cp-1243-1
+  - siemens/siplus-s7-1200-cp-1243-1-rail
+- mark: CPU 1212 AC/DC/RLY
+  name: SIPLUS S7-1200 CPU 1212 AC/DC/RLY
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1212-1BE40-4XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1212-1BE40-2XB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+  - ordernumber: 6AG1212-1HE40-2XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1212-1HE40-4XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1212-1AE40-2XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1212-1AE40-4XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG2212-1AE40-1XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  aliases:
+  - siemens/siplus-s7-1200-cpu-1212-ac-dc-rly
+  - siemens/siplus-s7-1200-cpu-1212c-ac-dc-rly
+  - siemens/siplus-s7-1200-cpu-1212-dc-dc-rly
+  - siemens/siplus-s7-1200-cpu-1212c-dc-dc-dc
+  - siemens/siplus-s7-1200-cpu-1212c-dc-dc-dc-rail
+- mark: CPU 1214 AC/DC/RLY
+  name: SIPLUS S7-1200 CPU 1214 AC/DC/RLY
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1214-1BG40-5XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1214-1BG40-2XB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+  - ordernumber: 6AG1214-1BG40-4XB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+  - ordernumber: 6AG1214-1AG40-2XB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+  - ordernumber: 6AG1214-1AG40-4XB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+  - ordernumber: 6AG1214-1AG40-5XB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+  - ordernumber: 6AG1214-1HG40-2XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1214-1HG40-4XB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+  - ordernumber: 6AG1214-1HG40-5XB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+  - ordernumber: 6AG2214-1AG40-1XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  aliases:
+  - siemens/siplus-s7-1200-cpu-1214-ac-dc-rly
+  - siemens/siplus-s7-1200-cpu-1214c-ac-dc-rly
+  - siemens/siplus-s7-1200-cpu-1214-dc-dc-dc
+  - siemens/siplus-s7-1200-cpu-1214c-dc-dc-dc
+  - siemens/siplus-s7-1200-cpu-1214-dc-dc-rly
+  - siemens/siplus-s7-1200-cpu-1214c-dc-dc-rly
+  - siemens/siplus-s7-1200-cpu-1214c-dc-dc-dc-rail
+- mark: CPU 1214FC DC/DC/DC
+  name: SIPLUS S7-1200 CPU 1214FC DC/DC/DC
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1214-1AF40-5XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1214-1HF40-5XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  aliases:
+  - siemens/siplus-s7-1200-cpu-1214fc-dc-dc-dc
+  - siemens/siplus-s7-1200-cpu-1214fc-dc-dc-rly
+- mark: CPU 1215 AC/DC/RLY
+  name: SIPLUS S7-1200 CPU 1215 AC/DC/RLY
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1215-1BG40-4XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1215-1BG40-5XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1215-1BG40-2XB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+  - ordernumber: 6AG1215-1AG40-2XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1215-1AG40-4XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1215-1HG40-2XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1215-1HG40-4XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1215-1HG40-5XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  - ordernumber: 6AG1215-1AG40-5XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  aliases:
+  - siemens/siplus-s7-1200-cpu-1215-ac-dc-rly
+  - siemens/siplus-s7-1200-cpu-1215c-ac-dc-rly
+  - siemens/siplus-s7-1200-cpu-1215-dc-dc-dc
+  - siemens/siplus-s7-1200-cpu-1215-dc-dc-rly
+  - siemens/siplus-s7-1200-cpu-1215c-dc-dc-dc
+- mark: CPU 1215FC DC/DC/DC
+  name: SIPLUS S7-1200 CPU 1215FC DC/DC/DC
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1215-1AF40-5XB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+  aliases:
+  - siemens/siplus-s7-1200-cpu-1215fc-dc-dc-dc

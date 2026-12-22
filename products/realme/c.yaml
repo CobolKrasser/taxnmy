@@ -50,6 +50,15 @@ aliases:
 - realme/c75x
 - realme/c85
 - realme/c3i
+- realme/c1
+- oppo/realme-c1
+- realme/realme-c1
+- realme/c2
+- oppo/realme-c2
+- realme/realme-c2
+- realme/c51
+- oppo/realme-c51
+- realme/realme-c51
 models:
 - mark: C01
   name: C01
@@ -325,3 +334,33 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/c85
+- mark: C1
+  name: C1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/c1
+  - oppo/realme-c1
+  - realme/realme-c1
+- mark: C2
+  name: C2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/c2
+  - oppo/realme-c2
+  - realme/realme-c2
+- mark: C51
+  name: C51
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/c51
+  - oppo/realme-c51
+  - realme/realme-c51

@@ -1,0 +1,29 @@
+key: lenovo/thinkbook-plus
+publisher: lenovo
+name: ThinkBook Plus
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+aliases:
+- lenovo/thinkbook-plus-g4-iru
+- lenovo/thinkbook-plus-g4-iru-bios
+- lenovo/thinkbook-plus-g6-rollable
+- lenovo/thinkbook-plus-g6-rollable-bios
+models:
+- mark: G4 IRU
+  name: ThinkBook Plus G4 IRU
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  aliases:
+  - lenovo/thinkbook-plus-g4-iru
+  - lenovo/thinkbook-plus-g4-iru-bios
+- mark: G6 Rollable
+  name: ThinkBook Plus G6 Rollable
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  aliases:
+  - lenovo/thinkbook-plus-g6-rollable
+  - lenovo/thinkbook-plus-g6-rollable-bios

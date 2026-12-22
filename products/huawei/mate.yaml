@@ -35,11 +35,8 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:huawei:mate_10
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:mate_10&resultsPerPage=1
-  - cpe: cpe:2.3:h:huawei:mate_10_pro
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:mate_10_pro&resultsPerPage=1
   aliases:
   - huawei/mate-10
-  - huawei/mate-10-pro
 - mark: 10 lite
   name: Mate 10 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -57,12 +54,8 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:huawei:mate_20
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:mate_20&resultsPerPage=1
-  - cpe: cpe:2.3:h:huawei:mate_20_pro
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:mate_20_pro&resultsPerPage=1
   aliases:
   - huawei/mate-20
-  - huawei/mate-20-pro
-  - huawei/mate-20-pro-ud
 - mark: 20 lite
   name: Mate 20 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -114,11 +107,8 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:huawei:mate_9
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:mate_9&resultsPerPage=1
-  - cpe: cpe:2.3:h:huawei:mate_9_pro
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:mate_9_pro&resultsPerPage=1
   aliases:
   - huawei/mate-9
-  - huawei/mate-9-pro
 - mark: 9 lite
   name: Mate 9 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -165,3 +155,37 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:mate_20_x&resultsPerPage=1
   aliases:
   - huawei/mate-20-x
+- mark: 10 Pro
+  name: Mate 10 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:mate_10_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:mate_10_pro&resultsPerPage=1
+  aliases:
+  - huawei/mate-10-pro
+- mark: 20 Pro
+  name: Mate 20 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:mate_20_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:mate_20_pro&resultsPerPage=1
+  aliases:
+  - huawei/mate-20-pro
+  - huawei/mate-20-pro-ud
+- mark: 9 Pro
+  name: Mate 9 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:mate_9_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:mate_9_pro&resultsPerPage=1
+  aliases:
+  - huawei/mate-9-pro

@@ -1,0 +1,347 @@
+key: dell/xps
+publisher: dell
+name: XPS
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+second_source: https://www.cve.org/CVERecord?id=CVE-2026-63693
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+aliases:
+- dell/xps-13-7390
+- dell/xps-13-9300
+- dell/xps-13-9305
+- dell/xps-13-9310
+- dell/xps-13-9310-2-in-1
+- dell/xps-13-9340
+- dell/xps-13-9350
+- dell/xps-13-9360
+- dell/xps-13-9365
+- dell/xps-13-9370
+- dell/xps-13-9380
+- dell/xps-14-9440
+- dell/xps-14-da14260
+- dell/xps-16-da16260
+- dell/xps-15-9510
+- dell/precision-5560
+- dell/xps-15-9520
+- dell/precision-5570
+- dell/xps-15-9530
+- dell/xps-16-9640
+- dell/xps-17-9700
+- dell/precision-5750
+- dell/xps-17-9710
+- dell/precision-5760
+- dell/xps-17-9720
+- dell/precision-5770
+- dell/xps-17-9730
+- dell/xps-8940
+- dell/xps-8950
+- dell/xps-8960
+- dell/xps-9315
+- dell/xps-13-9315
+- dell/xps-9320
+- dell/xps-13-plus-9320
+- dell/xps-googlebook
+models:
+- mark: 13 7390
+  name: XPS 13 7390
+  source: https://fwupd.org/lvfs/devices/com.dell.ueficbe49cca.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.ueficbe49cca.firmware
+  identifiers:
+  - lvfs: cbe49cca-492b-93e8-b0f4-f693501f271b
+    source: https://fwupd.org/lvfs/devices/com.dell.ueficbe49cca.firmware
+  - cpe: cpe:2.3:h:dell:xps_13_7390
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_13_7390&resultsPerPage=1
+  aliases:
+  - dell/xps-13-7390
+- mark: 13 9300
+  name: XPS 13 9300
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie8292593.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie8292593.firmware
+  identifiers:
+  - lvfs: e8292593-e66e-4878-b051-f152535ab130
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie8292593.firmware
+  - cpe: cpe:2.3:h:dell:xps_13_9300
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_13_9300&resultsPerPage=1
+  aliases:
+  - dell/xps-13-9300
+- mark: 13 9305
+  name: XPS 13 9305
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi3b159f6e.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi3b159f6e.firmware
+  identifiers:
+  - lvfs: 3b159f6e-2c39-458b-9928-32aa3c68a0ab
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi3b159f6e.firmware
+  aliases:
+  - dell/xps-13-9305
+- mark: 13 9310
+  name: XPS 13 9310
+  source: https://fwupd.org/lvfs/devices/com.dell.ueficfb08d7c.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.ueficfb08d7c.firmware
+  identifiers:
+  - lvfs: cfb08d7c-8d3d-41b1-846b-48f634dfac9d
+    source: https://fwupd.org/lvfs/devices/com.dell.ueficfb08d7c.firmware
+  - lvfs: ecfae66b-98c3-443c-9b48-4627200c75b7
+    source: https://fwupd.org/lvfs/devices/com.dell.XPS9310R.firmware
+  - cpe: cpe:2.3:h:dell:xps_13_9310
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_13_9310&resultsPerPage=1
+  aliases:
+  - dell/xps-13-9310
+- mark: 13 9310 2-in-1
+  name: XPS 13 9310 2-in-1
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia472a89c.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia472a89c.firmware
+  identifiers:
+  - lvfs: a472a89c-42ab-c171-228e-e182e424af76
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia472a89c.firmware
+  - cpe: cpe:2.3:h:dell:xps_13_9310_2-in-1
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_13_9310_2-in-1&resultsPerPage=1
+  aliases:
+  - dell/xps-13-9310-2-in-1
+- mark: 13 9340
+  name: XPS 13 9340
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi8f419732.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8f419732.firmware
+  identifiers:
+  - lvfs: 8f419732-4d5f-4272-bc98-ba1ec49a7e44
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8f419732.firmware
+  - cpe: cpe:2.3:h:dell:xps_13_9340
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_13_9340&resultsPerPage=1
+  aliases:
+  - dell/xps-13-9340
+- mark: 13 9350
+  name: XPS 13 9350
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi33773727.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi33773727.firmware
+  identifiers:
+  - lvfs: 33773727-8ee7-4d81-9fa0-57e8d889e1fa
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi33773727.firmware
+  - lvfs: 1a99170e-ad92-46c1-a8bb-d1e221fd7537
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1a99170e.firmware
+  - cpe: cpe:2.3:h:dell:xps_13_9350
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_13_9350&resultsPerPage=1
+  aliases:
+  - dell/xps-13-9350
+- mark: 13 9360
+  name: XPS 13 9360
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi48af7d21.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi48af7d21.firmware
+  identifiers:
+  - lvfs: 48af7d21-3145-4f5e-b1b4-c8fc67b6e646
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi48af7d21.firmware
+  - lvfs: 5ffdbc0d-f340-441c-a803-8439c8c0ae10
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5ffdbc0d.firmware
+  - cpe: cpe:2.3:h:dell:xps_13_9360
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_13_9360&resultsPerPage=1
+  aliases:
+  - dell/xps-13-9360
+- mark: 13 9365
+  name: XPS 13 9365
+  source: https://fwupd.org/lvfs/devices/com.dell.uefid636245a.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid636245a.firmware
+  identifiers:
+  - lvfs: d636245a-c31b-4454-b9a5-9893c6e6f6cc
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid636245a.firmware
+  - cpe: cpe:2.3:h:dell:xps_13_9365
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_13_9365&resultsPerPage=1
+  aliases:
+  - dell/xps-13-9365
+- mark: 13 9370
+  name: XPS 13 9370
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi7ceaf7a8.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7ceaf7a8.firmware
+  identifiers:
+  - lvfs: 7ceaf7a8-0611-4480-9e30-64d8de420c7c
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7ceaf7a8.firmware
+  - cpe: cpe:2.3:h:dell:xps_13_9370
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_13_9370&resultsPerPage=1
+  aliases:
+  - dell/xps-13-9370
+- mark: 13 9380
+  name: XPS 13 9380
+  source: https://fwupd.org/lvfs/devices/com.dell.uefice945437.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefice945437.firmware
+  identifiers:
+  - lvfs: ce945437-7358-49f1-95d8-6b694a10a755
+    source: https://fwupd.org/lvfs/devices/com.dell.uefice945437.firmware
+  - cpe: cpe:2.3:h:dell:xps_13_9380
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_13_9380&resultsPerPage=1
+  aliases:
+  - dell/xps-13-9380
+- mark: 14 9440
+  name: XPS 14 9440
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/xps-14-9440
+- mark: 14 DA14260
+  name: XPS 14 DA14260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi2c1b48e9.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi2c1b48e9.firmware
+  identifiers:
+  - lvfs: 2c1b48e9-b12c-4cc3-a00b-2ab01b08e229
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi2c1b48e9.firmware
+  aliases:
+  - dell/xps-14-da14260
+  - dell/xps-16-da16260
+- mark: 15 9510
+  name: XPS 15 9510
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi6e106831.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6e106831.firmware
+  identifiers:
+  - lvfs: 6e106831-11dd-4c1b-b22b-526d6f78683c
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6e106831.firmware
+  - cpe: cpe:2.3:h:dell:xps_15_9510
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_15_9510&resultsPerPage=1
+  aliases:
+  - dell/xps-15-9510
+  - dell/precision-5560
+- mark: 15 9520
+  name: XPS 15 9520
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi398c4c37.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi398c4c37.firmware
+  identifiers:
+  - lvfs: 398c4c37-8057-4fe2-acaa-c567937c61b8
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi398c4c37.firmware
+  - cpe: cpe:2.3:h:dell:xps_15_9520
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_15_9520&resultsPerPage=1
+  aliases:
+  - dell/xps-15-9520
+  - dell/precision-5570
+- mark: 15 9530
+  name: XPS 15 9530
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/xps-15-9530
+- mark: 16 9640
+  name: XPS 16 9640
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/xps-16-9640
+- mark: 17 9700
+  name: XPS 17 9700
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi7d606caf.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7d606caf.firmware
+  identifiers:
+  - lvfs: 7d606caf-92d8-47ad-9400-77ec5326af68
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7d606caf.firmware
+  - cpe: cpe:2.3:h:dell:xps_17_9700
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_17_9700&resultsPerPage=1
+  aliases:
+  - dell/xps-17-9700
+  - dell/precision-5750
+- mark: 17 9710
+  name: XPS 17 9710
+  source: https://fwupd.org/lvfs/devices/com.dell.uefif9241bf7.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefif9241bf7.firmware
+  identifiers:
+  - lvfs: f9241bf7-b0a8-4f8b-a224-a7dfbf35cb35
+    source: https://fwupd.org/lvfs/devices/com.dell.uefif9241bf7.firmware
+  - cpe: cpe:2.3:h:dell:xps_17_9710
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_17_9710&resultsPerPage=1
+  aliases:
+  - dell/xps-17-9710
+  - dell/precision-5760
+- mark: 17 9720
+  name: XPS 17 9720
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia888c891.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia888c891.firmware
+  identifiers:
+  - lvfs: a888c891-9ebf-4e33-8957-3794273defe4
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia888c891.firmware
+  - lvfs: aaaaa926-2a88-4bd6-a8f7-8d3ee5100083
+    source: https://fwupd.org/lvfs/devices/com.dell.uefiaaaaa926.firmware
+  - cpe: cpe:2.3:h:dell:xps_17_9720
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_17_9720&resultsPerPage=1
+  aliases:
+  - dell/xps-17-9720
+  - dell/precision-5770
+- mark: 17 9730
+  name: XPS 17 9730
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/xps-17-9730
+- mark: '8940'
+  name: XPS 8940
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi3794279e.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi3794279e.firmware
+  identifiers:
+  - lvfs: 3794279e-71d0-43ae-b961-5d59cbc2b5f9
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi3794279e.firmware
+  - cpe: cpe:2.3:h:dell:xps_8940
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_8940&resultsPerPage=1
+  aliases:
+  - dell/xps-8940
+- mark: '8950'
+  name: XPS 8950
+  source: https://www.cve.org/CVERecord?id=CVE-2026-63693
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-63693
+  aliases:
+  - dell/xps-8950
+- mark: '8960'
+  name: XPS 8960
+  source: https://www.cve.org/CVERecord?id=CVE-2026-63693
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-63693
+  aliases:
+  - dell/xps-8960
+- mark: '9315'
+  name: XPS 9315
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi53f6a2fd.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi53f6a2fd.firmware
+  identifiers:
+  - lvfs: 53f6a2fd-7a41-42a2-a94d-6ccf712caf60
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi53f6a2fd.firmware
+  aliases:
+  - dell/xps-9315
+  - dell/xps-13-9315
+- mark: '9320'
+  name: XPS 9320
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi7f75c71e.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7f75c71e.firmware
+  identifiers:
+  - lvfs: 7f75c71e-0387-4b2a-9ed1-982a33080b09
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi7f75c71e.firmware
+  - lvfs: 8b8c05a5-31bc-5fa4-9624-24b13f8f6043
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi8b8c05a5.firmware
+  - cpe: cpe:2.3:h:dell:xps_9320
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:xps_9320&resultsPerPage=1
+  aliases:
+  - dell/xps-9320
+  - dell/xps-13-plus-9320
+- mark: Googlebook
+  name: XPS Googlebook
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dell/xps-googlebook

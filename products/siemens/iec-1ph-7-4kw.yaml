@@ -1,0 +1,62 @@
+key: siemens/iec-1ph-7-4kw
+publisher: siemens
+name: IEC 1Ph 7.4kW
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/iec-1ph-7-4kw-child-socket
+- siemens/iec-1ph-7-4kw-parent-cable-7m
+- siemens/iec-1ph-7-4kw-parent-socket
+- siemens/iec-1ph-7-4kw-child-socket-shutter
+- siemens/iec-1ph-7-4kw-parent-cable-7m-incl-sim
+- siemens/iec-1ph-7-4kw-parent-socket-incl-sim
+- siemens/iec-1ph-7-4kw-parent-socket-shutter
+- siemens/iec-1ph-7-4kw-parent-socket-shutter-sim
+models:
+- mark: Child socket
+  name: IEC 1Ph 7.4kW Child socket
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 8EM1310-2EH04-0GA0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
+  - ordernumber: 8EM1310-2EN04-0GA0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
+  aliases:
+  - siemens/iec-1ph-7-4kw-child-socket
+  - siemens/iec-1ph-7-4kw-child-socket-shutter
+- mark: Parent cable 7m
+  name: IEC 1Ph 7.4kW Parent cable 7m
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 8EM1310-2EJ04-3GA1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
+  - ordernumber: 8EM1310-2EJ04-3GA2
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
+  aliases:
+  - siemens/iec-1ph-7-4kw-parent-cable-7m
+  - siemens/iec-1ph-7-4kw-parent-cable-7m-incl-sim
+- mark: Parent socket
+  name: IEC 1Ph 7.4kW Parent socket
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 8EM1310-2EH04-3GA1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
+  - ordernumber: 8EM1310-2EH04-3GA2
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
+  - ordernumber: 8EM1310-2EN04-3GA1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
+  - ordernumber: 8EM1310-2EN04-3GA2
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
+  aliases:
+  - siemens/iec-1ph-7-4kw-parent-socket
+  - siemens/iec-1ph-7-4kw-parent-socket-incl-sim
+  - siemens/iec-1ph-7-4kw-parent-socket-shutter
+  - siemens/iec-1ph-7-4kw-parent-socket-shutter-sim

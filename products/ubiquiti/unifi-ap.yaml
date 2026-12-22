@@ -5,4 +5,68 @@ kind: device
 source: https://openwrt.org/toh/ubiquiti/unifi_ap
 versions:
   source: https://openwrt.org/toh/ubiquiti/unifi_ap
-aliases: []
+aliases:
+- ubiquiti/unifi-ap-ac
+- ubiquiti/unifi-ap-ac-lite
+- ubiquiti/unifi-ap-ac-lr
+- ubiquiti/unifi-ap-ac-pro
+- ubiquiti/unifi-ap-outdoor
+- ubiquiti/unifi-ap-outdoor-plus
+- ubiquiti/unifi-ap-pro
+models:
+- mark: 1st gen
+  name: UniFi AP (1st gen)
+  source: https://openwrt.org/toh/ubiquiti/unifi_ap
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/unifi_ap
+- mark: AC
+  name: UniFi AP AC
+  source: https://openwrt.org/toh/ubiquiti/unifiac
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/ubiquiti/unifiac
+  aliases:
+  - ubiquiti/unifi-ap-ac
+- mark: AC Lite
+  name: UniFi AP AC Lite
+  source: https://openwrt.org/toh/ubiquiti/unifiac
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/unifiac
+  aliases:
+  - ubiquiti/unifi-ap-ac-lite
+- mark: AC LR
+  name: UniFi AP AC LR
+  source: https://openwrt.org/toh/ubiquiti/unifiac
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/unifiac
+  aliases:
+  - ubiquiti/unifi-ap-ac-lr
+- mark: AC PRO
+  name: UniFi AP AC PRO
+  source: https://openwrt.org/toh/ubiquiti/unifiac
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/unifiac
+  aliases:
+  - ubiquiti/unifi-ap-ac-pro
+- mark: Outdoor
+  name: UniFi AP Outdoor
+  source: https://openwrt.org/toh/ubiquiti/unifi_ap_outdoor_swx-m2
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/ubiquiti/unifi_ap_outdoor_swx-m2
+  aliases:
+  - ubiquiti/unifi-ap-outdoor
+- mark: Outdoor Plus
+  name: UniFi AP Outdoor Plus
+  source: https://openwrt.org/toh/ubiquiti/unifi_outdoorplus
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/unifi_outdoorplus
+  aliases:
+  - ubiquiti/unifi-ap-outdoor-plus
+- mark: PRO
+  name: UniFi AP PRO
+  source: https://openwrt.org/toh/ubiquiti/unifi_ap_pro
+  versions:
+    source: https://openwrt.org/toh/ubiquiti/unifi_ap_pro
+  aliases:
+  - ubiquiti/unifi-ap-pro

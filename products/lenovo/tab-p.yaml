@@ -1,0 +1,94 @@
+key: lenovo/tab-p
+publisher: lenovo
+name: Tab P
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lenovo/tab-p10
+- lenovo/tab-p11
+- lenovo/tab-p11-2nd-gen
+- lenovo/tab-p11-2nd-gen-tb350fu
+- lenovo/tab-p11-2nd-gen-tb350xu
+- lenovo/tab-p11-2nd-gen-tb350xu-tb350fu
+- lenovo/tab-p11-plus
+- lenovo/tab-p11-pro
+- lenovo/tab-p11-pro-2nd-gen
+- lenovo/tab-p12
+- lenovo/tab-p12-tb370fu
+- lenovo/tab-p12-tb370fu-tb372fu
+- lenovo/tab-p12-tb372fu
+- lenovo/tab-p12-pro
+models:
+- mark: P10
+  name: Tab P10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-p10
+- mark: P11
+  name: Tab P11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-p11
+- mark: P11 (2nd Gen)
+  name: Tab P11 (2nd Gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-p11-2nd-gen
+  - lenovo/tab-p11-2nd-gen-tb350fu
+  - lenovo/tab-p11-2nd-gen-tb350xu
+  - lenovo/tab-p11-2nd-gen-tb350xu-tb350fu
+- mark: P11 Plus
+  name: Tab P11 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-p11-plus
+- mark: P11 Pro
+  name: Tab P11 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-p11-pro
+- mark: P11 Pro (2nd Gen)
+  name: Tab P11 Pro (2nd Gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-p11-pro-2nd-gen
+- mark: P12
+  name: Tab P12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-p12
+  - lenovo/tab-p12-tb370fu
+  - lenovo/tab-p12-tb370fu-tb372fu
+  - lenovo/tab-p12-tb372fu
+- mark: P12 Pro
+  name: Tab P12 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-p12-pro

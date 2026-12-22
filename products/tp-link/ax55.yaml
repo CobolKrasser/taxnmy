@@ -6,4 +6,32 @@ source: https://openwrt.org/toh/tp-link/archer_ax55_v1
 versions:
   assumed: true
   listed: https://openwrt.org/toh/tp-link/archer_ax55_v1
-aliases: []
+aliases:
+- tp-link/ax55-pro
+- tp-link/ax55-v4
+- tp-link/archer-ax55-v4
+- tp-link/ax55-v4-6
+models:
+- mark: 1st gen
+  name: AX55 (1st gen)
+  source: https://openwrt.org/toh/tp-link/archer_ax55_v1
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/archer_ax55_v1
+- mark: Pro
+  name: AX55 Pro
+  source: https://openwrt.org/toh/tp-link/archer_ax55_v1
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/archer_ax55_v1
+  aliases:
+  - tp-link/ax55-pro
+- mark: v4
+  name: AX55 v4
+  source: https://www.cve.org/CVERecord?id=CVE-2025-15608
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-15608
+  aliases:
+  - tp-link/ax55-v4
+  - tp-link/archer-ax55-v4
+  - tp-link/ax55-v4-6

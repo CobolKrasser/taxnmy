@@ -1,0 +1,130 @@
+key: xunlong/orange-pi
+publisher: xunlong
+name: Orange Pi
+kind: device
+source: https://openwrt.org/toh/xunlong/orange_pi_r1_plus
+second_source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orange_pi_2
+versions:
+  source: https://openwrt.org/toh/xunlong/orange_pi_r1_plus
+aliases:
+- xunlong/orange-pi-2
+- xunlong/orange-pi-one
+- xunlong/orange-pi-one-plus
+- xunlong/orange-pi-pc
+- xunlong/orange-pi-pc-plus
+- xunlong/orange-pi-pc2
+- xunlong/orange-pi-plus
+- xunlong/orange-pi-r1
+- xunlong/orange-pi-r1-plus
+- xunlong/orange-pi-r1-plus-lts
+- xunlong/orange-pi-zero
+- xunlong/orange-pi-zero-2w
+- xunlong/orange-pi-zero-plus
+- xunlong/orange-pi-zero2
+- xunlong/orange-pi-zero3
+models:
+- mark: '2'
+  name: Orange Pi 2
+  source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orange_pi_2
+  versions:
+    source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orange_pi_2
+  aliases:
+  - xunlong/orange-pi-2
+- mark: One
+  name: Orange Pi One
+  source: https://openwrt.org/toh/xunlong/orange_pi_one
+  versions:
+    source: https://openwrt.org/toh/xunlong/orange_pi_one
+  aliases:
+  - xunlong/orange-pi-one
+- mark: One Plus
+  name: Orange Pi One Plus
+  source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orange_pi_one_plus
+  versions:
+    source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orange_pi_one_plus
+  aliases:
+  - xunlong/orange-pi-one-plus
+- mark: PC
+  name: Orange Pi PC
+  source: https://openwrt.org/toh/xunlong/orange_pi_pc
+  versions:
+    source: https://openwrt.org/toh/xunlong/orange_pi_pc
+  aliases:
+  - xunlong/orange-pi-pc
+- mark: PC Plus
+  name: Orange Pi PC Plus
+  source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orange_pi_pc_plus
+  versions:
+    source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orange_pi_pc_plus
+  aliases:
+  - xunlong/orange-pi-pc-plus
+- mark: PC2
+  name: Orange Pi PC2
+  source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orange_pi_pc2
+  versions:
+    source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orange_pi_pc2
+  aliases:
+  - xunlong/orange-pi-pc2
+- mark: Plus
+  name: Orange Pi Plus
+  source: https://openwrt.org/toh/xunlong/orange_pi_plus
+  versions:
+    source: https://openwrt.org/toh/xunlong/orange_pi_plus
+  aliases:
+  - xunlong/orange-pi-plus
+- mark: R1
+  name: Orange Pi R1
+  source: https://openwrt.org/toh/xunlong/orange_pi_r1
+  versions:
+    source: https://openwrt.org/toh/xunlong/orange_pi_r1
+  aliases:
+  - xunlong/orange-pi-r1
+- mark: R1 Plus
+  name: Orange Pi R1 Plus
+  source: https://openwrt.org/toh/xunlong/orange_pi_r1_plus
+  versions:
+    source: https://openwrt.org/toh/xunlong/orange_pi_r1_plus
+  aliases:
+  - xunlong/orange-pi-r1-plus
+- mark: R1 Plus LTS
+  name: Orange Pi R1 Plus LTS
+  source: https://openwrt.org/toh/xunlong/orange_pi_r1_plus
+  versions:
+    source: https://openwrt.org/toh/xunlong/orange_pi_r1_plus
+  aliases:
+  - xunlong/orange-pi-r1-plus-lts
+- mark: Zero
+  name: Orange Pi Zero
+  source: https://openwrt.org/toh/xunlong/orange_pi_zero
+  versions:
+    source: https://openwrt.org/toh/xunlong/orange_pi_zero
+  aliases:
+  - xunlong/orange-pi-zero
+- mark: Zero 2W
+  name: Orange Pi Zero 2W
+  source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orangepi_zero_2w
+  versions:
+    source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orangepi_zero_2w
+  aliases:
+  - xunlong/orange-pi-zero-2w
+- mark: Zero Plus
+  name: Orange Pi Zero Plus
+  source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orange_pi_zero_plus
+  versions:
+    source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orange_pi_zero_plus
+  aliases:
+  - xunlong/orange-pi-zero-plus
+- mark: Zero2
+  name: Orange Pi Zero2
+  source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orangepi_zero2
+  versions:
+    source: https://openwrt.org/toh/hwdata/xunlong/xunlong_orangepi_zero2
+  aliases:
+  - xunlong/orange-pi-zero2
+- mark: Zero3
+  name: Orange Pi Zero3
+  source: https://openwrt.org/toh/xunlong/orange_pi_zero_3
+  versions:
+    source: https://openwrt.org/toh/xunlong/orange_pi_zero_3
+  aliases:
+  - xunlong/orange-pi-zero3

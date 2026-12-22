@@ -8,4 +8,25 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:sick:ftmg
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sick:ftmg&resultsPerPage=1
-aliases: []
+- ordernumber: '1100214'
+  source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0004.json
+- ordernumber: '1100215'
+  source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0004.json
+- ordernumber: '1100216'
+  source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0004.json
+- ordernumber: '1122524'
+  source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0004.json
+- ordernumber: '1122526'
+  source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0004.json
+- ordernumber: '1120114'
+  source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0004.json
+- ordernumber: '1120116'
+  source: https://www.sick.com/.well-known/csaf/white/2023/sca-2023-0004.json
+aliases:
+- sick/ftmg-esd15axx-air-flow-sensor
+- sick/ftmg-esd20axx-air-flow-sensor
+- sick/ftmg-esd25axx-air-flow-sensor
+- sick/ftmg-esn40sxx-air-flow-sensor
+- sick/ftmg-esn50sxx-air-flow-sensor
+- sick/ftmg-esr40sxx-air-flow-sensor
+- sick/ftmg-esr50sxx-air-flow-sensor

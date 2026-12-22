@@ -1,0 +1,50 @@
+key: schneider-electric/acti9-smartlink
+publisher: schneider-electric
+name: Acti9 Smartlink
+kind: device
+source: https://www.se.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+aliases:
+- schneider-electric/acti9-smartlink-el-b
+- schneider-electric/acti9-smartlink-ip
+- schneider-electric/acti9-smartlink-si-b
+- schneider-electric/acti9-smartlink-si-d
+models:
+- mark: EL B
+  name: Acti9 Smartlink EL B
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:acti9_smartlink_el_b
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:acti9_smartlink_el_b&resultsPerPage=1
+  aliases:
+  - schneider-electric/acti9-smartlink-el-b
+- mark: IP
+  name: Acti9 Smartlink IP
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/acti9-smartlink-ip
+- mark: SI B
+  name: Acti9 Smartlink SI B
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:acti9_smartlink_si_b
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:acti9_smartlink_si_b&resultsPerPage=1
+  aliases:
+  - schneider-electric/acti9-smartlink-si-b
+- mark: SI D
+  name: Acti9 Smartlink SI D
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:acti9_smartlink_si_d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:acti9_smartlink_si_d&resultsPerPage=1
+  aliases:
+  - schneider-electric/acti9-smartlink-si-d

@@ -8,4 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:yokogawa:centum_vp
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:yokogawa:centum_vp&resultsPerPage=1
-aliases: []
+- cpe: cpe:2.3:h:yokogawa:centum_vp_entry_class
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:yokogawa:centum_vp_entry_class&resultsPerPage=1
+aliases:
+- yokogawa/centum-vp-entry
+- yokogawa/centum-vp-entry-class

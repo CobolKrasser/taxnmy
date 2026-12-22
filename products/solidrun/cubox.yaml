@@ -1,0 +1,50 @@
+key: solidrun/cubox
+publisher: solidrun
+name: CuBox
+kind: device
+source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i1
+second_source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i2
+versions:
+  source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i1
+aliases:
+- solidrun/cubox-i1
+- solidrun/cubox-i2
+- solidrun/cubox-i2ex
+- solidrun/cubox-i4pro
+- solidrun/cubox-i4x4
+models:
+- mark: i1
+  name: CuBox i1
+  source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i1
+  versions:
+    source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i1
+  aliases:
+  - solidrun/cubox-i1
+- mark: i2
+  name: CuBox i2
+  source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i2
+  versions:
+    source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i2
+  aliases:
+  - solidrun/cubox-i2
+- mark: i2eX
+  name: CuBox i2eX
+  source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i2ex
+  versions:
+    source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i2ex
+  aliases:
+  - solidrun/cubox-i2ex
+- mark: i4Pro
+  name: CuBox i4Pro
+  source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i4pro
+  versions:
+    source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i4pro
+  aliases:
+  - solidrun/cubox-i4pro
+- mark: i4x4
+  name: CuBox i4x4
+  source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i4x4
+  versions:
+    source: https://openwrt.org/toh/hwdata/solidrun/solidrun_cubox_i4x4
+  aliases:
+  - solidrun/cubox-i4x4

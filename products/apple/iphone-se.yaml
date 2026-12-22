@@ -1,0 +1,44 @@
+key: apple/iphone-se
+publisher: apple
+name: iPhone SE
+kind: device
+source: https://endoflife.date/iphone
+versions:
+  source: https://endoflife.date/iphone
+aliases:
+- apple/iphone-se-1st-generation
+- apple/iphone-se-2nd-generation
+- apple/iphone-se-3rd-generation
+models:
+- mark: (1st generation)
+  name: iPhone SE (1st generation)
+  source: https://endoflife.date/iphone
+  versions:
+    source: https://endoflife.date/iphone
+  identifiers:
+  - cpe: cpe:2.3:h:apple:iphone_se_\(1st_generation\)
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_se_\(1st_generation\)&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/iphone
+  aliases:
+  - apple/iphone-se-1st-generation
+- mark: (2nd generation)
+  name: iPhone SE (2nd generation)
+  source: https://endoflife.date/iphone
+  versions:
+    source: https://endoflife.date/iphone
+  identifiers:
+  - cpe: cpe:2.3:h:apple:iphone_se_\(2nd_generation\)
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_se_\(2nd_generation\)&resultsPerPage=1
+  aliases:
+  - apple/iphone-se-2nd-generation
+- mark: (3rd generation)
+  name: iPhone SE (3rd generation)
+  source: https://endoflife.date/iphone
+  versions:
+    source: https://endoflife.date/iphone
+  identifiers:
+  - cpe: cpe:2.3:h:apple:iphone_se_\(3rd_generation\)
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_se_\(3rd_generation\)&resultsPerPage=1
+  aliases:
+  - apple/iphone-se-3rd-generation

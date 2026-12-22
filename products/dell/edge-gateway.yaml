@@ -1,0 +1,68 @@
+key: dell/edge-gateway
+publisher: dell
+name: Edge Gateway
+kind: device
+source: https://fwupd.org/lvfs/devices/com.dell.uefi21f94926.firmware
+second_source: https://fwupd.org/lvfs/devices/com.dell.uefi80a2f406.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi21f94926.firmware
+aliases:
+- dell/edge-gateway-3000
+- dell/edge-gateway-3001
+- dell/edge-gateway-3002
+- dell/edge-gateway-3003
+- dell/edge-gateway-3200
+- dell/edge-gateway-5000
+- dell/edge-gateway-5100
+- dell/edge-gateway-5200
+models:
+- mark: '3000'
+  name: Edge Gateway 3000
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi21f94926.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi21f94926.firmware
+  identifiers:
+  - lvfs: 21f94926-ce92-421c-b275-84392db26185
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi21f94926.firmware
+  - cpe: cpe:2.3:h:dell:edge_gateway_3000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:edge_gateway_3000&resultsPerPage=1
+  aliases:
+  - dell/edge-gateway-3000
+  - dell/edge-gateway-3001
+  - dell/edge-gateway-3002
+  - dell/edge-gateway-3003
+- mark: '3200'
+  name: Edge Gateway 3200
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi80a2f406.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi80a2f406.firmware
+  identifiers:
+  - lvfs: 80a2f406-fd10-4734-b752-c987ba23747b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi80a2f406.firmware
+  - cpe: cpe:2.3:h:dell:edge_gateway_3200
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:edge_gateway_3200&resultsPerPage=1
+  aliases:
+  - dell/edge-gateway-3200
+- mark: '5000'
+  name: Edge Gateway 5000
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie0f614ed.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie0f614ed.firmware
+  identifiers:
+  - lvfs: e0f614ed-fb82-467a-a34e-71172cc07e4d
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie0f614ed.firmware
+  - cpe: cpe:2.3:h:dell:edge_gateway_5000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:edge_gateway_5000&resultsPerPage=1
+  aliases:
+  - dell/edge-gateway-5000
+  - dell/edge-gateway-5100
+- mark: '5200'
+  name: Edge Gateway 5200
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi963b673e.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi963b673e.firmware
+  identifiers:
+  - cpe: cpe:2.3:h:dell:edge_gateway_5200
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:edge_gateway_5200&resultsPerPage=1
+  aliases:
+  - dell/edge-gateway-5200

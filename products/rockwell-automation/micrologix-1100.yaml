@@ -5,7 +5,50 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-identifiers:
-- cpe: cpe:2.3:h:rockwellautomation:micrologix_1100
-  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:micrologix_1100&resultsPerPage=1
-aliases: []
+aliases:
+- rockwell-automation/micrologix-1100-controller-1763-l16awa-series-a
+- rockwell-automation/1763-l16awa-series-a-and-b
+- rockwell-automation/1763-l16bbb-series-a-and-b
+- rockwell-automation/1763-l16bwa-series-a-and-b
+- rockwell-automation/1763-l16dwd-series-a-and-b
+- rockwell-automation/micrologix-1100-controller
+- rockwell-automation/micrologix-1100-controller-1763-l16awa-series-b
+- rockwell-automation/micrologix-1100-controller-1763-l16bbb-series-a
+- rockwell-automation/micrologix-1100-controller-1763-l16bbb-series-b
+- rockwell-automation/micrologix-1100-controller-1763-l16bwa-series-a
+- rockwell-automation/micrologix-1100-controller-1763-l16bwa-series-b
+- rockwell-automation/micrologix-1100-controller-1763-l16dwd-series-a
+- rockwell-automation/micrologix-1100-controller-1763-l16dwd-series-b
+- rockwell-automation/micrologix-1100-plc-series-a-b
+- rockwell/micrologix-1100-plc-series-a-b
+models:
+- mark: 1st gen
+  name: MicroLogix 1100 (1st gen)
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:micrologix_1100
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:micrologix_1100&resultsPerPage=1
+  aliases:
+  - rockwell-automation/1763-l16awa-series-a-and-b
+  - rockwell-automation/1763-l16bbb-series-a-and-b
+  - rockwell-automation/1763-l16bwa-series-a-and-b
+  - rockwell-automation/1763-l16dwd-series-a-and-b
+  - rockwell-automation/micrologix-1100-controller
+  - rockwell-automation/micrologix-1100-controller-1763-l16awa-series-b
+  - rockwell-automation/micrologix-1100-controller-1763-l16bbb-series-b
+  - rockwell-automation/micrologix-1100-controller-1763-l16bwa-series-b
+  - rockwell-automation/micrologix-1100-controller-1763-l16dwd-series-b
+  - rockwell-automation/micrologix-1100-plc-series-a-b
+  - rockwell/micrologix-1100-plc-series-a-b
+- mark: controller 1763-L16AWA Series A
+  name: MicroLogix 1100 controller 1763-L16AWA Series A
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/micrologix-1100-controller-1763-l16awa-series-a
+  - rockwell-automation/micrologix-1100-controller-1763-l16bbb-series-a
+  - rockwell-automation/micrologix-1100-controller-1763-l16bwa-series-a
+  - rockwell-automation/micrologix-1100-controller-1763-l16dwd-series-a

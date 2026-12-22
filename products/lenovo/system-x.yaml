@@ -1,0 +1,25 @@
+key: lenovo/system-x
+publisher: lenovo
+name: System x
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-11679
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-11679
+aliases:
+- lenovo/system-x3550-m5
+- lenovo/system-x3560-m5
+models:
+- mark: x3550 M5
+  name: System x3550 M5
+  source: https://www.cve.org/CVERecord?id=CVE-2024-11679
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-11679
+  aliases:
+  - lenovo/system-x3550-m5
+- mark: x3560 M5
+  name: System x3560 M5
+  source: https://www.cve.org/CVERecord?id=CVE-2024-11679
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-11679
+  aliases:
+  - lenovo/system-x3560-m5

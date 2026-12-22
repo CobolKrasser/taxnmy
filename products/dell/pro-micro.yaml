@@ -1,0 +1,31 @@
+key: dell/pro-micro
+publisher: dell
+name: Pro Micro
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+second_source: https://fwupd.org/lvfs/devices/com.dell.uefie20352a4.firmware
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+aliases:
+- dell/pro-micro-plus-qbm1250
+- dell/pro-micro-plus-qbm1250-pro-micro-qcm1250
+- dell/pro-micro-thin-client-q9m1260
+models:
+- mark: Plus QBM1250
+  name: Pro Micro Plus QBM1250
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/pro-micro-plus-qbm1250
+  - dell/pro-micro-plus-qbm1250-pro-micro-qcm1250
+- mark: Thin Client Q9M1260
+  name: Pro Micro Thin Client Q9M1260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie20352a4.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie20352a4.firmware
+  identifiers:
+  - lvfs: e20352a4-a11a-4b46-add9-cecbc8824559
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie20352a4.firmware
+  aliases:
+  - dell/pro-micro-thin-client-q9m1260

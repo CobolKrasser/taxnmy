@@ -21,8 +21,8 @@ aliases:
 - infinix/zero-x
 - infinix/zero8
 - infinix/zero-6-pro
-- infinix/zero-x-neo
 - infinix/zero-x-pro
+- infinix/zero-x-neo
 models:
 - mark: '2'
   name: Zero 2
@@ -121,7 +121,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/zero-x
-  - infinix/zero-x-neo
   - infinix/zero-x-pro
 - mark: ZERO8
   name: ZERO8
@@ -131,3 +130,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/zero8
+- mark: X NEO
+  name: ZERO X NEO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/zero-x-neo

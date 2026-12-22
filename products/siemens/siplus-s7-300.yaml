@@ -1,0 +1,76 @@
+key: siemens/siplus-s7-300
+publisher: siemens
+name: SIPLUS S7-300
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/siplus-s7-300-cpu-314c-2-pn-dp
+- siemens/siplus-s7-300-cpu-314c-2-pn-dp-6ag1314-6eh04-7ab0
+- siemens/siplus-s7-300-cpu-315-2-pn-dp
+- siemens/siplus-s7-300-cpu-315-2-pn-dp-6ag1315-2eh14-7ab0
+- siemens/siplus-s7-300-cpu-315f-2-pn-dp
+- siemens/siplus-s7-300-cpu-315f-2-pn-dp-6ag1315-2fj14-2ab0
+- siemens/siplus-s7-300-cpu-317-2-pn-dp
+- siemens/siplus-s7-300-cpu-317-2-pn-dp-6ag1317-2ek14-7ab0
+- siemens/siplus-s7-300-cpu-317f-2-pn-dp
+- siemens/siplus-s7-300-cpu-317f-2-pn-dp-6ag1317-2fk14-2ab0
+models:
+- mark: CPU 314C-2 PN/DP
+  name: SIPLUS S7-300 CPU 314C-2 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1314-6EH04-7AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/siplus-s7-300-cpu-314c-2-pn-dp
+  - siemens/siplus-s7-300-cpu-314c-2-pn-dp-6ag1314-6eh04-7ab0
+- mark: CPU 315-2 PN/DP
+  name: SIPLUS S7-300 CPU 315-2 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1315-2EH14-7AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  - cpe: cpe:2.3:h:siemens:siplus_s7-300_cpu_315-2_pn\/dp
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:siplus_s7-300_cpu_315-2_pn\/dp&resultsPerPage=1
+  aliases:
+  - siemens/siplus-s7-300-cpu-315-2-pn-dp
+  - siemens/siplus-s7-300-cpu-315-2-pn-dp-6ag1315-2eh14-7ab0
+- mark: CPU 315F-2 PN/DP
+  name: SIPLUS S7-300 CPU 315F-2 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1315-2FJ14-2AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/siplus-s7-300-cpu-315f-2-pn-dp
+  - siemens/siplus-s7-300-cpu-315f-2-pn-dp-6ag1315-2fj14-2ab0
+- mark: CPU 317-2 PN/DP
+  name: SIPLUS S7-300 CPU 317-2 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1317-2EK14-7AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/siplus-s7-300-cpu-317-2-pn-dp
+  - siemens/siplus-s7-300-cpu-317-2-pn-dp-6ag1317-2ek14-7ab0
+- mark: CPU 317F-2 PN/DP
+  name: SIPLUS S7-300 CPU 317F-2 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1317-2FK14-2AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/siplus-s7-300-cpu-317f-2-pn-dp
+  - siemens/siplus-s7-300-cpu-317f-2-pn-dp-6ag1317-2fk14-2ab0

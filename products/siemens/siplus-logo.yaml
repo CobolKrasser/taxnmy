@@ -1,0 +1,85 @@
+key: siemens/siplus-logo
+publisher: siemens
+name: SIPLUS LOGO
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/siplus-logo-12-24rce
+- siemens/siplus-logo-230rce
+- siemens/siplus-logo-24ce
+- siemens/siplus-logo-24rce
+- siemens/siplus-logo-12-24rceo
+- siemens/siplus-logo-230rceo
+- siemens/siplus-logo-24ceo
+- siemens/siplus-logo-24rceo
+models:
+- mark: '! 12/24RCE'
+  name: SIPLUS LOGO! 12/24RCE
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1052-1MD08-7BA1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-068-05.json
+  - ordernumber: 6AG1052-1MD08-7BA2
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-267056.json
+  - ordernumber: 6AG1052-2MD08-7BA1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-068-05.json
+  - ordernumber: 6AG1052-2MD08-7BA2
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-267056.json
+  aliases:
+  - siemens/siplus-logo-12-24rce
+  - siemens/siplus-logo-12-24rceo
+- mark: '! 230RCE'
+  name: SIPLUS LOGO! 230RCE
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1052-1FB08-7BA1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-068-05.json
+  - ordernumber: 6AG1052-1FB08-7BA2
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-267056.json
+  - ordernumber: 6AG1052-2FB08-7BA1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-068-05.json
+  - ordernumber: 6AG1052-2FB08-7BA2
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-267056.json
+  aliases:
+  - siemens/siplus-logo-230rce
+  - siemens/siplus-logo-230rceo
+- mark: '! 24CE'
+  name: SIPLUS LOGO! 24CE
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1052-1CC08-7BA1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-068-05.json
+  - ordernumber: 6AG1052-1CC08-7BA2
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-267056.json
+  - ordernumber: 6AG1052-2CC08-7BA1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-068-05.json
+  - ordernumber: 6AG1052-2CC08-7BA2
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-267056.json
+  aliases:
+  - siemens/siplus-logo-24ce
+  - siemens/siplus-logo-24ceo
+- mark: '! 24RCE'
+  name: SIPLUS LOGO! 24RCE
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AG1052-1HB08-7BA1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-068-05.json
+  - ordernumber: 6AG1052-1HB08-7BA2
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-267056.json
+  - ordernumber: 6AG1052-2HB08-7BA1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-068-05.json
+  - ordernumber: 6AG1052-2HB08-7BA2
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-267056.json
+  aliases:
+  - siemens/siplus-logo-24rce
+  - siemens/siplus-logo-24rceo

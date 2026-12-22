@@ -1,0 +1,76 @@
+key: schneider-electric/netbotz
+publisher: schneider-electric
+name: NetBotz
+kind: device
+source: https://www.se.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+aliases:
+- schneider-electric/netbotz-4-355
+- schneider-electric/netbotz-4-450
+- schneider-electric/netbotz-4-455
+- schneider-electric/netbotz-4-550
+- schneider-electric/netbotz-4-570
+- schneider-electric/netbotz-5-750
+- schneider-electric/netbotz-5-755
+- schneider-electric/netbotz-nbrk0250
+models:
+- mark: 4 - 355
+  name: NetBotz 4 - 355
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/netbotz-4-355
+- mark: 4 - 450
+  name: NetBotz 4 - 450
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/netbotz-4-450
+- mark: 4 - 455
+  name: NetBotz 4 - 455
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/netbotz-4-455
+- mark: 4 - 550
+  name: NetBotz 4 - 550
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/netbotz-4-550
+- mark: 4 - 570
+  name: NetBotz 4 - 570
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/netbotz-4-570
+- mark: 5 750
+  name: NetBotz 5 750
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/netbotz-5-750
+- mark: 5 755
+  name: NetBotz 5 755
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/netbotz-5-755
+- mark: NBRK0250
+  name: NetBotz NBRK0250
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:netbotz_nbrk0250
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:netbotz_nbrk0250&resultsPerPage=1
+  aliases:
+  - schneider-electric/netbotz-nbrk0250

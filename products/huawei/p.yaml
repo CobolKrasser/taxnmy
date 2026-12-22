@@ -44,11 +44,8 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:huawei:p10
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p10&resultsPerPage=1
-  - cpe: cpe:2.3:h:huawei:p10_plus
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p10_plus&resultsPerPage=1
   aliases:
   - huawei/p10
-  - huawei/p10-plus
 - mark: P10 lite
   name: P10 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -267,3 +264,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p30_pro&resultsPerPage=1
   aliases:
   - huawei/p30-pro
+- mark: P10 Plus
+  name: P10 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:p10_plus
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p10_plus&resultsPerPage=1
+  aliases:
+  - huawei/p10-plus

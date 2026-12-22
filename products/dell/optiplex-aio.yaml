@@ -1,0 +1,27 @@
+key: dell/optiplex-aio
+publisher: dell
+name: OptiPlex AIO
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+aliases:
+- dell/optiplex-aio-7410
+- dell/optiplex-all-in-one-7410
+- dell/optiplex-aio-7420
+models:
+- mark: '7410'
+  name: OptiPlex AIO 7410
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/optiplex-aio-7410
+  - dell/optiplex-all-in-one-7410
+- mark: '7420'
+  name: OptiPlex AIO 7420
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  aliases:
+  - dell/optiplex-aio-7420
