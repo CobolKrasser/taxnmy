@@ -1,0 +1,30 @@
+key: siemens/intermesh
+publisher: siemens
+name: InterMesh
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/intermesh-7177-hybrid-subscriber
+- siemens/intermesh-7177-hybrid-2-0-subscriber
+- siemens/intermesh-7707-fire-subscriber
+models:
+- mark: 7177 Hybrid Subscriber
+  name: InterMesh 7177 Hybrid Subscriber
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/intermesh-7177-hybrid-subscriber
+  - siemens/intermesh-7177-hybrid-2-0-subscriber
+- mark: 7707 Fire Subscriber
+  name: InterMesh 7707 Fire Subscriber
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:intermesh_7707_fire_subscriber
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:intermesh_7707_fire_subscriber&resultsPerPage=1
+  aliases:
+  - siemens/intermesh-7707-fire-subscriber

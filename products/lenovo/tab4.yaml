@@ -6,4 +6,59 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- lenovo/tab4-10
+- lenovo/tab4-10-plus
+- lenovo/tab4-10-rel
+- lenovo/tab4-8
+- lenovo/tab4-8-plus
+- lenovo/tab4-8-rel
+models:
+- mark: '10'
+  name: TAB4 10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab4-10
+- mark: 10 Plus
+  name: TAB4 10 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab4-10-plus
+- mark: 10 REL
+  name: TAB4 10 REL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab4-10-rel
+- mark: '8'
+  name: TAB4 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab4-8
+- mark: 8 Plus
+  name: TAB4 8 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab4-8-plus
+- mark: 8 REL
+  name: TAB4 8 REL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab4-8-rel

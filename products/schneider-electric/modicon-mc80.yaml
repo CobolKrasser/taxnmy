@@ -5,6 +5,7 @@ kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 identifiers:
 - ordernumber: BMKC8020301
   source: https://www.se.com/.well-known/csaf/2019/sevd-2019-134-11.json
@@ -14,3 +15,5 @@ identifiers:
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:modicon_mc80&resultsPerPage=1
 aliases:
 - schneider-electric/modicon-mc80-controller
+- schneider-electric/modicon-mc80-part-numbers-bmkc80
+- schneider-electric/modicon-mc80-programmable-logic-controller

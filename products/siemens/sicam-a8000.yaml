@@ -1,0 +1,50 @@
+key: siemens/sicam-a8000
+publisher: siemens
+name: SICAM A8000
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+second_source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- siemens/sicam-a8000-cp-8000
+- siemens/sicam-a8000-cp-8050
+- siemens/cp-8050-master-module
+- siemens/sicam-a8000-cp-8021
+- siemens/sicam-a8000-cp-8022
+- siemens/sicam-a8000-cp-8031
+- siemens/cp-8031-master-module
+models:
+- mark: CP-8000
+  name: SICAM A8000 CP-8000
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sicam_a8000_cp-8000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sicam_a8000_cp-8000&resultsPerPage=1
+  - cpe: cpe:2.3:h:siemens:sicam_a8000_cp-8022
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sicam_a8000_cp-8022&resultsPerPage=1
+  aliases:
+  - siemens/sicam-a8000-cp-8000
+  - siemens/sicam-a8000-cp-8021
+  - siemens/sicam-a8000-cp-8022
+- mark: CP-8050
+  name: SICAM A8000 CP-8050
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6MF2805-0AA00
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2022/icsa-22-104-10.json
+  - cpe: cpe:2.3:h:siemens:sicam_a8000_cp-8050
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sicam_a8000_cp-8050&resultsPerPage=1
+  - ordernumber: 6MF2803-1AA00
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2022/icsa-22-104-10.json
+  - cpe: cpe:2.3:h:siemens:sicam_a8000_cp-8031
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sicam_a8000_cp-8031&resultsPerPage=1
+  aliases:
+  - siemens/sicam-a8000-cp-8050
+  - siemens/cp-8050-master-module
+  - siemens/sicam-a8000-cp-8031
+  - siemens/cp-8031-master-module

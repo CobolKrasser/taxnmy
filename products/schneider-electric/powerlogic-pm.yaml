@@ -1,0 +1,105 @@
+key: schneider-electric/powerlogic-pm
+publisher: schneider-electric
+name: PowerLogic PM
+kind: device
+source: https://www.se.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+aliases:
+- schneider-electric/powerlogic-pm5320
+- schneider-electric/powerlogic-pm5341
+- schneider-electric/powerlogic-pm5560
+- schneider-electric-software/powerlogic-pm5560
+- schneider-electric/powerlogic-pm5561
+- schneider-electric/powerlogic-pm5562
+- schneider-electric/powerlogic-pm5563
+- schneider-electric/powerlogic-pm8000
+- schneider-electric/powerlogic-pm8ecc
+- schneider-electric/powerlogic-pm5340
+models:
+- mark: PM5320
+  name: PowerLogic PM5320
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:powerlogic_pm5320
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:powerlogic_pm5320&resultsPerPage=1
+  - cpe: cpe:2.3:h:schneider-electric:powerlogic_pm5340
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:powerlogic_pm5340&resultsPerPage=1
+  aliases:
+  - schneider-electric/powerlogic-pm5320
+  - schneider-electric/powerlogic-pm5340
+- mark: PM5341
+  name: PowerLogic PM5341
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:powerlogic_pm5341
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:powerlogic_pm5341&resultsPerPage=1
+  aliases:
+  - schneider-electric/powerlogic-pm5341
+- mark: PM5560
+  name: PowerLogic PM5560
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:powerlogic_pm5560
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:powerlogic_pm5560&resultsPerPage=1
+  aliases:
+  - schneider-electric/powerlogic-pm5560
+  - schneider-electric-software/powerlogic-pm5560
+- mark: PM5561
+  name: PowerLogic PM5561
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:powerlogic_pm5561
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:powerlogic_pm5561&resultsPerPage=1
+  aliases:
+  - schneider-electric/powerlogic-pm5561
+- mark: PM5562
+  name: PowerLogic PM5562
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:powerlogic_pm5562
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:powerlogic_pm5562&resultsPerPage=1
+  aliases:
+  - schneider-electric/powerlogic-pm5562
+- mark: PM5563
+  name: PowerLogic PM5563
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:powerlogic_pm5563
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:powerlogic_pm5563&resultsPerPage=1
+  aliases:
+  - schneider-electric/powerlogic-pm5563
+- mark: PM8000
+  name: PowerLogic PM8000
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:powerlogic_pm8000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:powerlogic_pm8000&resultsPerPage=1
+  - cpe: cpe:2.3:h:se:powerlogic_pm8000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:se:powerlogic_pm8000&resultsPerPage=1
+  aliases:
+  - schneider-electric/powerlogic-pm8000
+- mark: PM8ECC
+  name: PowerLogic PM8ECC
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:powerlogic_pm8ecc
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:powerlogic_pm8ecc&resultsPerPage=1
+  aliases:
+  - schneider-electric/powerlogic-pm8ecc

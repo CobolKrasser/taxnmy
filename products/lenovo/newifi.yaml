@@ -1,0 +1,34 @@
+key: lenovo/newifi
+publisher: lenovo
+name: Newifi
+kind: device
+source: https://openwrt.org/toh/lenovo/y1
+second_source: https://openwrt.org/toh/lenovo/newifi_d1
+versions:
+  source: https://openwrt.org/toh/lenovo/y1
+aliases:
+- lenovo/newifi-d1
+- lenovo/newifi-mini-y1
+- lenovo/newifi-y1s
+models:
+- mark: D1
+  name: Newifi D1
+  source: https://openwrt.org/toh/lenovo/newifi_d1
+  versions:
+    source: https://openwrt.org/toh/lenovo/newifi_d1
+  aliases:
+  - lenovo/newifi-d1
+- mark: mini Y1
+  name: Newifi mini Y1
+  source: https://openwrt.org/toh/lenovo/y1
+  versions:
+    source: https://openwrt.org/toh/lenovo/y1
+  aliases:
+  - lenovo/newifi-mini-y1
+- mark: Y1S
+  name: Newifi Y1S
+  source: https://openwrt.org/toh/lenovo/y1
+  versions:
+    source: https://openwrt.org/toh/lenovo/y1
+  aliases:
+  - lenovo/newifi-y1s

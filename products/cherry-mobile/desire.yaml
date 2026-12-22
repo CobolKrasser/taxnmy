@@ -21,7 +21,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cherry-mobile/desire-r6
-  - cherry-mobile/desire-r6-plus
 - mark: R6 Lite
   name: Desire R6 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -46,3 +45,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cherry-mobile/desire-r8-lite
+- mark: R6 Plus
+  name: Desire R6 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/desire-r6-plus

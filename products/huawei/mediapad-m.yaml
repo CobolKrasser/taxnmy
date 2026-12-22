@@ -40,7 +40,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-m3-lite-10
-  - huawei/mediapad-m3-lite-10-wp
 - mark: M5 10.8
   name: MediaPad M5 10.8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -73,3 +72,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-m5-pro
+- mark: M3 Lite 10 wp
+  name: MediaPad M3 Lite 10 wp
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/mediapad-m3-lite-10-wp

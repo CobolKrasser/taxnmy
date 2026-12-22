@@ -37,7 +37,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/s5
-  - infinix/s5-lite
 - mark: S5 Pro
   name: S5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -46,3 +45,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/s5-pro
+- mark: S5 Lite
+  name: S5 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/s5-lite

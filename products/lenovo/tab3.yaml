@@ -1,0 +1,64 @@
+key: lenovo/tab3
+publisher: lenovo
+name: TAB3
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lenovo/tab3-10-plus
+- lenovo/tab3-7
+- lenovo/tab3-7-essential
+- lenovo/tab3-7-plus
+- lenovo/tab3-8
+- lenovo/tab3-8-plus
+models:
+- mark: 10 Plus
+  name: TAB3 10 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab3-10-plus
+- mark: '7'
+  name: TAB3 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab3-7
+- mark: 7 Essential
+  name: TAB3 7 Essential
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab3-7-essential
+- mark: 7 Plus
+  name: TAB3 7 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab3-7-plus
+- mark: '8'
+  name: TAB3 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab3-8
+- mark: 8 Plus
+  name: TAB3 8 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab3-8-plus

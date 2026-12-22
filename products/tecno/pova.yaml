@@ -14,8 +14,6 @@ aliases:
 - tecno/pova-6
 - tecno/pova-6-neo
 - tecno/pova-7
-- tecno/pova-4-pro
-- tecno/pova-7-neo
 - tecno/pova-7-pro-5g
 - tecno/pova7-pro-5g
 - tecno/pova-6-neo-5g
@@ -24,6 +22,10 @@ aliases:
 - tecno/pova6-pro-5g
 - tecno/pova-7-ultra-5g
 - tecno/pova-5-pro-5g
+- tecno/pova-6-5g
+- tecno/pova-7-5g
+- tecno/pova-4-pro
+- tecno/pova-7-neo
 models:
 - mark: 1st gen
   name: POVA (1st gen)
@@ -55,7 +57,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-4
-  - tecno/pova-4-pro
 - mark: '5'
   name: POVA 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -88,7 +89,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-7
-  - tecno/pova-7-neo
 - mark: 7 Pro 5G
   name: POVA 7 Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -139,3 +139,35 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-5-pro-5g
+- mark: 6 5G
+  name: POVA 6 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/pova-6-5g
+- mark: 7 5G
+  name: POVA 7 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/pova-7-5g
+- mark: 4 Pro
+  name: POVA 4 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/pova-4-pro
+- mark: 7 Neo
+  name: POVA 7 Neo
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/pova-7-neo

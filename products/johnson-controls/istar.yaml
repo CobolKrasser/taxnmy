@@ -31,6 +31,9 @@ aliases:
 - johnson-controls/istar-ultra-g2-se
 - johnson-controls/istar-ultra-lt
 - johnson-controls/istar-ultra-se
+- johnson-controls/istar-ultra-if-in-tls
+- johnson-controls/istar-ultra-se-if-in-tls
+- johnson-controls/istar-ultra-lt-if-in-tls
 models:
 - mark: Edge
   name: iSTAR Edge
@@ -67,6 +70,9 @@ models:
   - johnson-controls/istar-ultra
   - johnson-controls/istar-ultra-lt
   - johnson-controls/istar-ultra-se
+  - johnson-controls/istar-ultra-if-in-tls
+  - johnson-controls/istar-ultra-se-if-in-tls
+  - johnson-controls/istar-ultra-lt-if-in-tls
 - mark: Ultra G2
   name: iSTAR Ultra G2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

@@ -29,7 +29,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-m4
-  - crosscall/core-m4-go
 - mark: M5
   name: Core-M5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -118,3 +117,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-z6-450
+- mark: M4 GO
+  name: CORE-M4 GO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - crosscall/core-m4-go

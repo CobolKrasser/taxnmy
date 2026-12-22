@@ -52,7 +52,6 @@ aliases:
 - asus/zenfone-5-ze620kl
 - asus/zenfone-5z-zs620kl
 - asus/zenfone-6
-- asus/zenfone-6-a600cg
 - asus/zenfone-6-a601cg
 - asus/zenfone-6-zs630kl
 - asus/zenfone-8
@@ -63,9 +62,10 @@ aliases:
 - asus/zenfone-lite-l1-g553kl
 - asus/zenfone-selfie-zd551kl
 - asus/zenfone-zoom-zx551ml
+- asus/zenfone-8-flip
 - asus/zenfone-3-ze552kl
 - asus/zenfone-3-zoom-ze553kl
-- asus/zenfone-8-flip
+- asus/zenfone-6-a600cg
 models:
 - mark: '10'
   name: Zenfone 10
@@ -222,9 +222,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:zenfone_3&resultsPerPage=1
   aliases:
   - asus/zenfone-3
-  - asus/zenfone-3-ze552kl
-  - asus/zenfone-3-zoom-ze553kl
-  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
 - mark: 3 Deluxe (ZS550KL)
   name: ZenFone 3 Deluxe (ZS550KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -424,7 +421,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-6
-  - asus/zenfone-6-a600cg
 - mark: 6 (A601CG)
   name: ZenFone 6 (A601CG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -499,3 +495,27 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-zoom-zx551ml
+- mark: 3 (ZE552KL)
+  name: ZenFone 3 (ZE552KL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenfone-3-ze552kl
+- mark: 3 Zoom (ZE553KL)
+  name: ZenFone 3 Zoom (ZE553KL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenfone-3-zoom-ze553kl
+- mark: 6 (A600CG)
+  name: ZenFone 6 (A600CG)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenfone-6-a600cg

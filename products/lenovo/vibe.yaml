@@ -1,0 +1,83 @@
+key: lenovo/vibe
+publisher: lenovo
+name: VIBE
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/A6020/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lenovo/vibe-k10
+- lenovo/vibe-k5
+- lenovo/vibe-k5-plus
+- lenovo/vibe-k6
+- lenovo/vibe-k6-note
+- lenovo/vibe-k6-power
+- lenovo/vibe-x3-lite
+- lenovo/vibe-z2-pro
+models:
+- mark: K10
+  name: VIBE K10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/vibe-k10
+- mark: K5
+  name: Vibe K5
+  source: https://wiki.lineageos.org/devices/A6020/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/A6020/
+  aliases:
+  - lenovo/vibe-k5
+- mark: K5 Plus
+  name: Vibe K5 Plus
+  source: https://wiki.lineageos.org/devices/A6020/variant2/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/A6020/variant2/
+  aliases:
+  - lenovo/vibe-k5-plus
+- mark: K6
+  name: VIBE K6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/vibe-k6
+- mark: K6 Note
+  name: VIBE K6 Note
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/vibe-k6-note
+- mark: K6 Power
+  name: VIBE K6 Power
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/vibe-k6-power
+- mark: X3 Lite
+  name: VIBE X3 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/vibe-x3-lite
+- mark: Z2 Pro
+  name: Vibe Z2 Pro
+  source: https://wiki.lineageos.org/devices/kingdom/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/kingdom/
+  aliases:
+  - lenovo/vibe-z2-pro

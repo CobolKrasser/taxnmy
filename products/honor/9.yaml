@@ -81,6 +81,13 @@ models:
   - honor/9x
   - huawei/honor-9x
   - honor/honor-9x
+- mark: 9X Lite
+  name: 9X Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
   - honor/9x-lite
   - huawei/honor-9x-lite
   - honor/honor-9x-lite

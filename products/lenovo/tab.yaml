@@ -1,0 +1,28 @@
+key: lenovo/tab
+publisher: lenovo
+name: TAB
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lenovo/tab-7
+- lenovo/tab-7-essential
+models:
+- mark: '7'
+  name: TAB 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-7
+- mark: 7 Essential
+  name: TAB 7 Essential
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-7-essential

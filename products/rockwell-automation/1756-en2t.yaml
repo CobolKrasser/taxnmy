@@ -5,4 +5,71 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-aliases: []
+aliases:
+- rockwell-automation/1756-en2t-series-d
+- rockwell-automation/1756-en2t-d
+- rockwell-automation/1756-en2t-series-a
+- rockwell-automation/1756-en2t-series-a-b-c-signed-version
+- rockwell-automation/1756-en2t-series-a-b-c-unsigned-version
+- rockwell-automation/1756-en2t-series-b
+- rockwell-automation/1756-en2t-series-c
+- rockwell-automation/1756-en2tk-series-a
+- rockwell-automation/1756-en2tk-series-b
+- rockwell-automation/1756-en2tk-series-c
+- rockwell-automation/1756-en2tk-series-d
+- rockwell-automation/1756-en2txt-series-a
+- rockwell-automation/1756-en2txt-series-b
+- rockwell-automation/1756-en2txt-series-c
+- rockwell-automation/1756-en2txt-series-d
+models:
+- mark: 1st gen
+  name: 1756-EN2T (1st gen)
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/1756-en2t-series-a
+  - rockwell-automation/1756-en2t-series-a-b-c-signed-version
+  - rockwell-automation/1756-en2t-series-a-b-c-unsigned-version
+  - rockwell-automation/1756-en2t-series-b
+  - rockwell-automation/1756-en2t-series-c
+  - rockwell-automation/1756-en2tk-series-a
+  - rockwell-automation/1756-en2tk-series-b
+  - rockwell-automation/1756-en2tk-series-c
+  - rockwell-automation/1756-en2txt-series-a
+  - rockwell-automation/1756-en2txt-series-b
+  - rockwell-automation/1756-en2txt-series-c
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2t_series_a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2t_series_a&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2t_series_b
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2t_series_b&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2t_series_c
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2t_series_c&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2tk_series_a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2tk_series_a&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2tk_series_b
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2tk_series_b&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2tk_series_c
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2tk_series_c&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2txt_series_a
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2txt_series_a&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2txt_series_b
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2txt_series_b&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2txt_series_c
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2txt_series_c&resultsPerPage=1
+- mark: Series D
+  name: 1756-EN2T Series D
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2t_series_d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2t_series_d&resultsPerPage=1
+  - cpe: cpe:2.3:h:rockwellautomation:1756-en2txt_series_d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2txt_series_d&resultsPerPage=1
+  aliases:
+  - rockwell-automation/1756-en2t-series-d
+  - rockwell-automation/1756-en2t-d
+  - rockwell-automation/1756-en2tk-series-d
+  - rockwell-automation/1756-en2txt-series-d

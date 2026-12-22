@@ -6,4 +6,41 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- haier/p20-m64g3m
+- haier/p20-m66g8m
+- haier/p20-m84g3m
+- haier/p20-m88g3m
+models:
+- mark: M64G3M
+  name: P20_M64G3M
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/p20-m64g3m
+- mark: M66G8M
+  name: P20_M66G8M
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/p20-m66g8m
+- mark: M84G3M
+  name: P20_M84G3M
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/p20-m84g3m
+- mark: M88G3M
+  name: P20_M88G3M
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - haier/p20-m88g3m

@@ -8,4 +8,29 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:rockwellautomation:armorstart_lt
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:armorstart_lt&resultsPerPage=1
-aliases: []
+aliases:
+- rockwell-automation/armorstart-lt-290d
+- rockwell-automation/armorstart-lt-291d
+- rockwell-automation/armorstart-lt-294d
+models:
+- mark: 290D
+  name: ArmorStart LT 290D
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/armorstart-lt-290d
+- mark: 291D
+  name: ArmorStart LT 291D
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/armorstart-lt-291d
+- mark: 294D
+  name: ArmorStart LT 294D
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/armorstart-lt-294d

@@ -1,0 +1,34 @@
+key: wiren-board/wb-msw-zigbee
+publisher: wiren-board
+name: WB-MSW-ZIGBEE
+kind: device
+source: https://www.zigbee2mqtt.io/devices/WB-MSW-ZIGBEE_v.3.html
+second_source: https://www.zigbee2mqtt.io/devices/WB-MSW-ZIGBEE_v.4.html
+versions:
+  source: https://www.zigbee2mqtt.io/devices/WB-MSW-ZIGBEE_v.3.html
+aliases:
+- wiren-board/wb-msw-zigbee-v-3
+- wiren-board/wb-msw-zigbee-v-4
+- wiren-board/wb-msw-zigbee-v-4-official
+models:
+- mark: v.3
+  name: WB-MSW-ZIGBEE v.3
+  source: https://www.zigbee2mqtt.io/devices/WB-MSW-ZIGBEE_v.3.html
+  versions:
+    source: https://www.zigbee2mqtt.io/devices/WB-MSW-ZIGBEE_v.3.html
+  aliases:
+  - wiren-board/wb-msw-zigbee-v-3
+- mark: v.4
+  name: WB-MSW-ZIGBEE v.4
+  source: https://www.zigbee2mqtt.io/devices/WB-MSW-ZIGBEE_v.4.html
+  versions:
+    source: https://www.zigbee2mqtt.io/devices/WB-MSW-ZIGBEE_v.4.html
+  aliases:
+  - wiren-board/wb-msw-zigbee-v-4
+- mark: v.4_official
+  name: WB-MSW-ZIGBEE_v.4_official
+  source: https://www.zigbee2mqtt.io/devices/WB-MSW-ZIGBEE_v.4_official.html
+  versions:
+    source: https://www.zigbee2mqtt.io/devices/WB-MSW-ZIGBEE_v.4_official.html
+  aliases:
+  - wiren-board/wb-msw-zigbee-v-4-official

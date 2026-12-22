@@ -1,0 +1,101 @@
+key: dell/chengming
+publisher: dell
+name: ChengMing
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+second_source: https://fwupd.org/lvfs/devices/com.dell.uefidf3bd39e.firmware
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+aliases:
+- dell/chengming-3900
+- dell/chengming-3901
+- dell/chengming-3910
+- dell/chengming-3911
+- dell/chengming-3910-3911
+- dell/chengming-3967
+- dell/chengming-3977
+- dell/chengming-3980
+- dell/chengming-3990
+- dell/chengming-3991
+models:
+- mark: '3900'
+  name: ChengMing 3900
+  source: https://fwupd.org/lvfs/devices/com.dell.uefidf3bd39e.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidf3bd39e.firmware
+  identifiers:
+  - lvfs: df3bd39e-0a58-606c-8bb3-29394efd0093
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidf3bd39e.firmware
+  - lvfs: 39d6abac-661e-4216-9650-72876be5b837
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi39d6abac.firmware
+  - cpe: cpe:2.3:h:dell:chengming_3900
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:chengming_3900&resultsPerPage=1
+  aliases:
+  - dell/chengming-3900
+  - dell/chengming-3901
+- mark: '3910'
+  name: ChengMing 3910
+  source: https://fwupd.org/lvfs/devices/com.dell.uefidab3d70d.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidab3d70d.firmware
+  identifiers:
+  - lvfs: dab3d70d-84d1-421a-9a09-b133b1d2d65b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidab3d70d.firmware
+  - lvfs: 6ce181b3-09a4-4000-9a1d-27dbb5a43679
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6ce181b3.firmware
+  - cpe: cpe:2.3:h:dell:chengming_3910
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:chengming_3910&resultsPerPage=1
+  aliases:
+  - dell/chengming-3910
+  - dell/chengming-3911
+  - dell/chengming-3910-3911
+- mark: '3967'
+  name: ChengMing 3967
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi45e3439b.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi45e3439b.firmware
+  identifiers:
+  - lvfs: 45e3439b-0ce6-463b-b33f-f8d4a378fde1
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi45e3439b.firmware
+  aliases:
+  - dell/chengming-3967
+- mark: '3977'
+  name: ChengMing 3977
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi6f052188.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6f052188.firmware
+  identifiers:
+  - lvfs: 6f052188-946b-4fc2-abec-82e000e4af7e
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi6f052188.firmware
+  - cpe: cpe:2.3:h:dell:chengming_3977
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:chengming_3977&resultsPerPage=1
+  aliases:
+  - dell/chengming-3977
+- mark: '3980'
+  name: ChengMing 3980
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi98d41f1d.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi98d41f1d.firmware
+  identifiers:
+  - lvfs: 98d41f1d-6556-4174-8452-71af5c75361e
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi98d41f1d.firmware
+  - lvfs: a634f834-f9e1-4d96-8c90-993507a17262
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia634f834.firmware
+  - cpe: cpe:2.3:h:dell:chengming_3980
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:chengming_3980&resultsPerPage=1
+  aliases:
+  - dell/chengming-3980
+- mark: '3990'
+  name: ChengMing 3990
+  source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  aliases:
+  - dell/chengming-3990
+- mark: '3991'
+  name: ChengMing 3991
+  source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  aliases:
+  - dell/chengming-3991

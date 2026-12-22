@@ -8,4 +8,10 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:wago:750-8207
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:wago:750-8207&resultsPerPage=1
-aliases: []
+- cpe: cpe:2.3:h:wago:750-8207\/025-000
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:wago:750-8207\/025-000&resultsPerPage=1
+- cpe: cpe:2.3:h:wago:750-8207\/025-001
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:wago:750-8207\/025-001&resultsPerPage=1
+aliases:
+- wago/750-8207-025-000
+- wago/750-8207-025-001

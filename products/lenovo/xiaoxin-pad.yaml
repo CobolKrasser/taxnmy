@@ -6,4 +6,38 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- lenovo/xiaoxin-pad-plus
+- lenovo/xiaoxin-pad-pro
+- lenovo/xiaoxin-pad-pro-12-7
+models:
+- mark: 1st gen
+  name: XiaoXin Pad (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Plus
+  name: XiaoXin Pad Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/xiaoxin-pad-plus
+- mark: Pro
+  name: XiaoXin Pad Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/xiaoxin-pad-pro
+- mark: Pro 12.7
+  name: xiaoxin pad Pro 12.7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/xiaoxin-pad-pro-12-7

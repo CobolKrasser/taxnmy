@@ -1,0 +1,140 @@
+key: epos/impact
+publisher: epos
+name: IMPACT
+kind: device
+source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT230.firmware
+second_source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT260.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT230.firmware
+aliases:
+- epos/impact-230
+- epos-group/impact-230
+- epos/impact-260
+- epos-group/impact-260
+- epos/impact-30
+- epos-group/impact-30
+- epos/impact-60
+- epos-group/impact-60
+- epos/impact-630
+- epos-group/impact-630
+- epos/impact-660
+- epos-group/impact-660
+- epos/impact-660-anc
+- epos-group/impact-660-anc
+- epos/impact-6x5
+- epos-group/impact-6x5
+- epos/impact-x5
+- epos-group/impact-x5
+- epos/impact-x5-eul
+- epos-group/impact-x5-eul
+models:
+- mark: '230'
+  name: IMPACT 230
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT230.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT230.firmware
+  identifiers:
+  - lvfs: bf166b56-20d0-5959-a7ba-2778d342aed9
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT230.firmware
+  aliases:
+  - epos/impact-230
+  - epos-group/impact-230
+- mark: '260'
+  name: IMPACT 260
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT260.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT260.firmware
+  identifiers:
+  - lvfs: 45f9ea03-7efe-5c10-b675-44d408b9bfa0
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT260.firmware
+  aliases:
+  - epos/impact-260
+  - epos-group/impact-260
+- mark: '30'
+  name: IMPACT 30
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT30.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT30.firmware
+  identifiers:
+  - lvfs: 01ee4330-82dc-5a8d-851e-b5f9cd5b5701
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT30.firmware
+  aliases:
+  - epos/impact-30
+  - epos-group/impact-30
+- mark: '60'
+  name: IMPACT 60
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT60.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT60.firmware
+  identifiers:
+  - lvfs: 11fb0abe-9f85-558d-af77-30edc0dc52f4
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT60.firmware
+  aliases:
+  - epos/impact-60
+  - epos-group/impact-60
+- mark: '630'
+  name: IMPACT 630
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT630.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT630.firmware
+  identifiers:
+  - lvfs: 3c33ed8e-ec02-5d85-94ac-ceb3227c988f
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT630.firmware
+  aliases:
+  - epos/impact-630
+  - epos-group/impact-630
+- mark: '660'
+  name: IMPACT 660
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT660.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT660.firmware
+  identifiers:
+  - lvfs: 2b239f3d-39a2-5fe4-a2c7-9adec8e5988c
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT660.firmware
+  aliases:
+  - epos/impact-660
+  - epos-group/impact-660
+- mark: 660 ANC
+  name: IMPACT 660 ANC
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT660ANC.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT660ANC.firmware
+  identifiers:
+  - lvfs: 34779c26-9651-597b-83f4-2a7703781481
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT660ANC.firmware
+  aliases:
+  - epos/impact-660-anc
+  - epos-group/impact-660-anc
+- mark: 6x5
+  name: IMPACT 6x5
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT6x5.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT6x5.firmware
+  identifiers:
+  - lvfs: 8225ae5e-980d-5f77-bfed-2fcd28fd2602
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACT6x5.firmware
+  aliases:
+  - epos/impact-6x5
+  - epos-group/impact-6x5
+- mark: X5
+  name: IMPACT X5
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACTX5.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACTX5.firmware
+  identifiers:
+  - lvfs: 2953f494-371b-5335-9d9d-53b4f44c19c3
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACTX5.firmware
+  aliases:
+  - epos/impact-x5
+  - epos-group/impact-x5
+- mark: X5 EUL
+  name: IMPACT X5 EUL
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACTX5EUL.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACTX5EUL.firmware
+  identifiers:
+  - lvfs: 7a3827ed-d9e6-5fee-b2a2-7b031f3a51a4
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.IMPACTX5EUL.firmware
+  aliases:
+  - epos/impact-x5-eul
+  - epos-group/impact-x5-eul

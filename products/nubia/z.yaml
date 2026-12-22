@@ -29,6 +29,8 @@ aliases:
 - nubia/z70s-ultra
 - zte/nubia-z70s-ultra
 - nubia/nubia-z70s-ultra
+- nubia/z18-mini
+- nubia/z9-max
 models:
 - mark: Z30 Pro
   name: Z30 Pro
@@ -100,3 +102,19 @@ models:
   - nubia/z70s-ultra
   - zte/nubia-z70s-ultra
   - nubia/nubia-z70s-ultra
+- mark: Z18 Mini
+  name: Z18 Mini
+  source: https://wiki.lineageos.org/devices/nx611j/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/nx611j/
+  aliases:
+  - nubia/z18-mini
+- mark: Z9 Max
+  name: Z9 Max
+  source: https://wiki.lineageos.org/devices/nx512j/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/nx512j/
+  aliases:
+  - nubia/z9-max

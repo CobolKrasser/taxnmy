@@ -1,0 +1,99 @@
+key: siemens/simatic-hmi-mtp
+publisher: siemens
+name: SIMATIC HMI MTP
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/simatic-hmi-mtp700-unified-basic
+- siemens/simatic-hmi-mtp700-unified-comfort-panel
+- siemens/siplus-hmi-mtp1000-unified-basic
+- siemens/siplus-hmi-mtp1000-unified-comfort
+- siemens/siplus-hmi-mtp1200-unified-basic
+- siemens/siplus-hmi-mtp1200-unified-comfort
+- siemens/siplus-hmi-mtp400-unified-basic
+- siemens/siplus-hmi-mtp700-unified-basic
+- siemens/siplus-hmi-mtp700-unified-comfort
+- siemens/simatic-hmi-mtp1000-unified-comfort-panel
+- siemens/simatic-hmi-mtp1200-unified-comfort-panel
+- siemens/simatic-hmi-mtp1500-unified-comfort-panel
+- siemens/simatic-hmi-mtp1900-unified-comfort-panel
+- siemens/simatic-hmi-mtp2200-unified-comfort-panel
+- siemens/simatic-hmi-mtp1200-comfort-pro
+- siemens/simatic-hmi-mtp1500-comfort-pro
+- siemens/simatic-hmi-mtp1900-comfort-pro
+- siemens/simatic-hmi-mtp2200-comfort-pro
+- siemens/simatic-hmi-mtp400-unified-basic
+- siemens/simatic-hmi-mtp1000-unified-basic
+- siemens/simatic-hmi-mtp1200-unified-basic
+models:
+- mark: MTP700 Unified Basic
+  name: SIMATIC HMI MTP700 Unified Basic
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AV2123-3GB32-0AW0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-328642.json
+  - ordernumber: 6AG1123-3KB32-2AW0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-328642.json
+  - ordernumber: 6AG1123-3MB32-2AW0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-328642.json
+  - ordernumber: 6AG1123-3DB32-2AW0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-328642.json
+  - ordernumber: 6AG1123-3GB32-2AW0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-328642.json
+  - ordernumber: 6AV2123-3DB32-0AW0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-328642.json
+  - ordernumber: 6AV2123-3KB32-0AW0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-328642.json
+  - ordernumber: 6AV2123-3MB32-0AW0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-328642.json
+  aliases:
+  - siemens/simatic-hmi-mtp700-unified-basic
+  - siemens/siplus-hmi-mtp1000-unified-basic
+  - siemens/siplus-hmi-mtp1200-unified-basic
+  - siemens/siplus-hmi-mtp400-unified-basic
+  - siemens/siplus-hmi-mtp700-unified-basic
+  - siemens/simatic-hmi-mtp400-unified-basic
+  - siemens/simatic-hmi-mtp1000-unified-basic
+  - siemens/simatic-hmi-mtp1200-unified-basic
+- mark: MTP700 Unified Comfort Panel
+  name: SIMATIC HMI MTP700 Unified Comfort Panel
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AV2128-3GB06-0AX1
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-001536.json
+  - ordernumber: 6AG1128-3KB06-4AX1
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-001536.json
+  - ordernumber: 6AG1128-3MB06-4AX1
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-001536.json
+  - ordernumber: 6AG1128-3GB06-4AX1
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-001536.json
+  - ordernumber: 6AV2128-3KB06-0AX1
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-001536.json
+  - ordernumber: 6AV2128-3MB06-0AX1
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-001536.json
+  - ordernumber: 6AV2128-3QB06-0AX1
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-001536.json
+  - ordernumber: 6AV2128-3UB06-0AX1
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-001536.json
+  - ordernumber: 6AV2128-3XB06-0AX1
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-001536.json
+  aliases:
+  - siemens/simatic-hmi-mtp700-unified-comfort-panel
+  - siemens/siplus-hmi-mtp1000-unified-comfort
+  - siemens/siplus-hmi-mtp1200-unified-comfort
+  - siemens/siplus-hmi-mtp700-unified-comfort
+  - siemens/simatic-hmi-mtp1000-unified-comfort-panel
+  - siemens/simatic-hmi-mtp1200-unified-comfort-panel
+  - siemens/simatic-hmi-mtp1500-unified-comfort-panel
+  - siemens/simatic-hmi-mtp1900-unified-comfort-panel
+  - siemens/simatic-hmi-mtp2200-unified-comfort-panel
+  - siemens/simatic-hmi-mtp1200-comfort-pro
+  - siemens/simatic-hmi-mtp1500-comfort-pro
+  - siemens/simatic-hmi-mtp1900-comfort-pro
+  - siemens/simatic-hmi-mtp2200-comfort-pro

@@ -11,11 +11,11 @@ aliases:
 - blackview/xplore-2
 - blackview/xplore-6
 - blackview/xplore-x1
-- blackview/xplore-1-pro
-- blackview/xplore-1-walkie-talkie
 - blackview/xplore-2-projector
 - blackview/xplore-2-satellite
 - blackview/xplore-6-pro
+- blackview/xplore-1-pro
+- blackview/xplore-1-walkie-talkie
 models:
 - mark: '1'
   name: XPLORE 1
@@ -25,8 +25,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/xplore-1
-  - blackview/xplore-1-pro
-  - blackview/xplore-1-walkie-talkie
 - mark: '2'
   name: XPLORE 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -54,3 +52,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/xplore-x1
+- mark: 1 Pro
+  name: XPLORE 1 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/xplore-1-pro
+- mark: 1 Walkie Talkie
+  name: XPLORE 1 Walkie Talkie
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/xplore-1-walkie-talkie

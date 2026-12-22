@@ -1,0 +1,39 @@
+key: lenovo/tab-e
+publisher: lenovo
+name: Tab E
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- lenovo/tab-e10
+- lenovo/tab-e7
+- lenovo/tab-e8
+- lenovo/tb-8304f1
+models:
+- mark: E10
+  name: Tab E10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-e10
+- mark: E7
+  name: Tab E7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-e7
+- mark: E8
+  name: TAB E8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-e8
+  - lenovo/tb-8304f1

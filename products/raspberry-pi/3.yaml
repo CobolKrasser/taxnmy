@@ -5,4 +5,38 @@ kind: device
 source: https://openwrt.org/toh/raspberry_pi_foundation/raspberry_pi
 versions:
   source: https://openwrt.org/toh/raspberry_pi_foundation/raspberry_pi
-aliases: []
+aliases:
+- raspberry-pi/3-model-a-plus
+- raspberry-pi/raspberry-pi-3-model-a-plus
+- raspberry-pi/3-model-b
+- raspberry-pi/raspberry-pi-3-model-b
+- raspberry-pi/3-model-b-plus
+- raspberry-pi/raspberry-pi-3-model-b-plus
+models:
+- mark: Model A+
+  name: 3 Model A+
+  source: https://endoflife.date/raspberry-pi
+  versions:
+    source: https://endoflife.date/raspberry-pi
+  aliases:
+  - raspberry-pi/3-model-a-plus
+  - raspberry-pi/raspberry-pi-3-model-a-plus
+- mark: Model B
+  name: 3 Model B
+  source: https://endoflife.date/raspberry-pi
+  versions:
+    source: https://endoflife.date/raspberry-pi
+  aliases:
+  - raspberry-pi/3-model-b
+  - raspberry-pi/raspberry-pi-3-model-b
+- mark: Model B+
+  name: 3 Model B+
+  source: https://endoflife.date/raspberry-pi
+  versions:
+    source: https://endoflife.date/raspberry-pi
+  identifiers:
+  - cpe: cpe:2.3:h:raspberrypi:raspberry_pi_3_model_b\+
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:raspberrypi:raspberry_pi_3_model_b\+&resultsPerPage=1
+  aliases:
+  - raspberry-pi/3-model-b-plus
+  - raspberry-pi/raspberry-pi-3-model-b-plus

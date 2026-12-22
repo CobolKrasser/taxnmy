@@ -8,4 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:jtekt:pc10g-cpu
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:jtekt:pc10g-cpu&resultsPerPage=1
-aliases: []
+- cpe: cpe:2.3:h:jtekt:pc10g-cpu_tcc-6353
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:jtekt:pc10g-cpu_tcc-6353&resultsPerPage=1
+aliases:
+- jtekt/pc10g-cpu-tcc-6353
+- jtekt/pc10g-cpu-type-tcc-6353

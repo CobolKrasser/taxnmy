@@ -1,0 +1,177 @@
+key: siemens/simatic-s7-300
+publisher: siemens
+name: SIMATIC S7-300
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/simatic-s7-300-cpu-314c-2-pn-dp
+- siemens/simatic-s7-300-cpu-314c-2-pn-dp-6es7314-6eh04-0ab0
+- siemens/simatic-s7-300-cpu-315-2-pn-dp
+- siemens/simatic-s7-300-cpu-315-2-pn-dp-6es7315-2eh14-0ab0
+- siemens/simatic-s7-300-cpu-315f-2-pn-dp
+- siemens/simatic-s7-300-cpu-315f-2-pn-dp-6es7315-2fj14-0ab0
+- siemens/simatic-s7-300-cpu-315t-3-pn-dp
+- siemens/simatic-s7-300-cpu-315t-3-pn-dp-6es7315-7tj10-0ab0
+- siemens/simatic-s7-300-cpu-317-2-pn-dp
+- siemens/simatic-s7-300-cpu-317-2-pn-dp-6es7317-2ek14-0ab0
+- siemens/simatic-s7-300-cpu-317f-2-pn-dp
+- siemens/simatic-s7-300-cpu-317f-2-pn-dp-6es7317-2fk14-0ab0
+- siemens/simatic-s7-300-cpu-317t-3-pn-dp
+- siemens/simatic-s7-300-cpu-317t-3-pn-dp-6es7317-7tk10-0ab0
+- siemens/simatic-s7-300-cpu-317tf-3-pn-dp
+- siemens/simatic-s7-300-cpu-317tf-3-pn-dp-6es7317-7ul10-0ab0
+- siemens/simatic-s7-300-cpu-319-3-pn-dp
+- siemens/simatic-s7-300-cpu-319-3-pn-dp-6es7318-3el01-0ab0
+- siemens/simatic-s7-300-cpu-319f-3-pn-dp
+- siemens/simatic-s7-300-cpu-319f-3-pn-dp-6es7318-3fl01-0ab0
+- siemens/siplus-s7-300-cpu-314c-2-pn-dp
+- siemens/siplus-s7-300-cpu-314c-2-pn-dp-6ag1314-6eh04-7ab0
+- siemens/siplus-s7-300-cpu-315-2-pn-dp
+- siemens/siplus-s7-300-cpu-315-2-pn-dp-6ag1315-2eh14-7ab0
+- siemens/siplus-s7-300-cpu-315f-2-pn-dp
+- siemens/siplus-s7-300-cpu-315f-2-pn-dp-6ag1315-2fj14-2ab0
+- siemens/siplus-s7-300-cpu-317-2-pn-dp
+- siemens/siplus-s7-300-cpu-317-2-pn-dp-6ag1317-2ek14-7ab0
+- siemens/siplus-s7-300-cpu-317f-2-pn-dp
+- siemens/siplus-s7-300-cpu-317f-2-pn-dp-6ag1317-2fk14-2ab0
+models:
+- mark: CPU 314C-2 PN/DP
+  name: SIMATIC S7-300 CPU 314C-2 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7314-6EH04-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  - ordernumber: 6AG1314-6EH04-7AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-s7-300-cpu-314c-2-pn-dp
+  - siemens/simatic-s7-300-cpu-314c-2-pn-dp-6es7314-6eh04-0ab0
+  - siemens/siplus-s7-300-cpu-314c-2-pn-dp
+  - siemens/siplus-s7-300-cpu-314c-2-pn-dp-6ag1314-6eh04-7ab0
+- mark: CPU 315-2 PN/DP
+  name: SIMATIC S7-300 CPU 315-2 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7315-2EH14-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  - cpe: cpe:2.3:h:siemens:simatic_s7-300_cpu_315-2_pn\/dp
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-300_cpu_315-2_pn\/dp&resultsPerPage=1
+  - ordernumber: 6AG1315-2EH14-7AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  - cpe: cpe:2.3:h:siemens:siplus_s7-300_cpu_315-2_pn\/dp
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:siplus_s7-300_cpu_315-2_pn\/dp&resultsPerPage=1
+  aliases:
+  - siemens/simatic-s7-300-cpu-315-2-pn-dp
+  - siemens/simatic-s7-300-cpu-315-2-pn-dp-6es7315-2eh14-0ab0
+  - siemens/siplus-s7-300-cpu-315-2-pn-dp
+  - siemens/siplus-s7-300-cpu-315-2-pn-dp-6ag1315-2eh14-7ab0
+- mark: CPU 315F-2 PN/DP
+  name: SIMATIC S7-300 CPU 315F-2 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7315-2FJ14-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  - ordernumber: 6AG1315-2FJ14-2AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-s7-300-cpu-315f-2-pn-dp
+  - siemens/simatic-s7-300-cpu-315f-2-pn-dp-6es7315-2fj14-0ab0
+  - siemens/siplus-s7-300-cpu-315f-2-pn-dp
+  - siemens/siplus-s7-300-cpu-315f-2-pn-dp-6ag1315-2fj14-2ab0
+- mark: CPU 315T-3 PN/DP
+  name: SIMATIC S7-300 CPU 315T-3 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7315-7TJ10-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-s7-300-cpu-315t-3-pn-dp
+  - siemens/simatic-s7-300-cpu-315t-3-pn-dp-6es7315-7tj10-0ab0
+- mark: CPU 317-2 PN/DP
+  name: SIMATIC S7-300 CPU 317-2 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7317-2EK14-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  - cpe: cpe:2.3:h:siemens:simatic_s7-300_cpu_317-2_pn\/dp
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-300_cpu_317-2_pn\/dp&resultsPerPage=1
+  - ordernumber: 6AG1317-2EK14-7AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-s7-300-cpu-317-2-pn-dp
+  - siemens/simatic-s7-300-cpu-317-2-pn-dp-6es7317-2ek14-0ab0
+  - siemens/siplus-s7-300-cpu-317-2-pn-dp
+  - siemens/siplus-s7-300-cpu-317-2-pn-dp-6ag1317-2ek14-7ab0
+- mark: CPU 317F-2 PN/DP
+  name: SIMATIC S7-300 CPU 317F-2 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7317-2FK14-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  - ordernumber: 6AG1317-2FK14-2AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-s7-300-cpu-317f-2-pn-dp
+  - siemens/simatic-s7-300-cpu-317f-2-pn-dp-6es7317-2fk14-0ab0
+  - siemens/siplus-s7-300-cpu-317f-2-pn-dp
+  - siemens/siplus-s7-300-cpu-317f-2-pn-dp-6ag1317-2fk14-2ab0
+- mark: CPU 317T-3 PN/DP
+  name: SIMATIC S7-300 CPU 317T-3 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7317-7TK10-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-s7-300-cpu-317t-3-pn-dp
+  - siemens/simatic-s7-300-cpu-317t-3-pn-dp-6es7317-7tk10-0ab0
+- mark: CPU 317TF-3 PN/DP
+  name: SIMATIC S7-300 CPU 317TF-3 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7317-7UL10-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-s7-300-cpu-317tf-3-pn-dp
+  - siemens/simatic-s7-300-cpu-317tf-3-pn-dp-6es7317-7ul10-0ab0
+- mark: CPU 319-3 PN/DP
+  name: SIMATIC S7-300 CPU 319-3 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7318-3EL01-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  - cpe: cpe:2.3:h:siemens:simatic_s7-300_cpu_319-3_pn\/dp
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7-300_cpu_319-3_pn\/dp&resultsPerPage=1
+  aliases:
+  - siemens/simatic-s7-300-cpu-319-3-pn-dp
+  - siemens/simatic-s7-300-cpu-319-3-pn-dp-6es7318-3el01-0ab0
+- mark: CPU 319F-3 PN/DP
+  name: SIMATIC S7-300 CPU 319F-3 PN/DP
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7318-3FL01-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-s7-300-cpu-319f-3-pn-dp
+  - siemens/simatic-s7-300-cpu-319f-3-pn-dp-6es7318-3fl01-0ab0

@@ -1,0 +1,51 @@
+key: lenovo/yoga-pro
+publisher: lenovo
+name: Yoga Pro
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+second_source: https://fwupd.org/lvfs/devices/com.lenovo.YogaUKCN.firmware
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+aliases:
+- lenovo/yoga-pro-7-15ash11-amd
+- lenovo/yoga-pro-7-15iph11
+- lenovo/yoga-pro-7-15iph11-bios
+- lenovo/yoga-pro-9-14irp8
+- lenovo/yoga-pro-9-14irp8-bios
+- lenovo/yoga-pro-9-16imh9
+- lenovo/yoga-pro-9-16imh9-bios
+models:
+- mark: 7 15ASH11 AMD
+  name: Yoga Pro 7 15ASH11 AMD
+  source: https://fwupd.org/lvfs/devices/com.lenovo.YogaUKCN.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.YogaUKCN.firmware
+  identifiers:
+  - lvfs: 63423692-59b4-4671-9116-e2d241ebf2b9
+    source: https://fwupd.org/lvfs/devices/com.lenovo.YogaUKCN.firmware
+  aliases:
+  - lenovo/yoga-pro-7-15ash11-amd
+- mark: 7 15IPH11
+  name: Yoga Pro 7 15IPH11
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  aliases:
+  - lenovo/yoga-pro-7-15iph11
+  - lenovo/yoga-pro-7-15iph11-bios
+- mark: 9 14IRP8
+  name: Yoga Pro 9 14IRP8
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  aliases:
+  - lenovo/yoga-pro-9-14irp8
+  - lenovo/yoga-pro-9-14irp8-bios
+- mark: 9 16IMH9
+  name: Yoga Pro 9 16IMH9
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  aliases:
+  - lenovo/yoga-pro-9-16imh9
+  - lenovo/yoga-pro-9-16imh9-bios

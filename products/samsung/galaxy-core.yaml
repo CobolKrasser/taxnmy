@@ -17,6 +17,7 @@ aliases:
 - samsung/galaxy-core-plus
 - samsung/galaxy-core-prime
 - samsung/galaxy-core-safe
+- samsung/galaxy-core-lite-lte
 models:
 - mark: 1st gen
   name: Galaxy Core (1st gen)
@@ -45,12 +46,15 @@ models:
   - samsung/galaxy-core-advance
 - mark: Lite
   name: Galaxy Core Lite
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  source: https://endoflife.date/samsung-mobile
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-core-lite
+  - samsung/galaxy-core-lite-lte
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
+  archived:
+    source: https://endoflife.date/samsung-mobile
 - mark: Max
   name: Galaxy Core Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv

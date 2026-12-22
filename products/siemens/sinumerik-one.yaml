@@ -8,4 +8,27 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:siemens:sinumerik_one
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sinumerik_one&resultsPerPage=1
-aliases: []
+aliases:
+- siemens/sinumerik-one-ncu-1740
+- siemens/sinumerik-one-ppu-1740
+models:
+- mark: NCU 1740
+  name: SINUMERIK ONE NCU 1740
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sinumerik_one_ncu_1740
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sinumerik_one_ncu_1740&resultsPerPage=1
+  aliases:
+  - siemens/sinumerik-one-ncu-1740
+- mark: PPU 1740
+  name: SINUMERIK ONE PPU 1740
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sinumerik_one_ppu_1740
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sinumerik_one_ppu_1740&resultsPerPage=1
+  aliases:
+  - siemens/sinumerik-one-ppu-1740

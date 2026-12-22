@@ -49,6 +49,64 @@ identifiers:
   source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
 - ordernumber: 6ES7217-1AG40-0XB0
   source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1212-1BE40-4XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1212-1BE40-2XB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+- ordernumber: 6AG1212-1HE40-2XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1212-1HE40-4XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1212-1AE40-2XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1212-1AE40-4XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG2212-1AE40-1XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1214-1BG40-5XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1214-1BG40-2XB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+- ordernumber: 6AG1214-1BG40-4XB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+- ordernumber: 6AG1214-1AG40-2XB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+- ordernumber: 6AG1214-1AG40-4XB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+- ordernumber: 6AG1214-1AG40-5XB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+- ordernumber: 6AG1214-1HG40-2XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1214-1HG40-4XB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+- ordernumber: 6AG1214-1HG40-5XB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+- ordernumber: 6AG2214-1AG40-1XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1214-1AF40-5XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1214-1HF40-5XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1215-1BG40-4XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1215-1BG40-5XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1215-1BG40-2XB0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-021-02.json
+- ordernumber: 6AG1215-1AG40-2XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1215-1AG40-4XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1215-1HG40-2XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1215-1HG40-4XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1215-1HG40-5XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1215-1AG40-5XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
+- ordernumber: 6AG1215-1AF40-5XB0
+  source: https://cert-portal.siemens.com/productcert/csaf/ssa-244969.json
 aliases:
 - siemens/simatic-s7-1200-cpu-family
 - siemens/simatic-s7-1200
@@ -72,3 +130,23 @@ aliases:
 - siemens/simatic-s7-1200-cpu-1215fc-dc-dc-dc
 - siemens/simatic-s7-1200-cpu-1215fc-dc-dc-rly
 - siemens/simatic-s7-1200-cpu-1217c-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1212-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1212c-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1212-dc-dc-rly
+- siemens/siplus-s7-1200-cpu-1212c-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1212c-dc-dc-dc-rail
+- siemens/siplus-s7-1200-cpu-1214-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1214c-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1214-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1214c-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1214-dc-dc-rly
+- siemens/siplus-s7-1200-cpu-1214c-dc-dc-rly
+- siemens/siplus-s7-1200-cpu-1214c-dc-dc-dc-rail
+- siemens/siplus-s7-1200-cpu-1214fc-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1214fc-dc-dc-rly
+- siemens/siplus-s7-1200-cpu-1215-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1215c-ac-dc-rly
+- siemens/siplus-s7-1200-cpu-1215-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1215-dc-dc-rly
+- siemens/siplus-s7-1200-cpu-1215c-dc-dc-dc
+- siemens/siplus-s7-1200-cpu-1215fc-dc-dc-dc

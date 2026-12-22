@@ -90,6 +90,7 @@ aliases:
 - tp-link/archer-vr2100-v1
 - tp-link/archer-vr2600v
 - tp-link/archer-vx1800v-v1
+- tp-link/archer-c20-ac750
 models:
 - mark: A6 v4
   name: Archer A6 v4
@@ -516,3 +517,10 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-15427
   aliases:
   - tp-link/archer-vx1800v-v1
+- mark: C20 AC750
+  name: Archer C20 AC750
+  source: https://openwrt.org/toh/tp-link/archer_c20_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/archer_c20_v1
+  aliases:
+  - tp-link/archer-c20-ac750

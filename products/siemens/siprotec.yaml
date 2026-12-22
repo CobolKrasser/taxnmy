@@ -8,4 +8,29 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:siemens:siprotec
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-aliases: []
+aliases:
+- siemens/siprotec-7sd686
+- siemens/siprotec-7sj686
+- siemens/siprotec-7ut686
+models:
+- mark: 7SD686
+  name: SIPROTEC 7SD686
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - siemens/siprotec-7sd686
+- mark: 7SJ686
+  name: SIPROTEC 7SJ686
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - siemens/siprotec-7sj686
+- mark: 7UT686
+  name: SIPROTEC 7UT686
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - siemens/siprotec-7ut686

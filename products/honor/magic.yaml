@@ -23,12 +23,12 @@ aliases:
 - honor/magic8-pro
 - honor/magic9-lite-plus
 - honor/magic9-pro-max
-- honor/magic5-pro
-- honor/magic6-pro
-- honor/magic7-pro
 - honor/magic4-lite-5g
 - honor/magic6-lite-5g
 - honor/magic5-lite-5g
+- honor/magic5-pro
+- honor/magic6-pro
+- honor/magic7-pro
 models:
 - mark: 1st gen
   name: Magic (1st gen)
@@ -79,7 +79,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic5
-  - honor/magic5-pro
 - mark: Magic6
   name: Magic6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -88,7 +87,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic6
-  - honor/magic6-pro
 - mark: Magic7
   name: Magic7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -97,7 +95,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic7
-  - honor/magic7-pro
 - mark: Magic7 Lite
   name: Magic7 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -154,3 +151,27 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic5-lite-5g
+- mark: Magic5 Pro
+  name: Magic5 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/magic5-pro
+- mark: Magic6 Pro
+  name: Magic6 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/magic6-pro
+- mark: Magic7 Pro
+  name: Magic7 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - honor/magic7-pro

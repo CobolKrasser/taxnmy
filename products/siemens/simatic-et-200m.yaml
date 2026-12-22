@@ -1,0 +1,39 @@
+key: siemens/simatic-et-200m
+publisher: siemens
+name: SIMATIC ET 200M
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/simatic-et-200m-im-153-4-pn-io-hf
+- siemens/simatic-et-200m-im-153-4-pn-io-st
+- siemens/simatic-et-200m-im-153-4-pn-io-hf-incl-siplus-variants
+- siemens/simatic-et-200m-im-153-4-pn-io-st-incl-siplus-variants
+models:
+- mark: IM 153-4 PN IO HF
+  name: SIMATIC ET 200M IM 153-4 PN IO HF
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7153-4BA00-0XB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-105-03.json
+  - cpe: cpe:2.3:h:siemens:simatic_et200m_im153-4_pn_io_hf
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_et200m_im153-4_pn_io_hf&resultsPerPage=1
+  aliases:
+  - siemens/simatic-et-200m-im-153-4-pn-io-hf
+  - siemens/simatic-et-200m-im-153-4-pn-io-hf-incl-siplus-variants
+- mark: IM 153-4 PN IO ST
+  name: SIMATIC ET 200M IM 153-4 PN IO ST
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7153-4AA01-0XB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-105-03.json
+  - cpe: cpe:2.3:h:siemens:simatic_et200m_im153-4_pn_io_st
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_et200m_im153-4_pn_io_st&resultsPerPage=1
+  aliases:
+  - siemens/simatic-et-200m-im-153-4-pn-io-st
+  - siemens/simatic-et-200m-im-153-4-pn-io-st-incl-siplus-variants

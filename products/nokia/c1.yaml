@@ -9,5 +9,39 @@ versions:
 aliases:
 - hmd-global/nokia-c1
 - nokia/nokia-c1
-archived:
-  source: https://endoflife.date/nokia
+- nokia/c1-2nd-edition
+- hmd-global/nokia-c1-2nd-edition
+- nokia/nokia-c1-2nd-edition
+- nokia/c1-plus
+- hmd-global/nokia-c1-plus
+- nokia/nokia-c1-plus
+models:
+- mark: 1st gen
+  name: C1 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    source: https://endoflife.date/nokia
+  archived:
+    source: https://endoflife.date/nokia
+- mark: 2nd Edition
+  name: C1 2nd Edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    source: https://endoflife.date/nokia
+  archived:
+    source: https://endoflife.date/nokia
+  aliases:
+  - nokia/c1-2nd-edition
+  - hmd-global/nokia-c1-2nd-edition
+  - nokia/nokia-c1-2nd-edition
+- mark: Plus
+  name: C1 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    source: https://endoflife.date/nokia
+  archived:
+    source: https://endoflife.date/nokia
+  aliases:
+  - nokia/c1-plus
+  - hmd-global/nokia-c1-plus
+  - nokia/nokia-c1-plus

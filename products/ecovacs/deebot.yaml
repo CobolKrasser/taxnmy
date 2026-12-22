@@ -1,0 +1,242 @@
+key: ecovacs/deebot
+publisher: ecovacs
+name: DEEBOT
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- ecovacs/deebot-n30-omni
+- ecovacs/deebot-n30-pro-omni
+- ecovacs/deebot-t10
+- ecovacs/deebot-t10-omni
+- ecovacs/deebot-t10-turbo
+- ecovacs/deebot-t30-omni
+- ecovacs/deebot-t30s
+- ecovacs/deebot-x1
+- ecovacs/deebot-x1-omni
+- ecovacs/deebot-x1-pro-omni
+- ecovacs/deebot-x1-turbo
+- ecovacs/deebot-x1e-omni
+- ecovacs/deebot-x1s-pro
+- ecovacs/deebot-x1s-pro-plus
+- ecovacs/deebot-x2-combo
+- ecovacs/deebot-x2-omni
+- ecovacs/deebot-x2-pro
+- ecovacs/deebot-x2s
+- ecovacs/deebot-x5-pro
+- ecovacs/deebot-x5-pro-plus
+- ecovacs/deebot-x5-pro-ultra
+- ecovacs/deebot-t10-plus
+- ecovacs/deebot-x1-plus
+models:
+- mark: N30 OMNI
+  name: DEEBOT N30 OMNI
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ecovacs/deebot-n30-omni
+- mark: N30 PRO OMNI
+  name: DEEBOT N30 PRO OMNI
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - ecovacs/deebot-n30-pro-omni
+- mark: T10
+  name: DEEBOT T10
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_t10
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_t10&resultsPerPage=1
+  - cpe: cpe:2.3:h:ecovacs:deebot_t10_plus
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_t10_plus&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-t10
+  - ecovacs/deebot-t10-plus
+- mark: T10 OMNI
+  name: DEEBOT T10 OMNI
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_t10_omni
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_t10_omni&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-t10-omni
+- mark: T10 TURBO
+  name: DEEBOT T10 TURBO
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_t10_turbo
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_t10_turbo&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-t10-turbo
+- mark: T30 OMNI
+  name: DEEBOT T30 OMNI
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_t30_omni
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_t30_omni&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-t30-omni
+- mark: T30S
+  name: DEEBOT T30S
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_t30s
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_t30s&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-t30s
+- mark: X1
+  name: DEEBOT X1
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x1
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x1&resultsPerPage=1
+  - cpe: cpe:2.3:h:ecovacs:deebot_x1_plus
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x1_plus&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x1
+  - ecovacs/deebot-x1-plus
+- mark: X1 OMNI
+  name: DEEBOT X1 OMNI
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x1_omni
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x1_omni&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x1-omni
+- mark: X1 PRO OMNI
+  name: DEEBOT X1 PRO OMNI
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x1_pro_omni
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x1_pro_omni&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x1-pro-omni
+- mark: X1 TURBO
+  name: DEEBOT X1 TURBO
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x1_turbo
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x1_turbo&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x1-turbo
+- mark: X1e OMNI
+  name: DEEBOT X1e OMNI
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x1e_omni
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x1e_omni&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x1e-omni
+- mark: X1S PRO
+  name: DEEBOT X1S PRO
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x1s_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x1s_pro&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x1s-pro
+- mark: X1S PRO PLUS
+  name: DEEBOT X1S PRO PLUS
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x1s_pro_plus
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x1s_pro_plus&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x1s-pro-plus
+- mark: X2 COMBO
+  name: DEEBOT X2 COMBO
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x2_combo
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x2_combo&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x2-combo
+- mark: X2 OMNI
+  name: DEEBOT X2 OMNI
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x2_omni
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x2_omni&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x2-omni
+- mark: X2 PRO
+  name: DEEBOT X2 PRO
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x2_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x2_pro&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x2-pro
+- mark: X2S
+  name: DEEBOT X2S
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x2s
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x2s&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x2s
+- mark: X5 PRO
+  name: DEEBOT X5 PRO
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x5_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x5_pro&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x5-pro
+- mark: X5 PRO PLUS
+  name: DEEBOT X5 PRO PLUS
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x5_pro_plus
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x5_pro_plus&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x5-pro-plus
+- mark: X5 PRO ULTRA
+  name: DEEBOT X5 PRO ULTRA
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:ecovacs:deebot_x5_pro_ultra
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ecovacs:deebot_x5_pro_ultra&resultsPerPage=1
+  aliases:
+  - ecovacs/deebot-x5-pro-ultra

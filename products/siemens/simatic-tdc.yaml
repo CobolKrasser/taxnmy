@@ -1,0 +1,31 @@
+key: siemens/simatic-tdc
+publisher: siemens
+name: SIMATIC TDC
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/simatic-tdc-cp51m1
+- siemens/simatic-tdc-cpu555
+models:
+- mark: CP51M1
+  name: SIMATIC TDC CP51M1
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:simatic_tdc_cp51m1
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_tdc_cp51m1&resultsPerPage=1
+  aliases:
+  - siemens/simatic-tdc-cp51m1
+- mark: CPU555
+  name: SIMATIC TDC CPU555
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:simatic_tdc_cpu555
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_tdc_cpu555&resultsPerPage=1
+  aliases:
+  - siemens/simatic-tdc-cpu555

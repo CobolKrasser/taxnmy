@@ -20,7 +20,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - leagoo/power-2
-  - leagoo/power-2-pro
 - mark: '5'
   name: Power 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -42,3 +41,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - leagoo/power-5-lite
+- mark: 2 Pro
+  name: Power 2 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - leagoo/power-2-pro

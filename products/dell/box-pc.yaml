@@ -1,0 +1,36 @@
+key: dell/box-pc
+publisher: dell
+name: Box PC
+kind: device
+source: https://fwupd.org/lvfs/devices/com.dell.uefiaee2604a.firmware
+second_source: https://fwupd.org/lvfs/devices/com.dell.uefia0a3aa54.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.dell.uefiaee2604a.firmware
+aliases:
+- dell/box-pc-3000
+- dell/embedded-pc-3000
+- dell/box-pc-5000
+- dell/embedded-pc-5000
+models:
+- mark: '3000'
+  name: Box PC 3000
+  source: https://fwupd.org/lvfs/devices/com.dell.uefiaee2604a.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefiaee2604a.firmware
+  identifiers:
+  - lvfs: aee2604a-7e36-4738-918d-a8eb8e307e65
+    source: https://fwupd.org/lvfs/devices/com.dell.uefiaee2604a.firmware
+  aliases:
+  - dell/box-pc-3000
+  - dell/embedded-pc-3000
+- mark: '5000'
+  name: Box PC 5000
+  source: https://fwupd.org/lvfs/devices/com.dell.uefia0a3aa54.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia0a3aa54.firmware
+  identifiers:
+  - lvfs: a0a3aa54-0491-4077-b985-c057ad3e749b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefia0a3aa54.firmware
+  aliases:
+  - dell/box-pc-5000
+  - dell/embedded-pc-5000

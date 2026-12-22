@@ -5,8 +5,6 @@ kind: device
 source: https://endoflife.date/oneplus
 versions:
   source: https://endoflife.date/oneplus
-archived:
-  source: https://endoflife.date/oneplus
 aliases:
 - oneplus/oneplus-pad
 - oneplus/pad-2
@@ -22,6 +20,8 @@ models:
   name: Pad (1st gen)
   source: https://endoflife.date/oneplus
   versions:
+    source: https://endoflife.date/oneplus
+  archived:
     source: https://endoflife.date/oneplus
 - mark: '2'
   name: Pad 2

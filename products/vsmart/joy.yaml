@@ -46,8 +46,6 @@ models:
     source: https://wiki.lineageos.org/devices/casuarina/variant1/
   aliases:
   - vsmart/joy-3
-  - vsmart/joy-3-plus
-  second_source: https://wiki.lineageos.org/devices/casuarina/variant2/
 - mark: '4'
   name: Joy 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -56,3 +54,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vsmart/joy-4
+- mark: 3+
+  name: Joy 3+
+  source: https://wiki.lineageos.org/devices/casuarina/variant2/
+  versions:
+    source: https://wiki.lineageos.org/devices/casuarina/variant2/
+  aliases:
+  - vsmart/joy-3-plus

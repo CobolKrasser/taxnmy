@@ -6,4 +6,30 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- lenovo/z5-pro-gt
+- lenovo/z5-pro
+- lenovo/z5s
+models:
+- mark: 1st gen
+  name: Z5 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Pro GT
+  name: Z5 Pro GT
+  source: https://wiki.lineageos.org/devices/heart/
+  versions:
+    source: https://wiki.lineageos.org/devices/heart/
+  aliases:
+  - lenovo/z5-pro-gt
+  - lenovo/z5-pro
+- mark: Z5s
+  name: Z5s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/z5s

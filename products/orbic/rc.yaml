@@ -1,0 +1,28 @@
+key: orbic/rc
+publisher: orbic
+name: RC
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- orbic/rc10rl1t-rw
+- orbic/rc609lp-rwanz
+models:
+- mark: RC10RL1T-RW
+  name: RC10RL1T-RW
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orbic/rc10rl1t-rw
+- mark: RC609LP-RWANZ
+  name: RC609LP-RWANZ
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orbic/rc609lp-rwanz

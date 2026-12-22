@@ -1,0 +1,33 @@
+key: dell/16
+publisher: dell
+name: '16'
+kind: device
+source: https://fwupd.org/lvfs/devices/com.dell.uefibee843ec.firmware
+second_source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+versions:
+  source: https://fwupd.org/lvfs/devices/com.dell.uefibee843ec.firmware
+aliases:
+- dell/16-dc16251
+- dell/16-dc16250
+- dell/16-premium-da16250
+- dell/xps-16-16-premium-da16250
+models:
+- mark: DC16251
+  name: 16 DC16251
+  source: https://fwupd.org/lvfs/devices/com.dell.uefibee843ec.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefibee843ec.firmware
+  identifiers:
+  - lvfs: bee843ec-fff9-4ef9-a991-aa8271465263
+    source: https://fwupd.org/lvfs/devices/com.dell.uefibee843ec.firmware
+  aliases:
+  - dell/16-dc16251
+  - dell/16-dc16250
+- mark: Premium DA16250
+  name: 16 Premium DA16250
+  source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-36579
+  aliases:
+  - dell/16-premium-da16250
+  - dell/xps-16-16-premium-da16250

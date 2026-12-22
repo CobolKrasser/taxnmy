@@ -1,0 +1,49 @@
+key: wacom/cintiq
+publisher: wacom
+name: Cintiq
+kind: device
+source: https://fwupd.org/lvfs/devices/com.wacom.DTK168.main.firmware
+second_source: https://fwupd.org/lvfs/devices/com.wacom.DTK246.main.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.wacom.DTK168.main.firmware
+aliases:
+- wacom/cintiq-16-third-generation
+- wacom-technology/cintiq-16-third-generation
+- wacom/cintiq-24
+- wacom-technology/cintiq-24
+- wacom/cintiq-24-touch
+- wacom-technology/cintiq-24-touch
+models:
+- mark: 16 Third Generation
+  name: Cintiq 16 Third Generation
+  source: https://fwupd.org/lvfs/devices/com.wacom.DTK168.main.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTK168.main.firmware
+  identifiers:
+  - lvfs: ee436ca2-77b7-5d33-8039-ed9f409cb882
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTK168.main.firmware
+  aliases:
+  - wacom/cintiq-16-third-generation
+  - wacom-technology/cintiq-16-third-generation
+- mark: '24'
+  name: Cintiq 24
+  source: https://fwupd.org/lvfs/devices/com.wacom.DTK246.main.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTK246.main.firmware
+  identifiers:
+  - lvfs: 6049f8a4-2d66-5799-8767-8f4d32542682
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTK246.main.firmware
+  aliases:
+  - wacom/cintiq-24
+  - wacom-technology/cintiq-24
+- mark: 24 Touch
+  name: Cintiq 24 Touch
+  source: https://fwupd.org/lvfs/devices/com.wacom.DTH246.main.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTH246.main.firmware
+  identifiers:
+  - lvfs: c34b4006-7934-5492-9a3f-c99ea41cb7b1
+    source: https://fwupd.org/lvfs/devices/com.wacom.DTH246.main.firmware
+  aliases:
+  - wacom/cintiq-24-touch
+  - wacom-technology/cintiq-24-touch

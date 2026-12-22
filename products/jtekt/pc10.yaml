@@ -1,0 +1,28 @@
+key: jtekt/pc10
+publisher: jtekt
+name: PC10
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- jtekt/pc10b-e-c-tcu-6521
+- jtekt/pc10el-type-tcc-4747
+models:
+- mark: PC10B-E/C TCU-6521
+  name: PC10B-E/C TCU-6521
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:jtekt:pc10b-e\/c_tcu-6521
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:jtekt:pc10b-e\/c_tcu-6521&resultsPerPage=1
+  aliases:
+  - jtekt/pc10b-e-c-tcu-6521
+- mark: PC10EL Type=TCC-4747
+  name: PC10EL Type=TCC-4747
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - jtekt/pc10el-type-tcc-4747

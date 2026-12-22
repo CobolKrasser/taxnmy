@@ -19,7 +19,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vsmart/active-1
-  - vsmart/active-1-plus
 - mark: '3'
   name: Active 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -28,3 +27,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vsmart/active-3
+- mark: 1 +
+  name: Active 1 +
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vsmart/active-1-plus

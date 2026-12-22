@@ -1,0 +1,156 @@
+key: friendlyelec/nanopi
+publisher: friendlyelec
+name: NanoPi
+kind: device
+source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_m1_plus
+second_source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_neo
+versions:
+  source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_m1_plus
+aliases:
+- friendlyelec/nanopi-m1-plus
+- friendlyelec/nanopi-neo
+- friendlyelec/nanopi-neo-air
+- friendlyelec/nanopi-neo-core2
+- friendlyelec/nanopi-neo-plus2
+- friendlyelec/nanopi-neo2
+- friendlyelec/nanopi-neo4
+- friendlyelec/nanopi-r1
+- friendlyelec/nanopi-r1s-h5
+- friendlyelec/nanopi-r2c
+- friendlyelec/nanopi-r2s
+- friendlyelec/nanopi-r3s
+- friendlyelec/nanopi-r4s
+- friendlyelec/nanopi-r5c
+- friendlyelec/nanopi-r5s
+- friendlyelec/nanopi-r6c
+- friendlyelec/nanopi-r6s
+- friendlyelec/nanopi-r76s
+models:
+- mark: M1 Plus
+  name: NanoPi M1 Plus
+  source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_m1_plus
+  versions:
+    source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_m1_plus
+  aliases:
+  - friendlyelec/nanopi-m1-plus
+- mark: NEO
+  name: NanoPi NEO
+  source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_neo
+  versions:
+    source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_neo
+  aliases:
+  - friendlyelec/nanopi-neo
+- mark: NEO Air
+  name: NanoPi NEO Air
+  source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nano_pi_neo_air
+  versions:
+    source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nano_pi_neo_air
+  aliases:
+  - friendlyelec/nanopi-neo-air
+- mark: NEO Core2
+  name: NanoPi NEO Core2
+  source: https://openwrt.org/toh/friendlyarm/nanopi_neo_core2
+  versions:
+    source: https://openwrt.org/toh/friendlyarm/nanopi_neo_core2
+  aliases:
+  - friendlyelec/nanopi-neo-core2
+- mark: NEO Plus2
+  name: NanoPi NEO Plus2
+  source: https://openwrt.org/toh/friendlyarm/nanopi_neo_plus2
+  versions:
+    source: https://openwrt.org/toh/friendlyarm/nanopi_neo_plus2
+  aliases:
+  - friendlyelec/nanopi-neo-plus2
+- mark: NEO2
+  name: NanoPi NEO2
+  source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_neo2
+  versions:
+    source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_neo2
+  aliases:
+  - friendlyelec/nanopi-neo2
+- mark: NEO4
+  name: NanoPi NEO4
+  source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_neo4
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_neo4
+  aliases:
+  - friendlyelec/nanopi-neo4
+- mark: R1
+  name: NanoPi R1
+  source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_r1
+  versions:
+    source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_r1
+  aliases:
+  - friendlyelec/nanopi-r1
+- mark: R1S H5
+  name: NanoPi R1S H5
+  source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_r1s_h5
+  versions:
+    source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_r1s_h5
+  aliases:
+  - friendlyelec/nanopi-r1s-h5
+- mark: R2C
+  name: NanoPi R2C
+  source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_r2c
+  versions:
+    source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_r2c
+  aliases:
+  - friendlyelec/nanopi-r2c
+- mark: R2S
+  name: NanoPi R2S
+  source: https://openwrt.org/toh/friendlyarm/nanopi_r2s
+  versions:
+    source: https://openwrt.org/toh/friendlyarm/nanopi_r2s
+  aliases:
+  - friendlyelec/nanopi-r2s
+- mark: R3S
+  name: NanoPi R3S
+  source: https://openwrt.org/toh/friendlyelec/nanopi_r3s
+  versions:
+    source: https://openwrt.org/toh/friendlyelec/nanopi_r3s
+  aliases:
+  - friendlyelec/nanopi-r3s
+- mark: R4S
+  name: NanoPi R4S
+  source: https://openwrt.org/toh/friendlyarm/nanopi_r4s_v1
+  versions:
+    source: https://openwrt.org/toh/friendlyarm/nanopi_r4s_v1
+  aliases:
+  - friendlyelec/nanopi-r4s
+- mark: R5C
+  name: NanoPi R5C
+  source: https://openwrt.org/toh/friendlyarm/nanopi_r5c
+  versions:
+    source: https://openwrt.org/toh/friendlyarm/nanopi_r5c
+  aliases:
+  - friendlyelec/nanopi-r5c
+- mark: R5S
+  name: NanoPi R5S
+  source: https://openwrt.org/toh/friendlyarm/nanopi_r5s
+  versions:
+    source: https://openwrt.org/toh/friendlyarm/nanopi_r5s
+  aliases:
+  - friendlyelec/nanopi-r5s
+- mark: R6C
+  name: NanoPi R6C
+  source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_r6c
+  versions:
+    source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_r6c
+  aliases:
+  - friendlyelec/nanopi-r6c
+- mark: R6S
+  name: NanoPi R6S
+  source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_r6s
+  versions:
+    source: https://openwrt.org/toh/hwdata/friendlyarm/friendlyarm_nanopi_r6s
+  aliases:
+  - friendlyelec/nanopi-r6s
+- mark: R76S
+  name: NanoPi R76S
+  source: https://openwrt.org/toh/friendlyarm/nanopi_r76s
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/friendlyarm/nanopi_r76s
+  aliases:
+  - friendlyelec/nanopi-r76s

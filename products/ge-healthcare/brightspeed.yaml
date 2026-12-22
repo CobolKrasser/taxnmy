@@ -1,0 +1,53 @@
+key: ge-healthcare/brightspeed
+publisher: ge-healthcare
+name: BrightSpeed
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- ge-healthcare/brightspeed-edge
+- ge-healthcare/brightspeed-edge-select
+- ge-healthcare/brightspeed-elite
+- ge-healthcare/brightspeed-elite-select
+models:
+- mark: Edge
+  name: BrightSpeed Edge
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:brightspeed_edge
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:brightspeed_edge&resultsPerPage=1
+  aliases:
+  - ge-healthcare/brightspeed-edge
+- mark: Edge Select
+  name: BrightSpeed Edge Select
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:brightspeed_edge_select
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:brightspeed_edge_select&resultsPerPage=1
+  aliases:
+  - ge-healthcare/brightspeed-edge-select
+- mark: Elite
+  name: BrightSpeed Elite
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:brightspeed_elite
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:brightspeed_elite&resultsPerPage=1
+  aliases:
+  - ge-healthcare/brightspeed-elite
+- mark: Elite Select
+  name: BrightSpeed Elite Select
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:gehealthcare:brightspeed_elite_select
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:gehealthcare:brightspeed_elite_select&resultsPerPage=1
+  aliases:
+  - ge-healthcare/brightspeed-elite-select

@@ -6,4 +6,27 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- lenovo/s90-l
+- lenovo/s90-a
+- lenovo/s90-t
+- lenovo/s90-u
+models:
+- mark: 1st gen
+  name: S90 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/s90-a
+  - lenovo/s90-t
+  - lenovo/s90-u
+- mark: L
+  name: S90-L
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/s90-l

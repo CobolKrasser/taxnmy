@@ -1,0 +1,83 @@
+key: siemens/desigo-pxm
+publisher: siemens
+name: Desigo PXM
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/desigo-pxm20-e
+- siemens/desigo-pxm30-1
+- siemens/desigo-pxm30-e
+- siemens/desigo-pxm40-1
+- siemens/desigo-pxm40-e
+- siemens/desigo-pxm50-1
+- siemens/desigo-pxm50-e
+models:
+- mark: PXM20-E
+  name: Desigo PXM20-E
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/desigo-pxm20-e
+- mark: PXM30-1
+  name: Desigo PXM30-1
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxm30-1
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxm30-1&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxm30-1
+- mark: PXM30.E
+  name: Desigo PXM30.E
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxm30.e
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxm30.e&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxm30-e
+- mark: PXM40-1
+  name: Desigo PXM40-1
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxm40-1
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxm40-1&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxm40-1
+- mark: PXM40.E
+  name: Desigo PXM40.E
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxm40.e
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxm40.e&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxm40-e
+- mark: PXM50-1
+  name: Desigo PXM50-1
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxm50-1
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxm50-1&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxm50-1
+- mark: PXM50.E
+  name: Desigo PXM50.E
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxm50.e
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxm50.e&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxm50-e

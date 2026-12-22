@@ -1,0 +1,33 @@
+key: lenovo/smart-network-ptz
+publisher: lenovo
+name: Smart Network PTZ
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-16754
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-16754
+aliases:
+- lenovo/smart-network-ptz-x5e
+- lenovo/smart-network-ptz-x5q
+- lenovo/smart-network-ptz-x5t
+models:
+- mark: X5E
+  name: Smart Network PTZ X5E
+  source: https://www.cve.org/CVERecord?id=CVE-2026-16754
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-16754
+  aliases:
+  - lenovo/smart-network-ptz-x5e
+- mark: X5Q
+  name: Smart Network PTZ X5Q
+  source: https://www.cve.org/CVERecord?id=CVE-2026-16754
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-16754
+  aliases:
+  - lenovo/smart-network-ptz-x5q
+- mark: X5T
+  name: Smart Network PTZ X5T
+  source: https://www.cve.org/CVERecord?id=CVE-2026-16754
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-16754
+  aliases:
+  - lenovo/smart-network-ptz-x5t

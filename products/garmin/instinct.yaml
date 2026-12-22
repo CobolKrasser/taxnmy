@@ -1,0 +1,100 @@
+key: garmin/instinct
+publisher: garmin
+name: Instinct
+kind: device
+source: https://developer.garmin.com/connect-iq/compatible-devices/
+versions:
+  assumed: true
+  listed: https://developer.garmin.com/connect-iq/compatible-devices/
+aliases:
+- garmin/instinct-2
+- garmin/instinct-2-solar-dual-power-dezl-edition
+- garmin/instinct-2s
+- garmin/instinct-2s-solar-dual-power
+- garmin/instinct-2x-solar
+- garmin/instinct-3-amoled-45mm
+- garmin/instinct-3-amoled-50mm
+- garmin/instinct-3-solar-45mm
+- garmin/instinct-3-solar-45mm-50mm
+- garmin/instinct-e-40mm
+- garmin/instinct-e-45mm
+- garmin/instinct-2-solar
+- garmin/instinct-2s-solar
+- garmin/instinct-3-solar-50mm
+- garmin/instinct-2-dezl-edition
+- garmin/instinct-2-dual-power
+- garmin/instinct-2s-dual-power
+models:
+- mark: '2'
+  name: Instinct 2
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/instinct-2
+  - garmin/instinct-2-solar-dual-power-dezl-edition
+  - garmin/instinct-2-solar
+  - garmin/instinct-2-dezl-edition
+  - garmin/instinct-2-dual-power
+- mark: 2S
+  name: Instinct 2S
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/instinct-2s
+  - garmin/instinct-2s-solar-dual-power
+  - garmin/instinct-2s-solar
+  - garmin/instinct-2s-dual-power
+- mark: 2X Solar
+  name: Instinct 2X Solar
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/instinct-2x-solar
+- mark: 3 AMOLED 45mm
+  name: Instinct 3 AMOLED 45mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/instinct-3-amoled-45mm
+- mark: 3 AMOLED 50mm
+  name: Instinct 3 AMOLED 50mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/instinct-3-amoled-50mm
+- mark: 3 Solar 45mm
+  name: Instinct 3 Solar 45mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/instinct-3-solar-45mm
+  - garmin/instinct-3-solar-45mm-50mm
+  - garmin/instinct-3-solar-50mm
+- mark: E 40mm
+  name: Instinct E 40mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/instinct-e-40mm
+- mark: E 45mm
+  name: Instinct E 45mm
+  source: https://developer.garmin.com/connect-iq/compatible-devices/
+  versions:
+    assumed: true
+    listed: https://developer.garmin.com/connect-iq/compatible-devices/
+  aliases:
+  - garmin/instinct-e-45mm

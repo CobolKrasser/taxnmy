@@ -7,3 +7,64 @@ versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
 aliases:
 - schneider-electric/scadapacktm
+- schneider-electric/scadapack-32
+- schneider-electric/scadapack-470r
+- schneider-electric/scadapack-47x
+- schneider-electric/scadapack-47xd
+- schneider-electric/scadapack-47xi
+- schneider-electric/scadapack-53xe-rtus
+- schneider-electric/scadapack-57x
+- schneider-electric/scadapack-32-rtu
+- schneider-electric/scadapack-57x-rtus
+models:
+- mark: '32'
+  name: SCADAPack 32
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/scadapack-32
+  - schneider-electric/scadapack-32-rtu
+- mark: 470R
+  name: SCADAPack 470R
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/scadapack-470r
+- mark: 47x
+  name: SCADAPack 47x
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/scadapack-47x
+- mark: 47xd
+  name: SCADAPack 47xd
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/scadapack-47xd
+- mark: 47xi
+  name: SCADAPack 47xi
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/scadapack-47xi
+- mark: 53xE RTUs
+  name: SCADAPack 53xE RTUs
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/scadapack-53xe-rtus
+- mark: 57x
+  name: SCADAPack 57x
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/scadapack-57x
+  - schneider-electric/scadapack-57x-rtus

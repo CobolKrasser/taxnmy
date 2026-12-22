@@ -1,0 +1,49 @@
+key: schneider-electric/pacdrive
+publisher: schneider-electric
+name: PacDrive
+kind: device
+source: https://www.se.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+aliases:
+- schneider-electric/pacdrive-controller-lmc078
+- schneider-electric/pacdrive-eco-logic-controllers
+- schneider-electric/pacdrive-m-logic-controller
+- schneider-electric/pacdrive-pro-logic-controllers
+- schneider-electric/pacdrive-pro2-logic-controllers
+models:
+- mark: Controller LMC078
+  name: PacDrive Controller LMC078
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/pacdrive-controller-lmc078
+- mark: Eco Logic Controllers
+  name: PacDrive Eco Logic Controllers
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/pacdrive-eco-logic-controllers
+- mark: M Logic Controller
+  name: PacDrive M Logic Controller
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/pacdrive-m-logic-controller
+- mark: Pro Logic Controllers
+  name: PacDrive Pro Logic Controllers
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/pacdrive-pro-logic-controllers
+- mark: Pro2 Logic Controllers
+  name: PacDrive Pro2 Logic Controllers
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/pacdrive-pro2-logic-controllers

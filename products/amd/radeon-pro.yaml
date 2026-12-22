@@ -1,0 +1,50 @@
+key: amd/radeon-pro
+publisher: amd
+name: Radeon PRO
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+second_source: https://www.cve.org/CVERecord?id=CVE-2023-20508
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+aliases:
+- amd/radeon-pro-v520
+- amd/radeon-pro-v520-graphics-products
+- amd/radeon-pro-v620
+- amd/radeon-pro-v620-graphics-products
+- amd/v620-nv21
+- amd/radeon-pro-v710
+- amd/radeon-pro-v710-graphics-products
+- amd/radeon-pro-vii
+models:
+- mark: V520
+  name: Radeon PRO V520
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  aliases:
+  - amd/radeon-pro-v520
+  - amd/radeon-pro-v520-graphics-products
+- mark: V620
+  name: Radeon PRO V620
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  aliases:
+  - amd/radeon-pro-v620
+  - amd/radeon-pro-v620-graphics-products
+  - amd/v620-nv21
+- mark: V710
+  name: Radeon PRO V710
+  source: https://www.cve.org/CVERecord?id=CVE-2023-20508
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2023-20508
+  aliases:
+  - amd/radeon-pro-v710
+  - amd/radeon-pro-v710-graphics-products
+- mark: VII
+  name: Radeon PRO VII
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  aliases:
+  - amd/radeon-pro-vii

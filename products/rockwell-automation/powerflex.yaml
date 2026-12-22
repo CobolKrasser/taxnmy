@@ -1,0 +1,43 @@
+key: rockwell-automation/powerflex
+publisher: rockwell-automation
+name: PowerFlex
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- rockwell-automation/powerflex-525-ac-drives-with-embedded-ethernet-ip-and-safety
+- rockwell-automation/powerflex-527
+- rockwell-automation/powerflex-6000t
+- rockwell-automation/drives-powerflex-6000t
+- rockwell-automation/powerflex-755
+models:
+- mark: 525 AC Drives with embedded EtherNet/IP and Safety
+  name: PowerFlex 525 AC Drives with embedded EtherNet/IP and Safety
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/powerflex-525-ac-drives-with-embedded-ethernet-ip-and-safety
+- mark: '527'
+  name: PowerFlex 527
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/powerflex-527
+- mark: 6000T
+  name: PowerFlex 6000T
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/powerflex-6000t
+  - rockwell-automation/drives-powerflex-6000t
+- mark: '755'
+  name: PowerFlex 755
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/powerflex-755

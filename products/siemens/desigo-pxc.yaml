@@ -1,0 +1,176 @@
+key: siemens/desigo-pxc
+publisher: siemens
+name: Desigo PXC
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/desigo-pxc00-e-d
+- siemens/desigo-px-automation-controllers-pxc00-e-d
+- siemens/desigo-pxc00-u
+- siemens/desigo-px-automation-controllers-pxc00-u
+- siemens/desigo-pxc001-e-d
+- siemens/desigo-pxc100-e-d
+- siemens/desigo-pxc12-e-d
+- siemens/desigo-pxc128-u
+- siemens/desigo-pxc200-e-d
+- siemens/desigo-pxc22-1-e-d
+- siemens/desigo-px-automation-controllers-pxc22-1-e-d
+- siemens/desigo-pxc22-e-d
+- siemens/desigo-pxc3
+- siemens/desigo-pxc36-1-e-d
+- siemens/desigo-pxc4
+- siemens/desigo-pxc5
+- siemens/desigo-pxc50-e-d
+- siemens/desigo-pxc64-u
+- siemens/desigo-pxc7
+models:
+- mark: PXC00-E.D
+  name: Desigo PXC00-E.D
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxc00-e.d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxc00-e.d&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxc00-e-d
+  - siemens/desigo-px-automation-controllers-pxc00-e-d
+- mark: PXC00-U
+  name: Desigo PXC00-U
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxc00-u
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxc00-u&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxc00-u
+  - siemens/desigo-px-automation-controllers-pxc00-u
+- mark: PXC001-E.D
+  name: Desigo PXC001-E.D
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxc001-e.d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxc001-e.d&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxc001-e-d
+- mark: PXC100-E.D
+  name: Desigo PXC100-E.D
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/desigo-pxc100-e-d
+- mark: PXC12-E.D
+  name: Desigo PXC12-E.D
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxc12-e.d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxc12-e.d&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxc12-e-d
+- mark: PXC128-U
+  name: Desigo PXC128-U
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/desigo-pxc128-u
+- mark: PXC200-E.D
+  name: Desigo PXC200-E.D
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/desigo-pxc200-e-d
+- mark: PXC22.1-E.D
+  name: Desigo PXC22.1-E.D
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxc22.1-e.d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxc22.1-e.d&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxc22-1-e-d
+  - siemens/desigo-px-automation-controllers-pxc22-1-e-d
+- mark: PXC22-E.D
+  name: Desigo PXC22-E.D
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxc22-e.d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxc22-e.d&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxc22-e-d
+- mark: PXC3
+  name: Desigo PXC3
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxc3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxc3&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxc3
+- mark: PXC36.1-E.D
+  name: Desigo PXC36.1-E.D
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxc36.1-e.d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxc36.1-e.d&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxc36-1-e-d
+- mark: PXC4
+  name: Desigo PXC4
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxc4
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxc4&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxc4
+- mark: PXC5
+  name: Desigo PXC5
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:desigo_pxc5
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_pxc5&resultsPerPage=1
+  aliases:
+  - siemens/desigo-pxc5
+- mark: PXC50-E.D
+  name: Desigo PXC50-E.D
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/desigo-pxc50-e-d
+- mark: PXC64-U
+  name: Desigo PXC64-U
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/desigo-pxc64-u
+- mark: PXC7
+  name: Desigo PXC7
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/desigo-pxc7

@@ -27,14 +27,14 @@ aliases:
 - infinix/smart-9
 - infinix/smart-9-hd
 - infinix/smart-hd
-- infinix/smart-10-plus
 - infinix/smart-2-pro
-- infinix/smart-3-plus
-- infinix/smart-6-hd
 - infinix/smart-7
 - tecno/infinix-smart-7
 - infinix/infinix-smart-7
 - infinix/smart-7-hd
+- infinix/smart-10-plus
+- infinix/smart-3-plus
+- infinix/smart-6-hd
 models:
 - mark: 1st gen
   name: SMART (1st gen)
@@ -50,7 +50,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-10
-  - infinix/smart-10-plus
 - mark: 10 HD
   name: SMART 10 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -100,7 +99,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-3
-  - infinix/smart-3-plus
 - mark: '4'
   name: SMART 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -141,7 +139,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-6
-  - infinix/smart-6-hd
 - mark: 6 PLUS
   name: SMART 6 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -224,3 +221,27 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-7-hd
+- mark: 10 PLUS
+  name: SMART 10 PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/smart-10-plus
+- mark: 3 Plus
+  name: Smart 3 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/smart-3-plus
+- mark: 6 HD
+  name: SMART 6 HD
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/smart-6-hd

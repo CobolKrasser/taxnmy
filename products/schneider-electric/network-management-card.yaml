@@ -1,0 +1,39 @@
+key: schneider-electric/network-management-card
+publisher: schneider-electric
+name: Network Management Card
+kind: device
+source: https://www.se.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+aliases:
+- schneider-electric/network-management-card-1
+- schneider-electric/network-management-card-2
+- schneider-electric/network-management-card-3
+models:
+- mark: '1'
+  name: Network Management Card 1
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/network-management-card-1
+- mark: '2'
+  name: Network Management Card 2
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:network_management_card_2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:network_management_card_2&resultsPerPage=1
+  aliases:
+  - schneider-electric/network-management-card-2
+- mark: '3'
+  name: Network Management Card 3
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:network_management_card_3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:network_management_card_3&resultsPerPage=1
+  aliases:
+  - schneider-electric/network-management-card-3

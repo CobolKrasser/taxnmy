@@ -11,6 +11,9 @@ aliases:
 - ovarro/tbox-rm2
 - ovarro/tbox-tg2
 - ovarro/tbox-ms-cpu32-s2
+- ovarro/tbox-rm2-all-models
+- ovarro/tboxlt2-all-models
+- ovarro/tbox-tg2-all-models
 models:
 - mark: LT2
   name: TBox LT2
@@ -22,6 +25,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ovarro:tbox_lt2&resultsPerPage=1
   aliases:
   - ovarro/tbox-lt2
+  - ovarro/tboxlt2-all-models
 - mark: MS-CPU32
   name: TBox MS-CPU32
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -45,6 +49,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ovarro:tbox_rm2&resultsPerPage=1
   aliases:
   - ovarro/tbox-rm2
+  - ovarro/tbox-rm2-all-models
 - mark: TG2
   name: TBox TG2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -55,3 +60,4 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:ovarro:tbox_tg2&resultsPerPage=1
   aliases:
   - ovarro/tbox-tg2
+  - ovarro/tbox-tg2-all-models

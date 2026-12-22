@@ -1,0 +1,53 @@
+key: dover-fueling-solutions/progauge-maglink-lx
+publisher: dover-fueling-solutions
+name: ProGauge MagLink LX
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- dover-fueling-solutions/progauge-maglink-lx-4
+- dover-fueling-solutions/progauge-maglink-lx-console
+- dover-fueling-solutions-dfs/progauge-maglink-lx-console
+- dover-fueling-solutions/progauge-maglink-lx-plus
+- dover-fueling-solutions/progauge-maglink-lx-ultimate
+- dover-fueling-solutions/progauge-maglink-lx4-console
+- dover-fueling-solutions-dfs/progauge-maglink-lx4-console
+models:
+- mark: '4'
+  name: ProGauge MagLink LX 4
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - dover-fueling-solutions/progauge-maglink-lx-4
+  - dover-fueling-solutions/progauge-maglink-lx4-console
+  - dover-fueling-solutions-dfs/progauge-maglink-lx4-console
+  identifiers:
+  - cpe: cpe:2.3:h:doverfuelingsolutions:progauge_maglink_lx4_console
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:doverfuelingsolutions:progauge_maglink_lx4_console&resultsPerPage=1
+- mark: CONSOLE
+  name: ProGauge MAGLINK LX CONSOLE
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:doverfuelingsolutions:progauge_maglink_lx_console
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:doverfuelingsolutions:progauge_maglink_lx_console&resultsPerPage=1
+  aliases:
+  - dover-fueling-solutions/progauge-maglink-lx-console
+  - dover-fueling-solutions-dfs/progauge-maglink-lx-console
+- mark: Plus
+  name: ProGauge MagLink LX Plus
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - dover-fueling-solutions/progauge-maglink-lx-plus
+- mark: Ultimate
+  name: ProGauge MagLink LX Ultimate
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - dover-fueling-solutions/progauge-maglink-lx-ultimate

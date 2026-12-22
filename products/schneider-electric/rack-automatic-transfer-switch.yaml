@@ -1,0 +1,25 @@
+key: schneider-electric/rack-automatic-transfer-switch
+publisher: schneider-electric
+name: Rack Automatic Transfer Switch
+kind: device
+source: https://www.se.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+aliases:
+- schneider-electric/rack-automatic-transfer-switch-ap44xx
+- schneider-electric/rack-automatic-transfer-switch-ap77xx
+models:
+- mark: AP44xx
+  name: Rack Automatic Transfer Switch AP44xx
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/rack-automatic-transfer-switch-ap44xx
+- mark: AP77xx
+  name: Rack Automatic Transfer Switch AP77xx
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/rack-automatic-transfer-switch-ap77xx

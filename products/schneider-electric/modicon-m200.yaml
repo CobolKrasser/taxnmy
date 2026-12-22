@@ -1,0 +1,25 @@
+key: schneider-electric/modicon-m200
+publisher: schneider-electric
+name: Modicon M200
+kind: device
+source: https://www.se.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+aliases:
+- schneider-electric/modicon-m200-all-references
+- schneider-electric/modicon-m200-logic-controller
+models:
+- mark: all references
+  name: Modicon M200 all references
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/modicon-m200-all-references
+- mark: Logic Controller
+  name: Modicon M200 Logic Controller
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/modicon-m200-logic-controller

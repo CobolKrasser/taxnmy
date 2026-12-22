@@ -37,6 +37,8 @@ aliases:
 - samsung/galaxy-tab-a11-plus-5g
 - samsung/galaxy-tab-a9
 - samsung/galaxy-tab-a9-plus
+- samsung/galaxy-tab-a-9-7-and-s-pen
+- samsung/galaxy-tab-a-2016-with-s-pen
 models:
 - mark: 10.1 (2016)
   name: Galaxy Tab A 10.1 (2016)
@@ -229,3 +231,20 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a9-plus
+- mark: 9.7 & S Pen
+  name: Galaxy Tab A 9.7 & S Pen
+  source: https://endoflife.date/samsung-galaxy-tab
+  versions:
+    source: https://endoflife.date/samsung-galaxy-tab
+  archived:
+    source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-a-9-7-and-s-pen
+- mark: (2016) with S Pen
+  name: Galaxy Tab A (2016) with S Pen
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-tab-a-2016-with-s-pen

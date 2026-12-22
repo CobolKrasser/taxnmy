@@ -8,6 +8,10 @@ versions:
 aliases:
 - hitachi-energy/aff-660
 - hitachi-energy/aff-665
+- hitachi-energy/aff665-fw
+- hitachi-energy/hitachi-energy-aff665-fw
+- hitachi-energy/aff660-fw
+- hitachi-energy/hitachi-energy-aff660-fw
 models:
 - mark: '660'
   name: AFF 660
@@ -16,6 +20,8 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - hitachi-energy/aff-660
+  - hitachi-energy/aff660-fw
+  - hitachi-energy/hitachi-energy-aff660-fw
 - mark: '665'
   name: AFF 665
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -23,3 +29,5 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - hitachi-energy/aff-665
+  - hitachi-energy/aff665-fw
+  - hitachi-energy/hitachi-energy-aff665-fw

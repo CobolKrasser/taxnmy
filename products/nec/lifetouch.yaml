@@ -31,7 +31,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - nec/lifetouch-l
-  - nec/lifetouch-l-d000-000035-002
 - mark: L D000-000035-001
   name: LifeTouch L D000-000035-001
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -64,3 +63,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - nec/lifetouch-w
+- mark: L D000-000035-002
+  name: LifeTouch L D000-000035-002
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/lifetouch-l-d000-000035-002

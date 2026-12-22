@@ -10,10 +10,10 @@ aliases:
 - sony/xperia-m2
 - sony/xperia-m4-aqua
 - sony/xperia-m5
-- sony/xperia-m2-aqua
 - sony/xperia-m2-dual
 - sony/xperia-m4-aqua-dual
 - sony/xperia-m5-dual
+- sony/xperia-m2-aqua
 models:
 - mark: 1st gen
   name: Xperia M (1st gen)
@@ -29,7 +29,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-m2
-  - sony/xperia-m2-aqua
 - mark: M4 Aqua
   name: Xperia M4 Aqua
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -56,3 +55,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-m2-dual
+- mark: M2 Aqua
+  name: Xperia M2 Aqua
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-m2-aqua

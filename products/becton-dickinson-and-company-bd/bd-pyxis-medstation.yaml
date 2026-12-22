@@ -1,0 +1,39 @@
+key: becton-dickinson-and-company-bd/bd-pyxis-medstation
+publisher: becton-dickinson-and-company-bd
+name: BD Pyxis MedStation
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- becton-dickinson-and-company-bd/bd-pyxis-medstation-4000
+- becton-dickinson-and-company-bd/bd-pyxis-medstation-4000-t2
+- becton-dickinson-and-company-bd/bd-pyxis-medstation-es
+models:
+- mark: '4000'
+  name: BD Pyxis MedStation 4000
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:bd:pyxis_medstation_4000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:bd:pyxis_medstation_4000&resultsPerPage=1
+  aliases:
+  - becton-dickinson-and-company-bd/bd-pyxis-medstation-4000
+- mark: 4000 T2
+  name: BD Pyxis MedStation 4000 T2
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - becton-dickinson-and-company-bd/bd-pyxis-medstation-4000-t2
+- mark: ES
+  name: BD Pyxis MedStation ES
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:bd:pyxis_medstation_es
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:bd:pyxis_medstation_es&resultsPerPage=1
+  aliases:
+  - becton-dickinson-and-company-bd/bd-pyxis-medstation-es

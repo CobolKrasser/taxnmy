@@ -1,0 +1,30 @@
+key: siemens/simocode-pro-v
+publisher: siemens
+name: SIMOCODE pro V
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- siemens/simocode-pro-v-eip-incl-siplus-variants
+- siemens/simocode-pro-v-ethernet-ip-incl-siplus-variants
+- siemens/simocode-pro-v-profinet
+- siemens/simocode-pro-v-profinet-incl-siplus-variants
+models:
+- mark: EIP (incl. SIPLUS variants)
+  name: SIMOCODE pro V EIP (incl. SIPLUS variants)
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - siemens/simocode-pro-v-eip-incl-siplus-variants
+  - siemens/simocode-pro-v-ethernet-ip-incl-siplus-variants
+- mark: PROFINET
+  name: SIMOCODE pro V PROFINET
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/simocode-pro-v-profinet
+  - siemens/simocode-pro-v-profinet-incl-siplus-variants

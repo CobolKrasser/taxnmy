@@ -1,0 +1,24 @@
+key: siemens/simatic-mv440
+publisher: siemens
+name: SIMATIC MV440
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+identifiers:
+- ordernumber: 6GF3440-1CD10
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2017/icsa-17-129-02.json
+- cpe: cpe:2.3:h:siemens:simatic_mv440_sr
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_mv440_sr&resultsPerPage=1
+- ordernumber: 6GF3440-1GE10
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2017/icsa-17-129-02.json
+- cpe: cpe:2.3:h:siemens:simatic_mv440_hr
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_mv440_hr&resultsPerPage=1
+- ordernumber: 6GF3440-1LE10
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2017/icsa-17-129-02.json
+- cpe: cpe:2.3:h:siemens:simatic_mv440_ur
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_mv440_ur&resultsPerPage=1
+aliases:
+- siemens/simatic-mv440-sr
+- siemens/simatic-mv440-hr
+- siemens/simatic-mv440-ur

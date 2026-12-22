@@ -1,0 +1,116 @@
+key: epos/adapt
+publisher: epos
+name: ADAPT
+kind: device
+source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT130.firmware
+second_source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT130T.firmware
+versions:
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT130.firmware
+aliases:
+- epos/adapt-130
+- epos-group/adapt-130
+- epos/adapt-130t
+- epos-group/adapt-130t
+- epos/adapt-160
+- epos-group/adapt-160
+- epos/adapt-160-anc
+- epos-group/adapt-160-anc
+- epos/adapt-160t
+- epos-group/adapt-160t
+- epos/adapt-160t-anc
+- epos-group/adapt-160t-anc
+- epos/adapt-1x5
+- epos-group/adapt-1x5
+- epos/adapt-1x5t
+- epos-group/adapt-1x5t
+models:
+- mark: '130'
+  name: ADAPT 130
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT130.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT130.firmware
+  identifiers:
+  - lvfs: df49b039-56cb-5e15-897d-2a6b680d96df
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT130.firmware
+  aliases:
+  - epos/adapt-130
+  - epos-group/adapt-130
+- mark: 130T
+  name: ADAPT 130T
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT130T.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT130T.firmware
+  identifiers:
+  - lvfs: e0b4ab08-9566-5c0b-96c8-48421bffa5c3
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT130T.firmware
+  aliases:
+  - epos/adapt-130t
+  - epos-group/adapt-130t
+- mark: '160'
+  name: ADAPT 160
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160.firmware
+  identifiers:
+  - lvfs: aafea5fb-9b6f-59a8-8883-0028afc20676
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160.firmware
+  aliases:
+  - epos/adapt-160
+  - epos-group/adapt-160
+- mark: 160 ANC
+  name: ADAPT 160 ANC
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160ANC.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160ANC.firmware
+  identifiers:
+  - lvfs: 4920b88b-c7ef-5434-bdb1-e22ce7042afc
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160ANC.firmware
+  aliases:
+  - epos/adapt-160-anc
+  - epos-group/adapt-160-anc
+- mark: 160T
+  name: ADAPT 160T
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160T.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160T.firmware
+  identifiers:
+  - lvfs: 3bc10f32-7a76-5b30-bd30-77c3cb1845dc
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160T.firmware
+  aliases:
+  - epos/adapt-160t
+  - epos-group/adapt-160t
+- mark: 160T ANC
+  name: ADAPT 160T ANC
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160TANC.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160TANC.firmware
+  identifiers:
+  - lvfs: 68a392d6-20a3-5cb9-b06c-a1659f933e7e
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT160TANC.firmware
+  aliases:
+  - epos/adapt-160t-anc
+  - epos-group/adapt-160t-anc
+- mark: 1x5
+  name: ADAPT 1x5
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT1x5.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT1x5.firmware
+  identifiers:
+  - lvfs: 07148bbd-06e6-5962-ade0-79b3bbb96bd6
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT1x5.firmware
+  - lvfs: 0d44f3a1-ba4b-54af-a7f8-561e76555950
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT1x5.firmware
+  aliases:
+  - epos/adapt-1x5
+  - epos-group/adapt-1x5
+- mark: 1x5T
+  name: ADAPT 1x5T
+  source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT1x5T.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT1x5T.firmware
+  identifiers:
+  - lvfs: 8bd54765-6448-58a1-a6d9-df30ae30ae24
+    source: https://fwupd.org/lvfs/devices/com.eposaudio.ADAPT1x5T.firmware
+  aliases:
+  - epos/adapt-1x5t
+  - epos-group/adapt-1x5t

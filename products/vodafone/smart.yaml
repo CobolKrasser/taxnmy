@@ -27,6 +27,15 @@ aliases:
 - vodafone/smart-ultra-7
 - vodafone/smart-v10
 - vodafone/smart-v8
+- vodafone/smart-iii
+- alcatel/vodafone-smart-iii
+- vodafone/vodafone-smart-iii
+- vodafone/smart-ultra-6
+- zte/vodafone-smart-ultra-6
+- vodafone/vodafone-smart-ultra-6
+- vodafone/smart-x9
+- zte/vodafone-smart-x9
+- vodafone/vodafone-smart-x9
 models:
 - mark: E8
   name: Smart E8
@@ -160,3 +169,33 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vodafone/smart-v8
+- mark: III
+  name: Smart III
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vodafone/smart-iii
+  - alcatel/vodafone-smart-iii
+  - vodafone/vodafone-smart-iii
+- mark: ultra 6
+  name: Smart ultra 6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vodafone/smart-ultra-6
+  - zte/vodafone-smart-ultra-6
+  - vodafone/vodafone-smart-ultra-6
+- mark: X9
+  name: Smart X9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vodafone/smart-x9
+  - zte/vodafone-smart-x9
+  - vodafone/vodafone-smart-x9

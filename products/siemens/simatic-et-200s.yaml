@@ -1,0 +1,83 @@
+key: siemens/simatic-et-200s
+publisher: siemens
+name: SIMATIC ET 200S
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/simatic-et-200s-im-151-3-pn-fo
+- siemens/simatic-et-200s-im-151-3-pn-hf
+- siemens/simatic-et-200s-im-151-3-pn-hs
+- siemens/simatic-et-200s-im-151-3-pn-st
+- siemens/simatic-et-200s-im-151-8-pn-dp-cpu
+- siemens/simatic-et-200s-im151-8-pn-dp-cpu
+- siemens/simatic-et-200s-im-151-8-pn-dp-cpu-6es7151-8ab01-0ab0
+- siemens/simatic-et-200s-im-151-8f-pn-dp-cpu
+- siemens/simatic-et-200s-im151-8f-pn-dp-cpu
+- siemens/simatic-et-200s-im-151-8f-pn-dp-cpu-6es7151-8fb01-0ab0
+models:
+- mark: IM 151-3 PN FO
+  name: SIMATIC ET 200S IM 151-3 PN FO
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7151-3BB23-0AB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-105-03.json
+  aliases:
+  - siemens/simatic-et-200s-im-151-3-pn-fo
+- mark: IM 151-3 PN HF
+  name: SIMATIC ET 200S IM 151-3 PN HF
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7151-3BA23-0AB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-105-03.json
+  aliases:
+  - siemens/simatic-et-200s-im-151-3-pn-hf
+- mark: IM 151-3 PN HS
+  name: SIMATIC ET 200S IM 151-3 PN HS
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7151-3BA60-0AB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-105-03.json
+  aliases:
+  - siemens/simatic-et-200s-im-151-3-pn-hs
+- mark: IM 151-3 PN ST
+  name: SIMATIC ET 200S IM 151-3 PN ST
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7151-3AA23-0AB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-105-03.json
+  aliases:
+  - siemens/simatic-et-200s-im-151-3-pn-st
+- mark: IM 151-8 PN/DP CPU
+  name: SIMATIC ET 200S IM 151-8 PN/DP CPU
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7151-8AB01-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-et-200s-im-151-8-pn-dp-cpu
+  - siemens/simatic-et-200s-im151-8-pn-dp-cpu
+  - siemens/simatic-et-200s-im-151-8-pn-dp-cpu-6es7151-8ab01-0ab0
+- mark: IM 151-8F PN/DP CPU
+  name: SIMATIC ET 200S IM 151-8F PN/DP CPU
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7151-8FB01-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-et-200s-im-151-8f-pn-dp-cpu
+  - siemens/simatic-et-200s-im151-8f-pn-dp-cpu
+  - siemens/simatic-et-200s-im-151-8f-pn-dp-cpu-6es7151-8fb01-0ab0

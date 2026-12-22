@@ -1,0 +1,85 @@
+key: siemens/simatic-et-200pro
+publisher: siemens
+name: SIMATIC ET 200pro
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/simatic-et-200pro-im-154-3-pn-hf
+- siemens/simatic-et-200pro-im-154-4-pn-hf
+- siemens/simatic-et-200pro-im-154-8-pn-dp-cpu
+- siemens/simatic-et-200pro-im154-8-pn-dp-cpu
+- siemens/simatic-et-200pro-im-154-8-pn-dp-cpu-6es7154-8ab01-0ab0
+- siemens/simatic-et-200pro-im-154-8f-pn-dp-cpu
+- siemens/simatic-et-200pro-im154-8f-pn-dp-cpu
+- siemens/simatic-et-200pro-im-154-8f-pn-dp-cpu-6es7154-8fb01-0ab0
+- siemens/simatic-et-200pro-im-154-8fx-pn-dp-cpu
+- siemens/simatic-et-200pro-im154-8fx-pn-dp-cpu
+- siemens/simatic-et-200pro-im-154-8fx-pn-dp-cpu-6es7154-8fx00-0ab0
+- siemens/simatic-et200-pro-im154-6-pn-iwlan
+models:
+- mark: IM 154-3 PN HF
+  name: SIMATIC ET 200pro IM 154-3 PN HF
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7154-3AB00-0AB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2017/icsa-17-129-02.json
+  aliases:
+  - siemens/simatic-et-200pro-im-154-3-pn-hf
+- mark: IM 154-4 PN HF
+  name: SIMATIC ET 200pro IM 154-4 PN HF
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7154-4AB10-0AB0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2017/icsa-17-129-02.json
+  aliases:
+  - siemens/simatic-et-200pro-im-154-4-pn-hf
+- mark: IM 154-8 PN/DP CPU
+  name: SIMATIC ET 200pro IM 154-8 PN/DP CPU
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7154-8AB01-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-et-200pro-im-154-8-pn-dp-cpu
+  - siemens/simatic-et-200pro-im154-8-pn-dp-cpu
+  - siemens/simatic-et-200pro-im-154-8-pn-dp-cpu-6es7154-8ab01-0ab0
+- mark: IM 154-8F PN/DP CPU
+  name: SIMATIC ET 200pro IM 154-8F PN/DP CPU
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7154-8FB01-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-et-200pro-im-154-8f-pn-dp-cpu
+  - siemens/simatic-et-200pro-im154-8f-pn-dp-cpu
+  - siemens/simatic-et-200pro-im-154-8f-pn-dp-cpu-6es7154-8fb01-0ab0
+- mark: IM 154-8FX PN/DP CPU
+  name: SIMATIC ET 200pro IM 154-8FX PN/DP CPU
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6ES7154-8FX00-0AB0
+    source: https://cert-portal.siemens.com/productcert/csaf/ssa-392349.json
+  aliases:
+  - siemens/simatic-et-200pro-im-154-8fx-pn-dp-cpu
+  - siemens/simatic-et-200pro-im154-8fx-pn-dp-cpu
+  - siemens/simatic-et-200pro-im-154-8fx-pn-dp-cpu-6es7154-8fx00-0ab0
+- mark: IM154-6 PN IWLAN
+  name: SIMATIC ET200 PRO IM154-6 PN IWLAN
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - siemens/simatic-et200-pro-im154-6-pn-iwlan

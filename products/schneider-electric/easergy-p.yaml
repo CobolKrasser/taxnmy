@@ -1,0 +1,39 @@
+key: schneider-electric/easergy-p
+publisher: schneider-electric
+name: Easergy P
+kind: device
+source: https://www.se.com/.well-known/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+aliases:
+- schneider-electric/easergy-p3
+- schneider-electric-software/easergy-p3
+- schneider-electric/easergy-p5
+- schneider-electric/easergy-p5-all
+- schneider-electric-software/easergy-p5-all
+models:
+- mark: P3
+  name: Easergy P3
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:easergy_p3
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:easergy_p3&resultsPerPage=1
+  aliases:
+  - schneider-electric/easergy-p3
+  - schneider-electric-software/easergy-p3
+- mark: P5
+  name: Easergy P5
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:easergy_p5
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:easergy_p5&resultsPerPage=1
+  aliases:
+  - schneider-electric/easergy-p5
+  - schneider-electric/easergy-p5-all
+  - schneider-electric-software/easergy-p5-all
+  second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

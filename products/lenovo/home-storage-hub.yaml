@@ -1,0 +1,25 @@
+key: lenovo/home-storage-hub
+publisher: lenovo
+name: Home Storage Hub
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2026-6281
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-6281
+aliases:
+- lenovo/home-storage-hub-t20
+- lenovo/home-storage-hub-x20
+models:
+- mark: T20
+  name: Home Storage Hub T20
+  source: https://www.cve.org/CVERecord?id=CVE-2026-6281
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-6281
+  aliases:
+  - lenovo/home-storage-hub-t20
+- mark: X20
+  name: Home Storage Hub X20
+  source: https://www.cve.org/CVERecord?id=CVE-2026-6281
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-6281
+  aliases:
+  - lenovo/home-storage-hub-x20

@@ -1,0 +1,86 @@
+key: siemens/sgt
+publisher: siemens
+name: SGT
+kind: device
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/sgt-100
+- siemens/sgt-200
+- siemens/sgt-300
+- siemens/sgt-400
+- siemens/sgt-a20
+- siemens/sgt-a35
+- siemens/sgt-a65
+models:
+- mark: '100'
+  name: SGT-100
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sgt-100
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sgt-100&resultsPerPage=1
+  aliases:
+  - siemens/sgt-100
+- mark: '200'
+  name: SGT-200
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sgt-200
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sgt-200&resultsPerPage=1
+  aliases:
+  - siemens/sgt-200
+- mark: '300'
+  name: SGT-300
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sgt-300
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sgt-300&resultsPerPage=1
+  aliases:
+  - siemens/sgt-300
+- mark: '400'
+  name: SGT-400
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sgt-400
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sgt-400&resultsPerPage=1
+  aliases:
+  - siemens/sgt-400
+- mark: A20
+  name: SGT-A20
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sgt-a20
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sgt-a20&resultsPerPage=1
+  aliases:
+  - siemens/sgt-a20
+- mark: A35
+  name: SGT-A35
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sgt-a35
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sgt-a35&resultsPerPage=1
+  aliases:
+  - siemens/sgt-a35
+- mark: A65
+  name: SGT-A65
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:sgt-a65
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:sgt-a65&resultsPerPage=1
+  aliases:
+  - siemens/sgt-a65

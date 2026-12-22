@@ -1,0 +1,25 @@
+key: schneider-electric/modicon-momentum
+publisher: schneider-electric
+name: Modicon Momentum
+kind: device
+source: https://www.se.com/.well-known/csaf/provider-metadata.json
+versions:
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+aliases:
+- schneider-electric/modicon-momentum-ent
+- schneider-electric/modicon-momentum-mdi-cpu
+models:
+- mark: ENT
+  name: Modicon Momentum ENT
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/modicon-momentum-ent
+- mark: MDI CPU
+  name: Modicon Momentum MDI CPU
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/modicon-momentum-mdi-cpu

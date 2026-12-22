@@ -10,6 +10,7 @@ aliases:
 - samsung/z2
 - samsung/z3
 - samsung/z4
+- samsung/z3-corporate
 models:
 - mark: Z1
   name: Z1
@@ -47,3 +48,12 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/z4
+- mark: Z3 Corporate
+  name: Z3 Corporate
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/z3-corporate

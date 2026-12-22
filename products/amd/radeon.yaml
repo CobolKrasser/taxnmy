@@ -10,3 +10,24 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - amd/amd-radeon
+- amd/radeon-instinct-mi25
+- amd/mi-25
+- amd/radeon-instinct-mi25-graphics-products
+- amd/radeon-vii
+models:
+- mark: Instinct MI25
+  name: Radeon Instinct MI25
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  aliases:
+  - amd/radeon-instinct-mi25
+  - amd/mi-25
+  - amd/radeon-instinct-mi25-graphics-products
+- mark: VII
+  name: Radeon VII
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  aliases:
+  - amd/radeon-vii

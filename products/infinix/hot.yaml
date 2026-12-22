@@ -56,14 +56,14 @@ aliases:
 - infinix/hot-s3
 - infinix/hot-s3x
 - infinix/hot5
-- infinix/hot-10s-nfc
 - infinix/hot-11s-nfc
 - infinix/hot-12-play-nfc
 - infinix/hot-50-pro-plus
-- infinix/hot-60-pro-plus
 - infinix/hot-9-pro
 - infinix/hot5-lite
 - infinix/x559
+- infinix/hot-10s-nfc
+- infinix/hot-60-pro-plus
 models:
 - mark: 1st gen
   name: HOT (1st gen)
@@ -111,7 +111,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/hot-10s
-  - infinix/hot-10s-nfc
 - mark: 10T
   name: HOT 10T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -340,7 +339,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/hot-60-pro
-  - infinix/hot-60-pro-plus
 - mark: 60i
   name: HOT 60i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -457,3 +455,19 @@ models:
   - infinix/hot5
   - infinix/hot5-lite
   - infinix/x559
+- mark: 10S NFC
+  name: HOT 10S NFC
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/hot-10s-nfc
+- mark: 60 Pro+
+  name: HOT 60 Pro+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/hot-60-pro-plus

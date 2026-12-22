@@ -5,4 +5,39 @@ kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+aliases:
+- siemens/simotion-p320
+- siemens/simotion-p320-4-e
+- siemens/simotion-p320-4e
+- siemens/simotion-p320-4-s
+- siemens/simotion-p320-4s
+models:
+- mark: P320
+  name: SIMOTION P320
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - siemens/simotion-p320
+- mark: P320-4 E
+  name: SIMOTION P320-4 E
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AU1320-4DE65-3AF0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-166-04.json
+  aliases:
+  - siemens/simotion-p320-4-e
+  - siemens/simotion-p320-4e
+- mark: P320-4 S
+  name: SIMOTION P320-4 S
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - ordernumber: 6AU1320-4DS66-3AG0
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-166-04.json
+  aliases:
+  - siemens/simotion-p320-4-s
+  - siemens/simotion-p320-4s

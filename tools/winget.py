@@ -135,6 +135,16 @@ def _set(p: Package, outcome: str, reason: str = "", product: str = "") -> None:
     p.outcome, p.reason, p.product = outcome, reason, product
 
 
+def written_keys(p: Package) -> list[str]:
+    """The keys of a package with its publisher as the manifest writes it: the whole name, then the base name."""
+    try:
+        head = keyrule.publisher_part(p.publisher)
+        parts = [keyrule.product_part(n, head) for n in (p.name, base_name(p.name, p.id))]
+    except keyrule.KeyRuleError:
+        return []
+    return [f"{head}/{part}" for part in parts if head and part]
+
+
 def plan(packages: list[Package], root: Path = ROOT, scope: str = "all") -> tuple[dict, dict, dict]:
     """(products by key, new publishers by key: {name, page}, products in TAX by key: the packages whose
     winget id they get). Every package gets its outcome here or in `guard` (the lint). Only basic logic
@@ -221,6 +231,12 @@ def plan(packages: list[Package], root: Path = ROOT, scope: str = "all") -> tupl
         if words(key) in words_in_tax:
             in_tax(p, "its key has the words of a key in TAX, in another order (TK3): the product gets the winget id",
                    words_in_tax[words(key)])
+            continue
+        # A publisher found on an alias: a key in TAX may start with that alias, not with its key.
+        alias_key = next((k for k in written_keys(p) if k in owner_of), "")
+        if alias_key:
+            in_tax(p, "its key with the publisher as written is a key or alias in TAX (TK3): the product gets the "
+                      "winget id", owner_of[alias_key])
             continue
         key = by_words.setdefault(words(key), key)  # the same words in another order: one product
         if not known:
