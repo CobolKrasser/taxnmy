@@ -237,6 +237,20 @@ class AliasTest(unittest.TestCase):
         self.assertEqual(by, {"Acronis.CyberProtect": "acronis/cyber-protect", "QNAP.Qfinder": "qnap/qfinder-pro",
                               "Garmin.Express": "garmin/express"})
 
+    def test_a_key_that_starts_with_an_alias_of_the_publisher_is_found(self):
+        # The publisher is found on its alias, so the key its package gives starts with the key of the publisher;
+        # TAX has the product under a key that starts with the alias.
+        write(self.root, "products/acronis/line.yaml",
+              "key: acronis/line\nname: Line\npublisher: acronis\naliases:\n- acronis-international/28\n")
+
+        def package(name):
+            return winget.Package(id=f"Acronis.{name}", folder=f"manifests/a/Acronis/{name}", version="1",
+                                  publisher="Acronis International", name=name)
+        known, new = package("28"), package("29")
+        winget.plan([known, new], self.root)
+        self.assertEqual((known.outcome, known.product), ("in-tax", "acronis/line"))
+        self.assertEqual((new.outcome, new.product), ("taken-in", "acronis/29"), "any other name is a product as before")
+
     def test_the_key_its_name_gives_comes_before_a_folded_name(self):
         import census
         # "Garmin Labs" without the words that only say it is a company folds to "garmin", and its file comes
