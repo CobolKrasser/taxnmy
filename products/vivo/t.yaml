@@ -18,7 +18,6 @@ aliases:
 - vivo/t5-pro
 - vivo/t5e
 - vivo/t5-lite-44w-5g
-- vivo/v2143a
 - vivo/t1-pro-5g
 - vivo/t5x-5g
 - vivo/t2x-5g
@@ -107,14 +106,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t5-lite-44w-5g
-- mark: V2143A
-  name: V2143A
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vivo/v2143a
 - mark: T1 Pro 5G
   name: T1 Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv

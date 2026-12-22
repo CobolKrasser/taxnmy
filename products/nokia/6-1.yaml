@@ -11,23 +11,19 @@ archived:
 aliases:
 - hmd-global/nokia-6-1
 - nokia/nokia-6-1
-- nokia/6-1-2018
 - nokia/6-1-plus
 - hmd-global/nokia-6-1-plus
 - nokia/nokia-6-1-plus
+- nokia/6-1-2018
 models:
 - mark: 1st gen
   name: 6.1 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     source: https://endoflife.date/nokia
-- mark: (2018)
-  name: 6.1 (2018)
-  source: https://wiki.lineageos.org/devices/PL2/
-  versions:
-    source: https://wiki.lineageos.org/devices/PL2/
   aliases:
   - nokia/6-1-2018
+  second_source: https://wiki.lineageos.org/devices/PL2/
 - mark: Plus
   name: 6.1 Plus
   source: https://wiki.lineageos.org/devices/DRG/

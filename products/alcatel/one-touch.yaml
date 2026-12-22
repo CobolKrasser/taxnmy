@@ -66,7 +66,6 @@ aliases:
 - alcatel/one-touch-983m
 - alcatel/one-touch-985
 - alcatel/one-touch-985d
-- alcatel/one-touch-985n
 - alcatel/one-touch-986-plus
 - alcatel/one-touch-990
 - alcatel/one-touch-990-orange
@@ -128,6 +127,7 @@ aliases:
 - alcatel/one-touch-8020d
 - alcatel/one-touch-8020e
 - alcatel/one-touch-8020x
+- alcatel/one-touch-985n
 models:
 - mark: 4005D
   name: ONE TOUCH 4005D
@@ -567,6 +567,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/one-touch-985
+  - alcatel/one-touch-985n
 - mark: 985D
   name: ONE TOUCH 985D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -575,14 +576,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/one-touch-985d
-- mark: 985N
-  name: ONE TOUCH 985N
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - alcatel/one-touch-985n
 - mark: 986+
   name: one touch 986+
   source: https://storage.googleapis.com/play_public/supported_devices.csv

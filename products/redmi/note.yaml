@@ -719,10 +719,6 @@ models:
   - xiaomi/redmi-note-9-pro-india
   - xiaomi/redmi-note-9-pro
   - redmi/redmi-note-9-pro
-  - redmi/note-9-pro-max
-  - xiaomi/redmi-note-9-pro-max
-  - redmi/redmi-note-9-pro-max
-  second_source: https://wiki.lineageos.org/devices/miatoll/variant5/
 - mark: 9S
   name: Note 9S
   source: https://wiki.lineageos.org/devices/miatoll/variant2/
@@ -745,3 +741,12 @@ models:
   - redmi/note-9t
   - xiaomi/redmi-note-9t
   - redmi/redmi-note-9t
+- mark: 9 Pro Max
+  name: Note 9 Pro Max
+  source: https://wiki.lineageos.org/devices/miatoll/variant5/
+  versions:
+    source: https://wiki.lineageos.org/devices/miatoll/variant5/
+  aliases:
+  - redmi/note-9-pro-max
+  - xiaomi/redmi-note-9-pro-max
+  - redmi/redmi-note-9-pro-max

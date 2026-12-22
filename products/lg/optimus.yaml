@@ -89,11 +89,11 @@ aliases:
 - lg/p698
 - lg/p698f
 - lg/optimus-pad-lte
+- lg/optimus-l4-ii-tri
 - lg/optimus-l9-nfc
 - lg/optimus-l5-dual
 - lg/optimus-l3-dual
 - lg/optimus-l4-ii-dual
-- lg/optimus-l4-ii-tri
 models:
 - mark: '2'
   name: Optimus 2
@@ -341,7 +341,6 @@ models:
   aliases:
   - lg/optimus-l4-ii
   - lg/optimus-l4-ii-dual
-  - lg/optimus-l4-ii-tri
 - mark: L40
   name: Optimus L40
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -608,3 +607,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-pad-lte
+- mark: L4 II Tri
+  name: Optimus L4 II Tri
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/optimus-l4-ii-tri

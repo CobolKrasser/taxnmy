@@ -18,8 +18,6 @@ models:
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - umidigi/one-pro
 - mark: Max
   name: One Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -37,3 +35,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - umidigi/one-max-e
+- mark: Pro
+  name: One Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/one-pro
