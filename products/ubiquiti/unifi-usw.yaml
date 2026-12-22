@@ -3,26 +3,10 @@ publisher: ubiquiti
 name: UniFi USW
 kind: device
 source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_usw_pro_max_16_poe
-second_source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_usw_pro_max_24_poe
 versions:
   assumed: true
   listed: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_usw_pro_max_16_poe
+second_source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_usw_pro_max_24_poe
 aliases:
 - ubiquiti/unifi-usw-pro-max-16-poe
 - ubiquiti/unifi-usw-pro-max-24-poe
-models:
-- mark: Pro Max 16 PoE
-  name: UniFi USW Pro Max 16 PoE
-  source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_usw_pro_max_16_poe
-  versions:
-    assumed: true
-    listed: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_usw_pro_max_16_poe
-  aliases:
-  - ubiquiti/unifi-usw-pro-max-16-poe
-- mark: Pro Max 24 PoE
-  name: UniFi USW Pro Max 24 PoE
-  source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_usw_pro_max_24_poe
-  versions:
-    source: https://openwrt.org/toh/hwdata/ubiquiti/ubiquiti_unifi_usw_pro_max_24_poe
-  aliases:
-  - ubiquiti/unifi-usw-pro-max-24-poe

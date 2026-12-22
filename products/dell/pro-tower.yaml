@@ -18,6 +18,8 @@ aliases:
 - dell/pro-tower-qct1255
 - dell/pro-micro-qcm1255
 - dell/pro-slim-qcs1255
+- dell/pro-micro-plus-qbm1250
+- dell/pro-micro-plus-qbm1250-pro-micro-qcm1250
 models:
 - mark: Essential QVT1260
   name: Pro Tower Essential QVT1260
@@ -55,6 +57,9 @@ models:
   - dell/pro-tower-qct1250
   - dell/pro-micro-qcm1250
   - dell/pro-slim-qcs1250
+  - dell/pro-micro-plus-qbm1250
+  - dell/pro-micro-plus-qbm1250-pro-micro-qcm1250
+  second_source: https://www.cve.org/CVERecord?id=CVE-2026-35159
 - mark: QCT1255
   name: Pro Tower QCT1255
   source: https://fwupd.org/lvfs/devices/com.dell.uefi8882d275.firmware

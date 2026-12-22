@@ -280,10 +280,6 @@ aliases:
 - lenovo/thinkpad-x1-yoga-gen-6
 - lenovo/thinkpad-x1-carbon-9th
 - lenovo/thinkpad-x1-yoga-6th
-- lenovo/thinkpad-x1-extreme-2nd-gen
-- lenovo/x1-extreme-2nd-gen-type-20qv-20qw-laptop-thinkpad-bios
-- lenovo/thinkpad-x1-extreme-3rd-gen
-- lenovo/x1-extreme-3rd-gen-type-20tk-20tl-laptop-thinkpad-bios
 - lenovo/thinkpad-x1-extreme-4th-gen
 - lenovo/x1-extreme-4th-gen-type-20y5-20y6-laptop-thinkpad-bios
 - lenovo/thinkpad-x1-fold-16-gen-1
@@ -313,8 +309,6 @@ aliases:
 - lenovo/thinkpad-x1yoga3rd
 - lenovo/thinkpad-x1-yoga-5th-gen
 - lenovo/x1-yoga-5th-gen-type-20ub-20uc-laptop-thinkpad-bios
-- lenovo/thinkpad-x1-yoga-6th-gen
-- lenovo/x1-yoga-6th-gen-type-20xy-20y0-laptop-thinkpad-bios
 - lenovo/thinkpad-x1-yoga-gen-8
 - lenovo/thinkpad-x1-carbon-gen-11
 - lenovo/x1-yoga-8th-gen-type-21hq-21hr-laptop-thinkpad-bios
@@ -381,6 +375,10 @@ aliases:
 - lenovo/thinkpad-p15v-gen-3i
 - lenovo/thinkpad-x1-carbon-gen-12
 - lenovo/thinkpad-x1-2-in-1-gen-9
+- lenovo/thinkpad-x1-extreme-2nd-gen
+- lenovo/x1-extreme-2nd-gen-type-20qv-20qw-laptop-thinkpad-bios
+- lenovo/thinkpad-x1-extreme-3rd-gen
+- lenovo/x1-extreme-3rd-gen-type-20tk-20tl-laptop-thinkpad-bios
 models:
 - mark: 11e Chromebook 3rd Gen
   name: ThinkPad 11e Chromebook 3rd Gen
@@ -984,6 +982,9 @@ models:
   aliases:
   - lenovo/thinkpad-p1-gen-2
   - lenovo/thinkpad-x1-extreme-2nd
+  - lenovo/thinkpad-x1-extreme-2nd-gen
+  - lenovo/x1-extreme-2nd-gen-type-20qv-20qw-laptop-thinkpad-bios
+  second_source: https://www.cve.org/CVERecord?id=CVE-2025-10237
 - mark: P1 Gen 3
   name: ThinkPad P1 Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2VRN.firmware
@@ -999,6 +1000,9 @@ models:
   aliases:
   - lenovo/thinkpad-p1-gen-3
   - lenovo/thinkpad-x1-extreme-3rd
+  - lenovo/thinkpad-x1-extreme-3rd-gen
+  - lenovo/x1-extreme-3rd-gen-type-20tk-20tl-laptop-thinkpad-bios
+  second_source: https://www.cve.org/CVERecord?id=CVE-2025-10237
 - mark: P1 Gen 4
   name: ThinkPad P1 Gen 4
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN40RM.firmware
@@ -2130,22 +2134,6 @@ models:
   - lenovo/thinkpad-x1-yoga-gen-6
   - lenovo/thinkpad-x1-carbon-9th
   - lenovo/thinkpad-x1-yoga-6th
-- mark: X1 Extreme 2nd Gen
-  name: ThinkPad X1 Extreme 2nd Gen
-  source: https://www.cve.org/CVERecord?id=CVE-2025-10237
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-10237
-  aliases:
-  - lenovo/thinkpad-x1-extreme-2nd-gen
-  - lenovo/x1-extreme-2nd-gen-type-20qv-20qw-laptop-thinkpad-bios
-- mark: X1 Extreme 3rd Gen
-  name: ThinkPad X1 Extreme 3rd Gen
-  source: https://www.cve.org/CVERecord?id=CVE-2025-10237
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-10237
-  aliases:
-  - lenovo/thinkpad-x1-extreme-3rd-gen
-  - lenovo/x1-extreme-3rd-gen-type-20tk-20tl-laptop-thinkpad-bios
 - mark: X1 Extreme 4th Gen
   name: ThinkPad X1 Extreme 4th Gen
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
@@ -2311,14 +2299,6 @@ models:
   aliases:
   - lenovo/thinkpad-x1-yoga-5th-gen
   - lenovo/x1-yoga-5th-gen-type-20ub-20uc-laptop-thinkpad-bios
-- mark: X1 Yoga 6th Gen
-  name: ThinkPad X1 Yoga 6th Gen
-  source: https://www.cve.org/CVERecord?id=CVE-2025-10237
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-10237
-  aliases:
-  - lenovo/thinkpad-x1-yoga-6th-gen
-  - lenovo/x1-yoga-6th-gen-type-20xy-20y0-laptop-thinkpad-bios
 - mark: X1 Yoga Gen 8
   name: ThinkPad X1 Yoga Gen 8
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3XRM.firmware

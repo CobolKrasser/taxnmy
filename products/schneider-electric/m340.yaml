@@ -11,10 +11,6 @@ aliases:
 - schneider-electric/m340-bmxp3420102-and-cl
 - schneider-electric/m340-bmxp342020-and-h
 - schneider-electric/m340-bmxp3420302
-- schneider-electric/m340-communication-ethernet-modules-bmx-noe-0100-h
-- schneider-electric-software/m340-communication-ethernet-modules-bmx-noe-0100-h
-- schneider-electric/m340-communication-ethernet-modules-bmx-noe-0110-h
-- schneider-electric-software/m340-communication-ethernet-modules-bmx-noe-0110-h
 - schneider-electric/m340-communication-ethernet-modules-bmxnoc0401
 - schneider-electric/m340-communication-ethernet-modules-bmx-noc-0401
 - schneider-electric-software/m340-communication-ethernet-modules-bmx-noc-0401
@@ -22,8 +18,12 @@ aliases:
 - schneider-electric/m340-communication-ethernet-modules-bmxnoe0110-and-h
 - schneider-electric/m340-communication-ethernet-modules-bmxnor0200h
 - schneider-electric-software/m340-communication-ethernet-modules-bmx-nor-0200h
-- schneider-electric/m340-x80-communication-ethernet-modules-bmxnoc0401
 - schneider-electric/m340-bmxp3420302-and-cl-and-h
+- schneider-electric/m340-communication-ethernet-modules-bmx-noe-0100-h
+- schneider-electric-software/m340-communication-ethernet-modules-bmx-noe-0100-h
+- schneider-electric/m340-communication-ethernet-modules-bmx-noe-0110-h
+- schneider-electric-software/m340-communication-ethernet-modules-bmx-noe-0110-h
+- schneider-electric/m340-x80-communication-ethernet-modules-bmxnoc0401
 models:
 - mark: BMXP341000 and H
   name: M340 BMXP341000 and H
@@ -67,22 +67,6 @@ models:
   aliases:
   - schneider-electric/m340-bmxp3420302
   - schneider-electric/m340-bmxp3420302-and-cl-and-h
-- mark: Communication Ethernet modules BMX NOE 0100 (H)
-  name: M340 Communication Ethernet modules BMX NOE 0100 (H)
-  source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  versions:
-    source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  aliases:
-  - schneider-electric/m340-communication-ethernet-modules-bmx-noe-0100-h
-  - schneider-electric-software/m340-communication-ethernet-modules-bmx-noe-0100-h
-- mark: Communication Ethernet modules BMX NOE 0110 (H)
-  name: M340 Communication Ethernet modules BMX NOE 0110 (H)
-  source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  versions:
-    source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  aliases:
-  - schneider-electric/m340-communication-ethernet-modules-bmx-noe-0110-h
-  - schneider-electric-software/m340-communication-ethernet-modules-bmx-noe-0110-h
 - mark: Communication Ethernet modules BMXNOC0401
   name: M340 Communication Ethernet modules BMXNOC0401
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -95,6 +79,7 @@ models:
   - schneider-electric/m340-communication-ethernet-modules-bmxnoc0401
   - schneider-electric/m340-communication-ethernet-modules-bmx-noc-0401
   - schneider-electric-software/m340-communication-ethernet-modules-bmx-noc-0401
+  - schneider-electric/m340-x80-communication-ethernet-modules-bmxnoc0401
 - mark: Communication Ethernet modules BMXNOE0100 and H
   name: M340 Communication Ethernet modules BMXNOE0100 and H
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -102,6 +87,8 @@ models:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
   aliases:
   - schneider-electric/m340-communication-ethernet-modules-bmxnoe0100-and-h
+  - schneider-electric/m340-communication-ethernet-modules-bmx-noe-0100-h
+  - schneider-electric-software/m340-communication-ethernet-modules-bmx-noe-0100-h
 - mark: Communication Ethernet modules BMXNOE0110 and H
   name: M340 Communication Ethernet modules BMXNOE0110 and H
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -109,6 +96,8 @@ models:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
   aliases:
   - schneider-electric/m340-communication-ethernet-modules-bmxnoe0110-and-h
+  - schneider-electric/m340-communication-ethernet-modules-bmx-noe-0110-h
+  - schneider-electric-software/m340-communication-ethernet-modules-bmx-noe-0110-h
 - mark: Communication Ethernet Modules BMXNOR0200H
   name: M340 Communication Ethernet Modules BMXNOR0200H
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -117,10 +106,3 @@ models:
   aliases:
   - schneider-electric/m340-communication-ethernet-modules-bmxnor0200h
   - schneider-electric-software/m340-communication-ethernet-modules-bmx-nor-0200h
-- mark: X80 Communication Ethernet Modules BMXNOC0401
-  name: M340 X80 Communication Ethernet Modules BMXNOC0401
-  source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  versions:
-    source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  aliases:
-  - schneider-electric/m340-x80-communication-ethernet-modules-bmxnoc0401

@@ -9,13 +9,13 @@ aliases:
 - continental/infiniti-jx35
 - continental/infiniti-q70
 - continental/infiniti-qx50
-- continental/infiniti-qx56
 - continental/infiniti-qx60
 - continental/infiniti-qx80
 - continental/infiniti-q70-hybrid
 - continental/infiniti-q70l
 - continental/infiniti-qx50-hybrid
 - continental/infiniti-qx60-hybrid
+- continental/infiniti-qx56
 models:
 - mark: JX35
   name: Infiniti JX35
@@ -41,13 +41,6 @@ models:
   aliases:
   - continental/infiniti-qx50
   - continental/infiniti-qx50-hybrid
-- mark: QX56
-  name: Infiniti QX56
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  aliases:
-  - continental/infiniti-qx56
 - mark: QX60
   name: Infiniti QX60
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -63,3 +56,4 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - continental/infiniti-qx80
+  - continental/infiniti-qx56
