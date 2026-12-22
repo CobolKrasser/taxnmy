@@ -11,10 +11,10 @@ aliases:
 - canon/color-imageclass-lbp630c
 - canon/color-imageclass-lbp632cdw
 - canon/color-imageclass-lbp664cdw
-- canon/color-imageclass-lbp674c
 - canon/color-imageclass-lbp674cdw
 - canon/color-imageclass-mf652cdw
 - canon/color-imageclass-mf653cdw
+- canon/color-imageclass-lbp674c
 models:
 - mark: LBP622Cdw
   name: Color imageCLASS LBP622Cdw
@@ -44,13 +44,6 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2024-2184
   aliases:
   - canon/color-imageclass-lbp664cdw
-- mark: LBP674C
-  name: Color imageCLASS LBP674C
-  source: https://www.cve.org/CVERecord?id=CVE-2023-6229
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2023-6229
-  aliases:
-  - canon/color-imageclass-lbp674c
 - mark: LBP674Cdw
   name: Color imageCLASS LBP674Cdw
   source: https://www.cve.org/CVERecord?id=CVE-2024-2184
@@ -58,6 +51,8 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2024-2184
   aliases:
   - canon/color-imageclass-lbp674cdw
+  - canon/color-imageclass-lbp674c
+  second_source: https://www.cve.org/CVERecord?id=CVE-2023-6229
 - mark: MF652Cdw
   name: Color imageCLASS MF652Cdw
   source: https://www.cve.org/CVERecord?id=CVE-2024-12647

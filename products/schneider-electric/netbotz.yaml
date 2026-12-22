@@ -12,8 +12,8 @@ aliases:
 - schneider-electric/netbotz-4-550
 - schneider-electric/netbotz-4-570
 - schneider-electric/netbotz-5-750
-- schneider-electric/netbotz-5-755
 - schneider-electric/netbotz-nbrk0250
+- schneider-electric/netbotz-5-755
 models:
 - mark: 4 - 355
   name: NetBotz 4 - 355
@@ -57,12 +57,6 @@ models:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
   aliases:
   - schneider-electric/netbotz-5-750
-- mark: 5 755
-  name: NetBotz 5 755
-  source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  versions:
-    source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  aliases:
   - schneider-electric/netbotz-5-755
 - mark: NBRK0250
   name: NetBotz NBRK0250

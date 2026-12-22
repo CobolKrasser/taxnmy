@@ -17,7 +17,6 @@ aliases:
 - lenovo/thinkcentre-m750q
 - lenovo/thinkcentre-m70q-5-m760
 - lenovo/thinkcentre-m70q-6-q870
-- lenovo/thinkcentre-m70q-6-q870-b860
 - lenovo/thinkcentre-m70t
 - lenovo/thinkcentre-m70s
 - lenovo/thinkcentre-m75n
@@ -55,6 +54,7 @@ aliases:
 - lenovo/thinkcentre-m950ts
 - lenovo/thinkcentre-m70ts-4
 - lenovo/thinkcentre-m60e-tiny
+- lenovo/thinkcentre-m70q-6-q870-b860
 models:
 - mark: M60e
   name: Thinkcentre M60e
@@ -149,12 +149,6 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5Q.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m70q-6-q870
-- mark: M70q-6 Q870 B860
-  name: ThinkCentre M70q-6 Q870 B860
-  source: https://fwupd.org/lvfs/devices/com.lenovo.M5Q.BIOS.firmware
-  versions:
-    source: https://fwupd.org/lvfs/devices/com.lenovo.M5Q.BIOS.firmware
-  aliases:
   - lenovo/thinkcentre-m70q-6-q870-b860
 - mark: M70t
   name: ThinkCentre M70t

@@ -13,9 +13,9 @@ aliases:
 - blackview/xplore-x1
 - blackview/xplore-2-projector
 - blackview/xplore-2-satellite
+- blackview/xplore-6-pro
 - blackview/xplore-1-pro
 - blackview/xplore-1-walkie-talkie
-- blackview/xplore-6-pro
 models:
 - mark: '1'
   name: XPLORE 1
@@ -43,6 +43,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/xplore-6
+  - blackview/xplore-6-pro
 - mark: X1
   name: XPLORE X1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -67,11 +68,3 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/xplore-1-walkie-talkie
-- mark: 6 Pro
-  name: XPLORE 6 Pro
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - blackview/xplore-6-pro
