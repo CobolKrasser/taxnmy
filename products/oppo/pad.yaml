@@ -18,6 +18,7 @@ aliases:
 - oppo/pad-mini
 - oppo/pad-neo
 - oppo/pad-se
+- oppo/pad-6-f-pad-6-f-matte-display-edition
 models:
 - mark: 1st gen
   name: Pad (1st gen)
@@ -113,3 +114,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/pad-se
+- mark: 6 F/Pad 6 F Matte Display Edition
+  name: Pad 6 F/Pad 6 F Matte Display Edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/pad-6-f-pad-6-f-matte-display-edition

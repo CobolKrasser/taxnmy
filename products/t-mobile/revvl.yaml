@@ -18,6 +18,14 @@ aliases:
 - t-mobile/revvl-6-pro
 - t-mobile/revvl-7-pro
 - t-mobile/revvl-8-pro
+- t-mobile/revvl-tab-2
+- tcl/t-mobile-revvl-tab-2
+- t-mobile/t-mobile-revvl-tab-2
+- t-mobile/revvl-v-plus-5g
+- t-mobile/revvl-6x-pro-5g
+- t-mobile/tmrv06p5g
+- t-mobile/revvl-6x-5g
+- t-mobile/tmrv065g
 models:
 - mark: '2'
   name: REVVL 2
@@ -86,3 +94,39 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - t-mobile/revvl-v
+- mark: TAB 2
+  name: REVVL TAB 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - t-mobile/revvl-tab-2
+  - tcl/t-mobile-revvl-tab-2
+  - t-mobile/t-mobile-revvl-tab-2
+- mark: V+ 5G
+  name: REVVL V+ 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - t-mobile/revvl-v-plus-5g
+- mark: 6x PRO 5G
+  name: REVVL 6x PRO 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - t-mobile/revvl-6x-pro-5g
+  - t-mobile/tmrv06p5g
+- mark: 6x 5G
+  name: REVVL 6x 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - t-mobile/revvl-6x-5g
+  - t-mobile/tmrv065g

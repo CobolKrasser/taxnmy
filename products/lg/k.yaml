@@ -50,6 +50,12 @@ aliases:
 - lg/k11-plus
 - lg/k62
 - lg/k62-plus
+- lg/k3-lte
+- lg/k8-2017-dual
+- lg/k4-k7-2017
+- lg/k10-lte
+- lg/k8-lte
+- lg/k4-lte
 models:
 - mark: K10
   name: K10
@@ -170,6 +176,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/k4
+  - lg/k4-lte
 - mark: K4 (2017)
   name: K4 (2017)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -298,6 +305,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/k8
+  - lg/k8-lte
 - mark: K8 (2017)
   name: K8 (2017)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -357,3 +365,35 @@ models:
   aliases:
   - lg/k62
   - lg/k62-plus
+- mark: K3 LTE
+  name: K3 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/k3-lte
+- mark: K8 (2017) Dual
+  name: K8 (2017) Dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/k8-2017-dual
+- mark: K4/K7 (2017)
+  name: K4/K7 (2017)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/k4-k7-2017
+- mark: K10 LTE
+  name: K10 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/k10-lte

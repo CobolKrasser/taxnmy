@@ -163,6 +163,35 @@ aliases:
 - motorola/lenovo-k12-pro
 - motorola/lenovo-xt2091-7
 - motorola/moto-g-9-power
+- motorola/moto-g-power-5g-2023
+- motorola-mobility/moto-g-power-5g-2023
+- motorola/moto-g-5g-2024
+- motorola-mobility/moto-g-5g-2024
+- motorola/moto-g-5g-2023
+- motorola-mobility/moto-g-5g-2023
+- motorola/moto-g52j-5g
+- motorola-mobility/moto-g52j-5g
+- motorola/moto-g-power-5g-2025
+- motorola-mobility/moto-g-power-5g-2025
+- motorola/moto-g-power-2025
+- motorola/moto-g-power-5g-2024
+- motorola-mobility/moto-g-power-5g-2024
+- motorola/moto-g-5g-2022
+- motorola-mobility/moto-g-5g-2022
+- motorola/moto-g-5g-plus
+- motorola/moto-g67-power-5g
+- motorola-mobility/moto-g67-power-5g
+- motorola/moto-g-4g
+- motorola/moto-g-stylus-5g-2023
+- motorola-mobility/moto-g-stylus-5g-2023
+- motorola/moto-g-stylus-5g-2022
+- motorola-mobility/moto-g-stylus-5g-2022
+- motorola/moto-g-5g
+- motorola/moto-g-stylus-5g-2025
+- motorola-mobility/moto-g-stylus-5g-2025
+- motorola/moto-g-stylus-5g-2024
+- motorola-mobility/moto-g-stylus-5g-2024
+- motorola/moto-g-stylus-5g
 models:
 - mark: (1st Gen)
   name: Moto G (1st Gen)
@@ -906,3 +935,141 @@ models:
   - motorola/lenovo-k12-pro
   - motorola/lenovo-xt2091-7
   - motorola/moto-g-9-power
+- mark: Power 5G (2023)
+  name: Moto G Power 5G (2023)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g-power-5g-2023
+  - motorola-mobility/moto-g-power-5g-2023
+- mark: 5G (2024)
+  name: Moto G 5G (2024)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g-5g-2024
+  - motorola-mobility/moto-g-5g-2024
+- mark: 5G (2023)
+  name: Moto G 5G (2023)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g-5g-2023
+  - motorola-mobility/moto-g-5g-2023
+- mark: Moto G52J 5G
+  name: Moto G52J 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g52j-5g
+  - motorola-mobility/moto-g52j-5g
+- mark: Power 5G (2025)
+  name: Moto G Power 5G (2025)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g-power-5g-2025
+  - motorola-mobility/moto-g-power-5g-2025
+  - motorola/moto-g-power-2025
+- mark: Power 5G (2024)
+  name: Moto G Power 5G (2024)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g-power-5g-2024
+  - motorola-mobility/moto-g-power-5g-2024
+- mark: 5G (2022)
+  name: Moto G 5G (2022)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g-5g-2022
+  - motorola-mobility/moto-g-5g-2022
+- mark: 5G plus
+  name: moto g 5G plus
+  source: https://wiki.lineageos.org/devices/nairo/
+  versions:
+    source: https://wiki.lineageos.org/devices/nairo/variant1/
+  aliases:
+  - motorola/moto-g-5g-plus
+- mark: moto g67 power 5G
+  name: moto g67 power 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g67-power-5g
+  - motorola-mobility/moto-g67-power-5g
+- mark: 4G
+  name: moto g 4G
+  source: https://wiki.lineageos.org/devices/peregrine/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/peregrine/
+  aliases:
+  - motorola/moto-g-4g
+- mark: Stylus 5G (2023)
+  name: Moto G Stylus 5G (2023)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g-stylus-5g-2023
+  - motorola-mobility/moto-g-stylus-5g-2023
+- mark: Stylus 5G (2022)
+  name: Moto G Stylus 5G (2022)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g-stylus-5g-2022
+  - motorola-mobility/moto-g-stylus-5g-2022
+- mark: 5G
+  name: moto g 5G
+  source: https://wiki.lineageos.org/devices/kiev/
+  versions:
+    source: https://wiki.lineageos.org/devices/kiev/variant1/
+  aliases:
+  - motorola/moto-g-5g
+- mark: Stylus 5G (2025)
+  name: Moto G Stylus 5G (2025)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g-stylus-5g-2025
+  - motorola-mobility/moto-g-stylus-5g-2025
+- mark: Stylus 5G (2024)
+  name: Moto G Stylus 5G (2024)
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g-stylus-5g-2024
+  - motorola-mobility/moto-g-stylus-5g-2024
+- mark: stylus 5G
+  name: moto g stylus 5G
+  source: https://wiki.lineageos.org/devices/denver/
+  versions:
+    source: https://wiki.lineageos.org/devices/denver/
+  aliases:
+  - motorola/moto-g-stylus-5g

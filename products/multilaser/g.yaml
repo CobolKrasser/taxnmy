@@ -6,4 +6,92 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- multilaser/g-2
+- multilaser/g-3
+- multilaser/g-max
+- multilaser/g-max-2
+- multilaser/g-max-2-se
+- multilaser/g-pro
+- multilaser/g-pro-2
+- multilaser/g-pro-3
+- multilaser/g-pro-3s
+models:
+- mark: 1st gen
+  name: G (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: '2'
+  name: G 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - multilaser/g-2
+- mark: '3'
+  name: G 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - multilaser/g-3
+- mark: Max
+  name: G Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - multilaser/g-max
+- mark: Max 2
+  name: G Max 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - multilaser/g-max-2
+- mark: Max 2 SE
+  name: G Max 2 SE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - multilaser/g-max-2-se
+- mark: Pro
+  name: G Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - multilaser/g-pro
+- mark: Pro 2
+  name: G Pro 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - multilaser/g-pro-2
+- mark: Pro 3
+  name: G Pro 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - multilaser/g-pro-3
+- mark: Pro 3S
+  name: G Pro 3S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - multilaser/g-pro-3s

@@ -17,6 +17,7 @@ aliases:
 - zte/amazing-x5s
 - zte/amazing-x6
 - zte/amazing-x7
+- zte/amazing-x3s-16g
 models:
 - mark: A1
   name: Amazing A1
@@ -98,3 +99,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/amazing-x7
+- mark: X3s_16G
+  name: Amazing_X3s_16G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/amazing-x3s-16g

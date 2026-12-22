@@ -1,0 +1,30 @@
+key: unitech/ea
+publisher: unitech
+name: EA
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- unitech/ea500plus
+- unitech/ea630plus
+- unitech/ea630-plus
+models:
+- mark: EA500Plus
+  name: EA500Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - unitech/ea500plus
+- mark: EA630Plus
+  name: EA630Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - unitech/ea630plus
+  - unitech/ea630-plus

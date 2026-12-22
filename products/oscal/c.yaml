@@ -1,0 +1,28 @@
+key: oscal/c
+publisher: oscal
+name: C
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- oscal/c20-pro
+- oscal/c30-pro
+models:
+- mark: C20 Pro
+  name: C20 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/c20-pro
+- mark: C30 Pro
+  name: C30 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/c30-pro

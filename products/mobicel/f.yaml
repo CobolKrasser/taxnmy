@@ -1,0 +1,28 @@
+key: mobicel/f
+publisher: mobicel
+name: F
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- mobicel/f52vr
+- mobicel/f52vs
+models:
+- mark: F52VR
+  name: F52VR
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/f52vr
+- mark: F52VS
+  name: F52VS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/f52vs

@@ -15,6 +15,9 @@ aliases:
 - zte/axon-7
 - zte/axon-7-mini
 - zte/axon-9-pro
+- zte/axon-11-se-5g
+- zte/axon-10-pro-5g
+- zte/a2020n2-pro
 models:
 - mark: 10 Pro
   name: Axon 10 Pro
@@ -24,6 +27,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/axon-10-pro
+  - zte/axon-10-pro-5g
+  - zte/a2020n2-pro
 - mark: '11'
   name: Axon 11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -71,3 +76,11 @@ models:
     source: https://wiki.lineageos.org/devices/akershus/
   aliases:
   - zte/axon-9-pro
+- mark: 11 SE 5G
+  name: Axon 11 SE 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/axon-11-se-5g

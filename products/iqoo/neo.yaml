@@ -53,6 +53,10 @@ aliases:
 - iqoo/neo9s-pro-plus
 - vivo/iqoo-neo9s-pro-plus
 - iqoo/iqoo-neo9s-pro-plus
+- iqoo/neo10-pro-plus
+- iqoo/neo11
+- iqoo/neo12
+- iqoo/neo-10
 models:
 - mark: 10R
   name: Neo 10R
@@ -74,6 +78,7 @@ models:
   - iqoo/neo10
   - vivo/iqoo-neo10
   - iqoo/iqoo-neo10
+  - iqoo/neo-10
 - mark: Neo10 Pro
   name: Neo10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -204,3 +209,27 @@ models:
   - iqoo/neo9s-pro-plus
   - vivo/iqoo-neo9s-pro-plus
   - iqoo/iqoo-neo9s-pro-plus
+- mark: Neo10 Pro+
+  name: Neo10 Pro+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/neo10-pro-plus
+- mark: Neo11
+  name: Neo11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/neo11
+- mark: Neo12
+  name: Neo12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/neo12

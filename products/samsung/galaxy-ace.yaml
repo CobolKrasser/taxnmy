@@ -23,6 +23,8 @@ aliases:
 - samsung/galaxy-ace3-duos
 - samsung/galaxy-ace3-duos-tv
 - samsung/galaxy-ace4-neo
+- samsung/galaxy-ace-style-lte-g357
+- samsung/galaxy-ace-4-lte-g313
 models:
 - mark: 1st gen
   name: Galaxy Ace (1st gen)
@@ -140,3 +142,21 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-ace4-neo
+- mark: Style LTE G357
+  name: Galaxy Ace Style LTE G357
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-ace-style-lte-g357
+- mark: 4 LTE G313
+  name: Galaxy Ace 4 LTE G313
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-ace-4-lte-g313

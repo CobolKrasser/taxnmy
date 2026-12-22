@@ -5,6 +5,29 @@ kind: device
 source: https://endoflife.date/oneplus
 versions:
   source: https://endoflife.date/oneplus
-identifiers: []
 aliases:
 - oneplus/oneplus-15
+- oneplus/15r
+- oneplus/oneplus-15r
+- oneplus/15t
+models:
+- mark: 1st gen
+  name: 15 (1st gen)
+  source: https://endoflife.date/oneplus
+  versions:
+    source: https://endoflife.date/oneplus
+- mark: 15R
+  name: 15R
+  source: https://endoflife.date/oneplus
+  versions:
+    source: https://endoflife.date/oneplus
+  aliases:
+  - oneplus/15r
+  - oneplus/oneplus-15r
+- mark: 15T
+  name: 15T
+  source: https://wiki.lineageos.org/devices/fairlady/
+  versions:
+    source: https://wiki.lineageos.org/devices/fairlady/
+  aliases:
+  - oneplus/15t

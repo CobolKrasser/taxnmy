@@ -9,3 +9,28 @@ versions:
 aliases:
 - zte/taiwan-mobile-t2
 - zte/u-x850
+- zte/racer-iii-mini
+- zte/racerii
+models:
+- mark: 1st gen
+  name: RACER (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: III mini
+  name: RACER III mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/racer-iii-mini
+- mark: RACERII
+  name: RACERII
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/racerii

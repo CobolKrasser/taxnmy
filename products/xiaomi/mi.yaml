@@ -1,0 +1,389 @@
+key: xiaomi/mi
+publisher: xiaomi
+name: Mi
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+second_source: https://wiki.lineageos.org/devices/umi/
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- xiaomi/mi-10
+- xiaomi/mi-10-lite-zoom
+- xiaomi/mi-10-pro
+- xiaomi/mi-10-ultra
+- xiaomi/mi-10i
+- xiaomi/mi-10s
+- xiaomi/mi-10t
+- xiaomi/redmi-k30s-ultra
+- xiaomi/mi-11
+- xiaomi/mi-11-lite
+- xiaomi/mi-11-pro
+- xiaomi/mi-11-ultra
+- xiaomi/mi-11i
+- xiaomi/redmi-k40-pro-plus
+- xiaomi/mi-11x
+- xiaomi/mi-11x-pro
+- xiaomi/mi-2
+- xiaomi/mi-2a
+- xiaomi/mi-3
+- xiaomi/mi-3w
+- xiaomi/mi-4
+- xiaomi/mi-4c
+- xiaomi/mi-4i
+- xiaomi/mi-4lte-ct
+- xiaomi/mi-4lte
+- xiaomi/mi-4s
+- xiaomi/mi-5
+- xiaomi/mi-5c
+- xiaomi/mi-5s
+- xiaomi/mi-5s-plus
+- xiaomi/mi-5x
+- xiaomi/mi-6
+- xiaomi/mi6
+- xiaomi/mi-6x
+- xiaomi/mi-8
+- xiaomi/mi-8-explorer-edition
+- xiaomi/mi-8-lite
+- xiaomi/mi-8-pro
+- xiaomi/mi-8-ud
+- xiaomi/mi-8-se
+- xiaomi/mi-9
+- xiaomi/mi-9-lite
+- xiaomi/mi-cc9
+- xiaomi/mi-cc-9
+- xiaomi/mi-9-se
+- xiaomi/mi-9t
+- xiaomi/mi-aiot-ax6000
+- xiaomi/mi-aiot-router-ax3600
+- xiaomi/mi-10t-pro
+models:
+- mark: '10'
+  name: Mi 10
+  source: https://wiki.lineageos.org/devices/umi/
+  versions:
+    source: https://wiki.lineageos.org/devices/umi/
+  identifiers:
+  - cpe: cpe:2.3:h:mi:mi_10
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:mi_10&resultsPerPage=1
+  aliases:
+  - xiaomi/mi-10
+- mark: 10 Lite zoom
+  name: Mi 10 Lite zoom
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-10-lite-zoom
+- mark: 10 Pro
+  name: Mi 10 Pro
+  source: https://wiki.lineageos.org/devices/cmi/
+  versions:
+    source: https://wiki.lineageos.org/devices/cmi/
+  aliases:
+  - xiaomi/mi-10-pro
+- mark: 10 Ultra
+  name: Mi 10 Ultra
+  source: https://wiki.lineageos.org/devices/cas/
+  versions:
+    source: https://wiki.lineageos.org/devices/cas/
+  aliases:
+  - xiaomi/mi-10-ultra
+- mark: 10i
+  name: Mi 10i
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-10i
+- mark: 10S
+  name: Mi 10S
+  source: https://wiki.lineageos.org/devices/thyme/
+  versions:
+    source: https://wiki.lineageos.org/devices/thyme/
+  aliases:
+  - xiaomi/mi-10s
+- mark: 10T
+  name: Mi 10T
+  source: https://wiki.lineageos.org/devices/apollon/
+  versions:
+    source: https://wiki.lineageos.org/devices/apollon/variant1/
+  aliases:
+  - xiaomi/mi-10t
+  - xiaomi/redmi-k30s-ultra
+  - xiaomi/mi-10t-pro
+  second_source: https://wiki.lineageos.org/devices/apollon/variant2/
+- mark: '11'
+  name: Mi 11
+  source: https://wiki.lineageos.org/devices/venus/
+  versions:
+    source: https://wiki.lineageos.org/devices/venus/
+  aliases:
+  - xiaomi/mi-11
+- mark: 11 Lite
+  name: Mi 11 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-11-lite
+- mark: 11 Pro
+  name: Mi 11 Pro
+  source: https://wiki.lineageos.org/devices/mars/
+  versions:
+    source: https://wiki.lineageos.org/devices/mars/
+  aliases:
+  - xiaomi/mi-11-pro
+- mark: 11 Ultra
+  name: Mi 11 Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-11-ultra
+- mark: 11i
+  name: Mi 11i
+  source: https://wiki.lineageos.org/devices/haydn/variant1/
+  versions:
+    source: https://wiki.lineageos.org/devices/haydn/variant1/
+  aliases:
+  - xiaomi/mi-11i
+  - xiaomi/redmi-k40-pro-plus
+- mark: 11X
+  name: Mi 11X
+  source: https://wiki.lineageos.org/devices/alioth/
+  versions:
+    source: https://wiki.lineageos.org/devices/alioth/variant3/
+  aliases:
+  - xiaomi/mi-11x
+- mark: 11X Pro
+  name: Mi 11X Pro
+  source: https://wiki.lineageos.org/devices/haydn/
+  versions:
+    source: https://wiki.lineageos.org/devices/haydn/variant4/
+  aliases:
+  - xiaomi/mi-11x-pro
+- mark: '2'
+  name: MI 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-2
+- mark: 2A
+  name: MI 2A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-2a
+- mark: '3'
+  name: Mi 3
+  source: https://wiki.lineageos.org/devices/cancro/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/cancro/
+  aliases:
+  - xiaomi/mi-3
+- mark: 3W
+  name: MI 3W
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-3w
+- mark: '4'
+  name: Mi 4
+  source: https://wiki.lineageos.org/devices/cancro/variant2/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/cancro/variant2/
+  aliases:
+  - xiaomi/mi-4
+- mark: 4c
+  name: Mi 4c
+  source: https://wiki.lineageos.org/devices/libra/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/libra/
+  aliases:
+  - xiaomi/mi-4c
+- mark: 4i
+  name: Mi 4i
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-4i
+- mark: 4LTE-CT
+  name: MI 4LTE-CT
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-4lte-ct
+  - xiaomi/mi-4lte
+- mark: 4s
+  name: MI 4s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-4s
+- mark: '5'
+  name: Mi 5
+  source: https://wiki.lineageos.org/devices/gemini/
+  versions:
+    source: https://wiki.lineageos.org/devices/gemini/
+  aliases:
+  - xiaomi/mi-5
+- mark: 5C
+  name: MI 5C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-5c
+- mark: 5s
+  name: Mi 5s
+  source: https://wiki.lineageos.org/devices/capricorn/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/capricorn/
+  identifiers:
+  - cpe: cpe:2.3:h:mi:mi_5s
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:mi_5s&resultsPerPage=1
+  - cpe: cpe:2.3:h:xiaomi:mi_5s
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:xiaomi:mi_5s&resultsPerPage=1
+  aliases:
+  - xiaomi/mi-5s
+- mark: 5s Plus
+  name: Mi 5s Plus
+  source: https://wiki.lineageos.org/devices/natrium/
+  versions:
+    source: https://wiki.lineageos.org/devices/natrium/
+  identifiers:
+  - cpe: cpe:2.3:h:mi:mi_5s_plus
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:mi_5s_plus&resultsPerPage=1
+  - cpe: cpe:2.3:h:xiaomi:mi_5s_plus
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:xiaomi:mi_5s_plus&resultsPerPage=1
+  aliases:
+  - xiaomi/mi-5s-plus
+- mark: 5X
+  name: MI 5X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-5x
+- mark: '6'
+  name: Mi 6
+  source: https://wiki.lineageos.org/devices/sagit/
+  versions:
+    source: https://wiki.lineageos.org/devices/sagit/
+  aliases:
+  - xiaomi/mi-6
+  - xiaomi/mi6
+- mark: 6X
+  name: Mi 6X
+  source: https://wiki.lineageos.org/devices/wayne/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/wayne/
+  aliases:
+  - xiaomi/mi-6x
+- mark: '8'
+  name: Mi 8
+  source: https://wiki.lineageos.org/devices/dipper/
+  versions:
+    source: https://wiki.lineageos.org/devices/dipper/
+  aliases:
+  - xiaomi/mi-8
+- mark: 8 Explorer Edition
+  name: Mi 8 Explorer Edition
+  source: https://wiki.lineageos.org/devices/ursa/
+  versions:
+    source: https://wiki.lineageos.org/devices/ursa/
+  aliases:
+  - xiaomi/mi-8-explorer-edition
+- mark: 8 Lite
+  name: Mi 8 Lite
+  source: https://wiki.lineageos.org/devices/platina/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/platina/
+  aliases:
+  - xiaomi/mi-8-lite
+- mark: 8 Pro
+  name: Mi 8 Pro
+  source: https://wiki.lineageos.org/devices/equuleus/
+  versions:
+    source: https://wiki.lineageos.org/devices/equuleus/
+  aliases:
+  - xiaomi/mi-8-pro
+  - xiaomi/mi-8-ud
+- mark: 8 SE
+  name: Mi 8 SE
+  source: https://wiki.lineageos.org/devices/xmsirius/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/xmsirius/
+  aliases:
+  - xiaomi/mi-8-se
+- mark: '9'
+  name: MI 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-9
+- mark: 9 Lite
+  name: Mi 9 Lite
+  source: https://wiki.lineageos.org/devices/pyxis/
+  versions:
+    source: https://wiki.lineageos.org/devices/pyxis/variant2/
+  aliases:
+  - xiaomi/mi-9-lite
+  - xiaomi/mi-cc9
+  - xiaomi/mi-cc-9
+- mark: 9 SE
+  name: Mi 9 SE
+  source: https://wiki.lineageos.org/devices/grus/
+  versions:
+    source: https://wiki.lineageos.org/devices/grus/
+  aliases:
+  - xiaomi/mi-9-se
+- mark: 9T
+  name: Mi 9T
+  source: https://wiki.lineageos.org/devices/davinci/
+  versions:
+    source: https://wiki.lineageos.org/devices/davinci/variant1/
+  aliases:
+  - xiaomi/mi-9t
+- mark: AIoT AX6000
+  name: Mi AIoT AX6000
+  source: https://openwrt.org/toh/xiaomi/mi_aiot_ax6000
+  versions:
+    source: https://openwrt.org/toh/xiaomi/mi_aiot_ax6000
+  aliases:
+  - xiaomi/mi-aiot-ax6000
+- mark: AIoT Router AX3600
+  name: Mi AIoT Router AX3600
+  source: https://openwrt.org/toh/xiaomi/ax3600
+  versions:
+    source: https://openwrt.org/toh/xiaomi/ax3600
+  aliases:
+  - xiaomi/mi-aiot-router-ax3600

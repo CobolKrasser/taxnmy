@@ -10,3 +10,94 @@ versions:
 aliases:
 - xiaomi/redmi-10
 - redmi/redmi-10
+- redmi/10-2022
+- xiaomi/redmi-10-2022
+- redmi/redmi-10-2022
+- redmi/10-power
+- xiaomi/redmi-10-power
+- redmi/redmi-10-power
+- redmi/10a
+- xiaomi/redmi-10a
+- redmi/redmi-10a
+- redmi/10c
+- xiaomi/redmi-10c
+- redmi/redmi-10c
+- redmi/10x
+- xiaomi/redmi-10x
+- redmi/redmi-10x
+- redmi/10x-pro
+- xiaomi/redmi-10x-pro
+- redmi/redmi-10x-pro
+- redmi/10a-sport
+- xiaomi/redmi-10a-sport
+- redmi/redmi-10a-sport
+models:
+- mark: 1st gen
+  name: 10 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: '2022'
+  name: 10 2022
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/10-2022
+  - xiaomi/redmi-10-2022
+  - redmi/redmi-10-2022
+- mark: Power
+  name: 10 Power
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/10-power
+  - xiaomi/redmi-10-power
+  - redmi/redmi-10-power
+- mark: 10A
+  name: 10A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/10a
+  - xiaomi/redmi-10a
+  - redmi/redmi-10a
+  - redmi/10a-sport
+  - xiaomi/redmi-10a-sport
+  - redmi/redmi-10a-sport
+- mark: 10C
+  name: 10C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/10c
+  - xiaomi/redmi-10c
+  - redmi/redmi-10c
+- mark: 10X
+  name: 10X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/10x
+  - xiaomi/redmi-10x
+  - redmi/redmi-10x
+- mark: 10X Pro
+  name: 10X Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/10x-pro
+  - xiaomi/redmi-10x-pro
+  - redmi/redmi-10x-pro

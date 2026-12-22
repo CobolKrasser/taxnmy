@@ -56,6 +56,15 @@ aliases:
 - iqoo/z9-turbo-plus
 - vivo/iqoo-z9-turbo-plus
 - iqoo/iqoo-z9-turbo-plus
+- iqoo/z10-lite
+- iqoo/z10-turbo
+- iqoo/z10-turbo-plus
+- iqoo/z11
+- iqoo/z11-turbo
+- iqoo/z11i
+- iqoo/z11s
+- iqoo/z11x
+- iqoo/z9-lite
 models:
 - mark: Z10 Turbo Pro
   name: Z10 Turbo Pro
@@ -217,3 +226,75 @@ models:
   - iqoo/z9-turbo-plus
   - vivo/iqoo-z9-turbo-plus
   - iqoo/iqoo-z9-turbo-plus
+- mark: Z10 Lite
+  name: Z10 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z10-lite
+- mark: Z10 Turbo
+  name: Z10 Turbo
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z10-turbo
+- mark: Z10 Turbo+
+  name: Z10 Turbo+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z10-turbo-plus
+- mark: Z11
+  name: Z11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z11
+- mark: Z11 Turbo
+  name: Z11 Turbo
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z11-turbo
+- mark: Z11i
+  name: Z11i
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z11i
+- mark: Z11S
+  name: Z11S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z11s
+- mark: Z11x
+  name: Z11x
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z11x
+- mark: Z9 Lite
+  name: Z9 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z9-lite

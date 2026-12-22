@@ -1,0 +1,55 @@
+key: tecno/mobile-spark
+publisher: tecno
+name: Mobile SPARK
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- tecno/mobile-spark-20-pro
+- tecno/mobile-spark-8
+- tecno/mobile-spark-8c
+- tecno/mobile-spark-8t
+- tecno/mobile-spark-go-1
+models:
+- mark: 20 Pro
+  name: Mobile SPARK 20 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/mobile-spark-20-pro
+- mark: '8'
+  name: Mobile SPARK 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/mobile-spark-8
+- mark: 8C
+  name: Mobile SPARK 8C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/mobile-spark-8c
+- mark: 8T
+  name: Mobile SPARK 8T
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/mobile-spark-8t
+- mark: Go 1
+  name: Mobile SPARK Go 1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/mobile-spark-go-1

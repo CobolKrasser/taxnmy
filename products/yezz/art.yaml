@@ -1,0 +1,64 @@
+key: yezz/art
+publisher: yezz
+name: ART
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- yezz/art-3-lite
+- yezz/art-3s
+- yezz/art1
+- yezz/art1-pro
+- yezz/art2pro
+- yezz/art3-pro
+models:
+- mark: 3_Lite
+  name: ART_3_Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - yezz/art-3-lite
+- mark: 3S
+  name: ART_3S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - yezz/art-3s
+- mark: ART1
+  name: ART1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - yezz/art1
+- mark: ART1_PRO
+  name: ART1_PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - yezz/art1-pro
+- mark: ART2PRO
+  name: ART2PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - yezz/art2pro
+- mark: ART3_PRO
+  name: ART3_PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - yezz/art3-pro

@@ -6,4 +6,71 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- sony/xperia-xa-ultra
+- sony/xperia-xa1
+- sony/xperia-xa1-plus
+- sony/xperia-xa1-ultra
+- sony/xperia-xa2
+- sony/xperia-xa2-plus
+- sony/xperia-xa2-ultra
+models:
+- mark: 1st gen
+  name: Xperia XA (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Ultra
+  name: Xperia XA Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-xa-ultra
+- mark: XA1
+  name: Xperia XA1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-xa1
+- mark: XA1 Plus
+  name: Xperia XA1 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-xa1-plus
+- mark: XA1 Ultra
+  name: Xperia XA1 Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-xa1-ultra
+- mark: XA2
+  name: Xperia XA2
+  source: https://wiki.lineageos.org/devices/pioneer/
+  versions:
+    source: https://wiki.lineageos.org/devices/pioneer/
+  aliases:
+  - sony/xperia-xa2
+- mark: XA2 Plus
+  name: Xperia XA2 Plus
+  source: https://wiki.lineageos.org/devices/voyager/
+  versions:
+    source: https://wiki.lineageos.org/devices/voyager/
+  aliases:
+  - sony/xperia-xa2-plus
+- mark: XA2 Ultra
+  name: Xperia XA2 Ultra
+  source: https://wiki.lineageos.org/devices/discovery/
+  versions:
+    source: https://wiki.lineageos.org/devices/discovery/
+  aliases:
+  - sony/xperia-xa2-ultra

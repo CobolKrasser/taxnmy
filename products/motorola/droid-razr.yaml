@@ -11,6 +11,8 @@ aliases:
 - motorola/droid-razr-hd
 - motorola/droid-razr-i
 - motorola/droid-razr-m
+- motorola/droid-razr-maxx-cdma
+- motorola/droid-razr-maxx-gsm
 models:
 - mark: 1st gen
   name: DROID RAZR (1st gen)
@@ -42,3 +44,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/droid-razr-m
+- mark: MAXX (CDMA)
+  name: DROID RAZR MAXX (CDMA)
+  source: https://wiki.lineageos.org/devices/spyder/variant2/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/spyder/variant2/
+  aliases:
+  - motorola/droid-razr-maxx-cdma
+- mark: MAXX (GSM)
+  name: DROID RAZR MAXX (GSM)
+  source: https://wiki.lineageos.org/devices/umts_spyder/variant2/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/umts_spyder/variant2/
+  aliases:
+  - motorola/droid-razr-maxx-gsm

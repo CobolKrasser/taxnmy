@@ -1,0 +1,70 @@
+key: realme/note
+publisher: realme
+name: Note
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- realme/note-50
+- realme/rmx3834
+- realme/note-60
+- realme/rmx3933
+- realme/note-60x
+- realme/note-70
+- realme/note-70t
+- realme/note-80
+- realme/rmx5388
+models:
+- mark: '50'
+  name: Note 50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/note-50
+  - realme/rmx3834
+- mark: '60'
+  name: Note 60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/note-60
+  - realme/rmx3933
+- mark: 60x
+  name: Note 60x
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/note-60x
+- mark: '70'
+  name: Note 70
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/note-70
+- mark: 70T
+  name: Note 70T
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/note-70t
+- mark: '80'
+  name: Note 80
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/note-80
+  - realme/rmx5388

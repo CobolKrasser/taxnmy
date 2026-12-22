@@ -1,0 +1,93 @@
+key: bmobile/ax
+publisher: bmobile
+name: AX
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- bmobile/ax1073-plus
+- bmobile/ax1073plusmv18
+- bmobile/ax1076-plus
+- bmobile/ax1077-plus
+- bmobile/ax1078-om
+- bmobile/ax1078-tg06
+- bmobile/ax680-plus
+- bmobile/ax754plus
+- bmobile/ax824-plus
+- bmobile/ax824plus
+models:
+- mark: AX1073+
+  name: AX1073+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/ax1073-plus
+- mark: AX1073PLUSMV18
+  name: AX1073PLUSMV18
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/ax1073plusmv18
+- mark: AX1076+
+  name: AX1076+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/ax1076-plus
+- mark: AX1077+
+  name: AX1077+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/ax1077-plus
+- mark: AX1078_OM
+  name: AX1078_OM
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/ax1078-om
+- mark: AX1078_TG06
+  name: AX1078_TG06
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/ax1078-tg06
+- mark: AX680+
+  name: AX680+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/ax680-plus
+- mark: AX754PLUS
+  name: AX754PLUS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/ax754plus
+- mark: AX824+
+  name: AX824+
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/ax824-plus
+  - bmobile/ax824plus

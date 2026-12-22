@@ -6,4 +6,49 @@ source: https://wiki.lineageos.org/devices/lithium/
 versions:
   assumed: true
   listed: https://wiki.lineageos.org/devices/lithium/
-aliases: []
+aliases:
+- xiaomi/mi-mix-2
+- xiaomi/mix-2
+- xiaomi/mi-mix-2s
+- xiaomi/mix-2s
+- xiaomi/mi-mix-3
+- xiaomi/mix-3
+models:
+- mark: 1st gen
+  name: Mi MIX (1st gen)
+  source: https://wiki.lineageos.org/devices/lithium/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/lithium/
+- mark: '2'
+  name: Mi MIX 2
+  source: https://wiki.lineageos.org/devices/chiron/
+  versions:
+    source: https://wiki.lineageos.org/devices/chiron/
+  identifiers:
+  - cpe: cpe:2.3:h:mi:mi_mix_2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:mi_mix_2&resultsPerPage=1
+  - cpe: cpe:2.3:h:xiaomi:mi_mix_2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:xiaomi:mi_mix_2&resultsPerPage=1
+  aliases:
+  - xiaomi/mi-mix-2
+  - xiaomi/mix-2
+- mark: 2S
+  name: Mi MIX 2S
+  source: https://wiki.lineageos.org/devices/polaris/
+  versions:
+    source: https://wiki.lineageos.org/devices/polaris/
+  identifiers:
+  - cpe: cpe:2.3:h:mi:mix_2s
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:mix_2s&resultsPerPage=1
+  aliases:
+  - xiaomi/mi-mix-2s
+  - xiaomi/mix-2s
+- mark: '3'
+  name: Mi MIX 3
+  source: https://wiki.lineageos.org/devices/perseus/
+  versions:
+    source: https://wiki.lineageos.org/devices/perseus/
+  aliases:
+  - xiaomi/mi-mix-3
+  - xiaomi/mix-3

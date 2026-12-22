@@ -1,0 +1,28 @@
+key: zuum/rocket
+publisher: zuum
+name: ROCKET
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- zuum/rocket-ii
+- zuum/rocket-iii
+models:
+- mark: II
+  name: ROCKET II
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/rocket-ii
+- mark: III
+  name: ROCKET III
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zuum/rocket-iii

@@ -1,0 +1,28 @@
+key: x-view/probook
+publisher: x-view
+name: Probook
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- x-view/probook-e-l-10
+- x-view/probook-e-m-10
+models:
+- mark: E_L-10
+  name: Probook_E_L-10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-view/probook-e-l-10
+- mark: E_M-10
+  name: Probook_E_M-10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-view/probook-e-m-10

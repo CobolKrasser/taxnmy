@@ -8,3 +8,36 @@ versions:
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
 aliases:
 - teclast/artpad-row
+- teclast/artpadair
+- teclast/artpadair-eea
+- teclast/artpadair-row
+- teclast/artpadpro
+- teclast/artpadpro-eea
+- teclast/artpadpro-row
+models:
+- mark: 1st gen
+  name: ArtPad (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: ArtPadAir
+  name: ArtPadAir
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - teclast/artpadair
+  - teclast/artpadair-eea
+  - teclast/artpadair-row
+- mark: ArtPadPro
+  name: ArtPadPro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - teclast/artpadpro
+  - teclast/artpadpro-eea
+  - teclast/artpadpro-row

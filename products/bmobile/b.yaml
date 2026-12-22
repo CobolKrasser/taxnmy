@@ -1,0 +1,93 @@
+key: bmobile/b
+publisher: bmobile
+name: B
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- bmobile/b50-1
+- bmobile/b50-pro
+- bmobile/b50pross-mv03
+- bmobile/b50pross
+- bmobile/b60pro
+- bmobile/b60pro-dg
+- bmobile/b60pro-mv03
+- bmobile/b61pro-om
+- bmobile/b63pro
+- bmobile/b70pro
+models:
+- mark: B50_1
+  name: B50_1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/b50-1
+- mark: B50 PRO
+  name: B50 PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/b50-pro
+- mark: B50ProSS_MV03
+  name: B50ProSS_MV03
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/b50pross-mv03
+  - bmobile/b50pross
+- mark: B60Pro
+  name: B60Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/b60pro
+- mark: B60Pro_DG
+  name: B60Pro_DG
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/b60pro-dg
+- mark: B60Pro_MV03
+  name: B60Pro_MV03
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/b60pro-mv03
+- mark: B61Pro_OM
+  name: B61Pro_OM
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/b61pro-om
+- mark: B63Pro
+  name: B63Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/b63pro
+- mark: B70Pro
+  name: B70Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/b70pro

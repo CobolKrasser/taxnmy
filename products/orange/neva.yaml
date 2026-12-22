@@ -14,6 +14,9 @@ aliases:
 - orange/neva-sparkle
 - orange/neva-start
 - orange/neva-zen
+- orange/neva-jet
+- zte/orange-neva-jet
+- orange/orange-neva-jet
 models:
 - mark: '80'
   name: Neva 80
@@ -71,3 +74,13 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orange/neva-zen
+- mark: jet
+  name: Neva jet
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orange/neva-jet
+  - zte/orange-neva-jet
+  - orange/orange-neva-jet

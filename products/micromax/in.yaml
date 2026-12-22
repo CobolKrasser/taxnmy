@@ -1,0 +1,46 @@
+key: micromax/in
+publisher: micromax
+name: IN
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- micromax/in-2b
+- micromax/in-2c
+- micromax/in1
+- micromax/in1b
+models:
+- mark: 2b
+  name: IN_2b
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/in-2b
+- mark: 2c
+  name: IN_2c
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/in-2c
+- mark: In1
+  name: In1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/in1
+- mark: IN1b
+  name: IN1b
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - micromax/in1b

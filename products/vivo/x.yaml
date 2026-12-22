@@ -65,6 +65,7 @@ aliases:
 - vivo/x9s-plus
 - vivo/x90-pro
 - vivo/x90-pro-plus
+- vivo/x80-lite-5g
 models:
 - mark: X100
   name: X100
@@ -488,3 +489,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x90-pro-plus
+- mark: X80 Lite 5G
+  name: X80 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/x80-lite-5g

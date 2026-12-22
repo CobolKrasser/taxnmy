@@ -6,4 +6,49 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- pantech/vega-racer
+- pantech/ef34k
+- pantech/ef35l
+- pantech/im-a770k
+- pantech/im-a780l
+- pantech/vega-secret-note
+- pantech/vega-secret-up
+- pantech/vega-x
+models:
+- mark: RACER
+  name: VEGA RACER
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pantech/vega-racer
+  - pantech/ef34k
+  - pantech/ef35l
+  - pantech/im-a770k
+  - pantech/im-a780l
+- mark: Secret Note
+  name: VEGA Secret Note
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pantech/vega-secret-note
+- mark: Secret UP
+  name: VEGA Secret UP
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pantech/vega-secret-up
+- mark: X
+  name: Vega X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pantech/vega-x

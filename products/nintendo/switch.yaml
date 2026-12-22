@@ -5,4 +5,58 @@ kind: device
 source: https://www.cve.org/CVERecord?id=CVE-2026-82079
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-82079
-aliases: []
+aliases:
+- nintendo/switch-lite
+- nintendo/switch-lite-android-tv
+- nintendo/switch-lite-tablet
+- nintendo/switch-oled
+- nintendo/switch-oled-android-tv
+- nintendo/switch-oled-tablet
+- nintendo/switch-v1
+- nintendo/switch-v1-android-tv
+- nintendo/switch-v1-tablet
+- nintendo/switch-v2
+- nintendo/switch-v2-android-tv
+- nintendo/switch-v2-tablet
+models:
+- mark: 1st gen
+  name: Switch (1st gen)
+  source: https://www.cve.org/CVERecord?id=CVE-2026-82079
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-82079
+- mark: Lite
+  name: Switch Lite
+  source: https://wiki.lineageos.org/devices/nx/
+  versions:
+    source: https://wiki.lineageos.org/devices/nx/variant3/
+  aliases:
+  - nintendo/switch-lite
+  - nintendo/switch-lite-android-tv
+  - nintendo/switch-lite-tablet
+- mark: OLED
+  name: Switch OLED
+  source: https://wiki.lineageos.org/devices/nx/variant4/
+  versions:
+    source: https://wiki.lineageos.org/devices/nx/variant4/
+  aliases:
+  - nintendo/switch-oled
+  - nintendo/switch-oled-android-tv
+  - nintendo/switch-oled-tablet
+- mark: v1
+  name: Switch v1
+  source: https://wiki.lineageos.org/devices/nx/variant1/
+  versions:
+    source: https://wiki.lineageos.org/devices/nx/variant1/
+  aliases:
+  - nintendo/switch-v1
+  - nintendo/switch-v1-android-tv
+  - nintendo/switch-v1-tablet
+- mark: v2
+  name: Switch v2
+  source: https://wiki.lineageos.org/devices/nx/variant2/
+  versions:
+    source: https://wiki.lineageos.org/devices/nx/variant2/
+  aliases:
+  - nintendo/switch-v2
+  - nintendo/switch-v2-android-tv
+  - nintendo/switch-v2-tablet

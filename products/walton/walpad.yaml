@@ -1,0 +1,84 @@
+key: walton/walpad
+publisher: walton
+name: WALPAD
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- walton/walpad-10h
+- walton/walpad-10h-pro
+- walton/walpad-10p
+- walton/walpad-11g
+- walton/walpad11g
+- walton/walpad-8g
+- walton/walpad-9g
+- walton/walpad10hpromax
+- walton/walpad8gpro
+models:
+- mark: 10H
+  name: WALPAD 10H
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - walton/walpad-10h
+- mark: 10H Pro
+  name: WALPAD 10H Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - walton/walpad-10h-pro
+- mark: 10P
+  name: WALPAD 10P
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - walton/walpad-10p
+- mark: 11G
+  name: WALPAD_11G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - walton/walpad-11g
+  - walton/walpad11g
+- mark: 8G
+  name: WALPAD 8G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - walton/walpad-8g
+- mark: 9G
+  name: WALPAD_9G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - walton/walpad-9g
+- mark: Walpad10HProMax
+  name: Walpad10HProMax
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - walton/walpad10hpromax
+- mark: Walpad8GPro
+  name: Walpad8GPro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - walton/walpad8gpro

@@ -10,3 +10,62 @@ aliases:
 - teclast/t60-eea
 - teclast/t60-row
 - teclast/t60-rus
+- teclast/t60mini
+- teclast/t60mini-row
+- teclast/t60mini-y
+- teclast/t60mini-y-eea
+- teclast/t60mini-y-row
+- teclast/t60mini-y-rus
+- teclast/t60mini-y-us
+- teclast/t60plus
+- teclast/t60plus-eea
+- teclast/t60plus-row
+- teclast/t60pro-a
+- teclast/t60pro-a-row
+models:
+- mark: 1st gen
+  name: T60 (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: T60Mini
+  name: T60Mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - teclast/t60mini
+  - teclast/t60mini-row
+- mark: T60Mini_Y
+  name: T60Mini_Y
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - teclast/t60mini-y
+  - teclast/t60mini-y-eea
+  - teclast/t60mini-y-row
+  - teclast/t60mini-y-rus
+  - teclast/t60mini-y-us
+- mark: T60Plus
+  name: T60Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - teclast/t60plus
+  - teclast/t60plus-eea
+  - teclast/t60plus-row
+- mark: T60Pro_A
+  name: T60Pro_A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - teclast/t60pro-a
+  - teclast/t60pro-a-row

@@ -13,6 +13,9 @@ aliases:
 - kogan/agora-go
 - kogan/agora-xi
 - kogan/agora-xs
+- kogan/agora-8
+- haier/kogan-agora-8
+- kogan/kogan-agora-8
 models:
 - mark: 6 Plus
   name: Agora 6 Plus
@@ -62,3 +65,13 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kogan/agora-xs
+- mark: '8'
+  name: Agora 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kogan/agora-8
+  - haier/kogan-agora-8
+  - kogan/kogan-agora-8

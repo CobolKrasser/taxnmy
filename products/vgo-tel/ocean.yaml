@@ -1,0 +1,46 @@
+key: vgo-tel/ocean
+publisher: vgo-tel
+name: Ocean
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- vgo-tel/ocean-6
+- vgo-tel/ocean-8
+- vgo-tel/ocean-9
+- vgo-tel/ocean9l
+models:
+- mark: '6'
+  name: OCEAN 6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vgo-tel/ocean-6
+- mark: '8'
+  name: Ocean 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vgo-tel/ocean-8
+- mark: '9'
+  name: Ocean 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vgo-tel/ocean-9
+- mark: Ocean9L
+  name: Ocean9L
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vgo-tel/ocean9l

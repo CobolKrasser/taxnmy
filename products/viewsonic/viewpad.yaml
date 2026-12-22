@@ -1,0 +1,64 @@
+key: viewsonic/viewpad
+publisher: viewsonic
+name: ViewPad
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- viewsonic/viewpad-i7m
+- viewsonic/viewpad-ir7q
+- viewsonic/viewpad-m10
+- viewsonic/viewpad4
+- viewsonic/viewpad7
+- viewsonic/viewpad7x
+models:
+- mark: I7M
+  name: ViewPad I7M
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - viewsonic/viewpad-i7m
+- mark: IR7Q
+  name: ViewPad IR7Q
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - viewsonic/viewpad-ir7q
+- mark: M10
+  name: ViewPad_M10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - viewsonic/viewpad-m10
+- mark: ViewPad4
+  name: ViewPad4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - viewsonic/viewpad4
+- mark: ViewPad7
+  name: ViewPad7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - viewsonic/viewpad7
+- mark: ViewPad7X
+  name: ViewPad7X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - viewsonic/viewpad7x

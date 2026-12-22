@@ -6,4 +6,74 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- xgimi/mogo-2-plus
+- xgimi/mogo-2-pro-new
+- xgimi/mogo-2-pro-new-with-battery
+- xgimi/mogo-3-pro
+- xgimi/mogo-4
+- xgimi/mogo-4-laser
+- xgimi/mogo-pro
+models:
+- mark: 1st gen
+  name: MoGo (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: 2 Plus
+  name: MoGo 2 Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/mogo-2-plus
+- mark: 2 Pro (New)
+  name: MoGo 2 Pro (New)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/mogo-2-pro-new
+- mark: 2 Pro（NEW）with battery
+  name: MoGo 2 Pro（NEW）with battery
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/mogo-2-pro-new-with-battery
+- mark: 3 Pro
+  name: MoGo 3 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/mogo-3-pro
+- mark: '4'
+  name: MoGo 4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/mogo-4
+- mark: 4 Laser
+  name: MoGo 4 Laser
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/mogo-4-laser
+- mark: Pro
+  name: MoGo Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xgimi/mogo-pro

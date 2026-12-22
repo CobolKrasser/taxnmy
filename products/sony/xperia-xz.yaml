@@ -6,4 +6,70 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- sony/xperia-xz-premium
+- sony/xperia-xz1
+- sony/xperia-xz1-compact
+- sony/xperia-xz2
+- sony/xperia-xz2-compact
+- sony/xperia-xz2-premium
+- sony/xperia-xz3
+models:
+- mark: 1st gen
+  name: Xperia XZ (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: Premium
+  name: Xperia XZ Premium
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-xz-premium
+- mark: XZ1
+  name: Xperia XZ1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-xz1
+- mark: XZ1 Compact
+  name: Xperia XZ1 Compact
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-xz1-compact
+- mark: XZ2
+  name: Xperia XZ2
+  source: https://wiki.lineageos.org/devices/akari/
+  versions:
+    source: https://wiki.lineageos.org/devices/akari/
+  aliases:
+  - sony/xperia-xz2
+- mark: XZ2 Compact
+  name: Xperia XZ2 Compact
+  source: https://wiki.lineageos.org/devices/xz2c/
+  versions:
+    source: https://wiki.lineageos.org/devices/xz2c/
+  aliases:
+  - sony/xperia-xz2-compact
+- mark: XZ2 Premium
+  name: Xperia XZ2 Premium
+  source: https://wiki.lineageos.org/devices/aurora/
+  versions:
+    source: https://wiki.lineageos.org/devices/aurora/
+  aliases:
+  - sony/xperia-xz2-premium
+- mark: XZ3
+  name: Xperia XZ3
+  source: https://wiki.lineageos.org/devices/akatsuki/
+  versions:
+    source: https://wiki.lineageos.org/devices/akatsuki/
+  aliases:
+  - sony/xperia-xz3

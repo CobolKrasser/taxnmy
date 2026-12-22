@@ -1,0 +1,46 @@
+key: peicheng/q
+publisher: peicheng
+name: Q
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- peicheng/q10-pro
+- peicheng/q11-pro
+- peicheng/q8pro
+- peicheng/q8s-pro
+models:
+- mark: Q10_Pro
+  name: Q10_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - peicheng/q10-pro
+- mark: Q11_Pro
+  name: Q11_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - peicheng/q11-pro
+- mark: Q8PRO
+  name: Q8PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - peicheng/q8pro
+- mark: Q8S_Pro
+  name: Q8S_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - peicheng/q8s-pro

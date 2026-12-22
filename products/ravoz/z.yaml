@@ -1,0 +1,73 @@
+key: ravoz/z
+publisher: ravoz
+name: Z
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- ravoz/z3
+- ravoz/z3-pro
+- ravoz/z5-pro
+- ravoz/z6-lite
+- ravoz/z6-pro
+- ravoz/z7
+- ravoz/z7-pro
+models:
+- mark: Z3
+  name: Z3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ravoz/z3
+- mark: Z3 Pro
+  name: Z3 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ravoz/z3-pro
+- mark: Z5 Pro
+  name: Z5 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ravoz/z5-pro
+- mark: Z6 Lite
+  name: Z6 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ravoz/z6-lite
+- mark: Z6 Pro
+  name: Z6 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ravoz/z6-pro
+- mark: Z7
+  name: Z7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ravoz/z7
+- mark: Z7 Pro
+  name: Z7 Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ravoz/z7-pro

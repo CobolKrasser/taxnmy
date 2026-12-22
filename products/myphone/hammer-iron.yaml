@@ -11,6 +11,7 @@ aliases:
 - myphone/hammer-iron-3
 - myphone/hammer-iron-4
 - myphone/hammer-iron-v
+- myphone/hammer-iron-3-lte
 models:
 - mark: '2'
   name: Hammer_Iron_2
@@ -44,3 +45,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/hammer-iron-v
+- mark: 3 LTE
+  name: Hammer IRON 3 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/hammer-iron-3-lte

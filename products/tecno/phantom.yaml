@@ -1,0 +1,82 @@
+key: tecno/phantom
+publisher: tecno
+name: Phantom
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- tecno/phantom-9
+- tecno/phantom-z-mini
+- tecno/phantom5
+- tecno/phantom6
+- tecno/phantom6-plus
+- tecno/phantom6s
+- tecno/phantom8
+- tecno/phantom8s
+models:
+- mark: '9'
+  name: Phantom 9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom-9
+- mark: Z-mini
+  name: PHANTOM-Z-mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom-z-mini
+- mark: PHANTOM5
+  name: PHANTOM5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom5
+- mark: Phantom6
+  name: Phantom6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom6
+- mark: Phantom6 plus
+  name: Phantom6 plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom6-plus
+- mark: Phantom6S
+  name: Phantom6S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom6s
+- mark: Phantom8
+  name: Phantom8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom8
+- mark: Phantom8S
+  name: Phantom8S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom8s

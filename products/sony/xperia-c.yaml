@@ -10,6 +10,9 @@ aliases:
 - sony/xperia-c3
 - sony/xperia-c4
 - sony/xperia-c5-ultra
+- sony/xperia-c3-dual
+- sony/xperia-c5-ultra-dual
+- sony/xperia-c4-dual
 models:
 - mark: 1st gen
   name: Xperia C (1st gen)
@@ -33,6 +36,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-c4
+  - sony/xperia-c4-dual
 - mark: C5 Ultra
   name: Xperia C5 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -41,3 +45,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-c5-ultra
+- mark: Xperia C3 Dual
+  name: Xperia C3 Dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-c3-dual
+- mark: Xperia C5 Ultra Dual
+  name: Xperia C5 Ultra Dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-c5-ultra-dual

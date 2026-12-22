@@ -39,6 +39,9 @@ aliases:
 - poco/x8-pro-max
 - xiaomi/poco-x8-pro-max
 - poco/poco-x8-pro-max
+- poco/x3-nfc
+- xiaomi/poco-x3-nfc
+- poco/poco-x3-nfc
 models:
 - mark: X2
   name: X2
@@ -138,3 +141,12 @@ models:
   - poco/x8-pro-max
   - xiaomi/poco-x8-pro-max
   - poco/poco-x8-pro-max
+- mark: X3 NFC
+  name: X3 NFC
+  source: https://wiki.lineageos.org/devices/surya/
+  versions:
+    source: https://wiki.lineageos.org/devices/surya/
+  aliases:
+  - poco/x3-nfc
+  - xiaomi/poco-x3-nfc
+  - poco/poco-x3-nfc

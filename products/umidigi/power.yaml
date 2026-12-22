@@ -6,4 +6,81 @@ source: https://storage.googleapis.com/play_public/supported_devices.csv
 versions:
   assumed: true
   listed: https://storage.googleapis.com/play_public/supported_devices.csv
-aliases: []
+aliases:
+- umidigi/power-3
+- umidigi/power-3-eea
+- umidigi/power-5
+- umidigi/power-5-eea
+- umidigi/power-5s
+- umidigi/power-5s-eea
+- umidigi/power-5s-ru
+- umidigi/power-5s-tr
+- umidigi/power-7
+- umidigi/power-7-eea
+- umidigi/power-7-max
+- umidigi/power-7-max-eea
+- umidigi/power-7s
+- umidigi/power-7s-eea
+models:
+- mark: 1st gen
+  name: Power (1st gen)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+- mark: '3'
+  name: Power_3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/power-3
+  - umidigi/power-3-eea
+- mark: '5'
+  name: Power 5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/power-5
+  - umidigi/power-5-eea
+- mark: 5S
+  name: Power 5S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/power-5s
+  - umidigi/power-5s-eea
+  - umidigi/power-5s-ru
+  - umidigi/power-5s-tr
+- mark: '7'
+  name: Power 7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/power-7
+  - umidigi/power-7-eea
+- mark: 7 Max
+  name: Power 7 Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/power-7-max
+  - umidigi/power-7-max-eea
+- mark: 7S
+  name: Power 7S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umidigi/power-7s
+  - umidigi/power-7s-eea
