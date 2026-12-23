@@ -14,6 +14,13 @@ aliases:
 - amd/mi-25
 - amd/radeon-instinct-mi25-graphics-products
 - amd/radeon-vii
+- amd/radeon-rx-5000-series-graphics-products
+- amd/radeon-rx-6000-series-graphics-products
+- amd/radeon-rx-7000-series-graphics-products
+- amd/radeon-rx-9000-series-graphics-products
+- amd/radeon-rx-vega-series-graphics-cards
+- amd/radeon-rx-6000-series-graphics-cards
+- amd/radeon-rx-7000-series-graphics-cards
 models:
 - mark: Instinct MI25
   name: Radeon Instinct MI25
@@ -31,3 +38,40 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2021-26380
   aliases:
   - amd/radeon-vii
+- mark: RX 5000
+  name: Radeon RX 5000
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  aliases:
+  - amd/radeon-rx-5000-series-graphics-products
+- mark: RX 6000
+  name: Radeon RX 6000
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  aliases:
+  - amd/radeon-rx-6000-series-graphics-products
+  - amd/radeon-rx-6000-series-graphics-cards
+- mark: RX 7000
+  name: Radeon RX 7000
+  source: https://www.cve.org/CVERecord?id=CVE-2021-46747
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-46747
+  aliases:
+  - amd/radeon-rx-7000-series-graphics-products
+  - amd/radeon-rx-7000-series-graphics-cards
+- mark: RX 9000
+  name: Radeon RX 9000
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36320
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36320
+  aliases:
+  - amd/radeon-rx-9000-series-graphics-products
+- mark: RX Vega
+  name: Radeon RX Vega
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  aliases:
+  - amd/radeon-rx-vega-series-graphics-cards

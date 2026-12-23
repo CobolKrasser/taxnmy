@@ -9,6 +9,9 @@ aliases:
 - canon/imageclass-lbp237dw
 - canon/imageclass-mf451dw
 - canon/imageclass-mf452dw
+- canon/imageclass-lbp230-series
+- canon/imageclass-mf450-series
+- canon/imageclass-series
 models:
 - mark: LBP237dw
   name: imageCLASS LBP237dw
@@ -31,3 +34,17 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2025-2146
   aliases:
   - canon/imageclass-mf452dw
+- mark: LBP230
+  name: imageCLASS LBP230
+  source: https://www.cve.org/CVERecord?id=CVE-2025-14231
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-14231
+  aliases:
+  - canon/imageclass-lbp230-series
+- mark: MF450
+  name: imageCLASS MF450
+  source: https://www.cve.org/CVERecord?id=CVE-2025-14231
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-14231
+  aliases:
+  - canon/imageclass-mf450-series

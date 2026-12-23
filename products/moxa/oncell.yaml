@@ -18,6 +18,8 @@ aliases:
 - moxa/oncell-g3470a-lte-series
 - moxa/oncell-g3100-hspa-series
 - moxa/oncell-g3100v2-series
+- moxa/oncell-g3150a-lte-series
+- moxa/oncell-g4302-lte4-series
 models:
 - mark: G3110-HSDPA
   name: OnCell G3110-HSDPA
@@ -79,3 +81,17 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/oncell-g3100v2-series
+- mark: G3150A-LTE
+  name: OnCell G3150A-LTE
+  source: https://www.cve.org/CVERecord?id=CVE-2023-6093
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2023-6093
+  aliases:
+  - moxa/oncell-g3150a-lte-series
+- mark: G4302-LTE4
+  name: OnCell G4302-LTE4
+  source: https://www.cve.org/CVERecord?id=CVE-2024-9137
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-9137
+  aliases:
+  - moxa/oncell-g4302-lte4-series

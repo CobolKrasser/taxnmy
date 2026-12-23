@@ -1,0 +1,28 @@
+key: amd/athlon
+publisher: amd
+name: Athlon
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2023-20507
+second_source: https://www.cve.org/CVERecord?id=CVE-2021-26367
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2023-20507
+aliases:
+- amd/athlon-3000-series-desktop-processors-with-radeon-graphics
+models:
+- mark: 3000 Series Desktop
+  name: Athlon 3000 Series Desktop
+  source: https://www.cve.org/CVERecord?id=CVE-2023-20507
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2023-20507
+  aliases:
+  - amd/athlon-3000-series-desktop-processors-with-radeon-graphics
+- mark: 3000 Series Mobile (Picasso)
+  name: Athlon 3000 Series Mobile (Picasso)
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26367
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26367
+- mark: 3000 Series Mobile (Pollock)
+  name: Athlon 3000 Series Mobile (Pollock)
+  source: https://www.amd.com/en/resources/product-security/bulletin/amd-sb-4008.html
+  versions:
+    source: https://www.amd.com/en/resources/product-security/bulletin/amd-sb-4008.html

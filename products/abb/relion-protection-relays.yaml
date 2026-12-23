@@ -20,6 +20,12 @@ aliases:
 - abb/relion-protection-relays-rex610
 - abb/relion-protection-relays-rex615
 - abb/relion-protection-relays-rex640
+- abb/620-series-iec-cn
+- abb/relion-protection-relays-615-series-ansi
+- abb/relion-protection-relays-615-series-cn
+- abb/relion-protection-relays-615-series-iec
+- abb/relion-protection-relays-620-series-ansi
+- abb/relion-protection-relays-620-series-iec-cn
 models:
 - mark: RBX615
   name: Relion Protection Relays RBX615
@@ -100,3 +106,39 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8036
   aliases:
   - abb/relion-protection-relays-rex640
+- mark: 620 IEC/CN
+  name: Relion Protection Relays 620 IEC/CN
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  aliases:
+  - abb/620-series-iec-cn
+  - abb/relion-protection-relays-620-series-iec-cn
+- mark: 615 series ANSI
+  name: Relion Protection Relays 615 series ANSI
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  aliases:
+  - abb/relion-protection-relays-615-series-ansi
+- mark: 615 series CN
+  name: Relion Protection Relays 615 series CN
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  aliases:
+  - abb/relion-protection-relays-615-series-cn
+- mark: 615 series IEC
+  name: Relion Protection Relays 615 series IEC
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8036
+  aliases:
+  - abb/relion-protection-relays-615-series-iec
+- mark: 620 series ANSI
+  name: Relion Protection Relays 620 series ANSI
+  source: https://www.cve.org/CVERecord?id=CVE-2026-4641
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-4641
+  aliases:
+  - abb/relion-protection-relays-620-series-ansi

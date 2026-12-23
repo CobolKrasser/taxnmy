@@ -15,6 +15,10 @@ aliases:
 - canon/color-imageclass-mf652cdw
 - canon/color-imageclass-mf653cdw
 - canon/color-imageclass-lbp674c
+- canon/color-imageclass-mf640c-series
+- canon/color-imageclass-mf650c-series
+- canon/color-imageclass-mf740c-series
+- canon/color-imageclass-mf750c-series
 models:
 - mark: LBP622Cdw
   name: Color imageCLASS LBP622Cdw
@@ -61,3 +65,31 @@ models:
   aliases:
   - canon/color-imageclass-mf652cdw
   - canon/color-imageclass-mf653cdw
+- mark: MF640C
+  name: Color imageCLASS MF640C
+  source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  aliases:
+  - canon/color-imageclass-mf640c-series
+- mark: MF650C
+  name: Color imageCLASS MF650C
+  source: https://www.cve.org/CVERecord?id=CVE-2025-14231
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-14231
+  aliases:
+  - canon/color-imageclass-mf650c-series
+- mark: MF740C
+  name: Color imageCLASS MF740C
+  source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  aliases:
+  - canon/color-imageclass-mf740c-series
+- mark: MF750C
+  name: Color imageCLASS MF750C
+  source: https://www.cve.org/CVERecord?id=CVE-2023-6229
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2023-6229
+  aliases:
+  - canon/color-imageclass-mf750c-series
