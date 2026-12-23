@@ -10,6 +10,7 @@ aliases:
 - zte/orange-tactile-internet-2
 - zte/v880
 - zte/blade-a0722
+- zte/blade-a110
 - zte/blade-a210
 - zte/blade-a3
 - zte/blade-a3-2019
@@ -45,6 +46,7 @@ aliases:
 - zte/blade-a5-2020
 - zte/blade-a506
 - zte/blade-a51
+- zte/a51
 - zte/blade-a510
 - zte/blade-a601
 - zte/blade-a512
@@ -55,11 +57,15 @@ aliases:
 - zte/blade-a520c
 - zte/blade-a521
 - zte/blade-a53
+- zte/a53
 - zte/blade-a53-plus
 - zte/blade-a53-pro
 - zte/blade-a530
 - zte/blade-a54
 - zte/blade-a56
+- nubia/a56
+- zte/nubia-a56
+- nubia/nubia-a56
 - zte/blade-a56-pro
 - zte/blade-a570
 - zte/blade-a6
@@ -76,6 +82,9 @@ aliases:
 - zte/blade-a72s
 - zte/blade-a73
 - zte/blade-a76
+- nubia/a76
+- zte/nubia-a76
+- nubia/nubia-a76
 - zte/blade-a7s
 - zte/blade-a7s-2020
 - zte/a7020
@@ -93,7 +102,6 @@ aliases:
 - zte/blade-l0510
 - zte/blade-l5-plus
 - zte/blade-l110
-- zte/blade-a110
 - zte/blade-l130
 - zte/blade-l2
 - zte/blade-l210
@@ -128,28 +136,22 @@ aliases:
 - zte/blade-v41-smart
 - zte/a7050
 - zte/blade-v50-design
-- zte/blade-v50-vita
 - zte/blade-v580
 - zte/blade-v6
 - zte/blade-v6-plus
-- zte/blade-v60-design
-- zte/blade-v60-vita
 - zte/blade-v7
 - zte/blade-v7-lite
 - zte/blade-v0720
 - zte/blade-v7-plus
-- zte/blade-v70-design
-- zte/blade-v70-vita
-- zte/blade-v70-max
 - zte/blade-v770
 - zte/blade-v8
+- zte/bv0800
 - zte/blade-v0800
 - zte/blade-v8-mini
+- zte/bv0850
 - zte/blade-v0850
 - zte/blade-v8q
 - zte/blade-v9
-- zte/blade-v9-vita
-- zte/blade-v0920
 - zte/blade-vec
 - zte/blade-vec-pro
 - zte/blade-x-max
@@ -179,6 +181,14 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a0722
+- mark: A110
+  name: BLADE A110
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/blade-a110
 - mark: A210
   name: Blade A210
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -446,6 +456,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zte:blade_a51&resultsPerPage=1
   aliases:
   - zte/blade-a51
+  - zte/a51
 - mark: A510
   name: BLADE A510
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -522,6 +533,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a53
+  - zte/a53
 - mark: A53+
   name: Blade A53+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -562,6 +574,9 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a56
+  - nubia/a56
+  - zte/nubia-a56
+  - nubia/nubia-a56
 - mark: A56 Pro
   name: Blade A56 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -655,6 +670,9 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a76
+  - nubia/a76
+  - zte/nubia-a76
+  - nubia/nubia-a76
 - mark: A7s
   name: Blade A7s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -773,7 +791,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l110
-  - zte/blade-a110
 - mark: L130
   name: Blade L130
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -1021,14 +1038,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v50-design
-- mark: V50 Vita
-  name: Blade V50 Vita
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - zte/blade-v50-vita
 - mark: V580
   name: Blade V580
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -1053,15 +1062,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v6-plus
-- mark: V60 Design
-  name: Blade V60 Design
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - zte/blade-v60-design
-  - zte/blade-v60-vita
 - mark: V7
   name: BLADE V7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -1087,23 +1087,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v7-plus
-- mark: V70 Design
-  name: Blade V70 Design
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - zte/blade-v70-design
-  - zte/blade-v70-vita
-- mark: V70 Max
-  name: Blade V70 Max
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - zte/blade-v70-max
 - mark: V770
   name: Blade V770
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -1120,6 +1103,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v8
+  - zte/bv0800
   - zte/blade-v0800
 - mark: V8 MINI
   name: BLADE V8 MINI
@@ -1129,6 +1113,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v8-mini
+  - zte/bv0850
   - zte/blade-v0850
 - mark: V8Q
   name: BLADE V8Q
@@ -1146,15 +1131,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v9
-- mark: V9 VITA
-  name: BLADE V9 VITA
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - zte/blade-v9-vita
-  - zte/blade-v0920
 - mark: VEC
   name: Blade VEC
   source: https://storage.googleapis.com/play_public/supported_devices.csv
