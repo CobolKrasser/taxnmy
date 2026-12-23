@@ -5,9 +5,124 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-32mr\/ds
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-32mr\/ds&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-32mr\/es
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-32mr\/es&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-32mt\/ds
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-32mt\/ds&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-32mt\/dss
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-32mt\/dss&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-32mt\/es
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-32mt\/es&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-32mt\/ess
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-32mt\/ess&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-64mr\/ds
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-64mr\/ds&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-64mr\/es
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-64mr\/es&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-64mt\/ds
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-64mt\/ds&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-64mt\/dss
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-64mt\/dss&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-64mt\/es
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-64mt\/es&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-64mt\/ess
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-64mt\/ess&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-80mr\/ds
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-80mr\/ds&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-80mr\/es
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-80mr\/es&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-80mt\/ds
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-80mt\/ds&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-80mt\/dss
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-80mt\/dss&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-80mt\/es
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-80mt\/es&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5u-80mt\/ess
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5u-80mt\/ess&resultsPerPage=1
 aliases:
 - mitsubishi-electric/fx5u-c-m-serial-number-179-and-prior
 - mitsubishi-electric/fx5u-c-m-serial-number-17x-or-later
+- mitsubishi-electric/fx5u-32mr-ds
+- mitsubishi-electric/fx5u-32mr-dss
+- mitsubishi-electric/fx5u-32mr-es
+- mitsubishi-electric/fx5u-32mr-ess
+- mitsubishi-electric/fx5u-32mt-ds
+- mitsubishi-electric/fx5u-32mt-dss
+- mitsubishi-electric/fx5u-32mt-es
+- mitsubishi-electric/fx5u-32mt-ess
+- mitsubishi-electric/fx5u-64mr-ds
+- mitsubishi-electric/fx5u-64mr-dss
+- mitsubishi-electric/fx5u-64mr-es
+- mitsubishi-electric/fx5u-64mr-ess
+- mitsubishi-electric/fx5u-64mt-ds
+- mitsubishi-electric/fx5u-64mt-dss
+- mitsubishi-electric/fx5u-64mt-es
+- mitsubishi-electric/fx5u-64mt-ess
+- mitsubishi-electric/fx5u-80mr-ds
+- mitsubishi-electric/fx5u-80mr-dss
+- mitsubishi-electric/fx5u-80mr-es
+- mitsubishi-electric/fx5u-80mr-ess
+- mitsubishi-electric/fx5u-80mt-ds
+- mitsubishi-electric/fx5u-80mt-dss
+- mitsubishi-electric/fx5u-80mt-es
+- mitsubishi-electric/fx5u-80mt-ess
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-32mr-ds
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-32mr-es
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-32mt-ds
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-32mt-dss
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-32mt-es
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-32mt-ess
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-64mr-ds
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-64mr-es
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-64mt-ds
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-64mt-dss
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-64mt-es
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-64mt-ess
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-80mr-ds
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-80mr-es
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-80mt-ds
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-80mt-dss
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-80mt-es
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5u-80mt-ess
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mr-ds
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mr-es
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-ds
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-dss
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-es
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-ess
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mr-ds
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mr-es
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-ds
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-dss
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-es
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-ess
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mr-ds
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mr-es
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-ds
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-dss
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-es
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-ess
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mr-ds-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mr-es-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-ds-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-dss-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-es-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-ess-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mr-ds-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mr-es-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-ds-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-dss-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-es-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-ess-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mr-ds-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mr-es-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-ds-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-dss-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-es-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-ess-serial-number-17x-or-later
 models:
 - mark: Serial number 179**** and prior
   name: FX5U(C)-**M*/** Serial number 179**** and prior
@@ -23,3 +138,21 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - mitsubishi-electric/fx5u-c-m-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-32mr-ds-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-32mr-es-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-ds-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-dss-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-es-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-32mt-ess-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-64mr-ds-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-64mr-es-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-ds-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-dss-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-es-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-64mt-ess-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-80mr-ds-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-80mr-es-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-ds-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-dss-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-es-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5u-80mt-ess-serial-number-17x-or-later
