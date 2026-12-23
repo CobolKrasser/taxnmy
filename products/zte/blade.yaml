@@ -971,6 +971,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v-plus
+  - zte/blade-v580
 - mark: V0710
   name: BLADE V0710
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -1038,14 +1039,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v50-design
-- mark: V580
-  name: Blade V580
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - zte/blade-v580
 - mark: V6
   name: Blade V6
   source: https://storage.googleapis.com/play_public/supported_devices.csv

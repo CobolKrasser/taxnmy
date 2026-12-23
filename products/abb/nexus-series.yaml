@@ -1,0 +1,18 @@
+key: abb/nexus-series
+publisher: abb
+name: NEXUS Series
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-11316
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-11316
+aliases:
+- abb/nexus-series-nex-2x
+- abb/abb-nexus-series-nex-2x
+- abb/nexus-series-nexus-3-x
+- abb/abb-nexus-series-nexus-3-x
+- abb/nexus-3-x
+- abb/nexus-series-nex-2x-nexus-3-x
+alias_sources:
+- alias: abb/nexus-3-x
+  source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json

@@ -1,0 +1,64 @@
+key: amd/ryzen-threadripper
+publisher: amd
+name: Ryzen Threadripper
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+second_source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+aliases:
+- amd/ryzen-threadripper-3000-series-processors
+- amd/ryzen-threadripper-9000-series
+- amd/ryzen-threadripper-pro-3000-wx-series-processors
+- amd/ryzen-threadripper-pro-5000-wx-series-processors
+- amd/ryzen-threadripper-pro-7000-wx-series-processors
+- amd/ryzen-threadripper-pro-9000-wx-series-processors
+- amd/ryzen-threadripper-7000-wx-series-processors
+- amd/ryzen-threadripper-pro-5000wx-series-desktop-processors
+- amd/ryzen-threadripper-pro-processors-5900-wx-series
+models:
+- mark: 3000 Series
+  name: Ryzen Threadripper 3000 Series
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  aliases:
+  - amd/ryzen-threadripper-3000-series-processors
+- mark: 9000 Series
+  name: Ryzen Threadripper 9000 Series
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  aliases:
+  - amd/ryzen-threadripper-9000-series
+- mark: PRO 3000 WX-Series
+  name: Ryzen Threadripper PRO 3000 WX-Series
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  aliases:
+  - amd/ryzen-threadripper-pro-3000-wx-series-processors
+- mark: PRO 5000 WX-Series
+  name: Ryzen Threadripper PRO 5000 WX-Series
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  aliases:
+  - amd/ryzen-threadripper-pro-5000-wx-series-processors
+  - amd/ryzen-threadripper-pro-5000wx-series-desktop-processors
+  - amd/ryzen-threadripper-pro-processors-5900-wx-series
+- mark: PRO 7000 WX-Series
+  name: Ryzen Threadripper PRO 7000 WX-Series
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  aliases:
+  - amd/ryzen-threadripper-pro-7000-wx-series-processors
+  - amd/ryzen-threadripper-7000-wx-series-processors
+- mark: PRO 9000 WX-Series
+  name: Ryzen Threadripper PRO 9000 WX-Series
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36350
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36350
+  aliases:
+  - amd/ryzen-threadripper-pro-9000-wx-series-processors

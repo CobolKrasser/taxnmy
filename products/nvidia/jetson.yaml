@@ -19,6 +19,13 @@ aliases:
 - nvidia/jetson-tx2-nx
 - nvidia/jetson-tx2-nx-android-tv
 - nvidia/jetson-tx2-nx-tablet
+- nvidia/jetson-orin-series
+- nvidia/jetson-thor-series
+- nvidia/jetson-xavier-series
+- nvidia/jetson-agx-orin-series
+- nvidia/jetson-orin-series-35
+- nvidia/jetson-orin-series-36
+- nvidia/jetson-orin-series-39
 models:
 - mark: Nano
   name: Jetson Nano
@@ -68,3 +75,28 @@ models:
   - nvidia/jetson-tx2-nx
   - nvidia/jetson-tx2-nx-android-tv
   - nvidia/jetson-tx2-nx-tablet
+- mark: Orin
+  name: Jetson Orin
+  source: https://www.cve.org/CVERecord?id=CVE-2025-33177
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-33177
+  aliases:
+  - nvidia/jetson-orin-series
+  - nvidia/jetson-agx-orin-series
+  - nvidia/jetson-orin-series-35
+  - nvidia/jetson-orin-series-36
+  - nvidia/jetson-orin-series-39
+- mark: Thor
+  name: Jetson Thor
+  source: https://www.cve.org/CVERecord?id=CVE-2025-33177
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-33177
+  aliases:
+  - nvidia/jetson-thor-series
+- mark: Xavier
+  name: Jetson Xavier
+  source: https://www.cve.org/CVERecord?id=CVE-2025-33182
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-33182
+  aliases:
+  - nvidia/jetson-xavier-series

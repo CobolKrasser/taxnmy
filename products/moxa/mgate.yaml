@@ -22,6 +22,9 @@ aliases:
 - moxa/mgate-mb3480-series
 - moxa/mgate-mb3480
 - moxa/mb3480-series
+- moxa/mgate-5121-series
+- moxa/mgate-5122-series
+- moxa/mgate-5123-series
 models:
 - mark: MB3170
   name: MGate MB3170
@@ -90,3 +93,24 @@ models:
   - moxa/mgate-mb3480-series
   - moxa/mgate-mb3480
   - moxa/mb3480-series
+- mark: '5121'
+  name: MGate 5121
+  source: https://www.moxa.com/en/support/product-support/security-advisory/mpsa-247733-cve-2025-0193-stored-cross-site-scripting-(xss)-vulnerability-in-the-mgate-5121-5122-5123-series
+  versions:
+    source: https://www.moxa.com/en/support/product-support/security-advisory/mpsa-247733-cve-2025-0193-stored-cross-site-scripting-(xss)-vulnerability-in-the-mgate-5121-5122-5123-series
+  aliases:
+  - moxa/mgate-5121-series
+- mark: '5122'
+  name: MGate 5122
+  source: https://www.moxa.com/en/support/product-support/security-advisory/mpsa-247733-cve-2025-0193-stored-cross-site-scripting-(xss)-vulnerability-in-the-mgate-5121-5122-5123-series
+  versions:
+    source: https://www.moxa.com/en/support/product-support/security-advisory/mpsa-247733-cve-2025-0193-stored-cross-site-scripting-(xss)-vulnerability-in-the-mgate-5121-5122-5123-series
+  aliases:
+  - moxa/mgate-5122-series
+- mark: '5123'
+  name: MGate 5123
+  source: https://www.moxa.com/en/support/product-support/security-advisory/mpsa-247733-cve-2025-0193-stored-cross-site-scripting-(xss)-vulnerability-in-the-mgate-5121-5122-5123-series
+  versions:
+    source: https://www.moxa.com/en/support/product-support/security-advisory/mpsa-247733-cve-2025-0193-stored-cross-site-scripting-(xss)-vulnerability-in-the-mgate-5121-5122-5123-series
+  aliases:
+  - moxa/mgate-5123-series

@@ -1,0 +1,293 @@
+key: amd/ryzen
+publisher: amd
+name: Ryzen
+kind: device
+source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+second_source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+aliases:
+- amd/ryzen-3000-series-desktop-processors
+- amd/ryzen-3000-series-mobile-processors-with-radeon-graphics
+- amd/ryzen-4000-series-desktop-processors
+- amd/ryzen-4000-series-mobile-processors
+- amd/ryzen-5000-series-desktop-processor-with-radeon-graphics
+- amd/ryzen-5000-series-desktop-processors
+- amd/ryzen-5000-series-mobile-processors
+- amd/ryzen-6000-series-processors-with-radeon-graphics
+- amd/ryzen-7000-series-desktop-processors
+- amd/ryzen-7020-series-processors-with-radeon-graphics
+- amd/ryzen-7030-series-mobile-processors-with-radeon-graphics
+- amd/ryzen-7035-series-processors-with-radeon-graphics
+- amd/ryzen-7040-series-mobile-processors-with-radeon-graphics
+- amd/ryzen-7045-series-mobile-processors
+- amd/ryzen-8000-series-desktop-processors
+- amd/ryzen-8040-series-mobile-processors-with-radeon-graphics
+- amd/ryzen-9000-series-desktop-processors
+- amd/ryzen-9000hx-series-mobile-processors
+- amd/ryzen-ai-300-series
+- amd/ryzen-ai-400-series-processors
+- amd/ryzen-ai-max-300-series-processors
+- amd/ryzen-ai-max-400-series-processors
+- amd/ryzen-ai400-series-desktop-processors
+- amd/ryzen-z1-series-processors
+- amd/ryzen-z2
+- amd/ryzen-z2-extreme
+- amd/ryzen-ai-z2-extreme
+- amd/ryzen-z2-series-processors-extreme
+- amd/ryzen-z2-go
+- amd/ryzen-z2-series-processors-go
+- amd/ryzen-3000-series-desktop-processors-formerly-codenamed-matisse
+- amd/ryzen-3000-series-mobile-processor-with-radeon-graphics
+- amd/ryzen-4000-series-desktop-processor-with-radeon-graphics
+- amd/ryzen-4000-series-desktop-processors-formerly-codenamed-renoir
+- amd/ryzen-4000-series-desktop-processors-with-radeon-graphics
+- amd/ryzen-4000-series-mobile-processors-with-radeon-graphics
+- amd/ryzen-5000-series-desktop-processors-formerly-codenamed-vermeer
+- amd/ryzen-5000-series-desktop-processors-with-radeon-graphics
+- amd/ryzen-5000-series-mobile-processors-with-radeon-graphics
+- amd/ryzen-5000-series-processors-with-radeon-graphics
+- amd/ryzen-6000-series-mobile-processors-and-workstations
+- amd/ryzen-6000-series-processor-with-radeon-graphics
+- amd/ryzen-7000-series-desktop-processor
+- amd/ryzen-7000-series-desktop-processors-formerly-codenamed-raphael
+- amd/ryzen-7000-series-mobile-processors
+- amd/ryzen-7000-series-processors
+- amd/ryzen-7030-series-processors-with-radeon-graphics
+- amd/ryzen-7035-series-mobile-processors-with-radeon-graphics
+- amd/ryzen-7035-series-processor-with-radeon-graphics
+- amd/ryzen-7040-series-processors-with-radeon-graphics
+- amd/ryzen-7045-series-mobile-processors-with-radeon-graphics
+- amd/ryzen-8000-series-desktop
+- amd/ryzen-8000-series-desktop-processors-formerly-codenamed-phoenix
+- amd/ryzen-8000-series-processor-with-radeon-graphics
+- amd/ryzen-8000-series-processors-with-radeon-graphics
+- amd/ryzen-9000hx-series-processors
+- amd/ryzen-ai-300-series-processors
+- amd/ryzen-ai-300-series-processors-formerly-codenamed-strix-point
+- amd/ryzen-ai-max-series-processors
+- amd/ryzen-z2-series-processors
+models:
+- mark: 3000 Series Desktop
+  name: Ryzen 3000 Series Desktop
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  aliases:
+  - amd/ryzen-3000-series-desktop-processors
+  - amd/ryzen-3000-series-desktop-processors-formerly-codenamed-matisse
+- mark: 3000 Series Mobile
+  name: Ryzen 3000 Series Mobile
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36347
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36347
+  aliases:
+  - amd/ryzen-3000-series-mobile-processors-with-radeon-graphics
+  - amd/ryzen-3000-series-mobile-processor-with-radeon-graphics
+- mark: 4000 Series Desktop
+  name: Ryzen 4000 Series Desktop
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  aliases:
+  - amd/ryzen-4000-series-desktop-processors
+  - amd/ryzen-4000-series-desktop-processor-with-radeon-graphics
+  - amd/ryzen-4000-series-desktop-processors-formerly-codenamed-renoir
+  - amd/ryzen-4000-series-desktop-processors-with-radeon-graphics
+- mark: 4000 Series Mobile
+  name: Ryzen 4000 Series Mobile
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  aliases:
+  - amd/ryzen-4000-series-mobile-processors
+  - amd/ryzen-4000-series-mobile-processors-with-radeon-graphics
+- mark: 5000 Series Desktop with Radeon Graphics
+  name: Ryzen 5000 Series Desktop with Radeon Graphics
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26367
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26367
+  aliases:
+  - amd/ryzen-5000-series-desktop-processor-with-radeon-graphics
+  - amd/ryzen-5000-series-desktop-processors-with-radeon-graphics
+- mark: 5000 Series Desktop
+  name: Ryzen 5000 Series Desktop
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  aliases:
+  - amd/ryzen-5000-series-desktop-processors
+  - amd/ryzen-5000-series-desktop-processors-formerly-codenamed-vermeer
+- mark: 5000 Series Mobile
+  name: Ryzen 5000 Series Mobile
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  aliases:
+  - amd/ryzen-5000-series-mobile-processors
+  - amd/ryzen-5000-series-mobile-processors-with-radeon-graphics
+  - amd/ryzen-5000-series-processors-with-radeon-graphics
+- mark: 6000 Series
+  name: Ryzen 6000 Series
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  aliases:
+  - amd/ryzen-6000-series-processors-with-radeon-graphics
+  - amd/ryzen-6000-series-mobile-processors-and-workstations
+  - amd/ryzen-6000-series-processor-with-radeon-graphics
+- mark: 7000 Series Desktop
+  name: Ryzen 7000 Series Desktop
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  aliases:
+  - amd/ryzen-7000-series-desktop-processors
+  - amd/ryzen-7000-series-desktop-processor
+  - amd/ryzen-7000-series-desktop-processors-formerly-codenamed-raphael
+  - amd/ryzen-7000-series-processors
+- mark: 7020 Series
+  name: Ryzen 7020 Series
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26344
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26344
+  aliases:
+  - amd/ryzen-7020-series-processors-with-radeon-graphics
+- mark: 7030 Series Mobile
+  name: Ryzen 7030 Series Mobile
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  aliases:
+  - amd/ryzen-7030-series-mobile-processors-with-radeon-graphics
+  - amd/ryzen-7030-series-processors-with-radeon-graphics
+- mark: 7035 Series
+  name: Ryzen 7035 Series
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26344
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26344
+  aliases:
+  - amd/ryzen-7035-series-processors-with-radeon-graphics
+  - amd/ryzen-7035-series-mobile-processors-with-radeon-graphics
+  - amd/ryzen-7035-series-processor-with-radeon-graphics
+- mark: 7040 Series Mobile
+  name: Ryzen 7040 Series Mobile
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  aliases:
+  - amd/ryzen-7040-series-mobile-processors-with-radeon-graphics
+  - amd/ryzen-7040-series-processors-with-radeon-graphics
+- mark: 7045 Series Mobile
+  name: Ryzen 7045 Series Mobile
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  aliases:
+  - amd/ryzen-7045-series-mobile-processors
+  - amd/ryzen-7000-series-mobile-processors
+  - amd/ryzen-7045-series-mobile-processors-with-radeon-graphics
+- mark: 8000 Series Desktop
+  name: Ryzen 8000 Series Desktop
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  aliases:
+  - amd/ryzen-8000-series-desktop-processors
+  - amd/ryzen-8000-series-desktop
+  - amd/ryzen-8000-series-desktop-processors-formerly-codenamed-phoenix
+  - amd/ryzen-8000-series-processor-with-radeon-graphics
+  - amd/ryzen-8000-series-processors-with-radeon-graphics
+- mark: 8040 Series Mobile
+  name: Ryzen 8040 Series Mobile
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  aliases:
+  - amd/ryzen-8040-series-mobile-processors-with-radeon-graphics
+- mark: 9000 Series Desktop
+  name: Ryzen 9000 Series Desktop
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  aliases:
+  - amd/ryzen-9000-series-desktop-processors
+- mark: 9000HX Series
+  name: Ryzen 9000HX Series
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  aliases:
+  - amd/ryzen-9000hx-series-mobile-processors
+  - amd/ryzen-9000hx-series-processors
+- mark: AI 300 Series
+  name: Ryzen AI 300 Series
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36347
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36347
+  aliases:
+  - amd/ryzen-ai-300-series
+  - amd/ryzen-ai-300-series-processors
+  - amd/ryzen-ai-300-series-processors-formerly-codenamed-strix-point
+- mark: AI 400 Series
+  name: Ryzen AI 400 Series
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36350
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36350
+  aliases:
+  - amd/ryzen-ai-400-series-processors
+- mark: AI Max 300 Series
+  name: Ryzen AI Max 300 Series
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36350
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36350
+  aliases:
+  - amd/ryzen-ai-max-300-series-processors
+  - amd/ryzen-ai-max-series-processors
+- mark: AI Max 400 Series
+  name: Ryzen AI Max 400 Series
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36350
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36350
+  aliases:
+  - amd/ryzen-ai-max-400-series-processors
+- mark: AI 400 Series Desktop
+  name: Ryzen AI 400 Series Desktop
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36350
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36350
+  aliases:
+  - amd/ryzen-ai400-series-desktop-processors
+- mark: Z1 Series
+  name: Ryzen Z1 Series
+  source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-21963
+  aliases:
+  - amd/ryzen-z1-series-processors
+- mark: Z2
+  name: Ryzen Z2
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36353
+  second_source: https://www.cve.org/CVERecord?id=CVE-2024-36355
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36353
+  aliases:
+  - amd/ryzen-z2
+  - amd/ryzen-z2-series-processors
+- mark: Z2 Extreme
+  name: Ryzen Z2 Extreme
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36353
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36353
+  aliases:
+  - amd/ryzen-z2-extreme
+  - amd/ryzen-ai-z2-extreme
+  - amd/ryzen-z2-series-processors-extreme
+- mark: Z2 Go
+  name: Ryzen Z2 Go
+  source: https://www.cve.org/CVERecord?id=CVE-2024-36355
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-36355
+  aliases:
+  - amd/ryzen-z2-go
+  - amd/ryzen-z2-series-processors-go

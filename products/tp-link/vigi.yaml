@@ -38,6 +38,7 @@ aliases:
 - tp-link/vigi-insight-s345-4g
 - tp-link/vigi-insight-s655i-series
 - tp-link/vigi-insight-s655i
+- tp-link/vigi-c340-w-2-x-series-c340-w-2-0-c340-w-2-20
 models:
 - mark: C240 v1
   name: VIGI C240 v1
@@ -168,3 +169,10 @@ models:
   aliases:
   - tp-link/vigi-insight-s655i-series
   - tp-link/vigi-insight-s655i
+- mark: C340-W 2.x (C340-W 2.0/C340-W 2.20)
+  name: VIGI C340-W 2.x (C340-W 2.0/C340-W 2.20)
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  aliases:
+  - tp-link/vigi-c340-w-2-x-series-c340-w-2-0-c340-w-2-20

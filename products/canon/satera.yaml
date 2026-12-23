@@ -12,6 +12,13 @@ aliases:
 - canon/satera-mf7525f
 - canon/satera-mf7625f
 - canon/satera-mf7725f
+- canon/satera-lbp620c-series
+- canon/satera-lbp660c-series
+- canon/satera-lbp670c-series
+- canon/satera-mf640c-series
+- canon/satera-mf740c-series
+- canon/satera-mf750c-series
+- canon/satera-series
 models:
 - mark: MF457dw
   name: Satera MF457dw
@@ -48,3 +55,45 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-1789
   aliases:
   - canon/satera-mf7725f
+- mark: LBP620C
+  name: Satera LBP620C
+  source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  aliases:
+  - canon/satera-lbp620c-series
+- mark: LBP660C
+  name: Satera LBP660C
+  source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  aliases:
+  - canon/satera-lbp660c-series
+- mark: LBP670C
+  name: Satera LBP670C
+  source: https://www.cve.org/CVERecord?id=CVE-2023-6229
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2023-6229
+  aliases:
+  - canon/satera-lbp670c-series
+- mark: MF640C
+  name: Satera MF640C
+  source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  aliases:
+  - canon/satera-mf640c-series
+- mark: MF740C
+  name: Satera MF740C
+  source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-2184
+  aliases:
+  - canon/satera-mf740c-series
+- mark: MF750C
+  name: Satera MF750C
+  source: https://www.cve.org/CVERecord?id=CVE-2023-6229
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2023-6229
+  aliases:
+  - canon/satera-mf750c-series

@@ -15,6 +15,14 @@ aliases:
 - amd/radeon-pro-v710
 - amd/radeon-pro-v710-graphics-products
 - amd/radeon-pro-vii
+- amd/radeon-ai-pro-r9000-series-graphics-products
+- amd/radeon-pro-w5000-series-graphics-products
+- amd/radeon-pro-w6000-series-graphics-products
+- amd/radeon-pro-w7000-series-graphics-products
+- amd/radeon-pro-wx-8000-9000-series-graphics-cards
+- amd/radeon-pro-w6000-series-graphics-cards
+- amd/radeon-pro-w6000-series-graphics-product
+- amd/radeon-pro-w7000-series-graphics-cards
 models:
 - mark: V520
   name: Radeon PRO V520
@@ -48,3 +56,41 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2021-26380
   aliases:
   - amd/radeon-pro-vii
+- mark: AI PRO R9000
+  name: Radeon PRO AI PRO R9000
+  source: https://www.cve.org/CVERecord?id=CVE-2026-43603
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-43603
+  aliases:
+  - amd/radeon-ai-pro-r9000-series-graphics-products
+- mark: W5000
+  name: Radeon PRO W5000
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  aliases:
+  - amd/radeon-pro-w5000-series-graphics-products
+- mark: W6000
+  name: Radeon PRO W6000
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26377
+  aliases:
+  - amd/radeon-pro-w6000-series-graphics-products
+  - amd/radeon-pro-w6000-series-graphics-cards
+  - amd/radeon-pro-w6000-series-graphics-product
+- mark: W7000
+  name: Radeon PRO W7000
+  source: https://www.cve.org/CVERecord?id=CVE-2021-46747
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-46747
+  aliases:
+  - amd/radeon-pro-w7000-series-graphics-products
+  - amd/radeon-pro-w7000-series-graphics-cards
+- mark: WX 8000/9000
+  name: Radeon PRO WX 8000/9000
+  source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2021-26380
+  aliases:
+  - amd/radeon-pro-wx-8000-9000-series-graphics-cards

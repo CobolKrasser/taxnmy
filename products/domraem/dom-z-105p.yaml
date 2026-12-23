@@ -14,52 +14,16 @@ aliases:
 - domraem/dom-z-105p-rgbcct
 - domraem/dom-z-105p-rgbw
 - domraem/dom-z-105p-ww-cw
-models:
-- mark: CCT
-  name: DOM-Z-105P_CCT
+alias_sources:
+- alias: domraem/dom-z-105p-cct
   source: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_CCT.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_CCT.html
-  aliases:
-  - domraem/dom-z-105p-cct
-- mark: DIMMER
-  name: DOM-Z-105P_DIMMER
+- alias: domraem/dom-z-105p-dimmer
   source: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_DIMMER.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_DIMMER.html
-  aliases:
-  - domraem/dom-z-105p-dimmer
-- mark: RGB
-  name: DOM-Z-105P_RGB
+- alias: domraem/dom-z-105p-rgb
   source: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_RGB.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_RGB.html
-  aliases:
-  - domraem/dom-z-105p-rgb
-- mark: RGBCCT
-  name: DOM-Z-105P_RGBCCT
+- alias: domraem/dom-z-105p-rgbcct
   source: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_RGBCCT.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_RGBCCT.html
-  aliases:
-  - domraem/dom-z-105p-rgbcct
-- mark: RGBW
-  name: DOM-Z-105P_RGBW
+- alias: domraem/dom-z-105p-rgbw
   source: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_RGBW.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_RGBW.html
-  aliases:
-  - domraem/dom-z-105p-rgbw
-- mark: WW/CW
-  name: DOM-Z-105P_WW/CW
+- alias: domraem/dom-z-105p-ww-cw
   source: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_WW_CW.html
-  versions:
-    assumed: true
-    listed: https://www.zigbee2mqtt.io/devices/DOM-Z-105P_WW_CW.html
-  aliases:
-  - domraem/dom-z-105p-ww-cw

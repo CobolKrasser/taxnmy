@@ -5,9 +5,33 @@ kind: device
 source: https://endoflife.date/google-nexus
 versions:
   source: https://endoflife.date/google-nexus
+archived:
+  source: https://endoflife.date/google-nexus
 identifiers:
 - cpe: cpe:2.3:h:google:nexus_9
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:google:nexus_9&resultsPerPage=1
-aliases: []
-archived:
-  source: https://endoflife.date/google-nexus
+aliases:
+- google/nexus-9-wi-fi
+- google/nexus-9-lte
+- htc/nexus-9-lte
+- htc/nexus-9
+models:
+- mark: Wi-Fi
+  name: Nexus 9 (Wi-Fi)
+  source: https://wiki.lineageos.org/devices/flounder/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/flounder/
+  aliases:
+  - google/nexus-9-wi-fi
+- mark: LTE
+  name: Nexus 9 (LTE)
+  source: https://wiki.lineageos.org/devices/flounder_lte/
+  aliases:
+  - google/nexus-9-lte
+  - htc/nexus-9-lte
+  - htc/nexus-9
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/flounder_lte/
