@@ -10,6 +10,18 @@ aliases:
 - moxa/mgate-mb3170-series
 - moxa/mgate-mb3270
 - moxa/mgate-mb3270-series
+- moxa/mb3170-series
+- moxa/mb3270-series
+- moxa/mb3660-series
+- moxa/mgate-mb3180-series
+- moxa/mgate-mb3180
+- moxa/mb3180-series
+- moxa/mgate-mb3280-series
+- moxa/mgate-mb3280
+- moxa/mb3280-series
+- moxa/mgate-mb3480-series
+- moxa/mgate-mb3480
+- moxa/mb3480-series
 models:
 - mark: MB3170
   name: MGate MB3170
@@ -22,6 +34,7 @@ models:
   aliases:
   - moxa/mgate-mb3170
   - moxa/mgate-mb3170-series
+  - moxa/mb3170-series
 - mark: MB3270
   name: MGate MB3270
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -33,3 +46,47 @@ models:
   aliases:
   - moxa/mgate-mb3270
   - moxa/mgate-mb3270-series
+  - moxa/mb3270-series
+- mark: MB3660
+  name: MB3660 series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/mb3660-series
+- mark: MB3180
+  name: MGate MB3180 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:mgate_mb3180
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:mgate_mb3180&resultsPerPage=1
+  aliases:
+  - moxa/mgate-mb3180-series
+  - moxa/mgate-mb3180
+  - moxa/mb3180-series
+- mark: MB3280
+  name: MGate MB3280 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:mgate_mb3280
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:mgate_mb3280&resultsPerPage=1
+  aliases:
+  - moxa/mgate-mb3280-series
+  - moxa/mgate-mb3280
+  - moxa/mb3280-series
+- mark: MB3480
+  name: MGate MB3480 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:mgate_mb3480
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:mgate_mb3480&resultsPerPage=1
+  aliases:
+  - moxa/mgate-mb3480-series
+  - moxa/mgate-mb3480
+  - moxa/mb3480-series

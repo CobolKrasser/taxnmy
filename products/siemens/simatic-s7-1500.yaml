@@ -3,6 +3,7 @@ publisher: siemens
 name: SIMATIC S7 1500
 kind: device
 source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 identifiers:
@@ -82,6 +83,8 @@ aliases:
 - siemens/siplus-s7-1500-cpu-1518-4-pn-dp
 - siemens/siplus-s7-1500-cpu-1518f-4-pn-dp
 - siemens/siplus-s7-1500-cpu-1518hf-4-pn
+- siemens/simatic-s7-1500-cpu-family
+- siemens/simatic-s7-1500-cpu
 models:
 - mark: CPU 1511-1 PN
   name: SIMATIC S7-1500 CPU 1511-1 PN

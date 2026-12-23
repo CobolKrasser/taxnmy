@@ -3,6 +3,7 @@ publisher: schneider-electric
 name: M580
 kind: device
 source: https://www.se.com/.well-known/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
 aliases:
@@ -18,6 +19,8 @@ aliases:
 - schneider-electric/m580-bmep584040
 - schneider-electric/m580-bmep585040-and-c
 - schneider-electric/m580-bmep586040-and-c
+- schneider-electric/modicon-m580-cpu-part-numbers-bmep-and-bmeh
+- schneider-electric-software/modicon-m580-cpu-part-numbers-bmep-and-bmeh
 models:
 - mark: BMEH582040 and C
   name: M580 BMEH582040 and C

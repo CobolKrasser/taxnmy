@@ -10,3 +10,108 @@ identifiers:
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2
 aliases:
 - dji/dji-assistant-2
+- dji/assistant-2-dji-fpv-series
+- dji/dji-assistant-2-dji-fpv-series
+- dji/assistant-2-for-autopilot
+- dji/dji-assistant-2-for-autopilot
+- dji/assistant-2-for-battery-station
+- dji/dji-assistant-2-for-battery-station
+- dji/assistant-2-for-mavic
+- dji/dji-assistant-2-for-mavic
+- dji/assistant-2-consumer-drones-series
+- dji/dji-assistant-2-consumer-drones-series
+- dji/assistant-2-enterprise-series
+- dji/dji-assistant-2-enterprise-series
+- dji/assistant-2-for-mg
+- dji/dji-assistant-2-for-mg
+- dji/assistant-2-for-phantom
+- dji/dji-assistant-2-for-phantom
+models:
+- mark: DJI FPV series
+  name: Assistant 2 (DJI FPV series)
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/FPV
+  versions:
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/FPV
+  identifiers:
+  - winget: DJI.DJIAssistant2.FPV
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/FPV
+  aliases:
+  - dji/assistant-2-dji-fpv-series
+  - dji/dji-assistant-2-dji-fpv-series
+- mark: For Autopilot
+  name: Assistant 2 For Autopilot
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForAutopilot
+  versions:
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForAutopilot
+  identifiers:
+  - winget: DJI.DJIAssistant2.ForAutopilot
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForAutopilot
+  aliases:
+  - dji/assistant-2-for-autopilot
+  - dji/dji-assistant-2-for-autopilot
+- mark: For Battery Station
+  name: Assistant 2 For Battery Station
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForBatteryStation
+  versions:
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForBatteryStation
+  identifiers:
+  - winget: DJI.DJIAssistant2.ForBatteryStation
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForBatteryStation
+  aliases:
+  - dji/assistant-2-for-battery-station
+  - dji/dji-assistant-2-for-battery-station
+- mark: For Mavic
+  name: Assistant 2 For Mavic
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForMavic
+  versions:
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForMavic
+  identifiers:
+  - winget: DJI.DJIAssistant2.ForMavic
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForMavic
+  aliases:
+  - dji/assistant-2-for-mavic
+  - dji/dji-assistant-2-for-mavic
+- mark: Consumer Drones Series
+  name: Assistant 2 (Consumer Drones Series)
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ConsumerDronesSeries
+  versions:
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ConsumerDronesSeries
+  identifiers:
+  - winget: DJI.DJIAssistant2.ConsumerDronesSeries
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ConsumerDronesSeries
+  aliases:
+  - dji/assistant-2-consumer-drones-series
+  - dji/dji-assistant-2-consumer-drones-series
+- mark: Enterprise Series
+  name: Assistant 2 (Enterprise Series)
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/EnterpriseSeries
+  versions:
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/EnterpriseSeries
+  identifiers:
+  - winget: DJI.DJIAssistant2.EnterpriseSeries
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/EnterpriseSeries
+  aliases:
+  - dji/assistant-2-enterprise-series
+  - dji/dji-assistant-2-enterprise-series
+- mark: For MG
+  name: Assistant 2 For MG
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForMG
+  versions:
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForMG
+  identifiers:
+  - winget: DJI.DJIAssistant2.ForMG
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForMG
+  aliases:
+  - dji/assistant-2-for-mg
+  - dji/dji-assistant-2-for-mg
+- mark: For Phantom
+  name: Assistant 2 For Phantom
+  source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForPhantom
+  versions:
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForPhantom
+  identifiers:
+  - winget: DJI.DJIAssistant2.ForPhantom
+    source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DJI/DJIAssistant2/ForPhantom
+  aliases:
+  - dji/assistant-2-for-phantom
+  - dji/dji-assistant-2-for-phantom

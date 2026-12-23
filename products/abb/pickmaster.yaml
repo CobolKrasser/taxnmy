@@ -1,0 +1,25 @@
+key: abb/pickmaster
+publisher: abb
+name: PickMaster
+kind: software
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+aliases:
+- abb/pickmaster-3
+- abb/pickmaster-5
+models:
+- mark: '3'
+  name: PickMaster 3
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - abb/pickmaster-3
+- mark: '5'
+  name: PickMaster 5
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - abb/pickmaster-5

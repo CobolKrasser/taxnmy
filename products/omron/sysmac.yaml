@@ -20,6 +20,7 @@ aliases:
 - omron/sysmac-cs1g-cpu-h
 - omron/sysmac-cs1h-cpu-h
 - omron/sysmac-cj2h-cpu6-eip
+- omron/cj2h-cpu-eip
 models:
 - mark: CJ1G-CPU P
   name: SYSMAC CJ1G-CPU P
@@ -38,6 +39,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:omron:sysmac_cj2h&resultsPerPage=1
   aliases:
   - omron/sysmac-cj2h
+  - omron/cj2h-cpu-eip
 - mark: CJ2H-CPU6
   name: SYSMAC CJ2H-CPU6
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

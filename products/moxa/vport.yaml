@@ -11,6 +11,12 @@ aliases:
 - moxa/vport-451
 - moxa/vport-461
 - moxa/vport-p06-1mp-m12
+- moxa/vport-26a-1mp-series
+- moxa/vport-36-1mp-series
+- moxa/vport-364a-series
+- moxa/vport-p06hc-1mp-m12-series
+- moxa/vport-p16-1mp-m12-ir-series
+- moxa/vport-p16-1mp-m12-series
 models:
 - mark: '351'
   name: VPort 351
@@ -50,3 +56,45 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/vport-p06-1mp-m12
+- mark: 26A-1MP
+  name: VPort 26A-1MP Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/vport-26a-1mp-series
+- mark: 36-1MP
+  name: VPort 36-1MP Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/vport-36-1mp-series
+- mark: 364A
+  name: VPort 364A Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/vport-364a-series
+- mark: P06HC-1MP-M12
+  name: VPort P06HC-1MP-M12 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/vport-p06hc-1mp-m12-series
+- mark: P16-1MP-M12-IR
+  name: VPort P16-1MP-M12-IR Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/vport-p16-1mp-m12-ir-series
+- mark: P16-1MP-M12
+  name: VPort P16-1MP-M12 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/vport-p16-1mp-m12-series
