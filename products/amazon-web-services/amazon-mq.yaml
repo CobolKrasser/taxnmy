@@ -1,0 +1,29 @@
+key: amazon-web-services/amazon-mq
+publisher: amazon-web-services
+name: Amazon MQ
+kind: software
+source: https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html
+second_source: https://endoflife.date/amazon-mq-rabbitmq
+versions:
+  source: https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html
+aliases:
+- amazon-web-services/amazon-mq-for-activemq
+- amazon-web-services/amazon-mq-for-rabbitmq
+models:
+- mark: ActiveMQ
+  name: Amazon MQ for ActiveMQ
+  source: https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html
+  versions:
+    source: https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/activemq-version-management.html
+  aliases:
+  - amazon-web-services/amazon-mq-for-activemq
+- mark: RabbitMQ
+  name: Amazon MQ for RabbitMQ
+  source: https://endoflife.date/amazon-mq-rabbitmq
+  versions:
+    source: https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/rabbitmq-version-support.html
+  identifiers:
+  - endoflife: amazon-mq-rabbitmq
+    source: https://endoflife.date/amazon-mq-rabbitmq
+  aliases:
+  - amazon-web-services/amazon-mq-for-rabbitmq

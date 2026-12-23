@@ -14,6 +14,11 @@ aliases:
 - asus/rog-phone-9-fe
 - asus/rog-phone-ii
 - asus/rog-phone-9-pro
+- asus/rog-phone-6d-series
+- asus/rog-phone-5-series
+- asus/rog-phone-6-series
+- asus/rog-phone-7-series
+- asus/rog-phone-8-series
 models:
 - mark: 1st gen
   name: ROG Phone (1st gen)
@@ -45,6 +50,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/rog-phone-6d-ultimate
+  - asus/rog-phone-6d-series
 - mark: '9'
   name: ROG Phone 9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -70,3 +76,35 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/rog-phone-ii
+- mark: '5'
+  name: ROG Phone 5 series
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/rog-phone-5-series
+- mark: '6'
+  name: ROG Phone 6 series
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/rog-phone-6-series
+- mark: '7'
+  name: ROG Phone 7 series
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/rog-phone-7-series
+- mark: '8'
+  name: ROG Phone 8 series
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/rog-phone-8-series

@@ -1,0 +1,73 @@
+key: vestel/v-tab
+publisher: vestel
+name: V Tab
+kind: device
+source: https://storage.googleapis.com/play_public/supported_devices.csv
+versions:
+  assumed: true
+  listed: https://storage.googleapis.com/play_public/supported_devices.csv
+aliases:
+- vestel/v-tab-7010
+- vestel/v-tab-7020a
+- vestel/v-tab-7025
+- vestel/v-tab-7810
+- vestel/v-tab-8010
+- vestel/v-tab-z1
+- vestel/vtab1050
+models:
+- mark: '7010'
+  name: V Tab 7010
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vestel/v-tab-7010
+- mark: 7020A
+  name: V TAB 7020A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vestel/v-tab-7020a
+- mark: '7025'
+  name: V TAB 7025
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vestel/v-tab-7025
+- mark: '7810'
+  name: V TAB 7810
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vestel/v-tab-7810
+- mark: '8010'
+  name: V TAB 8010
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vestel/v-tab-8010
+- mark: Z1
+  name: V TAB Z1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vestel/v-tab-z1
+- mark: '1050'
+  name: VTAB1050
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vestel/vtab1050

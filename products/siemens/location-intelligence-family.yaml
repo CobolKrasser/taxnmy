@@ -5,4 +5,29 @@ kind: software
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- ordernumber: 9DE5110-8CA13-1AX0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2024/icsa-24-046-05.json
+- ordernumber: 9DE5110-8CA12-1AX0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2024/icsa-24-046-05.json
+- ordernumber: 9DE5110-8CA10-1AX0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2024/icsa-24-046-05.json
+- ordernumber: 9DE5110-8CA11-1AX0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2024/icsa-24-046-05.json
+- ordernumber: 9DE5110-8CA13-1BX0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2024/icsa-24-046-05.json
+- ordernumber: 9DE5110-8CA12-1BX0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2024/icsa-24-046-05.json
+- ordernumber: 9DE5110-8CA10-1BX0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2024/icsa-24-046-05.json
+- ordernumber: 9DE5110-8CA11-1BX0
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2024/icsa-24-046-05.json
+aliases:
+- siemens/location-intelligence-perpetual-large
+- siemens/location-intelligence-perpetual-medium
+- siemens/location-intelligence-perpetual-non-prod
+- siemens/location-intelligence-perpetual-small
+- siemens/location-intelligence-sus-large
+- siemens/location-intelligence-sus-medium
+- siemens/location-intelligence-sus-non-prod
+- siemens/location-intelligence-sus-small

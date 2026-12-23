@@ -22,23 +22,43 @@ aliases:
 - tp-link/vigi-c540-w-2-0
 - tp-link/vigi-nvr1104h-4p-v1
 - tp-link/vigi-nvr2016h-16mp-v2
+- tp-link/vigi-c240-series
+- tp-link/vigi-c340-series
+- tp-link/vigi-c230i-mini-series
+- tp-link/vigi-c230i-mini
+- tp-link/vigi-c250-series
+- tp-link/vigi-c250
+- tp-link/vigi-c340s-series
+- tp-link/vigi-c340s
+- tp-link/vigi-c540-4g-series
+- tp-link/vigi-c540-4g
+- tp-link/vigi-c540v-series
+- tp-link/vigi-c540v
+- tp-link/vigi-insight-s345-4g-series
+- tp-link/vigi-insight-s345-4g
+- tp-link/vigi-insight-s655i-series
+- tp-link/vigi-insight-s655i
 models:
 - mark: C240 v1
   name: VIGI C240 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-0629
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
   aliases:
   - tp-link/vigi-c240-v1
   - tp-link/vigi-c240-1-0
+  - tp-link/vigi-c240-series
+  second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
 - mark: C340 v2
   name: VIGI C340 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-0629
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
   aliases:
   - tp-link/vigi-c340-v2
   - tp-link/vigi-c340-2-0
+  - tp-link/vigi-c340-series
+  second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
 - mark: C440 v2
   name: VIGI C440 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-0629
@@ -92,3 +112,59 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2025-7723
   aliases:
   - tp-link/vigi-nvr2016h-16mp-v2
+- mark: C230I Mini
+  name: VIGI C230I Mini Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-c230i-mini-series
+  - tp-link/vigi-c230i-mini
+- mark: C250
+  name: VIGI C250 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-c250-series
+  - tp-link/vigi-c250
+- mark: C340S
+  name: VIGI C340S Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-c340s-series
+  - tp-link/vigi-c340s
+- mark: C540-4G
+  name: VIGI C540‑4G Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-c540-4g-series
+  - tp-link/vigi-c540-4g
+- mark: C540V
+  name: VIGI C540V Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-c540v-series
+  - tp-link/vigi-c540v
+- mark: InSight S345-4G
+  name: VIGI InSight S345‑4G Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-insight-s345-4g-series
+  - tp-link/vigi-insight-s345-4g
+- mark: InSight S655I
+  name: VIGI InSight S655I Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-insight-s655i-series
+  - tp-link/vigi-insight-s655i

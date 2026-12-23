@@ -13,6 +13,11 @@ aliases:
 - moxa/oncell-gateway-models-g3151
 - moxa/oncell-gateway-models-g3211
 - moxa/oncell-gateway-models-g3251
+- moxa/oncell-g3111-g3151-g3211-g3251-series
+- moxa/oncell-g3470a-lte
+- moxa/oncell-g3470a-lte-series
+- moxa/oncell-g3100-hspa-series
+- moxa/oncell-g3100v2-series
 models:
 - mark: G3110-HSDPA
   name: OnCell G3110-HSDPA
@@ -24,16 +29,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:oncell_g3110-hsdpa&resultsPerPage=1
   aliases:
   - moxa/oncell-g3110-hsdpa
-- mark: G3110-HSPA
-  name: OnCell G3110-HSPA
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  identifiers:
-  - cpe: cpe:2.3:h:moxa:oncell_g3110-hspa
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:oncell_g3110-hspa&resultsPerPage=1
-  aliases:
-  - moxa/oncell-g3110-hspa
 - mark: G3150-HSDPA
   name: OnCell G3150-HSDPA
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -54,3 +49,33 @@ models:
   - moxa/oncell-gateway-models-g3151
   - moxa/oncell-gateway-models-g3211
   - moxa/oncell-gateway-models-g3251
+  - moxa/oncell-g3111-g3151-g3211-g3251-series
+- mark: G3470A-LTE
+  name: OnCell G3470A-LTE
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:oncellg3470a-lte
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:oncellg3470a-lte&resultsPerPage=1
+  aliases:
+  - moxa/oncell-g3470a-lte
+  - moxa/oncell-g3470a-lte-series
+- mark: G3100-HSPA Series
+  name: OnCell G3100-HSPA Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/oncell-g3100-hspa-series
+  - moxa/oncell-g3110-hspa
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:oncell_g3110-hspa
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:oncell_g3110-hspa&resultsPerPage=1
+- mark: G3100V2 Series
+  name: OnCell G3100V2 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/oncell-g3100v2-series
