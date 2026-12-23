@@ -5,4 +5,45 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- cpe: cpe:2.3:h:mitsubishielectric:rd78g16
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:rd78g16&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:rd78g32
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:rd78g32&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:rd78g4
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:rd78g4&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:rd78g64
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:rd78g64&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:rd78g8
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:rd78g8&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:rd78ghv
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:rd78ghv&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:rd78ghw
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:rd78ghw&resultsPerPage=1
+aliases:
+- mitsubishi-electric/melsec-iq-r-motion-module-rd78g16
+- mitsubishi-electric/melsec-iq-r-motion-module-rd78g32
+- mitsubishi-electric/melsec-iq-r-motion-module-rd78g4
+- mitsubishi-electric/melsec-iq-r-motion-module-rd78g64
+- mitsubishi-electric/melsec-iq-r-motion-module-rd78g8
+- mitsubishi-electric/melsec-iq-r-motion-module-rd78ghv
+- mitsubishi-electric/melsec-iq-r-motion-module-rd78ghw
+- mitsubishi-electric/motion-module-rd78g16
+- mitsubishi-electric/mitsubishi-electric-motion-module-rd78g16
+- mitsubishi-electric/motion-module-rd78g4
+- mitsubishi-electric/mitsubishi-electric-motion-module-rd78g4
+- mitsubishi-electric/motion-module-rd78g64
+- mitsubishi-electric/mitsubishi-electric-motion-module-rd78g64
+- mitsubishi-electric/motion-module-rd78g8
+- mitsubishi-electric/mitsubishi-electric-motion-module-rd78g8
+- mitsubishi-electric/motion-module-rd78ghv
+- mitsubishi-electric/mitsubishi-electric-motion-module-rd78ghv
+- mitsubishi-electric/motion-module-rd78ghw
+- mitsubishi-electric/mitsubishi-electric-motion-module-rd78ghw
+- mitsubishi-electric/rd78g16
+- mitsubishi-electric/rd78g32
+- mitsubishi-electric/rd78g4
+- mitsubishi-electric/rd78g64
+- mitsubishi-electric/rd78g8
+- mitsubishi-electric/rd78ghv
+- mitsubishi-electric/rd78ghw
