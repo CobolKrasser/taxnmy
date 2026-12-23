@@ -79,6 +79,7 @@ import census  # noqa: E402
 import homebrew_pairs  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
+import models  # noqa: E402
 import sites  # noqa: E402
 import winget  # noqa: E402
 
@@ -298,7 +299,7 @@ class Known:
         for f in sorted((root / "products").glob("*/*.yaml")):
             d = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
             key = d.get("key", "")
-            for k in [key, *(d.get("aliases") or [])]:
+            for k in [key, *models.other_keys(d)]:
                 self.owner_of.setdefault(k, key)
             self.owner_pub[key] = d.get("publisher") or f.parent.name
             for ident in d.get("identifiers") or []:
@@ -306,14 +307,14 @@ class Known:
                     self.homebrew[str(ident["homebrew"])] = key
                 if "winget" in ident and homebrew_pairs.winget_party(str(ident["winget"])):
                     self.winget_party.add((homebrew_pairs.winget_party(str(ident["winget"])), self.owner_pub[key]))
-            for n in [d.get("name", ""), key.split("/")[-1], *[a.split("/")[-1] for a in d.get("aliases") or []]]:
+            for n in [d.get("name", ""), key.split("/")[-1], *[a.split("/")[-1] for a in models.other_keys(d)]]:
                 if census.fold(n):
                     self.named[census.fold(n)].add(key)
             if d.get("kind") != "software":
                 continue
             pub = d.get("publisher") or f.parent.name
             pubname = (self.tax.publishers.get(pub) or {}).get("name", pub)
-            for n in [d.get("name", ""), key.split("/")[-1], *[a.split("/")[-1] for a in d.get("aliases") or []]]:
+            for n in [d.get("name", ""), key.split("/")[-1], *[a.split("/")[-1] for a in models.other_keys(d)]]:
                 for folded in (census.fold(n), census.fold(f"{pubname} {n}")):
                     if folded:
                         self.names[pub][folded].add(key)

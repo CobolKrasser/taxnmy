@@ -297,17 +297,27 @@ def _owners(urls) -> set:
     return {owner(u) or host_of(u) for u in urls if isinstance(u, str)}
 
 
+def _names(product: dict) -> list[str]:
+    """The aliases of a file and the earlier keys of its parts; whatever is not in that form is left out."""
+    parts = product.get("parts")
+    holders = [product, *(parts if isinstance(parts, list) else [])]
+    lists = [h.get("aliases") for h in holders if isinstance(h, dict)]
+    return [a for names in lists if isinstance(names, list) for a in names if isinstance(a, str)]
+
+
 def taken_out(old: dict, new: dict) -> list[str]:
     """TK3: what a change to an existing file takes away of its key or its aliases; [] when nothing.
-    A key never changes and an alias stays: only a maintainer takes a product out (TAX-45)."""
+    A key never changes and an alias stays: only a maintainer takes a product out (TAX-45). The earlier key of a
+    part stands at that part, so a key that moves between the aliases of a product and those of one of its parts is
+    not taken out."""
     if not isinstance(old, dict) or not isinstance(new, dict):
         return []
     out = []
     if isinstance(old.get("key"), str) and new.get("key") != old["key"]:
         out.append(f"the key {old['key']!r} becomes {new.get('key')!r}")
-    kept = new.get("aliases") if isinstance(new.get("aliases"), list) else []
-    for a in old.get("aliases") or []:
-        if isinstance(a, str) and a not in kept:
+    kept = _names(new)
+    for a in _names(old):
+        if a not in kept:
             out.append(f"the alias {a!r} is taken out")
     return out
 

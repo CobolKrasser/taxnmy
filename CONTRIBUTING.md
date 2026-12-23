@@ -79,14 +79,26 @@ identifiers:                         # optional; each code with its own source
       product: Example and Example Pro
     source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/0xxx/CVE-2025-0001.json
 aliases: []
+# alias_sources:                     # optional: pages per alias of this product; an alias may stand here
+#   - alias: ...                     # more than once, each time with another page
+#     source: https://...
+# parent:                            # optional: the product this one runs on, when it gets its own updates
+#   key: ...                         # the key of a file in products/
+#   source: https://...              # a page that shows the bond
+# parts:                             # optional: pieces that are updated with the product; see Parts in the README
+#   - name: Message Server           # the name as the source writes it; designated as brand/product#message-server
+#     source: https://...
+#     aliases: []                    # earlier keys of this part; not in the product's aliases
 # models:                            # optional, two or more (TP3); see Models in the README
 #   - mark: Android                  # what sets the model apart, as the publisher writes it
 #     name: Firefox for Android      # optional: the whole name as the source writes it
+#     publisher: ...                 # optional: only where it is another than the product's publisher
 #     source: https://...            # required for software and operating systems
 #     versions:
 #       source: https://...          # its own versions source
 #     identifiers: []                # codes of this one model
 #     aliases: [mozilla/firefox-for-android]   # earlier keys; each also in the product's aliases
+#     alias_sources: []              # optional: pages per alias of this model
 ```
 
 - `source` is the page where the name and kind of the product can be read.
@@ -100,7 +112,11 @@ aliases: []
 - An `ordernumber` is one number of the manufacturer itself, never a pattern such as `BMXP34*` and never
   a serial number.
 - A GTIN is written in quotes, so leading zeros are kept.
-- A product has no parent field. Software does not need to name the operating system it runs on.
+- `parent` is optional (TP8). It is for a product that runs only on one other product, such as a plug-in.
+  Software does not need to name the operating system it runs on.
+- `parts` holds what gets no updates of its own and is updated with the product. With updates of its own it
+  is a product, with this one as its `parent`.
+- A page in `alias_sources` stands where the alias stands: at the model for an alias of a model.
 
 ## How to propose a product
 
@@ -108,7 +124,7 @@ aliases: []
 2. **Check whether it is a product or a model of one (TP3):** an edition with its own update
    stream, or that can be affected by a vulnerability on its own, of a product that is already in
    TAXNMY, is a model of that product (README, Models). A colour, region or packaging variant is
-   neither: it is an alias.
+   neither: it is an alias. A piece that is updated with a product is a part of it (README, Parts).
 3. **Find the publisher:** whoever publishes the updates. Add `publishers/<publisher>.yaml` if the
    file does not exist yet. A new publisher is taken in on its own evidence: its own site, where
    the product is to be had or where its versions are published (rule TV4). If another page names

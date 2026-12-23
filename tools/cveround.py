@@ -45,6 +45,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
+import models  # noqa: E402
 import sites  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -85,17 +86,17 @@ class Data:
         self.keys: dict[str, str] = {}             # product key or alias -> product key
         self.owner: dict[str, str] = {}            # product key -> its publisher (a brand may lead the key)
         self.names: dict[str, set] = defaultdict(set)  # folded name -> product keys
-        self.aliases: dict[str, list] = defaultdict(list)  # product key -> its aliases
+        self.aliases: dict[str, list] = defaultdict(list)  # product key -> its aliases and the keys of its parts
         for path in sorted((root / "products").glob("*/*.yaml")):
             p = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
             key = p.get("key")
             if not isinstance(key, str):
                 continue
             self.owner[key] = p.get("publisher") or key.split("/")[0]
-            for k in [key, *(p.get("aliases") or [])]:
+            for k in [key, *models.other_keys(p)]:
                 self.keys.setdefault(str(k), key)
-            self.aliases[key] = [str(a) for a in p.get("aliases") or []]
-            for n in [p.get("name", ""), key.split("/")[-1], *(str(a).split("/")[-1] for a in p.get("aliases") or [])]:
+            self.aliases[key] = [str(a) for a in models.other_keys(p)]
+            for n in [p.get("name", ""), key.split("/")[-1], *(a.split("/")[-1] for a in self.aliases[key])]:
                 if census.fold(n):
                     self.names[census.fold(n)].add(key)
 

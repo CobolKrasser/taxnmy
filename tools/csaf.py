@@ -72,6 +72,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
+import models  # noqa: E402
 import outcomes  # noqa: E402
 import winget  # noqa: E402
 
@@ -325,7 +326,7 @@ class Tax:
         for f in sorted((root / "products").glob("*/*.yaml")):
             d = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
             key = d.get("key", "")
-            for k in [key, *(d.get("aliases") or [])]:
+            for k in [key, *models.other_keys(d)]:
                 self.keys.setdefault(k, key)
             for ident in d.get("identifiers") or []:
                 if "cpe" in ident and cpe23(str(ident["cpe"])):

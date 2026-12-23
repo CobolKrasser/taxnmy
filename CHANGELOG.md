@@ -11,6 +11,21 @@ The version follows [Semantic Versioning](https://semver.org/):
   a new kind;
 - **patch**: a change that does not change which files are valid, such as a description.
 
+## 4.6.0 — 2026-12-23
+
+- Product: a new optional field `parts`: the pieces that get no updates of their own and are updated
+  with the product, each with `name` and `source`, and optional `aliases`, its earlier keys. A part is
+  no product and no alias. It is designated as brand/product#part (README, Parts). The earlier key of a
+  part stands at the part and not in the `aliases` of the product (TK3): a reader that looks up keys
+  reads both, and the name of the part as a key.
+- Product: a new optional field `parent`: the product this product runs on, with `key` and `source`, in
+  the form of the parent of a publisher (README, Children).
+- Product and model: a new optional field `alias_sources`: a list of `alias` and `source`, the pages per
+  alias. An alias may stand there more than once, each time with another page.
+- Model: a new optional field `publisher`, only where it is another than the publisher of the product
+  (TP5).
+- Minor: every existing file stays valid and unchanged; no file carries one of these fields yet.
+
 ## 4.5.0 — 2026-12-16
 
 - Product: a new optional field `models` (TP3): two or more models, each with `mark` (what sets it

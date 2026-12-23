@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), a star in the name of any product (TP3, a signal, TAX-100), and a name that starts with the brand of its publisher (rule 8 of the fill, an error; a signal when the name is only the brand, TAX-101), and the models of a product: one mark per model, a source on a model of software, and an earlier key of a model that stands also at its product, and no key of a product as its own alias (TP3, TK3, TAX-102).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), a star in the name of any product (TP3, a signal, TAX-100), and a name that starts with the brand of its publisher (rule 8 of the fill, an error; a signal when the name is only the brand, TAX-101), and the models of a product: one mark per model, a source on a model of software, and an earlier key of a model that stands also at its product, and no key of a product as its own alias (TP3, TK3, TAX-102), and the parts of a product, its parent, the pages per alias, and the publisher of a model (TE1, TK3, TP5).
 
 Usage: python tools/lint.py [ROOT] [--changed FILE [--base REV]]
 
@@ -7,7 +7,8 @@ ROOT is the directory that holds products/, publishers/ and schema/
 (default: the repository this script is in). With --changed, FILE lists
 the changed paths (one per line, relative to ROOT; - for stdin): the lint
 then reports only on those files, compared with the whole dataset, so a
-pull request sees only what its own files cause. With --base, a product name
+pull request sees only what its own files cause. The parent of a product is the exception: it is checked on every
+product, because a change that takes a parent out breaks files it does not touch. With --base, a product name
 that is the same at the git revision REV is no new name: rule 8 of the fill
 (the name without the brand of its publisher) holds only for a new or changed
 name. Prints one line per finding:
@@ -550,6 +551,145 @@ def check_models(rec: Record, findings: list) -> None:
     check_model_codes(rec, findings)
 
 
+MAX_PART_NAME = 130  # the key part of the name of a part: a name of a program library is longer than MAX_PART
+
+
+def _part_key(key: str, name: str) -> str:
+    """The name of a part as a key (`models.part_key`), or '' when it gives none."""
+    try:
+        return models.part_key(key, name)
+    except keyrule.KeyRuleError:
+        return ""
+
+
+def check_parts(rec: Record, findings: list) -> None:
+    """The parts of one product: a name that gives a key part of at most MAX_PART_NAME characters, and no two parts
+    with one name (compared as a key, so without the brand in front: "SAP Kernel" of sap is "Kernel"). An earlier key of a part has the form of a key."""
+    seen: dict = {}
+    for i, piece in enumerate(rec.data.get("parts") or []):
+        name = piece["name"]
+        try:
+            ppart = models.part(name)
+        except keyrule.KeyRuleError as exc:
+            _s2(rec, findings, ("parts", i, "name"), [f"parts/{i}: name {name!r}: {exc}"])
+            continue
+        if len(ppart) > MAX_PART_NAME:
+            _s2(rec, findings, ("parts", i, "name"), [f"parts/{i}: the name of the part is {len(ppart)} characters as a key "
+                                                      f"part ({ppart!r}); the maximum is {MAX_PART_NAME}"])
+        own = _part_key(rec.data["key"], name)
+        if own in seen:
+            findings.append(Finding(rec.file, rec.line("parts", i, "name"), "TK3",
+                                    f"parts/{i}: name {name!r} gives the same key as the name of part {seen[own]} "
+                                    f"({own}); two parts of one product do not carry one name"))
+        seen.setdefault(own, i)
+        for j, alias in enumerate(piece.get("aliases") or []):
+            _s2(rec, findings, ("parts", i, "aliases", j), keyrule.key_problems(alias))
+
+
+def check_part_keys(products: list, findings: list, wanted) -> None:
+    """TK3: a part is no product and no alias. Its name as a key, and every earlier key of it, is no key and no alias of
+    a product; and an earlier key stands at one part and is not the name of another. The same part (one name as a key) may stand at more products,
+    also with the same earlier key. Every record is compared; a finding is made on each side that `wanted` holds."""
+    holders = [rec for rec in products if rec.data.get("parts")]
+    if not holders:
+        return
+    at: dict[str, list] = {}  # the name of a part as a key, or an earlier key of it -> where it stands
+    for rec in holders:
+        for i, piece in enumerate(rec.data["parts"]):
+            own = _part_key(rec.data["key"], piece["name"])
+            if own:
+                at.setdefault(own, []).append((rec, ("parts", i, "name"), f"the name {piece['name']!r} of a part, as a key", own))
+            for j, alias in enumerate(piece.get("aliases") or []):
+                at.setdefault(alias, []).append((rec, ("parts", i, "aliases", j), "an earlier key of a part", own or f"{rec.file} {i}"))
+    for rec in products:
+        for value, path, what in [(rec.data["key"], ("key",), "key"),
+                                  *((a, ("aliases", i), "alias") for i, a in enumerate(rec.data.get("aliases") or []))]:
+            for other, opath, owhat, _ in at.get(value, ()):
+                if wanted(other):
+                    findings.append(Finding(other.file, other.line(*opath), "TK3",
+                                            f"{owhat} ({value!r}) is the {what} of {rec.file}; a part is no product and no alias"))
+                if wanted(rec) and rec is not other:
+                    findings.append(Finding(rec.file, rec.line(*path), "TK3",
+                                            f"{what} {value!r} is {owhat}, in {other.file}; a part is no product and no alias"))
+    for value, places in at.items():
+        for rec, path, what, own in places:  # two names that give one key are one part, so one of two others is an earlier key
+            others = sorted({f"{owhat}, in {r.file} ({r.data['parts'][p[1]]['name']})" for r, p, owhat, o in places if o != own})
+            if others and wanted(rec):
+                findings.append(Finding(rec.file, rec.line(*path), "TK3",
+                                        f"{'/'.join(map(str, path))}: {value!r}, {what}, is also {'; '.join(others)}; "
+                                        "an earlier key stands at one part and is not the name of another"))
+
+
+def check_product_parents(products: list, findings: list) -> None:
+    """TE1: the parent of a product is a product in TAXNMY, by its key, and no product comes back to itself through its
+    parents. Checked on every product, whatever files changed: a parent that is taken out or becomes an alias breaks
+    a file that the change does not touch."""
+    bonds = {rec.data["key"]: p for rec in products if (p := parents.parent_of(rec.data))}
+    if not bonds:
+        return
+    keys = {rec.data["key"] for rec in products}
+    leads: dict = {}  # an alias, or a key of a part -> the product it leads to
+    for rec in products:
+        for alias in models.other_keys(rec.data):
+            leads.setdefault(alias, rec.data["key"])
+    family = parents.Parents(bonds)
+    for rec in products:
+        key, parent = rec.data["key"], parents.parent_of(rec.data)
+        if parent is None:
+            continue
+        if parent not in keys:
+            what = (f"is an alias, or a part of a product; the key of that product is {leads[parent]!r}" if parent in leads
+                    else f"has no file products/{parent}.yaml; a parent is a product in TAXNMY")
+            findings.append(Finding(rec.file, rec.line("parent", "key"), "TE1", f"parent {parent!r} {what}"))
+            continue
+        ring = family.cycle(key)
+        if ring:
+            findings.append(Finding(rec.file, rec.line("parent", "key"), "TE1",
+                                    f"parent {parent!r} makes a cycle: {' -> '.join(ring + [key])}; "
+                                    "a product does not come back to itself through its parents"))
+
+
+def check_alias_sources(rec: Record, findings: list) -> None:
+    """TE1: a page per alias stands where the alias does: at the model whose alias it is, else at the product. No alias
+    stands twice with one page."""
+    of_model = {a: str(m.get("mark")) for m in rec.data.get("models") or [] for a in m.get("aliases") or []}
+    places = [((), "the product", rec.data)]
+    places += [(("models", j), f"model {m.get('mark')!r}", m) for j, m in enumerate(rec.data.get("models") or [])]
+    for at, who, holder in places:
+        seen = set()
+        for i, entry in enumerate(holder.get("alias_sources") or []):
+            alias, path = entry["alias"], (*at, "alias_sources", i)
+            where = "/".join(map(str, path))
+            if alias not in (holder.get("aliases") or []):
+                findings.append(Finding(rec.file, rec.line(*path), "TE1",
+                                        f"{where}: {alias!r} is no alias of {who}; a page of an alias stands where the alias stands"))
+            elif not at and alias in of_model:
+                findings.append(Finding(rec.file, rec.line(*path), "TE1",
+                                        f"{where}: {alias!r} is an alias of model {of_model[alias]!r}; its page stands in the "
+                                        "`alias_sources` of that model"))
+            pair = (alias, entry["source"].rstrip("/"))
+            if pair in seen:
+                findings.append(Finding(rec.file, rec.line(*path), "TE1",
+                                        f"{where}: {alias!r} stands twice with the page {entry['source']}"))
+            seen.add(pair)
+
+
+def check_model_publishers(rec: Record, publishers: set, findings: list) -> None:
+    """TP5: a model carries a publisher of its own only where that is another than the publisher of the product; it has a
+    file in publishers/ (TE1)."""
+    for i, model in enumerate(rec.data.get("models") or []):
+        publisher = model.get("publisher")
+        if publisher is None:
+            continue
+        if publisher == rec.data["publisher"]:
+            findings.append(Finding(rec.file, rec.line("models", i, "publisher"), "TP5",
+                                    f"models/{i}: publisher {publisher!r} is the publisher of the product; a model carries one "
+                                    "only where it is another"))
+        elif publisher not in publishers:
+            findings.append(Finding(rec.file, rec.line("models", i, "publisher"), "TE1",
+                                    f"models/{i}: publisher {publisher!r} has no file publishers/{publisher}.yaml"))
+
+
 def _code(ident: dict) -> tuple | None:
     """(field, normalized value) of an identifier, as TK4 compares them, or None."""
     for field, norm in CODE_FIELDS:
@@ -858,7 +998,7 @@ class Dataset:
         return overrides[rel] if rel in overrides else self.texts.get(rel)
 
     def check(self, report: set | None = None, overrides: dict | None = None, before: dict | None = None) -> list[Finding]:
-        """The findings on the files in `report` (None: all files), against the whole dataset with
+        """The findings on the files in `report` (None: all files) and on the parent of any product, against the whole dataset with
         `overrides` (path -> text, or None to take a file out) applied. `before`: per product file its name
         before the change (None: a new file); without it, the name of a file that `overrides` changes is the
         name on disk, and every other file in `report` counts as new (rule 8 of the fill, TAX-101)."""
@@ -902,8 +1042,11 @@ class Dataset:
                 check_second_source(rec, findings)
                 check_addresses(rec, findings)
                 check_own_key(rec, findings)
+                check_parts(rec, findings)
+                check_alias_sources(rec, findings)
                 if rec.data.get("models"):
                     check_models(rec, findings)
+                    check_model_publishers(rec, known, findings)
                 if report is not None:  # a new or changed product; the dataset as a whole has been judged (TAX-98)
                     check_variant(rec, findings)
                     if before.get(rec.file) != rec.data["name"]:  # a new name, or a name that changed
@@ -912,6 +1055,8 @@ class Dataset:
                     check_regions(rec, by_key, findings)
         check_unique(publishers, "publisher", findings, report)
         check_unique(products, "product", findings, report)
+        check_part_keys(products, findings, lambda rec: wanted(rec.file))
+        check_product_parents(products, findings)
         check_lookalikes(publishers, products, findings, report)
         return sorted(findings, key=lambda f: (f.file, f.line, f.rule, f.message))
 
