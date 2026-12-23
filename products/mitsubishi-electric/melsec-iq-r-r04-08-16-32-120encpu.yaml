@@ -5,4 +5,25 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- cpe: cpe:2.3:h:mitsubishielectric:r04encpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:r04encpu&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:r08encpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:r08encpu&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:r120encpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:r120encpu&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:r16encpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:r16encpu&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:r32encpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:r32encpu&resultsPerPage=1
+aliases:
+- mitsubishi-electric/iq-r-series-r04encpu
+- mitsubishi-electric/iq-r-series-r08encpu
+- mitsubishi-electric/iq-r-series-r120encpu
+- mitsubishi-electric/iq-r-series-r16encpu
+- mitsubishi-electric/iq-r-series-r32encpu
+- mitsubishi-electric/r04encpu
+- mitsubishi-electric/r08encpu
+- mitsubishi-electric/r120encpu
+- mitsubishi-electric/r16encpu
+- mitsubishi-electric/r32encpu

@@ -8,4 +8,9 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:mitsubishielectric:q26udpvcpu
   source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:q26udpvcpu&resultsPerPage=1
-aliases: []
+- cpe: cpe:2.3:h:mitsubishielectric:melsec_q-q26udpvcpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:melsec_q-q26udpvcpu&resultsPerPage=1
+aliases:
+- mitsubishi-electric/melsec-q-q26-udpvcpu
+- mitsubishi-electric/melsec-q-series-q26udpvcpu
+- mitsubishi-electric/melsec-q-series-q26udpvcpu-the-first-5-digits-of-serial-no

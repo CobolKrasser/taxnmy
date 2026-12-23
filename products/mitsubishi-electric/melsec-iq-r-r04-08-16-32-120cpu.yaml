@@ -1,0 +1,34 @@
+key: mitsubishi-electric/melsec-iq-r-r04-08-16-32-120cpu
+publisher: mitsubishi-electric
+name: MELSEC iQ-R R04/08/16/32/120CPU
+kind: device
+source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+versions:
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:h:mitsubishielectric:r04cpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:r04cpu&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:r08cpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:r08cpu&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:r120cpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:r120cpu&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:r16cpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:r16cpu&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:r32cpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:r32cpu&resultsPerPage=1
+aliases:
+- mitsubishi-electric/iq-r-series-r04cpu
+- mitsubishi-electric/melsec-iq-r-series-cpu-module-r04cpu
+- mitsubishi-electric/iq-r-series-r08cpu
+- mitsubishi-electric/melsec-iq-r-series-cpu-module-r08cpu
+- mitsubishi-electric/iq-r-series-r120cpu
+- mitsubishi-electric/melsec-iq-r-series-cpu-module-r120cpu
+- mitsubishi-electric/iq-r-series-r16cpu
+- mitsubishi-electric/melsec-iq-r-series-cpu-module-r16cpu
+- mitsubishi-electric/iq-r-series-r32cpu
+- mitsubishi-electric/melsec-iq-r-series-cpu-module-r32cpu
+- mitsubishi-electric/r04cpu
+- mitsubishi-electric/r08cpu
+- mitsubishi-electric/r120cpu
+- mitsubishi-electric/r16cpu
+- mitsubishi-electric/r32cpu

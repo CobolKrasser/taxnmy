@@ -5,9 +5,62 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:h:mitsubishielectric:fx5uc-32mr\/ds-ts
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5uc-32mr\/ds-ts&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5uc-32mt\/d
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5uc-32mt\/d&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5uc-32mt\/ds-ts
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5uc-32mt\/ds-ts&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5uc-32mt\/dss
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5uc-32mt\/dss&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5uc-32mt\/dss-ts
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5uc-32mt\/dss-ts&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5uc-64mt\/d
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5uc-64mt\/d&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5uc-64mt\/dss
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5uc-64mt\/dss&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5uc-96mt\/d
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5uc-96mt\/d&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:fx5uc-96mt\/dss
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:fx5uc-96mt\/dss&resultsPerPage=1
 aliases:
 - mitsubishi-electric/fx5uc-xmy-z-x-32-64-96-y-t-z-d-dss-serial-number-179-and-prior
 - mitsubishi-electric/fx5uc-xmy-z-x-32-64-96-y-t-z-d-dss-serial-number-17x-and-later
+- mitsubishi-electric/fx5uc-32m-ts
+- mitsubishi-electric/fx5uc-32mr-ds-ts
+- mitsubishi-electric/fx5uc-32mt-d
+- mitsubishi-electric/fx5uc-32mt-ds-ts
+- mitsubishi-electric/fx5uc-32mt-dss
+- mitsubishi-electric/fx5uc-32mt-dss-ts
+- mitsubishi-electric/fx5uc-64mt-d
+- mitsubishi-electric/fx5uc-64mt-dss
+- mitsubishi-electric/fx5uc-96mt-d
+- mitsubishi-electric/fx5uc-96mt-dss
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5uc-32mr-ds-ts
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5uc-32mt-d
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5uc-32mt-ds-ts
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5uc-32mt-dss
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5uc-32mt-dss-ts
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5uc-64mt-d
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5uc-64mt-dss
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5uc-96mt-d
+- mitsubishi-electric/melsec-iq-f-series-cpu-module-fx5uc-96mt-dss
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-32mr-ds-ts
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-32mt-d
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-32mt-ds-ts
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-32mt-dss
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-32mt-dss-ts
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-64mt-d
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-64mt-dss
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-96mt-d
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-96mt-dss
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-32mt-d-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-32mt-dss-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-64mt-d-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-64mt-dss-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-96mt-d-serial-number-17x-or-later
+- mitsubishi-electric/melsec-iq-f-series-fx5uc-96mt-dss-serial-number-17x-or-later
 models:
 - mark: Serial number 179**** and prior
   name: FX5UC-xMy/z x=32,64,96, y=T, z=D,DSS (Serial number 179**** and prior)
@@ -23,3 +76,9 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - mitsubishi-electric/fx5uc-xmy-z-x-32-64-96-y-t-z-d-dss-serial-number-17x-and-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5uc-32mt-d-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5uc-32mt-dss-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5uc-64mt-d-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5uc-64mt-dss-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5uc-96mt-d-serial-number-17x-or-later
+  - mitsubishi-electric/melsec-iq-f-series-fx5uc-96mt-dss-serial-number-17x-or-later
