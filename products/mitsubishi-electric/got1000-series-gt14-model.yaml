@@ -5,4 +5,20 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-aliases: []
+identifiers:
+- cpe: cpe:2.3:h:mitsubishielectric:gt1450-qlbde
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:gt1450-qlbde&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:gt1450-qmbde
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:gt1450-qmbde&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:gt1450hs-qmbde
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:gt1450hs-qmbde&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:gt1455-qtbde
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:gt1455-qtbde&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:gt1455hs-qtbde
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:gt1455hs-qtbde&resultsPerPage=1
+aliases:
+- mitsubishi-electric/gt1450-qlbde
+- mitsubishi-electric/gt1450-qmbde
+- mitsubishi-electric/gt1450hs-qmbde
+- mitsubishi-electric/gt1455-qtbde
+- mitsubishi-electric/gt1455hs-qtbde

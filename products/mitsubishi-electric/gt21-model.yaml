@@ -5,5 +5,21 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:h:mitsubishielectric:gt2103-pmbd
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:gt2103-pmbd&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:gt2104-pmbd
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:gt2104-pmbd&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:gt2104-rtbd
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:gt2104-rtbd&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:gt2107-wtbd
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:gt2107-wtbd&resultsPerPage=1
+- cpe: cpe:2.3:h:mitsubishielectric:gt2107-wtsd
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mitsubishielectric:gt2107-wtsd&resultsPerPage=1
 aliases:
 - mitsubishi-electric/got-series-gt21-model
+- mitsubishi-electric/gt2103-pmbd
+- mitsubishi-electric/gt2104-pmbd
+- mitsubishi-electric/gt2104-rtbd
+- mitsubishi-electric/gt2107-wtbd
+- mitsubishi-electric/gt2107-wtsd
