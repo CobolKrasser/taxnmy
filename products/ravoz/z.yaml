@@ -14,6 +14,9 @@ aliases:
 - ravoz/z6-pro
 - ravoz/z7
 - ravoz/z7-pro
+- ravoz/z4
+- ravoz/z6
+- ravoz/z8
 models:
 - mark: Z3
   name: Z3
@@ -71,3 +74,27 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ravoz/z7-pro
+- mark: Z4
+  name: RAVOZ_Z4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ravoz/z4
+- mark: Z6
+  name: RAVOZ_Z6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ravoz/z6
+- mark: Z8
+  name: RAVOZ_Z8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ravoz/z8

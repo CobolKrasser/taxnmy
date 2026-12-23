@@ -10,6 +10,8 @@ aliases:
 - artel/r3-gtv
 - artel/r3gs
 - artel/r4-gtv
+- artel/r3
+- artel/r4
 models:
 - mark: R3_GTV
   name: R3_GTV
@@ -35,3 +37,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - artel/r4-gtv
+- mark: R3
+  name: R3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - artel/r3
+- mark: R4
+  name: R4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - artel/r4

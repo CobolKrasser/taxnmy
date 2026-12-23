@@ -11,6 +11,8 @@ aliases:
 - realme/v23i
 - realme/v25
 - realme/v30
+- realme/v11-5g
+- realme/v15-5g
 models:
 - mark: V23
   name: V23
@@ -44,3 +46,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/v30
+- mark: V11 5G
+  name: V11 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/v11-5g
+- mark: V15 5G
+  name: V15 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/v15-5g

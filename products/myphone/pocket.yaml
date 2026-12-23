@@ -9,6 +9,7 @@ versions:
 aliases:
 - myphone/pocket-18x9
 - myphone/pocket-pro
+- myphone/pocket-2
 models:
 - mark: 1st gen
   name: Pocket (1st gen)
@@ -32,3 +33,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/pocket-pro
+- mark: '2'
+  name: myPhone_Pocket_2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/pocket-2

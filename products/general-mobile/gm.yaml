@@ -37,6 +37,7 @@ aliases:
 - general-mobile/gm5-plus-turkcell
 - general-mobile/gm5-plus
 - general-mobile/gm8-go
+- general-mobile/gm-26-5g
 models:
 - mark: '20'
   name: GM 20
@@ -250,3 +251,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm8-go
+- mark: 26 5G
+  name: GM 26 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - general-mobile/gm-26-5g

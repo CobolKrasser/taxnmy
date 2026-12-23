@@ -23,6 +23,11 @@ aliases:
 - plimpton/p8proa14
 - plimpton/p8proa14-eea
 - plimpton/p8prov2
+- plimpton/p1
+- plimpton/p2
+- plimpton/p2-eea
+- plimpton/p8
+- plimpton/p80
 models:
 - mark: P1_A16_JAE
   name: P1_A16_JAE
@@ -103,3 +108,36 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - plimpton/p8prov2
+- mark: P1
+  name: P1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - plimpton/p1
+- mark: P2
+  name: P2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - plimpton/p2
+  - plimpton/p2-eea
+- mark: P8
+  name: P8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - plimpton/p8
+- mark: P80
+  name: P80
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - plimpton/p80

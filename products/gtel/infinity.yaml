@@ -11,6 +11,7 @@ aliases:
 - gtel/infinity-7-plus
 - gtel/infinity-7-pro
 - gtel/infinity-8s
+- gtel/infinity-9
 models:
 - mark: '13'
   name: Infinity_13
@@ -44,3 +45,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gtel/infinity-8s
+- mark: '9'
+  name: Gtel_Infinity_9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gtel/infinity-9

@@ -9,6 +9,8 @@ versions:
 aliases:
 - unitech/pa760-ee
 - unitech/pa760-fp
+- unitech/pa768e
+- unitech/pa768
 models:
 - mark: PA760_EE
   name: PA760_EE
@@ -26,3 +28,12 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - unitech/pa760-fp
+- mark: PA768e
+  name: PA768e
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - unitech/pa768e
+  - unitech/pa768

@@ -48,6 +48,7 @@ aliases:
 - allview/p9-energy-s
 - allview/p9-life
 - allview/p9-life-tm
+- allview/p42
 models:
 - mark: P10 Life
   name: P10 Life
@@ -370,3 +371,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - allview/p9-life-tm
+- mark: P42
+  name: P42
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/p42

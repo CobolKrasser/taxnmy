@@ -10,6 +10,11 @@ aliases:
 - blackview/bl6000pro
 - blackview/bl7000-pro
 - blackview/bl9000-pro
+- blackview/bl5000
+- blackview/bl8000
+- blackview/bl8800
+- blackview/bl8800pro
+- blackview/bl9000
 models:
 - mark: BL6000Pro
   name: BL6000Pro
@@ -35,3 +40,36 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bl9000-pro
+- mark: BL5000
+  name: BL5000
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/bl5000
+- mark: BL8000
+  name: BL8000
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/bl8000
+- mark: BL8800
+  name: BL8800
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/bl8800
+  - blackview/bl8800pro
+- mark: BL9000
+  name: BL9000
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/bl9000

@@ -14,6 +14,8 @@ aliases:
 - gionee/gn9012
 - gionee/s10-lite
 - gionee/s11-lite
+- gionee/s8
+- gionee/s9
 models:
 - mark: plus
   name: S plus
@@ -57,3 +59,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/s11-lite
+- mark: S8
+  name: S8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/s8
+- mark: S9
+  name: S9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/s9

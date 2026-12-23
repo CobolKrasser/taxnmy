@@ -9,6 +9,11 @@ versions:
 aliases:
 - mobicel/f52vr
 - mobicel/f52vs
+- mobicel/f40
+- mobicel/f41
+- mobicel/f42
+- mobicel/f50
+- mobicel/f52
 models:
 - mark: F52VR
   name: F52VR
@@ -26,3 +31,43 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobicel/f52vs
+- mark: F40
+  name: F40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/f40
+- mark: F41
+  name: F41
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/f41
+- mark: F42
+  name: F42
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/f42
+- mark: F50
+  name: F50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/f50
+- mark: F52
+  name: F52
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/f52

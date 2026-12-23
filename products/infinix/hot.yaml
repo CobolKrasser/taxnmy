@@ -64,6 +64,8 @@ aliases:
 - infinix/x559
 - infinix/hot-10s-nfc
 - infinix/hot-60-pro-plus
+- infinix/hot-30-5g
+- infinix/hot-60-5g
 models:
 - mark: 1st gen
   name: HOT (1st gen)
@@ -471,3 +473,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/hot-60-pro-plus
+- mark: 30 5G
+  name: HOT 30 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/hot-30-5g
+- mark: 60 5G
+  name: HOT 60 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/hot-60-5g

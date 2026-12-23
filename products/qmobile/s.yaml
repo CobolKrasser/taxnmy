@@ -14,6 +14,10 @@ aliases:
 - qmobile/s6-plus
 - qmobile/s8-lite
 - qmobile/s8-plus
+- qmobile/s4
+- qmobile/s6
+- qmobile/s8
+- qmobile/s9
 models:
 - mark: S1 Lite
   name: S1 Lite
@@ -71,3 +75,35 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s8-plus
+- mark: S4
+  name: S4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/s4
+- mark: S6
+  name: S6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/s6
+- mark: S8
+  name: S8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/s8
+- mark: S9
+  name: S9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/s9

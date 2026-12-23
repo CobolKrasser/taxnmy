@@ -9,6 +9,9 @@ versions:
 aliases:
 - doogee/bl12000-pro
 - doogee/bl5500-lite
+- doogee/bl12000
+- doogee/bl5000
+- doogee/bl7000
 models:
 - mark: BL12000 PRO
   name: BL12000 PRO
@@ -26,3 +29,30 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/bl5500-lite
+- mark: BL12000
+  name: BL12000
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/bl12000
+- mark: BL5000
+  name: BL5000
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:doogee:bl5000
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:doogee:bl5000&resultsPerPage=1
+  aliases:
+  - doogee/bl5000
+- mark: BL7000
+  name: BL7000
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/bl7000

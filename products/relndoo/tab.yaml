@@ -14,6 +14,12 @@ aliases:
 - relndoo/tab9-e-eea
 - relndoo/tab9-m
 - relndoo/tab9-m-us
+- relndoo/tab10
+- relndoo/tab10-eea
+- relndoo/tab10-eu
+- relndoo/tab10-eur
+- relndoo/tab10-row
+- relndoo/tab10-us
 models:
 - mark: TAB10_O
   name: TAB10_O
@@ -57,3 +63,16 @@ models:
   aliases:
   - relndoo/tab9-m
   - relndoo/tab9-m-us
+- mark: TAB10
+  name: TAB10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - relndoo/tab10
+  - relndoo/tab10-eea
+  - relndoo/tab10-eu
+  - relndoo/tab10-eur
+  - relndoo/tab10-row
+  - relndoo/tab10-us

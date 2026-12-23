@@ -17,6 +17,8 @@ aliases:
 - bmobile/b61pro-om
 - bmobile/b63pro
 - bmobile/b70pro
+- bmobile/b50
+- bmobile/b55
 models:
 - mark: B50_1
   name: B50_1
@@ -91,3 +93,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/b70pro
+- mark: B50
+  name: B50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/b50
+- mark: B55
+  name: B55
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/b55

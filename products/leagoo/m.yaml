@@ -9,6 +9,7 @@ versions:
 aliases:
 - leagoo/m9-pro
 - leagoo/m9a-pro
+- leagoo/m9
 models:
 - mark: M9 Pro
   name: M9 Pro
@@ -26,3 +27,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - leagoo/m9a-pro
+- mark: M9
+  name: M9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - leagoo/m9

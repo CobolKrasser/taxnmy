@@ -12,6 +12,12 @@ aliases:
 - gionee/f205-pro
 - gionee/f8-neo
 - gionee/f9-plus
+- gionee/f10
+- gionee/f106
+- gionee/f11
+- gionee/f301
+- gionee/f303
+- gionee/f9
 models:
 - mark: F10 Plus
   name: F10 Plus
@@ -53,3 +59,51 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/f9-plus
+- mark: F10
+  name: F10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f10
+- mark: F106
+  name: F106
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f106
+- mark: F11
+  name: F11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f11
+- mark: F301
+  name: F301
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f301
+- mark: F303
+  name: F303
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f303
+- mark: F9
+  name: F9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f9

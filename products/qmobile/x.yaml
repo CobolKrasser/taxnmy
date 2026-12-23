@@ -11,6 +11,10 @@ aliases:
 - qmobile/x700-pro
 - qmobile/x700-pro-ii
 - qmobile/x700-pro-lite
+- qmobile/x32
+- qmobile/x33
+- qmobile/x36
+- qmobile/x75
 models:
 - mark: X32 Power
   name: X32 Power
@@ -44,3 +48,35 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/x700-pro-lite
+- mark: X32
+  name: X32
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/x32
+- mark: X33
+  name: X33
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/x33
+- mark: X36
+  name: X36
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/x36
+- mark: X75
+  name: X75
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/x75

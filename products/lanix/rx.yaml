@@ -14,6 +14,9 @@ aliases:
 - lanix/rx7-v3
 - lanix/rx7v4
 - lanix/rx8v7
+- lanix/rx11
+- lanix/rx12
+- lanix/rx8
 models:
 - mark: RX10v10
   name: RX10v10
@@ -71,3 +74,27 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lanix/rx8v7
+- mark: RX11
+  name: RX11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/rx11
+- mark: RX12
+  name: RX12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/rx12
+- mark: RX8
+  name: RX8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/rx8

@@ -19,6 +19,7 @@ aliases:
 - fly/iq4515-quad
 - fly/iq4516-octa
 - fly/iq458-quad-evo-tech-2
+- fly/iq434
 models:
 - mark: IQ4409 Quad
   name: IQ4409 Quad
@@ -116,3 +117,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fly/iq458-quad-evo-tech-2
+- mark: IQ434
+  name: IQ434
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq434

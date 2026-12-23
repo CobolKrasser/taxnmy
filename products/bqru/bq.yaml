@@ -54,6 +54,8 @@ aliases:
 - bqru/bq-6200l-aurora
 - bqru/bq-6645l-element
 - bqru/bq-7083g-plus
+- bqru/bq-5202
+- bqru/bq-6042
 models:
 - mark: 4030G Nice Mini
   name: BQ-4030G Nice Mini
@@ -417,3 +419,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bqru/bq-7083g-plus
+- mark: '5202'
+  name: BQ-5202
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bqru/bq-5202
+- mark: '6042'
+  name: BQ-6042
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bqru/bq-6042

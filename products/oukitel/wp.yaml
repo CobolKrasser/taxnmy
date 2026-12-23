@@ -85,6 +85,19 @@ aliases:
 - oukitel/wp68-pro
 - oukitel/wp68-pro-eea
 - oukitel/wp8-pro
+- oukitel/wp1
+- oukitel/wp10
+- oukitel/wp12
+- oukitel/wp15
+- oukitel/wp18
+- oukitel/wp2
+- oukitel/wp23
+- oukitel/wp5
+- oukitel/wp56
+- oukitel/wp6
+- oukitel/wp6-eea
+- oukitel/wp7
+- oukitel/wp9
 models:
 - mark: WP100_Plus
   name: WP100_Plus
@@ -360,3 +373,100 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oukitel/wp8-pro
+- mark: WP1
+  name: WP1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp1
+- mark: WP10
+  name: WP10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp10
+- mark: WP12
+  name: WP12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp12
+- mark: WP15
+  name: WP15
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp15
+- mark: WP18
+  name: WP18
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp18
+- mark: WP2
+  name: WP2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp2
+- mark: WP23
+  name: WP23
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp23
+- mark: WP5
+  name: WP5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp5
+- mark: WP56
+  name: WP56
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp56
+- mark: WP6
+  name: WP6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp6
+  - oukitel/wp6-eea
+- mark: WP7
+  name: WP7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp7
+- mark: WP9
+  name: WP9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/wp9

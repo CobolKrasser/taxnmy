@@ -11,6 +11,8 @@ aliases:
 - peicheng/q11-pro
 - peicheng/q8pro
 - peicheng/q8s-pro
+- peicheng/q1
+- peicheng/q8
 models:
 - mark: Q10_Pro
   name: Q10_Pro
@@ -44,3 +46,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - peicheng/q8s-pro
+- mark: Q1
+  name: Q1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - peicheng/q1
+- mark: Q8
+  name: Q8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - peicheng/q8

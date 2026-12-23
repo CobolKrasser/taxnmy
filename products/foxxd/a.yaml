@@ -12,6 +12,15 @@ aliases:
 - foxxd/a65plus
 - foxxd/a67l-gen2
 - foxxd/a67w-lite
+- foxxd/a10u
+- foxxd/a55
+- foxxd/a56
+- foxxd/a62
+- foxxd/a63
+- foxxd/a65
+- foxxd/a67u
+- foxxd/a67w
+- foxxd/a67x
 models:
 - mark: A5Pro
   name: A5Pro
@@ -53,3 +62,75 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - foxxd/a67w-lite
+- mark: A10U
+  name: A10U
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a10u
+- mark: A55
+  name: A55
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a55
+- mark: A56
+  name: A56
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a56
+- mark: A62
+  name: A62
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a62
+- mark: A63
+  name: A63
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a63
+- mark: A65
+  name: A65
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a65
+- mark: A67U
+  name: A67U
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a67u
+- mark: A67W
+  name: A67W
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a67w
+- mark: A67X
+  name: A67X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a67x

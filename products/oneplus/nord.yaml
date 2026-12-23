@@ -9,6 +9,8 @@ aliases:
 - oneplus/nord-4
 - oneplus/nord-5
 - oneplus/nord-6
+- oneplus/nord-3-5g
+- oneplus/nord2-5g
 models:
 - mark: 1st gen
   name: Nord (1st gen)
@@ -37,3 +39,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oneplus/nord-6
+- mark: 3 5G
+  name: Nord 3 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oneplus/nord-3-5g
+- mark: 2 5G
+  name: Nord2 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oneplus/nord2-5g

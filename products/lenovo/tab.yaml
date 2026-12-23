@@ -9,6 +9,9 @@ versions:
 aliases:
 - lenovo/tab-7
 - lenovo/tab-7-essential
+- lenovo/tab-8
+- lenovo/tab8
+- lenovo/tab6
 models:
 - mark: '7'
   name: TAB 7
@@ -26,3 +29,20 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/tab-7-essential
+- mark: '8'
+  name: TAB 8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-8
+  - lenovo/tab8
+- mark: '6'
+  name: Tab6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab6

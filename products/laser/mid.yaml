@@ -20,6 +20,11 @@ aliases:
 - laser/mid-789ipsa100
 - laser/mid-799ips-v13
 - laser/mid-799ips
+- laser/mid-1085
+- laser/mid-1087
+- laser/mid-785
+- laser/mid-787
+- laser/mid-789
 models:
 - mark: 1085A100
   name: MID_1085A100
@@ -118,3 +123,43 @@ models:
   aliases:
   - laser/mid-799ips-v13
   - laser/mid-799ips
+- mark: '1085'
+  name: MID_1085
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-1085
+- mark: '1087'
+  name: MID-1087
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-1087
+- mark: '785'
+  name: MID_785
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-785
+- mark: '787'
+  name: MID-787
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-787
+- mark: '789'
+  name: MID_789
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-789

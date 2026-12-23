@@ -25,6 +25,7 @@ aliases:
 - sparx/neo-9
 - sparx/neo-9i
 - sparx/neo-x
+- sparx/neo-15
 models:
 - mark: '11'
   name: Neo 11
@@ -170,3 +171,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sparx/neo-x
+- mark: '15'
+  name: Sparx_Neo_15
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sparx/neo-15

@@ -18,6 +18,10 @@ aliases:
 - doogee/v50-pro
 - doogee/v50
 - doogee/v50-ultra
+- doogee/v10
+- doogee/v20
+- doogee/v40
+- doogee/dk10
 models:
 - mark: V20Pro
   name: V20Pro
@@ -100,3 +104,28 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/v50-ultra
+- mark: V10
+  name: V10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/v10
+- mark: V20
+  name: V20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/v20
+- mark: V40
+  name: V40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/v40
+  - doogee/dk10

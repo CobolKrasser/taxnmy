@@ -17,6 +17,8 @@ aliases:
 - oukitel/rt3-t-eea
 - oukitel/rt7-titan
 - oukitel/rt7-titan-eea
+- oukitel/rt1
+- oukitel/rt1-eea
 models:
 - mark: RT3_Plus
   name: RT3_Plus
@@ -63,3 +65,12 @@ models:
   aliases:
   - oukitel/rt7-titan
   - oukitel/rt7-titan-eea
+- mark: RT1
+  name: RT1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/rt1
+  - oukitel/rt1-eea

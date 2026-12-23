@@ -9,6 +9,8 @@ versions:
 aliases:
 - pcd-argentina/ph4003-go
 - pcd-argentina/ph5003-go
+- pcd-argentina/ph4003
+- pcd-argentina/ph5003
 models:
 - mark: PH4003 GO
   name: PH4003 GO
@@ -26,3 +28,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - pcd-argentina/ph5003-go
+- mark: PH4003
+  name: PH4003
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pcd-argentina/ph4003
+- mark: PH5003
+  name: PH5003
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pcd-argentina/ph5003
