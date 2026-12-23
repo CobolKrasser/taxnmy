@@ -18,8 +18,7 @@ aliases:
 - dell/chengming-3990
 - dell/chengming-3991
 models:
-- mark: '3900'
-  name: ChengMing 3900
+- name: ChengMing 3900
   source: https://fwupd.org/lvfs/devices/com.dell.uefidf3bd39e.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefidf3bd39e.firmware
@@ -33,8 +32,7 @@ models:
   aliases:
   - dell/chengming-3900
   - dell/chengming-3901
-- mark: '3910'
-  name: ChengMing 3910
+- name: ChengMing 3910
   source: https://fwupd.org/lvfs/devices/com.dell.uefidab3d70d.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefidab3d70d.firmware
@@ -49,8 +47,7 @@ models:
   - dell/chengming-3910
   - dell/chengming-3911
   - dell/chengming-3910-3911
-- mark: '3967'
-  name: ChengMing 3967
+- name: ChengMing 3967
   source: https://fwupd.org/lvfs/devices/com.dell.uefi45e3439b.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi45e3439b.firmware
@@ -59,8 +56,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi45e3439b.firmware
   aliases:
   - dell/chengming-3967
-- mark: '3977'
-  name: ChengMing 3977
+- name: ChengMing 3977
   source: https://fwupd.org/lvfs/devices/com.dell.uefi6f052188.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi6f052188.firmware
@@ -71,8 +67,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:chengming_3977&resultsPerPage=1
   aliases:
   - dell/chengming-3977
-- mark: '3980'
-  name: ChengMing 3980
+- name: ChengMing 3980
   source: https://fwupd.org/lvfs/devices/com.dell.uefi98d41f1d.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi98d41f1d.firmware
@@ -85,15 +80,13 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:chengming_3980&resultsPerPage=1
   aliases:
   - dell/chengming-3980
-- mark: '3990'
-  name: ChengMing 3990
+- name: ChengMing 3990
   source: https://www.cve.org/CVERecord?id=CVE-2025-36579
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-36579
   aliases:
   - dell/chengming-3990
-- mark: '3991'
-  name: ChengMing 3991
+- name: ChengMing 3991
   source: https://www.cve.org/CVERecord?id=CVE-2025-36579
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-36579

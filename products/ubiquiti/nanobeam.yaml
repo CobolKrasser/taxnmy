@@ -13,37 +13,32 @@ aliases:
 - ubiquiti/nanobeam-5ac-gen-2
 - ubiquiti/nanobeam-m5
 models:
-- mark: 2AC 13
-  name: NanoBeam 2AC 13
+- name: NanoBeam 2AC 13
   source: https://openwrt.org/toh/ubiquiti/nanobeam_ac
   versions:
     assumed: true
     listed: https://openwrt.org/toh/ubiquiti/nanobeam_ac
   aliases:
   - ubiquiti/nanobeam-2ac-13
-- mark: 5AC 16
-  name: NanoBeam 5AC 16
+- name: NanoBeam 5AC 16
   source: https://openwrt.org/toh/ubiquiti/nanobeam_ac
   versions:
     source: https://openwrt.org/toh/ubiquiti/nanobeam_ac
   aliases:
   - ubiquiti/nanobeam-5ac-16
-- mark: 5AC 19
-  name: NanoBeam 5AC 19
+- name: NanoBeam 5AC 19
   source: https://openwrt.org/toh/ubiquiti/nanobeam_ac
   versions:
     source: https://openwrt.org/toh/ubiquiti/nanobeam_ac
   aliases:
   - ubiquiti/nanobeam-5ac-19
-- mark: 5AC Gen 2
-  name: NanoBeam 5AC Gen 2
+- name: NanoBeam 5AC Gen 2
   source: https://openwrt.org/toh/ubiquiti/nanobeam_ac
   versions:
     source: https://openwrt.org/toh/ubiquiti/nanobeam_ac
   aliases:
   - ubiquiti/nanobeam-5ac-gen-2
-- mark: M5
-  name: NanoBeam M5
+- name: NanoBeam M5
   source: https://openwrt.org/toh/ubiquiti/nanobeam
   versions:
     source: https://openwrt.org/toh/ubiquiti/nanobeam

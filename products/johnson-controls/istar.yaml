@@ -35,29 +35,25 @@ aliases:
 - johnson-controls/istar-ultra-se-if-in-tls
 - johnson-controls/istar-ultra-lt-if-in-tls
 models:
-- mark: Edge
-  name: iSTAR Edge
+- name: iSTAR Edge
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - johnson-controls/istar-edge
-- mark: Edge G2
-  name: iSTAR Edge G2
+- name: iSTAR Edge G2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - johnson-controls/istar-edge-g2
-- mark: eX
-  name: iSTAR eX
+- name: iSTAR eX
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - johnson-controls/istar-ex
-- mark: Ultra
-  name: iSTAR Ultra
+- name: iSTAR Ultra
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -73,8 +69,7 @@ models:
   - johnson-controls/istar-ultra-if-in-tls
   - johnson-controls/istar-ultra-se-if-in-tls
   - johnson-controls/istar-ultra-lt-if-in-tls
-- mark: Ultra G2
-  name: iSTAR Ultra G2
+- name: iSTAR Ultra G2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

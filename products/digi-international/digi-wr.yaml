@@ -11,15 +11,13 @@ aliases:
 - digi-international/digi-wr31
 - digi-international/digi-wr44-r
 models:
-- mark: WR11 XT
-  name: Digi WR11 XT
+- name: Digi WR11 XT
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - digi-international/digi-wr11-xt
-- mark: WR21
-  name: Digi WR21
+- name: Digi WR21
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -28,8 +26,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:digi:wr21&resultsPerPage=1
   aliases:
   - digi-international/digi-wr21
-- mark: WR31
-  name: Digi WR31
+- name: Digi WR31
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -38,8 +35,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:digi:wr31&resultsPerPage=1
   aliases:
   - digi-international/digi-wr31
-- mark: WR44 R
-  name: Digi WR44 R
+- name: Digi WR44 R
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

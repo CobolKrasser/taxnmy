@@ -11,16 +11,14 @@ aliases:
 - asus/wl-500g-deluxe
 - asus/wl-500g-premium
 models:
-- mark: 500g Deluxe
-  name: WL-500g Deluxe
+- name: WL-500g Deluxe
   source: https://openwrt.org/toh/asus/wl-500g_deluxe
   versions:
     assumed: true
     listed: https://openwrt.org/toh/asus/wl-500g_deluxe
   aliases:
   - asus/wl-500g-deluxe
-- mark: 500g Premium
-  name: WL-500g Premium
+- name: WL-500g Premium
   source: https://openwrt.org/toh/asus/wl-500gp
   versions:
     assumed: true

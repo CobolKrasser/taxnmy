@@ -9,15 +9,13 @@ aliases:
 - schneider-electric/talus-t4c-rtu
 - schneider-electric/talus-t4e-rtu
 models:
-- mark: T4c RTU
-  name: Talus T4c RTU
+- name: Talus T4c RTU
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
   aliases:
   - schneider-electric/talus-t4c-rtu
-- mark: T4e RTU
-  name: Talus T4e RTU
+- name: Talus T4e RTU
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json

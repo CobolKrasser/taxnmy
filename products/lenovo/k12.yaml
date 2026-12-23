@@ -12,20 +12,17 @@ aliases:
 - lenovo/k12-note
 - lenovo/k12-pro
 models:
-- mark: 1st gen
-  name: K12 (1st gen)
+- name: K12 (1st gen)
   source: https://wiki.lineageos.org/devices/guam/
   versions:
     source: https://wiki.lineageos.org/devices/guam/variant2/
-- mark: Note
-  name: K12 Note
+- name: K12 Note
   source: https://wiki.lineageos.org/devices/guamp/
   versions:
     source: https://wiki.lineageos.org/devices/guamp/variant3/
   aliases:
   - lenovo/k12-note
-- mark: Pro
-  name: K12 Pro
+- name: K12 Pro
   source: https://wiki.lineageos.org/devices/cebu/
   versions:
     source: https://wiki.lineageos.org/devices/cebu/variant2/

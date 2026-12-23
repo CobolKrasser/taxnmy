@@ -13,46 +13,40 @@ aliases:
 - sharp/aquos-xx2-mini
 - sharp/aquos-xx3-mini
 models:
-- mark: 1st gen
-  name: AQUOS Xx (1st gen)
+- name: AQUOS Xx (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '3'
-  name: AQUOS Xx 3
+- name: AQUOS Xx 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-xx-3
-- mark: 304SH
-  name: AQUOS Xx 304SH
+- name: AQUOS Xx 304SH
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-xx-304sh
-- mark: Xx2
-  name: AQUOS Xx2
+- name: AQUOS Xx2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-xx2
-- mark: Xx2 mini
-  name: AQUOS Xx2 mini
+- name: AQUOS Xx2 mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-xx2-mini
-- mark: Xx3 mini
-  name: AQUOS Xx3 mini
+- name: AQUOS Xx3 mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

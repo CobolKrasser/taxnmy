@@ -11,30 +11,26 @@ aliases:
 - mobicel/ix-plus
 - mobicel/ix-pro
 models:
-- mark: 1st gen
-  name: IX (1st gen)
+- name: IX (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '1'
-  name: IX-1
+- name: IX-1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobicel/ix-1
-- mark: PLUS
-  name: IX PLUS
+- name: IX PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobicel/ix-plus
-- mark: PRO
-  name: IX PRO
+- name: IX PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

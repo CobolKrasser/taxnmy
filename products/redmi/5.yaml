@@ -17,8 +17,7 @@ aliases:
 - xiaomi/redmi-5a
 - redmi/redmi-5a
 models:
-- mark: 1st gen
-  name: 5 (1st gen)
+- name: 5 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -26,8 +25,7 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:mi:redmi_5
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:redmi_5&resultsPerPage=1
-- mark: Plus
-  name: 5 Plus
+- name: 5 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -39,8 +37,7 @@ models:
   - redmi/5-plus
   - xiaomi/redmi-5-plus
   - redmi/redmi-5-plus
-- mark: 5A
-  name: 5A
+- name: 5A
   source: https://wiki.lineageos.org/devices/Mi8917/variant2/
   versions:
     assumed: true

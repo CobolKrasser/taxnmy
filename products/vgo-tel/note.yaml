@@ -11,24 +11,21 @@ aliases:
 - vgo-tel/note-24
 - vgo-tel/note-25-5g
 models:
-- mark: 23_V02
-  name: NOTE_23_V02
+- name: NOTE_23_V02
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vgo-tel/note-23-v02
-- mark: '24'
-  name: NOTE 24
+- name: NOTE 24
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vgo-tel/note-24
-- mark: 25_5G
-  name: NOTE_25_5G
+- name: NOTE_25_5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

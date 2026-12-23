@@ -24,14 +24,12 @@ aliases:
 - kruger-and-matz/flow6s
 - kruger-and-matz/flow7
 models:
-- mark: 1st gen
-  name: FLOW (1st gen)
+- name: FLOW (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: 11_NF
-  name: FLOW_11_NF
+- name: FLOW_11_NF
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -41,8 +39,7 @@ models:
   - kruger-and-matz/flow-11-nf-eea
   - kruger-and-matz/flow-11
   - kruger-and-matz/flow-11-eea
-- mark: '12'
-  name: FLOW_12
+- name: FLOW_12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -50,24 +47,21 @@ models:
   aliases:
   - kruger-and-matz/flow-12
   - kruger-and-matz/flow-12-eea
-- mark: '5'
-  name: FLOW 5
+- name: FLOW 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kruger-and-matz/flow-5
-- mark: 5+
-  name: FLOW 5+
+- name: FLOW 5+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kruger-and-matz/flow-5-plus
-- mark: 7S
-  name: Flow_7S
+- name: Flow_7S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -75,8 +69,7 @@ models:
   aliases:
   - kruger-and-matz/flow-7s
   - kruger-and-matz/flow-7s-eea
-- mark: '9'
-  name: Flow_9
+- name: Flow_9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -84,32 +77,28 @@ models:
   aliases:
   - kruger-and-matz/flow-9
   - kruger-and-matz/flow-9-eea
-- mark: FLOW6
-  name: FLOW6
+- name: FLOW6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kruger-and-matz/flow6
-- mark: FLOW6Lite
-  name: FLOW6Lite
+- name: FLOW6Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kruger-and-matz/flow6lite
-- mark: FLOW6S
-  name: FLOW6S
+- name: FLOW6S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kruger-and-matz/flow6s
-- mark: FLOW7
-  name: FLOW7
+- name: FLOW7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

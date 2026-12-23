@@ -11,30 +11,26 @@ aliases:
 - cloudfone/next-infinity-pro
 - cloudfone/next-infinity-quattro
 models:
-- mark: 1st gen
-  name: Next Infinity (1st gen)
+- name: Next Infinity (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Plus
-  name: Next Infinity Plus
+- name: Next Infinity Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cloudfone/next-infinity-plus
-- mark: Pro
-  name: Next Infinity Pro
+- name: Next Infinity Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cloudfone/next-infinity-pro
-- mark: Quattro
-  name: Next Infinity Quattro
+- name: Next Infinity Quattro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

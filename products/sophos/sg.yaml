@@ -13,8 +13,7 @@ aliases:
 - sophos/sg-135w
 - sophos/sg-105w
 models:
-- mark: '105'
-  name: SG 105
+- name: SG 105
   source: https://openwrt.org/toh/hwdata/sophos/sophos_sg105_rev_1
   versions:
     source: https://openwrt.org/toh/hwdata/sophos/sophos_sg105_rev_1
@@ -22,22 +21,19 @@ models:
   - sophos/sg-105
   - sophos/sg-105w
   second_source: https://openwrt.org/toh/hwdata/sophos/sophos_sg105w_rev_1
-- mark: '115'
-  name: SG 115
+- name: SG 115
   source: https://openwrt.org/toh/hwdata/sophos/sophos_sg_115_rev_1
   versions:
     source: https://openwrt.org/toh/hwdata/sophos/sophos_sg_115_rev_1
   aliases:
   - sophos/sg-115
-- mark: '125'
-  name: SG 125
+- name: SG 125
   source: https://openwrt.org/toh/hwdata/sophos/sophos_sg_125_rev_2
   versions:
     source: https://openwrt.org/toh/hwdata/sophos/sophos_sg_125_rev_2
   aliases:
   - sophos/sg-125
-- mark: 135w
-  name: SG 135w
+- name: SG 135w
   source: https://openwrt.org/toh/hwdata/sophos/sophos_sg_135w_rev_2
   versions:
     source: https://openwrt.org/toh/hwdata/sophos/sophos_sg_135w_rev_2

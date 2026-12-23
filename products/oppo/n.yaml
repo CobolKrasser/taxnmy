@@ -14,40 +14,35 @@ aliases:
 - oppo/n1w
 - oppo/n3
 models:
-- mark: N1
-  name: N1
+- name: N1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/n1
-- mark: N1 mimi
-  name: N1 mimi
+- name: N1 mimi
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/n1-mimi
-- mark: N1T
-  name: N1T
+- name: N1T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/n1t
-- mark: N1W
-  name: N1W
+- name: N1W
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/n1w
-- mark: N3
-  name: N3
+- name: N3
   source: https://wiki.lineageos.org/devices/n3/
   versions:
     assumed: true

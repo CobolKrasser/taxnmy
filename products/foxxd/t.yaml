@@ -11,24 +11,21 @@ aliases:
 - foxxd/t8pro
 - foxxd/t8
 models:
-- mark: T8Plus
-  name: T8Plus
+- name: T8Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - foxxd/t8plus
-- mark: T8Pro
-  name: T8Pro
+- name: T8Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - foxxd/t8pro
-- mark: T8
-  name: T8
+- name: T8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

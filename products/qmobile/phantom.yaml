@@ -10,16 +10,14 @@ aliases:
 - qmobile/phantom-p1
 - qmobile/phantom-p1-pro
 models:
-- mark: P1
-  name: Phantom_P1
+- name: Phantom_P1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/phantom-p1
-- mark: P1_Pro
-  name: Phantom_P1_Pro
+- name: Phantom_P1_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

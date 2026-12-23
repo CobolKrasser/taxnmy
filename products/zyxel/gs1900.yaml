@@ -14,24 +14,21 @@ aliases:
 - zyxel/gs1900-hpv2
 - zyxel/gs1900-hpv2-firmware
 models:
-- mark: 24HPv2
-  name: GS1900-24HPv2
+- name: GS1900-24HPv2
   source: https://www.cve.org/CVERecord?id=CVE-2026-7273
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-7273
   aliases:
   - zyxel/gs1900-24hpv2
   - zyxel/gs1900-24hpv2-firmware
-- mark: 48HPv2
-  name: GS1900-48HPv2
+- name: GS1900-48HPv2
   source: https://www.cve.org/CVERecord?id=CVE-2026-107441
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-107441
   aliases:
   - zyxel/gs1900-48hpv2
   - zyxel/gs1900-48hpv2-firmware
-- mark: HPv2
-  name: GS1900-HPv2
+- name: GS1900-HPv2
   source: https://www.cve.org/CVERecord?id=CVE-2026-107441
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-107441

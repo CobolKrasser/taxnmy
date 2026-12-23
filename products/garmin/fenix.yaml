@@ -71,8 +71,7 @@ aliases:
 - garmin/fenix-6x-sapphire
 - garmin/fenix-8-pro-microled
 models:
-- mark: '3'
-  name: fēnix 3
+- name: fēnix 3
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -80,16 +79,14 @@ models:
   aliases:
   - garmin/fenix-3
   - garmin/fenix-3-tactix-bravo-quatix-3
-- mark: 3 HR
-  name: fēnix 3 HR
+- name: fēnix 3 HR
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-3-hr
-- mark: '5'
-  name: fēnix 5
+- name: fēnix 5
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -97,32 +94,28 @@ models:
   aliases:
   - garmin/fenix-5
   - garmin/fenix-5-quatix-5
-- mark: 5 Plus
-  name: fēnix 5 Plus
+- name: fēnix 5 Plus
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-5-plus
-- mark: 5S
-  name: fēnix 5S
+- name: fēnix 5S
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-5s
-- mark: 5S Plus
-  name: fēnix 5S Plus
+- name: fēnix 5S Plus
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-5s-plus
-- mark: 5X
-  name: fēnix 5X
+- name: fēnix 5X
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -130,16 +123,14 @@ models:
   aliases:
   - garmin/fenix-5x
   - garmin/fenix-5x-tactix-charlie
-- mark: 5X Plus
-  name: fēnix 5X Plus
+- name: fēnix 5X Plus
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-5x-plus
-- mark: '6'
-  name: fēnix 6
+- name: fēnix 6
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -149,8 +140,7 @@ models:
   - garmin/fenix-6-6-solar-6-dual-power
   - garmin/fenix-6-solar
   - garmin/fenix-6-dual-power
-- mark: 6 Pro
-  name: fēnix 6 Pro
+- name: fēnix 6 Pro
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -161,8 +151,7 @@ models:
   - garmin/fenix-6-pro-solar
   - garmin/fenix-6-pro-dual-power
   - garmin/fenix-6-sapphire
-- mark: 6S
-  name: fēnix 6S
+- name: fēnix 6S
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -172,8 +161,7 @@ models:
   - garmin/fenix-6s-6s-solar-6s-dual-power
   - garmin/fenix-6s-solar
   - garmin/fenix-6s-dual-power
-- mark: 6S Pro
-  name: fēnix 6S Pro
+- name: fēnix 6S Pro
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -184,8 +172,7 @@ models:
   - garmin/fenix-6s-pro-solar
   - garmin/fenix-6s-pro-dual-power
   - garmin/fenix-6s-sapphire
-- mark: 6X Pro
-  name: fēnix 6X Pro
+- name: fēnix 6X Pro
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -194,8 +181,7 @@ models:
   - garmin/fenix-6x-pro
   - garmin/fenix-6x-pro-solar
   - garmin/fenix-6x-sapphire
-- mark: '7'
-  name: fēnix 7
+- name: fēnix 7
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -203,32 +189,28 @@ models:
   aliases:
   - garmin/fenix-7
   - garmin/fenix-7-quatix-7
-- mark: 7 Pro
-  name: fēnix 7 Pro
+- name: fēnix 7 Pro
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-7-pro
-- mark: 7S
-  name: fēnix 7S
+- name: fēnix 7S
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-7s
-- mark: 7S Pro
-  name: fēnix 7S Pro
+- name: fēnix 7S Pro
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-7s-pro
-- mark: 7X
-  name: fēnix 7X
+- name: fēnix 7X
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -237,24 +219,21 @@ models:
   - garmin/fenix-7x
   - garmin/fenix-7x-tactix-7-quatix-7x-solar-enduro-2
   - garmin/fenix-7x-tactix-7-quatix-7x-solar-endurotm-2
-- mark: 7X Pro
-  name: fēnix 7X Pro
+- name: fēnix 7X Pro
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-7x-pro
-- mark: 8 43mm
-  name: fēnix 8 43mm
+- name: fēnix 8 43mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-8-43mm
-- mark: 8 47mm
-  name: fēnix 8 47mm
+- name: fēnix 8 47mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -263,8 +242,7 @@ models:
   - garmin/fenix-8-47mm
   - garmin/fenix-8-47mm-51mm-tactix-8-47mm-51mm-quatix-8-47mm-51mm
   - garmin/fenix-8-51mm
-- mark: 8 Pro 47mm
-  name: fēnix 8 Pro 47mm
+- name: fēnix 8 Pro 47mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -274,16 +252,14 @@ models:
   - garmin/fenix-8-pro-47mm-51mm-microled-quatix-8-pro-47mm-51mm
   - garmin/fenix-8-pro-51mm
   - garmin/fenix-8-pro-microled
-- mark: 8 Solar 47mm
-  name: fēnix 8 Solar 47mm
+- name: fēnix 8 Solar 47mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-8-solar-47mm
-- mark: 8 Solar 51mm
-  name: fēnix 8 Solar 51mm
+- name: fēnix 8 Solar 51mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -291,16 +267,14 @@ models:
   aliases:
   - garmin/fenix-8-solar-51mm
   - garmin/fenix-8-solar-51mm-tactix-8-solar-51mm
-- mark: 9 43mm
-  name: fēnix 9 43mm
+- name: fēnix 9 43mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-9-43mm
-- mark: 9 47mm
-  name: fēnix 9 47mm
+- name: fēnix 9 47mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -309,56 +283,49 @@ models:
   - garmin/fenix-9-47mm
   - garmin/fenix-9-47mm-51mm
   - garmin/fenix-9-51mm
-- mark: 9 Pro 43mm
-  name: fēnix 9 Pro 43mm
+- name: fēnix 9 Pro 43mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-9-pro-43mm
-- mark: 9 Pro 47mm
-  name: fēnix 9 Pro 47mm
+- name: fēnix 9 Pro 47mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-9-pro-47mm
-- mark: 9 Pro 51mm
-  name: fēnix 9 Pro 51mm
+- name: fēnix 9 Pro 51mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-9-pro-51mm
-- mark: 9 Pro Solar 47mm
-  name: fēnix 9 Pro Solar 47mm
+- name: fēnix 9 Pro Solar 47mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-9-pro-solar-47mm
-- mark: 9 Pro Solar 51mm
-  name: fēnix 9 Pro Solar 51mm
+- name: fēnix 9 Pro Solar 51mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-9-pro-solar-51mm
-- mark: Chronos
-  name: fēnix Chronos
+- name: fēnix Chronos
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/fenix-chronos
-- mark: E
-  name: fēnix E
+- name: fēnix E
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true

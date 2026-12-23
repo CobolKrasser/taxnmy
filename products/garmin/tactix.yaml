@@ -18,8 +18,7 @@ aliases:
 - garmin/tactix-delta-solar
 - garmin/tactix-delta-solar-ballistics-edition
 models:
-- mark: '7'
-  name: tactix 7
+- name: tactix 7
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -27,8 +26,7 @@ models:
   aliases:
   - garmin/tactix-7
   - garmin/tactix-7-amoled-edition
-- mark: 8 47mm
-  name: tactix 8 47mm
+- name: tactix 8 47mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -37,24 +35,21 @@ models:
   - garmin/tactix-8-47mm
   - garmin/tactix-8-51mm
   - garmin/tactix-8-solar-51mm
-- mark: Bravo
-  name: tactix Bravo
+- name: tactix Bravo
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/tactix-bravo
-- mark: Charlie
-  name: tactix Charlie
+- name: tactix Charlie
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/tactix-charlie
-- mark: Delta Sapphire
-  name: tactix Delta Sapphire
+- name: tactix Delta Sapphire
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true

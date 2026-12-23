@@ -12,32 +12,28 @@ aliases:
 - starlight/alpha-300
 - starlight/alpha-400
 models:
-- mark: '100'
-  name: Alpha 100
+- name: Alpha 100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - starlight/alpha-100
-- mark: '200'
-  name: Alpha 200
+- name: Alpha 200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - starlight/alpha-200
-- mark: '300'
-  name: Alpha_300
+- name: Alpha_300
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - starlight/alpha-300
-- mark: '400'
-  name: Alpha_400
+- name: Alpha_400
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

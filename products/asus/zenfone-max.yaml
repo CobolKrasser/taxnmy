@@ -15,16 +15,14 @@ aliases:
 - asus/zenfone-max-m1-zb556kl-zenfone-max-m1-m2-m3-zb555kl
 - asus/zenfone-max-m2-zb633kl-ww-max-m2-zb632kl-in
 models:
-- mark: M1
-  name: Zenfone Max M1
+- name: Zenfone Max M1
   source: https://wiki.lineageos.org/devices/X00P/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/X00P/
   aliases:
   - asus/zenfone-max-m1
-- mark: M2
-  name: Zenfone Max M2
+- name: Zenfone Max M2
   source: https://wiki.lineageos.org/devices/X01AD/
   versions:
     assumed: true
@@ -33,24 +31,21 @@ models:
   - asus/zenfone-max-m2
   - asus/zenfone-max-m2-zb633kl-ww-max-m2-zb632kl-in
   second_source: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Shot (ZB634KL)
-  name: ZenFone Max Shot (ZB634KL)
+- name: ZenFone Max Shot (ZB634KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-max-shot-zb634kl
-- mark: (ZC550KL)
-  name: ZenFone Max (ZC550KL)
+- name: ZenFone Max (ZC550KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-max-zc550kl
-- mark: M1 (ZB556KL) / ZenFone Max M1/M2/M3 (ZB555KL)
-  name: ZenFone Max M1 (ZB556KL) / ZenFone Max M1/M2/M3 (ZB555KL)
+- name: ZenFone Max M1 (ZB556KL) / ZenFone Max M1/M2/M3 (ZB555KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

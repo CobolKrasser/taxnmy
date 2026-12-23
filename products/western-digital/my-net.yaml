@@ -10,8 +10,7 @@ aliases:
 - western-digital/my-net-n600
 - western-digital/my-net-n750
 models:
-- mark: N600
-  name: My Net N600
+- name: My Net N600
   source: https://openwrt.org/toh/western_digital/n600
   versions:
     source: https://openwrt.org/toh/western_digital/n600
@@ -22,8 +21,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:wdc:my_net_n600&resultsPerPage=1
   aliases:
   - western-digital/my-net-n600
-- mark: N750
-  name: My Net N750
+- name: My Net N750
   source: https://openwrt.org/toh/western_digital/my_net_n750
   versions:
     source: https://openwrt.org/toh/western_digital/my_net_n750

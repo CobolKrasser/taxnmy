@@ -10,16 +10,14 @@ aliases:
 - maxwest/infinity-f65
 - maxwest/infinity-f67
 models:
-- mark: F65
-  name: INFINITY F65
+- name: INFINITY F65
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - maxwest/infinity-f65
-- mark: F67
-  name: INFINITY F67
+- name: INFINITY F67
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

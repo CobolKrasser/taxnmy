@@ -14,40 +14,35 @@ aliases:
 - estar/mid7399
 - estar/mid7399-ww
 models:
-- mark: MID7399_BM
-  name: MID7399_BM
+- name: MID7399_BM
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - estar/mid7399-bm
-- mark: MID7399_HP
-  name: MID7399_HP
+- name: MID7399_HP
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - estar/mid7399-hp
-- mark: MID7399_SD
-  name: MID7399_SD
+- name: MID7399_SD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - estar/mid7399-sd
-- mark: MID1020L
-  name: MID1020L
+- name: MID1020L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - estar/mid1020l
-- mark: MID7399
-  name: MID7399
+- name: MID7399
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

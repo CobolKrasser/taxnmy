@@ -11,16 +11,14 @@ aliases:
 - tuya/ts1101-dimmer-module-1ch
 - tuya/ts1101-dimmer-module-2ch
 models:
-- mark: dimmer_module_1ch
-  name: TS1101_dimmer_module_1ch
+- name: TS1101_dimmer_module_1ch
   source: https://www.zigbee2mqtt.io/devices/TS1101_dimmer_module_1ch.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS1101_dimmer_module_1ch.html
   aliases:
   - tuya/ts1101-dimmer-module-1ch
-- mark: dimmer_module_2ch
-  name: TS1101_dimmer_module_2ch
+- name: TS1101_dimmer_module_2ch
   source: https://www.zigbee2mqtt.io/devices/TS1101_dimmer_module_2ch.html
   versions:
     assumed: true

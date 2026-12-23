@@ -11,24 +11,21 @@ aliases:
 - yezz/liv-3s
 - yezz/liv1
 models:
-- mark: 1S
-  name: LIV 1S
+- name: LIV 1S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - yezz/liv-1s
-- mark: 3S
-  name: LIV_3S
+- name: LIV_3S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - yezz/liv-3s
-- mark: LIV1
-  name: LIV1
+- name: LIV1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

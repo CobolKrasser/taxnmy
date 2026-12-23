@@ -12,32 +12,28 @@ aliases:
 - orbic/r667l5u-vzw
 - orbic/r370h
 models:
-- mark: R4S14_VZW
-  name: R4S14_VZW
+- name: R4S14_VZW
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orbic/r4s14-vzw
-- mark: R4S14V_Visible
-  name: R4S14V_Visible
+- name: R4S14V_Visible
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orbic/r4s14v-visible
-- mark: R667L5U_VZW
-  name: R667L5U_VZW
+- name: R667L5U_VZW
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orbic/r667l5u-vzw
-- mark: R370H
-  name: R370H
+- name: R370H
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

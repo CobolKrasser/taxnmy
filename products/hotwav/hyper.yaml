@@ -14,48 +14,42 @@ aliases:
 - hotwav/hyper-8-ultra
 - hotwav/hyper-8e
 models:
-- mark: '7'
-  name: Hyper 7
+- name: Hyper 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/hyper-7
-- mark: 7 Pro
-  name: Hyper 7 Pro
+- name: Hyper 7 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/hyper-7-pro
-- mark: 7S
-  name: Hyper 7S
+- name: Hyper 7S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/hyper-7s
-- mark: 8 Pro
-  name: Hyper 8 Pro
+- name: Hyper 8 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/hyper-8-pro
-- mark: 8 Ultra
-  name: Hyper 8 Ultra
+- name: Hyper 8 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/hyper-8-ultra
-- mark: 8E
-  name: Hyper 8E
+- name: Hyper 8E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -14,16 +14,14 @@ aliases:
 - orange/dive72
 - orange/dive-50-dual
 models:
-- mark: '30'
-  name: Dive 30
+- name: Dive 30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orange/dive-30
-- mark: '50'
-  name: Dive 50
+- name: Dive 50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -31,24 +29,21 @@ models:
   aliases:
   - orange/dive-50
   - orange/dive-50-dual
-- mark: '70'
-  name: Dive_70
+- name: Dive_70
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orange/dive-70
-- mark: '71'
-  name: Dive 71
+- name: Dive 71
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orange/dive-71
-- mark: Dive72
-  name: Dive72
+- name: Dive72
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

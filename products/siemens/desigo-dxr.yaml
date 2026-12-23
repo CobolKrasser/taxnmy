@@ -9,8 +9,7 @@ aliases:
 - siemens/desigo-dxr2
 - siemens/desigo-dxr3
 models:
-- mark: DXR2
-  name: Desigo DXR2
+- name: Desigo DXR2
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -19,8 +18,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:desigo_dxr2&resultsPerPage=1
   aliases:
   - siemens/desigo-dxr2
-- mark: DXR3
-  name: Desigo DXR3
+- name: Desigo DXR3
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

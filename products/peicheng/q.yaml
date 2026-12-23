@@ -14,48 +14,42 @@ aliases:
 - peicheng/q1
 - peicheng/q8
 models:
-- mark: Q10_Pro
-  name: Q10_Pro
+- name: Q10_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - peicheng/q10-pro
-- mark: Q11_Pro
-  name: Q11_Pro
+- name: Q11_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - peicheng/q11-pro
-- mark: Q8PRO
-  name: Q8PRO
+- name: Q8PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - peicheng/q8pro
-- mark: Q8S_Pro
-  name: Q8S_Pro
+- name: Q8S_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - peicheng/q8s-pro
-- mark: Q1
-  name: Q1
+- name: Q1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - peicheng/q1
-- mark: Q8
-  name: Q8
+- name: Q8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

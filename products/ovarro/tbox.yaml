@@ -15,8 +15,7 @@ aliases:
 - ovarro/tboxlt2-all-models
 - ovarro/tbox-tg2-all-models
 models:
-- mark: LT2
-  name: TBox LT2
+- name: TBox LT2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -26,8 +25,7 @@ models:
   aliases:
   - ovarro/tbox-lt2
   - ovarro/tboxlt2-all-models
-- mark: MS-CPU32
-  name: TBox MS-CPU32
+- name: TBox MS-CPU32
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -39,8 +37,7 @@ models:
   aliases:
   - ovarro/tbox-ms-cpu32
   - ovarro/tbox-ms-cpu32-s2
-- mark: RM2
-  name: TBox RM2
+- name: TBox RM2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -50,8 +47,7 @@ models:
   aliases:
   - ovarro/tbox-rm2
   - ovarro/tbox-rm2-all-models
-- mark: TG2
-  name: TBox TG2
+- name: TBox TG2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

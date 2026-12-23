@@ -13,40 +13,35 @@ aliases:
 - blackview/fort-200
 - blackview/fort-5
 models:
-- mark: '1'
-  name: FORT 1
+- name: FORT 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/fort-1
-- mark: '100'
-  name: FORT 100
+- name: FORT 100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/fort-100
-- mark: '2'
-  name: FORT 2
+- name: FORT 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/fort-2
-- mark: '200'
-  name: FORT 200
+- name: FORT 200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/fort-200
-- mark: '5'
-  name: FORT 5
+- name: FORT 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

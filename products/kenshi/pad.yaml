@@ -11,24 +11,21 @@ aliases:
 - kenshi/pad-lite-e58
 - kenshi/pad-plus-e113
 models:
-- mark: Lite_E48
-  name: Pad_Lite_E48
+- name: Pad_Lite_E48
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kenshi/pad-lite-e48
-- mark: Lite_E58
-  name: Pad_Lite_E58
+- name: Pad_Lite_E58
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kenshi/pad-lite-e58
-- mark: Plus_E113
-  name: Pad_Plus_E113
+- name: Pad_Plus_E113
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

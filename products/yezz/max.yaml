@@ -15,56 +15,49 @@ aliases:
 - yezz/max2-plus
 - yezz/max3
 models:
-- mark: 2_Ultra
-  name: MAX_2_Ultra
+- name: MAX_2_Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - yezz/max-2-ultra
-- mark: 3 PLUS
-  name: MAX 3 PLUS
+- name: MAX 3 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - yezz/max-3-plus
-- mark: 3 ULTRA
-  name: MAX 3 ULTRA
+- name: MAX 3 ULTRA
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - yezz/max-3-ultra
-- mark: MAX1
-  name: MAX1
+- name: MAX1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - yezz/max1
-- mark: MAX2
-  name: MAX2
+- name: MAX2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - yezz/max2
-- mark: MAX2 PLUS
-  name: MAX2 PLUS
+- name: MAX2 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - yezz/max2-plus
-- mark: MAX3
-  name: MAX3
+- name: MAX3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

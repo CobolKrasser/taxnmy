@@ -13,8 +13,7 @@ aliases:
 - sick/fx0-gpnt00010
 - sick/fx0-gpnt00010-flexisoft-pnet-gw-c
 models:
-- mark: GPNT00000
-  name: FX0-GPNT00000
+- name: FX0-GPNT00000
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json
@@ -32,8 +31,7 @@ models:
   - sick/fx0-gpnt00000-flexisoft-pnet-gatew
   - sick/fx0-gpnt00010
   - sick/fx0-gpnt00010-flexisoft-pnet-gw-c
-- mark: GPNT00030
-  name: FX0-GPNT00030
+- name: FX0-GPNT00030
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json

@@ -11,24 +11,21 @@ aliases:
 - qmobile/noir-a6
 - qmobile/noir-s9
 models:
-- mark: A3
-  name: NOIR A3
+- name: NOIR A3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/noir-a3
-- mark: A6
-  name: NOIR A6
+- name: NOIR A6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/noir-a6
-- mark: S9
-  name: Noir S9
+- name: Noir S9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

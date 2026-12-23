@@ -11,24 +11,21 @@ aliases:
 - archos/diamond-plus
 - archos/diamond-s
 models:
-- mark: 2 plus
-  name: Diamond 2 plus
+- name: Diamond 2 plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - archos/diamond-2-plus
-- mark: Plus
-  name: Diamond Plus
+- name: Diamond Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - archos/diamond-plus
-- mark: S
-  name: Diamond S
+- name: Diamond S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

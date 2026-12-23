@@ -16,36 +16,31 @@ aliases:
 - meinberg/lantime-m600
 - meinberg/lantime-m900
 models:
-- mark: M100
-  name: LANTIME M100
+- name: LANTIME M100
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - meinberg/lantime-m100
-- mark: M200
-  name: LANTIME M200
+- name: LANTIME M200
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - meinberg/lantime-m200
-- mark: M300
-  name: LANTIME M300
+- name: LANTIME M300
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - meinberg/lantime-m300
-- mark: M400
-  name: LANTIME M400
+- name: LANTIME M400
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - meinberg/lantime-m400
-- mark: M600
-  name: LANTIME M600
+- name: LANTIME M600
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -54,8 +49,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:meinberg:lantime_m600&resultsPerPage=1
   aliases:
   - meinberg/lantime-m600
-- mark: M900
-  name: LANTIME M900
+- name: LANTIME M900
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

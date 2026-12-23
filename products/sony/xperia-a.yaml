@@ -10,22 +10,19 @@ aliases:
 - sony/xperia-a2
 - sony/xperia-a4
 models:
-- mark: 1st gen
-  name: Xperia A (1st gen)
+- name: Xperia A (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: A2
-  name: Xperia A2
+- name: Xperia A2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-a2
-- mark: A4
-  name: Xperia A4
+- name: Xperia A4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

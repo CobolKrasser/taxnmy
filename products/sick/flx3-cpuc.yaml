@@ -10,8 +10,7 @@ aliases:
 - sick/flx3-cpuc2
 - sick/flx3-cpuc200
 models:
-- mark: CPUC1
-  name: FLX3-CPUC1
+- name: FLX3-CPUC1
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json
@@ -23,8 +22,7 @@ models:
   aliases:
   - sick/flx3-cpuc1
   - sick/flx3-cpuc2
-- mark: CPUC200
-  name: FLX3-CPUC200
+- name: FLX3-CPUC200
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json

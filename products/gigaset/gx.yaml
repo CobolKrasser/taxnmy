@@ -16,64 +16,56 @@ aliases:
 - gigaset/gx50
 - gigaset/gx6
 models:
-- mark: GX30 EP
-  name: GX30 EP
+- name: GX30 EP
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gigaset/gx30-ep
-- mark: GX4 PRO
-  name: GX4 PRO
+- name: GX4 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gigaset/gx4-pro
-- mark: GX50 EP
-  name: GX50 EP
+- name: GX50 EP
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gigaset/gx50-ep
-- mark: GX6 PRO
-  name: GX6 PRO
+- name: GX6 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gigaset/gx6-pro
-- mark: GX30
-  name: GX30
+- name: GX30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gigaset/gx30
-- mark: GX4
-  name: GX4
+- name: GX4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gigaset/gx4
-- mark: GX50
-  name: GX50
+- name: GX50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gigaset/gx50
-- mark: GX6
-  name: GX6
+- name: GX6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -14,40 +14,35 @@ aliases:
 - oscal/s80
 - oscal/s80-ru
 models:
-- mark: S60Pro
-  name: S60Pro
+- name: S60Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/s60pro
-- mark: S70 Pro
-  name: S70 Pro
+- name: S70 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/s70-pro
-- mark: S60
-  name: S60
+- name: S60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/s60
-- mark: S70
-  name: S70
+- name: S70
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/s70
-- mark: S80
-  name: S80
+- name: S80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

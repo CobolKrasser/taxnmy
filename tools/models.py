@@ -2,17 +2,18 @@
 """The models of a product (TP3): how a model is designated, how a name is looked up, and how loose product
 files become the models of one product without losing an identifier, an alias or a source.
 
-A model is designated by the key of its product and the key part of its mark, joined by a slash:
+A model is designated by the key of its product and the key part of its name, joined by a slash:
 
-    mozilla/firefox/android          the model Android of mozilla/firefox
-    mozilla/firefox/android@130.0    one version of that model
+    apple/iphone/16-pro                  the model iPhone 16 Pro of apple/iphone
+    mozilla/firefox/for-android@130.0    one version of the model Firefox for Android of mozilla/firefox
 
-The key part of the mark follows the writing rule for a product part (README). An earlier key of a model
-stands in the `aliases` of its product and in the `aliases` of the model: a lookup of that key finds the
+The key part of the name follows the writing rule for a product part (README), so without the brand at its start
+(step 6). The product part of the key falls away at its start too, where a dash follows it. An earlier key of a
+model stands in the `aliases` of its product and in the `aliases` of the model: a lookup of that key finds the
 product and the model.
 
 A part of a product, a piece that is updated with it, is designated by the key of the product and the key part of
-its name, joined by `#`:
+its name, without the brand at its start, joined by `#`:
 
     sap/netweaver#message-server     the part Message Server of sap/netweaver
 
@@ -25,8 +26,8 @@ Usage:
     python tools/models.py variant PLAN [--write] [--root ROOT]
     python tools/models.py fills [--root ROOT]               the lookup of every fill tool, per earlier key
 
-PLAN is a CSV file with a semicolon and the header `key;product;mark`: per loose product file the key of the
-product it becomes a model of, and the mark of that model as the publisher writes it. With the columns
+PLAN is a CSV file with a semicolon and the header `key;product`: per loose product file the key of the
+product it becomes a model of. The name of the model is the name in the loose file. With the columns
 `product_key` and `product_name` instead of `product`, a product that has no file yet is made with that name, and
 the sources of its models as its sources. A code at two or more models of one product goes to the product. Without --write the
 conversion is only counted. With --write the product files are rewritten and the loose files removed. The
@@ -53,20 +54,23 @@ import keyrule  # noqa: E402
 REPO = Path(__file__).resolve().parent.parent
 
 
-def part(mark: str) -> str:
-    """The key part of a mark: the writing rule for a product part, without step 6."""
-    return keyrule.product_part(str(mark))
+def model_part(key: str, name: str) -> str:
+    """The key part of the name of a model of the product `key`: the writing rule for a product part, without the
+    brand at its start (step 6), and then without the product part of the key where a dash follows it."""
+    brand, _, product = key.partition("/")
+    return keyrule.without_publisher(keyrule.product_part(str(name), brand), product)
 
 
-def address(key: str, mark: str, version: str | None = None) -> str:
+def address(key: str, name: str, version: str | None = None) -> str:
     """The address of a model: brand/product/model, with @version when one is given."""
-    out = f"{key}/{part(mark)}"
+    out = f"{key}/{model_part(key, name)}"
     return out + ("@" + keyrule.version_part(version) if version else "")
 
 
 def part_address(key: str, name: str) -> str:
-    """The address of a part: brand/product#part."""
-    return f"{key}#{part(name)}"
+    """The address of a part: brand/product#part, with the part as `part_key` writes it, so without the brand at the
+    start of its name. The product part stays: a part has the same key part at every product that holds it."""
+    return f"{key}#{part_key(key, name).partition('/')[2]}"
 
 
 def part_key(key: str, name: str) -> str:
@@ -108,7 +112,7 @@ def split(name: str) -> tuple[str, str, str]:
 @dataclass(frozen=True)
 class Hit:
     product: str  # the key of the product
-    model: str = ""  # the mark of the model, or '' for the product itself
+    model: str = ""  # the name of the model, or '' for the product itself
     version: str = ""
     part: str = ""  # the name of the part, or ''
 
@@ -122,7 +126,7 @@ class Index:
 
     def __init__(self, products: list[dict]):
         self.names: dict[str, Hit] = {}
-        self.models: dict[tuple[str, str], str] = {}  # (product key, model part) -> mark
+        self.models: dict[tuple[str, str], str] = {}  # (product key, model part) -> name
         self.parts: dict[str, list[Hit]] = {}  # the name of a part as a key, or an earlier key of it -> each product with it
         self.part_at: dict[str, str] = {}  # the address of a part -> its name as a key
         for data in products:
@@ -132,13 +136,13 @@ class Index:
             self.names.setdefault(key, Hit(key))
             owner = {}
             for model in data.get("models") or []:
-                mark = str(model.get("mark", ""))
+                name = str(model.get("name", ""))
                 try:
-                    self.models.setdefault((key, part(mark)), mark)
+                    self.models.setdefault((key, model_part(key, name)), name)
                 except keyrule.KeyRuleError:
                     continue
                 for alias in model.get("aliases") or []:
-                    owner.setdefault(alias, mark)
+                    owner.setdefault(alias, name)
             for alias in data.get("aliases") or []:
                 self.names.setdefault(alias, Hit(key, owner.get(alias, "")))
             for piece in data.get("parts") or []:
@@ -171,8 +175,8 @@ class Index:
         """Where a key, an alias or a model address leads (with its version), or None. A part is found with `find`."""
         product, model, version = split(name)
         if model:
-            mark = self.models.get((product, model))
-            return Hit(product, mark, version) if mark is not None and product in self.names else None
+            found = self.models.get((product, model))
+            return Hit(product, found, version) if found is not None and product in self.names else None
         hit = self.names.get(product)
         return Hit(hit.product, hit.model, version) if hit else None
 
@@ -190,13 +194,13 @@ class ConvertError(Exception):
     pass
 
 
-def model_of(loose: dict, mark: str) -> dict:
-    """The model a loose product file becomes: its mark, its name, and every field it carried. Its key and
+def model_of(loose: dict) -> dict:
+    """The model a loose product file becomes: its name, and every field it carried. Its key and
     its aliases become the aliases of the model."""
     for field in NOT_AT_A_MODEL:
         if loose.get(field):
             raise ConvertError(f"{loose['key']}: carries `{field}`; a model has none")
-    model = {"mark": mark, "name": loose["name"]}
+    model = {"name": loose["name"]}
     for field, value in loose.items():
         if field not in OWN and value not in (None, []):
             model[field] = value
@@ -208,21 +212,22 @@ def model_of(loose: dict, mark: str) -> dict:
     return model
 
 
-def merge(product: dict, loose: list[tuple[dict, str]]) -> dict:
-    """The product with the loose files as its models. Models it already has stay; a mark it has is refused."""
+def merge(product: dict, loose: list[dict]) -> dict:
+    """The product with the loose files as its models. Models it already has stay; an address it has is refused."""
     out = dict(product)
     models = [dict(m) for m in product.get("models") or []]
-    marks = {part(m["mark"]) for m in models}
+    parts = {model_part(product["key"], m["name"]) for m in models}
     aliases = list(product.get("aliases") or [])
-    for data, mark in loose:
+    for data in loose:
         for field in SAME:
             if data.get(field) != product.get(field):
                 raise ConvertError(f"{data['key']}: {field} {data.get(field)!r} is not that of {product['key']} "
                                    f"({product.get(field)!r})")
-        if part(mark) in marks:
-            raise ConvertError(f"{data['key']}: mark {mark!r} is already a model of {product['key']}")
-        marks.add(part(mark))
-        model = model_of(data, mark)
+        own = model_part(product["key"], data["name"])
+        if own in parts:
+            raise ConvertError(f"{data['key']}: {product['key']}/{own} ({data['name']!r}) is already a model of {product['key']}")
+        parts.add(own)
+        model = model_of(data)
         models.append(model)
         aliases += [a for a in model["aliases"] if a not in aliases]
     if len(models) < 2:
@@ -356,14 +361,14 @@ def children(root: Path, moved: dict[str, str], products: dict[str, dict]) -> in
     return changed
 
 
-def read_plan(path: Path) -> dict[str, list[tuple[str, str]]]:
-    """product key -> [(loose key, mark)], in the order of the plan. The key of the product stands in the column
+def read_plan(path: Path) -> dict[str, list[str]]:
+    """product key -> [loose key], in the order of the plan. The key of the product stands in the column
     `product` or `product_key`."""
     out: dict = {}
     with path.open(encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f, delimiter=";"):
             product = (row.get("product_key") or row["product"]).strip()
-            out.setdefault(product, []).append((row["key"].strip(), row["mark"].strip()))
+            out.setdefault(product, []).append(row["key"].strip())
     return out
 
 
@@ -378,7 +383,7 @@ def read_names(path: Path) -> dict[str, str]:
     return out
 
 
-def convert(root: Path, plan: dict[str, list[tuple[str, str]]], write: bool = False,
+def convert(root: Path, plan: dict[str, list[str]], write: bool = False,
             names: dict[str, str] | None = None) -> list[dict]:
     """Convert per the plan; one report row per product. A product that has no file yet is made when `names`
     gives its name. A product that names a loose file as its parent gets the key of the product that file goes to.
@@ -391,20 +396,20 @@ def convert(root: Path, plan: dict[str, list[tuple[str, str]]], write: bool = Fa
 
     rows, writes, gone_keys = [], {}, []
     for key, items in plan.items():
-        loose = [(read(k), mark) for k, mark in items]
+        loose = [read(k) for k in items]
         made = not (root / "products" / f"{key}.yaml").is_file() and key in (names or {})
-        product = new_product(key, names[key], [d for d, _ in loose]) if made else read(key)
-        if any(d["key"] == key for d, _ in loose):
+        product = new_product(key, names[key], loose) if made else read(key)
+        if any(d["key"] == key for d in loose):
             raise ConvertError(f"{key}: a product is no model of itself")
         after = merge(product, loose)
-        gone = lost([product] + [d for d, _ in loose], after)
+        gone = lost([product, *loose], after)
         if any(gone.values()):
             raise ConvertError(f"{key}: the conversion would lose {gone}")
         rows.append({"product": key, "new": int(made), "models": len(after["models"]),
                      **{f"lost_{k}": v for k, v in gone.items()}})
         writes[key] = after
-        gone_keys += [d["key"] for d, _ in loose]
-    children(root, {k: key for key, items in plan.items() for k, _ in items}, writes)
+        gone_keys += [d["key"] for d in loose]
+    children(root, {k: key for key, items in plan.items() for k in items}, writes)
     if write:
         for key, after in writes.items():
             (root / "products" / f"{key}.yaml").parent.mkdir(parents=True, exist_ok=True)
@@ -417,7 +422,7 @@ def convert(root: Path, plan: dict[str, list[tuple[str, str]]], write: bool = Fa
 class Variant:
     """A model that is a variant of another model: it leaves its product, and its keys become aliases of that
     model. The plan is a CSV file with a semicolon and the header `key;product;basis`, and optionally `into`: an
-    earlier key of the model, its product, the mark of the model it is a variant of, and the product of that model
+    earlier key of the model, its product, the name of the model it is a variant of, and the product of that model
     when it is another one. Its identifiers go with it (a code stands once in a product, TK4). Its pages go to the
     free page field of that model; a page that finds no free field goes to the `alias_sources` of that model, as the
     source of the earlier key in the plan, and is reported. Versions and other fields (its lifecycle) that differ are
@@ -438,11 +443,11 @@ class Variant:
         raise ConvertError(f"{key}: no model of {data['key']} has this key")
 
     @staticmethod
-    def basis(data: dict, mark: str) -> dict:
+    def basis(data: dict, name: str) -> dict:
         for m in data.get("models") or []:
-            if part(m["mark"]) == part(mark):
+            if model_part(data["key"], m["name"]) == model_part(data["key"], name):
                 return m
-        raise ConvertError(f"{data['key']}: no model {mark!r}")
+        raise ConvertError(f"{data['key']}: no model {name!r}")
 
 
 def make_variant(products: dict[str, dict], key: str, product: str, basis: str, into: str | None = None) -> dict:
@@ -488,7 +493,7 @@ def make_variant(products: dict[str, dict], key: str, product: str, basis: str, 
     if model.get("versions") and model["versions"] != target.get("versions"):
         left["versions"] = model["versions"]
     def rest(m):
-        return {f: v for f, v in m.items() if f not in ("mark", "name", "aliases", "alias_sources", "identifiers", *URLS, "versions")}
+        return {f: v for f, v in m.items() if f not in ("name", "aliases", "alias_sources", "identifiers", *URLS, "versions")}
     life = rest(model)
     if life != rest(target):
         left["lifecycle"] = life
@@ -535,7 +540,7 @@ def earlier_keys(root: Path) -> list[tuple[str, str, str, str]]:
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
         for model in data.get("models") or []:
             for alias in model.get("aliases") or []:
-                out.append((alias, data["key"], data["publisher"], str(model.get("name") or model["mark"])))
+                out.append((alias, data["key"], data["publisher"], str(model["name"])))
         for piece in data.get("parts") or []:
             for key in keys_of_parts({"key": data["key"], "parts": [piece]}):
                 out.append((key, data["key"], data["publisher"], str(piece["name"])))

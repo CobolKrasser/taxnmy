@@ -12,32 +12,28 @@ aliases:
 - philips/xenium-s566
 - philips/xenium-v377
 models:
-- mark: S266
-  name: Xenium S266
+- name: Xenium S266
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philips/xenium-s266
-- mark: S386
-  name: Xenium S386
+- name: Xenium S386
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philips/xenium-s386
-- mark: S566
-  name: Xenium S566
+- name: Xenium S566
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philips/xenium-s566
-- mark: V377
-  name: Xenium V377
+- name: Xenium V377
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

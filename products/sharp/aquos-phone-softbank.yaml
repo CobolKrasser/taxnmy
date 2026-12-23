@@ -13,16 +13,14 @@ aliases:
 - sharp/aquos-phone-softbank-104sh
 - sharp/aquos-phone-softbank-102sh-ii
 models:
-- mark: 006SH
-  name: AQUOS PHONE SoftBank 006SH
+- name: AQUOS PHONE SoftBank 006SH
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-phone-softbank-006sh
-- mark: 102SH
-  name: AQUOS PHONE SoftBank 102SH
+- name: AQUOS PHONE SoftBank 102SH
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -30,16 +28,14 @@ models:
   aliases:
   - sharp/aquos-phone-softbank-102sh
   - sharp/aquos-phone-softbank-102sh-ii
-- mark: 103SH
-  name: AQUOS PHONE SoftBank 103SH
+- name: AQUOS PHONE SoftBank 103SH
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-phone-softbank-103sh
-- mark: 104SH
-  name: AQUOS PHONE SoftBank 104SH
+- name: AQUOS PHONE SoftBank 104SH
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

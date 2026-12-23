@@ -36,8 +36,7 @@ aliases:
 - lenovo/thinkstation-pgx
 - lenovo/thinkstation-px
 models:
-- mark: M70A
-  name: ThinkStation M70A
+- name: ThinkStation M70A
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationM70A.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationM70A.BIOS.firmware
@@ -46,16 +45,14 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationM70A.BIOS.firmware
   aliases:
   - lenovo/thinkstation-m70a
-- mark: P2 Tower
-  name: ThinkStation P2 Tower
+- name: ThinkStation P2 Tower
   source: https://fwupd.org/lvfs/devices/com.lenovo.P2Tower_P3Tower.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.P2Tower_P3Tower.BIOS.firmware
   aliases:
   - lenovo/thinkstation-p2-tower
   - lenovo/thinkstation-p3-tower
-- mark: P3 Ultra SFF G2
-  name: ThinkStation P3 Ultra SFF G2
+- name: ThinkStation P3 Ultra SFF G2
   source: https://fwupd.org/lvfs/devices/com.lenovo.P3UltraSFFG2.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.P3UltraSFFG2.BIOS.firmware
@@ -66,8 +63,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.P3UltraSFFG2.ME.firmware
   aliases:
   - lenovo/thinkstation-p3-ultra-sff-g2
-- mark: P320
-  name: ThinkStation P320
+- name: ThinkStation P320
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP320.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP320.firmware
@@ -78,8 +74,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p320&resultsPerPage=1
   aliases:
   - lenovo/thinkstation-p320
-- mark: P330
-  name: ThinkStation P330
+- name: ThinkStation P330
   source: https://fwupd.org/lvfs/devices/com.lenovo.P330.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.P330.BIOS.firmware
@@ -90,8 +85,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p330&resultsPerPage=1
   aliases:
   - lenovo/thinkstation-p330
-- mark: P340
-  name: ThinkStation P340
+- name: ThinkStation P340
   source: https://fwupd.org/lvfs/devices/com.lenovo.P340.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.P340.BIOS.firmware
@@ -104,8 +98,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p340&resultsPerPage=1
   aliases:
   - lenovo/thinkstation-p340
-- mark: P350
-  name: ThinkStation P350
+- name: ThinkStation P350
   source: https://fwupd.org/lvfs/devices/com.lenovo.P350.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.P350.BIOS.firmware
@@ -120,8 +113,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p350&resultsPerPage=1
   aliases:
   - lenovo/thinkstation-p350
-- mark: P360
-  name: ThinkStation P360
+- name: ThinkStation P360
   source: https://fwupd.org/lvfs/devices/com.lenovo.P360.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.P360.BIOS.firmware
@@ -137,8 +129,7 @@ models:
   aliases:
   - lenovo/thinkstation-p360
   - lenovo/p360-workstation-thinkstation-bios
-- mark: P360Ultra
-  name: ThinkStation P360Ultra
+- name: ThinkStation P360Ultra
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStation.P360Ultra.System.Firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStation.P360Ultra.System.Firmware
@@ -149,8 +140,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p360_ultra&resultsPerPage=1
   aliases:
   - lenovo/thinkstation-p360ultra
-- mark: P3Tower
-  name: ThinkStation P3Tower
+- name: ThinkStation P3Tower
   source: https://fwupd.org/lvfs/devices/com.lenovo.P3Tower.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.P3Tower.BIOS.firmware
@@ -159,8 +149,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.P3Tower.ME.firmware
   aliases:
   - lenovo/thinkstation-p3tower
-- mark: P3Ultra
-  name: ThinkStation P3Ultra
+- name: ThinkStation P3Ultra
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStation.P3Ultra.System.Firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStation.P3Ultra.System.Firmware
@@ -169,8 +158,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStation.P3Ultra.System.Firmware
   aliases:
   - lenovo/thinkstation-p3ultra
-- mark: P4
-  name: Thinkstation P4
+- name: Thinkstation P4
   source: https://fwupd.org/lvfs/devices/com.lenovo.Thinkstation.P4.System.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.Thinkstation.P4.System.firmware
@@ -181,8 +169,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.Thinkstation.P4.TPM.firmware
   aliases:
   - lenovo/thinkstation-p4
-- mark: P5
-  name: ThinkStation P5
+- name: ThinkStation P5
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP5.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP5.firmware
@@ -191,8 +178,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP5.firmware
   aliases:
   - lenovo/thinkstation-p5
-- mark: P5 Gen2
-  name: ThinkStation P5 Gen2
+- name: ThinkStation P5 Gen2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP5Gen2.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP5Gen2.firmware
@@ -203,8 +189,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.P5Gen2.TPM.firmware
   aliases:
   - lenovo/thinkstation-p5-gen2
-- mark: P520
-  name: ThinkStation P520
+- name: ThinkStation P520
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP520_P520c.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP520_P520c.firmware
@@ -216,8 +201,7 @@ models:
   aliases:
   - lenovo/thinkstation-p520
   - lenovo/thinkstation-p520c
-- mark: P620
-  name: ThinkStation P620
+- name: ThinkStation P620
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStation.P620.Bios10.Firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStation.P620.Bios10.Firmware
@@ -228,8 +212,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p620&resultsPerPage=1
   aliases:
   - lenovo/thinkstation-p620
-- mark: P7
-  name: ThinkStation P7
+- name: ThinkStation P7
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP7.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP7.firmware
@@ -238,8 +221,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP7.firmware
   aliases:
   - lenovo/thinkstation-p7
-- mark: P720
-  name: ThinkStation P720
+- name: ThinkStation P720
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP720.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP720.firmware
@@ -250,8 +232,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p720&resultsPerPage=1
   aliases:
   - lenovo/thinkstation-p720
-- mark: P8
-  name: ThinkStation P8
+- name: ThinkStation P8
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStation.P8.Bios20.Firmware
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStation.P8.TPM.firmware
   versions:
@@ -264,8 +245,7 @@ models:
   aliases:
   - lenovo/thinkstation-p8
   - lenovo/thinkstation-p8-tpm-15-25-19744-0-r1
-- mark: P920
-  name: ThinkStation P920
+- name: ThinkStation P920
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP920.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkStationP920.firmware
@@ -276,16 +256,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkstation_p920&resultsPerPage=1
   aliases:
   - lenovo/thinkstation-p920
-- mark: P920 Rack
-  name: ThinkStation P920 Rack
+- name: ThinkStation P920 Rack
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinkstation-p920-rack
   - lenovo/p920-rack-workstation-thinkstation-xcc
-- mark: PGX
-  name: ThinkStation PGX
+- name: ThinkStation PGX
   source: https://fwupd.org/lvfs/devices/com.lenovo.PGX.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.PGX.BIOS.firmware
@@ -294,8 +272,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.PGX.BIOS.firmware
   aliases:
   - lenovo/thinkstation-pgx
-- mark: PX
-  name: Thinkstation PX
+- name: Thinkstation PX
   source: https://fwupd.org/lvfs/devices/com.lenovo.Thinkstation.PX.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.Thinkstation.PX.firmware

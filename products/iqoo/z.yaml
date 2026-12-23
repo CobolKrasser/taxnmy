@@ -66,8 +66,7 @@ aliases:
 - iqoo/z11x
 - iqoo/z9-lite
 models:
-- mark: Z10 Turbo Pro
-  name: Z10 Turbo Pro
+- name: Z10 Turbo Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -76,8 +75,7 @@ models:
   - iqoo/z10-turbo-pro
   - vivo/iqoo-z10-turbo-pro
   - iqoo/iqoo-z10-turbo-pro
-- mark: Z10x
-  name: Z10x
+- name: Z10x
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -86,8 +84,7 @@ models:
   - iqoo/z10x
   - vivo/iqoo-z10x
   - iqoo/iqoo-z10x
-- mark: Z5
-  name: Z5
+- name: Z5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -96,8 +93,7 @@ models:
   - iqoo/z5
   - vivo/iqoo-z5
   - iqoo/iqoo-z5
-- mark: Z5 6000mAh
-  name: Z5 6000mAh
+- name: Z5 6000mAh
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -106,8 +102,7 @@ models:
   - iqoo/z5-6000mah
   - vivo/iqoo-z5-6000mah
   - iqoo/iqoo-z5-6000mah
-- mark: Z6
-  name: Z6
+- name: Z6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -116,8 +111,7 @@ models:
   - iqoo/z6
   - vivo/iqoo-z6
   - iqoo/iqoo-z6
-- mark: Z6 Pro
-  name: Z6 Pro
+- name: Z6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -126,8 +120,7 @@ models:
   - iqoo/z6-pro
   - vivo/iqoo-z6-pro
   - iqoo/iqoo-z6-pro
-- mark: Z6x
-  name: Z6x
+- name: Z6x
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -136,8 +129,7 @@ models:
   - iqoo/z6x
   - vivo/iqoo-z6x
   - iqoo/iqoo-z6x
-- mark: Z7
-  name: Z7
+- name: Z7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -146,8 +138,7 @@ models:
   - iqoo/z7
   - vivo/iqoo-z7
   - iqoo/iqoo-z7
-- mark: Z7i
-  name: Z7i
+- name: Z7i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -156,8 +147,7 @@ models:
   - iqoo/z7i
   - vivo/iqoo-z7i
   - iqoo/iqoo-z7i
-- mark: Z7x
-  name: Z7x
+- name: Z7x
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -166,8 +156,7 @@ models:
   - iqoo/z7x
   - vivo/iqoo-z7x
   - iqoo/iqoo-z7x
-- mark: Z7x (m)
-  name: Z7x (m)
+- name: Z7x (m)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -176,8 +165,7 @@ models:
   - iqoo/z7x-m
   - vivo/iqoo-z7x-m
   - iqoo/iqoo-z7x-m
-- mark: Z8
-  name: Z8
+- name: Z8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -186,8 +174,7 @@ models:
   - iqoo/z8
   - vivo/iqoo-z8
   - iqoo/iqoo-z8
-- mark: Z8x
-  name: Z8x
+- name: Z8x
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -196,8 +183,7 @@ models:
   - iqoo/z8x
   - vivo/iqoo-z8x
   - iqoo/iqoo-z8x
-- mark: Z9
-  name: Z9
+- name: Z9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -206,8 +192,7 @@ models:
   - iqoo/z9
   - vivo/iqoo-z9
   - iqoo/iqoo-z9
-- mark: Z9 Turbo
-  name: Z9 Turbo
+- name: Z9 Turbo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -216,8 +201,7 @@ models:
   - iqoo/z9-turbo
   - vivo/iqoo-z9-turbo
   - iqoo/iqoo-z9-turbo
-- mark: Z9 Turbo+
-  name: Z9 Turbo+
+- name: Z9 Turbo+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -226,72 +210,63 @@ models:
   - iqoo/z9-turbo-plus
   - vivo/iqoo-z9-turbo-plus
   - iqoo/iqoo-z9-turbo-plus
-- mark: Z10 Lite
-  name: Z10 Lite
+- name: Z10 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/z10-lite
-- mark: Z10 Turbo
-  name: Z10 Turbo
+- name: Z10 Turbo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/z10-turbo
-- mark: Z10 Turbo+
-  name: Z10 Turbo+
+- name: Z10 Turbo+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/z10-turbo-plus
-- mark: Z11
-  name: Z11
+- name: Z11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/z11
-- mark: Z11 Turbo
-  name: Z11 Turbo
+- name: Z11 Turbo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/z11-turbo
-- mark: Z11i
-  name: Z11i
+- name: Z11i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/z11i
-- mark: Z11S
-  name: Z11S
+- name: Z11S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/z11s
-- mark: Z11x
-  name: Z11x
+- name: Z11x
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/z11x
-- mark: Z9 Lite
-  name: Z9 Lite
+- name: Z9 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

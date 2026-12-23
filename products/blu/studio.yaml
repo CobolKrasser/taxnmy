@@ -45,16 +45,14 @@ aliases:
 - blu/studio-view-xl
 - blu/studio-x5-max
 models:
-- mark: 5.5 HD
-  name: Studio 5.5 HD
+- name: Studio 5.5 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-5-5-hd
-- mark: C HD
-  name: Studio C HD
+- name: Studio C HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -64,8 +62,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:bluproducts:studio_c_hd&resultsPerPage=1
   aliases:
   - blu/studio-c-hd
-- mark: G
-  name: STUDIO G
+- name: STUDIO G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -75,24 +72,21 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:bluproducts:studio_g&resultsPerPage=1
   aliases:
   - blu/studio-g
-- mark: G HD
-  name: STUDIO G HD
+- name: STUDIO G HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-g-hd
-- mark: G Mini
-  name: Studio G Mini
+- name: Studio G Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-g-mini
-- mark: G PLUS
-  name: STUDIO G PLUS
+- name: STUDIO G PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -102,152 +96,133 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:bluproducts:studio_g_plus&resultsPerPage=1
   aliases:
   - blu/studio-g-plus
-- mark: G PLUS HD
-  name: STUDIO G PLUS HD
+- name: STUDIO G PLUS HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-g-plus-hd
-- mark: G2 HD
-  name: Studio G2 HD
+- name: Studio G2 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-g2-hd
-- mark: G3
-  name: Studio G3
+- name: Studio G3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-g3
-- mark: G4
-  name: Studio G4
+- name: Studio G4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-g4
-- mark: J1
-  name: Studio J1
+- name: Studio J1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-j1
-- mark: J2
-  name: Studio J2
+- name: Studio J2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-j2
-- mark: J5
-  name: Studio J5
+- name: Studio J5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-j5
-- mark: J8
-  name: Studio J8
+- name: Studio J8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-j8
-- mark: J8M
-  name: Studio_J8M
+- name: Studio_J8M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-j8m
-- mark: M HD
-  name: STUDIO M HD
+- name: STUDIO M HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-m-hd
-- mark: M4 PLUS
-  name: STUDIO M4 PLUS
+- name: STUDIO M4 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-m4-plus
-- mark: M6
-  name: Studio M6
+- name: Studio M6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-m6
-- mark: MAX
-  name: STUDIO MAX
+- name: STUDIO MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-max
-- mark: Mega
-  name: Studio Mega
+- name: Studio Mega
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-mega
-- mark: One
-  name: Studio One
+- name: Studio One
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-one
-- mark: ONE PLUS
-  name: STUDIO ONE PLUS
+- name: STUDIO ONE PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-one-plus
-- mark: Pro
-  name: Studio Pro
+- name: Studio Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-pro
-- mark: TOUCH
-  name: STUDIO TOUCH
+- name: STUDIO TOUCH
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-touch
-- mark: View
-  name: Studio View
+- name: Studio View
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -255,88 +230,77 @@ models:
   aliases:
   - blu/studio-view
   - blu/studio-view-xl
-- mark: X Mini
-  name: Studio X Mini
+- name: Studio X Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-x-mini
-- mark: X10
-  name: Studio X10
+- name: Studio X10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-x10
-- mark: X10 2022
-  name: Studio X10 2022
+- name: Studio X10 2022
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-x10-2022
-- mark: X10+
-  name: Studio X10+
+- name: Studio X10+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-x10-plus
-- mark: X10L
-  name: Studio X10L
+- name: Studio X10L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-x10l
-- mark: X10L 2022
-  name: Studio X10L 2022
+- name: Studio X10L 2022
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-x10l-2022
-- mark: X12
-  name: Studio X12
+- name: Studio X12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-x12
-- mark: X5
-  name: Studio X5
+- name: Studio X5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-x5
-- mark: X8 HD
-  name: Studio X8 HD
+- name: Studio X8 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-x8-hd
-- mark: XL_2
-  name: Studio_XL_2
+- name: Studio_XL_2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-xl-2
-- mark: X5 Max
-  name: Studio X5 Max
+- name: Studio X5 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

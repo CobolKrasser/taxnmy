@@ -15,8 +15,7 @@ aliases:
 - zte/kpn-smart-400
 - kpn/kpn-smart-400
 models:
-- mark: '200'
-  name: Smart 200
+- name: Smart 200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -25,8 +24,7 @@ models:
   - kpn/smart-200
   - zte/kpn-smart-200
   - kpn/kpn-smart-200
-- mark: '400'
-  name: Smart 400
+- name: Smart 400
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -10,22 +10,19 @@ aliases:
 - safaricom/neon-ray-2
 - safaricom/neon-ray-pro
 models:
-- mark: 1st gen
-  name: NEON RAY (1st gen)
+- name: NEON RAY (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: NEON RAY 2
+- name: NEON RAY 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - safaricom/neon-ray-2
-- mark: PRO
-  name: NEON_RAY_PRO
+- name: NEON_RAY_PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

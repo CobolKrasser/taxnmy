@@ -16,16 +16,14 @@ aliases:
 - htc/nexus-9-lte
 - htc/nexus-9
 models:
-- mark: Wi-Fi
-  name: Nexus 9 (Wi-Fi)
+- name: Nexus 9 (Wi-Fi)
   source: https://wiki.lineageos.org/devices/flounder/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/flounder/
   aliases:
   - google/nexus-9-wi-fi
-- mark: LTE
-  name: Nexus 9 (LTE)
+- name: Nexus 9 (LTE)
   source: https://wiki.lineageos.org/devices/flounder_lte/
   aliases:
   - google/nexus-9-lte

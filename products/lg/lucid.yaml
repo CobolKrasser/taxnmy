@@ -10,22 +10,19 @@ aliases:
 - lg/lucid-2
 - lg/lucid-3
 models:
-- mark: 1st gen
-  name: Lucid (1st gen)
+- name: Lucid (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Lucid 2
+- name: Lucid 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/lucid-2
-- mark: '3'
-  name: Lucid 3
+- name: Lucid 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

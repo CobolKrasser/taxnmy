@@ -11,30 +11,26 @@ aliases:
 - neffos/y5l
 - neffos/y5s
 models:
-- mark: 1st gen
-  name: Y5 (1st gen)
+- name: Y5 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Y5i
-  name: Y5i
+- name: Y5i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - neffos/y5i
-- mark: Y5L
-  name: Y5L
+- name: Y5L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - neffos/y5l
-- mark: Y5s
-  name: Y5s
+- name: Y5s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

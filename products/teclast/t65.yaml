@@ -19,14 +19,12 @@ aliases:
 - teclast/t65plus-eea
 - teclast/t65plus-row
 models:
-- mark: 1st gen
-  name: T65 (1st gen)
+- name: T65 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: T65Max
-  name: T65Max
+- name: T65Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -35,8 +33,7 @@ models:
   - teclast/t65max
   - teclast/t65max-eea
   - teclast/t65max-row
-- mark: T65Max_A
-  name: T65Max_A
+- name: T65Max_A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -45,8 +42,7 @@ models:
   - teclast/t65max-a
   - teclast/t65max-a-eea
   - teclast/t65max-a-row
-- mark: T65Plus
-  name: T65Plus
+- name: T65Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

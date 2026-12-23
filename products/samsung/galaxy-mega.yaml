@@ -14,8 +14,7 @@ aliases:
 - samsung/galaxy-mega-6-3
 - samsung/galaxy-mega-plus
 models:
-- mark: '2'
-  name: Galaxy Mega 2
+- name: Galaxy Mega 2
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -24,24 +23,21 @@ models:
   aliases:
   - samsung/galaxy-mega-2
   - samsung/galaxy-mega2
-- mark: '5.8'
-  name: Galaxy Mega 5.8
+- name: Galaxy Mega 5.8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-mega-5-8
-- mark: '6.3'
-  name: Galaxy Mega 6.3
+- name: Galaxy Mega 6.3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-mega-6-3
-- mark: Plus
-  name: Galaxy Mega Plus
+- name: Galaxy Mega Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

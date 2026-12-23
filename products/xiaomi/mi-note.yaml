@@ -15,14 +15,12 @@ aliases:
 - xiaomi/mi-note-pro
 - xiaomi/mi-note-10-pro
 models:
-- mark: 1st gen
-  name: Mi Note (1st gen)
+- name: Mi Note (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '10'
-  name: Mi Note 10
+- name: Mi Note 10
   source: https://wiki.lineageos.org/devices/tucana/variant1/
   versions:
     source: https://wiki.lineageos.org/devices/tucana/variant1/
@@ -30,16 +28,14 @@ models:
   - xiaomi/mi-note-10
   - xiaomi/mi-note-10-pro
   second_source: https://wiki.lineageos.org/devices/tucana/variant2/
-- mark: 10 Lite
-  name: Mi Note 10 Lite
+- name: Mi Note 10 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/mi-note-10-lite
-- mark: '2'
-  name: Mi Note 2
+- name: Mi Note 2
   source: https://wiki.lineageos.org/devices/scorpio/
   versions:
     source: https://wiki.lineageos.org/devices/scorpio/
@@ -49,16 +45,14 @@ models:
   aliases:
   - xiaomi/mi-note-2
   - xiaomi/mi-note2
-- mark: '3'
-  name: Mi Note 3
+- name: Mi Note 3
   source: https://wiki.lineageos.org/devices/jason/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/jason/
   aliases:
   - xiaomi/mi-note-3
-- mark: Pro
-  name: MI NOTE Pro
+- name: MI NOTE Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -11,30 +11,26 @@ aliases:
 - kyocera/basio-active3
 - kyocera/basio4
 models:
-- mark: 1st gen
-  name: BASIO (1st gen)
+- name: BASIO (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '3'
-  name: BASIO 3
+- name: BASIO 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/basio-3
-- mark: active3
-  name: BASIO active3
+- name: BASIO active3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/basio-active3
-- mark: BASIO4
-  name: BASIO4
+- name: BASIO4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -10,8 +10,7 @@ aliases:
 - lenovo/legion-go-s-8apu1
 - lenovo/legion-go-s-8arp1
 models:
-- mark: 8APU1
-  name: Legion Go S 8APU1
+- name: Legion Go S 8APU1
   source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8APU1.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8APU1.BIOS.firmware
@@ -20,8 +19,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8APU1.BIOS.firmware
   aliases:
   - lenovo/legion-go-s-8apu1
-- mark: 8ARP1
-  name: Legion Go S 8ARP1
+- name: Legion Go S 8ARP1
   source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8ARP1.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.LegionGoS8ARP1.BIOS.firmware

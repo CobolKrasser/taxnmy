@@ -10,16 +10,14 @@ aliases:
 - stylo/eclipse-plus-tab-10
 - stylo/eclipse-tab-8
 models:
-- mark: PLUS_TAB_10
-  name: ECLIPSE_PLUS_TAB_10
+- name: ECLIPSE_PLUS_TAB_10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - stylo/eclipse-plus-tab-10
-- mark: TAB_8
-  name: ECLIPSE_TAB_8
+- name: ECLIPSE_TAB_8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

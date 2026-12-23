@@ -14,48 +14,42 @@ aliases:
 - walton/gsmart5-0-4ktv
 - walton/gsmart5-0-4ktv-ff
 models:
-- mark: 2KTV
-  name: GSMART 2KTV
+- name: GSMART 2KTV
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/gsmart-2ktv
-- mark: 4KTV
-  name: GSMART 4KTV
+- name: GSMART 4KTV
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/gsmart-4ktv
-- mark: 4KTV FF
-  name: GSMART 4KTV FF
+- name: GSMART 4KTV FF
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/gsmart-4ktv-ff
-- mark: GSMART5.0 2KTV
-  name: GSMART5.0 2KTV
+- name: GSMART5.0 2KTV
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/gsmart5-0-2ktv
-- mark: GSMART5.0 4KTV
-  name: GSMART5.0 4KTV
+- name: GSMART5.0 4KTV
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/gsmart5-0-4ktv
-- mark: GSMART5.0 4KTV FF
-  name: GSMART5.0 4KTV FF
+- name: GSMART5.0 4KTV FF
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

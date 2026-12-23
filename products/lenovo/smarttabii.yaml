@@ -10,16 +10,14 @@ aliases:
 - lenovo/smarttabii10
 - lenovo/smarttabii7
 models:
-- mark: SmartTabII10
-  name: SmartTabII10
+- name: SmartTabII10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/smarttabii10
-- mark: SmartTabII7
-  name: SmartTabII7
+- name: SmartTabII7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

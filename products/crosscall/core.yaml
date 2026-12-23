@@ -21,104 +21,91 @@ aliases:
 - crosscall/core-z6-450
 - crosscall/core-m4-go
 models:
-- mark: M4
-  name: CORE-M4
+- name: CORE-M4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-m4
-- mark: M5
-  name: Core-M5
+- name: Core-M5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-m5
-- mark: M6
-  name: Core-M6
+- name: Core-M6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-m6
-- mark: T4
-  name: Core-T4
+- name: Core-T4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-t4
-- mark: T5
-  name: Core-T5
+- name: Core-T5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-t5
-- mark: X3
-  name: Core- X3
+- name: Core- X3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-x3
-- mark: X4
-  name: Core-X4
+- name: Core-X4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-x4
-- mark: X4 Neo
-  name: Core-X4 Neo
+- name: Core-X4 Neo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-x4-neo
-- mark: X5
-  name: Core-X5
+- name: Core-X5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-x5
-- mark: Z5
-  name: Core-Z5
+- name: Core-Z5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-z5
-- mark: Z5P
-  name: Core-Z5P
+- name: Core-Z5P
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-z5p
-- mark: Z6 450
-  name: Core-Z6 450
+- name: Core-Z6 450
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - crosscall/core-z6-450
-- mark: M4 GO
-  name: CORE-M4 GO
+- name: CORE-M4 GO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

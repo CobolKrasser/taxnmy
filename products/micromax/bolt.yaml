@@ -14,54 +14,47 @@ aliases:
 - micromax/bolt-selfie
 - micromax/bolt-supreme-4
 models:
-- mark: 1st gen
-  name: BOLT (1st gen)
+- name: BOLT (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Juice
-  name: Bolt Juice
+- name: Bolt Juice
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - micromax/bolt-juice
-- mark: Pace
-  name: Bolt Pace
+- name: Bolt Pace
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - micromax/bolt-pace
-- mark: Prime 3G
-  name: Bolt Prime 3G
+- name: Bolt Prime 3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - micromax/bolt-prime-3g
-- mark: Q3301
-  name: Bolt Q3301
+- name: Bolt Q3301
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - micromax/bolt-q3301
-- mark: Selfie
-  name: Bolt Selfie
+- name: Bolt Selfie
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - micromax/bolt-selfie
-- mark: Supreme 4
-  name: Bolt Supreme 4
+- name: Bolt Supreme 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

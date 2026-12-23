@@ -17,22 +17,19 @@ aliases:
 - ulefone/armor-pad-lite
 - ulefone/armor-pad-pro
 models:
-- mark: 1st gen
-  name: Armor Pad (1st gen)
+- name: Armor Pad (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Armor Pad 2
+- name: Armor Pad 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-pad-2
-- mark: 3 Pro
-  name: Armor Pad 3 Pro
+- name: Armor Pad 3 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -40,48 +37,42 @@ models:
   aliases:
   - ulefone/armor-pad-3-pro
   - ulefone/armorpad3pro-eea
-- mark: '4'
-  name: Armor Pad 4
+- name: Armor Pad 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-pad-4
-- mark: 4 Ultra
-  name: Armor Pad 4 Ultra
+- name: Armor Pad 4 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-pad-4-ultra
-- mark: 5 Pro
-  name: Armor Pad 5 Pro
+- name: Armor Pad 5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-pad-5-pro
-- mark: 5 Ultra
-  name: Armor Pad 5 Ultra
+- name: Armor Pad 5 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-pad-5-ultra
-- mark: Lite
-  name: Armor Pad Lite
+- name: Armor Pad Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-pad-lite
-- mark: Pro
-  name: Armor Pad Pro
+- name: Armor Pad Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

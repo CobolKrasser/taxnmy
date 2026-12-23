@@ -35,8 +35,7 @@ aliases:
 - huawei/p30-pro
 - huawei/p10-plus
 models:
-- mark: P10
-  name: P10
+- name: P10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -46,8 +45,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p10&resultsPerPage=1
   aliases:
   - huawei/p10
-- mark: P10 lite
-  name: P10 lite
+- name: P10 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -57,24 +55,21 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p10_lite&resultsPerPage=1
   aliases:
   - huawei/p10-lite
-- mark: P2
-  name: P2
+- name: P2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p2
-- mark: P2-0000
-  name: P2-0000
+- name: P2-0000
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p2-0000
-- mark: P2-6011
-  name: P2-6011
+- name: P2-6011
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -84,8 +79,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p2-6011&resultsPerPage=1
   aliases:
   - huawei/p2-6011
-- mark: P20
-  name: P20
+- name: P20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -95,8 +89,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p20&resultsPerPage=1
   aliases:
   - huawei/p20
-- mark: P20 Lite
-  name: P20 Lite
+- name: P20 Lite
   source: https://wiki.lineageos.org/devices/anne/
   versions:
     assumed: true
@@ -106,8 +99,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p20_lite&resultsPerPage=1
   aliases:
   - huawei/p20-lite
-- mark: P30
-  name: P30
+- name: P30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -117,32 +109,28 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p30&resultsPerPage=1
   aliases:
   - huawei/p30
-- mark: P30 lite
-  name: P30 lite
+- name: P30 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p30-lite
-- mark: P6
-  name: P6
+- name: P6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p6
-- mark: P6S
-  name: P6S
+- name: P6S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p6s
-- mark: P7
-  name: P7
+- name: P7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -152,24 +140,21 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p7&resultsPerPage=1
   aliases:
   - huawei/p7
-- mark: P7 mini
-  name: P7 mini
+- name: P7 mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p7-mini
-- mark: P8
-  name: P8
+- name: P8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p8
-- mark: P8 Lite
-  name: P8 Lite
+- name: P8 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -179,16 +164,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p8_lite&resultsPerPage=1
   aliases:
   - huawei/p8-lite
-- mark: P8 lite 2017
-  name: P8 lite 2017
+- name: P8 lite 2017
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p8-lite-2017
-- mark: P9
-  name: P9
+- name: P9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -198,8 +181,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p9&resultsPerPage=1
   aliases:
   - huawei/p9
-- mark: P9 lite
-  name: P9 lite
+- name: P9 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -209,40 +191,35 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p9_lite&resultsPerPage=1
   aliases:
   - huawei/p9-lite
-- mark: P9 lite mini
-  name: P9 lite mini
+- name: P9 lite mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p9-lite-mini
-- mark: P9 Lite PREMIUM
-  name: P9 Lite PREMIUM
+- name: P9 Lite PREMIUM
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p9-lite-premium
-- mark: P9 lite smart
-  name: P9 lite smart
+- name: P9 lite smart
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p9-lite-smart
-- mark: P9 Plus
-  name: P9 Plus
+- name: P9 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p9-plus
-- mark: P20 Pro
-  name: P20 Pro
+- name: P20 Pro
   source: https://wiki.lineageos.org/devices/charlotte/
   versions:
     assumed: true
@@ -253,8 +230,7 @@ models:
   aliases:
   - huawei/p20-pro
   - huawei/p20pro
-- mark: P30 Pro
-  name: P30 Pro
+- name: P30 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -264,8 +240,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p30_pro&resultsPerPage=1
   aliases:
   - huawei/p30-pro
-- mark: P10 Plus
-  name: P10 Plus
+- name: P10 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -21,68 +21,59 @@ aliases:
 - amd/versal-prime-series-adaptive-socs
 - amd/versal-rf-series-adaptive-socs
 models:
-- mark: AI Core Series
-  name: Versal AI Core Series
+- name: Versal AI Core Series
   source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   aliases:
   - amd/versal-ai-core-series
   - amd/versal-ai-core-series-adaptive-socs
-- mark: AI Edge Series
-  name: Versal AI Edge Series
+- name: Versal AI Edge Series
   source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   aliases:
   - amd/versal-ai-edge-series
   - amd/versal-ai-edge-series-adaptive-socs
-- mark: HBM Series
-  name: Versal HBM Series
+- name: Versal HBM Series
   source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   aliases:
   - amd/versal-hbm-series
   - amd/versal-hbm-series-adaptive-socs
-- mark: Premium Series
-  name: Versal Premium Series
+- name: Versal Premium Series
   source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   aliases:
   - amd/versal-premium-series
   - amd/versal-premium-series-adaptive-socs
-- mark: Premium Series Gen 2
-  name: Versal Premium Series Gen 2
+- name: Versal Premium Series Gen 2
   source: https://www.cve.org/CVERecord?id=CVE-2026-0482
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0482
-- mark: Prime Series
-  name: Versal Prime Series
+- name: Versal Prime Series
   source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   aliases:
   - amd/versal-prime-series
   - amd/versal-prime-series-adaptive-socs
-- mark: RF Series
-  name: Versal RF Series
+- name: Versal RF Series
   source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-0036
   aliases:
   - amd/versal-rf-series
   - amd/versal-rf-series-adaptive-socs
-- mark: AI Edge Series Gen 2
-  name: Versal AI Edge Series Gen 2
+- name: Versal AI Edge Series Gen 2
   source: https://www.cve.org/CVERecord?id=CVE-2026-0455
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0455
   aliases:
   - amd/versal-ai-edge-series-gen-2-adaptive-socs
-- mark: Prime Series Gen 2
-  name: Versal Prime Series Gen 2
+- name: Versal Prime Series Gen 2
   source: https://www.cve.org/CVERecord?id=CVE-2026-0455
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0455

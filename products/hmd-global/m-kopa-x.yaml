@@ -10,16 +10,14 @@ aliases:
 - hmd-global/m-kopa-x2
 - hmd-global/m-kopa-x20
 models:
-- mark: X2
-  name: M-KOPA X2
+- name: M-KOPA X2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hmd-global/m-kopa-x2
-- mark: X20
-  name: M-KOPA X20
+- name: M-KOPA X20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -29,13 +29,11 @@ aliases:
 - wacom/one-13
 - wacom-technology/one-13
 models:
-- mark: 1st gen
-  name: One (1st gen)
+- name: One (1st gen)
   source: https://fwupd.org/lvfs/devices/com.wacom.CTC4110WL.main.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.wacom.CTC4110WL.main.firmware
-- mark: '12'
-  name: One 12
+- name: One 12
   source: https://fwupd.org/lvfs/devices/com.wacom.titan.emr.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.wacom.titan.emr.firmware
@@ -45,8 +43,7 @@ models:
   aliases:
   - wacom/one-12
   - wacom-technology/one-12
-- mark: '13'
-  name: One 13
+- name: One 13
   source: https://fwupd.org/lvfs/devices/com.wacom.titan.wac.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.wacom.titan.wac.firmware

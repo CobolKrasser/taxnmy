@@ -14,48 +14,42 @@ aliases:
 - ipro/kylin40
 - ipro/kylin50i
 models:
-- mark: '5.0'
-  name: Kylin 5.0
+- name: Kylin 5.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ipro/kylin-5-0
-- mark: 5.0S
-  name: Kylin_5.0S
+- name: Kylin_5.0S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ipro/kylin-5-0s
-- mark: '5.5'
-  name: Kylin 5.5
+- name: Kylin 5.5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ipro/kylin-5-5
-- mark: 5.5S
-  name: Kylin 5.5S
+- name: Kylin 5.5S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ipro/kylin-5-5s
-- mark: KYLIN40
-  name: KYLIN40
+- name: KYLIN40
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ipro/kylin40
-- mark: Kylin50i
-  name: Kylin50i
+- name: Kylin50i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

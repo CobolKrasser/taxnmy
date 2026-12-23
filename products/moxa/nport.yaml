@@ -38,8 +38,7 @@ aliases:
 - moxa/nport-w2150a-w2250a-series
 - moxa/nport-6100-g2-6200-g2-series
 models:
-- mark: '5110'
-  name: NPort 5110
+- name: NPort 5110
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -48,8 +47,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_5110&resultsPerPage=1
   aliases:
   - moxa/nport-5110
-- mark: IA5450A
-  name: NPort IA5450A
+- name: NPort IA5450A
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -58,8 +56,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_ia5450a&resultsPerPage=1
   aliases:
   - moxa/nport-ia5450a
-- mark: P5150A
-  name: NPort P5150A
+- name: NPort P5150A
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -68,22 +65,19 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_p5150a&resultsPerPage=1
   aliases:
   - moxa/nport-p5150a
-- mark: 5150AI-M12 Series
-  name: NPort 5150AI-M12 Series
+- name: NPort 5150AI-M12 Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-5150ai-m12-series
-- mark: 5100A Series
-  name: NPort 5100A Series
+- name: NPort 5100A Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-5100a-series
-- mark: 5130/5150 Series
-  name: NPort 5130/5150 Series
+- name: NPort 5130/5150 Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -96,72 +90,62 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_5130&resultsPerPage=1
   - cpe: cpe:2.3:h:moxa:nport_5150
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_5150&resultsPerPage=1
-- mark: 5200 Series
-  name: NPort 5200 Series
+- name: NPort 5200 Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-5200-series
   - moxa/nport-5210-5230-and-5232
-- mark: 5200A Series
-  name: NPort 5200A Series
+- name: NPort 5200A Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-5200a-series
-- mark: 5250AI-M12 Series
-  name: NPort 5250AI-M12 Series
+- name: NPort 5250AI-M12 Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-5250ai-m12-series
-- mark: 5400 Series
-  name: NPort 5400 Series
+- name: NPort 5400 Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-5400-series
-- mark: 5450AI-M12 Series
-  name: NPort 5450AI-M12 Series
+- name: NPort 5450AI-M12 Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-5450ai-m12-series
-- mark: 5600-8-DTL Series
-  name: NPort 5600-8-DTL Series
+- name: NPort 5600-8-DTL Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-5600-8-dtl-series
-- mark: 5600 Series
-  name: NPort 5600 Series
+- name: NPort 5600 Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-5600-series
-- mark: 6000 Series
-  name: NPort 6000 series
+- name: NPort 6000 series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-6000-series
-- mark: IAW5000A-I/O Series
-  name: NPort IAW5000A-I/O Series
+- name: NPort IAW5000A-I/O Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-iaw5000a-i-o-series
-- mark: 5600-DT
-  name: NPort 5600-DT
+- name: NPort 5600-DT
   source: https://www.moxa.com/product/NPort_5600-8-DT.htm
   versions:
     source: https://www.moxa.com/product/NPort_5600-8-DT.htm
@@ -169,37 +153,32 @@ models:
   - moxa/nport-5600-dt-series
   - moxa/nport-5600-8-dt-series
   second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-- mark: 6000-G2
-  name: NPort 6000-G2
+- name: NPort 6000-G2
   source: https://www.moxa.com/en/support/product-support/security-advisory/mpsa-268270-cve-2026-10825-improper-validation-of-input-vulnerability-in-serial-device-servers
   versions:
     source: https://www.moxa.com/en/support/product-support/security-advisory/mpsa-268270-cve-2026-10825-improper-validation-of-input-vulnerability-in-serial-device-servers
   aliases:
   - moxa/nport-6000-g2-series
   - moxa/nport-6100-g2-6200-g2-series
-- mark: IA5000
-  name: NPort IA5000
+- name: NPort IA5000
   source: https://moxa.com.cn/Moxa/media/PDIM/S100000213/NPort%20IA5000%20Series_moxa-nport-ia5000-series-hardware-version-2.0-and-later-firmware-v2.1.rom_Software%20Release%20History.pdf
   versions:
     source: https://moxa.com.cn/Moxa/media/PDIM/S100000213/NPort%20IA5000%20Series_moxa-nport-ia5000-series-hardware-version-2.0-and-later-firmware-v2.1.rom_Software%20Release%20History.pdf
   aliases:
   - moxa/nport-ia5000-series
-- mark: IA5000-G2
-  name: NPort IA5000-G2
+- name: NPort IA5000-G2
   source: https://www.moxa.com/jp/products/industrial-edge-connectivity/serial-device-servers/industrial-device-servers/nport-ia5000-g2-series
   versions:
     source: https://www.moxa.com/jp/products/industrial-edge-connectivity/serial-device-servers/industrial-device-servers/nport-ia5000-g2-series
   aliases:
   - moxa/nport-ia5000-g2-series
-- mark: W2150A-W4/W2250A-W4
-  name: NPort W2150A-W4/W2250A-W4
+- name: NPort W2150A-W4/W2250A-W4
   source: https://www.cve.org/CVERecord?id=CVE-2026-10828
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10828
   aliases:
   - moxa/nport-w2150a-w4-w2250a-w4-series
-- mark: W2150A/W2250A
-  name: NPort W2150A/W2250A
+- name: NPort W2150A/W2250A
   source: https://www.cve.org/CVERecord?id=CVE-2024-1220
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-1220

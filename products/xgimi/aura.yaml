@@ -11,24 +11,21 @@ aliases:
 - xgimi/aura-3-max
 - xgimi/aura-3-pro
 models:
-- mark: 2 (New)
-  name: AURA 2 (New)
+- name: AURA 2 (New)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xgimi/aura-2-new
-- mark: 3 Max
-  name: AURA 3 Max
+- name: AURA 3 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xgimi/aura-3-max
-- mark: 3 Pro
-  name: AURA 3 Pro
+- name: AURA 3 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

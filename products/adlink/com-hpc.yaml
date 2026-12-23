@@ -11,8 +11,7 @@ aliases:
 - adlink/com-hpc-mmtl
 - adlink/com-hpc-mptl
 models:
-- mark: cRLS
-  name: COM-HPC-cRLS
+- name: COM-HPC-cRLS
   source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-cRLS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-cRLS.firmware
@@ -21,8 +20,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-cRLS.firmware
   aliases:
   - adlink/com-hpc-crls
-- mark: mMTL
-  name: COM-HPC-mMTL
+- name: COM-HPC-mMTL
   source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mMTL.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mMTL.firmware
@@ -31,8 +29,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mMTL.firmware
   aliases:
   - adlink/com-hpc-mmtl
-- mark: mPTL
-  name: COM-HPC-mPTL
+- name: COM-HPC-mPTL
   source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mPTL.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.adlinktech.COM-HPC-mPTL.firmware

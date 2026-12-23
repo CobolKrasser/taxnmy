@@ -11,24 +11,21 @@ aliases:
 - walton/zenx-2
 - walton/zenx-z3
 models:
-- mark: '1'
-  name: ZenX 1
+- name: ZenX 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/zenx-1
-- mark: '2'
-  name: zenx 2
+- name: zenx 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/zenx-2
-- mark: Z3
-  name: zenx Z3
+- name: zenx Z3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

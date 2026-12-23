@@ -13,43 +13,37 @@ aliases:
 - arm/cortex-x4
 - arm/cortex-x925
 models:
-- mark: X1
-  name: Cortex-X1
+- name: Cortex-X1
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/cortex-x1
-- mark: X1C
-  name: Cortex-X1C
+- name: Cortex-X1C
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/cortex-x1c
-- mark: X2
-  name: Cortex-X2
+- name: Cortex-X2
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/cortex-x2
-- mark: X3
-  name: Cortex-X3
+- name: Cortex-X3
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/cortex-x3
-- mark: X4
-  name: Cortex-X4
+- name: Cortex-X4
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/cortex-x4
-- mark: X925
-  name: Cortex-X925
+- name: Cortex-X925
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660

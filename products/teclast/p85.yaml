@@ -16,14 +16,12 @@ aliases:
 - teclast/p85pro-eea
 - teclast/p85pro-row
 models:
-- mark: 1st gen
-  name: P85 (1st gen)
+- name: P85 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: P85Kids
-  name: P85Kids
+- name: P85Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -31,8 +29,7 @@ models:
   aliases:
   - teclast/p85kids
   - teclast/p85kids-row
-- mark: P85Pro
-  name: P85Pro
+- name: P85Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -27,80 +27,70 @@ aliases:
 - lenovo/legion-9-16irx9-bios
 - lenovo/legion-y70
 models:
-- mark: 5 15AHP10
-  name: Legion 5 15AHP10
+- name: Legion 5 15AHP10
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/legion-5-15ahp10
   - lenovo/legion-5-15ahp10-bios
-- mark: 5 15AKP10
-  name: Legion 5 15AKP10
+- name: Legion 5 15AKP10
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/legion-5-15akp10
   - lenovo/legion-5-15akp10-bios
-- mark: 5 15APH9
-  name: Legion 5 15APH9
+- name: Legion 5 15APH9
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/legion-5-15aph9
   - lenovo/legion-5-15aph9-bios
-- mark: 5 15IAX10
-  name: Legion 5 15IAX10
+- name: Legion 5 15IAX10
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/legion-5-15iax10
   - lenovo/legion-5-15iax10-bios
-- mark: 5 15IRX10
-  name: Legion 5 15IRX10
+- name: Legion 5 15IRX10
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/legion-5-15irx10
   - lenovo/legion-5-15irx10-bios
-- mark: 5 15IRX9
-  name: Legion 5 15IRX9
+- name: Legion 5 15IRX9
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/legion-5-15irx9
   - lenovo/legion-5-15irx9-bios
-- mark: 7 16AGP11
-  name: Legion 7 16AGP11
+- name: Legion 7 16AGP11
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/legion-7-16agp11
   - lenovo/legion-7-16agp11-bios
-- mark: 7 16IAX10
-  name: Legion 7 16IAX10
+- name: Legion 7 16IAX10
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/legion-7-16iax10
   - lenovo/legion-7-16iax10-bios
-- mark: 9 16IRX9
-  name: Legion 9 16IRX9
+- name: Legion 9 16IRX9
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/legion-9-16irx9
   - lenovo/legion-9-16irx9-bios
-- mark: Y70
-  name: Legion Y70
+- name: Legion Y70
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

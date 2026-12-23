@@ -10,16 +10,14 @@ aliases:
 - elephone/p8-3d
 - elephone/p8-max
 models:
-- mark: 3D
-  name: P8 3D
+- name: P8 3D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elephone/p8-3d
-- mark: Max
-  name: P8 Max
+- name: P8 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

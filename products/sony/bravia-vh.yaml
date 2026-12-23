@@ -12,32 +12,28 @@ aliases:
 - sony/bravia-vh21
 - sony/bravia-vh22
 models:
-- mark: VH1
-  name: BRAVIA VH1
+- name: BRAVIA VH1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/bravia-vh1
-- mark: VH2
-  name: BRAVIA VH2
+- name: BRAVIA VH2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/bravia-vh2
-- mark: VH21
-  name: BRAVIA VH21
+- name: BRAVIA VH21
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/bravia-vh21
-- mark: VH22
-  name: BRAVIA VH22
+- name: BRAVIA VH22
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

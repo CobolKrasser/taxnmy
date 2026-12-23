@@ -10,16 +10,14 @@ aliases:
 - archos/qilive79
 - archos/qilive7v2
 models:
-- mark: Qilive79
-  name: Qilive79
+- name: Qilive79
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - archos/qilive79
-- mark: Qilive7V2
-  name: Qilive7V2
+- name: Qilive7V2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

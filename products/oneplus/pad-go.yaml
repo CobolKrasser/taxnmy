@@ -11,22 +11,19 @@ aliases:
 - oneplus/pad-go-2r
 - oneplus/pad-go-2r-lite-edition
 models:
-- mark: 1st gen
-  name: Pad Go (1st gen)
+- name: Pad Go (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Pad Go 2
+- name: Pad Go 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oneplus/pad-go-2
-- mark: 2r
-  name: Pad Go 2r
+- name: Pad Go 2r
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

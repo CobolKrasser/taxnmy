@@ -35,176 +35,154 @@ aliases:
 - vivo/s60t
 - vivo/s50t-series
 models:
-- mark: S1
-  name: S1
+- name: S1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s1
-- mark: S15 Pro
-  name: S15 Pro
+- name: S15 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s15-pro
-- mark: S15e
-  name: S15e
+- name: S15e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s15e
-- mark: S16
-  name: S16
+- name: S16
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s16
-- mark: S16 Pro
-  name: S16 Pro
+- name: S16 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s16-pro
-- mark: S16e
-  name: S16e
+- name: S16e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s16e
-- mark: S17
-  name: S17
+- name: S17
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s17
-- mark: S17 Pro
-  name: S17 Pro
+- name: S17 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s17-pro
-- mark: S17e
-  name: S17e
+- name: S17e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s17e
-- mark: S17t
-  name: S17t
+- name: S17t
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s17t
-- mark: S18
-  name: S18
+- name: S18
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s18
-- mark: S18 Pro
-  name: S18 Pro
+- name: S18 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s18-pro
-- mark: S18e
-  name: S18e
+- name: S18e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s18e
-- mark: S19
-  name: S19
+- name: S19
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s19
-- mark: S19 Pro
-  name: S19 Pro
+- name: S19 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s19-pro
-- mark: S2
-  name: S2
+- name: S2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s2
-- mark: S2 FE
-  name: S2 FE
+- name: S2 FE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s2-fe
-- mark: S20
-  name: S20
+- name: S20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s20
-- mark: S20 Pro
-  name: S20 Pro
+- name: S20 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s20-pro
-- mark: S30
-  name: S30
+- name: S30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s30
-- mark: S30 Pro mini
-  name: S30 Pro mini
+- name: S30 Pro mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s30-pro-mini
-- mark: S50
-  name: S50
+- name: S50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -213,24 +191,21 @@ models:
   - vivo/s50
   - vivo/s50t
   - vivo/s50t-series
-- mark: S50 Pro mini
-  name: S50 Pro mini
+- name: S50 Pro mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s50-pro-mini
-- mark: S60
-  name: S60
+- name: S60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/s60
-- mark: S60t
-  name: S60t
+- name: S60t
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

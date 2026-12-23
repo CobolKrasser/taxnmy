@@ -26,16 +26,14 @@ aliases:
 - vivo/t3-5g
 - vivo/t4-5g
 models:
-- mark: T1
-  name: T1
+- name: T1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t1
-- mark: T1x
-  name: T1x
+- name: T1x
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -43,48 +41,42 @@ models:
   aliases:
   - vivo/t1x
   - vivo/v2143
-- mark: T2
-  name: T2
+- name: T2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t2
-- mark: T3 Ultra
-  name: T3 Ultra
+- name: T3 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t3-ultra
-- mark: T4 Pro
-  name: T4 Pro
+- name: T4 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t4-pro
-- mark: T4 Ultra
-  name: T4 Ultra
+- name: T4 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t4-ultra
-- mark: T5
-  name: T5
+- name: T5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t5
-- mark: T5 Pro
-  name: T5 Pro
+- name: T5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -92,64 +84,56 @@ models:
   aliases:
   - vivo/t5-pro
   - vivo/t5-pro-5g
-- mark: T5e
-  name: T5e
+- name: T5e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t5e
-- mark: T5 Lite 44W 5G
-  name: T5 Lite 44W 5G
+- name: T5 Lite 44W 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t5-lite-44w-5g
-- mark: T1 Pro 5G
-  name: T1 Pro 5G
+- name: T1 Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t1-pro-5g
-- mark: T5x 5G
-  name: T5x 5G
+- name: T5x 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t5x-5g
-- mark: T2x 5G
-  name: T2x 5G
+- name: T2x 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t2x-5g
-- mark: T2 Pro 5G
-  name: T2 Pro 5G
+- name: T2 Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t2-pro-5g
-- mark: T3 5G
-  name: T3 5G
+- name: T3 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t3-5g
-- mark: T4 5G
-  name: T4 5G
+- name: T4 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

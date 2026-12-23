@@ -11,24 +11,21 @@ aliases:
 - vodafone/smart-tab-n8
 - vodafone/smart-tab-4g
 models:
-- mark: '4'
-  name: Smart Tab 4
+- name: Smart Tab 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vodafone/smart-tab-4
-- mark: N8
-  name: Smart Tab N8
+- name: Smart Tab N8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vodafone/smart-tab-n8
-- mark: Smart_Tab_4G
-  name: Smart_Tab_4G
+- name: Smart_Tab_4G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

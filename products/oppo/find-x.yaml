@@ -33,8 +33,7 @@ aliases:
 - oppo/find-x8s-plus
 - oppo/find-x2-neo-reno3-pro
 models:
-- mark: 1st gen
-  name: Find X (1st gen)
+- name: Find X (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -42,32 +41,28 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:oppo:oppo_find_x
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:oppo:oppo_find_x&resultsPerPage=1
-- mark: X10
-  name: Find X10
+- name: Find X10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x10
-- mark: X10 E
-  name: Find X10 E
+- name: Find X10 E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x10-e
-- mark: X10 Pro Max
-  name: Find X10 Pro Max
+- name: Find X10 Pro Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x10-pro-max
-- mark: X2
-  name: Find X2
+- name: Find X2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -78,16 +73,14 @@ models:
   aliases:
   - oppo/find-x2
   - oppo/find-x2-pro
-- mark: X2 Lite
-  name: Find X2 Lite
+- name: Find X2 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x2-lite
-- mark: X3 Pro
-  name: Find X3 Pro
+- name: Find X3 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -98,56 +91,49 @@ models:
   aliases:
   - oppo/find-x3-pro
   - oppo/cph2173
-- mark: X5
-  name: Find X5
+- name: Find X5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x5
-- mark: X5 Pro
-  name: Find X5 Pro
+- name: Find X5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x5-pro
-- mark: X6
-  name: Find X6
+- name: Find X6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x6
-- mark: X6 Pro
-  name: Find X6 Pro
+- name: Find X6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x6-pro
-- mark: X7
-  name: Find X7
+- name: Find X7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x7
-- mark: X7 Ultra
-  name: Find X7 Ultra
+- name: Find X7 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x7-ultra
-- mark: X8
-  name: Find X8
+- name: Find X8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -155,16 +141,14 @@ models:
   aliases:
   - oppo/find-x8
   - oppo/find-x8-pro
-- mark: X8 Ultra
-  name: Find X8 Ultra
+- name: Find X8 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x8-ultra
-- mark: X9
-  name: Find X9
+- name: Find X9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -172,32 +156,28 @@ models:
   aliases:
   - oppo/find-x9
   - oppo/find-x9-pro
-- mark: X9 Ultra
-  name: Find X9 Ultra
+- name: Find X9 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x9-ultra
-- mark: X9s
-  name: Find X9s
+- name: Find X9s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x9s
-- mark: X9s Pro
-  name: Find X9s Pro
+- name: Find X9s Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-x9s-pro
-- mark: X8s
-  name: Find X8s
+- name: Find X8s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -205,8 +185,7 @@ models:
   aliases:
   - oppo/find-x8s
   - oppo/find-x8s-plus
-- mark: Find X2 Neo/Reno3 Pro
-  name: Find X2 Neo/Reno3 Pro
+- name: Find X2 Neo/Reno3 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

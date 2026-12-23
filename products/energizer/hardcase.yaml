@@ -11,24 +11,21 @@ aliases:
 - energizer/hardcase-h621s
 - energizer/hardcaseh500s
 models:
-- mark: H620S
-  name: Hardcase H620S
+- name: Hardcase H620S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - energizer/hardcase-h620s
-- mark: H621S
-  name: Hardcase H621S
+- name: Hardcase H621S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - energizer/hardcase-h621s
-- mark: HARDCASEH500S
-  name: HARDCASEH500S
+- name: HARDCASEH500S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

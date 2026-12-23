@@ -41,8 +41,7 @@ aliases:
 - sharp/aquos-sense4-lite-sh-rm15
 - sharp/aquos-sense5g-sh-s50
 models:
-- mark: 1st gen
-  name: AQUOS sense (1st gen)
+- name: AQUOS sense (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -56,16 +55,14 @@ models:
   - sharp/aquos-sense-lite-sh-m05
   - sharp/aquos-sense-sh-01k
   - sharp/aquos-sense-shv40
-- mark: basic
-  name: AQUOS sense basic
+- name: AQUOS sense basic
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-sense-basic
-- mark: plus (SH-M07)
-  name: AQUOS sense plus (SH-M07)
+- name: AQUOS sense plus (SH-M07)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -75,24 +72,21 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sharp:aquos_sense_plus_sh-m07&resultsPerPage=1
   aliases:
   - sharp/aquos-sense-plus-sh-m07
-- mark: sense10
-  name: AQUOS sense10
+- name: AQUOS sense10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-sense10
-- mark: sense11
-  name: AQUOS sense11
+- name: AQUOS sense11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-sense11
-- mark: sense2
-  name: AQUOS sense2
+- name: AQUOS sense2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -107,8 +101,7 @@ models:
   - sharp/aquos-sense2-sh-01l
   - sharp/aquos-sense2-sh-m08
   - sharp/aquos-sense2-shv43
-- mark: sense3
-  name: AQUOS sense3
+- name: AQUOS sense3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -120,8 +113,7 @@ models:
   - sharp/aquos-sense3-sh-02m
   - sharp/aquos-sense3-sh-m12
   - sharp/aquos-sense3-shv45
-- mark: sense3 plus SH-M11
-  name: AQUOS sense3 plus SH-M11
+- name: AQUOS sense3 plus SH-M11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -130,16 +122,14 @@ models:
   - sharp/aquos-sense3-plus-sh-m11
   - sharp/aquos-sense3-plus-901sh
   - sharp/aquos-sense3-plus-sh-rm11
-- mark: sense4 plus
-  name: AQUOS sense4 plus
+- name: AQUOS sense4 plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-sense4-plus
-- mark: sense4 SH-41A
-  name: AQUOS sense4 SH-41A
+- name: AQUOS sense4 SH-41A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -149,8 +139,7 @@ models:
   - sharp/aquos-sense4-sh-m15
   - sharp/aquos-sense4-basic-a003sh
   - sharp/aquos-sense4-lite-sh-rm15
-- mark: sense5G
-  name: AQUOS sense5G
+- name: AQUOS sense5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -158,48 +147,42 @@ models:
   aliases:
   - sharp/aquos-sense5g
   - sharp/aquos-sense5g-sh-s50
-- mark: sense6
-  name: AQUOS sense6
+- name: AQUOS sense6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-sense6
-- mark: sense6s
-  name: AQUOS sense6s
+- name: AQUOS sense6s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-sense6s
-- mark: sense7
-  name: AQUOS sense7
+- name: AQUOS sense7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-sense7
-- mark: sense7 plus
-  name: AQUOS sense7 plus
+- name: AQUOS sense7 plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-sense7-plus
-- mark: sense8
-  name: AQUOS sense8
+- name: AQUOS sense8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-sense8
-- mark: sense9
-  name: AQUOS sense9
+- name: AQUOS sense9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

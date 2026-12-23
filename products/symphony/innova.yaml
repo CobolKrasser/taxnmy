@@ -12,32 +12,28 @@ aliases:
 - symphony/innova20
 - symphony/innova30
 models:
-- mark: '40'
-  name: innova 40
+- name: innova 40
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - symphony/innova-40
-- mark: innova10
-  name: innova10
+- name: innova10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - symphony/innova10
-- mark: innova20
-  name: innova20
+- name: innova20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - symphony/innova20
-- mark: innova30
-  name: innova30
+- name: innova30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

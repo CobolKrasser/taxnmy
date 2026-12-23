@@ -90,8 +90,7 @@ aliases: []
 #     source: https://...
 #     aliases: []                    # earlier keys of this part; not in the product's aliases
 # models:                            # optional, two or more (TP3); see Models in the README
-#   - mark: Android                  # what sets the model apart, as the publisher writes it
-#     name: Firefox for Android      # optional: the whole name as the source writes it
+#   - name: Firefox for Android      # the whole name as the source writes it, without the brand
 #     publisher: ...                 # optional: only where it is another than the product's publisher
 #     source: https://...            # required for software and operating systems
 #     versions:

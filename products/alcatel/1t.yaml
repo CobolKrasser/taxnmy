@@ -14,32 +14,28 @@ aliases:
 - tcl/alcatel-1t7-new
 - alcatel/alcatel-1t7-new
 models:
-- mark: '10'
-  name: 1T 10
+- name: 1T 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/1t-10
-- mark: '7'
-  name: 1T 7
+- name: 1T 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/1t-7
-- mark: 1T10 SMART
-  name: 1T10 SMART
+- name: 1T10 SMART
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/1t10-smart
-- mark: 1T7 NEW
-  name: 1T7 NEW
+- name: 1T7 NEW
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

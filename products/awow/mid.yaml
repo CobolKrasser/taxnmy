@@ -14,8 +14,7 @@ aliases:
 - awow/mid-789a100
 - awow/mid-789a100-eea
 models:
-- mark: '1085'
-  name: MID_1085
+- name: MID_1085
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -23,8 +22,7 @@ models:
   aliases:
   - awow/mid-1085
   - awow/mid-1085-eea
-- mark: 1089IPS
-  name: MID_1089IPS
+- name: MID_1089IPS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -32,8 +30,7 @@ models:
   aliases:
   - awow/mid-1089ips
   - awow/mid-1089ips-eea
-- mark: 789A100
-  name: MID-789A100
+- name: MID-789A100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

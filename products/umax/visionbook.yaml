@@ -10,16 +10,14 @@ aliases:
 - umax/visionbook-10q-pro
 - umax/visionbook10q
 models:
-- mark: 10Q_Pro
-  name: Visionbook_10Q_Pro
+- name: Visionbook_10Q_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - umax/visionbook-10q-pro
-- mark: VisionBook10Q
-  name: VisionBook10Q
+- name: VisionBook10Q
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

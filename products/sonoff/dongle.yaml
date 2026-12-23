@@ -14,40 +14,35 @@ aliases:
 - sonoff/dongle-pmg24
 - sonoff/dongle-pp10
 models:
-- mark: LMG21
-  name: Dongle-LMG21
+- name: Dongle-LMG21
   source: https://www.zigbee2mqtt.io/devices/Dongle-LMG21.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/Dongle-LMG21.html
   aliases:
   - sonoff/dongle-lmg21
-- mark: M
-  name: Dongle-M
+- name: Dongle-M
   source: https://www.zigbee2mqtt.io/devices/Dongle-M.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/Dongle-M.html
   aliases:
   - sonoff/dongle-m
-- mark: MP10
-  name: Dongle-MP10
+- name: Dongle-MP10
   source: https://www.zigbee2mqtt.io/devices/Dongle-MP10.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/Dongle-MP10.html
   aliases:
   - sonoff/dongle-mp10
-- mark: PMG24
-  name: Dongle-PMG24
+- name: Dongle-PMG24
   source: https://www.zigbee2mqtt.io/devices/Dongle-PMG24.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/Dongle-PMG24.html
   aliases:
   - sonoff/dongle-pmg24
-- mark: PP10
-  name: Dongle-PP10
+- name: Dongle-PP10
   source: https://www.zigbee2mqtt.io/devices/Dongle-PP10.html
   versions:
     assumed: true

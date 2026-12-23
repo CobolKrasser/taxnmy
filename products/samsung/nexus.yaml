@@ -10,16 +10,14 @@ aliases:
 - samsung/nexus-10
 - samsung/nexus-s
 models:
-- mark: '10'
-  name: Nexus 10
+- name: Nexus 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/nexus-10
-- mark: S
-  name: Nexus S
+- name: Nexus S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

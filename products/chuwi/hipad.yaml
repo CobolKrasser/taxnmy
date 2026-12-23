@@ -29,8 +29,7 @@ aliases:
 - chuwi/hipadx-row
 - chuwi/hipadx-ru
 models:
-- mark: '11'
-  name: HiPad 11
+- name: HiPad 11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -38,8 +37,7 @@ models:
   aliases:
   - chuwi/hipad-11
   - chuwi/hipad-11-eea
-- mark: Air
-  name: HiPad-Air
+- name: HiPad-Air
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -47,16 +45,14 @@ models:
   aliases:
   - chuwi/hipad-air
   - chuwi/hipad-air-eea
-- mark: Max
-  name: HiPad Max
+- name: HiPad Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - chuwi/hipad-max
-- mark: XPro
-  name: HiPad_XPro
+- name: HiPad_XPro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -65,8 +61,7 @@ models:
   - chuwi/hipad-xpro
   - chuwi/hipad-xpro-eea
   - chuwi/hipad-xpro-ru
-- mark: Xpro_Pad
-  name: HiPad_Xpro_Pad
+- name: HiPad_Xpro_Pad
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -74,8 +69,7 @@ models:
   aliases:
   - chuwi/hipad-xpro-pad
   - chuwi/hipad-xpro-pad-eea
-- mark: HiPadPlus
-  name: HiPadPlus
+- name: HiPadPlus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -86,8 +80,7 @@ models:
   - chuwi/hipadplus-row
   - chuwi/hipadplus-ru
   - chuwi/hipadplus-tr
-- mark: HiPadPro
-  name: HiPadPro
+- name: HiPadPro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -95,8 +88,7 @@ models:
   aliases:
   - chuwi/hipadpro
   - chuwi/hipad-pro
-- mark: HiPadX
-  name: HiPadX
+- name: HiPadX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

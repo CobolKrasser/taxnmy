@@ -173,16 +173,14 @@ aliases:
 - lenovo/st658-v3-thinksystem-xcc
 - lenovo/st658-v3-thinksystem-bios
 models:
-- mark: SD530
-  name: ThinkSystem SD530
+- name: ThinkSystem SD530
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sd530
   - lenovo/sd530-thinksystem-xcc
-- mark: SD530 V3
-  name: ThinkSystem SD530 V3
+- name: ThinkSystem SD530 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -190,8 +188,7 @@ models:
   - lenovo/thinksystem-sd530-v3
   - lenovo/sd530-v3-thinksystem-xcc
   - lenovo/sd530-v3-thinksystem-bios
-- mark: SD550 V3
-  name: ThinkSystem SD550 V3
+- name: ThinkSystem SD550 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -199,8 +196,7 @@ models:
   - lenovo/thinksystem-sd550-v3
   - lenovo/sd550-v3-thinksystem-xcc
   - lenovo/sd550-v3-thinksystem-bios
-- mark: SD630 V2
-  name: ThinkSystem SD630 V2
+- name: ThinkSystem SD630 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -208,16 +204,14 @@ models:
   - lenovo/thinksystem-sd630-v2
   - lenovo/sd630-v2-thinksystem-xcc
   - lenovo/sd630-v2-thinksystem-bios
-- mark: SD650
-  name: ThinkSystem SD650
+- name: ThinkSystem SD650
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sd650
   - lenovo/sd650-dwc-dual-node-tray-thinksystem-xcc
-- mark: SD650-N V2
-  name: ThinkSystem SD650-N V2
+- name: ThinkSystem SD650-N V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -225,8 +219,7 @@ models:
   - lenovo/thinksystem-sd650-n-v2
   - lenovo/sd650-n-v2-thinksystem-xcc
   - lenovo/sd650-n-v2-thinksystem-bios
-- mark: SD650 V2
-  name: ThinkSystem SD650 V2
+- name: ThinkSystem SD650 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -234,8 +227,7 @@ models:
   - lenovo/thinksystem-sd650-v2
   - lenovo/sd650-v2-thinksystem-xcc
   - lenovo/sd650-v2-thinksystem-bios
-- mark: SD650 V3
-  name: ThinkSystem SD650 V3
+- name: ThinkSystem SD650 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -243,8 +235,7 @@ models:
   - lenovo/thinksystem-sd650-v3
   - lenovo/sd650-v3-thinksystem-xcc
   - lenovo/sd650-v3-thinksystem-bios
-- mark: SD665 V3
-  name: ThinkSystem SD665 V3
+- name: ThinkSystem SD665 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -252,24 +243,21 @@ models:
   - lenovo/thinksystem-sd665-v3
   - lenovo/sd665-v3-thinksystem-xcc
   - lenovo/sd665-v3-thinksystem-bios
-- mark: SE350
-  name: ThinkSystem SE350
+- name: ThinkSystem SE350
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-se350
   - lenovo/se350-thinksystem-xcc
-- mark: SN550
-  name: ThinkSystem SN550
+- name: ThinkSystem SN550
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sn550
   - lenovo/sn550-thinksystem-xcc
-- mark: SN550 V2
-  name: ThinkSystem SN550 V2
+- name: ThinkSystem SN550 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -277,16 +265,14 @@ models:
   - lenovo/thinksystem-sn550-v2
   - lenovo/sn550-v2-thinksystem-xcc
   - lenovo/sn550-v2-thinksystem-bios
-- mark: SN850
-  name: ThinkSystem SN850
+- name: ThinkSystem SN850
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sn850
   - lenovo/sn850-thinksystem-xcc
-- mark: SR150
-  name: ThinkSystem SR150
+- name: ThinkSystem SR150
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -295,8 +281,7 @@ models:
   - lenovo/sr150-thinksystem-xcc
   - lenovo/thinksystem-sr158
   - lenovo/sr158-thinksystem-xcc
-- mark: SR250
-  name: ThinkSystem SR250
+- name: ThinkSystem SR250
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -305,8 +290,7 @@ models:
   - lenovo/sr250-thinksystem-xcc
   - lenovo/thinksystem-sr258
   - lenovo/sr258-thinksystem-xcc
-- mark: SR250 V2
-  name: ThinkSystem SR250 V2
+- name: ThinkSystem SR250 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -314,8 +298,7 @@ models:
   - lenovo/thinksystem-sr250-v2
   - lenovo/sr250-v2-thinksystem-xcc
   - lenovo/sr250-v2-thinksystem-bios
-- mark: SR250 V3
-  name: ThinkSystem SR250 V3
+- name: ThinkSystem SR250 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -323,8 +306,7 @@ models:
   - lenovo/thinksystem-sr250-v3
   - lenovo/sr250-v3-thinksystem-xcc
   - lenovo/sr250-v3-thinksystem-bios
-- mark: SR258 V2
-  name: ThinkSystem SR258 V2
+- name: ThinkSystem SR258 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -332,8 +314,7 @@ models:
   - lenovo/thinksystem-sr258-v2
   - lenovo/sr258-v2-thinksystem-xcc
   - lenovo/sr258-v2-thinksystem-bios
-- mark: SR258 V3
-  name: ThinkSystem SR258 V3
+- name: ThinkSystem SR258 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -341,48 +322,42 @@ models:
   - lenovo/thinksystem-sr258-v3
   - lenovo/sr258-v3-thinksystem-xcc
   - lenovo/sr258-v3-thinksystem-bios
-- mark: SR530
-  name: ThinkSystem SR530
+- name: ThinkSystem SR530
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sr530
   - lenovo/sr530-thinksystem-xcc
-- mark: SR550
-  name: ThinkSystem SR550
+- name: ThinkSystem SR550
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sr550
   - lenovo/sr550-thinksystem-xcc
-- mark: SR570
-  name: ThinkSystem SR570
+- name: ThinkSystem SR570
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sr570
   - lenovo/sr570-thinksystem-xcc
-- mark: SR590
-  name: ThinkSystem SR590
+- name: ThinkSystem SR590
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sr590
   - lenovo/sr590-thinksystem-xcc
-- mark: SR630
-  name: ThinkSystem SR630
+- name: ThinkSystem SR630
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sr630
   - lenovo/sr630-thinksystem-xcc
-- mark: SR630 V2
-  name: ThinkSystem SR630 V2
+- name: ThinkSystem SR630 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -390,8 +365,7 @@ models:
   - lenovo/thinksystem-sr630-v2
   - lenovo/sr630-v2-thinksystem-xcc
   - lenovo/sr630-v2-thinksystem-bios
-- mark: SR630 V3
-  name: ThinkSystem SR630 V3
+- name: ThinkSystem SR630 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -399,8 +373,7 @@ models:
   - lenovo/thinksystem-sr630-v3
   - lenovo/sr630-v3-thinksystem-xcc
   - lenovo/sr630-v3-thinksystem-bios
-- mark: SR635 V3
-  name: ThinkSystem SR635 V3
+- name: ThinkSystem SR635 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -408,8 +381,7 @@ models:
   - lenovo/thinksystem-sr635-v3
   - lenovo/sr635-v3-thinksystem-xcc
   - lenovo/sr635-v3-thinksystem-bios
-- mark: SR645
-  name: ThinkSystem SR645
+- name: ThinkSystem SR645
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -417,8 +389,7 @@ models:
   - lenovo/thinksystem-sr645
   - lenovo/sr645-thinksystem-xcc
   - lenovo/sr645-thinksystem-bios
-- mark: SR645 V3
-  name: ThinkSystem SR645 V3
+- name: ThinkSystem SR645 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -426,16 +397,14 @@ models:
   - lenovo/thinksystem-sr645-v3
   - lenovo/sr645-v3-thinksystem-xcc
   - lenovo/sr645-v3-thinksystem-bios
-- mark: SR650
-  name: ThinkSystem SR650
+- name: ThinkSystem SR650
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sr650
   - lenovo/sr650-thinksystem-xcc
-- mark: SR650 V2
-  name: ThinkSystem SR650 V2
+- name: ThinkSystem SR650 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -443,8 +412,7 @@ models:
   - lenovo/thinksystem-sr650-v2
   - lenovo/sr650-v2-thinksystem-xcc
   - lenovo/sr650-v2-thinksystem-bios
-- mark: SR650 V3
-  name: ThinkSystem SR650 V3
+- name: ThinkSystem SR650 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -452,8 +420,7 @@ models:
   - lenovo/thinksystem-sr650-v3
   - lenovo/sr650-v3-thinksystem-xcc
   - lenovo/sr650-v3-thinksystem-bios
-- mark: SR655 V3
-  name: ThinkSystem SR655 V3
+- name: ThinkSystem SR655 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -461,8 +428,7 @@ models:
   - lenovo/thinksystem-sr655-v3
   - lenovo/sr655-v3-thinksystem-xcc
   - lenovo/sr655-v3-thinksystem-bios
-- mark: SR665
-  name: ThinkSystem SR665
+- name: ThinkSystem SR665
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -470,8 +436,7 @@ models:
   - lenovo/thinksystem-sr665
   - lenovo/sr665-thinksystem-xcc
   - lenovo/sr665-thinksystem-bios
-- mark: SR665 V3
-  name: ThinkSystem SR665 V3
+- name: ThinkSystem SR665 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -479,16 +444,14 @@ models:
   - lenovo/thinksystem-sr665-v3
   - lenovo/sr665-v3-thinksystem-xcc
   - lenovo/sr665-v3-thinksystem-bios
-- mark: SR670
-  name: ThinkSystem SR670
+- name: ThinkSystem SR670
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sr670
   - lenovo/sr670-thinksystem-xcc
-- mark: SR670 V2
-  name: ThinkSystem SR670 V2
+- name: ThinkSystem SR670 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -496,8 +459,7 @@ models:
   - lenovo/thinksystem-sr670-v2
   - lenovo/sr670-v2-thinksystem-xcc
   - lenovo/sr670-v2-thinksystem-bios
-- mark: SR675 V3
-  name: ThinkSystem SR675 V3
+- name: ThinkSystem SR675 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -505,16 +467,14 @@ models:
   - lenovo/thinksystem-sr675-v3
   - lenovo/sr675-v3-thinksystem-xcc
   - lenovo/sr675-v3-thinksystem-bios
-- mark: SR850
-  name: ThinkSystem SR850
+- name: ThinkSystem SR850
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sr850
   - lenovo/sr850-thinksystem-xcc
-- mark: SR850 V2
-  name: ThinkSystem SR850 V2
+- name: ThinkSystem SR850 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -522,8 +482,7 @@ models:
   - lenovo/thinksystem-sr850-v2
   - lenovo/sr850-v2-thinksystem-xcc
   - lenovo/sr850-v2-thinksystem-bios
-- mark: SR850 V3
-  name: ThinkSystem SR850 V3
+- name: ThinkSystem SR850 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -531,24 +490,21 @@ models:
   - lenovo/thinksystem-sr850-v3
   - lenovo/sr850-v3-thinksystem-xcc
   - lenovo/sr850-v3-thinksystem-bios
-- mark: SR850P
-  name: ThinkSystem SR850P
+- name: ThinkSystem SR850P
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sr850p
   - lenovo/sr850p-thinksystem-xcc
-- mark: SR860
-  name: ThinkSystem SR860
+- name: ThinkSystem SR860
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sr860
   - lenovo/sr860-thinksystem-xcc
-- mark: SR860 V2
-  name: ThinkSystem SR860 V2
+- name: ThinkSystem SR860 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -556,8 +512,7 @@ models:
   - lenovo/thinksystem-sr860-v2
   - lenovo/sr860-v2-thinksystem-xcc
   - lenovo/sr860-v2-thinksystem-bios
-- mark: SR860 V3
-  name: ThinkSystem SR860 V3
+- name: ThinkSystem SR860 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -565,16 +520,14 @@ models:
   - lenovo/thinksystem-sr860-v3
   - lenovo/sr860-v3-thinksystem-xcc
   - lenovo/sr860-v3-thinksystem-bios
-- mark: SR950
-  name: ThinkSystem SR950
+- name: ThinkSystem SR950
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-sr950
   - lenovo/sr950-thinksystem-xcc
-- mark: SR950 V3
-  name: ThinkSystem SR950 V3
+- name: ThinkSystem SR950 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -582,8 +535,7 @@ models:
   - lenovo/thinksystem-sr950-v3
   - lenovo/sr950-v3-thinksystem-xcc
   - lenovo/sr950-v3-thinksystem-bios
-- mark: ST250
-  name: ThinkSystem ST250
+- name: ThinkSystem ST250
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -592,8 +544,7 @@ models:
   - lenovo/st250-thinksystem-xcc
   - lenovo/thinksystem-st258
   - lenovo/st258-thinksystem-xcc
-- mark: ST250 V2
-  name: ThinkSystem ST250 V2
+- name: ThinkSystem ST250 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -601,8 +552,7 @@ models:
   - lenovo/thinksystem-st250-v2
   - lenovo/st250-v2-thinksystem-xcc
   - lenovo/st250-v2-thinksystem-bios
-- mark: ST250 V3
-  name: ThinkSystem ST250 V3
+- name: ThinkSystem ST250 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -610,8 +560,7 @@ models:
   - lenovo/thinksystem-st250-v3
   - lenovo/st250-v3-thinksystem-xcc
   - lenovo/st250-v3-thinksystem-bios
-- mark: ST258 V2
-  name: ThinkSystem ST258 V2
+- name: ThinkSystem ST258 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -619,8 +568,7 @@ models:
   - lenovo/thinksystem-st258-v2
   - lenovo/st258-v2-thinksystem-xcc
   - lenovo/st258-v2-thinksystem-bios
-- mark: ST258 V3
-  name: ThinkSystem ST258 V3
+- name: ThinkSystem ST258 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -628,8 +576,7 @@ models:
   - lenovo/thinksystem-st258-v3
   - lenovo/st258-v3-thinksystem-xcc
   - lenovo/st258-v3-thinksystem-bios
-- mark: ST50
-  name: ThinkSystem ST50
+- name: ThinkSystem ST50
   source: https://www.cve.org/CVERecord?id=CVE-2024-4550
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-4550
@@ -638,32 +585,28 @@ models:
   - lenovo/st50-thinksystem-bios
   - lenovo/thinksystem-st58
   - lenovo/st58-thinksystem-bios
-- mark: ST50 V2
-  name: ThinkSystem ST50 V2
+- name: ThinkSystem ST50 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-4550
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-4550
   aliases:
   - lenovo/thinksystem-st50-v2
   - lenovo/st50-v2-thinksystem-bios
-- mark: ST550
-  name: ThinkSystem ST550
+- name: ThinkSystem ST550
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   aliases:
   - lenovo/thinksystem-st550
   - lenovo/st550-thinksystem-xcc
-- mark: ST58 V2
-  name: ThinkSystem ST58 V2
+- name: ThinkSystem ST58 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-4550
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-4550
   aliases:
   - lenovo/thinksystem-st58-v2
   - lenovo/st58-v2-thinksystem-bios
-- mark: ST650 V2
-  name: ThinkSystem ST650 V2
+- name: ThinkSystem ST650 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -674,8 +617,7 @@ models:
   - lenovo/thinksystem-st658-v2
   - lenovo/st658-v2-thinksystem-xcc
   - lenovo/st658-v2-thinksystem-bios
-- mark: ST650 V3
-  name: ThinkSystem ST650 V3
+- name: ThinkSystem ST650 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059

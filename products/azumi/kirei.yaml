@@ -11,8 +11,7 @@ aliases:
 - azumi/kirei-a5-d
 - azumi/kirei-a5q-plus
 models:
-- mark: A5D
-  name: KIREI A5D
+- name: KIREI A5D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -20,8 +19,7 @@ models:
   aliases:
   - azumi/kirei-a5d
   - azumi/kirei-a5-d
-- mark: A5Q PLUS
-  name: KIREI A5Q PLUS
+- name: KIREI A5Q PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

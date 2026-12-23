@@ -15,50 +15,43 @@ aliases:
 - ubiquiti/edgerouter-x-er-x
 - ubiquiti/edgerouter-x-sfp-er-x-sfp
 models:
-- mark: '4'
-  name: EdgeRouter 4
+- name: EdgeRouter 4
   source: https://openwrt.org/toh/ubiquiti/edgerouter_4
   versions:
     source: https://openwrt.org/toh/ubiquiti/edgerouter_4
   aliases:
   - ubiquiti/edgerouter-4
-- mark: 6P (ER-6P)
-  name: EdgeRouter 6P (ER-6P)
+- name: EdgeRouter 6P (ER-6P)
   source: https://openwrt.org/toh/ubiquiti/edgerouter_6p
   versions:
     source: https://openwrt.org/toh/ubiquiti/edgerouter_6p
   aliases:
   - ubiquiti/edgerouter-6p-er-6p
-- mark: (ER-8)
-  name: EdgeRouter (ER-8)
+- name: EdgeRouter (ER-8)
   source: https://openwrt.org/toh/ubiquiti/edgerouter
   versions:
     source: https://openwrt.org/toh/ubiquiti/edgerouter
   aliases:
   - ubiquiti/edgerouter-er-8
-- mark: Lite
-  name: EdgeRouter Lite
+- name: EdgeRouter Lite
   source: https://openwrt.org/toh/ubiquiti/edgerouter_lite
   versions:
     source: https://openwrt.org/toh/ubiquiti/edgerouter_lite
   aliases:
   - ubiquiti/edgerouter-lite
-- mark: Pro (ERPro-8)
-  name: EdgeRouter Pro (ERPro-8)
+- name: EdgeRouter Pro (ERPro-8)
   source: https://openwrt.org/toh/ubiquiti/edgerouter_pro
   versions:
     source: https://openwrt.org/toh/ubiquiti/edgerouter_pro
   aliases:
   - ubiquiti/edgerouter-pro-erpro-8
-- mark: X (ER-X)
-  name: EdgeRouter X (ER-X)
+- name: EdgeRouter X (ER-X)
   source: https://openwrt.org/toh/ubiquiti/edgerouter_x_er-x_ka
   versions:
     source: https://openwrt.org/toh/ubiquiti/edgerouter_x_er-x_ka
   aliases:
   - ubiquiti/edgerouter-x-er-x
-- mark: X-SFP (ER-X-SFP)
-  name: EdgeRouter X-SFP (ER-X-SFP)
+- name: EdgeRouter X-SFP (ER-X-SFP)
   source: https://openwrt.org/toh/ubiquiti/edgerouter_x_er-x_ka
   versions:
     source: https://openwrt.org/toh/ubiquiti/edgerouter_x_er-x_ka

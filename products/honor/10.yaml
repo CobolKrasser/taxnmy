@@ -17,8 +17,7 @@ aliases:
 - huawei/honor-10i
 - honor/honor-10i
 models:
-- mark: 1st gen
-  name: 10 (1st gen)
+- name: 10 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -26,8 +25,7 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:huawei:honor_10
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_10&resultsPerPage=1
-- mark: Lite
-  name: 10 Lite
+- name: 10 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -39,8 +37,7 @@ models:
   - honor/10-lite
   - huawei/honor-10-lite
   - honor/honor-10-lite
-- mark: 10i
-  name: 10i
+- name: 10i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

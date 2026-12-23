@@ -14,46 +14,40 @@ aliases:
 - zte/grand-x-quad-lite
 - zte/grand-x-view-3
 models:
-- mark: 1st gen
-  name: Grand X (1st gen)
+- name: Grand X (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Grand X 2
+- name: Grand X 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/grand-x-2
-- mark: Max 2
-  name: Grand X Max 2
+- name: Grand X Max 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/grand-x-max-2
-- mark: Pro
-  name: Grand X Pro
+- name: Grand X Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/grand-x-pro
-- mark: Quad Lite
-  name: Grand X Quad Lite
+- name: Grand X Quad Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/grand-x-quad-lite
-- mark: View 3
-  name: Grand X View 3
+- name: Grand X View 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

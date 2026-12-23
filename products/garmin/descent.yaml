@@ -28,8 +28,7 @@ aliases:
 - garmin/descent-mk3i-43mm
 - garmin/descent-g1-solar
 models:
-- mark: G1
-  name: Descent G1
+- name: Descent G1
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -39,8 +38,7 @@ models:
   - garmin/descent-g1-g1-solar
   - garmin/descenttm-g1-g1-solar
   - garmin/descent-g1-solar
-- mark: G2
-  name: Descent G2
+- name: Descent G2
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -48,8 +46,7 @@ models:
   aliases:
   - garmin/descent-g2
   - garmin/descenttm-g2
-- mark: Mk1
-  name: Descent Mk1
+- name: Descent Mk1
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -57,8 +54,7 @@ models:
   aliases:
   - garmin/descent-mk1
   - garmin/descenttm-mk1
-- mark: Mk2
-  name: Descent Mk2
+- name: Descent Mk2
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -68,8 +64,7 @@ models:
   - garmin/descent-mk2-mk2i
   - garmin/descenttm-mk2-mk2i
   - garmin/descent-mk2i
-- mark: Mk2 S
-  name: Descent Mk2 S
+- name: Descent Mk2 S
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -77,8 +72,7 @@ models:
   aliases:
   - garmin/descent-mk2-s
   - garmin/descenttm-mk2-s
-- mark: Mk3 43mm
-  name: Descent Mk3 43mm
+- name: Descent Mk3 43mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -88,8 +82,7 @@ models:
   - garmin/descent-mk3-43mm-mk3i-43mm
   - garmin/descenttm-mk3-43mm-mk3i-43mm
   - garmin/descent-mk3i-43mm
-- mark: Mk3i 51mm
-  name: Descent Mk3i 51mm
+- name: Descent Mk3i 51mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true

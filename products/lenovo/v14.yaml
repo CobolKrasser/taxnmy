@@ -18,40 +18,35 @@ aliases:
 - lenovo/v14-g6-itn
 - lenovo/v14-g6-itn-bios
 models:
-- mark: G2-ALC
-  name: V14 G2-ALC
+- name: V14 G2-ALC
   source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   aliases:
   - lenovo/v14-g2-alc
   - lenovo/v14-g2-alc-laptop-lenovo-bios
-- mark: G3 ABA
-  name: V14 G3 ABA
+- name: V14 G3 ABA
   source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   aliases:
   - lenovo/v14-g3-aba
   - lenovo/v14-g3-aba-laptop-bios
-- mark: G4 ABP
-  name: V14 G4 ABP
+- name: V14 G4 ABP
   source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   aliases:
   - lenovo/v14-g4-abp
   - lenovo/v14-g4-abp-bios
-- mark: G4 AMN
-  name: V14 G4 AMN
+- name: V14 G4 AMN
   source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   aliases:
   - lenovo/v14-g4-amn
   - lenovo/v14-g4-amn-bios
-- mark: G6 ITN
-  name: V14 G6 ITN
+- name: V14 G6 ITN
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587

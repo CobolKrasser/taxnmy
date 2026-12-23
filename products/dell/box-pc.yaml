@@ -12,8 +12,7 @@ aliases:
 - dell/box-pc-5000
 - dell/embedded-pc-5000
 models:
-- mark: '3000'
-  name: Box PC 3000
+- name: Box PC 3000
   source: https://fwupd.org/lvfs/devices/com.dell.uefiaee2604a.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefiaee2604a.firmware
@@ -23,8 +22,7 @@ models:
   aliases:
   - dell/box-pc-3000
   - dell/embedded-pc-3000
-- mark: '5000'
-  name: Box PC 5000
+- name: Box PC 5000
   source: https://fwupd.org/lvfs/devices/com.dell.uefia0a3aa54.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefia0a3aa54.firmware

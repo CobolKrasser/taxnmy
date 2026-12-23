@@ -12,32 +12,28 @@ aliases:
 - myphone/q-smart-iii-plus
 - myphone/q-smart-plus
 models:
-- mark: Elite
-  name: Q-Smart Elite
+- name: Q-Smart Elite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/q-smart-elite
-- mark: III
-  name: Q-Smart_III
+- name: Q-Smart_III
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/q-smart-iii
-- mark: III Plus
-  name: Q-Smart III Plus
+- name: Q-Smart III Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/q-smart-iii-plus
-- mark: Plus
-  name: Q-Smart Plus
+- name: Q-Smart Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

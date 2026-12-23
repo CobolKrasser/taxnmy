@@ -15,56 +15,49 @@ aliases:
 - blu/energy-x-lte
 - blu/energy-diamond-mini
 models:
-- mark: DIAMOND
-  name: ENERGY DIAMOND
+- name: ENERGY DIAMOND
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/energy-diamond
-- mark: M
-  name: ENERGY M
+- name: ENERGY M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/energy-m
-- mark: X 2
-  name: Energy X 2
+- name: Energy X 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/energy-x-2
-- mark: X PLUS 2
-  name: ENERGY X PLUS 2
+- name: ENERGY X PLUS 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/energy-x-plus-2
-- mark: XL
-  name: ENERGY XL
+- name: ENERGY XL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/energy-xl
-- mark: X LTE
-  name: Energy X LTE
+- name: Energy X LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/energy-x-lte
-- mark: DIAMOND MINI
-  name: ENERGY DIAMOND MINI
+- name: ENERGY DIAMOND MINI
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

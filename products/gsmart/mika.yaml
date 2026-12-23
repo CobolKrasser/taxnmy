@@ -10,16 +10,14 @@ aliases:
 - gsmart/mika-m2
 - gsmart/mika-m3
 models:
-- mark: M2
-  name: Mika M2
+- name: Mika M2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gsmart/mika-m2
-- mark: M3
-  name: Mika M3
+- name: Mika M3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

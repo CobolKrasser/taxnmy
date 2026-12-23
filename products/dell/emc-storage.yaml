@@ -9,15 +9,13 @@ aliases:
 - dell/emc-storage-nx3240
 - dell/emc-storage-nx3340
 models:
-- mark: NX3240
-  name: EMC Storage NX3240
+- name: EMC Storage NX3240
   source: https://www.cve.org/CVERecord?id=CVE-2025-26482
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-26482
   aliases:
   - dell/emc-storage-nx3240
-- mark: NX3340
-  name: EMC Storage NX3340
+- name: EMC Storage NX3340
   source: https://www.cve.org/CVERecord?id=CVE-2025-26482
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-26482

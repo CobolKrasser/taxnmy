@@ -10,16 +10,14 @@ aliases:
 - google/chromebook-14-cb3-431
 - google/chromebook-pixel-2015
 models:
-- mark: 14 (CB3-431)
-  name: Chromebook 14 (CB3-431)
+- name: Chromebook 14 (CB3-431)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - google/chromebook-14-cb3-431
-- mark: Pixel (2015)
-  name: Chromebook Pixel (2015)
+- name: Chromebook Pixel (2015)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

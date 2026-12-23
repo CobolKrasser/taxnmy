@@ -9,8 +9,7 @@ aliases:
 - siemens/simatic-mv560-u
 - siemens/simatic-mv560-x
 models:
-- mark: U
-  name: SIMATIC MV560 U
+- name: SIMATIC MV560 U
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -21,8 +20,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_mv560_u&resultsPerPage=1
   aliases:
   - siemens/simatic-mv560-u
-- mark: X
-  name: SIMATIC MV560 X
+- name: SIMATIC MV560 X
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

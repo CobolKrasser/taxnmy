@@ -13,29 +13,25 @@ aliases:
 - oneplus/13t
 - oneplus/oneplus-13t
 models:
-- mark: 1st gen
-  name: 13 (1st gen)
+- name: 13 (1st gen)
   source: https://endoflife.date/oneplus
   versions:
     source: https://endoflife.date/oneplus
-- mark: 13R
-  name: 13R
+- name: 13R
   source: https://endoflife.date/oneplus
   versions:
     source: https://endoflife.date/oneplus
   aliases:
   - oneplus/13r
   - oneplus/oneplus-13r
-- mark: 13s
-  name: 13s
+- name: 13s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oneplus/13s
-- mark: 13T
-  name: 13T
+- name: 13T
   source: https://endoflife.date/oneplus
   versions:
     source: https://endoflife.date/oneplus

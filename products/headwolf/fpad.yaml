@@ -11,24 +11,21 @@ aliases:
 - headwolf/fpad2
 - headwolf/fpad3
 models:
-- mark: Fpad1
-  name: Fpad1
+- name: Fpad1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - headwolf/fpad1
-- mark: Fpad2
-  name: Fpad2
+- name: Fpad2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - headwolf/fpad2
-- mark: Fpad3
-  name: Fpad3
+- name: Fpad3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

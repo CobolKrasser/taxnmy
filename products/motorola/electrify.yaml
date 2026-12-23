@@ -10,16 +10,14 @@ aliases:
 - motorola/electrify-2
 - motorola/electrify-m
 models:
-- mark: '2'
-  name: ELECTRIFY 2
+- name: ELECTRIFY 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/electrify-2
-- mark: M
-  name: Electrify M
+- name: Electrify M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

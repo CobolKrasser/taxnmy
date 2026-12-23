@@ -10,22 +10,19 @@ aliases:
 - inoi/inoipad-max
 - inoi/inoipad-pro
 models:
-- mark: 1st gen
-  name: inoiPad (1st gen)
+- name: inoiPad (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Max
-  name: inoiPad_Max
+- name: inoiPad_Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - inoi/inoipad-max
-- mark: Pro
-  name: inoiPad_Pro
+- name: inoiPad_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

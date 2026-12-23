@@ -15,48 +15,42 @@ aliases:
 - lava/v8
 - lava/le9910
 models:
-- mark: V7 Prime
-  name: V7 Prime
+- name: V7 Prime
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/v7-prime
-- mark: V7s Prime
-  name: V7s Prime
+- name: V7s Prime
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/v7s-prime
-- mark: V2s
-  name: V2s
+- name: V2s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/v2s
-- mark: V5
-  name: V5
+- name: V5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/v5
-- mark: V7
-  name: V7
+- name: V7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/v7
-- mark: V8
-  name: V8
+- name: V8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

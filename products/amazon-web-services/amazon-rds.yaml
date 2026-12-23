@@ -11,22 +11,19 @@ aliases:
 - amazon-web-services/amazon-rds-for-mysql
 - amazon-web-services/amazon-rds-for-postgresql
 models:
-- mark: MariaDB
-  name: Amazon RDS for MariaDB
+- name: Amazon RDS for MariaDB
   source: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MariaDB.Concepts.VersionMgmt.html
   versions:
     source: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MariaDB.Concepts.VersionMgmt.html
   aliases:
   - amazon-web-services/amazon-rds-for-mariadb
-- mark: MySQL
-  name: Amazon RDS for MySQL
+- name: Amazon RDS for MySQL
   source: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MySQL.Concepts.VersionMgmt.html
   versions:
     source: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/MySQL.Concepts.VersionMgmt.html
   aliases:
   - amazon-web-services/amazon-rds-for-mysql
-- mark: PostgreSQL
-  name: Amazon RDS for PostgreSQL
+- name: Amazon RDS for PostgreSQL
   source: https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-release-calendar.html
   versions:
     source: https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-release-calendar.html

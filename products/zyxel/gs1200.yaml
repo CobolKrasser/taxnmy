@@ -19,24 +19,21 @@ aliases:
 - zyxel/gs1200-8v3
 - zyxel/gs1200-8v3-firmware
 models:
-- mark: 10v3
-  name: GS1200-10v3
+- name: GS1200-10v3
   source: https://www.cve.org/CVERecord?id=CVE-2026-109099
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-109099
   aliases:
   - zyxel/gs1200-10v3
   - zyxel/gs1200-10v3-firmware
-- mark: 5HPv3
-  name: GS1200-5HPv3
+- name: GS1200-5HPv3
   source: https://www.cve.org/CVERecord?id=CVE-2026-109099
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-109099
   aliases:
   - zyxel/gs1200-5hpv3
   - zyxel/gs1200-5hpv3-firmware
-- mark: 5v3
-  name: GS1200-5v3
+- name: GS1200-5v3
   source: https://www.cve.org/CVERecord?id=CVE-2026-109100
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-109100
@@ -44,16 +41,14 @@ models:
   - zyxel/gs1200-5v3
   - zyxel/gs1200-5v3-firmware
   - zyxel/gs1200-5v3-switch-firmware
-- mark: 8HPv3
-  name: GS1200-8HPv3
+- name: GS1200-8HPv3
   source: https://www.cve.org/CVERecord?id=CVE-2026-109099
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-109099
   aliases:
   - zyxel/gs1200-8hpv3
   - zyxel/gs1200-8hpv3-firmware
-- mark: 8v3
-  name: GS1200-8v3
+- name: GS1200-8v3
   source: https://www.cve.org/CVERecord?id=CVE-2026-109099
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-109099

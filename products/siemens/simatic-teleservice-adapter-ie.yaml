@@ -10,8 +10,7 @@ aliases:
 - siemens/simatic-teleservice-adapter-ie-basic
 - siemens/simatic-teleservice-adapter-ie-standard
 models:
-- mark: Advanced
-  name: SIMATIC Teleservice Adapter IE Advanced
+- name: SIMATIC Teleservice Adapter IE Advanced
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -20,8 +19,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_teleservice_adapter_ie_advanced&resultsPerPage=1
   aliases:
   - siemens/simatic-teleservice-adapter-ie-advanced
-- mark: Basic
-  name: SIMATIC Teleservice Adapter IE Basic
+- name: SIMATIC Teleservice Adapter IE Basic
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -30,8 +28,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_teleservice_adapter_ie_basic&resultsPerPage=1
   aliases:
   - siemens/simatic-teleservice-adapter-ie-basic
-- mark: Standard
-  name: SIMATIC Teleservice Adapter IE Standard
+- name: SIMATIC Teleservice Adapter IE Standard
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

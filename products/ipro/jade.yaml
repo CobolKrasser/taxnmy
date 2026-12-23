@@ -10,16 +10,14 @@ aliases:
 - ipro/jade7s
 - ipro/jade8s
 models:
-- mark: Jade7s
-  name: Jade7s
+- name: Jade7s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ipro/jade7s
-- mark: Jade8S
-  name: Jade8S
+- name: Jade8S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

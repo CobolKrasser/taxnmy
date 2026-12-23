@@ -13,40 +13,35 @@ aliases:
 - xiaomi/mibox2
 - xiaomi/mibox3s
 models:
-- mark: mini
-  name: MiBOX_mini
+- name: MiBOX_mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/mibox-mini
-- mark: S
-  name: MiBox S
+- name: MiBox S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/mibox-s
-- mark: MiBOX1S
-  name: MiBOX1S
+- name: MiBOX1S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/mibox1s
-- mark: MiBOX2
-  name: MiBOX2
+- name: MiBOX2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/mibox2
-- mark: MiBOX3S
-  name: MiBOX3S
+- name: MiBOX3S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

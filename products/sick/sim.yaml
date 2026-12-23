@@ -9,8 +9,7 @@ aliases:
 - sick/sim-st-e
 - sick/sim1000-fx
 models:
-- mark: ST-E
-  name: SIM ST-E
+- name: SIM ST-E
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json
@@ -19,8 +18,7 @@ models:
     source: https://www.sick.com/.well-known/csaf/white/2022/sca-2022-0012.json
   aliases:
   - sick/sim-st-e
-- mark: SIM1000 FX
-  name: SIM1000 FX
+- name: SIM1000 FX
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json

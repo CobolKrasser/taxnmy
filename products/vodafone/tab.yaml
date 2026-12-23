@@ -10,16 +10,14 @@ aliases:
 - vodafone/tab-mini-7
 - vodafone/tab-prime-7
 models:
-- mark: mini 7
-  name: Tab mini 7
+- name: Tab mini 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vodafone/tab-mini-7
-- mark: Prime 7
-  name: Tab Prime 7
+- name: Tab Prime 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

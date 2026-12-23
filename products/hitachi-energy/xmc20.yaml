@@ -9,20 +9,17 @@ aliases:
 - hitachi-energy/xmc20-r4-using-coge5
 - hitachi-energy/xmc20-r6-using-coge5
 models:
-- mark: 1st gen
-  name: XMC20 (1st gen)
+- name: XMC20 (1st gen)
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-- mark: R4 using COGE5
-  name: XMC20 R4 using COGE5
+- name: XMC20 R4 using COGE5
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - hitachi-energy/xmc20-r4-using-coge5
-- mark: R6 using COGE5
-  name: XMC20 R6 using COGE5
+- name: XMC20 R6 using COGE5
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

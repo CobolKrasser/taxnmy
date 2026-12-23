@@ -45,70 +45,61 @@ aliases:
 - spc/gravity-se
 - spc/gravity-ultimate-2
 models:
-- mark: 1st gen
-  name: GRAVITY (1st gen)
+- name: GRAVITY (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: GRAVITY-2
+- name: GRAVITY-2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-2
-- mark: 2-MAX
-  name: GRAVITY-2-MAX
+- name: GRAVITY-2-MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-2-max
-- mark: '2019'
-  name: Gravity_2019
+- name: Gravity_2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-2019
-- mark: '3'
-  name: GRAVITY_3
+- name: GRAVITY_3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-3
-- mark: 3_MINI
-  name: GRAVITY_3_MINI
+- name: GRAVITY_3_MINI
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-3-mini
-- mark: 3_PRO
-  name: GRAVITY_3_PRO
+- name: GRAVITY_3_PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-3-pro
-- mark: 3_SE
-  name: GRAVITY_3_SE
+- name: GRAVITY_3_SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-3-se
-- mark: 3G_2019
-  name: GRAVITY_3G_2019
+- name: GRAVITY_3G_2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -116,24 +107,21 @@ models:
   aliases:
   - spc/gravity-3g-2019
   - spc/gravity-3g-2019-eea
-- mark: '4'
-  name: GRAVITY_4
+- name: GRAVITY_4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-4
-- mark: 4_PLUS
-  name: GRAVITY_4_PLUS
+- name: GRAVITY_4_PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-4-plus
-- mark: '5'
-  name: GRAVITY_5
+- name: GRAVITY_5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -141,16 +129,14 @@ models:
   aliases:
   - spc/gravity-5
   - spc/gravity-5-eea
-- mark: 5_PRO
-  name: GRAVITY_5_PRO
+- name: GRAVITY_5_PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-5-pro
-- mark: 5_SE
-  name: GRAVITY_5_SE
+- name: GRAVITY_5_SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -158,8 +144,7 @@ models:
   aliases:
   - spc/gravity-5-se
   - spc/gravity-5-se-eea
-- mark: '6_10'
-  name: GRAVITY_6_10
+- name: GRAVITY_6_10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -167,8 +152,7 @@ models:
   aliases:
   - spc/gravity-6-10
   - spc/gravity-6-10-eea
-- mark: '6_11'
-  name: GRAVITY_6_11
+- name: GRAVITY_6_11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -176,8 +160,7 @@ models:
   aliases:
   - spc/gravity-6-11
   - spc/gravity-6-11-eea
-- mark: 6_PRO_11
-  name: GRAVITY_6_PRO_11
+- name: GRAVITY_6_PRO_11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -185,8 +168,7 @@ models:
   aliases:
   - spc/gravity-6-pro-11
   - spc/gravity-6-pro-11-eea
-- mark: 6_PRO_12
-  name: GRAVITY_6_PRO_12
+- name: GRAVITY_6_PRO_12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -194,8 +176,7 @@ models:
   aliases:
   - spc/gravity-6-pro-12
   - spc/gravity-6-pro-12-eea
-- mark: 6_SE_11
-  name: GRAVITY_6_SE_11
+- name: GRAVITY_6_SE_11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -203,8 +184,7 @@ models:
   aliases:
   - spc/gravity-6-se-11
   - spc/gravity-6-se-11-eea
-- mark: '7_11'
-  name: GRAVITY_7_11
+- name: GRAVITY_7_11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -212,8 +192,7 @@ models:
   aliases:
   - spc/gravity-7-11
   - spc/gravity-7-11-eea
-- mark: 7_PRO_11
-  name: GRAVITY_7_PRO_11
+- name: GRAVITY_7_PRO_11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -221,8 +200,7 @@ models:
   aliases:
   - spc/gravity-7-pro-11
   - spc/gravity-7-pro-11-eea
-- mark: Max
-  name: Gravity_Max
+- name: Gravity_Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -230,40 +208,35 @@ models:
   aliases:
   - spc/gravity-max
   - spc/gravity-max-eea
-- mark: OCTACORE
-  name: GRAVITY_OCTACORE
+- name: GRAVITY_OCTACORE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-octacore
-- mark: PRO
-  name: GRAVITY_ PRO
+- name: GRAVITY_ PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-pro
-- mark: PRO-2
-  name: GRAVITY-PRO-2
+- name: GRAVITY-PRO-2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-pro-2
-- mark: SE
-  name: GRAVITY-SE
+- name: GRAVITY-SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gravity-se
-- mark: ULTIMATE-2
-  name: GRAVITY-ULTIMATE-2
+- name: GRAVITY-ULTIMATE-2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

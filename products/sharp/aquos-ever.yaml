@@ -10,16 +10,14 @@ aliases:
 - sharp/aquos-ever-sh-02j
 - sharp/aquos-ever-sh-04g
 models:
-- mark: SH-02J
-  name: AQUOS EVER SH-02J
+- name: AQUOS EVER SH-02J
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-ever-sh-02j
-- mark: SH-04G
-  name: AQUOS EVER SH-04G
+- name: AQUOS EVER SH-04G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -11,8 +11,7 @@ aliases:
 - hp/usb-c-a-universal-g2
 - hp/usb-c-g5
 models:
-- mark: 100W G6
-  name: USB-C 100W G6
+- name: USB-C 100W G6
   source: https://fwupd.org/lvfs/devices/com.hp.USBCG6.firmware.usbcg6
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.USBCG6.firmware.usbcg6
@@ -21,8 +20,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.USBCG6.firmware.usbcg6
   aliases:
   - hp/usb-c-100w-g6
-- mark: /A Universal G2
-  name: USB-C/A Universal G2
+- name: USB-C/A Universal G2
   source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_A_Universal_G2.ccgx.dmc.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_A_Universal_G2.ccgx.dmc.firmware
@@ -31,8 +29,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_A_Universal_G2.ccgx.dmc.firmware
   aliases:
   - hp/usb-c-a-universal-g2
-- mark: G5
-  name: USB-C G5
+- name: USB-C G5
   source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_G5.ccgx.dmc.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.Dock_USBC_G5.ccgx.dmc.firmware

@@ -12,32 +12,28 @@ aliases:
 - sourcing-creation/connect502
 - sourcing-creation/connect551
 models:
-- mark: '451'
-  name: Connect 451
+- name: Connect 451
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sourcing-creation/connect-451
-- mark: '504'
-  name: Connect 504
+- name: Connect 504
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sourcing-creation/connect-504
-- mark: Connect502
-  name: Connect502
+- name: Connect502
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sourcing-creation/connect502
-- mark: Connect551
-  name: Connect551
+- name: Connect551
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

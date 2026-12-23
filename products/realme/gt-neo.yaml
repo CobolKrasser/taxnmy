@@ -14,40 +14,35 @@ aliases:
 - realme/gt-neo-5-se
 - realme/gt-neo6
 models:
-- mark: '2'
-  name: GT Neo 2
+- name: GT Neo 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/gt-neo-2
-- mark: '3'
-  name: GT NEO 3
+- name: GT NEO 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/gt-neo-3
-- mark: 3T
-  name: GT NEO 3T
+- name: GT NEO 3T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/gt-neo-3t
-- mark: 5 SE
-  name: GT Neo 5 SE
+- name: GT Neo 5 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/gt-neo-5-se
-- mark: Neo6
-  name: GT Neo6
+- name: GT Neo6
   source: https://wiki.lineageos.org/devices/bale/
   versions:
     source: https://wiki.lineageos.org/devices/bale/

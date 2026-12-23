@@ -10,16 +10,14 @@ aliases:
 - mediacom/m-sp1ago3g
 - mediacom/m-sp7xgo3g
 models:
-- mark: SP1AGO3G
-  name: M-SP1AGO3G
+- name: M-SP1AGO3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mediacom/m-sp1ago3g
-- mark: SP7xGO3G
-  name: M-SP7xGO3G
+- name: M-SP7xGO3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

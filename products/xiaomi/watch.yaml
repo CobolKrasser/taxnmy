@@ -11,24 +11,21 @@ aliases:
 - xiaomi/watch-5
 - xiaomi/watch-2-pro
 models:
-- mark: '2'
-  name: Watch 2
+- name: Watch 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/watch-2
-- mark: '5'
-  name: Watch 5
+- name: Watch 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/watch-5
-- mark: 2 Pro
-  name: Watch 2 Pro
+- name: Watch 2 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

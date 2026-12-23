@@ -13,46 +13,40 @@ aliases:
 - ihunt/alien-x-pro-2021
 - ihunt/alienxlite2020
 models:
-- mark: 1st gen
-  name: Alien X (1st gen)
+- name: Alien X (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: ApeX
-  name: Alien_X_ApeX
+- name: Alien_X_ApeX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/alien-x-apex
-- mark: Apex 2020
-  name: Alien X Apex 2020
+- name: Alien X Apex 2020
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/alien-x-apex-2020
-- mark: Lite
-  name: Alien X Lite
+- name: Alien X Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/alien-x-lite
-- mark: Pro_2021
-  name: Alien_X_Pro_2021
+- name: Alien_X_Pro_2021
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/alien-x-pro-2021
-- mark: AlienXLite2020
-  name: AlienXLite2020
+- name: AlienXLite2020
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

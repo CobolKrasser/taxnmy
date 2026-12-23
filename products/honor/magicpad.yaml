@@ -13,16 +13,14 @@ aliases:
 - honor/magicpad3-pro-13-3
 - honor/magicpad4
 models:
-- mark: MagicPad2
-  name: MagicPad2
+- name: MagicPad2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magicpad2
-- mark: MagicPad3
-  name: MagicPad3
+- name: MagicPad3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -30,16 +28,14 @@ models:
   aliases:
   - honor/magicpad3
   - honor/magicpad-3
-- mark: MagicPad3 Pro 13.3
-  name: MagicPad3 Pro 13.3
+- name: MagicPad3 Pro 13.3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magicpad3-pro-13-3
-- mark: MagicPad4
-  name: MagicPad4
+- name: MagicPad4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

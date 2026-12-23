@@ -9,15 +9,13 @@ aliases:
 - intellicom/webscada-ws100
 - intellicom/webscada-ws200
 models:
-- mark: WS100
-  name: WebSCADA WS100
+- name: WebSCADA WS100
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - intellicom/webscada-ws100
-- mark: WS200
-  name: WebSCADA WS200
+- name: WebSCADA WS200
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

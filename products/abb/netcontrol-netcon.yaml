@@ -11,29 +11,25 @@ aliases:
 - abb/netcontrol-netcon-500
 - abb/netcontrol-netcon-gw502-im
 models:
-- mark: '100'
-  name: Netcontrol Netcon 100
+- name: Netcontrol Netcon 100
   source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
   aliases:
   - abb/netcontrol-netcon-100
-- mark: '200'
-  name: Netcontrol Netcon 200
+- name: Netcontrol Netcon 200
   source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
   aliases:
   - abb/netcontrol-netcon-200
-- mark: '500'
-  name: Netcontrol Netcon 500
+- name: Netcontrol Netcon 500
   source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
   aliases:
   - abb/netcontrol-netcon-500
-- mark: GW502-iM
-  name: Netcontrol Netcon GW502-iM
+- name: Netcontrol Netcon GW502-iM
   source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json

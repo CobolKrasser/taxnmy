@@ -49,16 +49,14 @@ aliases:
 - huawei/y6
 - huawei/y7
 models:
-- mark: MAX
-  name: Y MAX
+- name: Y MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y-max
-- mark: Y210-0010
-  name: Y210-0010
+- name: Y210-0010
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -68,48 +66,42 @@ models:
   - huawei/y210-0100
   - huawei/y210-0151
   - huawei/y210-0200
-- mark: Y3 2017
-  name: Y3 2017
+- name: Y3 2017
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y3-2017
-- mark: Y3 2018
-  name: Y3 2018
+- name: Y3 2018
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y3-2018
-- mark: Y3II
-  name: Y3II
+- name: Y3II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y3ii
-- mark: Y3III
-  name: Y3III
+- name: Y3III
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y3iii
-- mark: Y5 2017
-  name: Y5 2017
+- name: Y5 2017
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y5-2017
-- mark: Y5 2018
-  name: Y5 2018
+- name: Y5 2018
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -119,16 +111,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:y5_2018&resultsPerPage=1
   aliases:
   - huawei/y5-2018
-- mark: Y5 2019
-  name: Y5 2019
+- name: Y5 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y5-2019
-- mark: Y5 lite
-  name: Y5 lite
+- name: Y5 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -139,48 +129,42 @@ models:
   aliases:
   - huawei/y5-lite
   - huawei/y5-lite-2018
-- mark: Y5 lite 2017
-  name: Y5 lite 2017
+- name: Y5 lite 2017
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y5-lite-2017
-- mark: Y5 Prime 2018
-  name: Y5 Prime 2018
+- name: Y5 Prime 2018
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y5-prime-2018
-- mark: Y5II
-  name: Y5II
+- name: Y5II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y5ii
-- mark: Y6 2017
-  name: Y6 2017
+- name: Y6 2017
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y6-2017
-- mark: Y6 2018
-  name: Y6 2018
+- name: Y6 2018
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y6-2018
-- mark: Y6 2019
-  name: Y6 2019
+- name: Y6 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -190,16 +174,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:y6_2019&resultsPerPage=1
   aliases:
   - huawei/y6-2019
-- mark: Y6 Elite
-  name: Y6 Elite
+- name: Y6 Elite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y6-elite
-- mark: Y6 Ⅱ Compact
-  name: Y6 Ⅱ Compact
+- name: Y6 Ⅱ Compact
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -207,8 +189,7 @@ models:
   aliases:
   - huawei/y6-ii-compact
   - huawei/y6iicompact
-- mark: Y6 Prime 2018
-  name: Y6 Prime 2018
+- name: Y6 Prime 2018
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -218,8 +199,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:y6_prime_2018&resultsPerPage=1
   aliases:
   - huawei/y6-prime-2018
-- mark: Y6 Pro
-  name: Y6 Pro
+- name: Y6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -229,8 +209,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:y6_pro&resultsPerPage=1
   aliases:
   - huawei/y6-pro
-- mark: Y6 Pro 2019
-  name: Y6 Pro 2019
+- name: Y6 Pro 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -240,8 +219,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:y6_pro_2019&resultsPerPage=1
   aliases:
   - huawei/y6-pro-2019
-- mark: Y6II
-  name: Y6II
+- name: Y6II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -251,24 +229,21 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:y6ii&resultsPerPage=1
   aliases:
   - huawei/y6ii
-- mark: Y6s
-  name: Y6s
+- name: Y6s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y6s
-- mark: Y7 2018
-  name: Y7 2018
+- name: Y7 2018
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y7-2018
-- mark: Y7 2019
-  name: Y7 2019
+- name: Y7 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -278,32 +253,28 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:y7_2019&resultsPerPage=1
   aliases:
   - huawei/y7-2019
-- mark: Y7 Prime 2018
-  name: Y7 Prime 2018
+- name: Y7 Prime 2018
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y7-prime-2018
-- mark: Y7 Prime 2019
-  name: Y7 Prime 2019
+- name: Y7 Prime 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y7-prime-2019
-- mark: Y7 Pro 2019
-  name: Y7 Pro 2019
+- name: Y7 Pro 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y7-pro-2019
-- mark: Y7s
-  name: Y7s
+- name: Y7s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -313,16 +284,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:y7s&resultsPerPage=1
   aliases:
   - huawei/y7s
-- mark: Y8s
-  name: Y8s
+- name: Y8s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y8s
-- mark: Y9 2018
-  name: Y9 2018
+- name: Y9 2018
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -332,8 +301,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:y9_2018&resultsPerPage=1
   aliases:
   - huawei/y9-2018
-- mark: Y9 2019
-  name: Y9 2019
+- name: Y9 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -343,32 +311,28 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:y9_2019&resultsPerPage=1
   aliases:
   - huawei/y9-2019
-- mark: Y9 Prime 2019
-  name: Y9 Prime 2019
+- name: Y9 Prime 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y9-prime-2019
-- mark: Y9s
-  name: Y9s
+- name: Y9s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y9s
-- mark: Y6
-  name: Y6
+- name: Y6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y6
-- mark: Y7
-  name: Y7
+- name: Y7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

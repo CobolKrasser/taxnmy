@@ -11,16 +11,14 @@ aliases:
 - alcatel/3t-8
 - alcatel/3t8
 models:
-- mark: '10'
-  name: 3T 10
+- name: 3T 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/3t-10
-- mark: '8'
-  name: 3T 8
+- name: 3T 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

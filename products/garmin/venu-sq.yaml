@@ -11,30 +11,26 @@ aliases:
 - garmin/venu-sq-2-music
 - garmin/venu-sq-music-edition
 models:
-- mark: 1st gen
-  name: Venu Sq (1st gen)
+- name: Venu Sq (1st gen)
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
-- mark: '2'
-  name: Venu Sq 2
+- name: Venu Sq 2
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/venu-sq-2
-- mark: 2 Music
-  name: Venu Sq 2 Music
+- name: Venu Sq 2 Music
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/venu-sq-2-music
-- mark: . Music Edition
-  name: Venu Sq. Music Edition
+- name: Venu Sq. Music Edition
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true

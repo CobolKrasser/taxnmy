@@ -10,16 +10,14 @@ aliases:
 - byybuo/tag-tab-executive
 - byybuo/tag-tab-lu
 models:
-- mark: Executive
-  name: TAG-TAB-Executive
+- name: TAG-TAB-Executive
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - byybuo/tag-tab-executive
-- mark: LU
-  name: TAG-TAB-LU
+- name: TAG-TAB-LU
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

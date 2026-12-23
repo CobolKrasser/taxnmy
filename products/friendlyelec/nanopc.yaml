@@ -10,15 +10,13 @@ aliases:
 - friendlyelec/nanopc-t4
 - friendlyelec/nanopc-t6
 models:
-- mark: T4
-  name: NanoPC-T4
+- name: NanoPC-T4
   source: https://openwrt.org/toh/friendlyarm/nanopc-t4
   versions:
     source: https://openwrt.org/toh/friendlyarm/nanopc-t4
   aliases:
   - friendlyelec/nanopc-t4
-- mark: T6
-  name: NanoPC-T6
+- name: NanoPC-T6
   source: https://openwrt.org/toh/hwdata/friendlyelec/friendlyelec_nanopc-t6_non-lte
   versions:
     source: https://openwrt.org/toh/hwdata/friendlyelec/friendlyelec_nanopc-t6_non-lte

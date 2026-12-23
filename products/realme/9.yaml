@@ -10,22 +10,19 @@ aliases:
 - realme/9-pro-plus
 - realme/9i
 models:
-- mark: 1st gen
-  name: 9 (1st gen)
+- name: 9 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Pro+
-  name: 9 Pro+
+- name: 9 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/9-pro-plus
-- mark: 9i
-  name: 9i
+- name: 9i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

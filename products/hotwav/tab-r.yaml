@@ -21,88 +21,77 @@ aliases:
 - hotwav/tab-r9-pro-eea
 - hotwav/tab-r9-pro-max
 models:
-- mark: R10_Pro
-  name: TAB_R10_Pro
+- name: TAB_R10_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/tab-r10-pro
-- mark: R11 Pro
-  name: TAB R11 Pro
+- name: TAB R11 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/tab-r11-pro
-- mark: R12 Pro
-  name: TAB R12 Pro
+- name: TAB R12 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/tab-r12-pro
-- mark: R5
-  name: TAB R5
+- name: TAB R5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/tab-r5
-- mark: R6 Pro
-  name: TAB R6 Pro
+- name: TAB R6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/tab-r6-pro
-- mark: R6 Ultra
-  name: TAB R6 Ultra
+- name: TAB R6 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/tab-r6-ultra
-- mark: R7
-  name: TAB_R7
+- name: TAB_R7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/tab-r7
-- mark: R7_Pro
-  name: TAB_R7_Pro
+- name: TAB_R7_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/tab-r7-pro
-- mark: R8
-  name: TAB R8
+- name: TAB R8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/tab-r8
-- mark: R9 Plus
-  name: TAB R9 Plus
+- name: TAB R9 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/tab-r9-plus
-- mark: R9 Pro
-  name: TAB R9 Pro
+- name: TAB R9 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -110,8 +99,7 @@ models:
   aliases:
   - hotwav/tab-r9-pro
   - hotwav/tab-r9-pro-eea
-- mark: R9_Pro_Max
-  name: TAB_R9_Pro_Max
+- name: TAB_R9_Pro_Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

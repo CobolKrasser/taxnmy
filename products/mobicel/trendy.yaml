@@ -11,30 +11,26 @@ aliases:
 - mobicel/trendy-lite
 - mobicel/trendy-plus
 models:
-- mark: 1st gen
-  name: Trendy (1st gen)
+- name: Trendy (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: TRENDY 2
+- name: TRENDY 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobicel/trendy-2
-- mark: LITE
-  name: TRENDY_LITE
+- name: TRENDY_LITE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobicel/trendy-lite
-- mark: Plus
-  name: Trendy Plus
+- name: Trendy Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -40,8 +40,7 @@ aliases:
 - samsung/galaxy-tab-a-9-7-and-s-pen
 - samsung/galaxy-tab-a-2016-with-s-pen
 models:
-- mark: 10.1 (2016)
-  name: Galaxy Tab A 10.1 (2016)
+- name: Galaxy Tab A 10.1 (2016)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -51,8 +50,7 @@ models:
   - samsung/galaxy-tab-a-10-1-2016
   - samsung/galaxy-tab-a-10-1
   - samsung/galaxy-tab-a-2016
-- mark: 10.1 (2019)
-  name: Galaxy Tab A 10.1 (2019)
+- name: Galaxy Tab A 10.1 (2019)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -60,8 +58,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a-10-1-2019
-- mark: 10.5 (2018)
-  name: Galaxy Tab A 10.5 (2018)
+- name: Galaxy Tab A 10.5 (2018)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -71,8 +68,7 @@ models:
   - samsung/galaxy-tab-a-10-5-2018
   - samsung/galaxy-tab-a-10-5
   - samsung/galaxy-tab-a-2018-10-5
-- mark: 7.0 (2016)
-  name: Galaxy Tab A 7.0 (2016)
+- name: Galaxy Tab A 7.0 (2016)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -81,8 +77,7 @@ models:
   aliases:
   - samsung/galaxy-tab-a-7-0-2016
   - samsung/galaxy-tab-a-7-0
-- mark: 8.0 (2015)
-  name: Galaxy Tab A 8.0 (2015)
+- name: Galaxy Tab A 8.0 (2015)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -90,8 +85,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a-8-0-2015
-- mark: 8.0 (2017)
-  name: Galaxy Tab A 8.0 (2017)
+- name: Galaxy Tab A 8.0 (2017)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -100,8 +94,7 @@ models:
   aliases:
   - samsung/galaxy-tab-a-8-0-2017
   - samsung/galaxy-tab-a-2017
-- mark: 8.0 (2018)
-  name: Galaxy Tab A 8.0 (2018)
+- name: Galaxy Tab A 8.0 (2018)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -109,8 +102,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a-8-0-2018
-- mark: 8.0 (2019)
-  name: Galaxy Tab A 8.0 (2019)
+- name: Galaxy Tab A 8.0 (2019)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -118,8 +110,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a-8-0-2019
-- mark: 8.4 (2020)
-  name: Galaxy Tab A 8.4 (2020)
+- name: Galaxy Tab A 8.4 (2020)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -127,8 +118,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a-8-4-2020
-- mark: '9.7'
-  name: Galaxy Tab A 9.7
+- name: Galaxy Tab A 9.7
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -136,24 +126,21 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a-9-7
-- mark: S 8.0
-  name: Galaxy Tab A S 8.0
+- name: Galaxy Tab A S 8.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-a-s-8-0
-- mark: A6
-  name: Galaxy Tab A6
+- name: Galaxy Tab A6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-a6
-- mark: A7 10.4 (2020)
-  name: Galaxy Tab A7 10.4 (2020)
+- name: Galaxy Tab A7 10.4 (2020)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -161,15 +148,13 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a7-10-4-2020
-- mark: A7 10.4 (2022)
-  name: Galaxy Tab A7 10.4 (2022)
+- name: Galaxy Tab A7 10.4 (2022)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a7-10-4-2022
-- mark: A7 Lite
-  name: Galaxy Tab A7 Lite
+- name: Galaxy Tab A7 Lite
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -177,8 +162,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a7-lite
-- mark: A8
-  name: Galaxy Tab A8
+- name: Galaxy Tab A8
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -187,52 +171,45 @@ models:
   aliases:
   - samsung/galaxy-tab-a8
   - samsung/galaxy-tab-a-8
-- mark: A9+(2025)
-  name: Galaxy Tab A9+(2025)
+- name: Galaxy Tab A9+(2025)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a9-plus-2025
-- mark: Plus10.1
-  name: Galaxy TabA Plus10.1
+- name: Galaxy TabA Plus10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-taba-plus10-1
-- mark: A11
-  name: Galaxy Tab A11
+- name: Galaxy Tab A11
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a11
-- mark: A11+
-  name: Galaxy Tab A11+
+- name: Galaxy Tab A11+
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a11-plus
   - samsung/galaxy-tab-a11-plus-5g
-- mark: A9
-  name: Galaxy Tab A9
+- name: Galaxy Tab A9
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a9
-- mark: A9+
-  name: Galaxy Tab A9+
+- name: Galaxy Tab A9+
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a9-plus
-- mark: 9.7 & S Pen
-  name: Galaxy Tab A 9.7 & S Pen
+- name: Galaxy Tab A 9.7 & S Pen
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -240,8 +217,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a-9-7-and-s-pen
-- mark: (2016) with S Pen
-  name: Galaxy Tab A (2016) with S Pen
+- name: Galaxy Tab A (2016) with S Pen
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

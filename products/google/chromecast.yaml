@@ -18,8 +18,7 @@ aliases:
 - google/chromecast-google-tv
 - google/chromecast-w-google-tv-4k
 models:
-- mark: (1st gen)
-  name: Chromecast (1st gen)
+- name: Chromecast (1st gen)
   source: https://endoflife.date/chromecast
   versions:
     source: https://endoflife.date/chromecast
@@ -27,36 +26,31 @@ models:
     source: https://endoflife.date/chromecast
   aliases:
   - google/chromecast-1st-gen
-- mark: (2nd gen)
-  name: Chromecast (2nd gen)
+- name: Chromecast (2nd gen)
   source: https://endoflife.date/chromecast
   versions:
     source: https://endoflife.date/chromecast
   aliases:
   - google/chromecast-2nd-gen
-- mark: (3rd gen)
-  name: Chromecast (3rd gen)
+- name: Chromecast (3rd gen)
   source: https://endoflife.date/chromecast
   versions:
     source: https://endoflife.date/chromecast
   aliases:
   - google/chromecast-3rd-gen
-- mark: Audio
-  name: Chromecast Audio
+- name: Chromecast Audio
   source: https://endoflife.date/chromecast
   versions:
     source: https://endoflife.date/chromecast
   aliases:
   - google/chromecast-audio
-- mark: Ultra
-  name: Chromecast Ultra
+- name: Chromecast Ultra
   source: https://endoflife.date/chromecast
   versions:
     source: https://endoflife.date/chromecast
   aliases:
   - google/chromecast-ultra
-- mark: w/Google TV (HD)
-  name: Chromecast w/Google TV (HD)
+- name: Chromecast w/Google TV (HD)
   source: https://endoflife.date/chromecast
   second_source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -64,8 +58,7 @@ models:
   aliases:
   - google/chromecast-w-google-tv-hd
   - google/chromecast-google-tv-hd
-- mark: with Google TV (4K)
-  name: Chromecast with Google TV (4K)
+- name: Chromecast with Google TV (4K)
   source: https://wiki.lineageos.org/devices/sabrina/
   second_source: https://endoflife.date/chromecast
   versions:

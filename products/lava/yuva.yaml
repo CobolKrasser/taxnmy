@@ -14,32 +14,28 @@ aliases:
 - lava/lzg410
 - lava/yuva-star
 models:
-- mark: 2 PRO
-  name: YUVA 2 PRO
+- name: YUVA 2 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/yuva-2-pro
-- mark: '3'
-  name: YUVA 3
+- name: YUVA 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/yuva-3
-- mark: '4'
-  name: Yuva 4
+- name: Yuva 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/yuva-4
-- mark: Sar 2
-  name: Yuva Sar 2
+- name: Yuva Sar 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -47,8 +43,7 @@ models:
   aliases:
   - lava/yuva-sar-2
   - lava/lzg410
-- mark: Star
-  name: Yuva Star
+- name: Yuva Star
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

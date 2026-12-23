@@ -14,40 +14,35 @@ aliases:
 - philips/google-tv-ta6
 - philips/google-tv-ta7
 models:
-- mark: TA1
-  name: Google TV TA1
+- name: Google TV TA1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philips/google-tv-ta1
-- mark: TA2
-  name: Google TV TA2
+- name: Google TV TA2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philips/google-tv-ta2
-- mark: TA5
-  name: Google TV TA5
+- name: Google TV TA5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philips/google-tv-ta5
-- mark: TA6
-  name: Google TV TA6
+- name: Google TV TA6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philips/google-tv-ta6
-- mark: TA7
-  name: Google TV TA7
+- name: Google TV TA7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

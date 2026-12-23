@@ -2,6 +2,7 @@
 that loses nothing, the fill tools that find an earlier key of a model, and the known cases in the data."""
 
 import copy
+import csv
 import shutil
 import sys
 import tempfile
@@ -50,7 +51,7 @@ IOS = {
 
 
 def converted() -> dict:
-    return models.merge(copy.deepcopy(PRODUCT), [(copy.deepcopy(ANDROID), "Android"), (copy.deepcopy(IOS), "iOS")])
+    return models.merge(copy.deepcopy(PRODUCT), [copy.deepcopy(ANDROID), copy.deepcopy(IOS)])
 
 
 class Root:
@@ -139,12 +140,29 @@ class SchemaAndLintTest(unittest.TestCase):
         data["models"][1]["identifiers"] = [{"purl": "pkg:generic/Firefox-Android", "source": "https://www.mozilla.org/"}]
         self.assertEqual([f.rule for f in self.errors(data)], ["TK4"])
 
-    def test_two_models_with_one_mark(self):
+    def test_two_models_with_one_address(self):
+        """The names are compared by the address they give: case, the brand and the product name in front do not count."""
+        for name in ("Firefox for Android", "FIREFOX for android", "Mozilla Firefox for Android", "for Android"):
+            with self.subTest(name=name):
+                data = converted()
+                data["models"][1]["name"] = name
+                found = self.errors(data)
+                self.assertEqual([f.rule for f in found], ["TP3"], found)
+                self.assertIn("(mozilla/firefox/for-android); two models of one product", found[0].message)
+
+    def test_a_model_without_a_name(self):
         data = converted()
-        data["models"][1]["mark"] = "ANDROID"  # the same key part
+        del data["models"][0]["name"]
         found = self.errors(data)
-        self.assertEqual([f.rule for f in found], ["TP3"], found)
-        self.assertIn("two models of one product", found[0].message)
+        self.assertEqual([f.rule for f in found], ["TE1"], found)
+        self.assertIn("name", found[0].message)
+
+    def test_the_removed_field_mark_is_refused(self):
+        data = converted()
+        data["models"][0]["mark"] = "Android"
+        found = self.errors(data)
+        self.assertEqual([f.rule for f in found], ["TE1"], found)
+        self.assertIn("mark", found[0].message)
 
     def test_an_alias_of_a_model_that_the_product_does_not_carry(self):
         data = converted()
@@ -181,9 +199,9 @@ class SchemaAndLintTest(unittest.TestCase):
         data["models"][0]["identifiers"] = []
         self.assertEqual(self.errors(data), [])
 
-    def test_a_mark_without_letters_or_digits(self):
+    def test_a_name_without_letters_or_digits(self):
         data = converted()
-        data["models"][0]["mark"] = "--"
+        data["models"][0]["name"] = "--"
         self.assertEqual([f.rule for f in self.errors(data)], ["TK2"])
 
     def test_the_same_identifier_on_a_model_and_another_product_is_a_signal(self):
@@ -211,15 +229,25 @@ class AddressTest(unittest.TestCase):
         self.index = models.Index([converted()])
 
     def test_the_address_of_a_model(self):
-        self.assertEqual(models.address("mozilla/firefox", "Android"), "mozilla/firefox/android")
-        self.assertEqual(models.address("apple/ipad", "10th generation", "18.1"), "apple/ipad/10th-generation@18.1")
+        """The brand at the start of the name falls away, and then the product part of the key where a dash follows it."""
+        for key, name, address in (
+                ("apple/iphone", "iPhone 16 Pro", "apple/iphone/16-pro"),
+                ("samsung/galaxy-s", "Galaxy S20 FE", "samsung/galaxy-s/galaxy-s20-fe"),  # galaxy-s, but no dash after it
+                ("mozilla/firefox", "Firefox for Android", "mozilla/firefox/for-android"),
+                ("mozilla/firefox", "Mozilla Firefox ESR", "mozilla/firefox/esr"),
+                ("mozilla/firefox", "Firefox", "mozilla/firefox/firefox"),  # nothing else is left
+                ("motorola/edge", "Edge+ (2023)", "motorola/edge/plus-2023"),
+                ("ulefone/s", "Ulefone_S1", "ulefone/s/s1")):
+            with self.subTest(name=name):
+                self.assertEqual(models.address(key, name), address)
+        self.assertEqual(models.address("apple/ipad", "iPad (10th generation)", "18.1"), "apple/ipad/10th-generation@18.1")
 
     def test_an_earlier_key_of_a_model_leads_to_the_product_and_the_model(self):
         for name in ("mozilla/firefox-for-android", "mozilla/mozilla-firefox-for-android"):
-            self.assertEqual(self.index.resolve(name), models.Hit("mozilla/firefox", "Android"))
+            self.assertEqual(self.index.resolve(name), models.Hit("mozilla/firefox", "Firefox for Android"))
 
     def test_the_address_leads_to_the_model(self):
-        self.assertEqual(self.index.resolve("mozilla/firefox/ios@130.0"), models.Hit("mozilla/firefox", "iOS", "130.0"))
+        self.assertEqual(self.index.resolve("mozilla/firefox/for-ios@130.0"), models.Hit("mozilla/firefox", "Firefox for iOS", "130.0"))
 
     def test_the_key_leads_to_the_product(self):
         self.assertEqual(self.index.resolve("mozilla/firefox"), models.Hit("mozilla/firefox"))
@@ -247,17 +275,21 @@ class ConvertTest(unittest.TestCase):
     def test_another_publisher_is_refused(self):
         other = dict(copy.deepcopy(IOS), publisher="other")
         with self.assertRaises(models.ConvertError):
-            models.merge(copy.deepcopy(PRODUCT), [(copy.deepcopy(ANDROID), "Android"), (other, "iOS")])
+            models.merge(copy.deepcopy(PRODUCT), [copy.deepcopy(ANDROID), other])
 
     def test_one_model_is_refused(self):
         with self.assertRaises(models.ConvertError):
-            models.merge(copy.deepcopy(PRODUCT), [(copy.deepcopy(ANDROID), "Android")])
+            models.merge(copy.deepcopy(PRODUCT), [copy.deepcopy(ANDROID)])
+
+    def test_a_name_that_gives_the_address_of_another_model_is_refused(self):
+        with self.assertRaises(models.ConvertError):
+            models.merge(converted(), [dict(copy.deepcopy(IOS), key="mozilla/ios", name="Mozilla Firefox for iOS")])
 
     def test_dry_writes_nothing_and_write_removes_the_loose_files(self):
         root = Root(self)
         for d in (PRODUCT, ANDROID, IOS):
             root.put(f"products/{d['key']}.yaml", d)
-        plan = {"mozilla/firefox": [("mozilla/firefox-for-android", "Android"), ("mozilla/firefox-for-ios", "iOS")]}
+        plan = {"mozilla/firefox": ["mozilla/firefox-for-android", "mozilla/firefox-for-ios"]}
         before = sorted(p.name for p in (root.path / "products/mozilla").iterdir())
         rows = models.convert(root.path, plan)
         self.assertEqual(rows[0]["models"], 2)
@@ -273,54 +305,53 @@ class VariantTest(unittest.TestCase):
     def three(self) -> dict:
         beta = dict(copy.deepcopy(IOS), key="mozilla/firefox-beta", name="Firefox Beta", aliases=[],
                     identifiers=[{"purl": "pkg:generic/firefox-beta", "source": "https://www.mozilla.org/"}])
-        after = models.merge(copy.deepcopy(PRODUCT), [(copy.deepcopy(ANDROID), "Android"),
-                                                      (copy.deepcopy(IOS), "iOS"), (beta, "Beta")])
+        after = models.merge(copy.deepcopy(PRODUCT), [copy.deepcopy(ANDROID), copy.deepcopy(IOS), beta])
         return {after["key"]: after}
 
     def test_the_keys_and_codes_go_to_the_basis(self):
         products = self.three()
-        models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
+        models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "Firefox for iOS")
         data = products["mozilla/firefox"]
-        self.assertEqual([m["mark"] for m in data["models"]], ["Android", "iOS"])
+        self.assertEqual([m["name"] for m in data["models"]], ["Firefox for Android", "Firefox for iOS"])
         ios = data["models"][1]
         self.assertIn("mozilla/firefox-beta", ios["aliases"])
         self.assertIn("mozilla/firefox-beta", data["aliases"])
         self.assertEqual(ios["identifiers"][0]["purl"], "pkg:generic/firefox-beta")
-        self.assertEqual(models.Index([data]).resolve("mozilla/firefox-beta"), models.Hit("mozilla/firefox", "iOS"))
+        self.assertEqual(models.Index([data]).resolve("mozilla/firefox-beta"), models.Hit("mozilla/firefox", "Firefox for iOS"))
 
     def test_a_page_without_a_free_field_is_reported(self):
         products = self.three()
         products["mozilla/firefox"]["models"][1]["second_source"] = "https://example.org/"
-        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
+        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "Firefox for iOS")
         self.assertEqual(left["pages"], [])  # the page of Beta is that of iOS
         products = self.three()
         products["mozilla/firefox"]["models"][2]["source"] = "https://example.org/beta/"
         products["mozilla/firefox"]["models"][1]["second_source"] = "https://example.org/"
-        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
+        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "Firefox for iOS")
         self.assertEqual(left["pages"], ["https://example.org/beta/"])
         self.assertEqual(products["mozilla/firefox"]["models"][1]["alias_sources"],
                          [{"alias": "mozilla/firefox-beta", "source": "https://example.org/beta/"}])
         products = self.three()
         products["mozilla/firefox"]["models"][2]["source"] = "https://example.org/beta/"
-        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
+        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "Firefox for iOS")
         self.assertEqual((left["pages"], products["mozilla/firefox"]["models"][1]["second_source"]),
                          ([], "https://example.org/beta/"))
 
     def test_another_lifecycle_is_reported(self):
         products = self.three()
         products["mozilla/firefox"]["models"][2]["archived"] = {"source": "https://example.org/"}
-        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
+        left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "Firefox for iOS")
         self.assertEqual(left["lifecycle"], {"archived": {"source": "https://example.org/"}})
-        self.assertIsNone(models.make_variant(self.three(), "mozilla/firefox-beta", "mozilla/firefox", "iOS")["lifecycle"])
+        self.assertIsNone(models.make_variant(self.three(), "mozilla/firefox-beta", "mozilla/firefox", "Firefox for iOS")["lifecycle"])
 
     def test_one_model_left_is_refused(self):
         products = {"mozilla/firefox": converted()}
         with self.assertRaises(models.ConvertError):
-            models.make_variant(products, "mozilla/firefox-for-ios", "mozilla/firefox", "Android")
+            models.make_variant(products, "mozilla/firefox-for-ios", "mozilla/firefox", "Firefox for Android")
 
     def test_an_unknown_key_or_basis_is_refused(self):
         with self.assertRaises(models.ConvertError):
-            models.make_variant(self.three(), "mozilla/none", "mozilla/firefox", "iOS")
+            models.make_variant(self.three(), "mozilla/none", "mozilla/firefox", "Firefox for iOS")
         with self.assertRaises(models.ConvertError):
             models.make_variant(self.three(), "mozilla/firefox-beta", "mozilla/firefox", "None")
 
@@ -330,7 +361,7 @@ class VariantTest(unittest.TestCase):
         for m in other["models"]:
             m["aliases"] = []
         products[other["key"]] = other
-        models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS", "mozilla/thunderbird")
+        models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "Firefox for iOS", "mozilla/thunderbird")
         self.assertNotIn("mozilla/firefox-beta", products["mozilla/firefox"]["aliases"])
         self.assertIn("mozilla/firefox-beta", products["mozilla/thunderbird"]["aliases"])
         self.assertIn("mozilla/firefox-beta", products["mozilla/thunderbird"]["models"][1]["aliases"])
@@ -338,7 +369,7 @@ class VariantTest(unittest.TestCase):
     def test_the_plan_writes_a_valid_product(self):
         root = Root(self)
         root.put("products/mozilla/firefox.yaml", self.three()["mozilla/firefox"])
-        plan = [("mozilla/firefox-beta", "mozilla/firefox", "iOS", "mozilla/firefox")]
+        plan = [("mozilla/firefox-beta", "mozilla/firefox", "Firefox for iOS", "mozilla/firefox")]
         rows = models.variants(root.path, plan, write=True)
         self.assertEqual(rows[0]["pages_at_alias"], 0)
         self.assertEqual([f for f in lint.lint(root.path, REPO / "schema") if f.level == "error"], [])
@@ -360,7 +391,7 @@ class NewProductTest(unittest.TestCase):
 
     def test_a_code_at_two_models_goes_to_the_product_once(self):
         after = models.merge(models.new_product("mozilla/phone", "Phone", [self.a, self.b]),
-                             [(self.a, "Android"), (self.b, "iOS")])
+                             [self.a, self.b])
         self.assertEqual(after["identifiers"], [self.a["identifiers"][0]])
         self.assertTrue(all("identifiers" not in m for m in after["models"]))
         self.assertEqual(models.lost([self.a, self.b], after)["identifiers"], 0)
@@ -368,7 +399,7 @@ class NewProductTest(unittest.TestCase):
     def test_a_code_the_product_carries_leaves_the_model(self):
         product = copy.deepcopy(PRODUCT)
         android = dict(copy.deepcopy(ANDROID), identifiers=[dict(PRODUCT["identifiers"][0], source="https://x.example.org/")])
-        after = models.merge(product, [(android, "Android"), (copy.deepcopy(IOS), "iOS")])
+        after = models.merge(product, [android, copy.deepcopy(IOS)])
         self.assertEqual(after["identifiers"], PRODUCT["identifiers"])
         self.assertNotIn("identifiers", after["models"][0])
 
@@ -377,8 +408,8 @@ class NewProductTest(unittest.TestCase):
         for d in (self.a, self.b):
             root.put(f"products/{d['key']}.yaml", d)
         plan = root.path / "plan.csv"
-        plan.write_text("key;product_key;product_name;mark\nmozilla/firefox-for-android;mozilla/phone;Phone;Android\n"
-                        "mozilla/firefox-for-ios;mozilla/phone;Phone;iOS\n", encoding="utf-8")
+        plan.write_text("key;product_key;product_name\nmozilla/firefox-for-android;mozilla/phone;Phone\n"
+                        "mozilla/firefox-for-ios;mozilla/phone;Phone\n", encoding="utf-8")
         rows = models.convert(root.path, models.read_plan(plan), True, models.read_names(plan))
         self.assertEqual((rows[0]["new"], rows[0]["models"]), (1, 2))
         self.assertEqual([p.name for p in (root.path / "products/mozilla").iterdir()], ["phone.yaml"])
@@ -468,12 +499,17 @@ class KnownCasesTest(unittest.TestCase):
     """Criterion 6: the known cases stand in the data as products with models."""
 
     CASES = {
-        "mozilla/firefox": ["Android", "iOS", "ESR"],
-        "apple/ipad": ["1st generation", "2", "3rd generation", "4th generation", "5th generation", "6th generation",
-                       "7th generation", "8th generation", "9th generation", "10th generation", "A16"],
-        "microsoft/windows-server": ["2003", "2008", "2008 R2", "2012", "2012 R2", "2016", "2019", "2022", "2025"],
-        "mitsubishi-electric/melsec-iq-f-fx5u": ["Serial number 179**** and prior", "Serial number 17X**** or later"],
-        "mitsubishi-electric/melsec-iq-f-fx5uc": ["Serial number 179**** and prior", "Serial number 17X**** and later"],
+        "mozilla/firefox": ["Firefox for Android", "Firefox for iOS", "Firefox ESR"],
+        "apple/ipad": ["iPad (1st generation)", "iPad 2", "iPad (3rd generation)", "iPad (4th generation)", "iPad (5th generation)",
+                       "iPad (6th generation)", "iPad (7th generation)", "iPad (8th generation)", "iPad (9th generation)",
+                       "iPad (10th generation)", "iPad (A16)"],
+        "microsoft/windows-server": [f"Windows Server {v}" for v in ("2003", "2008", "2008 R2", "2012", "2012 R2", "2016", "2019",
+                                                                     "2022", "2025")],
+        "mitsubishi-electric/melsec-iq-f-fx5u": ["FX5U(C)-**M*/** Serial number 179**** and prior",
+                                                 "FX5U(C)-**M*/** Serial number 17X**** or later"],
+        "mitsubishi-electric/melsec-iq-f-fx5uc": [
+            "FX5UC-xMy/z x=32,64,96, y=T, z=D,DSS (Serial number 179**** and prior)",
+            "FX5UC-xMy/z x=32,64,96, y=T, z=D,DSS (Serial number 17X**** and later)"],
     }
 
     @classmethod
@@ -482,17 +518,18 @@ class KnownCasesTest(unittest.TestCase):
         cls.index = models.Index(list(cls.data.values()))
 
     def test_the_models(self):
-        for key, marks in self.CASES.items():
+        for key, names in self.CASES.items():
             with self.subTest(key=key):
-                self.assertEqual([m["mark"] for m in self.data[key]["models"]], marks)
+                self.assertEqual([m["name"] for m in self.data[key]["models"]], names)
 
     def test_the_earlier_keys_lead_to_product_and_model(self):
-        plan = models.read_plan(REPO / "tests" / "fixtures" / "models" / "known-cases.csv")
-        for product, items in plan.items():
-            for old, mark in items:
-                with self.subTest(old=old):
-                    self.assertFalse((REPO / "products" / f"{old}.yaml").exists())
-                    self.assertEqual(self.index.resolve(old), models.Hit(product, mark))
+        with (REPO / "tests" / "fixtures" / "models" / "known-cases.csv").open(encoding="utf-8", newline="") as f:
+            rows = list(csv.DictReader(f, delimiter=";"))
+        self.assertEqual(len(rows), 27)
+        for row in rows:
+            with self.subTest(old=row["key"]):
+                self.assertFalse((REPO / "products" / f"{row['key']}.yaml").exists())
+                self.assertEqual(self.index.resolve(row["key"]), models.Hit(row["product"], row["name"]))
 
     def test_the_known_cases_pass_the_lint(self):
         root = Root(self)

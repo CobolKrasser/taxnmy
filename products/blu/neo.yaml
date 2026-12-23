@@ -15,56 +15,49 @@ aliases:
 - blu/neo-xl
 - blu/neo-x-lte
 models:
-- mark: ENERGY MINI
-  name: NEO ENERGY MINI
+- name: NEO ENERGY MINI
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/neo-energy-mini
-- mark: X
-  name: NEO X
+- name: NEO X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/neo-x
-- mark: X MINI
-  name: NEO X MINI
+- name: NEO X MINI
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/neo-x-mini
-- mark: X PLUS
-  name: NEO X PLUS
+- name: NEO X PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/neo-x-plus
-- mark: X2
-  name: Neo X2
+- name: Neo X2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/neo-x2
-- mark: XL
-  name: NEO XL
+- name: NEO XL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/neo-xl
-- mark: X LTE
-  name: NEO X LTE
+- name: NEO X LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

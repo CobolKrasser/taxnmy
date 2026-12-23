@@ -18,8 +18,7 @@ aliases:
 - lenovo/thinkpad-x9-15-gen-1-sg-vpro
 - lenovo/thinkpad-x9-15p-gen-1-sg
 models:
-- mark: 14 Gen 1
-  name: ThinkPad X9-14 Gen 1
+- name: ThinkPad X9-14 Gen 1
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4DET.firmware
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4DSG25W.firmware
   versions:
@@ -32,8 +31,7 @@ models:
   - lenovo/x9-14-gen-1-type-21qa-21qb-laptop-thinkpad-bios
   - lenovo/thinkpad-x9-14-gen-1-nvpro
   - lenovo/thinkpad-x9-14-gen-1-vpro
-- mark: 15 Gen 1
-  name: ThinkPad X9-15 Gen 1
+- name: ThinkPad X9-15 Gen 1
   source: https://www.cve.org/CVERecord?id=CVE-2025-10238
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10238
@@ -50,8 +48,7 @@ models:
   - lenovo/thinkpad-x9-15-gen-1-nuvoton-tpm
   - lenovo/thinkpad-x9-15-gen-1-sg
   - lenovo/thinkpad-x9-15-gen-1-sg-vpro
-- mark: 15p Gen 1 SG
-  name: ThinkPad X9-15p Gen 1 SG
+- name: ThinkPad X9-15p Gen 1 SG
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4QET.SG.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4QET.SG.firmware

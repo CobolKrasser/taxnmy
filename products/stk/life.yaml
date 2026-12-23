@@ -13,40 +13,35 @@ aliases:
 - stk/life-9
 - stk/life-plus-s
 models:
-- mark: '5'
-  name: Life 5
+- name: Life 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - stk/life-5
-- mark: '8'
-  name: Life 8
+- name: Life 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - stk/life-8
-- mark: 8S
-  name: Life 8S
+- name: Life 8S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - stk/life-8s
-- mark: '9'
-  name: Life_9
+- name: Life_9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - stk/life-9
-- mark: Plus S
-  name: Life Plus S
+- name: Life Plus S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -10,16 +10,14 @@ aliases:
 - ihunt/s24-plus
 - ihunt/s24-ultra
 models:
-- mark: PLUS
-  name: S24 PLUS
+- name: S24 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/s24-plus
-- mark: ULTRA
-  name: S24 ULTRA
+- name: S24 ULTRA
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -11,24 +11,21 @@ aliases:
 - mobiistar/c1-power
 - mobiistar/c1-shine
 models:
-- mark: 1st gen
-  name: C1 (1st gen)
+- name: C1 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobiistar/c1-shine
-- mark: Lite
-  name: C1 Lite
+- name: C1 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobiistar/c1-lite
-- mark: Power
-  name: C1 Power
+- name: C1 Power
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

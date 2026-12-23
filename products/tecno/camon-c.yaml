@@ -10,16 +10,14 @@ aliases:
 - tecno/camon-c7
 - tecno/camon-c9
 models:
-- mark: C7
-  name: CAMON C7
+- name: CAMON C7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/camon-c7
-- mark: C9
-  name: Camon C9
+- name: Camon C9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

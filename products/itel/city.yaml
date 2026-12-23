@@ -13,40 +13,35 @@ aliases:
 - itel/city100
 - itel/city-300-5g
 models:
-- mark: '200'
-  name: CITY 200
+- name: CITY 200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/city-200
-- mark: 200+
-  name: CITY 200+
+- name: CITY 200+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/city-200-plus
-- mark: 200s
-  name: CITY 200s
+- name: CITY 200s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/city-200s
-- mark: City100
-  name: City100
+- name: City100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/city100
-- mark: 300 5G
-  name: CITY 300 5G
+- name: CITY 300 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

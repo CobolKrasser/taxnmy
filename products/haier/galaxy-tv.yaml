@@ -11,24 +11,21 @@ aliases:
 - haier/galaxy-tv-fe
 - haier/galaxy-tv-fr
 models:
-- mark: AEL
-  name: Galaxy TV AEL
+- name: Galaxy TV AEL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - haier/galaxy-tv-ael
-- mark: FE
-  name: Galaxy TV FE
+- name: Galaxy TV FE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - haier/galaxy-tv-fe
-- mark: FR
-  name: Galaxy TV FR
+- name: Galaxy TV FR
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

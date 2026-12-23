@@ -10,16 +10,14 @@ aliases:
 - tcl/406i
 - tcl/406s
 models:
-- mark: 1st gen
-  name: 406 (1st gen)
+- name: 406 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/406s
-- mark: 406i
-  name: 406i
+- name: 406i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

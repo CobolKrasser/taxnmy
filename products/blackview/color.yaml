@@ -10,16 +10,14 @@ aliases:
 - blackview/color-6
 - blackview/color-8
 models:
-- mark: '6'
-  name: COLOR 6
+- name: COLOR 6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/color-6
-- mark: '8'
-  name: COLOR 8
+- name: COLOR 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -22,16 +22,14 @@ aliases:
 - plimpton/kids20a15-a537
 - plimpton/kids30-a16-jae
 models:
-- mark: 10_ver13
-  name: Kids_10_ver13
+- name: Kids_10_ver13
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - plimpton/kids-10-ver13
-- mark: 10_ver14
-  name: Kids_10_ver14
+- name: Kids_10_ver14
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -39,32 +37,28 @@ models:
   aliases:
   - plimpton/kids-10-ver14
   - plimpton/kids-10-ver14-eea
-- mark: '8'
-  name: Kids_8
+- name: Kids_8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - plimpton/kids-8
-- mark: Kids10_A16_JAE
-  name: Kids10_A16_JAE
+- name: Kids10_A16_JAE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - plimpton/kids10-a16-jae
-- mark: Kids20_A16_JAE
-  name: Kids20_A16_JAE
+- name: Kids20_A16_JAE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - plimpton/kids20-a16-jae
-- mark: Kids20_PA15
-  name: Kids20_PA15
+- name: Kids20_PA15
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -72,8 +66,7 @@ models:
   aliases:
   - plimpton/kids20-pa15
   - plimpton/kids20-pa15-eea
-- mark: Kids20A14
-  name: Kids20A14
+- name: Kids20A14
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -81,8 +74,7 @@ models:
   aliases:
   - plimpton/kids20a14
   - plimpton/kids20a14-eea
-- mark: Kids20A15
-  name: Kids20A15
+- name: Kids20A15
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -90,16 +82,14 @@ models:
   aliases:
   - plimpton/kids20a15
   - plimpton/kids20a15-eea
-- mark: kids20A15_A537
-  name: kids20A15_A537
+- name: kids20A15_A537
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - plimpton/kids20a15-a537
-- mark: Kids30_A16_JAE
-  name: Kids30_A16_JAE
+- name: Kids30_A16_JAE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

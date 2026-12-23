@@ -11,6 +11,18 @@ The version follows [Semantic Versioning](https://semver.org/):
   a new kind;
 - **patch**: a change that does not change which files are valid, such as a description.
 
+## 5.0.0 — 2026-12-23
+
+- Model: the field `mark` is removed and `name` is required: the whole name of the model as the source
+  writes it, without the brand. A file with `mark` is no longer valid. In every existing file the line
+  `mark` is taken out; nothing else in them changes.
+- Model: the address brand/product/model follows from `name` (README, Models): the name as a key part,
+  without the brand and then without the product part of the key at its start. Most addresses stay as
+  they are; others change, such as `mozilla/firefox/android` to `mozilla/firefox/for-android`. The keys
+  and aliases do not change.
+- Part: the address brand/product#part leaves out the brand at the start of the name, as the name of the
+  part as a key does: SAP Kernel of `sap/netweaver` is `sap/netweaver#kernel`. No file carries `parts` yet.
+
 ## 4.6.0 — 2026-12-23
 
 - Product: a new optional field `parts`: the pieces that get no updates of their own and are updated

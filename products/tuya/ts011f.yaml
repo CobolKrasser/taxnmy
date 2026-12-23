@@ -26,130 +26,113 @@ aliases:
 - tuya/ts011f-wall-outlet
 - tuya/ts011f-with-threshold
 models:
-- mark: '1'
-  name: TS011F_1
+- name: TS011F_1
   source: https://www.zigbee2mqtt.io/devices/TS011F_1.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS011F_1.html
   aliases:
   - tuya/ts011f-1
-- mark: 2_gang_2_usb_wall
-  name: TS011F_2_gang_2_usb_wall
+- name: TS011F_2_gang_2_usb_wall
   source: https://www.zigbee2mqtt.io/devices/TS011F_2_gang_2_usb_wall.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS011F_2_gang_2_usb_wall.html
   aliases:
   - tuya/ts011f-2-gang-2-usb-wall
-- mark: 2_gang_power
-  name: TS011F_2_gang_power
+- name: TS011F_2_gang_power
   source: https://www.zigbee2mqtt.io/devices/TS011F_2_gang_power.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS011F_2_gang_power.html
   aliases:
   - tuya/ts011f-2-gang-power
-- mark: 2_gang_wall
-  name: TS011F_2_gang_wall
+- name: TS011F_2_gang_wall
   source: https://www.zigbee2mqtt.io/devices/TS011F_2_gang_wall.html
   versions:
     source: https://www.zigbee2mqtt.io/devices/TS011F_2_gang_wall.html
   aliases:
   - tuya/ts011f-2-gang-wall
-- mark: 3_gang
-  name: TS011F_3_gang
+- name: TS011F_3_gang
   source: https://www.zigbee2mqtt.io/devices/TS011F_3_gang.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS011F_3_gang.html
   aliases:
   - tuya/ts011f-3-gang
-- mark: '4'
-  name: TS011F_4
+- name: TS011F_4
   source: https://www.zigbee2mqtt.io/devices/TS011F_4.html
   versions:
     source: https://www.zigbee2mqtt.io/devices/TS011F_4.html
   aliases:
   - tuya/ts011f-4
-- mark: '5'
-  name: TS011F_5
+- name: TS011F_5
   source: https://www.zigbee2mqtt.io/devices/TS011F_5.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS011F_5.html
   aliases:
   - tuya/ts011f-5
-- mark: din_smart_relay
-  name: TS011F_din_smart_relay
+- name: TS011F_din_smart_relay
   source: https://www.zigbee2mqtt.io/devices/TS011F_din_smart_relay.html
   versions:
     source: https://www.zigbee2mqtt.io/devices/TS011F_din_smart_relay.html
   aliases:
   - tuya/ts011f-din-smart-relay
-- mark: din_smart_relay_polling
-  name: TS011F_din_smart_relay_polling
+- name: TS011F_din_smart_relay_polling
   source: https://www.zigbee2mqtt.io/devices/TS011F_din_smart_relay_polling.html
   versions:
     source: https://www.zigbee2mqtt.io/devices/TS011F_din_smart_relay_polling.html
   aliases:
   - tuya/ts011f-din-smart-relay-polling
-- mark: plug_1
-  name: TS011F_plug_1
+- name: TS011F_plug_1
   source: https://www.zigbee2mqtt.io/devices/TS011F_plug_1.html
   versions:
     source: https://www.zigbee2mqtt.io/devices/TS011F_plug_1.html
   aliases:
   - tuya/ts011f-plug-1
-- mark: plug_2
-  name: TS011F_plug_2
+- name: TS011F_plug_2
   source: https://www.zigbee2mqtt.io/devices/TS011F_plug_2.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS011F_plug_2.html
   aliases:
   - tuya/ts011f-plug-2
-- mark: plug_3
-  name: TS011F_plug_3
+- name: TS011F_plug_3
   source: https://www.zigbee2mqtt.io/devices/TS011F_plug_3.html
   versions:
     source: https://www.zigbee2mqtt.io/devices/TS011F_plug_3.html
   aliases:
   - tuya/ts011f-plug-3
-- mark: quad_power1
-  name: TS011F_quad_power1
+- name: TS011F_quad_power1
   source: https://www.zigbee2mqtt.io/devices/TS011F_quad_power1.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS011F_quad_power1.html
   aliases:
   - tuya/ts011f-quad-power1
-- mark: socket_module
-  name: TS011F_socket_module
+- name: TS011F_socket_module
   source: https://www.zigbee2mqtt.io/devices/TS011F_socket_module.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS011F_socket_module.html
   aliases:
   - tuya/ts011f-socket-module
-- mark: switch_5_gang
-  name: TS011F_switch_5_gang
+- name: TS011F_switch_5_gang
   source: https://www.zigbee2mqtt.io/devices/TS011F_switch_5_gang.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS011F_switch_5_gang.html
   aliases:
   - tuya/ts011f-switch-5-gang
-- mark: wall_outlet
-  name: TS011F_wall_outlet
+- name: TS011F_wall_outlet
   source: https://www.zigbee2mqtt.io/devices/TS011F_wall_outlet.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS011F_wall_outlet.html
   aliases:
   - tuya/ts011f-wall-outlet
-- mark: with_threshold
-  name: TS011F_with_threshold
+- name: TS011F_with_threshold
   source: https://www.zigbee2mqtt.io/devices/TS011F_with_threshold.html
   versions:
     source: https://www.zigbee2mqtt.io/devices/TS011F_with_threshold.html

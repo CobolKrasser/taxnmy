@@ -10,16 +10,14 @@ aliases:
 - nec/medias-tab-n-06d
 - nec/medias-tab-ul-n-08d
 models:
-- mark: N-06D
-  name: MEDIAS TAB N-06D
+- name: MEDIAS TAB N-06D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - nec/medias-tab-n-06d
-- mark: UL N-08D
-  name: MEDIAS TAB UL N-08D
+- name: MEDIAS TAB UL N-08D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -14,8 +14,7 @@ aliases:
 - m-horse/pad-17promax
 - m-horse/pad-17promax-ru
 models:
-- mark: '17'
-  name: Pad_17
+- name: Pad_17
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -23,8 +22,7 @@ models:
   aliases:
   - m-horse/pad-17
   - m-horse/pad-17-us
-- mark: 17Pro
-  name: Pad_17Pro
+- name: Pad_17Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -32,8 +30,7 @@ models:
   aliases:
   - m-horse/pad-17pro
   - m-horse/pad-17pro-ru
-- mark: 17ProMax
-  name: Pad_17ProMax
+- name: Pad_17ProMax
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

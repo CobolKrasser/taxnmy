@@ -12,32 +12,28 @@ aliases:
 - blu/life-one-x3
 - blu/life-one-x2-mini
 models:
-- mark: X
-  name: LIFE ONE X
+- name: LIFE ONE X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/life-one-x
-- mark: X2
-  name: LIFE ONE X2
+- name: LIFE ONE X2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/life-one-x2
-- mark: X3
-  name: Life One X3
+- name: Life One X3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/life-one-x3
-- mark: X2 MINI
-  name: LIFE ONE X2 MINI
+- name: LIFE ONE X2 MINI
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

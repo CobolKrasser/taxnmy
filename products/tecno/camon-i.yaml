@@ -16,14 +16,12 @@ aliases:
 - tecno/camon-i-sky3
 - tecno/camon-i-twin
 models:
-- mark: 1st gen
-  name: CAMON i (1st gen)
+- name: CAMON i (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: CAMON i 2
+- name: CAMON i 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -31,48 +29,42 @@ models:
   aliases:
   - tecno/camon-i-2
   - tecno/camon-i2
-- mark: 2X
-  name: CAMON i 2X
+- name: CAMON i 2X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/camon-i-2x
-- mark: '4'
-  name: CAMON i 4
+- name: CAMON i 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/camon-i-4
-- mark: Ace
-  name: CAMON I Ace
+- name: CAMON I Ace
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/camon-i-ace
-- mark: Air
-  name: Camon I Air
+- name: Camon I Air
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/camon-i-air
-- mark: SKY3
-  name: CAMON i SKY3
+- name: CAMON i SKY3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/camon-i-sky3
-- mark: Twin
-  name: Camon i Twin
+- name: Camon i Twin
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

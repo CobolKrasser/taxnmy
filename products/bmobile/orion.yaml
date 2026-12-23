@@ -12,32 +12,28 @@ aliases:
 - bmobile/orion-a3-tg05
 - bmobile/orion-tg05
 models:
-- mark: A2_TG06
-  name: ORION_A2_TG06
+- name: ORION_A2_TG06
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/orion-a2-tg06
-- mark: A2_TG07NI
-  name: ORION_A2_TG07NI
+- name: ORION_A2_TG07NI
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/orion-a2-tg07ni
-- mark: A3_TG05
-  name: ORION_A3_TG05
+- name: ORION_A3_TG05
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/orion-a3-tg05
-- mark: TG05
-  name: ORION_TG05
+- name: ORION_TG05
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

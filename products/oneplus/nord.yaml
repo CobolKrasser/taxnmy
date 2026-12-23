@@ -12,43 +12,37 @@ aliases:
 - oneplus/nord-3-5g
 - oneplus/nord2-5g
 models:
-- mark: 1st gen
-  name: Nord (1st gen)
+- name: Nord (1st gen)
   source: https://wiki.lineageos.org/devices/avicii/
   versions:
     source: https://wiki.lineageos.org/devices/avicii/
-- mark: '4'
-  name: Nord 4
+- name: Nord 4
   source: https://wiki.lineageos.org/devices/avalon/
   versions:
     source: https://wiki.lineageos.org/devices/avalon/
   aliases:
   - oneplus/nord-4
-- mark: '5'
-  name: Nord 5
+- name: Nord 5
   source: https://wiki.lineageos.org/devices/lexus/
   versions:
     source: https://wiki.lineageos.org/devices/lexus/
   aliases:
   - oneplus/nord-5
-- mark: '6'
-  name: Nord 6
+- name: Nord 6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oneplus/nord-6
-- mark: 3 5G
-  name: Nord 3 5G
+- name: Nord 3 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oneplus/nord-3-5g
-- mark: 2 5G
-  name: Nord2 5G
+- name: Nord2 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

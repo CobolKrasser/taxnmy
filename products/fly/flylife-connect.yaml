@@ -11,24 +11,21 @@ aliases:
 - fly/flylife-connect-7-3g-2
 - fly/flylife-connect-7-85-3g-2
 models:
-- mark: '10.1'
-  name: Flylife Connect 10.1
+- name: Flylife Connect 10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fly/flylife-connect-10-1
-- mark: 7 3G 2
-  name: Flylife Connect 7 3G 2
+- name: Flylife Connect 7 3G 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fly/flylife-connect-7-3g-2
-- mark: 7.85 3G 2
-  name: Flylife Connect 7.85 3G 2
+- name: Flylife Connect 7.85 3G 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

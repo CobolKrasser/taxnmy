@@ -17,62 +17,54 @@ aliases:
 - sharp/aquos-zero6
 - sharp/aquos-zero5g-basic-dx
 models:
-- mark: 1st gen
-  name: AQUOS zero (1st gen)
+- name: AQUOS zero (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: (SH-M10)
-  name: AQUOS zero (SH-M10)
+- name: AQUOS zero (SH-M10)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-zero-sh-m10
-- mark: zero2 906SH
-  name: AQUOS zero2 906SH
+- name: AQUOS zero2 906SH
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-zero2-906sh
-- mark: zero2 SH-01M
-  name: AQUOS zero2 SH-01M
+- name: AQUOS zero2 SH-01M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-zero2-sh-01m
-- mark: zero2 SH-M13
-  name: AQUOS zero2 SH-M13
+- name: AQUOS zero2 SH-M13
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-zero2-sh-m13
-- mark: zero2 SH-Z20
-  name: AQUOS zero2 SH-Z20
+- name: AQUOS zero2 SH-Z20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-zero2-sh-z20
-- mark: zero2 SHV47
-  name: AQUOS zero2 SHV47
+- name: AQUOS zero2 SHV47
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-zero2-shv47
-- mark: zero5G basic
-  name: AQUOS zero5G basic
+- name: AQUOS zero5G basic
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -80,8 +72,7 @@ models:
   aliases:
   - sharp/aquos-zero5g-basic
   - sharp/aquos-zero5g-basic-dx
-- mark: zero6
-  name: AQUOS zero6
+- name: AQUOS zero6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -11,30 +11,26 @@ aliases:
 - mobicel/fever-plus-h
 - mobicel/fever-plus-j
 models:
-- mark: 1st gen
-  name: FEVER (1st gen)
+- name: FEVER (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Plus
-  name: Fever_Plus
+- name: Fever_Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobicel/fever-plus
-- mark: PLUS_H
-  name: FEVER_PLUS_H
+- name: FEVER_PLUS_H
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobicel/fever-plus-h
-- mark: Plus_J
-  name: Fever_Plus_J
+- name: Fever_Plus_J
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

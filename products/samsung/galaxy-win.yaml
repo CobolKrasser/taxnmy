@@ -11,30 +11,26 @@ aliases:
 - samsung/galaxy-win-pro
 - samsung/galaxy-win2
 models:
-- mark: 1st gen
-  name: Galaxy Win (1st gen)
+- name: Galaxy Win (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Duos
-  name: Galaxy Win Duos
+- name: Galaxy Win Duos
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-win-duos
-- mark: Pro
-  name: Galaxy Win Pro
+- name: Galaxy Win Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-win-pro
-- mark: Win2
-  name: Galaxy Win2
+- name: Galaxy Win2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

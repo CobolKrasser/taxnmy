@@ -63,32 +63,28 @@ aliases:
 - motorola/lenovo-xt2081-4
 - motorola/moto-e-7-plus
 models:
-- mark: (1st Gen)
-  name: Moto E (1st Gen)
+- name: Moto E (1st Gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e-1st-gen
-- mark: (2015)
-  name: moto e (2015)
+- name: moto e (2015)
   source: https://wiki.lineageos.org/devices/otus/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/otus/
   aliases:
   - motorola/moto-e-2015
-- mark: (2nd Gen)
-  name: Moto E (2nd Gen)
+- name: Moto E (2nd Gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e-2nd-gen
-- mark: (4)
-  name: Moto E (4)
+- name: Moto E (4)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -97,8 +93,7 @@ models:
   - motorola/moto-e-4
   - motorola/moto-e4
   - motorola/moto-e-4-plus
-- mark: (5)
-  name: Moto E (5)
+- name: Moto E (5)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -109,8 +104,7 @@ models:
   - motorola/moto-e-5-cruise
   - motorola/moto-e-5-play
   - motorola/moto-e5-play
-- mark: (5) plus
-  name: moto e(5) plus
+- name: moto e(5) plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -118,16 +112,14 @@ models:
   aliases:
   - motorola/moto-e-5-plus
   - motorola/moto-e5-plus
-- mark: (6i)
-  name: moto e(6i)
+- name: moto e(6i)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e-6i
-- mark: (7)
-  name: moto e(7)
+- name: moto e(7)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -135,24 +127,21 @@ models:
   aliases:
   - motorola/moto-e-7
   - motorola/moto-e-7-power
-- mark: (7i) power
-  name: moto e(7i) power
+- name: moto e(7i) power
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e-7i-power
-- mark: (XT2052DL)
-  name: moto e (XT2052DL)
+- name: moto e (XT2052DL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e-xt2052dl
-- mark: E13
-  name: Moto E13
+- name: Moto E13
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -161,8 +150,7 @@ models:
   aliases:
   - motorola/moto-e13
   - motorola-mobility/moto-e13
-- mark: E14
-  name: Moto E14
+- name: Moto E14
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -172,8 +160,7 @@ models:
   - motorola/moto-e14
   - motorola-mobility/motorola-moto-e14
   - motorola/motorola-moto-e14
-- mark: E15
-  name: Moto E15
+- name: Moto E15
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -181,8 +168,7 @@ models:
   - motorola/moto-e15
   - motorola-mobility/motorola-moto-e15
   - motorola/motorola-moto-e15
-- mark: E20
-  name: Moto E20
+- name: Moto E20
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -194,8 +180,7 @@ models:
   aliases:
   - motorola/moto-e20
   - motorola-mobility/moto-e20
-- mark: E22
-  name: Moto E22
+- name: Moto E22
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -206,8 +191,7 @@ models:
   - motorola-mobility/moto-e22
   - motorola/moto-e22i
   - motorola-mobility/moto-e22i
-- mark: E22S
-  name: Moto E22S
+- name: Moto E22S
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -216,8 +200,7 @@ models:
   aliases:
   - motorola/moto-e22s
   - motorola-mobility/moto-e22s
-- mark: E3
-  name: Moto E3
+- name: Moto E3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -225,8 +208,7 @@ models:
   aliases:
   - motorola/moto-e3
   - motorola/moto-e3-power
-- mark: E30
-  name: Moto E30
+- name: Moto E30
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -235,8 +217,7 @@ models:
   aliases:
   - motorola/moto-e30
   - motorola-mobility/moto-e30
-- mark: E32
-  name: Moto E32
+- name: Moto E32
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -245,8 +226,7 @@ models:
   aliases:
   - motorola/moto-e32
   - motorola-mobility/moto-e32
-- mark: E32S
-  name: Moto E32S
+- name: Moto E32S
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -255,8 +235,7 @@ models:
   aliases:
   - motorola/moto-e32s
   - motorola-mobility/moto-e32s
-- mark: E40
-  name: Moto E40
+- name: Moto E40
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -265,72 +244,63 @@ models:
   aliases:
   - motorola/moto-e40
   - motorola-mobility/moto-e40
-- mark: e5 go
-  name: moto e5 go
+- name: moto e5 go
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e5-go
-- mark: e5 plus (XT1924-1/2/4/5)
-  name: moto e5 plus (XT1924-1/2/4/5)
+- name: moto e5 plus (XT1924-1/2/4/5)
   source: https://wiki.lineageos.org/devices/rhannah/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/rhannah/
   aliases:
   - motorola/moto-e5-plus-xt1924-1-2-4-5
-- mark: e5 plus (XT1924-3/9)
-  name: moto e5 plus (XT1924-3/9)
+- name: moto e5 plus (XT1924-3/9)
   source: https://wiki.lineageos.org/devices/ahannah/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/ahannah/
   aliases:
   - motorola/moto-e5-plus-xt1924-3-9
-- mark: e5 plus (XT1924-6/7/8)
-  name: moto e5 plus (XT1924-6/7/8)
+- name: moto e5 plus (XT1924-6/7/8)
   source: https://wiki.lineageos.org/devices/hannah/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/hannah/
   aliases:
   - motorola/moto-e5-plus-xt1924-6-7-8
-- mark: e6
-  name: moto e6
+- name: moto e6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e6
-- mark: e6 play
-  name: moto e6 play
+- name: moto e6 play
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e6-play
-- mark: e⁶ plus
-  name: moto e⁶ plus
+- name: moto e⁶ plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e6-plus
-- mark: e⁶ˢ
-  name: moto e⁶ˢ
+- name: moto e⁶ˢ
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-e6s
-- mark: e7 plus
-  name: moto e7 plus
+- name: moto e7 plus
   source: https://wiki.lineageos.org/devices/guam/
   versions:
     source: https://wiki.lineageos.org/devices/guam/variant1/

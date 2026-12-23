@@ -17,14 +17,12 @@ aliases:
 - xiaomi/poco-pad-m1
 - poco/poco-pad-m1
 models:
-- mark: 1st gen
-  name: Pad (1st gen)
+- name: Pad (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: C1
-  name: Pad C1
+- name: Pad C1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -33,8 +31,7 @@ models:
   - poco/pad-c1
   - xiaomi/poco-pad-c1
   - poco/poco-pad-c1
-- mark: M1
-  name: Pad M1
+- name: Pad M1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

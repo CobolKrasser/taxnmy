@@ -67,32 +67,28 @@ aliases:
 - vivo/x90-pro-plus
 - vivo/x80-lite-5g
 models:
-- mark: X100
-  name: X100
+- name: X100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x100
-- mark: X100 Pro
-  name: X100 Pro
+- name: X100 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x100-pro
-- mark: X100 Ultra
-  name: X100 Ultra
+- name: X100 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x100-ultra
-- mark: X100s
-  name: X100s
+- name: X100s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -100,16 +96,14 @@ models:
   aliases:
   - vivo/x100s
   - vivo/x100s-pro
-- mark: X20
-  name: X20
+- name: X20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x20
-- mark: X200
-  name: X200
+- name: X200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -118,40 +112,35 @@ models:
   - vivo/x200
   - vivo/x200-pro
   - vivo/x200-pro-mini
-- mark: X200 FE
-  name: X200 FE
+- name: X200 FE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x200-fe
-- mark: X200 Ultra
-  name: X200 Ultra
+- name: X200 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x200-ultra
-- mark: X200s
-  name: X200s
+- name: X200s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x200s
-- mark: X200T
-  name: X200T
+- name: X200T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x200t
-- mark: X20Plus
-  name: X20Plus
+- name: X20Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -159,32 +148,28 @@ models:
   aliases:
   - vivo/x20plus
   - vivo/x20plus-ud
-- mark: X21A
-  name: X21A
+- name: X21A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x21a
-- mark: X21i A
-  name: X21i A
+- name: X21i A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x21i-a
-- mark: X21UD A
-  name: X21UD A
+- name: X21UD A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x21ud-a
-- mark: X300
-  name: X300
+- name: X300
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -192,248 +177,217 @@ models:
   aliases:
   - vivo/x300
   - vivo/x300-pro
-- mark: X300 E
-  name: X300 E
+- name: X300 E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x300-e
-- mark: X300 FE
-  name: X300 FE
+- name: X300 FE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x300-fe
-- mark: X300 Ultra
-  name: X300 Ultra
+- name: X300 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x300-ultra
-- mark: X300s
-  name: X300s
+- name: X300s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x300s
-- mark: X5
-  name: X5
+- name: X5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x5
-- mark: X50
-  name: X50
+- name: X50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x50
-- mark: X50 Pro
-  name: X50 Pro
+- name: X50 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x50-pro
-- mark: X500
-  name: X500
+- name: X500
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x500
-- mark: X500 E
-  name: X500 E
+- name: X500 E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x500-e
-- mark: X500 Pro
-  name: X500 Pro
+- name: X500 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x500-pro
-- mark: X500 Pro Max
-  name: X500 Pro Max
+- name: X500 Pro Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x500-pro-max
-- mark: X5M
-  name: X5M
+- name: X5M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x5m
-- mark: X5Max
-  name: X5Max
+- name: X5Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x5max
-- mark: X5Max S
-  name: X5Max S
+- name: X5Max S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x5max-s
-- mark: X5MaxV
-  name: X5MaxV
+- name: X5MaxV
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x5maxv
-- mark: X5Pro
-  name: X5Pro
+- name: X5Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x5pro
-- mark: X5Pro D
-  name: X5Pro D
+- name: X5Pro D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x5pro-d
-- mark: X5Pro V
-  name: X5Pro V
+- name: X5Pro V
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x5pro-v
-- mark: X6A
-  name: X6A
+- name: X6A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x6a
-- mark: X6D
-  name: X6D
+- name: X6D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x6d
-- mark: X6Plus A
-  name: X6Plus A
+- name: X6Plus A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x6plus-a
-- mark: X6Plus D
-  name: X6Plus D
+- name: X6Plus D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x6plus-d
-- mark: X6S A
-  name: X6S A
+- name: X6S A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x6s-a
-- mark: X6SPlusA
-  name: X6SPlusA
+- name: X6SPlusA
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x6splusa
-- mark: X7
-  name: X7
+- name: X7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x7
-- mark: X70 Pro+
-  name: X70 Pro+
+- name: X70 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x70-pro-plus
-- mark: X7Plus
-  name: X7Plus
+- name: X7Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x7plus
-- mark: X80
-  name: X80
+- name: X80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x80
-- mark: X80 Pro
-  name: X80 Pro
+- name: X80 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x80-pro
-- mark: X9
-  name: X9
+- name: X9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x9
-- mark: X90
-  name: X90
+- name: X90
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -441,56 +395,49 @@ models:
   aliases:
   - vivo/x90
   - vivo/x90-pro
-- mark: X90s
-  name: X90s
+- name: X90s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x90s
-- mark: X9i
-  name: X9i
+- name: X9i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x9i
-- mark: X9Plus
-  name: X9Plus
+- name: X9Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x9plus
-- mark: X9s
-  name: X9s
+- name: X9s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x9s
-- mark: X9s Plus
-  name: X9s Plus
+- name: X9s Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x9s-plus
-- mark: X90 Pro+
-  name: X90 Pro+
+- name: X90 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x90-pro-plus
-- mark: X80 Lite 5G
-  name: X80 Lite 5G
+- name: X80 Lite 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

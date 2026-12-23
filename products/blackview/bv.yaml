@@ -85,8 +85,7 @@ aliases:
 - blackview/bv9800
 - blackview/bv9900
 models:
-- mark: BV4000Pro
-  name: BV4000Pro
+- name: BV4000Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -94,88 +93,77 @@ models:
   aliases:
   - blackview/bv4000pro
   - blackview/bv4000pro-ru
-- mark: BV4800 Pro
-  name: BV4800 Pro
+- name: BV4800 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv4800-pro
-- mark: BV4800 SE
-  name: BV4800 SE
+- name: BV4800 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv4800-se
-- mark: BV4900Pro
-  name: BV4900Pro
+- name: BV4900Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv4900pro
-- mark: BV4900s
-  name: BV4900s
+- name: BV4900s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv4900s
-- mark: BV5100Pro
-  name: BV5100Pro
+- name: BV5100Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv5100pro
-- mark: BV5200 Pro
-  name: BV5200 Pro
+- name: BV5200 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv5200-pro
-- mark: BV5300 Plus
-  name: BV5300 Plus
+- name: BV5300 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv5300-plus
-- mark: BV5300 Pro
-  name: BV5300 Pro
+- name: BV5300 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv5300-pro
-- mark: BV5500PLUS
-  name: BV5500PLUS
+- name: BV5500PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv5500plus
-- mark: BV5500Pro
-  name: BV5500Pro
+- name: BV5500Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv5500pro
-- mark: BV5800PRO
-  name: BV5800PRO
+- name: BV5800PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -183,8 +171,7 @@ models:
   aliases:
   - blackview/bv5800pro
   - blackview/bv5800pro-ru
-- mark: BV6000S
-  name: BV6000S
+- name: BV6000S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -192,48 +179,42 @@ models:
   aliases:
   - blackview/bv6000s
   - blackview/bv6000s-ru
-- mark: BV6200 Plus
-  name: BV6200 Plus
+- name: BV6200 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv6200-plus
-- mark: BV6200 Pro
-  name: BV6200 Pro
+- name: BV6200 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv6200-pro
-- mark: BV6300Pro
-  name: BV6300Pro
+- name: BV6300Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv6300pro
-- mark: BV6600E
-  name: BV6600E
+- name: BV6600E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv6600e
-- mark: BV6600Pro
-  name: BV6600Pro
+- name: BV6600Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv6600pro
-- mark: BV6800Pro
-  name: BV6800Pro
+- name: BV6800Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -241,8 +222,7 @@ models:
   aliases:
   - blackview/bv6800pro
   - blackview/bv6800pro-ru
-- mark: BV7000 Pro
-  name: BV7000 Pro
+- name: BV7000 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -253,8 +233,7 @@ models:
   aliases:
   - blackview/bv7000-pro
   - blackview/bv7000pro-ru
-- mark: BV8000 Pro
-  name: BV8000 Pro
+- name: BV8000 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -262,32 +241,28 @@ models:
   aliases:
   - blackview/bv8000-pro
   - blackview/bv8000pro-ru
-- mark: BV8900 Pro
-  name: BV8900 Pro
+- name: BV8900 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv8900-pro
-- mark: BV9000-F
-  name: BV9000-F
+- name: BV9000-F
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9000-f
-- mark: BV9000 Pro
-  name: BV9000 Pro
+- name: BV9000 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9000-pro
-- mark: BV9000 Pro-F
-  name: BV9000 Pro-F
+- name: BV9000 Pro-F
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -297,56 +272,49 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:blackview:bv9000pro-f&resultsPerPage=1
   aliases:
   - blackview/bv9000-pro-f
-- mark: BV9300 Pro
-  name: BV9300 Pro
+- name: BV9300 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9300-pro
-- mark: BV9300Pro Plus
-  name: BV9300Pro Plus
+- name: BV9300Pro Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9300pro-plus
-- mark: BV9500Plus
-  name: BV9500Plus
+- name: BV9500Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9500plus
-- mark: BV9500Pro
-  name: BV9500Pro
+- name: BV9500Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9500pro
-- mark: BV9600E
-  name: BV9600E
+- name: BV9600E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9600e
-- mark: BV9600Pro
-  name: BV9600Pro
+- name: BV9600Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9600pro
-- mark: BV9700Pro
-  name: BV9700Pro
+- name: BV9700Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -354,80 +322,70 @@ models:
   aliases:
   - blackview/bv9700pro
   - blackview/bv9700pro-eea
-- mark: BV9800Pro
-  name: BV9800Pro
+- name: BV9800Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9800pro
-- mark: BV9900E
-  name: BV9900E
+- name: BV9900E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9900e
-- mark: BV9900Pro
-  name: BV9900Pro
+- name: BV9900Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9900pro
-- mark: BV4000
-  name: BV4000
+- name: BV4000
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv4000
-- mark: BV4800
-  name: BV4800
+- name: BV4800
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv4800
-- mark: BV4900
-  name: BV4900
+- name: BV4900
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv4900
-- mark: BV5100
-  name: BV5100
+- name: BV5100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv5100
-- mark: BV5200
-  name: BV5200
+- name: BV5200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv5200
-- mark: BV5300
-  name: BV5300
+- name: BV5300
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv5300
-- mark: BV5500
-  name: BV5500
+- name: BV5500
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -435,8 +393,7 @@ models:
   aliases:
   - blackview/bv5500
   - blackview/bv5500s
-- mark: BV5800
-  name: BV5800
+- name: BV5800
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -444,56 +401,49 @@ models:
   aliases:
   - blackview/bv5800
   - blackview/bv5800-ru
-- mark: BV5900
-  name: BV5900
+- name: BV5900
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv5900
-- mark: BV6100
-  name: BV6100
+- name: BV6100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv6100
-- mark: BV6200
-  name: BV6200
+- name: BV6200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv6200
-- mark: BV6300
-  name: BV6300
+- name: BV6300
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv6300
-- mark: BV6600
-  name: BV6600
+- name: BV6600
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv6600
-- mark: BV6900
-  name: BV6900
+- name: BV6900
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv6900
-- mark: BV7000
-  name: BV7000
+- name: BV7000
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -501,64 +451,56 @@ models:
   aliases:
   - blackview/bv7000
   - blackview/bv7000-ru
-- mark: BV7100
-  name: BV7100
+- name: BV7100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv7100
-- mark: BV7200
-  name: BV7200
+- name: BV7200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv7200
-- mark: BV7300
-  name: BV7300
+- name: BV7300
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv7300
-- mark: BV8100
-  name: BV8100
+- name: BV8100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv8100
-- mark: BV8200
-  name: BV8200
+- name: BV8200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv8200
-- mark: BV8800
-  name: BV8800
+- name: BV8800
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv8800
-- mark: BV8900
-  name: BV8900
+- name: BV8900
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv8900
-- mark: BV9000
-  name: BV9000
+- name: BV9000
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -566,32 +508,28 @@ models:
   aliases:
   - blackview/bv9000
   - blackview/bv9000-ru
-- mark: BV9100
-  name: BV9100
+- name: BV9100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9100
-- mark: BV9200
-  name: BV9200
+- name: BV9200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9200
-- mark: BV9300
-  name: BV9300
+- name: BV9300
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9300
-- mark: BV9500
-  name: BV9500
+- name: BV9500
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -599,24 +537,21 @@ models:
   aliases:
   - blackview/bv9500
   - blackview/bv9500-ru
-- mark: BV9600
-  name: BV9600
+- name: BV9600
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9600
-- mark: BV9800
-  name: BV9800
+- name: BV9800
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9800
-- mark: BV9900
-  name: BV9900
+- name: BV9900
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

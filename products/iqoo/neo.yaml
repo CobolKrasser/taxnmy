@@ -58,8 +58,7 @@ aliases:
 - iqoo/neo12
 - iqoo/neo-10
 models:
-- mark: 10R
-  name: Neo 10R
+- name: Neo 10R
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -68,8 +67,7 @@ models:
   - iqoo/neo-10r
   - vivo/iqoo-neo-10r
   - iqoo/iqoo-neo-10r
-- mark: Neo10
-  name: Neo10
+- name: Neo10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -79,8 +77,7 @@ models:
   - vivo/iqoo-neo10
   - iqoo/iqoo-neo10
   - iqoo/neo-10
-- mark: Neo10 Pro
-  name: Neo10 Pro
+- name: Neo10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -89,8 +86,7 @@ models:
   - iqoo/neo10-pro
   - vivo/iqoo-neo10-pro
   - iqoo/iqoo-neo10-pro
-- mark: Neo5S
-  name: Neo5S
+- name: Neo5S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -99,8 +95,7 @@ models:
   - iqoo/neo5s
   - vivo/iqoo-neo5s
   - iqoo/iqoo-neo5s
-- mark: Neo6
-  name: Neo6
+- name: Neo6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -109,8 +104,7 @@ models:
   - iqoo/neo6
   - vivo/iqoo-neo6
   - iqoo/iqoo-neo6
-- mark: Neo6 SE
-  name: Neo6 SE
+- name: Neo6 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -119,8 +113,7 @@ models:
   - iqoo/neo6-se
   - vivo/iqoo-neo6-se
   - iqoo/iqoo-neo6-se
-- mark: Neo7
-  name: Neo7
+- name: Neo7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -129,8 +122,7 @@ models:
   - iqoo/neo7
   - vivo/iqoo-neo7
   - iqoo/iqoo-neo7
-- mark: Neo7 Pro
-  name: Neo7 Pro
+- name: Neo7 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -139,8 +131,7 @@ models:
   - iqoo/neo7-pro
   - vivo/iqoo-neo7-pro
   - iqoo/iqoo-neo7-pro
-- mark: Neo7 SE
-  name: Neo7 SE
+- name: Neo7 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -149,8 +140,7 @@ models:
   - iqoo/neo7-se
   - vivo/iqoo-neo7-se
   - iqoo/iqoo-neo7-se
-- mark: Neo8
-  name: Neo8
+- name: Neo8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -159,8 +149,7 @@ models:
   - iqoo/neo8
   - vivo/iqoo-neo8
   - iqoo/iqoo-neo8
-- mark: Neo8 Pro
-  name: Neo8 Pro
+- name: Neo8 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -169,8 +158,7 @@ models:
   - iqoo/neo8-pro
   - vivo/iqoo-neo8-pro
   - iqoo/iqoo-neo8-pro
-- mark: Neo9
-  name: Neo9
+- name: Neo9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -179,8 +167,7 @@ models:
   - iqoo/neo9
   - vivo/iqoo-neo9
   - iqoo/iqoo-neo9
-- mark: Neo9 Pro
-  name: Neo9 Pro
+- name: Neo9 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -189,8 +176,7 @@ models:
   - iqoo/neo9-pro
   - vivo/iqoo-neo9-pro
   - iqoo/iqoo-neo9-pro
-- mark: Neo9S Pro
-  name: Neo9S Pro
+- name: Neo9S Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -199,8 +185,7 @@ models:
   - iqoo/neo9s-pro
   - vivo/iqoo-neo9s-pro
   - iqoo/iqoo-neo9s-pro
-- mark: Neo9S Pro+
-  name: Neo9S Pro+
+- name: Neo9S Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -209,24 +194,21 @@ models:
   - iqoo/neo9s-pro-plus
   - vivo/iqoo-neo9s-pro-plus
   - iqoo/iqoo-neo9s-pro-plus
-- mark: Neo10 Pro+
-  name: Neo10 Pro+
+- name: Neo10 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/neo10-pro-plus
-- mark: Neo11
-  name: Neo11
+- name: Neo11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/neo11
-- mark: Neo12
-  name: Neo12
+- name: Neo12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

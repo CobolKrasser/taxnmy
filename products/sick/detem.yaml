@@ -10,8 +10,7 @@ aliases:
 - sick/detem4-core-a-p
 - sick/detem4-lt-muting-a-p
 models:
-- mark: deTem4 A/P
-  name: deTem4 A/P
+- name: deTem4 A/P
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json
@@ -26,8 +25,7 @@ models:
     source: https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0003.json
   aliases:
   - sick/detem4-a-p
-- mark: deTem4 Core A/P
-  name: deTem4 Core A/P
+- name: deTem4 Core A/P
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json
@@ -38,8 +36,7 @@ models:
     source: https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0003.json
   aliases:
   - sick/detem4-core-a-p
-- mark: deTem4 LT Muting A/P
-  name: deTem4 LT Muting A/P
+- name: deTem4 LT Muting A/P
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json

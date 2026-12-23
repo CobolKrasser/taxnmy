@@ -12,22 +12,19 @@ aliases:
 - sony/xperia-neo-v
 - sony/mt11i
 models:
-- mark: 1st gen
-  name: Xperia Neo (1st gen)
+- name: Xperia Neo (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: L
-  name: Xperia neo L
+- name: Xperia neo L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-neo-l
-- mark: V
-  name: Xperia neo V
+- name: Xperia neo V
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

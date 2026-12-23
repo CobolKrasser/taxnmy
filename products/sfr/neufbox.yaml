@@ -11,16 +11,14 @@ aliases:
 - sfr/neufbox4-nb4
 - sfr/neufbox6-nb6
 models:
-- mark: Neufbox4 (NB4)
-  name: Neufbox4 (NB4)
+- name: Neufbox4 (NB4)
   source: https://openwrt.org/toh/sfr/neufbox_4
   versions:
     assumed: true
     listed: https://openwrt.org/toh/sfr/neufbox_4
   aliases:
   - sfr/neufbox4-nb4
-- mark: Neufbox6 (NB6)
-  name: Neufbox6 (NB6)
+- name: Neufbox6 (NB6)
   source: https://openwrt.org/toh/hwdata/sfr/sfr_neufbox6
   versions:
     source: https://openwrt.org/toh/hwdata/sfr/sfr_neufbox6

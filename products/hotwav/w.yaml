@@ -12,32 +12,28 @@ aliases:
 - hotwav/w10
 - hotwav/w11
 models:
-- mark: W10 Pro
-  name: W10 Pro
+- name: W10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/w10-pro
-- mark: W11 Pro
-  name: W11 Pro
+- name: W11 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/w11-pro
-- mark: W10
-  name: W10
+- name: W10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/w10
-- mark: W11
-  name: W11
+- name: W11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

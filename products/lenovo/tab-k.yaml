@@ -28,8 +28,7 @@ aliases:
 - lenovo/tab-k11e
 - lenovo/tab-k8
 models:
-- mark: K10
-  name: Tab K10
+- name: Tab K10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -37,16 +36,14 @@ models:
   aliases:
   - lenovo/tab-k10
   - lenovo/tab-k10-prc
-- mark: K10c
-  name: Tab K10c
+- name: Tab K10c
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/tab-k10c
-- mark: K11
-  name: Tab K11
+- name: Tab K11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -58,8 +55,7 @@ models:
   - lenovo/tab-k11-tb330fu
   - lenovo/tab-k11-tb330fu-tb330fup-tb330xu-tb330xup
   - lenovo/tab-k11-tb330xu
-- mark: K11 Plus
-  name: Tab K11 Plus
+- name: Tab K11 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -74,16 +70,14 @@ models:
   - lenovo/tab-k11-plus-lte-tb352fu-tb352xu
   - lenovo/tab-k11-plus-lte-tb352xu
   - lenovo/tab-k11-plus-wifi-tb352fu
-- mark: K11e
-  name: Tab K11e
+- name: Tab K11e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/tab-k11e
-- mark: K8
-  name: Tab K8
+- name: Tab K8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

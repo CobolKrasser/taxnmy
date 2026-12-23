@@ -18,8 +18,7 @@ aliases:
 - siemens/siplus-hmi-ktp700-basic
 - siemens/siplus-hmi-ktp900-basic
 models:
-- mark: Mobile Panels KTP400F
-  name: SIMATIC HMI KTP Mobile Panels KTP400F
+- name: SIMATIC HMI KTP Mobile Panels KTP400F
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -28,8 +27,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_hmi_ktp_mobile_panels_ktp400f&resultsPerPage=1
   aliases:
   - siemens/simatic-hmi-ktp-mobile-panels-ktp400f
-- mark: KTP1200 Basic
-  name: SIMATIC HMI KTP1200 Basic
+- name: SIMATIC HMI KTP1200 Basic
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -45,8 +43,7 @@ models:
   aliases:
   - siemens/simatic-hmi-ktp1200-basic
   - siemens/siplus-hmi-ktp1200-basic
-- mark: KTP400 Basic
-  name: SIMATIC HMI KTP400 Basic
+- name: SIMATIC HMI KTP400 Basic
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -62,8 +59,7 @@ models:
   aliases:
   - siemens/simatic-hmi-ktp400-basic
   - siemens/siplus-hmi-ktp400-basic
-- mark: KTP700 Basic
-  name: SIMATIC HMI KTP700 Basic
+- name: SIMATIC HMI KTP700 Basic
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -79,8 +75,7 @@ models:
   aliases:
   - siemens/simatic-hmi-ktp700-basic
   - siemens/siplus-hmi-ktp700-basic
-- mark: KTP700F Mobile Arctic
-  name: SIMATIC HMI KTP700F Mobile Arctic
+- name: SIMATIC HMI KTP700F Mobile Arctic
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -89,8 +84,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_hmi_ktp700f_mobile_arctic&resultsPerPage=1
   aliases:
   - siemens/simatic-hmi-ktp700f-mobile-arctic
-- mark: KTP900 Basic
-  name: SIMATIC HMI KTP900 Basic
+- name: SIMATIC HMI KTP900 Basic
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

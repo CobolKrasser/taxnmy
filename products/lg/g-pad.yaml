@@ -45,16 +45,14 @@ aliases:
 - lg/g-pad-ii-10-1-fhd-4g-lte
 - lg/g-pad-iii-10-1-fhd-lte
 models:
-- mark: 5 10.1 FHD
-  name: G Pad 5 10.1 FHD
+- name: G Pad 5 10.1 FHD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-5-10-1-fhd
-- mark: '8.0'
-  name: G Pad 8.0
+- name: G Pad 8.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -66,8 +64,7 @@ models:
   - lg/gpad-7-0
   - lg/g-pad-7-0-wifi
   second_source: https://wiki.lineageos.org/devices/v400/
-- mark: '8.3'
-  name: G Pad 8.3
+- name: G Pad 8.3
   source: https://wiki.lineageos.org/devices/v500/
   versions:
     assumed: true
@@ -76,48 +73,42 @@ models:
   - lg/g-pad-8-3
   - lg/g-pad-8-3-lte
   second_source: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: 8+
-  name: G Pad 8+
+- name: G Pad 8+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-8-plus
-- mark: F 8.0
-  name: G Pad F 8.0
+- name: G Pad F 8.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-f-8-0
-- mark: F 8.0 2nd Gen
-  name: G Pad F 8.0 2nd Gen
+- name: G Pad F 8.0 2nd Gen
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-f-8-0-2nd-gen
-- mark: F2 8.0
-  name: G Pad F2 8.0
+- name: G Pad F2 8.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-f2-8-0
-- mark: F7.0
-  name: G Pad F7.0
+- name: G Pad F7.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-f7-0
-- mark: II 10.1 FHD
-  name: G Pad II 10.1 FHD
+- name: G Pad II 10.1 FHD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -125,80 +116,70 @@ models:
   aliases:
   - lg/g-pad-ii-10-1-fhd
   - lg/g-pad-ii-10-1-fhd-4g-lte
-- mark: II 8.0
-  name: G Pad II 8.0
+- name: G Pad II 8.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-ii-8-0
-- mark: II 8.3
-  name: G Pad II 8.3
+- name: G Pad II 8.3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-ii-8-3
-- mark: III 8.0
-  name: G Pad III 8.0
+- name: G Pad III 8.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-iii-8-0
-- mark: III 8.0 FHD
-  name: G Pad III 8.0 FHD
+- name: G Pad III 8.0 FHD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-iii-8-0-fhd
-- mark: IV 8.0
-  name: G Pad IV 8.0
+- name: G Pad IV 8.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-iv-8-0
-- mark: X 8.0
-  name: G Pad X 8.0
+- name: G Pad X 8.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-x-8-0
-- mark: X 8.3
-  name: G Pad X 8.3
+- name: G Pad X 8.3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-x-8-3
-- mark: X II 10.1
-  name: G Pad X II 10.1
+- name: G Pad X II 10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-x-ii-10-1
-- mark: X2 8.0 PLUS
-  name: G Pad X2 8.0 PLUS
+- name: G Pad X2 8.0 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-x2-8-0-plus
-- mark: PADⅢ 10.1
-  name: G PADⅢ 10.1
+- name: G PADⅢ 10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -206,80 +187,70 @@ models:
   aliases:
   - lg/g-padiii-10-1
   - lg/g-pad-iii-10-1-fhd-lte
-- mark: X 10.1
-  name: Gpad X 10.1
+- name: Gpad X 10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/gpad-x-10-1
-- mark: Ⅱ 10.1
-  name: G Pad Ⅱ 10.1
+- name: G Pad Ⅱ 10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-ii-10-1
-- mark: 8.3 homeBoy
-  name: G Pad 8.3 homeBoy
+- name: G Pad 8.3 homeBoy
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-8-3-homeboy
-- mark: 8.0 LTE
-  name: G pad 8.0 LTE
+- name: G pad 8.0 LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-8-0-lte
-- mark: 8.3 Google Play Edition
-  name: G Pad 8.3 Google Play Edition
+- name: G Pad 8.3 Google Play Edition
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-8-3-google-play-edition
-- mark: 10.1 LTE
-  name: G Pad 10.1 LTE
+- name: G Pad 10.1 LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-10-1-lte
-- mark: III 8.0 Homeboy
-  name: G Pad III 8.0 Homeboy
+- name: G Pad III 8.0 Homeboy
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-iii-8-0-homeboy
-- mark: 8.0 L Edition
-  name: G Pad 8.0 L Edition
+- name: G Pad 8.0 L Edition
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-8-0-l-edition
-- mark: IV 8.0 FHD LTE
-  name: G Pad IV 8.0 FHD LTE
+- name: G Pad IV 8.0 FHD LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/g-pad-iv-8-0-fhd-lte
-- mark: II 8.0LTE
-  name: G Pad II 8.0LTE
+- name: G Pad II 8.0LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

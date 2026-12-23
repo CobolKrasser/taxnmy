@@ -75,72 +75,63 @@ aliases:
 - bmobile/ax960
 - bmobile/ax965
 models:
-- mark: AX1073+
-  name: AX1073+
+- name: AX1073+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1073-plus
-- mark: AX1073PLUSMV18
-  name: AX1073PLUSMV18
+- name: AX1073PLUSMV18
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1073plusmv18
-- mark: AX1076+
-  name: AX1076+
+- name: AX1076+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1076-plus
-- mark: AX1077+
-  name: AX1077+
+- name: AX1077+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1077-plus
-- mark: AX1078_OM
-  name: AX1078_OM
+- name: AX1078_OM
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1078-om
-- mark: AX1078_TG06
-  name: AX1078_TG06
+- name: AX1078_TG06
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1078-tg06
-- mark: AX680+
-  name: AX680+
+- name: AX680+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax680-plus
-- mark: AX754PLUS
-  name: AX754PLUS
+- name: AX754PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax754plus
-- mark: AX824+
-  name: AX824+
+- name: AX824+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -148,224 +139,196 @@ models:
   aliases:
   - bmobile/ax824-plus
   - bmobile/ax824plus
-- mark: AX1010
-  name: AX1010
+- name: AX1010
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1010
-- mark: AX1015
-  name: AX1015
+- name: AX1015
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1015
-- mark: AX1016
-  name: AX1016
+- name: AX1016
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1016
-- mark: AX1017
-  name: AX1017
+- name: AX1017
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1017
-- mark: AX1030
-  name: AX1030
+- name: AX1030
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1030
-- mark: AX1035
-  name: AX1035
+- name: AX1035
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1035
-- mark: AX1040
-  name: AX1040
+- name: AX1040
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1040
-- mark: AX1045E
-  name: AX1045E
+- name: AX1045E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1045e
-- mark: AX1060
-  name: AX1060
+- name: AX1060
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1060
-- mark: AX1065
-  name: AX1065
+- name: AX1065
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1065
-- mark: AX1070E
-  name: AX1070E
+- name: AX1070E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1070e
-- mark: AX1071
-  name: AX1071
+- name: AX1071
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1071
-- mark: AX1072
-  name: AX1072
+- name: AX1072
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1072
-- mark: AX1073
-  name: AX1073
+- name: AX1073
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1073
-- mark: AX1074
-  name: AX1074
+- name: AX1074
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1074
-- mark: AX1075
-  name: AX1075
+- name: AX1075
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1075
-- mark: AX1076
-  name: AX1076
+- name: AX1076
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1076
-- mark: AX1077
-  name: AX1077
+- name: AX1077
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1077
-- mark: AX1080
-  name: AX1080
+- name: AX1080
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1080
-- mark: AX1082
-  name: AX1082
+- name: AX1082
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1082
-- mark: AX1083
-  name: AX1083
+- name: AX1083
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1083
-- mark: AX1085
-  name: AX1085
+- name: AX1085
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1085
-- mark: AX1091
-  name: AX1091
+- name: AX1091
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1091
-- mark: AX1092
-  name: AX1092
+- name: AX1092
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1092
-- mark: AX1093
-  name: AX1093
+- name: AX1093
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1093
-- mark: AX1100
-  name: AX1100
+- name: AX1100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax1100
-- mark: AX681
-  name: AX681
+- name: AX681
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax681
-- mark: AX684A
-  name: AX684A
+- name: AX684A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -373,224 +336,196 @@ models:
   aliases:
   - bmobile/ax684a
   - bmobile/ax684
-- mark: AX685
-  name: AX685
+- name: AX685
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax685
-- mark: AX686
-  name: AX686
+- name: AX686
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax686
-- mark: AX715
-  name: AX715
+- name: AX715
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax715
-- mark: AX751
-  name: AX751
+- name: AX751
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax751
-- mark: AX752
-  name: Bmobile_AX752
+- name: Bmobile_AX752
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax752
-- mark: AX753
-  name: AX753
+- name: AX753
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax753
-- mark: AX754
-  name: AX754
+- name: AX754
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax754
-- mark: AX820
-  name: AX820
+- name: AX820
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax820
-- mark: AX821
-  name: AX821
+- name: AX821
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax821
-- mark: AX822
-  name: AX822
+- name: AX822
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax822
-- mark: AX823
-  name: AX823
+- name: AX823
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax823
-- mark: AX824
-  name: AX824
+- name: AX824
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax824
-- mark: AX825
-  name: AX825
+- name: AX825
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax825
-- mark: AX826
-  name: AX826
+- name: AX826
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax826
-- mark: AX829
-  name: AX829
+- name: AX829
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax829
-- mark: AX830
-  name: AX830
+- name: AX830
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax830
-- mark: AX905
-  name: AX905
+- name: AX905
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax905
-- mark: AX920
-  name: AX920
+- name: AX920
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax920
-- mark: AX921
-  name: AX921
+- name: AX921
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax921
-- mark: AX922
-  name: AX922
+- name: AX922
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax922
-- mark: AX925
-  name: AX925
+- name: AX925
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax925
-- mark: AX926
-  name: AX926
+- name: AX926
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax926
-- mark: AX927
-  name: AX927
+- name: AX927
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax927
-- mark: AX950
-  name: AX950
+- name: AX950
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax950
-- mark: AX951
-  name: AX951
+- name: AX951
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax951
-- mark: AX959
-  name: AX959
+- name: AX959
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax959
-- mark: AX960
-  name: AX960
+- name: AX960
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax960
-- mark: AX965
-  name: AX965
+- name: AX965
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -12,23 +12,20 @@ aliases:
 - fon/fonera-2-0n
 - fon/fonera-plus
 models:
-- mark: 2.0g
-  name: Fonera 2.0g
+- name: Fonera 2.0g
   source: https://openwrt.org/toh/fon/fonera2
   versions:
     assumed: true
     listed: https://openwrt.org/toh/fon/fonera2
   aliases:
   - fon/fonera-2-0g
-- mark: 2.0n
-  name: Fonera 2.0n
+- name: Fonera 2.0n
   source: https://openwrt.org/toh/fon/fonera_2.0n
   versions:
     source: https://openwrt.org/toh/fon/fonera_2.0n
   aliases:
   - fon/fonera-2-0n
-- mark: +
-  name: Fonera+
+- name: Fonera+
   source: https://openwrt.org/toh/fon/fonera2
   versions:
     assumed: true

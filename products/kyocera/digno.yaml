@@ -28,24 +28,21 @@ aliases:
 - kyocera/digno-wx
 - kyocera/digno-bx3-plus
 models:
-- mark: BX
-  name: DIGNO BX
+- name: DIGNO BX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-bx
-- mark: BX2
-  name: DIGNO BX2
+- name: DIGNO BX2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-bx2
-- mark: BX3
-  name: DIGNO BX3
+- name: DIGNO BX3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -53,128 +50,112 @@ models:
   aliases:
   - kyocera/digno-bx3
   - kyocera/digno-bx3-plus
-- mark: BX4
-  name: DIGNO BX4
+- name: DIGNO BX4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-bx4
-- mark: Dual
-  name: DIGNO Dual
+- name: DIGNO Dual
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-dual
-- mark: L
-  name: DIGNO L
+- name: DIGNO L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-l
-- mark: R
-  name: DIGNO R
+- name: DIGNO R
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-r
-- mark: rafre
-  name: DIGNO rafre
+- name: DIGNO rafre
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-rafre
-- mark: S
-  name: DIGNO S
+- name: DIGNO S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-s
-- mark: SANGA edition
-  name: DIGNO SANGA edition
+- name: DIGNO SANGA edition
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-sanga-edition
-- mark: SX2
-  name: DIGNO SX2
+- name: DIGNO SX2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-sx2
-- mark: SX3
-  name: DIGNO SX3
+- name: DIGNO SX3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-sx3
-- mark: SX4
-  name: DIGNO SX4
+- name: DIGNO SX4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-sx4
-- mark: SX5
-  name: DIGNO SX5
+- name: DIGNO SX5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-sx5
-- mark: T
-  name: DIGNO T
+- name: DIGNO T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-t
-- mark: Tab
-  name: DIGNO Tab
+- name: DIGNO Tab
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-tab
-- mark: V
-  name: DIGNO V
+- name: DIGNO V
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-v
-- mark: W
-  name: DIGNO W
+- name: DIGNO W
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-w
-- mark: WX
-  name: DIGNO WX
+- name: DIGNO WX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

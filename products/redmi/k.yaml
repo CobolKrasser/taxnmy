@@ -97,8 +97,7 @@ aliases:
 - xiaomi/redmi-k90-pro-max
 - redmi/redmi-k90-pro-max
 models:
-- mark: K100 Pro
-  name: K100 Pro
+- name: K100 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -107,8 +106,7 @@ models:
   - redmi/k100-pro
   - xiaomi/redmi-k100-pro
   - redmi/redmi-k100-pro
-- mark: K100 Pro Max
-  name: K100 Pro Max
+- name: K100 Pro Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -117,8 +115,7 @@ models:
   - redmi/k100-pro-max
   - xiaomi/redmi-k100-pro-max
   - redmi/redmi-k100-pro-max
-- mark: K20
-  name: K20
+- name: K20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     source: https://wiki.lineageos.org/devices/davinci/variant2/
@@ -131,8 +128,7 @@ models:
   - xiaomi/redmi-k20-india
   - xiaomi/redmi-k20
   - redmi/redmi-k20
-- mark: K20 Pro
-  name: K20 Pro
+- name: K20 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -145,8 +141,7 @@ models:
   - xiaomi/mi-9t-pro
   - xiaomi/redmi-k20-pro
   - redmi/redmi-k20-pro
-- mark: K30
-  name: K30
+- name: K30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -155,8 +150,7 @@ models:
   - redmi/k30
   - xiaomi/redmi-k30
   - redmi/redmi-k30
-- mark: K30 Pro Zoom Edition
-  name: K30 Pro Zoom Edition
+- name: K30 Pro Zoom Edition
   source: https://wiki.lineageos.org/devices/lmi/variant3/
   versions:
     assumed: true
@@ -165,8 +159,7 @@ models:
   - redmi/k30-pro-zoom-edition
   - xiaomi/redmi-k30-pro-zoom-edition
   - redmi/redmi-k30-pro-zoom-edition
-- mark: K30 Ultra
-  name: K30 Ultra
+- name: K30 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -175,8 +168,7 @@ models:
   - redmi/k30-ultra
   - xiaomi/redmi-k30-ultra
   - redmi/redmi-k30-ultra
-- mark: K40
-  name: K40
+- name: K40
   source: https://wiki.lineageos.org/devices/alioth/variant2/
   versions:
     source: https://wiki.lineageos.org/devices/alioth/variant2/
@@ -187,8 +179,7 @@ models:
   - redmi/k40
   - xiaomi/redmi-k40
   - redmi/redmi-k40
-- mark: K40 Gaming
-  name: K40 Gaming
+- name: K40 Gaming
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -197,8 +188,7 @@ models:
   - redmi/k40-gaming
   - xiaomi/redmi-k40-gaming
   - redmi/redmi-k40-gaming
-- mark: K40 Pro
-  name: K40 Pro
+- name: K40 Pro
   source: https://wiki.lineageos.org/devices/haydn/variant2/
   versions:
     source: https://wiki.lineageos.org/devices/haydn/variant2/
@@ -206,8 +196,7 @@ models:
   - redmi/k40-pro
   - xiaomi/redmi-k40-pro
   - redmi/redmi-k40-pro
-- mark: K40S
-  name: K40S
+- name: K40S
   source: https://wiki.lineageos.org/devices/munch/variant2/
   versions:
     source: https://wiki.lineageos.org/devices/munch/variant2/
@@ -215,8 +204,7 @@ models:
   - redmi/k40s
   - xiaomi/redmi-k40s
   - redmi/redmi-k40s
-- mark: K50
-  name: K50
+- name: K50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -225,8 +213,7 @@ models:
   - redmi/k50
   - xiaomi/redmi-k50
   - redmi/redmi-k50
-- mark: K50 Pro
-  name: K50 Pro
+- name: K50 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -235,8 +222,7 @@ models:
   - redmi/k50-pro
   - xiaomi/redmi-k50-pro
   - redmi/redmi-k50-pro
-- mark: K50 Ultra
-  name: K50 Ultra
+- name: K50 Ultra
   source: https://wiki.lineageos.org/devices/diting/variant2/
   versions:
     source: https://wiki.lineageos.org/devices/diting/variant2/
@@ -244,8 +230,7 @@ models:
   - redmi/k50-ultra
   - xiaomi/redmi-k50-ultra
   - redmi/redmi-k50-ultra
-- mark: K50G
-  name: K50G
+- name: K50G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -254,8 +239,7 @@ models:
   - redmi/k50g
   - xiaomi/redmi-k50g
   - redmi/redmi-k50g
-- mark: K50i
-  name: K50i
+- name: K50i
   source: https://wiki.lineageos.org/devices/xaga/variant4/
   versions:
     source: https://wiki.lineageos.org/devices/xaga/variant4/
@@ -263,8 +247,7 @@ models:
   - redmi/k50i
   - xiaomi/redmi-k50i
   - redmi/redmi-k50i
-- mark: K60
-  name: K60
+- name: K60
   source: https://wiki.lineageos.org/devices/mondrian/variant2/
   versions:
     source: https://wiki.lineageos.org/devices/mondrian/variant2/
@@ -272,8 +255,7 @@ models:
   - redmi/k60
   - xiaomi/redmi-k60
   - redmi/redmi-k60
-- mark: K60 Pro
-  name: K60 Pro
+- name: K60 Pro
   source: https://wiki.lineageos.org/devices/socrates/
   versions:
     source: https://wiki.lineageos.org/devices/socrates/
@@ -281,8 +263,7 @@ models:
   - redmi/k60-pro
   - xiaomi/redmi-k60-pro
   - redmi/redmi-k60-pro
-- mark: K60 Ultra
-  name: K60 Ultra
+- name: K60 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -291,8 +272,7 @@ models:
   - redmi/k60-ultra
   - xiaomi/redmi-k60-ultra
   - redmi/redmi-k60-ultra
-- mark: K60E
-  name: K60E
+- name: K60E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -301,8 +281,7 @@ models:
   - redmi/k60e
   - xiaomi/redmi-k60e
   - redmi/redmi-k60e
-- mark: K70 Pro
-  name: K70 Pro
+- name: K70 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -311,8 +290,7 @@ models:
   - redmi/k70-pro
   - xiaomi/redmi-k70-pro
   - redmi/redmi-k70-pro
-- mark: K70 Ultra
-  name: K70 Ultra
+- name: K70 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -321,8 +299,7 @@ models:
   - redmi/k70-ultra
   - xiaomi/redmi-k70-ultra
   - redmi/redmi-k70-ultra
-- mark: K70E
-  name: K70E
+- name: K70E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -331,8 +308,7 @@ models:
   - redmi/k70e
   - xiaomi/redmi-k70e
   - redmi/redmi-k70e
-- mark: K80
-  name: K80
+- name: K80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -341,8 +317,7 @@ models:
   - redmi/k80
   - xiaomi/redmi-k80
   - redmi/redmi-k80
-- mark: K80 Pro
-  name: K80 Pro
+- name: K80 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -351,8 +326,7 @@ models:
   - redmi/k80-pro
   - xiaomi/redmi-k80-pro
   - redmi/redmi-k80-pro
-- mark: K80 Ultra
-  name: K80 Ultra
+- name: K80 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -361,8 +335,7 @@ models:
   - redmi/k80-ultra
   - xiaomi/redmi-k80-ultra
   - redmi/redmi-k80-ultra
-- mark: K90
-  name: K90
+- name: K90
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -371,8 +344,7 @@ models:
   - redmi/k90
   - xiaomi/redmi-k90
   - redmi/redmi-k90
-- mark: K90 Pro Max
-  name: K90 Pro Max
+- name: K90 Pro Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

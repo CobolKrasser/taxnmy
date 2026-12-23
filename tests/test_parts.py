@@ -40,8 +40,8 @@ def part(name: str, *aliases: str) -> dict:
     return {"name": name, "source": PAGE + "part", **({"aliases": list(aliases)} if aliases else {})}
 
 
-def model(mark: str, *aliases: str, **fields) -> dict:
-    return {"mark": mark, "source": PAGE + "model", "versions": {"source": PAGE + "releases"}, "aliases": list(aliases), **fields}
+def model(name: str, *aliases: str, **fields) -> dict:
+    return {"name": name, "source": PAGE + "model", "versions": {"source": PAGE + "releases"}, "aliases": list(aliases), **fields}
 
 
 def parent(key: str) -> dict:
@@ -247,6 +247,16 @@ class AddressTest(Case):
         self.assertEqual(models.part_address("acme/server", "Message Hub"), "acme/server#message-hub")
         self.assertEqual(self.index.find("acme/server#message-hub"), [models.Hit("acme/server", part="Message Hub")])
 
+    def test_the_brand_in_the_name_is_no_part_of_the_address(self):
+        """The product part of the key stays: a part has the same key part at every product that holds it."""
+        for key, name, address in (("sap/netweaver", "SAP Kernel", "sap/netweaver#kernel"),
+                                   ("apache/camel", "Apache Camel AWS2 SNS", "apache/camel#camel-aws2-sns")):
+            with self.subTest(name=name):
+                self.assertEqual(models.part_address(key, name), address)
+        index = models.Index([product("acme/server", "Server", parts=[part("Acme Kernel")])])
+        self.assertEqual(index.find("acme/server#kernel"), [models.Hit("acme/server", part="Acme Kernel")])
+        self.assertEqual(index.find("acme/server#acme-kernel"), [])
+
     def test_an_earlier_key_gives_the_product_and_the_part(self):
         self.assertEqual(self.index.find("acme/server-message-hub"), [models.Hit("acme/server", part="Message Hub")])
 
@@ -276,7 +286,7 @@ class AddressTest(Case):
 
 
 class ConvertTest(Case):
-    PLAN = {"acme/server": [("acme/server-lite", "Lite"), ("acme/server-pro", "Pro")]}
+    PLAN = {"acme/server": ["acme/server-lite", "acme/server-pro"]}
     LITE, PRO = product("acme/server-lite", "Server Lite"), product("acme/server-pro", "Server Pro")
 
     def test_the_children_of_a_product_that_becomes_a_model_get_the_new_key(self):
@@ -292,7 +302,7 @@ class ConvertTest(Case):
         """The product that gets models has a parent that becomes a model of another product in the same plan."""
         self.products(SERVER, self.LITE, self.PRO, dict(OTHER, parent=parent("acme/server-lite")),
                       product("acme/gateway-a", "Gateway A"), product("acme/gateway-b", "Gateway B"))
-        plan = {"acme/gateway": [("acme/gateway-a", "A"), ("acme/gateway-b", "B")], **self.PLAN}
+        plan = {"acme/gateway": ["acme/gateway-a", "acme/gateway-b"], **self.PLAN}
         models.convert(self.root, plan, write=True)
         after = self.read("acme/gateway")
         self.assertEqual((after["parent"]["key"], len(after["models"])), ("acme/server", 2))
@@ -322,9 +332,9 @@ class ConvertTest(Case):
         ultra = dict(product("acme/server-ultra", "Server Ultra", aliases=["acme/ultra"], alias_sources=[page("acme/ultra")]),
                      source=PAGE + "ultra")
         self.products(SERVER, dict(self.LITE, second_source=PAGE + "second"), self.PRO, ultra)
-        models.convert(self.root, {"acme/server": [*self.PLAN["acme/server"], ("acme/server-ultra", "Ultra")]}, write=True)
+        models.convert(self.root, {"acme/server": [*self.PLAN["acme/server"], "acme/server-ultra"]}, write=True)
         self.products(dict(OTHER, parent=parent("acme/server-ultra")))  # an earlier key of the model
-        rows = models.variants(self.root, [("acme/server-ultra", "acme/server", "Lite", "acme/server")], write=True)
+        rows = models.variants(self.root, [("acme/server-ultra", "acme/server", "Server Lite", "acme/server")], write=True)
         self.assertEqual(rows[0]["pages_at_alias"], 1)
         self.assertEqual(self.read("acme/server")["models"][0]["alias_sources"],
                          [page("acme/ultra"), page("acme/server-ultra", PAGE + "ultra")])

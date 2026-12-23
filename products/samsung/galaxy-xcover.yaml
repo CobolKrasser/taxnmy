@@ -23,14 +23,12 @@ aliases:
 - samsung/galaxy-xcover7
 - samsung/galaxy-xcover7-pro
 models:
-- mark: 1st gen
-  name: Galaxy Xcover (1st gen)
+- name: Galaxy Xcover (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '3'
-  name: Galaxy Xcover 3
+- name: Galaxy Xcover 3
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -39,8 +37,7 @@ models:
   aliases:
   - samsung/galaxy-xcover-3
   - samsung/galaxy-xcover3
-- mark: '4'
-  name: Galaxy Xcover 4
+- name: Galaxy Xcover 4
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -52,8 +49,7 @@ models:
   aliases:
   - samsung/galaxy-xcover-4
   - samsung/galaxy-xcover4
-- mark: 4s
-  name: Galaxy Xcover 4s
+- name: Galaxy Xcover 4s
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -61,8 +57,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-xcover-4s
-- mark: FieldPro
-  name: Galaxy Xcover FieldPro
+- name: Galaxy Xcover FieldPro
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -71,8 +66,7 @@ models:
   aliases:
   - samsung/galaxy-xcover-fieldpro
   - samsung/galaxy-xcover-field-pro
-- mark: Pro
-  name: Galaxy XCover Pro
+- name: Galaxy XCover Pro
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -80,16 +74,14 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-xcover-pro
-- mark: Xcover2
-  name: Galaxy Xcover2
+- name: Galaxy Xcover2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-xcover2
-- mark: Xcover3 G389F
-  name: Galaxy Xcover3 G389F
+- name: Galaxy Xcover3 G389F
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -97,30 +89,26 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-xcover3-g389f
-- mark: XCover5
-  name: Galaxy XCover5
+- name: Galaxy XCover5
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-xcover5
   - samsung/galaxy-xcover-5
-- mark: XCover6 Pro
-  name: Galaxy XCover6 Pro
+- name: Galaxy XCover6 Pro
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-xcover6-pro
-- mark: XCover7
-  name: Galaxy XCover7
+- name: Galaxy XCover7
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-xcover7
-- mark: XCover7 Pro
-  name: Galaxy XCover7 Pro
+- name: Galaxy XCover7 Pro
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile

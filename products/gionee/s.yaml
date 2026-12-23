@@ -17,24 +17,21 @@ aliases:
 - gionee/s8
 - gionee/s9
 models:
-- mark: plus
-  name: S plus
+- name: S plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/s-plus
-- mark: S12 Lite
-  name: S12 Lite
+- name: S12 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/s12-lite
-- mark: S6 Pro
-  name: S6 Pro
+- name: S6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -43,32 +40,28 @@ models:
   - gionee/s6-pro
   - gionee/s6pro
   - gionee/gn9012
-- mark: S10 lite
-  name: S10 lite
+- name: S10 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/s10-lite
-- mark: S11 lite
-  name: S11 lite
+- name: S11 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/s11-lite
-- mark: S8
-  name: S8
+- name: S8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/s8
-- mark: S9
-  name: S9
+- name: S9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -11,24 +11,21 @@ aliases:
 - reeder/m10-plus
 - reeder/m10splus
 models:
-- mark: Blue_Max
-  name: M10_Blue_Max
+- name: M10_Blue_Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - reeder/m10-blue-max
-- mark: Plus
-  name: M10 Plus
+- name: M10 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - reeder/m10-plus
-- mark: M10SPlus
-  name: M10SPlus
+- name: M10SPlus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

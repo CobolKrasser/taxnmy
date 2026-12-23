@@ -10,16 +10,14 @@ aliases:
 - nec/medias-u-n-02e
 - nec/medias-u-ne-103t
 models:
-- mark: N-02E
-  name: MEDIAS U N-02E
+- name: MEDIAS U N-02E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - nec/medias-u-n-02e
-- mark: NE-103T
-  name: MEDIAS U NE-103T
+- name: MEDIAS U NE-103T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -10,16 +10,14 @@ aliases:
 - polytron/prime-a8
 - polytron/prime-t8
 models:
-- mark: A8
-  name: PRIME A8
+- name: PRIME A8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - polytron/prime-a8
-- mark: T8
-  name: PRIME T8
+- name: PRIME T8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

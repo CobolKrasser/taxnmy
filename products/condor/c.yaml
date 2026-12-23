@@ -12,32 +12,28 @@ aliases:
 - condor/c-5
 - condor/c7
 models:
-- mark: C1+
-  name: C1+
+- name: C1+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - condor/c1-plus
-- mark: C6+
-  name: C6+
+- name: C6+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - condor/c6-plus
-- mark: C_5
-  name: C_5
+- name: C_5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - condor/c-5
-- mark: C7
-  name: C7
+- name: C7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

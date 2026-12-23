@@ -13,40 +13,35 @@ aliases:
 - oscal/flat-3c
 - oscal/flat-3c-mini
 models:
-- mark: 1C
-  name: FLAT 1C
+- name: FLAT 1C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/flat-1c
-- mark: '2'
-  name: FLAT 2
+- name: FLAT 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/flat-2
-- mark: 2C
-  name: FLAT 2C
+- name: FLAT 2C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/flat-2c
-- mark: 3C
-  name: FLAT 3C
+- name: FLAT 3C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/flat-3c
-- mark: 3C Mini
-  name: FLAT 3C Mini
+- name: FLAT 3C Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

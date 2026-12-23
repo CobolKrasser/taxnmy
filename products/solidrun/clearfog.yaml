@@ -12,29 +12,25 @@ aliases:
 - solidrun/clearfog-gt-8k
 - solidrun/clearfog-pro
 models:
-- mark: Base
-  name: ClearFog Base
+- name: ClearFog Base
   source: https://openwrt.org/toh/solidrun/clearfog
   versions:
     source: https://openwrt.org/toh/solidrun/clearfog
   aliases:
   - solidrun/clearfog-base
-- mark: CN9130 Pro
-  name: ClearFog CN9130 Pro
+- name: ClearFog CN9130 Pro
   source: https://openwrt.org/toh/hwdata/solidrun/solidrun_clearfog_cn9130_pro
   versions:
     source: https://openwrt.org/toh/hwdata/solidrun/solidrun_clearfog_cn9130_pro
   aliases:
   - solidrun/clearfog-cn9130-pro
-- mark: GT 8K
-  name: ClearFog GT 8K
+- name: ClearFog GT 8K
   source: https://openwrt.org/toh/hwdata/solidrun/solidrun_clearfog_gt_8k
   versions:
     source: https://openwrt.org/toh/hwdata/solidrun/solidrun_clearfog_gt_8k
   aliases:
   - solidrun/clearfog-gt-8k
-- mark: Pro
-  name: ClearFog Pro
+- name: ClearFog Pro
   source: https://openwrt.org/toh/solidrun/clearfog
   versions:
     source: https://openwrt.org/toh/solidrun/clearfog

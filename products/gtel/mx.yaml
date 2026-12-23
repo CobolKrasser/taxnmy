@@ -10,16 +10,14 @@ aliases:
 - gtel/mx5
 - gtel/mx6
 models:
-- mark: Mx5
-  name: Mx5
+- name: Mx5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gtel/mx5
-- mark: Mx6
-  name: Mx6
+- name: Mx6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -11,24 +11,21 @@ aliases:
 - alcatel/soul-4
 - alcatel/soul-4-5
 models:
-- mark: '3.5'
-  name: Soul 3.5
+- name: Soul 3.5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/soul-3-5
-- mark: '4'
-  name: Soul 4
+- name: Soul 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/soul-4
-- mark: '4.5'
-  name: SOUL 4.5
+- name: SOUL 4.5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

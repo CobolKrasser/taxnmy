@@ -16,56 +16,49 @@ aliases:
 - karbonn/aura-power-4g
 - karbonn/aura-power-4g-plus
 models:
-- mark: Champ
-  name: Aura Champ
+- name: Aura Champ
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/aura-champ
-- mark: Note 2
-  name: Aura Note 2
+- name: Aura Note 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/aura-note-2
-- mark: Note Play
-  name: Aura Note Play
+- name: Aura Note Play
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/aura-note-play
-- mark: Power
-  name: Aura Power
+- name: Aura Power
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/aura-power
-- mark: Seek Plus
-  name: Aura Seek Plus
+- name: Aura Seek Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/aura-seek-plus
-- mark: Storm
-  name: Aura Storm
+- name: Aura Storm
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/aura-storm
-- mark: Power 4G
-  name: Aura Power 4G
+- name: Aura Power 4G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

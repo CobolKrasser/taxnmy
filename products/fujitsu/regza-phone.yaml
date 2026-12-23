@@ -12,24 +12,21 @@ aliases:
 - fujitsu/regza-phone-t-01d
 - fujitsu/regza-phone-t-02d
 models:
-- mark: IS11T
-  name: REGZA Phone IS11T
+- name: REGZA Phone IS11T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/regza-phone-is11t
-- mark: T-01C
-  name: REGZA Phone T-01C
+- name: REGZA Phone T-01C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/regza-phone-t-01c
-- mark: T-01D
-  name: REGZA Phone T-01D
+- name: REGZA Phone T-01D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -39,8 +36,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:fujitsu:regza_phone_t-01d&resultsPerPage=1
   aliases:
   - fujitsu/regza-phone-t-01d
-- mark: T-02D
-  name: REGZA Phone T-02D
+- name: REGZA Phone T-02D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

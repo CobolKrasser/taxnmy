@@ -40,152 +40,133 @@ aliases:
 - positivo/ypy-l1050
 - positivo/ypy-l700
 models:
-- mark: 07FTB
-  name: Ypy 07FTB
+- name: Ypy 07FTB
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-07ftb
-- mark: 07FTBF
-  name: Ypy 07FTBF
+- name: Ypy 07FTBF
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-07ftbf
-- mark: 07STB
-  name: Ypy 07STB
+- name: Ypy 07STB
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-07stb
-- mark: 07STBF
-  name: Ypy 07STBF
+- name: Ypy 07STBF
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-07stbf
-- mark: 10 STA
-  name: Ypy 10 STA
+- name: Ypy 10 STA
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-10-sta
-- mark: 10FTB
-  name: Ypy 10FTB
+- name: Ypy 10FTB
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-10ftb
-- mark: 10FTBF
-  name: Ypy 10FTBF
+- name: Ypy 10FTBF
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-10ftbf
-- mark: 10STB
-  name: Ypy 10STB
+- name: Ypy 10STB
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-10stb
-- mark: 10STBF
-  name: Ypy 10STBF
+- name: Ypy 10STBF
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-10stbf
-- mark: AB10
-  name: Ypy AB10
+- name: Ypy AB10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-ab10
-- mark: AB10D
-  name: Ypy AB10D
+- name: Ypy AB10D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-ab10d
-- mark: AB10DP
-  name: Ypy AB10DP
+- name: Ypy AB10DP
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-ab10dp
-- mark: AB10E
-  name: Ypy AB10E
+- name: Ypy AB10E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-ab10e
-- mark: AB10H
-  name: Ypy AB10H
+- name: Ypy AB10H
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-ab10h
-- mark: AB10i
-  name: Ypy AB10i
+- name: Ypy AB10i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-ab10i
-- mark: AB7
-  name: YPY AB7
+- name: YPY AB7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-ab7
-- mark: AB7F
-  name: Ypy AB7F
+- name: Ypy AB7F
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-ab7f
-- mark: AB7K
-  name: Ypy AB7K
+- name: Ypy AB7K
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-ab7k
-- mark: Kids
-  name: Ypy Kids
+- name: Ypy Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -193,8 +174,7 @@ models:
   aliases:
   - positivo/ypy-kids
   - positivo/ypy-l700
-- mark: L1000
-  name: Ypy L1000
+- name: Ypy L1000
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -202,80 +182,70 @@ models:
   aliases:
   - positivo/ypy-l1000
   - positivo/ypy-l1050
-- mark: L1050E
-  name: Ypy L1050E
+- name: Ypy L1050E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-l1050e
-- mark: Mini
-  name: Ypy Mini
+- name: Ypy Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-mini
-- mark: S350
-  name: Ypy S350
+- name: Ypy S350
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-s350
-- mark: S350p
-  name: Ypy S350p
+- name: Ypy S350p
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-s350p
-- mark: S400
-  name: YPY S400
+- name: YPY S400
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-s400
-- mark: S405
-  name: Ypy S405
+- name: Ypy S405
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-s405
-- mark: S450
-  name: Ypy S450
+- name: Ypy S450
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-s450
-- mark: S460
-  name: Ypy S460
+- name: Ypy S460
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-s460
-- mark: S500
-  name: Ypy S500
+- name: Ypy S500
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-s500
-- mark: TQ7
-  name: Ypy TQ7
+- name: Ypy TQ7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -11,8 +11,7 @@ aliases:
 - star-labs/starlite-mkiv-coreboot
 - star-labs/starlite-mkv-coreboot
 models:
-- mark: MkIII coreboot
-  name: StarLite MkIII coreboot
+- name: StarLite MkIII coreboot
   source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glk
   versions:
     source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glk
@@ -21,8 +20,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glk
   aliases:
   - star-labs/starlite-mkiii-coreboot
-- mark: MkIV coreboot
-  name: StarLite MkIV coreboot
+- name: StarLite MkIV coreboot
   source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glkr
   versions:
     source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glkr
@@ -31,8 +29,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.starlabs.lite.glkr
   aliases:
   - star-labs/starlite-mkiv-coreboot
-- mark: MkV coreboot
-  name: StarLite MkV coreboot
+- name: StarLite MkV coreboot
   source: https://fwupd.org/lvfs/devices/com.starlabs.lite.adl
   versions:
     source: https://fwupd.org/lvfs/devices/com.starlabs.lite.adl

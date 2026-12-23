@@ -12,32 +12,28 @@ aliases:
 - imin/penguin1
 - imin/penguin1pro
 models:
-- mark: 1 mini
-  name: Penguin 1 mini
+- name: Penguin 1 mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - imin/penguin-1-mini
-- mark: 1 Pro mini
-  name: Penguin 1 Pro mini
+- name: Penguin 1 Pro mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - imin/penguin-1-pro-mini
-- mark: Penguin1
-  name: Penguin1
+- name: Penguin1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - imin/penguin1
-- mark: Penguin1Pro
-  name: Penguin1Pro
+- name: Penguin1Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

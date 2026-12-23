@@ -10,16 +10,14 @@ aliases:
 - advan/s6-plus
 - advan/s6-pro
 models:
-- mark: Plus
-  name: S6 Plus
+- name: S6 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - advan/s6-plus
-- mark: Pro
-  name: S6 Pro
+- name: S6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -10,22 +10,19 @@ aliases:
 - neffos/x1-lite
 - neffos/x1-max
 models:
-- mark: 1st gen
-  name: X1 (1st gen)
+- name: X1 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Lite
-  name: X1 Lite
+- name: X1 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - neffos/x1-lite
-- mark: Max
-  name: X1 Max
+- name: X1 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

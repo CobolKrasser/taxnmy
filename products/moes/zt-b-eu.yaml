@@ -12,24 +12,21 @@ aliases:
 - moes/zt-b-eu2
 - moes/zt-b-eu3
 models:
-- mark: EU1
-  name: ZT-B-EU1
+- name: ZT-B-EU1
   source: https://www.zigbee2mqtt.io/devices/ZT-B-EU1.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/ZT-B-EU1.html
   aliases:
   - moes/zt-b-eu1
-- mark: EU2
-  name: ZT-B-EU2
+- name: ZT-B-EU2
   source: https://www.zigbee2mqtt.io/devices/ZT-B-EU2.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/ZT-B-EU2.html
   aliases:
   - moes/zt-b-eu2
-- mark: EU3
-  name: ZT-B-EU3
+- name: ZT-B-EU3
   source: https://www.zigbee2mqtt.io/devices/ZT-B-EU3.html
   versions:
     assumed: true

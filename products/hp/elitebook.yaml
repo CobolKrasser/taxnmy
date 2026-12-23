@@ -24,8 +24,7 @@ aliases:
 - hp/elitebook-x-g1i-14-inch-notebook-next-gen-ai-pc-x90
 - hp/elitebook-x360-830-g8-notebook-pc-t77
 models:
-- mark: 6 G1i Notebook AI PC X74
-  name: EliteBook 6 G1i Notebook AI PC X74
+- name: EliteBook 6 G1i Notebook AI PC X74
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X74.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X74.firmware
@@ -34,15 +33,13 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X74.firmware
   aliases:
   - hp/elitebook-6-g1i-notebook-ai-pc-x74
-- mark: 645 G1a Notebook PC X76
-  name: Elitebook 645 G1a Notebook PC X76
+- name: Elitebook 645 G1a Notebook PC X76
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X76.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X76.firmware
   aliases:
   - hp/elitebook-645-g1a-notebook-pc-x76
-- mark: 6x5 G11 Notebook PC W77
-  name: EliteBook 6x5 G11 Notebook PC W77
+- name: EliteBook 6x5 G11 Notebook PC W77
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W77.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W77.firmware
@@ -51,15 +48,13 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W77.firmware
   aliases:
   - hp/elitebook-6x5-g11-notebook-pc-w77
-- mark: 6x5 G1a Notebook PC X77
-  name: EliteBook 6x5 G1a Notebook PC X77
+- name: EliteBook 6x5 G1a Notebook PC X77
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X77.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X77.firmware
   aliases:
   - hp/elitebook-6x5-g1a-notebook-pc-x77
-- mark: 8 G1a 13 inch Notebook AI PC X81
-  name: EliteBook 8 G1a 13 inch Notebook AI PC X81
+- name: EliteBook 8 G1a 13 inch Notebook AI PC X81
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X81.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X81.firmware
@@ -68,8 +63,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X81.firmware
   aliases:
   - hp/elitebook-8-g1a-13-inch-notebook-ai-pc-x81
-- mark: 8 G1a 13 inch Notebook AI PC X83
-  name: EliteBook 8 G1a 13 inch Notebook AI PC X83
+- name: EliteBook 8 G1a 13 inch Notebook AI PC X83
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X83.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X83.firmware
@@ -78,8 +72,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X83.firmware
   aliases:
   - hp/elitebook-8-g1a-13-inch-notebook-ai-pc-x83
-- mark: 8 G1i 14 inch Notebook Next Gen AI PC X91
-  name: EliteBook 8 G1i 14 inch Notebook Next Gen AI PC X91
+- name: EliteBook 8 G1i 14 inch Notebook Next Gen AI PC X91
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X91.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X91.firmware
@@ -88,8 +81,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X91.firmware
   aliases:
   - hp/elitebook-8-g1i-14-inch-notebook-next-gen-ai-pc-x91
-- mark: 835 13 inch G11 Notebook PC W83
-  name: EliteBook 835 13 inch G11 Notebook PC W83
+- name: EliteBook 835 13 inch G11 Notebook PC W83
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W83.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W83.firmware
@@ -98,8 +90,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W83.firmware
   aliases:
   - hp/elitebook-835-13-inch-g11-notebook-pc-w83
-- mark: 835 G10 Notebook PC
-  name: EliteBook 835 G10 Notebook PC
+- name: EliteBook 835 G10 Notebook PC
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V83.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V83.firmware
@@ -108,8 +99,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V83.firmware
   aliases:
   - hp/elitebook-835-g10-notebook-pc
-- mark: 840 G9 Notebook PC U76
-  name: EliteBook 840 G9 Notebook PC U76
+- name: EliteBook 840 G9 Notebook PC U76
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U76.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U76.firmware
@@ -118,8 +108,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U76.firmware
   aliases:
   - hp/elitebook-840-g9-notebook-pc-u76
-- mark: 8x5 G10 Notebook PC
-  name: EliteBook 8x5 G10 Notebook PC
+- name: EliteBook 8x5 G10 Notebook PC
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V82.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V82.firmware
@@ -128,8 +117,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V82.firmware
   aliases:
   - hp/elitebook-8x5-g10-notebook-pc
-- mark: 8x5 G11 Notebook PC W82
-  name: EliteBook 8x5 G11 Notebook PC W82
+- name: EliteBook 8x5 G11 Notebook PC W82
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W82.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W82.firmware
@@ -138,8 +126,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W82.firmware
   aliases:
   - hp/elitebook-8x5-g11-notebook-pc-w82
-- mark: 8x5 G9 Notebook PC U82
-  name: EliteBook 8x5 G9 Notebook PC U82
+- name: EliteBook 8x5 G9 Notebook PC U82
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U82.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U82.firmware
@@ -148,8 +135,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U82.firmware
   aliases:
   - hp/elitebook-8x5-g9-notebook-pc-u82
-- mark: X G1a 14 inch Notebook Next Gen AI PC X88
-  name: EliteBook X G1a 14 inch Notebook Next Gen AI PC X88
+- name: EliteBook X G1a 14 inch Notebook Next Gen AI PC X88
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X88.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X88.firmware
@@ -158,8 +144,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X88.firmware
   aliases:
   - hp/elitebook-x-g1a-14-inch-notebook-next-gen-ai-pc-x88
-- mark: X G1i 14 inch Notebook Next Gen AI PC X90
-  name: EliteBook X G1i 14 inch Notebook Next Gen AI PC X90
+- name: EliteBook X G1i 14 inch Notebook Next Gen AI PC X90
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X90.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X90.firmware
@@ -168,8 +153,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.X90.firmware
   aliases:
   - hp/elitebook-x-g1i-14-inch-notebook-next-gen-ai-pc-x90
-- mark: x360 830 G8 Notebook PC T77
-  name: EliteBook x360 830 G8 Notebook PC T77
+- name: EliteBook x360 830 G8 Notebook PC T77
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.T77.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.T77.firmware

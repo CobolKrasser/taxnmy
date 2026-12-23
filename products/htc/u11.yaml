@@ -12,38 +12,33 @@ aliases:
 - htc/u11-life
 - htc/u11-plus
 models:
-- mark: 1st gen
-  name: U11 (1st gen)
+- name: U11 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Camera+
-  name: U11 Camera+
+- name: U11 Camera+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/u11-camera-plus
-- mark: EYEs
-  name: U11 EYEs
+- name: U11 EYEs
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/u11-eyes
-- mark: life
-  name: U11 life
+- name: U11 life
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/u11-life
-- mark: +
-  name: U11+
+- name: U11+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

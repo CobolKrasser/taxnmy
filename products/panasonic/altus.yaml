@@ -13,40 +13,35 @@ aliases:
 - panasonic/altus-4k-24
 - panasonic/altus4k43
 models:
-- mark: '18'
-  name: Altus 18
+- name: Altus 18
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/altus-18
-- mark: '24'
-  name: Altus 24
+- name: Altus 24
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/altus-24
-- mark: '32'
-  name: Altus 32
+- name: Altus 32
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/altus-32
-- mark: 4K 24
-  name: Altus 4K 24
+- name: Altus 4K 24
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/altus-4k-24
-- mark: Altus4K43
-  name: Altus4K43
+- name: Altus4K43
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

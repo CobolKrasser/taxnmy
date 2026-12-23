@@ -16,8 +16,7 @@ aliases:
 - acer/chromebook-r13
 - acer/chromebook-tab-10
 models:
-- mark: 11 (C740)
-  name: Chromebook 11 (C740)
+- name: Chromebook 11 (C740)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -27,16 +26,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:acer:chromebook_11_c740&resultsPerPage=1
   aliases:
   - acer/chromebook-11-c740
-- mark: 14 for work
-  name: Chromebook 14 for work
+- name: Chromebook 14 for work
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/chromebook-14-for-work
-- mark: 15 (CB3-532)
-  name: Chromebook 15 (CB3-532)
+- name: Chromebook 15 (CB3-532)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -46,8 +43,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:acer:chromebook_15_cb3-532&resultsPerPage=1
   aliases:
   - acer/chromebook-15-cb3-532
-- mark: 15 (CB5-571)
-  name: Chromebook 15 (CB5-571)
+- name: Chromebook 15 (CB5-571)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -57,32 +53,28 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:acer:chromebook_15_cb5-571&resultsPerPage=1
   aliases:
   - acer/chromebook-15-cb5-571
-- mark: 15 CB515-1HT/1H
-  name: Chromebook 15 CB515-1HT/1H
+- name: Chromebook 15 CB515-1HT/1H
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/chromebook-15-cb515-1ht-1h
-- mark: R11 (C738T)
-  name: Chromebook R11 (C738T)
+- name: Chromebook R11 (C738T)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/chromebook-r11-c738t
-- mark: R13
-  name: Chromebook R13
+- name: Chromebook R13
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/chromebook-r13
-- mark: Tab 10
-  name: Chromebook Tab 10
+- name: Chromebook Tab 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

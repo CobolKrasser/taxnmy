@@ -23,14 +23,12 @@ aliases:
 - iqoo/pad5
 - iqoo/pad5-pro
 models:
-- mark: 1st gen
-  name: Pad (1st gen)
+- name: Pad (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Air
-  name: Pad Air
+- name: Pad Air
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -39,8 +37,7 @@ models:
   - iqoo/pad-air
   - vivo/iqoo-pad-air
   - iqoo/iqoo-pad-air
-- mark: Pad2
-  name: Pad2
+- name: Pad2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -49,8 +46,7 @@ models:
   - iqoo/pad2
   - vivo/iqoo-pad2
   - iqoo/iqoo-pad2
-- mark: Pad2 Pro
-  name: Pad2 Pro
+- name: Pad2 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -59,24 +55,21 @@ models:
   - iqoo/pad2-pro
   - vivo/iqoo-pad2-pro
   - iqoo/iqoo-pad2-pro
-- mark: Ultra
-  name: Pad Ultra
+- name: Pad Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/pad-ultra
-- mark: Pad5
-  name: Pad5
+- name: Pad5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/pad5
-- mark: Pad5 Pro
-  name: Pad5 Pro
+- name: Pad5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

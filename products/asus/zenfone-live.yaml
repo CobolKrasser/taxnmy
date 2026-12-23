@@ -12,32 +12,28 @@ aliases:
 - asus/zenfone-live-plus-zb553kl
 - asus/zenfone-live-zb501kl
 models:
-- mark: L1 (G552KL)
-  name: ZenFone Live L1 (G552KL)
+- name: ZenFone Live L1 (G552KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-live-l1-g552kl
-- mark: L1 (ZA550KL)
-  name: ZenFone Live L1 (ZA550KL)
+- name: ZenFone Live L1 (ZA550KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-live-l1-za550kl
-- mark: Plus (ZB553KL)
-  name: ZenFone Live Plus (ZB553KL)
+- name: ZenFone Live Plus (ZB553KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-live-plus-zb553kl
-- mark: (ZB501KL)
-  name: ZenFone Live (ZB501KL)
+- name: ZenFone Live (ZB501KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

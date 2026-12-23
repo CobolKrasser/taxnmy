@@ -12,24 +12,21 @@ aliases:
 - intex/indie-5
 - intex/aqua-lions-3
 models:
-- mark: '15'
-  name: INDIE 15
+- name: INDIE 15
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - intex/indie-15
-- mark: '22'
-  name: Indie 22
+- name: Indie 22
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - intex/indie-22
-- mark: '5'
-  name: INDIE 5
+- name: INDIE 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

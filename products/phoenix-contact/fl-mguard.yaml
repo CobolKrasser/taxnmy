@@ -50,8 +50,7 @@ aliases:
 - phoenix-contact/fl-mguard-smart2-vpn
 - phoenix-contact-innominate-security-technologies/fl-mguard-smart2-vpn
 models:
-- mark: CENTERPORT
-  name: FL MGUARD CENTERPORT
+- name: FL MGUARD CENTERPORT
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -61,8 +60,7 @@ models:
   aliases:
   - phoenix-contact/fl-mguard-centerport
   - phoenix-contact-innominate-security-technologies/fl-mguard-centerport
-- mark: DELTA TX/TX
-  name: FL MGUARD DELTA TX/TX
+- name: FL MGUARD DELTA TX/TX
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -76,8 +74,7 @@ models:
   - phoenix-contact-innominate-security-technologies/fl-mguard-delta-tx-tx
   - phoenix-contact/fl-mguard-delta-tx-tx-vpn
   - phoenix-contact-innominate-security-technologies/fl-mguard-delta-tx-tx-vpn
-- mark: GT/GT
-  name: FL MGUARD GT/GT
+- name: FL MGUARD GT/GT
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -91,8 +88,7 @@ models:
   - phoenix-contact-innominate-security-technologies/fl-mguard-gt-gt
   - phoenix-contact/fl-mguard-gt-gt-vpn
   - phoenix-contact-innominate-security-technologies/fl-mguard-gt-gt-vpn
-- mark: PCI4000
-  name: FL MGUARD PCI4000
+- name: FL MGUARD PCI4000
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -106,8 +102,7 @@ models:
   - phoenix-contact-innominate-security-technologies/fl-mguard-pci4000
   - phoenix-contact/fl-mguard-pci4000-vpn
   - phoenix-contact-innominate-security-technologies/fl-mguard-pci4000-vpn
-- mark: PCIE4000 VPN
-  name: FL MGUARD PCIE4000 VPN
+- name: FL MGUARD PCIE4000 VPN
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -117,8 +112,7 @@ models:
   aliases:
   - phoenix-contact/fl-mguard-pcie4000-vpn
   - phoenix-contact-innominate-security-technologies/fl-mguard-pcie4000-vpn
-- mark: RS
-  name: FL MGUARD RS
+- name: FL MGUARD RS
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -127,24 +121,21 @@ models:
   - phoenix-contact-innominate-security-technologies/fl-mguard-rs
   - phoenix-contact/fl-mguard-rs-vpn-analog
   - phoenix-contact-innominate-security-technologies/fl-mguard-rs-vpn-analog
-- mark: RS TX/TX VPN
-  name: FL MGUARD RS TX/TX VPN
+- name: FL MGUARD RS TX/TX VPN
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - phoenix-contact/fl-mguard-rs-tx-tx-vpn
   - phoenix-contact-innominate-security-technologies/fl-mguard-rs-tx-tx-vpn
-- mark: RS TX VPN
-  name: FL MGUARD RS TX VPN
+- name: FL MGUARD RS TX VPN
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - phoenix-contact/fl-mguard-rs-tx-vpn
   - phoenix-contact-innominate-security-technologies/fl-mguard-rs-tx-vpn
-- mark: RS4000 TX/TX
-  name: FL MGUARD RS4000 TX/TX
+- name: FL MGUARD RS4000 TX/TX
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -164,8 +155,7 @@ models:
   - phoenix-contact-innominate-security-technologies/fl-mguard-rs4000-tx-tx-vpn
   - phoenix-contact/fl-mguard-rs4000-tx-tx-vpn-m
   - phoenix-contact-innominate-security-technologies/fl-mguard-rs4000-tx-tx-vpn-m
-- mark: RS4004 TX/DTX
-  name: FL MGUARD RS4004 TX/DTX
+- name: FL MGUARD RS4004 TX/DTX
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -179,8 +169,7 @@ models:
   - phoenix-contact-innominate-security-technologies/fl-mguard-rs4004-tx-dtx
   - phoenix-contact/fl-mguard-rs4004-tx-dtx-vpn
   - phoenix-contact-innominate-security-technologies/fl-mguard-rs4004-tx-dtx-vpn
-- mark: SMART2
-  name: FL MGUARD SMART2
+- name: FL MGUARD SMART2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

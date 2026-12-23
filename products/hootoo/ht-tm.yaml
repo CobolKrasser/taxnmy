@@ -15,47 +15,41 @@ aliases:
 - hootoo/ht-tm05-tripmate-titan
 - hootoo/ht-tm06-tripmate-elite-u
 models:
-- mark: TM01 (TripMate)
-  name: HT-TM01 (TripMate)
+- name: HT-TM01 (TripMate)
   source: https://openwrt.org/toh/hootoo/ht-tm01_tripmate
   versions:
     assumed: true
     listed: https://openwrt.org/toh/hootoo/ht-tm01_tripmate
   aliases:
   - hootoo/ht-tm01-tripmate
-- mark: TM02 (TripMate Nano)
-  name: HT-TM02 (TripMate Nano)
+- name: HT-TM02 (TripMate Nano)
   source: https://openwrt.org/toh/hootoo/tripmate-nano
   versions:
     assumed: true
     listed: https://openwrt.org/toh/hootoo/tripmate-nano
   aliases:
   - hootoo/ht-tm02-tripmate-nano
-- mark: TM03 (TripMate Mini)
-  name: HT-TM03 (TripMate Mini)
+- name: HT-TM03 (TripMate Mini)
   source: https://openwrt.org/toh/hootoo/tripmate-nano
   versions:
     assumed: true
     listed: https://openwrt.org/toh/hootoo/tripmate-nano
   aliases:
   - hootoo/ht-tm03-tripmate-mini
-- mark: TM04 (TripMate Elite)
-  name: HT-TM04 (TripMate Elite)
+- name: HT-TM04 (TripMate Elite)
   source: https://openwrt.org/toh/hootoo/tripmate-nano
   versions:
     assumed: true
     listed: https://openwrt.org/toh/hootoo/tripmate-nano
   aliases:
   - hootoo/ht-tm04-tripmate-elite
-- mark: TM05 (TripMate Titan)
-  name: HT-TM05 (TripMate Titan)
+- name: HT-TM05 (TripMate Titan)
   source: https://openwrt.org/toh/hootoo/ht-tm05
   versions:
     source: https://openwrt.org/toh/hootoo/ht-tm05
   aliases:
   - hootoo/ht-tm05-tripmate-titan
-- mark: TM06 (TripMate Elite U)
-  name: HT-TM06 (TripMate Elite U)
+- name: HT-TM06 (TripMate Elite U)
   source: https://openwrt.org/toh/hootoo/ht-tm06
   versions:
     assumed: true

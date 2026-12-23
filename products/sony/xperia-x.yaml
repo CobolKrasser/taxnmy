@@ -11,30 +11,26 @@ aliases:
 - sony/xperia-x-performance
 - sony/xperia-x8
 models:
-- mark: 1st gen
-  name: Xperia X (1st gen)
+- name: Xperia X (1st gen)
   source: https://wiki.lineageos.org/devices/suzu/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/suzu/
-- mark: Compact
-  name: Xperia X Compact
+- name: Xperia X Compact
   source: https://wiki.lineageos.org/devices/kugo/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/kugo/
   aliases:
   - sony/xperia-x-compact
-- mark: Performance
-  name: Xperia X Performance
+- name: Xperia X Performance
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-x-performance
-- mark: X8
-  name: Xperia X8
+- name: Xperia X8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

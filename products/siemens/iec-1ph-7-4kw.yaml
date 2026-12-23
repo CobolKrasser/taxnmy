@@ -15,8 +15,7 @@ aliases:
 - siemens/iec-1ph-7-4kw-parent-socket-shutter
 - siemens/iec-1ph-7-4kw-parent-socket-shutter-sim
 models:
-- mark: Child socket
-  name: IEC 1Ph 7.4kW Child socket
+- name: IEC 1Ph 7.4kW Child socket
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -28,8 +27,7 @@ models:
   aliases:
   - siemens/iec-1ph-7-4kw-child-socket
   - siemens/iec-1ph-7-4kw-child-socket-shutter
-- mark: Parent cable 7m
-  name: IEC 1Ph 7.4kW Parent cable 7m
+- name: IEC 1Ph 7.4kW Parent cable 7m
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -41,8 +39,7 @@ models:
   aliases:
   - siemens/iec-1ph-7-4kw-parent-cable-7m
   - siemens/iec-1ph-7-4kw-parent-cable-7m-incl-sim
-- mark: Parent socket
-  name: IEC 1Ph 7.4kW Parent socket
+- name: IEC 1Ph 7.4kW Parent socket
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

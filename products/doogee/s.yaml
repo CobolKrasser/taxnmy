@@ -73,48 +73,42 @@ aliases:
 - doogee/s98
 - doogee/s99
 models:
-- mark: S100Pro
-  name: S100Pro
+- name: S100Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s100pro
-- mark: S118 Pro
-  name: S118 Pro
+- name: S118 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s118-pro
-- mark: S119 Pro
-  name: S119 Pro
+- name: S119 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s119-pro
-- mark: S200 E
-  name: S200 E
+- name: S200 E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s200-e
-- mark: S200 Max
-  name: S200 Max
+- name: S200 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s200-max
-- mark: S200 Pro
-  name: S200 Pro
+- name: S200 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -122,128 +116,112 @@ models:
   aliases:
   - doogee/s200-pro
   - doogee/s200-plus
-- mark: S200 Ultra
-  name: S200 Ultra
+- name: S200 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s200-ultra
-- mark: S200 X Pro
-  name: S200 X Pro
+- name: S200 X Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s200-x-pro
-- mark: S300 Plus
-  name: S300 Plus
+- name: S300 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s300-plus
-- mark: S300 Plus Thermal
-  name: S300 Plus Thermal
+- name: S300 Plus Thermal
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s300-plus-thermal
-- mark: S300 Pro
-  name: S300 Pro
+- name: S300 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s300-pro
-- mark: S35Pro
-  name: S35Pro
+- name: S35Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s35pro
-- mark: S35T
-  name: S35T
+- name: S35T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s35t
-- mark: S40Lite
-  name: S40Lite
+- name: S40Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s40lite
-- mark: S40Pro
-  name: S40Pro
+- name: S40Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s40pro
-- mark: S41 Max
-  name: S41 Max
+- name: S41 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s41-max
-- mark: S41 Plus
-  name: S41 Plus
+- name: S41 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s41-plus
-- mark: S41T
-  name: S41T
+- name: S41T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s41t
-- mark: S55_Lite
-  name: S55_Lite
+- name: S55_Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s55-lite
-- mark: S58Pro
-  name: S58Pro
+- name: S58Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s58pro
-- mark: S59Pro
-  name: S59Pro
+- name: S59Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s59pro
-- mark: S60 Lite
-  name: S60 Lite
+- name: S60 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -251,64 +229,56 @@ models:
   aliases:
   - doogee/s60-lite
   - doogee/s60lite
-- mark: S68Pro
-  name: S68Pro
+- name: S68Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s68pro
-- mark: S70Lite
-  name: S70Lite
+- name: S70Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s70lite
-- mark: S88Plus
-  name: S88Plus
+- name: S88Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s88plus
-- mark: S88Pro
-  name: S88Pro
+- name: S88Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s88pro
-- mark: S90Pro
-  name: S90Pro
+- name: S90Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s90pro
-- mark: S96GT
-  name: S96GT
+- name: S96GT
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s96gt
-- mark: S96Pro
-  name: S96Pro
+- name: S96Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s96pro
-- mark: S97Pro
-  name: S97Pro
+- name: S97Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -316,24 +286,21 @@ models:
   aliases:
   - doogee/s97pro
   - doogee/s97pro-ru
-- mark: S98Pro
-  name: S98Pro
+- name: S98Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s98pro
-- mark: S100
-  name: S100
+- name: S100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s100
-- mark: S108
-  name: S108
+- name: S108
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -341,24 +308,21 @@ models:
   aliases:
   - doogee/s108
   - doogee/s118
-- mark: S110
-  name: S110
+- name: S110
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s110
-- mark: S119
-  name: S119
+- name: S119
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s119
-- mark: S200
-  name: S200
+- name: S200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -366,24 +330,21 @@ models:
   aliases:
   - doogee/s200
   - doogee/s200-x
-- mark: S30
-  name: S30
+- name: S30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s30
-- mark: S300
-  name: S300
+- name: S300
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s300
-- mark: S35
-  name: S35
+- name: S35
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -391,56 +352,49 @@ models:
   aliases:
   - doogee/s35
   - doogee/s35-ru
-- mark: S40
-  name: S40
+- name: S40
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s40
-- mark: S50
-  name: S50
+- name: S50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s50
-- mark: S51
-  name: S51
+- name: S51
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s51
-- mark: S55
-  name: S55
+- name: S55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s55
-- mark: S59
-  name: S59
+- name: S59
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s59
-- mark: S60
-  name: S60
+- name: S60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s60
-- mark: S61
-  name: S61
+- name: S61
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -448,16 +402,14 @@ models:
   aliases:
   - doogee/s61
   - doogee/s61pro
-- mark: S70
-  name: S70
+- name: S70
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s70
-- mark: S80
-  name: S80
+- name: S80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -465,8 +417,7 @@ models:
   aliases:
   - doogee/s80
   - doogee/s80lite
-- mark: S86
-  name: S86
+- name: S86
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -474,8 +425,7 @@ models:
   aliases:
   - doogee/s86
   - doogee/s86pro
-- mark: S89
-  name: S89
+- name: S89
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -483,16 +433,14 @@ models:
   aliases:
   - doogee/s89
   - doogee/s89pro
-- mark: S90C
-  name: S90C
+- name: S90C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s90c
-- mark: S95
-  name: S95
+- name: S95
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -500,16 +448,14 @@ models:
   aliases:
   - doogee/s95
   - doogee/s95pro
-- mark: S98
-  name: S98
+- name: S98
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s98
-- mark: S99
-  name: S99
+- name: S99
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

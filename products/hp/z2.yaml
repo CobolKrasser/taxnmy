@@ -13,8 +13,7 @@ aliases:
 - hp/z2-sff-g1i-workstation
 - hp/z2-tower-g1i-workstation
 models:
-- mark: G4 Workstation
-  name: Z2 G4 Workstation
+- name: Z2 G4 Workstation
   source: https://fwupd.org/lvfs/devices/com.hp.workstation.Q50.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.workstation.Q50.firmware
@@ -23,8 +22,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.workstation.Q50.firmware
   aliases:
   - hp/z2-g4-workstation
-- mark: G9 Workstation
-  name: Z2 G9 Workstation
+- name: Z2 G9 Workstation
   source: https://fwupd.org/lvfs/devices/com.hp.workstation.u50.U50.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.workstation.u50.U50.firmware
@@ -33,8 +31,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.workstation.u50.U50.firmware
   aliases:
   - hp/z2-g9-workstation
-- mark: Mini G1i Workstation
-  name: Z2 Mini G1i Workstation
+- name: Z2 Mini G1i Workstation
   source: https://fwupd.org/lvfs/devices/com.hp.workstation.x52.X52.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.workstation.x52.X52.firmware
@@ -43,8 +40,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.workstation.x52.X52.firmware
   aliases:
   - hp/z2-mini-g1i-workstation
-- mark: SFF G1i Workstation
-  name: Z2 SFF G1i Workstation
+- name: Z2 SFF G1i Workstation
   source: https://fwupd.org/lvfs/devices/com.hp.workstation.x50.X50.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.workstation.x50.X50.firmware
@@ -53,8 +49,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.workstation.x50.X50.firmware
   aliases:
   - hp/z2-sff-g1i-workstation
-- mark: Tower G1i Workstation
-  name: Z2 Tower G1i Workstation
+- name: Z2 Tower G1i Workstation
   source: https://fwupd.org/lvfs/devices/com.hp.workstation.x51.X51.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.workstation.x51.X51.firmware

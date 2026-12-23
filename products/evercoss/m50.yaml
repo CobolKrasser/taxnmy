@@ -12,38 +12,33 @@ aliases:
 - evercoss/m50-star
 - evercoss/m50a-max
 models:
-- mark: 1st gen
-  name: M50 (1st gen)
+- name: M50 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: MAX
-  name: M50 MAX
+- name: M50 MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - evercoss/m50-max
-- mark: PRO
-  name: M50 PRO
+- name: M50 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - evercoss/m50-pro
-- mark: STAR
-  name: M50 STAR
+- name: M50 STAR
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - evercoss/m50-star
-- mark: M50A MAX
-  name: M50A MAX
+- name: M50A MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

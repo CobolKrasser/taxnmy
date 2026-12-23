@@ -11,16 +11,14 @@ aliases:
 - dragon-touch/kidzpad-y88x-8
 - dragon-touch/kidzpad-y88x-8-eea
 models:
-- mark: Y80
-  name: KidzPad_Y80
+- name: KidzPad_Y80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - dragon-touch/kidzpad-y80
-- mark: Y88X_8
-  name: KidzPad_Y88X_8
+- name: KidzPad_Y88X_8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

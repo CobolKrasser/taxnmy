@@ -24,32 +24,28 @@ aliases:
 - lg/q7
 - lg/q7-plus
 models:
-- mark: Q31
-  name: Q31
+- name: Q31
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/q31
-- mark: Q51
-  name: Q51
+- name: Q51
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/q51
-- mark: Q52
-  name: Q52
+- name: Q52
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/q52
-- mark: Q6
-  name: Q6
+- name: Q6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -59,8 +55,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lg:q6&resultsPerPage=1
   aliases:
   - lg/q6
-- mark: Q60
-  name: Q60
+- name: Q60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -72,24 +67,21 @@ models:
   - lg/q60
   - lg/x6-2019
   - lg/lm-x525
-- mark: Q61
-  name: Q61
+- name: Q61
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/q61
-- mark: Q62
-  name: Q62
+- name: Q62
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/q62
-- mark: Q70
-  name: Q70
+- name: Q70
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -99,8 +91,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lg:q70&resultsPerPage=1
   aliases:
   - lg/q70
-- mark: Q8
-  name: Q8
+- name: Q8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -110,40 +101,35 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lg:q8&resultsPerPage=1
   aliases:
   - lg/q8
-- mark: Q9
-  name: Q9
+- name: Q9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/q9
-- mark: Q9 One
-  name: Q9 One
+- name: Q9 One
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/q9-one
-- mark: Q92
-  name: Q92
+- name: Q92
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/q92
-- mark: Q7
-  name: Q7
+- name: Q7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/q7
-- mark: Q7+
-  name: Q7+
+- name: Q7+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

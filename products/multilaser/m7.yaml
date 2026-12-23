@@ -14,8 +14,7 @@ aliases:
 - multilaser/m7s-quad-core
 - multilaser/m7sqc-plus
 models:
-- mark: 3G PLUS
-  name: M7 3G PLUS
+- name: M7 3G PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -23,32 +22,28 @@ models:
   aliases:
   - multilaser/m7-3g-plus
   - multilaser/ml-ji11-m7-3g-plus
-- mark: M7s Dual Core
-  name: M7s Dual Core
+- name: M7s Dual Core
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - multilaser/m7s-dual-core
-- mark: M7S Go
-  name: M7S Go
+- name: M7S Go
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - multilaser/m7s-go
-- mark: M7s Quad Core
-  name: M7s Quad Core
+- name: M7s Quad Core
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - multilaser/m7s-quad-core
-- mark: M7SQC Plus
-  name: M7SQC Plus
+- name: M7SQC Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

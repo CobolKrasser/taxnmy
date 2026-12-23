@@ -11,22 +11,19 @@ aliases:
 - nvidia/connectx-4-lx
 - nvidia/connectx-5
 models:
-- mark: '4'
-  name: ConnectX-4
+- name: ConnectX-4
   source: https://www.cve.org/CVERecord?id=CVE-2024-0105
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-0105
   aliases:
   - nvidia/connectx-4
-- mark: 4 LX
-  name: ConnectX-4 LX
+- name: ConnectX-4 LX
   source: https://www.cve.org/CVERecord?id=CVE-2024-0105
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-0105
   aliases:
   - nvidia/connectx-4-lx
-- mark: '5'
-  name: ConnectX-5
+- name: ConnectX-5
   source: https://www.cve.org/CVERecord?id=CVE-2025-33207
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-33207

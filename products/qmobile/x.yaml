@@ -16,64 +16,56 @@ aliases:
 - qmobile/x36
 - qmobile/x75
 models:
-- mark: X32 Power
-  name: X32 Power
+- name: X32 Power
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/x32-power
-- mark: X700 PRO
-  name: X700 PRO
+- name: X700 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/x700-pro
-- mark: X700 PRO II
-  name: X700 PRO II
+- name: X700 PRO II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/x700-pro-ii
-- mark: X700 PRO Lite
-  name: X700 PRO Lite
+- name: X700 PRO Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/x700-pro-lite
-- mark: X32
-  name: X32
+- name: X32
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/x32
-- mark: X33
-  name: X33
+- name: X33
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/x33
-- mark: X36
-  name: X36
+- name: X36
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/x36
-- mark: X75
-  name: X75
+- name: X75
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

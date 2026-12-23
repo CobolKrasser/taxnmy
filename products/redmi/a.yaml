@@ -39,8 +39,7 @@ aliases:
 - xiaomi/redmi-a2-plus
 - redmi/redmi-a2-plus
 models:
-- mark: A1
-  name: A1
+- name: A1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -52,8 +51,7 @@ models:
   - redmi/a1-plus
   - xiaomi/redmi-a1-plus
   - redmi/redmi-a1-plus
-- mark: A2
-  name: A2
+- name: A2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -65,8 +63,7 @@ models:
   - redmi/a2-plus
   - xiaomi/redmi-a2-plus
   - redmi/redmi-a2-plus
-- mark: A3
-  name: A3
+- name: A3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -75,8 +72,7 @@ models:
   - redmi/a3
   - xiaomi/redmi-a3
   - redmi/redmi-a3
-- mark: A3 Pro
-  name: A3 Pro
+- name: A3 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -85,8 +81,7 @@ models:
   - redmi/a3-pro
   - xiaomi/redmi-a3-pro
   - redmi/redmi-a3-pro
-- mark: A3x
-  name: A3x
+- name: A3x
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -95,8 +90,7 @@ models:
   - redmi/a3x
   - xiaomi/redmi-a3x
   - redmi/redmi-a3x
-- mark: A5
-  name: A5
+- name: A5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -105,8 +99,7 @@ models:
   - redmi/a5
   - xiaomi/redmi-a5
   - redmi/redmi-a5
-- mark: A7
-  name: A7
+- name: A7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -115,8 +108,7 @@ models:
   - redmi/a7
   - xiaomi/redmi-a7
   - redmi/redmi-a7
-- mark: A7 Pro
-  name: A7 Pro
+- name: A7 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

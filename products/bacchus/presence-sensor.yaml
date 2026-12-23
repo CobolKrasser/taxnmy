@@ -11,16 +11,14 @@ aliases:
 - bacchus/presence-sensor-v2
 - bacchus/presence-sensor-v2-6
 models:
-- mark: v2
-  name: Presence_Sensor_v2
+- name: Presence_Sensor_v2
   source: https://www.zigbee2mqtt.io/devices/Presence_Sensor_v2.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/Presence_Sensor_v2.html
   aliases:
   - bacchus/presence-sensor-v2
-- mark: v2.6
-  name: Presence_Sensor_v2.6
+- name: Presence_Sensor_v2.6
   source: https://www.zigbee2mqtt.io/devices/Presence_Sensor_v2.6.html
   versions:
     assumed: true

@@ -9,8 +9,7 @@ aliases:
 - siemens/simatic-ipc1047e
 - siemens/simatic-ipc3000-smart
 models:
-- mark: IPC1047E
-  name: SIMATIC IPC1047E
+- name: SIMATIC IPC1047E
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -19,8 +18,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_ipc1047e&resultsPerPage=1
   aliases:
   - siemens/simatic-ipc1047e
-- mark: IPC3000 SMART
-  name: SIMATIC IPC3000 SMART
+- name: SIMATIC IPC3000 SMART
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

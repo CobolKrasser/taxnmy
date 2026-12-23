@@ -14,48 +14,42 @@ aliases:
 - walton/xanon-x90
 - walton/xanon-x91
 models:
-- mark: X1 Ultra
-  name: XANON X1 Ultra
+- name: XANON X1 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/xanon-x1-ultra
-- mark: X20
-  name: XANON X20
+- name: XANON X20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/xanon-x20
-- mark: X21
-  name: XANON X21
+- name: XANON X21
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/xanon-x21
-- mark: X50
-  name: XANON X50
+- name: XANON X50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/xanon-x50
-- mark: X90
-  name: XANON_X90
+- name: XANON_X90
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/xanon-x90
-- mark: X91
-  name: XANON_X91
+- name: XANON_X91
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

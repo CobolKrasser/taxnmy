@@ -12,24 +12,21 @@ aliases:
 - ubiquiti/airgrid-m5
 - ubiquiti/airgrid-m5-hp
 models:
-- mark: M2
-  name: AirGrid M2
+- name: AirGrid M2
   source: https://openwrt.org/toh/ubiquiti/airgrid
   versions:
     assumed: true
     listed: https://openwrt.org/toh/ubiquiti/airgrid
   aliases:
   - ubiquiti/airgrid-m2
-- mark: M5
-  name: AirGrid M5
+- name: AirGrid M5
   source: https://openwrt.org/toh/ubiquiti/airgrid
   versions:
     assumed: true
     listed: https://openwrt.org/toh/ubiquiti/airgrid
   aliases:
   - ubiquiti/airgrid-m5
-- mark: M5 HP
-  name: AirGrid M5 HP
+- name: AirGrid M5 HP
   source: https://openwrt.org/toh/ubiquiti/airgrid_m5_hp
   versions:
     source: https://openwrt.org/toh/ubiquiti/airgrid_m5_hp

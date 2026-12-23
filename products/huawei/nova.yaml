@@ -26,14 +26,12 @@ aliases:
 - huawei/nova-lite-3-plus
 - huawei/nova-2-plus
 models:
-- mark: 1st gen
-  name: nova (1st gen)
+- name: nova (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Nova 2
+- name: Nova 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -43,24 +41,21 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:nova_2&resultsPerPage=1
   aliases:
   - huawei/nova-2
-- mark: 2 lite
-  name: nova 2 lite
+- name: nova 2 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/nova-2-lite
-- mark: 2i
-  name: nova 2i
+- name: nova 2i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/nova-2i
-- mark: 2s
-  name: nova 2s
+- name: nova 2s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -70,8 +65,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:nova_2s&resultsPerPage=1
   aliases:
   - huawei/nova-2s
-- mark: '3'
-  name: nova 3
+- name: nova 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -81,8 +75,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:nova_3&resultsPerPage=1
   aliases:
   - huawei/nova-3
-- mark: 3e
-  name: nova 3e
+- name: nova 3e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -92,8 +85,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:nova_3e&resultsPerPage=1
   aliases:
   - huawei/nova-3e
-- mark: 3i
-  name: Nova 3i
+- name: Nova 3i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -103,8 +95,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:nova_3i&resultsPerPage=1
   aliases:
   - huawei/nova-3i
-- mark: '4'
-  name: nova 4
+- name: nova 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -114,55 +105,48 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:nova_4&resultsPerPage=1
   aliases:
   - huawei/nova-4
-- mark: 4e
-  name: nova 4e
+- name: nova 4e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/nova-4e
-- mark: 5i
-  name: nova 5i
+- name: nova 5i
   source: https://www.cve.org/CVERecord?id=CVE-2020-9080
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2020-9080
   aliases:
   - huawei/nova-5i
-- mark: 5T
-  name: nova 5T
+- name: nova 5T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/nova-5t
-- mark: 5T Pro
-  name: nova 5T Pro
+- name: nova 5T Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/nova-5t-pro
-- mark: lite
-  name: nova lite
+- name: nova lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/nova-lite
-- mark: lite 2
-  name: nova lite 2
+- name: nova lite 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/nova-lite-2
-- mark: lite 3
-  name: nova lite 3
+- name: nova lite 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -173,16 +157,14 @@ models:
   aliases:
   - huawei/nova-lite-3
   - huawei/nova-lite-3-plus
-- mark: plus
-  name: nova plus
+- name: nova plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/nova-plus
-- mark: 2 Plus
-  name: nova 2 Plus
+- name: nova 2 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

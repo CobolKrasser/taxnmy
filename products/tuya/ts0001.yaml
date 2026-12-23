@@ -15,61 +15,53 @@ aliases:
 - tuya/ts0001-switch-module-1
 - tuya/ts0001-switch-module-2
 models:
-- mark: 1st gen
-  name: TS0001 (1st gen)
+- name: TS0001 (1st gen)
   source: https://www.zigbee2mqtt.io/devices/TS0001.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS0001.html
-- mark: 1_gang_switch
-  name: TS0001_1_gang_switch
+- name: TS0001_1_gang_switch
   source: https://www.zigbee2mqtt.io/devices/TS0001_1_gang_switch.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS0001_1_gang_switch.html
   aliases:
   - tuya/ts0001-1-gang-switch
-- mark: fingerbot
-  name: TS0001_fingerbot
+- name: TS0001_fingerbot
   source: https://www.zigbee2mqtt.io/devices/TS0001_fingerbot.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS0001_fingerbot.html
   aliases:
   - tuya/ts0001-fingerbot
-- mark: power
-  name: TS0001_power
+- name: TS0001_power
   source: https://www.zigbee2mqtt.io/devices/TS0001_power.html
   versions:
     source: https://www.zigbee2mqtt.io/devices/TS0001_power.html
   aliases:
   - tuya/ts0001-power
-- mark: switch_1_gang
-  name: TS0001_switch_1_gang
+- name: TS0001_switch_1_gang
   source: https://www.zigbee2mqtt.io/devices/TS0001_switch_1_gang.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS0001_switch_1_gang.html
   aliases:
   - tuya/ts0001-switch-1-gang
-- mark: switch_module
-  name: TS0001_switch_module
+- name: TS0001_switch_module
   source: https://www.zigbee2mqtt.io/devices/TS0001_switch_module.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS0001_switch_module.html
   aliases:
   - tuya/ts0001-switch-module
-- mark: switch_module_1
-  name: TS0001_switch_module_1
+- name: TS0001_switch_module_1
   source: https://www.zigbee2mqtt.io/devices/TS0001_switch_module_1.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS0001_switch_module_1.html
   aliases:
   - tuya/ts0001-switch-module-1
-- mark: switch_module_2
-  name: TS0001_switch_module_2
+- name: TS0001_switch_module_2
   source: https://www.zigbee2mqtt.io/devices/TS0001_switch_module_2.html
   versions:
     assumed: true

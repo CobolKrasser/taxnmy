@@ -10,16 +10,14 @@ aliases:
 - haier/smartfren-andromax-ad681h
 - haier/smartfren-andromax-ad9a1h
 models:
-- mark: AD681H
-  name: Smartfren Andromax AD681H
+- name: Smartfren Andromax AD681H
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - haier/smartfren-andromax-ad681h
-- mark: AD9A1H
-  name: Smartfren Andromax AD9A1H
+- name: Smartfren Andromax AD9A1H
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

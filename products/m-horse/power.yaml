@@ -16,8 +16,7 @@ aliases:
 - m-horse/power-1-max-ru
 - m-horse/power-1-max-us
 models:
-- mark: '1'
-  name: POWER_1
+- name: POWER_1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -27,8 +26,7 @@ models:
   - m-horse/power-1-eea
   - m-horse/power-1-ru
   - m-horse/power-1-us
-- mark: 1_Max
-  name: POWER_1_Max
+- name: POWER_1_Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

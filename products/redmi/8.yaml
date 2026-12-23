@@ -17,14 +17,12 @@ aliases:
 - xiaomi/redmi-8a-dual
 - redmi/redmi-8a-dual
 models:
-- mark: 1st gen
-  name: 8 (1st gen)
+- name: 8 (1st gen)
   source: https://wiki.lineageos.org/devices/Mi439/variant2/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/Mi439/variant2/
-- mark: 8A
-  name: 8A
+- name: 8A
   source: https://wiki.lineageos.org/devices/Mi439/variant3/
   versions:
     assumed: true
@@ -33,8 +31,7 @@ models:
   - redmi/8a
   - xiaomi/redmi-8a
   - redmi/redmi-8a
-- mark: 8A Dual
-  name: 8A Dual
+- name: 8A Dual
   source: https://wiki.lineageos.org/devices/Mi439/variant4/
   versions:
     assumed: true

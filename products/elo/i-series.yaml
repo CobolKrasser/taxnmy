@@ -28,32 +28,28 @@ aliases:
 - elo/15in-i-series
 - elo/22in-i-series
 models:
-- mark: 3.0 for Android
-  name: I-Series 3.0 for Android
+- name: I-Series 3.0 for Android
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elo/i-series-3-0-for-android
-- mark: Pay 7"
-  name: I-Series Pay 7"
+- name: I-Series Pay 7"
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elo/i-series-pay-7
-- mark: 10in 5-Value
-  name: 10in-I-Series-5-Value
+- name: 10in-I-Series-5-Value
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elo/10in-i-series-5-value
-- mark: '4'
-  name: I-Series 4
+- name: I-Series 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -62,24 +58,21 @@ models:
   - elo/15in-i-series-4
   - elo/10in-i-series-4
   - elo/22in-i-series-4
-- mark: 15in 4-USB-C
-  name: 15in-I-Series-4-USB-C
+- name: 15in-I-Series-4-USB-C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elo/15in-i-series-4-usb-c
-- mark: 15in 4-USBC-V
-  name: 15in-I-Series-4-USBC-V
+- name: 15in-I-Series-4-USBC-V
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elo/15in-i-series-4-usbc-v
-- mark: 4-Value
-  name: I-Series 4-Value
+- name: I-Series 4-Value
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -88,8 +81,7 @@ models:
   - elo/15in-i-series-4-value
   - elo/10in-i-series-4-value
   - elo/22in-i-series-4-value
-- mark: '5'
-  name: I-Series 5
+- name: I-Series 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -98,24 +90,21 @@ models:
   - elo/15in-i-series-5
   - elo/22in-i-series-5
   - elo/10-inch-i-series-5
-- mark: 15in 5-USB-C
-  name: 15in-I-Series-5-USB-C
+- name: 15in-I-Series-5-USB-C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elo/15in-i-series-5-usb-c
-- mark: 15in 5-Value
-  name: 15in-I-Series-5-Value
+- name: 15in-I-Series-5-Value
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elo/15in-i-series-5-value
-- mark: 22in 5-Value
-  name: 22in-I-Series-5-Value
+- name: 22in-I-Series-5-Value
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

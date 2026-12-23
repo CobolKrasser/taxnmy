@@ -14,48 +14,42 @@ aliases:
 - kazam/thunder-550
 - kazam/thunder-550l
 models:
-- mark: '345'
-  name: Thunder 345
+- name: Thunder 345
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kazam/thunder-345
-- mark: 345L
-  name: Thunder 345L
+- name: Thunder 345L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kazam/thunder-345l
-- mark: '347'
-  name: Thunder 347
+- name: Thunder 347
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kazam/thunder-347
-- mark: 350L
-  name: Thunder 350L
+- name: Thunder 350L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kazam/thunder-350l
-- mark: '550'
-  name: Thunder 550
+- name: Thunder 550
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kazam/thunder-550
-- mark: 550L
-  name: Thunder 550L
+- name: Thunder 550L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

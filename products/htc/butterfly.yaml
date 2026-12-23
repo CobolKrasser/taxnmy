@@ -12,38 +12,33 @@ aliases:
 - htc/butterfly-s
 - htc/butterfly-s-9060
 models:
-- mark: 1st gen
-  name: Butterfly (1st gen)
+- name: Butterfly (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Butterfly 2
+- name: Butterfly 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/butterfly-2
-- mark: '3'
-  name: Butterfly 3
+- name: Butterfly 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/butterfly-3
-- mark: S
-  name: Butterfly S
+- name: Butterfly S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/butterfly-s
-- mark: s 9060
-  name: Butterfly s 9060
+- name: Butterfly s 9060
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

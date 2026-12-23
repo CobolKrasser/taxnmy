@@ -27,112 +27,97 @@ aliases:
 - tp-link/omada-access-point-eap655-wall-v1-0
 - tp-link/eap660-hd
 models:
-- mark: EAP225-Outdoor
-  name: EAP225-Outdoor
+- name: EAP225-Outdoor
   source: https://openwrt.org/toh/tp-link/eap225
   versions:
     source: https://openwrt.org/toh/tp-link/eap225
   aliases:
   - tp-link/eap225-outdoor
-- mark: EAP225-Wall
-  name: EAP225-Wall
+- name: EAP225-Wall
   source: https://openwrt.org/toh/tp-link/eap225
   versions:
     source: https://openwrt.org/toh/tp-link/eap225
   aliases:
   - tp-link/eap225-wall
-- mark: EAP235-Wall
-  name: EAP235-Wall
+- name: EAP235-Wall
   source: https://openwrt.org/toh/tp-link/eap235-wall_v1
   versions:
     assumed: true
     listed: https://openwrt.org/toh/tp-link/eap235-wall_v1
   aliases:
   - tp-link/eap235-wall
-- mark: EAP265 HD
-  name: EAP265 HD
+- name: EAP265 HD
   source: https://openwrt.org/toh/tp-link/eap245_v3
   versions:
     source: https://openwrt.org/toh/tp-link/eap245_v3
   aliases:
   - tp-link/eap265-hd
-- mark: EAP610-Outdoor
-  name: EAP610-Outdoor
+- name: EAP610-Outdoor
   source: https://openwrt.org/toh/tp-link/eap610-outdoor
   versions:
     source: https://openwrt.org/toh/tp-link/eap610-outdoor
   aliases:
   - tp-link/eap610-outdoor
-- mark: EAP610 v3
-  name: EAP610 v3
+- name: EAP610 v3
   source: https://www.cve.org/CVERecord?id=CVE-2025-7375
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-7375
   aliases:
   - tp-link/eap610-v3
-- mark: EAP615-Wall
-  name: EAP615-Wall
+- name: EAP615-Wall
   source: https://openwrt.org/toh/tp-link/eap615-wall
   versions:
     source: https://openwrt.org/toh/tp-link/eap615-wall
   aliases:
   - tp-link/eap615-wall
-- mark: EAP620 HD
-  name: EAP620 HD
+- name: EAP620 HD
   source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap620_hd_v1
   versions:
     source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap620_hd_v1
   aliases:
   - tp-link/eap620-hd
   - tp-link/eap620hd
-- mark: EAP623-Outdoor HD
-  name: EAP623-Outdoor HD
+- name: EAP623-Outdoor HD
   source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap623-outdoor_hd_v1
   versions:
     source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap623-outdoor_hd_v1
   aliases:
   - tp-link/eap623-outdoor-hd
-- mark: EAP625-Outdoor HD
-  name: EAP625-Outdoor HD
+- name: EAP625-Outdoor HD
   source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap625-outdoor_hd_v1
   versions:
     source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap625-outdoor_hd_v1
   aliases:
   - tp-link/eap625-outdoor-hd
-- mark: EAP650-Outdoor
-  name: EAP650-Outdoor
+- name: EAP650-Outdoor
   source: https://openwrt.org/toh/tp-link/eap650-outdoor
   versions:
     assumed: true
     listed: https://openwrt.org/toh/tp-link/eap650-outdoor
   aliases:
   - tp-link/eap650-outdoor
-- mark: EAP650GP-Desktop v1
-  name: EAP650GP-Desktop v1
+- name: EAP650GP-Desktop v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-9290
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-9290
   aliases:
   - tp-link/eap650gp-desktop-v1
   - tp-link/omada-access-point-eap650gp-desktop-1-0
-- mark: EAP653 UR v1
-  name: EAP653 UR v1
+- name: EAP653 UR v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-9290
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-9290
   aliases:
   - tp-link/eap653-ur-v1
   - tp-link/omada-access-point-eap653-ur-v1-0
-- mark: EAP655-Wall v1
-  name: EAP655-Wall v1
+- name: EAP655-Wall v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-9290
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-9290
   aliases:
   - tp-link/eap655-wall-v1
   - tp-link/omada-access-point-eap655-wall-v1-0
-- mark: EAP660 HD
-  name: EAP660 HD
+- name: EAP660 HD
   source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap660_hd_v1
   versions:
     source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap660_hd_v1

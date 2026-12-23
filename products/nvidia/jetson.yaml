@@ -27,8 +27,7 @@ aliases:
 - nvidia/jetson-orin-series-36
 - nvidia/jetson-orin-series-39
 models:
-- mark: Nano
-  name: Jetson Nano
+- name: Jetson Nano
   source: https://wiki.lineageos.org/devices/porg/variant1/
   versions:
     source: https://wiki.lineageos.org/devices/porg/variant1/
@@ -39,8 +38,7 @@ models:
   - nvidia/jetson-nano
   - nvidia/jetson-nano-android-tv
   - nvidia/jetson-nano-tablet
-- mark: TX1
-  name: Jetson TX1
+- name: Jetson TX1
   source: https://wiki.lineageos.org/devices/foster/
   versions:
     source: https://wiki.lineageos.org/devices/foster/variant2/
@@ -51,8 +49,7 @@ models:
   - nvidia/jetson-tx1
   - nvidia/jetson-tx1-android-tv
   - nvidia/jetson-tx1-tablet
-- mark: TX2
-  name: Jetson TX2
+- name: Jetson TX2
   source: https://wiki.lineageos.org/devices/quill/variant1/
   versions:
     source: https://wiki.lineageos.org/devices/quill/variant1/
@@ -63,8 +60,7 @@ models:
   - nvidia/jetson-tx2
   - nvidia/jetson-tx2-android-tv
   - nvidia/jetson-tx2-tablet
-- mark: TX2 NX
-  name: Jetson TX2 NX
+- name: Jetson TX2 NX
   source: https://wiki.lineageos.org/devices/quill/
   versions:
     source: https://wiki.lineageos.org/devices/quill/variant2/
@@ -75,8 +71,7 @@ models:
   - nvidia/jetson-tx2-nx
   - nvidia/jetson-tx2-nx-android-tv
   - nvidia/jetson-tx2-nx-tablet
-- mark: Orin
-  name: Jetson Orin
+- name: Jetson Orin
   source: https://www.cve.org/CVERecord?id=CVE-2025-33177
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-33177
@@ -86,15 +81,13 @@ models:
   - nvidia/jetson-orin-series-35
   - nvidia/jetson-orin-series-36
   - nvidia/jetson-orin-series-39
-- mark: Thor
-  name: Jetson Thor
+- name: Jetson Thor
   source: https://www.cve.org/CVERecord?id=CVE-2025-33177
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-33177
   aliases:
   - nvidia/jetson-thor-series
-- mark: Xavier
-  name: Jetson Xavier
+- name: Jetson Xavier
   source: https://www.cve.org/CVERecord?id=CVE-2025-33182
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-33182

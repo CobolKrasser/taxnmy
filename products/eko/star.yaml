@@ -12,32 +12,28 @@ aliases:
 - eko/star-5-5-g55
 - eko/star-6-0-g65
 models:
-- mark: 4.0 G40
-  name: Star 4.0 G40
+- name: Star 4.0 G40
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - eko/star-4-0-g40
-- mark: 5.0 G50
-  name: Star 5.0 G50
+- name: Star 5.0 G50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - eko/star-5-0-g50
-- mark: 5.5 G55
-  name: Star 5.5 G55
+- name: Star 5.5 G55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - eko/star-5-5-g55
-- mark: 6.0 G65
-  name: Star 6.0 G65
+- name: Star 6.0 G65
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

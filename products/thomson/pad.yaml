@@ -13,8 +13,7 @@ aliases:
 - thomson/pad-se
 - thomson/pad-se-eea
 models:
-- mark: Pro
-  name: Pad_Pro
+- name: Pad_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -23,8 +22,7 @@ models:
   - thomson/pad-pro
   - thomson/pad-pro-eea
   - thomson/pad-pro-neu
-- mark: SE
-  name: Pad_SE
+- name: Pad_SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

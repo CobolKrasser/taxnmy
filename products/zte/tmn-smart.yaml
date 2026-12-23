@@ -11,24 +11,21 @@ aliases:
 - zte/tmn-smart-a60
 - zte/tmn-smart-a7
 models:
-- mark: a15
-  name: tmn smart a15
+- name: tmn smart a15
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/tmn-smart-a15
-- mark: a60
-  name: tmn smart a60
+- name: tmn smart a60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/tmn-smart-a60
-- mark: a7
-  name: tmn smart a7
+- name: tmn smart a7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

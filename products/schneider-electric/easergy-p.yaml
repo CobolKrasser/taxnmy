@@ -13,8 +13,7 @@ aliases:
 - schneider-electric/easergy-p5-all
 - schneider-electric-software/easergy-p5-all
 models:
-- mark: P3
-  name: Easergy P3
+- name: Easergy P3
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -24,8 +23,7 @@ models:
   aliases:
   - schneider-electric/easergy-p3
   - schneider-electric-software/easergy-p3
-- mark: P5
-  name: Easergy P5
+- name: Easergy P5
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json

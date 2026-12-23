@@ -11,24 +11,21 @@ aliases:
 - itel/it1516-plus
 - itel/it1556-plus
 models:
-- mark: it1508 Plus
-  name: it1508 Plus
+- name: it1508 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/it1508-plus
-- mark: it1516 Plus
-  name: it1516 Plus
+- name: it1516 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/it1516-plus
-- mark: it1556 Plus
-  name: it1556 Plus
+- name: it1556 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

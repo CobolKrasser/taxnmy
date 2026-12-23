@@ -9,15 +9,13 @@ aliases:
 - fortinet/fortiddos-cm
 - fortinet/fortiddos-f
 models:
-- mark: CM
-  name: FortiDDoS-CM
+- name: FortiDDoS-CM
   source: https://www.cve.org/CVERecord?id=CVE-2021-24008
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2021-24008
   aliases:
   - fortinet/fortiddos-cm
-- mark: F
-  name: FortiDDoS-F
+- name: FortiDDoS-F
   source: https://www.cve.org/CVERecord?id=CVE-2022-23439
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2022-23439

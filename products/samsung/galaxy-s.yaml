@@ -130,8 +130,7 @@ aliases:
 - samsung/galaxy-s-iii-neo-sony-camera
 - samsung/galaxy-s5-lte-a-g901f
 models:
-- mark: 1st gen
-  name: Galaxy S (1st gen)
+- name: Galaxy S (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -139,64 +138,56 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:samsung:galaxy_s
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s&resultsPerPage=1
-- mark: Advance
-  name: Galaxy S Advance
+- name: Galaxy S Advance
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-advance
-- mark: Aviator
-  name: Galaxy S Aviator
+- name: Galaxy S Aviator
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-aviator
-- mark: Blaze
-  name: Galaxy S Blaze
+- name: Galaxy S Blaze
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-blaze
-- mark: BlazeQ
-  name: Galaxy S BlazeQ
+- name: Galaxy S BlazeQ
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-blazeq
-- mark: Captivate
-  name: Galaxy S Captivate
+- name: Galaxy S Captivate
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-captivate
-- mark: Continuum
-  name: Galaxy S Continuum
+- name: Galaxy S Continuum
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-continuum
-- mark: DUOS
-  name: Galaxy S DUOS
+- name: Galaxy S DUOS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-duos
-- mark: Duos 3
-  name: Galaxy S Duos 3
+- name: Galaxy S Duos 3
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -205,40 +196,35 @@ models:
   aliases:
   - samsung/galaxy-s-duos-3
   - samsung/galaxy-s-duos3
-- mark: Duos2
-  name: Galaxy S Duos2
+- name: Galaxy S Duos2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-duos2
-- mark: Epic
-  name: Galaxy S Epic
+- name: Galaxy S Epic
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-epic
-- mark: Fascinate
-  name: Galaxy S Fascinate
+- name: Galaxy S Fascinate
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-fascinate
-- mark: Glide
-  name: Galaxy S Glide
+- name: Galaxy S Glide
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-glide
-- mark: II
-  name: Galaxy S II
+- name: Galaxy S II
   source: https://wiki.lineageos.org/devices/i9100/
   second_source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -250,8 +236,7 @@ models:
   aliases:
   - samsung/galaxy-s-ii
   - samsung/galaxy-s2
-- mark: Light Luxury
-  name: Galaxy S Light Luxury
+- name: Galaxy S Light Luxury
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -259,40 +244,35 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s-light-luxury
-- mark: Lightray
-  name: Galaxy S Lightray
+- name: Galaxy S Lightray
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-lightray
-- mark: Plus
-  name: Galaxy S Plus
+- name: Galaxy S Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-plus
-- mark: Stratosphere
-  name: Galaxy S Stratosphere
+- name: Galaxy S Stratosphere
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-stratosphere
-- mark: Vibrant
-  name: Galaxy S Vibrant
+- name: Galaxy S Vibrant
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s-vibrant
-- mark: S10 Lite
-  name: Galaxy S10 Lite
+- name: Galaxy S10 Lite
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -300,8 +280,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s10-lite
-- mark: S10e
-  name: Galaxy S10e
+- name: Galaxy S10e
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -309,56 +288,49 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s10e
-- mark: S2 Duos
-  name: Galaxy S2 Duos
+- name: Galaxy S2 Duos
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s2-duos
-- mark: S2 Duos TV
-  name: Galaxy S2 Duos TV
+- name: Galaxy S2 Duos TV
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s2-duos-tv
-- mark: S2 Epic
-  name: Galaxy S2 Epic
+- name: Galaxy S2 Epic
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s2-epic
-- mark: S2 Plus
-  name: Galaxy S2 Plus
+- name: Galaxy S2 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s2-plus
-- mark: S2 Skyrocket
-  name: Galaxy S2 Skyrocket
+- name: Galaxy S2 Skyrocket
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s2-skyrocket
-- mark: S2 X
-  name: Galaxy S2 X
+- name: Galaxy S2 X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s2-x
-- mark: S20 FE
-  name: Galaxy S20 FE
+- name: Galaxy S20 FE
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -366,8 +338,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s20-fe
-- mark: S20 FE (2020)
-  name: Galaxy S20 FE (2020)
+- name: Galaxy S20 FE (2020)
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -375,50 +346,43 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s20-fe-2020
-- mark: S23 FE
-  name: Galaxy S23 FE
+- name: Galaxy S23 FE
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s23-fe
-- mark: S24 FE
-  name: Galaxy S24 FE
+- name: Galaxy S24 FE
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s24-fe
-- mark: S24 Ultra
-  name: Galaxy S24 Ultra
+- name: Galaxy S24 Ultra
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s24-ultra
-- mark: S25 FE
-  name: Galaxy S25 FE
+- name: Galaxy S25 FE
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s25-fe
-- mark: S26 FE
-  name: Galaxy S26 FE
+- name: Galaxy S26 FE
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s26-fe
-- mark: S26 Ultra
-  name: Galaxy S26 Ultra
+- name: Galaxy S26 Ultra
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s26-ultra
-- mark: S3
-  name: Galaxy S3
+- name: Galaxy S3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -428,56 +392,49 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_s3&resultsPerPage=1
   aliases:
   - samsung/galaxy-s3
-- mark: S3 Duos
-  name: Galaxy S3 Duos
+- name: Galaxy S3 Duos
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s3-duos
-- mark: S3 Mini
-  name: Galaxy S3 Mini
+- name: Galaxy S3 Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s3-mini
-- mark: S3 Neo
-  name: Galaxy S3 Neo
+- name: Galaxy S3 Neo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s3-neo
-- mark: S3 Neo Plus
-  name: Galaxy S3 Neo Plus
+- name: Galaxy S3 Neo Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s3-neo-plus
-- mark: S3 Progre
-  name: Galaxy S3 Progre
+- name: Galaxy S3 Progre
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s3-progre
-- mark: S3 Slim
-  name: Galaxy S3 Slim
+- name: Galaxy S3 Slim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s3-slim
-- mark: S4
-  name: Galaxy S4
+- name: Galaxy S4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -490,16 +447,14 @@ models:
   - samsung/galaxy-s4-duos
   - samsung/galaxy-s4-sgh-i337
   second_source: https://wiki.lineageos.org/devices/jflteatt/
-- mark: S4 Active
-  name: Galaxy S4 Active
+- name: Galaxy S4 Active
   source: https://wiki.lineageos.org/devices/jactivelte/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/jactivelte/
   aliases:
   - samsung/galaxy-s4-active
-- mark: S4 Mini
-  name: Galaxy S4 Mini
+- name: Galaxy S4 Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -511,24 +466,21 @@ models:
   - samsung/galaxy-s4-mini
   - samsung/galaxy-s4-mini-international-3g
   second_source: https://wiki.lineageos.org/devices/serrano3gxx/
-- mark: S4 (SCH-R970, SPH-L720)
-  name: Galaxy S4 (SCH-R970, SPH-L720)
+- name: Galaxy S4 (SCH-R970, SPH-L720)
   source: https://wiki.lineageos.org/devices/jfltespr/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/jfltespr/
   aliases:
   - samsung/galaxy-s4-sch-r970-sph-l720
-- mark: S4 Zoom
-  name: Galaxy S4 Zoom
+- name: Galaxy S4 Zoom
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s4-zoom
-- mark: S5
-  name: Galaxy S5
+- name: Galaxy S5
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -545,16 +497,14 @@ models:
   - samsung/galaxy-s5-lte-duos-g900fd-md
   - samsung/galaxy-s5-sport
   second_source: https://wiki.lineageos.org/devices/klteduos/
-- mark: S5 K Sport
-  name: Galaxy S5 K Sport
+- name: Galaxy S5 K Sport
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s5-k-sport
-- mark: S5 mini
-  name: Galaxy S5 mini
+- name: Galaxy S5 mini
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -562,8 +512,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s5-mini
-- mark: S5 mini Duos
-  name: Galaxy S5 mini Duos
+- name: Galaxy S5 mini Duos
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -571,8 +520,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s5-mini-duos
-- mark: S5 Neo
-  name: Galaxy S5 Neo
+- name: Galaxy S5 Neo
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -580,8 +528,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s5-neo
-- mark: S5 Plus
-  name: Galaxy S5 Plus
+- name: Galaxy S5 Plus
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -590,8 +537,7 @@ models:
   aliases:
   - samsung/galaxy-s5-plus
   - samsung/galaxy-s5-lte-a-g901f
-- mark: S6
-  name: Galaxy S6
+- name: Galaxy S6
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -606,8 +552,7 @@ models:
   - samsung/galaxy-s6-duos
   - samsung/galaxy-s6-edge
   - samsung/galaxy-s6-edge-usa
-- mark: S6 edge+
-  name: Galaxy S6 edge+
+- name: Galaxy S6 edge+
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -617,8 +562,7 @@ models:
   - samsung/galaxy-s6-edge-plus
   - samsung/galaxy-s6-edge-plus-usa
   - samsung/galaxy-s6-edge-plus-duos
-- mark: S6 active
-  name: Galaxy S6 active
+- name: Galaxy S6 active
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -626,8 +570,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s6-active
-- mark: S7
-  name: Galaxy S7
+- name: Galaxy S7
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -638,8 +581,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s7
-- mark: S7 edge
-  name: Galaxy S7 edge
+- name: Galaxy S7 edge
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -650,8 +592,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s7-edge
-- mark: S7 active
-  name: Galaxy S7 active
+- name: Galaxy S7 active
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -659,8 +600,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s7-active
-- mark: S10
-  name: Galaxy S10
+- name: Galaxy S10
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -672,8 +612,7 @@ models:
   aliases:
   - samsung/galaxy-s10
   - samsung/galaxy-s10-plus
-- mark: S20
-  name: Galaxy S20
+- name: Galaxy S20
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -686,8 +625,7 @@ models:
   - samsung/galaxy-s20
   - samsung/galaxy-s20-plus
   - samsung/galaxy-s20-plus-5g
-- mark: S20 Ultra
-  name: Galaxy S20 Ultra
+- name: Galaxy S20 Ultra
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -696,8 +634,7 @@ models:
   aliases:
   - samsung/galaxy-s20-ultra
   - samsung/galaxy-s20-ultra-5g
-- mark: S22
-  name: Galaxy S22
+- name: Galaxy S22
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -708,8 +645,7 @@ models:
   - samsung/galaxy-s22
   - samsung/galaxy-s22-plus
   - samsung/galaxy-s22-ultra
-- mark: S23
-  name: Galaxy S23
+- name: Galaxy S23
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -717,8 +653,7 @@ models:
   - samsung/galaxy-s23
   - samsung/galaxy-s23-plus
   - samsung/galaxy-s23-ultra
-- mark: S24
-  name: Galaxy S24
+- name: Galaxy S24
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -728,8 +663,7 @@ models:
   aliases:
   - samsung/galaxy-s24
   - samsung/galaxy-s24-plus
-- mark: S25
-  name: Galaxy S25
+- name: Galaxy S25
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -737,23 +671,20 @@ models:
   - samsung/galaxy-s25
   - samsung/galaxy-s25-plus
   - samsung/galaxy-s25-ultra
-- mark: S25 Edge
-  name: Galaxy S25 Edge
+- name: Galaxy S25 Edge
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s25-edge
-- mark: S26
-  name: Galaxy S26
+- name: Galaxy S26
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s26
   - samsung/galaxy-s26-plus
-- mark: S8
-  name: Galaxy S8
+- name: Galaxy S8
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -765,8 +696,7 @@ models:
   aliases:
   - samsung/galaxy-s8
   - samsung/galaxy-s8-plus
-- mark: S8 Active
-  name: Galaxy S8 Active
+- name: Galaxy S8 Active
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -774,8 +704,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s8-active
-- mark: S9
-  name: Galaxy S9
+- name: Galaxy S9
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -784,88 +713,77 @@ models:
   aliases:
   - samsung/galaxy-s9
   - samsung/galaxy-s9-plus
-- mark: S4 (GT-I9505, SGH-I337M, SGH-M919/V)
-  name: Galaxy S4 (GT-I9505, SGH-I337M, SGH-M919/V)
+- name: Galaxy S4 (GT-I9505, SGH-I337M, SGH-M919/V)
   source: https://wiki.lineageos.org/devices/jfltexx/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/jfltexx/
   aliases:
   - samsung/galaxy-s4-gt-i9505-sgh-i337m-sgh-m919-v
-- mark: Galaxy S5 (International 3G)
-  name: Galaxy S5 (International 3G)
+- name: Galaxy S5 (International 3G)
   source: https://wiki.lineageos.org/devices/k3gxx/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/k3gxx/
   aliases:
   - samsung/galaxy-s5-international-3g
-- mark: III (International)
-  name: Galaxy S III (International)
+- name: Galaxy S III (International)
   source: https://wiki.lineageos.org/devices/i9300/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/i9300/
   aliases:
   - samsung/galaxy-s-iii-international
-- mark: Galaxy S4 Value Edition (GT-I9515/L)
-  name: Galaxy S4 Value Edition (GT-I9515/L)
+- name: Galaxy S4 Value Edition (GT-I9515/L)
   source: https://wiki.lineageos.org/devices/jfvelte/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/jfvelte/
   aliases:
   - samsung/galaxy-s4-value-edition-gt-i9515-l
-- mark: Galaxy S4 Google Play Edition
-  name: Galaxy S4 Google Play Edition
+- name: Galaxy S4 Google Play Edition
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s4-google-play-edition
-- mark: III (T-Mobile)
-  name: Galaxy S III (T-Mobile)
+- name: Galaxy S III (T-Mobile)
   source: https://wiki.lineageos.org/devices/d2tmo/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/d2tmo/
   aliases:
   - samsung/galaxy-s-iii-t-mobile
-- mark: Galaxy S5 LTE-A
-  name: Galaxy S5 LTE-A
+- name: Galaxy S5 LTE-A
   source: https://wiki.lineageos.org/devices/lentislte/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/lentislte/
   aliases:
   - samsung/galaxy-s5-lte-a
-- mark: Galaxy S2 Wimax
-  name: Galaxy S2 Wimax
+- name: Galaxy S2 Wimax
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s2-wimax
-- mark: Galaxy S2 HD LTE
-  name: Galaxy S2 HD LTE
+- name: Galaxy S2 HD LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s2-hd-lte
-- mark: Galaxy S3 Mini Value Edition
-  name: Galaxy S3 Mini Value Edition
+- name: Galaxy S3 Mini Value Edition
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s3-mini-value-edition
-- mark: III Neo (Samsung Camera)
-  name: Galaxy S III Neo (Samsung Camera)
+- name: Galaxy S III Neo (Samsung Camera)
   source: https://wiki.lineageos.org/devices/s3ve3gjv/
   versions:
     assumed: true
@@ -874,16 +792,14 @@ models:
   - samsung/galaxy-s-iii-neo-samsung-camera
   - samsung/galaxy-s-iii-neo-sony-camera
   second_source: https://wiki.lineageos.org/devices/s3ve3gxx/
-- mark: Galaxy S5 Google Play Edition
-  name: Galaxy S5 Google Play Edition
+- name: Galaxy S5 Google Play Edition
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s5-google-play-edition
-- mark: Galaxy S4 mini I9195I
-  name: Galaxy S4 mini I9195I
+- name: Galaxy S4 mini I9195I
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -891,8 +807,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s4-mini-i9195i
-- mark: III (AT&T)
-  name: Galaxy S III (AT&T)
+- name: Galaxy S III (AT&T)
   source: https://wiki.lineageos.org/devices/d2att/
   versions:
     assumed: true
@@ -901,24 +816,21 @@ models:
   - samsung/galaxy-s-iii-at-and-t
   - samsung/galaxy-s-iii-sprint
   second_source: https://wiki.lineageos.org/devices/d2spr/
-- mark: III (LTE / International)
-  name: Galaxy S III (LTE / International)
+- name: Galaxy S III (LTE / International)
   source: https://wiki.lineageos.org/devices/i9305/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/i9305/
   aliases:
   - samsung/galaxy-s-iii-lte-international
-- mark: Galaxy S2 LTE
-  name: Galaxy S2 LTE
+- name: Galaxy S2 LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-s2-lte
-- mark: Galaxy S4 LTE-A
-  name: Galaxy S4 LTE-A
+- name: Galaxy S4 LTE-A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   second_source: https://wiki.lineageos.org/devices/ks01lte/
   versions:
@@ -927,8 +839,7 @@ models:
   aliases:
   - samsung/galaxy-s4-lte-a
   - samsung/galaxy-s4-lte-a-gt-i9506
-- mark: Galaxy S20 FE 5G
-  name: Galaxy S20 FE 5G
+- name: Galaxy S20 FE 5G
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile

@@ -18,80 +18,70 @@ aliases:
 - atozee/cp80
 - atozee/cp81
 models:
-- mark: CP10_Pro
-  name: CP10_Pro
+- name: CP10_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/cp10-pro
-- mark: CP20_GOLD
-  name: CP20_GOLD
+- name: CP20_GOLD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/cp20-gold
-- mark: CP20_MAX
-  name: CP20_MAX
+- name: CP20_MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/cp20-max
-- mark: CP20_PRO
-  name: CP20_PRO
+- name: CP20_PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/cp20-pro
-- mark: CP10S
-  name: CP10S
+- name: CP10S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/cp10s
-- mark: CP20S
-  name: CP20S
+- name: CP20S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/cp20s
-- mark: CP30
-  name: CP30
+- name: CP30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/cp30
-- mark: CP31
-  name: CP31
+- name: CP31
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/cp31
-- mark: CP80
-  name: CP80
+- name: CP80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/cp80
-- mark: CP81
-  name: CP81
+- name: CP81
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

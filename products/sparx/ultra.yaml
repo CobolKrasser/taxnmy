@@ -12,16 +12,14 @@ aliases:
 - sparx/ultra-8i
 - sparx/ultra-8-pro
 models:
-- mark: '11'
-  name: Ultra 11
+- name: Ultra 11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sparx/ultra-11
-- mark: '8'
-  name: Ultra 8
+- name: Ultra 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -29,8 +27,7 @@ models:
   aliases:
   - sparx/ultra-8
   - sparx/ultra-8-pro
-- mark: 8i
-  name: Ultra 8i
+- name: Ultra 8i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

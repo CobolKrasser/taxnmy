@@ -13,8 +13,7 @@ aliases:
 - siemens/simatic-fieldpg-m5
 - siemens/simatic-field-pg-m6
 models:
-- mark: PG M3
-  name: SIMATIC Field-PG M3
+- name: SIMATIC Field-PG M3
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -23,8 +22,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_field_pg_m3&resultsPerPage=1
   aliases:
   - siemens/simatic-field-pg-m3
-- mark: PG M4
-  name: SIMATIC Field PG M4
+- name: SIMATIC Field PG M4
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -33,16 +31,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_field_pg_m4&resultsPerPage=1
   aliases:
   - siemens/simatic-field-pg-m4
-- mark: PG M5
-  name: SIMATIC Field PG M5
+- name: SIMATIC Field PG M5
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   aliases:
   - siemens/simatic-field-pg-m5
   - siemens/simatic-fieldpg-m5
-- mark: PG M6
-  name: SIMATIC Field PG M6
+- name: SIMATIC Field PG M6
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

@@ -11,16 +11,14 @@ aliases:
 - phoenix-contact/tc-mguard-rs4000-3g-vpn
 - phoenix-contact-innominate-security-technologies/tc-mguard-rs4000-3g-vpn
 models:
-- mark: RS 3G VPN
-  name: TC MGUARD RS 3G VPN
+- name: TC MGUARD RS 3G VPN
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - phoenix-contact/tc-mguard-rs-3g-vpn
   - phoenix-contact-innominate-security-technologies/tc-mguard-rs-3g-vpn
-- mark: RS4000 3G VPN
-  name: TC MGUARD RS4000 3G VPN
+- name: TC MGUARD RS4000 3G VPN
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

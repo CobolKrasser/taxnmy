@@ -13,46 +13,40 @@ aliases:
 - realme/pad-mini
 - realme/pad-x
 models:
-- mark: 1st gen
-  name: Pad (1st gen)
+- name: Pad (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Pad 2
+- name: Pad 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/pad-2
-- mark: 2 Lite
-  name: Pad 2 Lite
+- name: Pad 2 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/pad-2-lite
-- mark: '3'
-  name: Pad 3
+- name: Pad 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/pad-3
-- mark: mini
-  name: Pad mini
+- name: Pad mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/pad-mini
-- mark: X
-  name: Pad X
+- name: Pad X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

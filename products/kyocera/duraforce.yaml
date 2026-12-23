@@ -15,14 +15,12 @@ aliases:
 - kyocera/duraforce-pro-3
 - kyocera/duraforce-xd
 models:
-- mark: 1st gen
-  name: DuraForce (1st gen)
+- name: DuraForce (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: PRO
-  name: DURA FORCE PRO
+- name: DURA FORCE PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -30,40 +28,35 @@ models:
   aliases:
   - kyocera/dura-force-pro
   - kyocera/duraforce-pro
-- mark: EX
-  name: DuraForce EX
+- name: DuraForce EX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/duraforce-ex
-- mark: EX2
-  name: DuraForce EX2
+- name: DuraForce EX2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/duraforce-ex2
-- mark: Pro 2
-  name: DuraForce Pro 2
+- name: DuraForce Pro 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/duraforce-pro-2
-- mark: PRO 3
-  name: DuraForce PRO 3
+- name: DuraForce PRO 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/duraforce-pro-3
-- mark: XD
-  name: DuraForce XD
+- name: DuraForce XD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

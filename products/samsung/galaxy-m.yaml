@@ -42,24 +42,21 @@ aliases:
 - samsung/galaxy-m51
 - samsung/galaxy-m62
 models:
-- mark: Pro2
-  name: Galaxy M Pro2
+- name: Galaxy M Pro2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-m-pro2
-- mark: Style
-  name: Galaxy M Style
+- name: Galaxy M Style
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-m-style
-- mark: M01
-  name: Galaxy M01
+- name: Galaxy M01
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -67,8 +64,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m01
-- mark: M01 Core
-  name: Galaxy M01 Core
+- name: Galaxy M01 Core
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -76,8 +72,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m01-core
-- mark: M01s
-  name: Galaxy M01s
+- name: Galaxy M01s
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -85,8 +80,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m01s
-- mark: M02
-  name: Galaxy M02
+- name: Galaxy M02
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -94,8 +88,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m02
-- mark: M02s
-  name: Galaxy M02s
+- name: Galaxy M02s
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -103,37 +96,32 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m02s
-- mark: M04
-  name: Galaxy M04
+- name: Galaxy M04
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m04
-- mark: M05
-  name: Galaxy M05
+- name: Galaxy M05
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m05
-- mark: M07
-  name: Galaxy M07
+- name: Galaxy M07
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m07
-- mark: M08
-  name: Galaxy M08
+- name: Galaxy M08
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-m08
-- mark: M10
-  name: Galaxy M10
+- name: Galaxy M10
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -141,8 +129,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m10
-- mark: M10s
-  name: Galaxy M10s
+- name: Galaxy M10s
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -150,8 +137,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m10s
-- mark: M11
-  name: Galaxy M11
+- name: Galaxy M11
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -159,8 +145,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m11
-- mark: M12
-  name: Galaxy M12
+- name: Galaxy M12
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -169,8 +154,7 @@ models:
   aliases:
   - samsung/galaxy-m12
   - samsung/galaxy-m12-india
-- mark: M13
-  name: Galaxy M13
+- name: Galaxy M13
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -179,15 +163,13 @@ models:
   aliases:
   - samsung/galaxy-m13
   - samsung/galaxy-m13-india
-- mark: M14
-  name: Galaxy M14
+- name: Galaxy M14
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m14
-- mark: M20
-  name: Galaxy M20
+- name: Galaxy M20
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -195,8 +177,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m20
-- mark: M21
-  name: Galaxy M21
+- name: Galaxy M21
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -204,8 +185,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m21
-- mark: M21 2021 Edition
-  name: Galaxy M21 2021 Edition
+- name: Galaxy M21 2021 Edition
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   second_source: https://endoflife.date/samsung-mobile
   versions:
@@ -214,8 +194,7 @@ models:
   aliases:
   - samsung/galaxy-m21-2021-edition
   - samsung/galaxy-m21-2021
-- mark: M21s
-  name: Galaxy M21s
+- name: Galaxy M21s
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -223,8 +202,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m21s
-- mark: M22
-  name: Galaxy M22
+- name: Galaxy M22
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -232,8 +210,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m22
-- mark: M30
-  name: Galaxy M30
+- name: Galaxy M30
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -241,8 +218,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m30
-- mark: M30s
-  name: Galaxy M30s
+- name: Galaxy M30s
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -250,8 +226,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m30s
-- mark: M31
-  name: Galaxy M31
+- name: Galaxy M31
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -260,8 +235,7 @@ models:
   aliases:
   - samsung/galaxy-m31
   - samsung/galaxy-m31-prime
-- mark: M31s
-  name: Galaxy M31s
+- name: Galaxy M31s
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -269,15 +243,13 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m31s
-- mark: M32
-  name: Galaxy M32
+- name: Galaxy M32
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m32
-- mark: M40
-  name: Galaxy M40
+- name: Galaxy M40
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -285,8 +257,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m40
-- mark: M51
-  name: Galaxy M51
+- name: Galaxy M51
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -294,8 +265,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m51
-- mark: M62
-  name: Galaxy M62
+- name: Galaxy M62
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile

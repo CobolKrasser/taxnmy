@@ -18,16 +18,14 @@ aliases:
 - hisense/infinity-h50-zoom
 - hisense/infinity-h72-pro
 models:
-- mark: E30 Lite
-  name: Infinity E30 Lite
+- name: Infinity E30 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hisense/infinity-e30-lite
-- mark: F17
-  name: Infinity F17
+- name: Infinity F17
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -37,40 +35,35 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:hisense:infinity_f17&resultsPerPage=1
   aliases:
   - hisense/infinity-f17
-- mark: H12
-  name: Infinity H12
+- name: Infinity H12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hisense/infinity-h12
-- mark: H12 Pro
-  name: Infinity H12 Pro
+- name: Infinity H12 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hisense/infinity-h12-pro
-- mark: H40 Rock
-  name: Infinity H40 Rock
+- name: Infinity H40 Rock
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hisense/infinity-h40-rock
-- mark: H50
-  name: Infinity H50
+- name: Infinity H50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hisense/infinity-h50
-- mark: H50 Lite
-  name: Infinity H50 Lite
+- name: Infinity H50 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -78,16 +71,14 @@ models:
   aliases:
   - hisense/infinity-h50-lite
   - hisense/h50-lite
-- mark: H50 ZOOM
-  name: Infinity H50 ZOOM
+- name: Infinity H50 ZOOM
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hisense/infinity-h50-zoom
-- mark: H72 Pro
-  name: Infinity H72 Pro
+- name: Infinity H72 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

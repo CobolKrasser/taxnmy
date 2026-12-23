@@ -12,8 +12,7 @@ aliases:
 - iris/is2s
 - iris/is6plus
 models:
-- mark: IS2PLUS
-  name: IS2PLUS
+- name: IS2PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -21,16 +20,14 @@ models:
   aliases:
   - iris/is2plus
   - iris/is2-plus
-- mark: IS2S
-  name: IS2S
+- name: IS2S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iris/is2s
-- mark: IS6Plus
-  name: IS6Plus
+- name: IS6Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

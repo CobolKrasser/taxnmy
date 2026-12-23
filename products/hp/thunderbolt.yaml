@@ -11,8 +11,7 @@ aliases:
 - hp/thunderbolt-4-ultra-180w
 - hp/thunderbolt-g4
 models:
-- mark: 4 100W G6
-  name: Thunderbolt 4 100W G6
+- name: Thunderbolt 4 100W G6
   source: https://fwupd.org/lvfs/devices/com.hp.USB4G6.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.USB4G6.firmware
@@ -21,8 +20,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.USB4G6.firmware
   aliases:
   - hp/thunderbolt-4-100w-g6
-- mark: 4 Ultra 180W
-  name: Thunderbolt 4 Ultra 180W
+- name: Thunderbolt 4 Ultra 180W
   source: https://fwupd.org/lvfs/devices/com.hp.USB4G6.firmware.hendrix
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.USB4G6.firmware.hendrix
@@ -31,8 +29,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.USB4G6.firmware.hendrix
   aliases:
   - hp/thunderbolt-4-ultra-180w
-- mark: G4
-  name: Thunderbolt G4
+- name: Thunderbolt G4
   source: https://fwupd.org/lvfs/devices/com.hp.Dock_Thunderbolt_G4.ccgx.dmc.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.Dock_Thunderbolt_G4.ccgx.dmc.firmware

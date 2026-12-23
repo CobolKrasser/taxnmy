@@ -14,48 +14,42 @@ aliases:
 - tcl/30e
 - tcl/30-plus
 models:
-- mark: 1st gen
-  name: 30 (1st gen)
+- name: 30 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/30-plus
-- mark: LE
-  name: 30 LE
+- name: 30 LE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/30-le
-- mark: SE
-  name: 30 SE
+- name: 30 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/30-se
-- mark: XL
-  name: 30 XL
+- name: 30 XL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/30-xl
-- mark: Z
-  name: 30 Z
+- name: 30 Z
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/30-z
-- mark: 30E
-  name: 30E
+- name: 30E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

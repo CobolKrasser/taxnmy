@@ -15,56 +15,49 @@ aliases:
 - blackview/zeno-5
 - blackview/zeno-6-pro
 models:
-- mark: '1'
-  name: ZENO 1
+- name: ZENO 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/zeno-1
-- mark: '10'
-  name: ZENO 10
+- name: ZENO 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/zeno-10
-- mark: '100'
-  name: ZENO 100
+- name: ZENO 100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/zeno-100
-- mark: '2'
-  name: ZENO 2
+- name: ZENO 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/zeno-2
-- mark: '3'
-  name: ZENO 3
+- name: ZENO 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/zeno-3
-- mark: '5'
-  name: ZENO 5
+- name: ZENO 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/zeno-5
-- mark: 6 Pro
-  name: ZENO 6 Pro
+- name: ZENO 6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

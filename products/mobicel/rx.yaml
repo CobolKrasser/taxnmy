@@ -10,22 +10,19 @@ aliases:
 - mobicel/rx-plus
 - mobicel/rx-pro
 models:
-- mark: 1st gen
-  name: RX (1st gen)
+- name: RX (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Plus
-  name: RX Plus
+- name: RX Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobicel/rx-plus
-- mark: PRO
-  name: RX PRO
+- name: RX PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

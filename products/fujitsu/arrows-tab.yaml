@@ -11,24 +11,21 @@ aliases:
 - fujitsu/arrows-tab-fjt21
 - fujitsu/arrows-tab-m01t
 models:
-- mark: F-05E
-  name: ARROWS Tab F-05E
+- name: ARROWS Tab F-05E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/arrows-tab-f-05e
-- mark: FJT21
-  name: ARROWS Tab FJT21
+- name: ARROWS Tab FJT21
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/arrows-tab-fjt21
-- mark: M01T
-  name: arrows Tab M01T
+- name: arrows Tab M01T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

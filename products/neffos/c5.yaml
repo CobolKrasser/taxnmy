@@ -11,30 +11,26 @@ aliases:
 - neffos/c5-plus
 - neffos/c5l
 models:
-- mark: 1st gen
-  name: C5 (1st gen)
+- name: C5 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Max
-  name: C5 Max
+- name: C5 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - neffos/c5-max
-- mark: Plus
-  name: C5 Plus
+- name: C5 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - neffos/c5-plus
-- mark: C5L
-  name: C5L
+- name: C5L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

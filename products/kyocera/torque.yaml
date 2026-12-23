@@ -15,62 +15,54 @@ aliases:
 - kyocera/torque-g07
 - kyocera/torque-kc-s701
 models:
-- mark: 1st gen
-  name: TORQUE (1st gen)
+- name: TORQUE (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: G01
-  name: TORQUE G01
+- name: TORQUE G01
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/torque-g01
-- mark: G02
-  name: TORQUE G02
+- name: TORQUE G02
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/torque-g02
-- mark: G03
-  name: TORQUE G03
+- name: TORQUE G03
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/torque-g03
-- mark: G04
-  name: TORQUE G04
+- name: TORQUE G04
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/torque-g04
-- mark: G06
-  name: TORQUE G06
+- name: TORQUE G06
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/torque-g06
-- mark: G07
-  name: TORQUE G07
+- name: TORQUE G07
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/torque-g07
-- mark: (KC-S701)
-  name: TORQUE(KC-S701)
+- name: TORQUE(KC-S701)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -12,32 +12,28 @@ aliases:
 - stf-mobile/block-go
 - stf-mobile/block-mini
 models:
-- mark: '3'
-  name: BLOCK_3
+- name: BLOCK_3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - stf-mobile/block-3
-- mark: 3_mini
-  name: BLOCK_3_mini
+- name: BLOCK_3_mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - stf-mobile/block-3-mini
-- mark: GO
-  name: BLOCK_GO
+- name: BLOCK_GO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - stf-mobile/block-go
-- mark: MINI
-  name: BLOCK MINI
+- name: BLOCK MINI
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

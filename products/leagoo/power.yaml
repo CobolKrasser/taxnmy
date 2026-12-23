@@ -12,16 +12,14 @@ aliases:
 - leagoo/power-5-lite
 - leagoo/power-2-pro
 models:
-- mark: '2'
-  name: Power 2
+- name: Power 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - leagoo/power-2
-- mark: '5'
-  name: Power 5
+- name: Power 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -33,16 +31,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:legaoo:power_5&resultsPerPage=1
   aliases:
   - leagoo/power-5
-- mark: 5 Lite
-  name: Power 5 Lite
+- name: Power 5 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - leagoo/power-5-lite
-- mark: 2 Pro
-  name: Power 2 Pro
+- name: Power 2 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

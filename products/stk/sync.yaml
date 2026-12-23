@@ -11,24 +11,21 @@ aliases:
 - stk/sync-5e
 - stk/sync-5z
 models:
-- mark: 5C
-  name: SYNC 5C
+- name: SYNC 5C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - stk/sync-5c
-- mark: 5e
-  name: Sync 5e
+- name: Sync 5e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - stk/sync-5e
-- mark: 5z
-  name: Sync 5z
+- name: Sync 5z
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -15,47 +15,41 @@ aliases:
 - vsmart/joy-4
 - vsmart/joy-3-plus
 models:
-- mark: '1'
-  name: Joy 1
+- name: Joy 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vsmart/joy-1
-- mark: 1 +
-  name: Joy 1 +
+- name: Joy 1 +
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vsmart/joy-1-plus
-- mark: 2+
-  name: Joy 2+
+- name: Joy 2+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vsmart/joy-2-plus
-- mark: '3'
-  name: Joy 3
+- name: Joy 3
   source: https://wiki.lineageos.org/devices/casuarina/
   versions:
     source: https://wiki.lineageos.org/devices/casuarina/variant1/
   aliases:
   - vsmart/joy-3
-- mark: '4'
-  name: Joy 4
+- name: Joy 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vsmart/joy-4
-- mark: 3+
-  name: Joy 3+
+- name: Joy 3+
   source: https://wiki.lineageos.org/devices/casuarina/variant2/
   versions:
     source: https://wiki.lineageos.org/devices/casuarina/variant2/

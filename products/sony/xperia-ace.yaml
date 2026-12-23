@@ -10,22 +10,19 @@ aliases:
 - sony/xperia-ace-ii
 - sony/xperia-ace-iii
 models:
-- mark: 1st gen
-  name: Xperia Ace (1st gen)
+- name: Xperia Ace (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: II
-  name: Xperia Ace II
+- name: Xperia Ace II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-ace-ii
-- mark: III
-  name: Xperia Ace III
+- name: Xperia Ace III
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

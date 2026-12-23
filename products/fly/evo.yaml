@@ -10,16 +10,14 @@ aliases:
 - fly/evo-energy4
 - fly/evo-tech-3
 models:
-- mark: Energy4
-  name: Evo Energy4
+- name: Evo Energy4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fly/evo-energy4
-- mark: Tech 3
-  name: Evo Tech 3
+- name: Evo Tech 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

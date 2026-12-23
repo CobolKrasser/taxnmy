@@ -24,16 +24,14 @@ aliases:
 - iget/smart-w84-eea
 - iget/smart-w8x
 models:
-- mark: W101
-  name: SMART_W101
+- name: SMART_W101
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-w101
-- mark: W10X
-  name: SMART_W10X
+- name: SMART_W10X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -41,32 +39,28 @@ models:
   aliases:
   - iget/smart-w10x
   - iget/smart-w10x-eea
-- mark: W202
-  name: SMART_W202
+- name: SMART_W202
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-w202
-- mark: W203
-  name: SMART_W203
+- name: SMART_W203
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-w203
-- mark: W20X
-  name: SMART_W20X
+- name: SMART_W20X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-w20x
-- mark: W30
-  name: SMART_W30
+- name: SMART_W30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -74,8 +68,7 @@ models:
   aliases:
   - iget/smart-w30
   - iget/smart-w30-eea
-- mark: W31
-  name: SMART_W31
+- name: SMART_W31
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -83,32 +76,28 @@ models:
   aliases:
   - iget/smart-w31
   - iget/smart-w31-eea
-- mark: W32
-  name: SMART_W32
+- name: SMART_W32
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-w32
-- mark: W41
-  name: SMART_W41
+- name: SMART_W41
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-w41
-- mark: W8_Kids
-  name: SMART_W8_Kids
+- name: SMART_W8_Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-w8-kids
-- mark: W84
-  name: SMART_W84
+- name: SMART_W84
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -116,8 +105,7 @@ models:
   aliases:
   - iget/smart-w84
   - iget/smart-w84-eea
-- mark: W8X
-  name: SMART_W8X
+- name: SMART_W8X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

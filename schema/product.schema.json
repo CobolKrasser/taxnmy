@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/CobolKrasser/taxnmy/schema/product.schema.json",
   "title": "TAXNMY product",
-  "version": "4.6.0",
+  "version": "5.0.0",
   "description": "One product that can receive updates. Stored as products/<brand>/<product>.yaml; the brand is the publisher, unless the product carries another brand (`brand`). The form of the key (rule TK2) and uniqueness (rule TK3) are checked by tools/lint.py, not by this schema. A product may name the product it runs on in `parent`; none is required (TP8). A product with two or more models carries them in `models` (TP3), and a piece that is updated with it stands in `parts`.",
   "type": "object",
   "additionalProperties": false,
@@ -123,7 +123,7 @@
       }
     },
     "models": {
-      "description": "The models of this product (TP3): editions with an update stream of their own, or that can be affected by a vulnerability on their own. At least two: a product with one model has no `models`. A model is designated by the key of the product and the key part of its mark, brand/product/model (tools/models.py). The `versions` and `identifiers` of the product itself are those that hold for the product as a whole, or for the edition that carries the bare name.",
+      "description": "The models of this product (TP3): editions with an update stream of their own, or that can be affected by a vulnerability on their own. At least two: a product with one model has no `models`. A model is designated by the key of the product and the key part of its name, brand/product/model (tools/models.py). The `versions` and `identifiers` of the product itself are those that hold for the product as a whole, or for the edition that carries the bare name.",
       "type": "array",
       "minItems": 2,
       "items": { "$ref": "#/$defs/model" }
@@ -140,17 +140,13 @@
   "not": { "required": ["archived", "resumed"] },
   "$defs": {
     "model": {
-      "description": "One model of a product (TP3). Two models of one product do not carry the same mark; that, and what else the schema cannot see, is checked by tools/lint.py.",
+      "description": "One model of a product (TP3). Two models of one product do not have the same address (it follows from the name); that, and what else the schema cannot see, is checked by tools/lint.py.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["mark", "versions"],
+      "required": ["name", "versions"],
       "properties": {
-        "mark": {
-          "description": "What sets this model apart within its product, as the publisher writes it: Android, ESR, 10th generation, 2022. Its key part (the writing rule) designates the model.",
-          "$ref": "#/$defs/name"
-        },
         "name": {
-          "description": "Optional: the whole name of the model as the source writes it, such as Firefox for Android or iPad (10th generation).",
+          "description": "The whole name of the model as the source writes it, without the brand: iPhone 16 Pro, Firefox for Android, iPad (10th generation). Its key part (the writing rule), without the product part of the key at its start, designates the model.",
           "$ref": "#/$defs/name"
         },
         "publisher": {

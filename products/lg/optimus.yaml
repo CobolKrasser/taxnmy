@@ -95,16 +95,14 @@ aliases:
 - lg/optimus-l3-dual
 - lg/optimus-l4-ii-dual
 models:
-- mark: '2'
-  name: Optimus 2
+- name: Optimus 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-2
-- mark: 2X
-  name: Optimus 2X
+- name: Optimus 2X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -114,8 +112,7 @@ models:
   - lg/p990
   - lg/p990h
   - lg/p990hn
-- mark: 3D
-  name: Optimus 3D
+- name: Optimus 3D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -126,16 +123,14 @@ models:
   - lg/p920h
   - lg/p925g
   - lg/optimus-3d-max
-- mark: 3D Cube
-  name: Optimus 3D Cube
+- name: Optimus 3D Cube
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-3d-cube
-- mark: 4X HD
-  name: Optimus 4X HD
+- name: Optimus 4X HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -143,16 +138,14 @@ models:
   aliases:
   - lg/optimus-4x-hd
   - lg/p880
-- mark: Big
-  name: Optimus Big
+- name: Optimus Big
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-big
-- mark: Black
-  name: Optimus Black
+- name: Optimus Black
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -160,128 +153,112 @@ models:
   aliases:
   - lg/optimus-black
   - lg/ku5900
-- mark: Chat
-  name: Optimus Chat
+- name: Optimus Chat
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-chat
-- mark: Core
-  name: Optimus Core
+- name: Optimus Core
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-core
-- mark: ELITE
-  name: Optimus ELITE
+- name: Optimus ELITE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-elite
-- mark: EX
-  name: Optimus EX
+- name: Optimus EX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-ex
-- mark: Exceed 2
-  name: Optimus Exceed 2
+- name: Optimus Exceed 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-exceed-2
-- mark: F3
-  name: Optimus F3
+- name: Optimus F3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-f3
-- mark: F3Q
-  name: Optimus F3Q
+- name: Optimus F3Q
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-f3q
-- mark: F5
-  name: Optimus F5
+- name: Optimus F5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-f5
-- mark: F6
-  name: Optimus F6
+- name: Optimus F6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-f6
-- mark: F7
-  name: Optimus F7
+- name: Optimus F7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-f7
-- mark: Fuel
-  name: Optimus Fuel
+- name: Optimus Fuel
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-fuel
-- mark: G
-  name: Optimus G
+- name: Optimus G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-g
-- mark: G Pro
-  name: Optimus G Pro
+- name: Optimus G Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-g-pro
-- mark: GJ
-  name: Optimus GJ
+- name: Optimus GJ
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-gj
-- mark: GK
-  name: Optimus GK
+- name: Optimus GK
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-gk
-- mark: HUB
-  name: Optimus HUB
+- name: Optimus HUB
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -291,32 +268,28 @@ models:
   - lg/e510
   - lg/e510f
   - lg/e510g
-- mark: it L-05D
-  name: optimus it L-05D
+- name: optimus it L-05D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-it-l-05d
-- mark: it L-05E
-  name: optimus it L-05E
+- name: optimus it L-05E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-it-l-05e
-- mark: L1II
-  name: Optimus L1II
+- name: Optimus L1II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-l1ii
-- mark: L3
-  name: Optimus L3
+- name: Optimus L3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -324,16 +297,14 @@ models:
   aliases:
   - lg/optimus-l3
   - lg/optimus-l3-dual
-- mark: L3 II
-  name: Optimus L3 II
+- name: Optimus L3 II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-l3-ii
-- mark: L4 II
-  name: Optimus L4 II
+- name: Optimus L4 II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -341,16 +312,14 @@ models:
   aliases:
   - lg/optimus-l4-ii
   - lg/optimus-l4-ii-dual
-- mark: L40
-  name: Optimus L40
+- name: Optimus L40
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-l40
-- mark: L5
-  name: Optimus L5
+- name: Optimus L5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -358,24 +327,21 @@ models:
   aliases:
   - lg/optimus-l5
   - lg/optimus-l5-dual
-- mark: L5 II
-  name: Optimus L5 II
+- name: Optimus L5 II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-l5-ii
-- mark: L7
-  name: Optimus L7
+- name: Optimus L7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-l7
-- mark: L7 II
-  name: Optimus L7 II
+- name: Optimus L7 II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -383,16 +349,14 @@ models:
   aliases:
   - lg/optimus-l7-ii
   - lg/optimus-l7ii
-- mark: L70
-  name: Optimus L70
+- name: Optimus L70
   source: https://wiki.lineageos.org/devices/w5/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/w5/
   aliases:
   - lg/optimus-l70
-- mark: L9
-  name: Optimus L9
+- name: Optimus L9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -400,48 +364,42 @@ models:
   aliases:
   - lg/optimus-l9
   - lg/optimus-l9-nfc
-- mark: L9 II
-  name: Optimus L9 II
+- name: Optimus L9 II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-l9-ii
-- mark: LIFE
-  name: Optimus LIFE
+- name: Optimus LIFE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-life
-- mark: LTE2
-  name: Optimus LTE2
+- name: Optimus LTE2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-lte2
-- mark: LTE3
-  name: Optimus LTE3
+- name: Optimus LTE3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-lte3
-- mark: M+
-  name: OPTIMUS M+
+- name: OPTIMUS M+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-m-plus
-- mark: Mach
-  name: Optimus Mach
+- name: Optimus Mach
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -449,8 +407,7 @@ models:
   aliases:
   - lg/optimus-mach
   - lg/lu3000
-- mark: Net
-  name: Optimus Net
+- name: Optimus Net
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -459,16 +416,14 @@ models:
   - lg/optimus-net
   - lg/optimus-spirit
   - lg/p690f
-- mark: One
-  name: Optimus One
+- name: Optimus One
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-one
-- mark: Pad
-  name: Optimus Pad
+- name: Optimus Pad
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -477,120 +432,105 @@ models:
   - lg/optimus-pad
   - lg/v900
   - lg/v901
-- mark: Plus
-  name: Optimus Plus
+- name: Optimus Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-plus
-- mark: Pro
-  name: Optimus Pro
+- name: Optimus Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-pro
-- mark: Q
-  name: Optimus Q
+- name: Optimus Q
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-q
-- mark: Q2
-  name: Optimus Q2
+- name: Optimus Q2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-q2
-- mark: Regard
-  name: Optimus Regard
+- name: Optimus Regard
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-regard
-- mark: Select
-  name: Optimus Select
+- name: Optimus Select
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-select
-- mark: Slider
-  name: Optimus Slider
+- name: Optimus Slider
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-slider
-- mark: Sol
-  name: Optimus Sol
+- name: Optimus Sol
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-sol
-- mark: Vu
-  name: Optimus Vu
+- name: Optimus Vu
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-vu
-- mark: Vu2
-  name: Optimus Vu2
+- name: Optimus Vu2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-vu2
-- mark: Z
-  name: Optimus Z
+- name: Optimus Z
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-z
-- mark: ZIP
-  name: OPTIMUS ZIP
+- name: OPTIMUS ZIP
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-zip
-- mark: Zone
-  name: Optimus Zone
+- name: Optimus Zone
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-zone
-- mark: Zone 2
-  name: Optimus Zone 2
+- name: Optimus Zone 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-zone-2
-- mark: Net Dual
-  name: Optimus Net Dual
+- name: Optimus Net Dual
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -599,16 +539,14 @@ models:
   - lg/optimus-net-dual
   - lg/p698
   - lg/p698f
-- mark: PAD LTE
-  name: Optimus PAD LTE
+- name: Optimus PAD LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/optimus-pad-lte
-- mark: L4 II Tri
-  name: Optimus L4 II Tri
+- name: Optimus L4 II Tri
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

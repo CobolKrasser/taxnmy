@@ -18,80 +18,70 @@ aliases:
 - ravoz/z6
 - ravoz/z8
 models:
-- mark: Z3
-  name: Z3
+- name: Z3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ravoz/z3
-- mark: Z3 Pro
-  name: Z3 Pro
+- name: Z3 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ravoz/z3-pro
-- mark: Z5 Pro
-  name: Z5 Pro
+- name: Z5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ravoz/z5-pro
-- mark: Z6 Lite
-  name: Z6 Lite
+- name: Z6 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ravoz/z6-lite
-- mark: Z6 Pro
-  name: Z6 Pro
+- name: Z6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ravoz/z6-pro
-- mark: Z7
-  name: Z7
+- name: Z7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ravoz/z7
-- mark: Z7 Pro
-  name: Z7 Pro
+- name: Z7 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ravoz/z7-pro
-- mark: Z4
-  name: RAVOZ_Z4
+- name: RAVOZ_Z4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ravoz/z4
-- mark: Z6
-  name: RAVOZ_Z6
+- name: RAVOZ_Z6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ravoz/z6
-- mark: Z8
-  name: RAVOZ_Z8
+- name: RAVOZ_Z8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -11,24 +11,21 @@ aliases:
 - symphony/helio-80
 - symphony/helio-s60
 models:
-- mark: '30'
-  name: helio 30
+- name: helio 30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - symphony/helio-30
-- mark: '80'
-  name: helio 80
+- name: helio 80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - symphony/helio-80
-- mark: S60
-  name: Helio S60
+- name: Helio S60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

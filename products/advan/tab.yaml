@@ -13,40 +13,35 @@ aliases:
 - advan/tab-a8-plus
 - advan/tab-vx
 models:
-- mark: '10'
-  name: TAB 10
+- name: TAB 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - advan/tab-10
-- mark: '7'
-  name: TAB 7
+- name: TAB 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - advan/tab-7
-- mark: '8'
-  name: TAB 8
+- name: TAB 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - advan/tab-8
-- mark: A8_PLUS
-  name: TAB_A8_PLUS
+- name: TAB_A8_PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - advan/tab-a8-plus
-- mark: VX
-  name: TAB VX
+- name: TAB VX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

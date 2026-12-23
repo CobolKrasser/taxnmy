@@ -98,8 +98,7 @@ aliases:
 - dell/latitude-9510
 - dell/latitude-9520
 models:
-- mark: '3120'
-  name: Latitude 3120
+- name: Latitude 3120
   source: https://fwupd.org/lvfs/devices/com.dell.uefi109ad491.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi109ad491.firmware
@@ -110,8 +109,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3120&resultsPerPage=1
   aliases:
   - dell/latitude-3120
-- mark: '3140'
-  name: Latitude 3140
+- name: Latitude 3140
   source: https://fwupd.org/lvfs/devices/com.dell.uefic889fe16.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefic889fe16.firmware
@@ -122,16 +120,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3140&resultsPerPage=1
   aliases:
   - dell/latitude-3140
-- mark: 3140 2-in-1
-  name: Latitude 3140 2-in-1
+- name: Latitude 3140 2-in-1
   source: https://www.cve.org/CVERecord?id=CVE-2025-36579
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-36579
   aliases:
   - dell/latitude-3140-2-in-1
   - dell/latitude-3140-2in1
-- mark: 3190 2-in-1
-  name: Latitude 3190 2-in-1
+- name: Latitude 3190 2-in-1
   source: https://fwupd.org/lvfs/devices/com.dell.uefib6972c97.3190.2in1.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefib6972c97.3190.2in1.firmware
@@ -140,8 +136,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3190_2-in-1&resultsPerPage=1
   aliases:
   - dell/latitude-3190-2-in-1
-- mark: '3300'
-  name: Latitude 3300
+- name: Latitude 3300
   source: https://fwupd.org/lvfs/devices/com.dell.uefi91901960.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi91901960.firmware
@@ -152,8 +147,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3300&resultsPerPage=1
   aliases:
   - dell/latitude-3300
-- mark: '3301'
-  name: Latitude 3301
+- name: Latitude 3301
   source: https://fwupd.org/lvfs/devices/com.dell.uefi2e953a68.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi2e953a68.firmware
@@ -164,8 +158,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3301&resultsPerPage=1
   aliases:
   - dell/latitude-3301
-- mark: '3310'
-  name: Latitude 3310
+- name: Latitude 3310
   source: https://fwupd.org/lvfs/devices/com.dell.uefi7d5f2036.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi7d5f2036.firmware
@@ -178,8 +171,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3310&resultsPerPage=1
   aliases:
   - dell/latitude-3310
-- mark: 3310 2in1
-  name: Latitude 3310 2in1
+- name: Latitude 3310 2in1
   source: https://fwupd.org/lvfs/devices/com.dell.uefi665707ac.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi665707ac.firmware
@@ -190,8 +182,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3310_2-in-1&resultsPerPage=1
   aliases:
   - dell/latitude-3310-2in1
-- mark: '3320'
-  name: Latitude 3320
+- name: Latitude 3320
   source: https://fwupd.org/lvfs/devices/com.dell.uefi9d70d6e8.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi9d70d6e8.firmware
@@ -202,8 +193,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3320&resultsPerPage=1
   aliases:
   - dell/latitude-3320
-- mark: '3330'
-  name: Latitude 3330
+- name: Latitude 3330
   source: https://fwupd.org/lvfs/devices/com.dell.uefi2f51325e.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi2f51325e.firmware
@@ -216,8 +206,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3330&resultsPerPage=1
   aliases:
   - dell/latitude-3330
-- mark: '3340'
-  name: Latitude 3340
+- name: Latitude 3340
   source: https://fwupd.org/lvfs/devices/com.dell.uefif3c9c49b.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefif3c9c49b.firmware
@@ -228,8 +217,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3340&resultsPerPage=1
   aliases:
   - dell/latitude-3340
-- mark: '3380'
-  name: Latitude 3380
+- name: Latitude 3380
   source: https://fwupd.org/lvfs/devices/com.dell.uefif952fe9e.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefif952fe9e.firmware
@@ -240,8 +228,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3380&resultsPerPage=1
   aliases:
   - dell/latitude-3380
-- mark: 3390 2-in-1
-  name: Latitude 3390 2-in-1
+- name: Latitude 3390 2-in-1
   source: https://fwupd.org/lvfs/devices/com.dell.uefi19b41595.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi19b41595.firmware
@@ -252,8 +239,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_3390_2-in-1&resultsPerPage=1
   aliases:
   - dell/latitude-3390-2-in-1
-- mark: '3410'
-  name: Latitude 3410
+- name: Latitude 3410
   source: https://fwupd.org/lvfs/devices/com.dell.ueficec92681.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.ueficec92681.firmware
@@ -265,8 +251,7 @@ models:
   aliases:
   - dell/latitude-3410
   - dell/latitude-3510
-- mark: '3420'
-  name: Latitude 3420
+- name: Latitude 3420
   source: https://fwupd.org/lvfs/devices/com.dell.uefi4104b500.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi4104b500.firmware
@@ -284,8 +269,7 @@ models:
   aliases:
   - dell/latitude-3420
   - dell/latitude-3520
-- mark: '3430'
-  name: Latitude 3430
+- name: Latitude 3430
   source: https://fwupd.org/lvfs/devices/com.dell.uefi74863653.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi74863653.firmware
@@ -297,8 +281,7 @@ models:
   aliases:
   - dell/latitude-3430
   - dell/latitude-3530
-- mark: '3440'
-  name: Latitude 3440
+- name: Latitude 3440
   source: https://fwupd.org/lvfs/devices/com.dell.uefi0c012c1f.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi0c012c1f.firmware
@@ -310,8 +293,7 @@ models:
   aliases:
   - dell/latitude-3440
   - dell/latitude-3540
-- mark: '3450'
-  name: Latitude 3450
+- name: Latitude 3450
   source: https://fwupd.org/lvfs/devices/com.dell.uefi6788b858.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi6788b858.firmware
@@ -325,8 +307,7 @@ models:
   aliases:
   - dell/latitude-3450
   - dell/latitude-3550
-- mark: '3500'
-  name: Latitude 3500
+- name: Latitude 3500
   source: https://fwupd.org/lvfs/devices/com.dell.uefi26c8eaca.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi26c8eaca.firmware
@@ -338,8 +319,7 @@ models:
   aliases:
   - dell/latitude-3500
   - dell/latitude-3400
-- mark: '5310'
-  name: Latitude 5310
+- name: Latitude 5310
   source: https://fwupd.org/lvfs/devices/com.dell.uefi59e05c3f.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi59e05c3f.firmware
@@ -350,8 +330,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5310&resultsPerPage=1
   aliases:
   - dell/latitude-5310
-- mark: '5320'
-  name: Latitude 5320
+- name: Latitude 5320
   source: https://fwupd.org/lvfs/devices/com.dell.uefi8feb4145.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi8feb4145.firmware
@@ -362,8 +341,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5320&resultsPerPage=1
   aliases:
   - dell/latitude-5320
-- mark: '5330'
-  name: Latitude 5330
+- name: Latitude 5330
   source: https://fwupd.org/lvfs/devices/com.dell.uefi01a2a3e9.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi01a2a3e9.firmware
@@ -374,8 +352,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5330&resultsPerPage=1
   aliases:
   - dell/latitude-5330
-- mark: '5340'
-  name: Latitude 5340
+- name: Latitude 5340
   source: https://fwupd.org/lvfs/devices/com.dell.uefif83d49a0.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefif83d49a0.firmware
@@ -386,8 +363,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5340&resultsPerPage=1
   aliases:
   - dell/latitude-5340
-- mark: '5350'
-  name: Latitude 5350
+- name: Latitude 5350
   source: https://fwupd.org/lvfs/devices/com.dell.uefi5b6c7b09.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi5b6c7b09.firmware
@@ -400,8 +376,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5350&resultsPerPage=1
   aliases:
   - dell/latitude-5350
-- mark: '5420'
-  name: Latitude 5420
+- name: Latitude 5420
   source: https://fwupd.org/lvfs/devices/com.dell.uefi8dd9399b.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi8dd9399b.firmware
@@ -412,16 +387,14 @@ models:
     source: https://fwupd.org/lvfs/devices/com.dell.uefie81e58bc.firmware
   aliases:
   - dell/latitude-5420
-- mark: 5420 Rugged
-  name: Latitude 5420 Rugged
+- name: Latitude 5420 Rugged
   source: https://www.cve.org/CVERecord?id=CVE-2026-40639
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-40639
   aliases:
   - dell/latitude-5420-rugged
   - dell/latitude-rugged-5420
-- mark: '5421'
-  name: Latitude 5421
+- name: Latitude 5421
   source: https://fwupd.org/lvfs/devices/com.dell.uefi690ce1ed.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi690ce1ed.firmware
@@ -432,16 +405,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5421&resultsPerPage=1
   aliases:
   - dell/latitude-5421
-- mark: 5424 Rugged
-  name: Latitude 5424 Rugged
+- name: Latitude 5424 Rugged
   source: https://www.cve.org/CVERecord?id=CVE-2026-40639
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-40639
   aliases:
   - dell/latitude-5424-rugged
   - dell/latitude-rugged-5424
-- mark: '5430'
-  name: Latitude 5430
+- name: Latitude 5430
   source: https://fwupd.org/lvfs/devices/com.dell.uefi6697bac9.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi6697bac9.firmware
@@ -454,8 +425,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5430&resultsPerPage=1
   aliases:
   - dell/latitude-5430
-- mark: 5430 Rugged
-  name: Latitude 5430 Rugged
+- name: Latitude 5430 Rugged
   source: https://fwupd.org/lvfs/devices/com.dell.uefic116894a.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefic116894a.firmware
@@ -467,8 +437,7 @@ models:
   aliases:
   - dell/latitude-5430-rugged
   - dell/latitude-5430-rugged-laptop
-- mark: '5431'
-  name: Latitude 5431
+- name: Latitude 5431
   source: https://fwupd.org/lvfs/devices/com.dell.uefi0be3fcb0.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi0be3fcb0.firmware
@@ -480,8 +449,7 @@ models:
   aliases:
   - dell/latitude-5431
   - dell/precision-3470
-- mark: '5440'
-  name: Latitude 5440
+- name: Latitude 5440
   source: https://fwupd.org/lvfs/devices/com.dell.uefi77147629.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi77147629.firmware
@@ -493,8 +461,7 @@ models:
   aliases:
   - dell/latitude-5440
   - dell/precision-3480
-- mark: '5450'
-  name: Latitude 5450
+- name: Latitude 5450
   source: https://fwupd.org/lvfs/devices/com.dell.uefi3c3cc35f.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi3c3cc35f.firmware
@@ -505,8 +472,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5450&resultsPerPage=1
   aliases:
   - dell/latitude-5450
-- mark: '5495'
-  name: Latitude 5495
+- name: Latitude 5495
   source: https://fwupd.org/lvfs/devices/com.dell.uefic9e5ea53.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefic9e5ea53.firmware
@@ -517,8 +483,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5495&resultsPerPage=1
   aliases:
   - dell/latitude-5495
-- mark: '5520'
-  name: Latitude 5520
+- name: Latitude 5520
   source: https://fwupd.org/lvfs/devices/com.dell.uefi1d0a8f5d.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi1d0a8f5d.firmware
@@ -529,8 +494,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5520&resultsPerPage=1
   aliases:
   - dell/latitude-5520
-- mark: '5521'
-  name: Latitude 5521
+- name: Latitude 5521
   source: https://fwupd.org/lvfs/devices/com.dell.uefi9a5fa06d.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi9a5fa06d.firmware
@@ -542,8 +506,7 @@ models:
   aliases:
   - dell/latitude-5521
   - dell/precision-3561
-- mark: '5530'
-  name: Latitude 5530
+- name: Latitude 5530
   source: https://fwupd.org/lvfs/devices/com.dell.uefi5966a2de.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi5966a2de.firmware
@@ -554,8 +517,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5530&resultsPerPage=1
   aliases:
   - dell/latitude-5530
-- mark: '5531'
-  name: Latitude 5531
+- name: Latitude 5531
   source: https://fwupd.org/lvfs/devices/com.dell.uefiad971d77.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefiad971d77.firmware
@@ -567,8 +529,7 @@ models:
   aliases:
   - dell/latitude-5531
   - dell/precision-3571
-- mark: '5540'
-  name: Latitude 5540
+- name: Latitude 5540
   source: https://fwupd.org/lvfs/devices/com.dell.uefi24e6d799.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi24e6d799.firmware
@@ -580,8 +541,7 @@ models:
   aliases:
   - dell/latitude-5540
   - dell/precision-3580
-- mark: '5550'
-  name: Latitude 5550
+- name: Latitude 5550
   source: https://fwupd.org/lvfs/devices/com.dell.uefi410cef11.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi410cef11.firmware
@@ -592,8 +552,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_5550&resultsPerPage=1
   aliases:
   - dell/latitude-5550
-- mark: 7030 Rugged Extreme Tablet
-  name: Latitude 7030 Rugged Extreme Tablet
+- name: Latitude 7030 Rugged Extreme Tablet
   source: https://fwupd.org/lvfs/devices/com.dell.uefid2586bc6.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefid2586bc6.firmware
@@ -605,23 +564,20 @@ models:
   aliases:
   - dell/latitude-7030-rugged-extreme-tablet
   - dell/latitude-7030-rugged-extreme
-- mark: 7220 Rugged Extreme
-  name: Latitude 7220 Rugged Extreme
+- name: Latitude 7220 Rugged Extreme
   source: https://www.cve.org/CVERecord?id=CVE-2026-40639
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-40639
   aliases:
   - dell/latitude-7220-rugged-extreme
-- mark: 7220EX Rugged Extreme
-  name: Latitude 7220EX Rugged Extreme
+- name: Latitude 7220EX Rugged Extreme
   source: https://www.cve.org/CVERecord?id=CVE-2026-40639
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-40639
   aliases:
   - dell/latitude-7220ex-rugged-extreme
   - dell/latitude-rugged-7220ex
-- mark: 7230 Rugged Extreme Tablet
-  name: Latitude 7230 Rugged Extreme Tablet
+- name: Latitude 7230 Rugged Extreme Tablet
   source: https://fwupd.org/lvfs/devices/com.dell.uefi107357c0.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi107357c0.firmware
@@ -633,8 +589,7 @@ models:
   aliases:
   - dell/latitude-7230-rugged-extreme-tablet
   - dell/latitude-7230-rugged-extreme
-- mark: '7320'
-  name: Latitude 7320
+- name: Latitude 7320
   source: https://fwupd.org/lvfs/devices/com.dell.uefi85686610.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi85686610.firmware
@@ -647,15 +602,13 @@ models:
   - dell/latitude-7320
   - dell/latitude-7420
   - dell/latitude-7520
-- mark: 7320 Detachable
-  name: Latitude 7320 Detachable
+- name: Latitude 7320 Detachable
   source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   aliases:
   - dell/latitude-7320-detachable
-- mark: '7330'
-  name: Latitude 7330
+- name: Latitude 7330
   source: https://fwupd.org/lvfs/devices/com.dell.uefi7f981d65.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi7f981d65.firmware
@@ -668,8 +621,7 @@ models:
   - dell/latitude-7330
   - dell/latitude-7430
   - dell/latitude-7530
-- mark: 7330 Rugged Extreme
-  name: Latitude 7330 Rugged Extreme
+- name: Latitude 7330 Rugged Extreme
   source: https://fwupd.org/lvfs/devices/com.dell.uefi6fdbf2f2.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi6fdbf2f2.firmware
@@ -679,8 +631,7 @@ models:
   aliases:
   - dell/latitude-7330-rugged-extreme
   - dell/latitude-7330-rugged-laptop
-- mark: '7340'
-  name: Latitude 7340
+- name: Latitude 7340
   source: https://fwupd.org/lvfs/devices/com.dell.uefie632e638.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefie632e638.firmware
@@ -691,8 +642,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_7340&resultsPerPage=1
   aliases:
   - dell/latitude-7340
-- mark: '7350'
-  name: Latitude 7350
+- name: Latitude 7350
   source: https://fwupd.org/lvfs/devices/com.dell.uefi5b561974.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi5b561974.firmware
@@ -705,8 +655,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_7350&resultsPerPage=1
   aliases:
   - dell/latitude-7350
-- mark: '7370'
-  name: Latitude 7370
+- name: Latitude 7370
   source: https://fwupd.org/lvfs/devices/com.dell.uefi51d41d4e.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi51d41d4e.firmware
@@ -717,8 +666,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_7370&resultsPerPage=1
   aliases:
   - dell/latitude-7370
-- mark: 7390 2-in-1
-  name: Latitude 7390 2-in-1
+- name: Latitude 7390 2-in-1
   source: https://fwupd.org/lvfs/devices/com.dell.uefi6180aaaa.7390.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi6180aaaa.7390.firmware
@@ -727,16 +675,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_7390_2-in-1&resultsPerPage=1
   aliases:
   - dell/latitude-7390-2-in-1
-- mark: 7424 Rugged Extreme
-  name: Latitude 7424 Rugged Extreme
+- name: Latitude 7424 Rugged Extreme
   source: https://www.cve.org/CVERecord?id=CVE-2026-40639
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-40639
   aliases:
   - dell/latitude-7424-rugged-extreme
   - dell/latitude-rugged-7424
-- mark: '7440'
-  name: Latitude 7440
+- name: Latitude 7440
   source: https://fwupd.org/lvfs/devices/com.dell.uefi3e06aaf0.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi3e06aaf0.firmware
@@ -748,8 +694,7 @@ models:
   aliases:
   - dell/latitude-7440
   - dell/latitude-7640
-- mark: '7450'
-  name: Latitude 7450
+- name: Latitude 7450
   source: https://fwupd.org/lvfs/devices/com.dell.uefi50be4d1e.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi50be4d1e.firmware
@@ -760,15 +705,13 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_7450&resultsPerPage=1
   aliases:
   - dell/latitude-7450
-- mark: '7650'
-  name: Latitude 7650
+- name: Latitude 7650
   source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   aliases:
   - dell/latitude-7650
-- mark: '9330'
-  name: Latitude 9330
+- name: Latitude 9330
   source: https://fwupd.org/lvfs/devices/com.dell.uefi4518ef25.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi4518ef25.firmware
@@ -779,8 +722,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_9330&resultsPerPage=1
   aliases:
   - dell/latitude-9330
-- mark: '9410'
-  name: Latitude 9410
+- name: Latitude 9410
   source: https://fwupd.org/lvfs/devices/com.dell.uefi12a16a59.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi12a16a59.firmware
@@ -791,8 +733,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_9410&resultsPerPage=1
   aliases:
   - dell/latitude-9410
-- mark: '9420'
-  name: Latitude 9420
+- name: Latitude 9420
   source: https://fwupd.org/lvfs/devices/com.dell.uefi5c3ce5a2.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi5c3ce5a2.firmware
@@ -803,8 +744,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_9420&resultsPerPage=1
   aliases:
   - dell/latitude-9420
-- mark: '9430'
-  name: Latitude 9430
+- name: Latitude 9430
   source: https://fwupd.org/lvfs/devices/com.dell.uefia0a095ad.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefia0a095ad.firmware
@@ -815,15 +755,13 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_9430&resultsPerPage=1
   aliases:
   - dell/latitude-9430
-- mark: 9440 2-in-1
-  name: Latitude 9440 2-in-1
+- name: Latitude 9440 2-in-1
   source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   aliases:
   - dell/latitude-9440-2-in-1
-- mark: 9450 2-in-1
-  name: Latitude 9450 2-in-1
+- name: Latitude 9450 2-in-1
   source: https://fwupd.org/lvfs/devices/com.dell.uefi4b5e2f55.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi4b5e2f55.firmware
@@ -835,8 +773,7 @@ models:
   aliases:
   - dell/latitude-9450-2-in-1
   - dell/latitude-9450
-- mark: '9510'
-  name: Latitude 9510
+- name: Latitude 9510
   source: https://fwupd.org/lvfs/devices/com.dell.uefi150009f4.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi150009f4.firmware
@@ -847,8 +784,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:latitude_9510&resultsPerPage=1
   aliases:
   - dell/latitude-9510
-- mark: '9520'
-  name: Latitude 9520
+- name: Latitude 9520
   source: https://fwupd.org/lvfs/devices/com.dell.uefi318d20e6.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi318d20e6.firmware

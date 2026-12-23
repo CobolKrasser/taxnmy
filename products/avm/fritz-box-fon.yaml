@@ -10,22 +10,19 @@ aliases:
 - avm/fritz-box-fon-wlan-7170
 - avm/fritz-box-fon-wlan-7320
 models:
-- mark: 1st gen
-  name: FRITZ!Box Fon (1st gen)
+- name: FRITZ!Box Fon (1st gen)
   source: https://openwrt.org/toh/hwdata/avm/avm_fritz_box_fon
   versions:
     assumed: true
     listed: https://openwrt.org/toh/hwdata/avm/avm_fritz_box_fon
-- mark: WLAN 7170
-  name: FRITZ!Box Fon WLAN 7170
+- name: FRITZ!Box Fon WLAN 7170
   source: https://openwrt.org/toh/avm/fritz.box.wlan.7170
   versions:
     assumed: true
     listed: https://openwrt.org/toh/avm/fritz.box.wlan.7170
   aliases:
   - avm/fritz-box-fon-wlan-7170
-- mark: WLAN 7320
-  name: FRITZ!Box Fon WLAN 7320
+- name: FRITZ!Box Fon WLAN 7320
   source: https://openwrt.org/toh/avm/avm_fritz_box_7320
   versions:
     source: https://openwrt.org/toh/avm/avm_fritz_box_7320

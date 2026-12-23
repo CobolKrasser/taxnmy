@@ -11,30 +11,26 @@ aliases:
 - wiko/jerry2
 - wiko/jerry4
 models:
-- mark: 1st gen
-  name: JERRY (1st gen)
+- name: JERRY (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: MAX
-  name: JERRY MAX
+- name: JERRY MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/jerry-max
-- mark: JERRY2
-  name: JERRY2
+- name: JERRY2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/jerry2
-- mark: Jerry4
-  name: Jerry4
+- name: Jerry4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

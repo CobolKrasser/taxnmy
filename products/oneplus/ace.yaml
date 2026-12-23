@@ -17,72 +17,62 @@ aliases:
 - oneplus/ace-7
 - oneplus/ace-7-pro
 models:
-- mark: 1st gen
-  name: Ace (1st gen)
+- name: Ace (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: 2 Pro
-  name: Ace 2 Pro
+- name: Ace 2 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oneplus/ace-2-pro
-- mark: '3'
-  name: Ace 3
+- name: Ace 3
   source: https://wiki.lineageos.org/devices/astonc/
   versions:
     source: https://wiki.lineageos.org/devices/astonc/
   aliases:
   - oneplus/ace-3
-- mark: 3 Pro
-  name: Ace 3 Pro
+- name: Ace 3 Pro
   source: https://wiki.lineageos.org/devices/corvette/
   versions:
     source: https://wiki.lineageos.org/devices/corvette/
   aliases:
   - oneplus/ace-3-pro
-- mark: 3V
-  name: Ace 3V
+- name: Ace 3V
   source: https://wiki.lineageos.org/devices/audi/
   versions:
     source: https://wiki.lineageos.org/devices/audi/
   aliases:
   - oneplus/ace-3v
-- mark: '5'
-  name: Ace 5
+- name: Ace 5
   source: https://wiki.lineageos.org/devices/giuliac/
   versions:
     source: https://wiki.lineageos.org/devices/giuliac/
   aliases:
   - oneplus/ace-5
-- mark: 5 Pro
-  name: Ace 5 Pro
+- name: Ace 5 Pro
   source: https://wiki.lineageos.org/devices/hummer/
   versions:
     source: https://wiki.lineageos.org/devices/hummer/
   aliases:
   - oneplus/ace-5-pro
-- mark: '6'
-  name: Ace 6
+- name: Ace 6
   source: https://wiki.lineageos.org/devices/ktm/
   versions:
     source: https://wiki.lineageos.org/devices/ktm/
   aliases:
   - oneplus/ace-6
-- mark: '7'
-  name: Ace 7
+- name: Ace 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oneplus/ace-7
-- mark: 7 Pro
-  name: Ace 7 Pro
+- name: Ace 7 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

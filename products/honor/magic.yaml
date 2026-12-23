@@ -30,14 +30,12 @@ aliases:
 - honor/magic6-pro
 - honor/magic7-pro
 models:
-- mark: 1st gen
-  name: Magic (1st gen)
+- name: Magic (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Magic 2
+- name: Magic 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -46,16 +44,14 @@ models:
   - honor/magic-2
   - huawei/honor-magic-2
   - honor/honor-magic-2
-- mark: Vs
-  name: Magic Vs
+- name: Magic Vs
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic-vs
-- mark: Magic4 Lite
-  name: Magic4 Lite
+- name: Magic4 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -63,112 +59,98 @@ models:
   aliases:
   - honor/magic4-lite
   - honor/magic4-lite-5g
-- mark: Magic4 Pro
-  name: Magic4 Pro
+- name: Magic4 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic4-pro
-- mark: Magic5
-  name: Magic5
+- name: Magic5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic5
-- mark: Magic6
-  name: Magic6
+- name: Magic6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic6
-- mark: Magic7
-  name: Magic7
+- name: Magic7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic7
-- mark: Magic7 Lite
-  name: Magic7 Lite
+- name: Magic7 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic7-lite
-- mark: Magic8 Lite
-  name: Magic8 Lite
+- name: Magic8 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic8-lite
-- mark: Magic8 pro
-  name: Magic8 pro
+- name: Magic8 pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic8-pro
-- mark: Magic9 Lite+
-  name: Magic9 Lite+
+- name: Magic9 Lite+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic9-lite-plus
-- mark: Magic9 Pro Max
-  name: Magic9 Pro Max
+- name: Magic9 Pro Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic9-pro-max
-- mark: Magic6 Lite 5G
-  name: Magic6 Lite 5G
+- name: Magic6 Lite 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic6-lite-5g
-- mark: Magic5 Lite 5G
-  name: Magic5 Lite 5G
+- name: Magic5 Lite 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic5-lite-5g
-- mark: Magic5 Pro
-  name: Magic5 Pro
+- name: Magic5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic5-pro
-- mark: Magic6 Pro
-  name: Magic6 Pro
+- name: Magic6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic6-pro
-- mark: Magic7 Pro
-  name: Magic7 Pro
+- name: Magic7 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

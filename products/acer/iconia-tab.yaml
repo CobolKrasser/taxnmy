@@ -32,8 +32,7 @@ aliases:
 - acer/iconia-tab-a511
 - acer/iconia-tab-a701
 models:
-- mark: '10'
-  name: Iconia Tab 10
+- name: Iconia Tab 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -44,16 +43,14 @@ models:
   - acer/a3-a20fhd
   - acer/b3-a40
   - acer/b3-a40fhd
-- mark: 10 (AsgardLTE)
-  name: Iconia Tab 10 (AsgardLTE)
+- name: Iconia Tab 10 (AsgardLTE)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/iconia-tab-10-asgardlte
-- mark: '7'
-  name: Iconia Tab 7
+- name: Iconia Tab 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -61,16 +58,14 @@ models:
   aliases:
   - acer/iconia-tab-7
   - acer/a1-713
-- mark: '8'
-  name: Iconia Tab 8
+- name: Iconia Tab 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/iconia-tab-8
-- mark: A100 (VanGogh)
-  name: Iconia Tab A100 (VanGogh)
+- name: Iconia Tab A100 (VanGogh)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -79,32 +74,28 @@ models:
   - acer/iconia-tab-a100-vangogh
   - acer/a100
   - acer/a101
-- mark: A200
-  name: Iconia Tab A200
+- name: Iconia Tab A200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/iconia-tab-a200
-- mark: A210
-  name: Iconia Tab A210
+- name: Iconia Tab A210
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/iconia-tab-a210
-- mark: A211
-  name: Iconia Tab A211
+- name: Iconia Tab A211
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/iconia-tab-a211
-- mark: A500
-  name: Iconia Tab A500
+- name: Iconia Tab A500
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -112,8 +103,7 @@ models:
   aliases:
   - acer/iconia-tab-a500
   - acer/iconia-tab-a501
-- mark: A510
-  name: Iconia Tab A510
+- name: Iconia Tab A510
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -121,8 +111,7 @@ models:
   aliases:
   - acer/iconia-tab-a510
   - acer/iconia-tab-a511
-- mark: A700
-  name: Iconia Tab A700
+- name: Iconia Tab A700
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -130,24 +119,21 @@ models:
   aliases:
   - acer/iconia-tab-a700
   - acer/iconia-tab-a701
-- mark: iM10-22
-  name: Iconia Tab iM10-22
+- name: Iconia Tab iM10-22
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/iconia-tab-im10-22
-- mark: iM11-12M
-  name: Iconia Tab iM11-12M
+- name: Iconia Tab iM11-12M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/iconia-tab-im11-12m
-- mark: iM9-12M
-  name: Iconia Tab iM9-12M
+- name: Iconia Tab iM9-12M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

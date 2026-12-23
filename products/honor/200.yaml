@@ -11,30 +11,26 @@ aliases:
 - honor/200-pro
 - honor/200-smart
 models:
-- mark: 1st gen
-  name: 200 (1st gen)
+- name: 200 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Lite
-  name: 200 Lite
+- name: 200 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/200-lite
-- mark: Pro
-  name: 200 Pro
+- name: 200 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/200-pro
-- mark: Smart
-  name: 200 Smart
+- name: 200 Smart
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

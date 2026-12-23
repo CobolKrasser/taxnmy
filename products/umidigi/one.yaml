@@ -12,14 +12,12 @@ aliases:
 - umidigi/one-max-e
 - umidigi/one-pro
 models:
-- mark: 1st gen
-  name: One (1st gen)
+- name: One (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Max
-  name: One Max
+- name: One Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -27,16 +25,14 @@ models:
   aliases:
   - umidigi/one-max
   - umidigi/one-max-ru
-- mark: Max E
-  name: One Max E
+- name: One Max E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - umidigi/one-max-e
-- mark: Pro
-  name: One Pro
+- name: One Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

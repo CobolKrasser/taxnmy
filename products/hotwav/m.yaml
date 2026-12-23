@@ -13,40 +13,35 @@ aliases:
 - hotwav/m5
 - hotwav/m6
 models:
-- mark: M5_2021
-  name: M5_2021
+- name: M5_2021
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/m5-2021
-- mark: M5 Plus
-  name: M5 Plus
+- name: M5 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/m5-plus
-- mark: M5i
-  name: M5i
+- name: M5i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/m5i
-- mark: M5
-  name: M5
+- name: M5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/m5
-- mark: M6
-  name: M6
+- name: M6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

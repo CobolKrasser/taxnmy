@@ -11,22 +11,19 @@ aliases:
 - ubiquiti/unifi-ac-mesh
 - ubiquiti/unifi-ac-mesh-pro
 models:
-- mark: HD
-  name: UniFi AC HD
+- name: UniFi AC HD
   source: https://openwrt.org/toh/ubiquiti/unifi_ac_hd
   versions:
     source: https://openwrt.org/toh/ubiquiti/unifi_ac_hd
   aliases:
   - ubiquiti/unifi-ac-hd
-- mark: Mesh
-  name: UniFi AC Mesh
+- name: UniFi AC Mesh
   source: https://openwrt.org/toh/ubiquiti/unifiac
   versions:
     source: https://openwrt.org/toh/ubiquiti/unifiac
   aliases:
   - ubiquiti/unifi-ac-mesh
-- mark: Mesh Pro
-  name: UniFi AC Mesh Pro
+- name: UniFi AC Mesh Pro
   source: https://openwrt.org/toh/ubiquiti/unifiac
   versions:
     source: https://openwrt.org/toh/ubiquiti/unifiac

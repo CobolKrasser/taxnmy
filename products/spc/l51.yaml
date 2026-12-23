@@ -10,16 +10,14 @@ aliases:
 - spc/l51-blitz
 - spc/l51-pro
 models:
-- mark: BLITZ
-  name: L51 BLITZ
+- name: L51 BLITZ
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/l51-blitz
-- mark: PRO
-  name: L51 PRO
+- name: L51 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

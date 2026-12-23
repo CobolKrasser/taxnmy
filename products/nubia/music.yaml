@@ -17,14 +17,12 @@ aliases:
 - zte/nubia-music-pro
 - nubia/nubia-music-pro
 models:
-- mark: 1st gen
-  name: Music (1st gen)
+- name: Music (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Music 2
+- name: Music 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -33,8 +31,7 @@ models:
   - nubia/music-2
   - zte/nubia-music-2
   - nubia/nubia-music-2
-- mark: Pro
-  name: Music Pro
+- name: Music Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
