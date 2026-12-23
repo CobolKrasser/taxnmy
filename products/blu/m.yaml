@@ -11,6 +11,11 @@ aliases:
 - blu/m10l-pro
 - blu/m6-2021
 - blu/m8l-2022
+- blu/m10l
+- blu/m6
+- blu/m7
+- blu/m8l
+- blu/m8l-plus
 models:
 - mark: M10L PLUS
   name: M10L PLUS
@@ -44,3 +49,36 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/m8l-2022
+- mark: M10L
+  name: M10L
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/m10l
+- mark: M6
+  name: M6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/m6
+- mark: M7
+  name: M7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/m7
+- mark: M8L
+  name: M8L
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/m8l
+  - blu/m8l-plus

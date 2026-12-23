@@ -29,6 +29,13 @@ aliases:
 - blu/c7-max
 - blu/c7x
 - blu/c9-max
+- blu/c1
+- blu/c2
+- blu/c4
+- blu/c5
+- blu/c6
+- blu/c7
+- blu/c9
 models:
 - mark: C4 2019
   name: C4 2019
@@ -206,3 +213,59 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/c9-max
+- mark: C1
+  name: C1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/c1
+- mark: C2
+  name: C2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/c2
+- mark: C4
+  name: C4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/c4
+- mark: C5
+  name: C5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/c5
+- mark: C6
+  name: C6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/c6
+- mark: C7
+  name: C7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/c7
+- mark: C9
+  name: C9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/c9

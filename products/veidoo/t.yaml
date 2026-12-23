@@ -16,6 +16,16 @@ aliases:
 - veidoo/t60-plus
 - veidoo/t60-plus-eea
 - veidoo/t80-plus
+- veidoo/t12
+- veidoo/t20
+- veidoo/t40
+- veidoo/t40-eea
+- veidoo/t50
+- veidoo/t60
+- veidoo/t60-eea
+- veidoo/t70
+- veidoo/t80
+- veidoo/t80-eea
 models:
 - mark: T20_Play
   name: T20_Play
@@ -68,3 +78,62 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - veidoo/t80-plus
+- mark: T12
+  name: T12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t12
+- mark: T20
+  name: T20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t20
+- mark: T40
+  name: T40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t40
+  - veidoo/t40-eea
+- mark: T50
+  name: T50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t50
+- mark: T60
+  name: VEIDOO_T60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t60
+  - veidoo/t60-eea
+- mark: T70
+  name: T70
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t70
+- mark: T80
+  name: T80
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t80
+  - veidoo/t80-eea

@@ -26,6 +26,7 @@ aliases:
 - tecno/pova-7-5g
 - tecno/pova-4-pro
 - tecno/pova-7-neo
+- tecno/pova-8-5g
 models:
 - mark: 1st gen
   name: POVA (1st gen)
@@ -171,3 +172,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-7-neo
+- mark: 8 5G
+  name: POVA 8 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/pova-8-5g

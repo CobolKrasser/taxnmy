@@ -46,6 +46,8 @@ aliases:
 - huawei/y210-0100
 - huawei/y210-0151
 - huawei/y210-0200
+- huawei/y6
+- huawei/y7
 models:
 - mark: MAX
   name: Y MAX
@@ -357,3 +359,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y9s
+- mark: Y6
+  name: Y6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y6
+- mark: Y7
+  name: Y7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y7

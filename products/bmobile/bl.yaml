@@ -18,6 +18,16 @@ aliases:
 - bmobile/bl60-tg17
 - bmobile/bl63pro
 - bmobile/bl65plus-tg07
+- bmobile/bl40
+- bmobile/bl51
+- bmobile/bl53
+- bmobile/bl55
+- bmobile/bl60
+- bmobile/bl61
+- bmobile/bl62
+- bmobile/bl63
+- bmobile/bl65
+- bmobile/bl70
 models:
 - mark: BL50 PRO
   name: BL50 PRO
@@ -107,3 +117,83 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/bl65plus-tg07
+- mark: BL40
+  name: BL40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl40
+- mark: BL51
+  name: BL51
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl51
+- mark: BL53
+  name: BL53
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl53
+- mark: BL55
+  name: BL55
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl55
+- mark: BL60
+  name: BL60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl60
+- mark: BL61
+  name: BL61
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl61
+- mark: BL62
+  name: BL62
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl62
+- mark: BL63
+  name: BL63
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl63
+- mark: BL65
+  name: BL65
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl65
+- mark: BL70
+  name: BL70
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl70

@@ -12,6 +12,10 @@ aliases:
 - idata/t1uhf
 - idata/t3-pro
 - idata/t5x
+- idata/t1
+- idata/t2
+- idata/idatat2
+- idata/t5
 models:
 - mark: T1 Pro
   name: T1 Pro
@@ -53,3 +57,28 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - idata/t5x
+- mark: T1
+  name: T1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - idata/t1
+- mark: T2
+  name: T2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - idata/t2
+  - idata/idatat2
+- mark: T5
+  name: T5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - idata/t5

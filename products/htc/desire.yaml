@@ -97,6 +97,7 @@ aliases:
 - htc/desire-820-dual-sim
 - htc/desire-830-dual-sim
 - htc/desire-650-dual-sim
+- htc/desire-21-pro-5g
 models:
 - mark: 1st gen
   name: Desire (1st gen)
@@ -694,3 +695,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-620-dual-sim
+- mark: 21 Pro 5G
+  name: Desire 21 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-21-pro-5g

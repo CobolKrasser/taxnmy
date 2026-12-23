@@ -28,6 +28,11 @@ aliases:
 - doogee/t40-pro
 - doogee/t5s
 - doogee/t20mini-pro
+- doogee/t20
+- doogee/t30e
+- doogee/t30s
+- doogee/t36
+- doogee/t40
 models:
 - mark: T10 Pro
   name: T10 Pro
@@ -176,3 +181,43 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/t5s
+- mark: T20
+  name: T20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/t20
+- mark: T30E
+  name: T30E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/t30e
+- mark: T30S
+  name: T30S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/t30s
+- mark: T36
+  name: T36
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/t36
+- mark: T40
+  name: T40
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/t40

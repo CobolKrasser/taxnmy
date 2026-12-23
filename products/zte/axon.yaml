@@ -19,6 +19,8 @@ aliases:
 - zte/axon-10-pro-5g
 - zte/a2020n2-pro
 - zte/axon-11-5g
+- zte/axon-10s-pro-5g
+- zte/axon-30-5g
 models:
 - mark: 10 Pro
   name: Axon 10 Pro
@@ -96,3 +98,19 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zte:axon_11_5g&resultsPerPage=1
   aliases:
   - zte/axon-11-5g
+- mark: 10s Pro 5G
+  name: Axon 10s Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/axon-10s-pro-5g
+- mark: 30 5G
+  name: Axon 30 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/axon-30-5g

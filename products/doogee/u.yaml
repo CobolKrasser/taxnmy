@@ -12,6 +12,16 @@ aliases:
 - doogee/u11-pro-kid
 - doogee/u8-kid
 - doogee/u9pro
+- doogee/u10
+- doogee/u10-pro
+- doogee/u11
+- doogee/u11-pro
+- doogee/u12
+- doogee/u13
+- doogee/u14
+- doogee/u8
+- doogee/u9
+- doogee/u9-kid
 models:
 - mark: U10KID
   name: U10KID
@@ -53,3 +63,62 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/u9pro
+- mark: U10
+  name: U10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u10
+  - doogee/u10-pro
+- mark: U11
+  name: U11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u11
+  - doogee/u11-pro
+- mark: U12
+  name: U12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u12
+- mark: U13
+  name: U13
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u13
+- mark: U14
+  name: U14
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u14
+- mark: U8
+  name: U8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u8
+- mark: U9
+  name: U9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/u9
+  - doogee/u9-kid

@@ -12,6 +12,7 @@ aliases:
 - allview/e3-living
 - allview/e3-sign
 - allview/e4-lite
+- allview/e4
 models:
 - mark: E2 Jump
   name: E2 Jump
@@ -53,3 +54,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - allview/e4-lite
+- mark: E4
+  name: E4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/e4

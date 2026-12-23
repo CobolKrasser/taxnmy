@@ -12,6 +12,8 @@ aliases:
 - realme/q5
 - realme/q5-pro
 - realme/q5i
+- realme/q2-5g
+- realme/q3-5g
 models:
 - mark: 1st gen
   name: Q (1st gen)
@@ -58,3 +60,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/q5i
+- mark: Q2 5G
+  name: Q2 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/q2-5g
+- mark: Q3 5G
+  name: Q3 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/q3-5g

@@ -9,6 +9,26 @@ versions:
 aliases:
 - altice/s32-nfc
 - altice/s32-plus
+- altice/s11
+- altice/s12
+- altice/s13
+- altice/s14
+- altice/s21
+- altice/starnaute-4
+- altice/s22
+- altice/s23
+- altice/s24
+- altice/s25
+- altice/s31
+- altice/s32
+- altice/s33
+- altice/s34
+- altice/s42
+- altice/s43
+- altice/s60
+- altice/s61
+- altice/s64
+- altice/s70
 models:
 - mark: S32_NFC
   name: S32_NFC
@@ -26,3 +46,156 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - altice/s32-plus
+- mark: S11
+  name: S11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s11
+- mark: S12
+  name: S12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s12
+- mark: S13
+  name: S13
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s13
+- mark: S14
+  name: S14
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s14
+- mark: S21
+  name: S21
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s21
+  - altice/starnaute-4
+- mark: S22
+  name: S22
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s22
+- mark: S23
+  name: S23
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s23
+- mark: S24
+  name: S24
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s24
+- mark: S25
+  name: S25
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s25
+- mark: S31
+  name: S31
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s31
+- mark: S32
+  name: S32
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s32
+- mark: S33
+  name: S33
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s33
+- mark: S34
+  name: S34
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s34
+- mark: S42
+  name: S42
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s42
+- mark: S43
+  name: S43
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s43
+- mark: S60
+  name: S60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s60
+- mark: S61
+  name: S61
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s61
+- mark: S64
+  name: S64
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s64
+- mark: S70
+  name: S70
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s70

@@ -9,6 +9,8 @@ versions:
 aliases:
 - lava/t71-w
 - lava/t71n-m
+- lava/t71
+- lava/t81
 models:
 - mark: T71_w
   name: T71_w
@@ -26,3 +28,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/t71n-m
+- mark: T71
+  name: T71
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/t71
+- mark: T81
+  name: T81
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/t81

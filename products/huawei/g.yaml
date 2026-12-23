@@ -10,6 +10,7 @@ aliases:
 - huawei/g-elite-plus
 - huawei/g7-plus
 - huawei/g9-plus
+- huawei/g6
 models:
 - mark: Elite Plus
   name: G Elite Plus
@@ -35,3 +36,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/g9-plus
+- mark: G6
+  name: G6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g6

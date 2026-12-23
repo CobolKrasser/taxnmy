@@ -9,6 +9,10 @@ versions:
 aliases:
 - orbic/rc10rl1t-rw
 - orbic/rc609lp-rwanz
+- orbic/rc506lt
+- orbic/rc545lf
+- orbic/rc545l
+- orbic/rc609l
 models:
 - mark: RC10RL1T-RW
   name: RC10RL1T-RW
@@ -26,3 +30,28 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orbic/rc609lp-rwanz
+- mark: RC506LT
+  name: RC506LT
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orbic/rc506lt
+- mark: RC545LF
+  name: RC545LF
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orbic/rc545lf
+  - orbic/rc545l
+- mark: RC609L
+  name: RC609L
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orbic/rc609l

@@ -18,6 +18,9 @@ aliases:
 - realme/x7-pro
 - realme/x7pro-ultra
 - realme/x50-pro-play
+- realme/x50-5g
+- oppo/realme-x50-5g
+- realme/realme-x50-5g
 models:
 - mark: 1st gen
   name: X (1st gen)
@@ -82,3 +85,13 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/x7pro-ultra
+- mark: X50 5G
+  name: X50 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/x50-5g
+  - oppo/realme-x50-5g
+  - realme/realme-x50-5g

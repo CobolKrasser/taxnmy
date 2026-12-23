@@ -14,6 +14,7 @@ aliases:
 - corn/star8-3g
 - corn/star9-max
 - corn/star9-pro
+- corn/star9-4g
 models:
 - mark: Star10_3G
   name: Star10_3G
@@ -71,3 +72,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - corn/star9-pro
+- mark: Star9_4G
+  name: Star9_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - corn/star9-4g

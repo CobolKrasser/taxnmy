@@ -13,6 +13,7 @@ aliases:
 - myphone/fun-6
 - myphone/fun-6-lite
 - myphone/fun-9
+- myphone/fun-8
 models:
 - mark: 18x9
   name: FUN_18x9
@@ -55,3 +56,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/fun-9
+- mark: '8'
+  name: myPhone_Fun_8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/fun-8

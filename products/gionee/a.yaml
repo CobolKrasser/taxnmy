@@ -9,6 +9,7 @@ versions:
 aliases:
 - gionee/a1-lite
 - gionee/a1-plus
+- gionee/a1
 models:
 - mark: A1 Lite
   name: A1 Lite
@@ -26,3 +27,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/a1-plus
+- mark: A1
+  name: A1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/a1

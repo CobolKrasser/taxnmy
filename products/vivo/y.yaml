@@ -160,6 +160,10 @@ aliases:
 - vivo/y19sgt-5g
 - vivo/y11s-5g
 - vivo/y300-plus-5g
+- vivo/y30-5g
+- vivo/y38-5g
+- vivo/y39-5g
+- vivo/y58-5g
 models:
 - mark: Y01A
   name: Y01A
@@ -1280,3 +1284,35 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y11s-5g
+- mark: Y30 5G
+  name: Y30 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/y30-5g
+- mark: Y38 5G
+  name: Y38 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/y38-5g
+- mark: Y39 5G
+  name: Y39 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/y39-5g
+- mark: Y58 5G
+  name: Y58 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/y58-5g

@@ -11,6 +11,14 @@ aliases:
 - azumi/a40-style-plus
 - azumi/a5-plus
 - azumi/a50-style-plus
+- azumi/a4
+- azumi/a40c
+- azumi/a45
+- azumi/a5
+- azumi/a50lt
+- azumi/a53
+- azumi/a57b
+- azumi/a57h
 models:
 - mark: A4 Go
   name: A4 Go
@@ -44,3 +52,67 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - azumi/a50-style-plus
+- mark: A4
+  name: A4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/a4
+- mark: A40C
+  name: A40C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/a40c
+- mark: A45
+  name: A45
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/a45
+- mark: A5
+  name: A5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/a5
+- mark: A50LT
+  name: A50LT
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/a50lt
+- mark: A53
+  name: A53
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/a53
+- mark: A57B
+  name: A57B
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/a57b
+- mark: A57h
+  name: A57h
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/a57h

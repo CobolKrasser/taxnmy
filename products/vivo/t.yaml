@@ -23,6 +23,8 @@ aliases:
 - vivo/t2x-5g
 - vivo/t2-pro-5g
 - vivo/t5-pro-5g
+- vivo/t3-5g
+- vivo/t4-5g
 models:
 - mark: T1
   name: T1
@@ -138,3 +140,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/t2-pro-5g
+- mark: T3 5G
+  name: T3 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/t3-5g
+- mark: T4 5G
+  name: T4 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/t4-5g

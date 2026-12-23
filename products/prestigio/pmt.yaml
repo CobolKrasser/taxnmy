@@ -83,6 +83,13 @@ aliases:
 - prestigio/pmt7787-3g
 - prestigio/pmt7287c3g
 - prestigio/pmt3151-3g-d-cis
+- prestigio/pmt3418-4g
+- prestigio/pmt4131-4g
+- prestigio/pmt4137-4g
+- prestigio/pmt4137-4g-eea
+- prestigio/pmt5287-4g
+- prestigio/pmt5877c
+- prestigio/pmt7008-4g
 models:
 - mark: PMT1177_3G
   name: PMT1177_3G
@@ -580,3 +587,52 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - prestigio/pmt7287c3g
+- mark: PMT3418_4G
+  name: PMT3418_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt3418-4g
+- mark: PMT4131_4G
+  name: PMT4131_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt4131-4g
+- mark: PMT4137_4G
+  name: PMT4137_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt4137-4g
+  - prestigio/pmt4137-4g-eea
+- mark: PMT5287_4G
+  name: PMT5287_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt5287-4g
+- mark: PMT5877C
+  name: PMT5877C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt5877c
+- mark: PMT7008_4G
+  name: PMT7008_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt7008-4g

@@ -13,6 +13,11 @@ aliases:
 - oukitel/u25-pro
 - oukitel/u7-max
 - oukitel/u7-plus
+- oukitel/u17
+- oukitel/u18
+- oukitel/u22
+- oukitel/u23
+- oukitel/u25
 models:
 - mark: U11_Plus
   name: U11_Plus
@@ -62,3 +67,43 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oukitel/u7-plus
+- mark: U17
+  name: U17
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/u17
+- mark: U18
+  name: U18
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/u18
+- mark: U22
+  name: U22
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/u22
+- mark: U23
+  name: U23
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/u23
+- mark: U25
+  name: U25
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/u25

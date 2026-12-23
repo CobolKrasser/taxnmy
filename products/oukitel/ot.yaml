@@ -19,6 +19,13 @@ aliases:
 - oukitel/ot6-air-kids-row
 - oukitel/ot6-pro
 - oukitel/ot6-pro-eea
+- oukitel/ot11
+- oukitel/ot11-row
+- oukitel/ot6
+- oukitel/ot6-eea
+- oukitel/ot6-kids
+- oukitel/ot6-kids-eea
+- oukitel/ot9
 models:
 - mark: OT13_A16
   name: OT13_A16
@@ -67,3 +74,31 @@ models:
   aliases:
   - oukitel/ot6-pro
   - oukitel/ot6-pro-eea
+- mark: OT11
+  name: OT11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot11
+  - oukitel/ot11-row
+- mark: OT6
+  name: OT6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot6
+  - oukitel/ot6-eea
+  - oukitel/ot6-kids
+  - oukitel/ot6-kids-eea
+- mark: OT9
+  name: OT9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot9

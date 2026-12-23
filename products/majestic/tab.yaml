@@ -16,6 +16,14 @@ aliases:
 - majestic/tab-911-3g
 - majestic/tab-914
 - majestic/tab-922-max
+- majestic/tab-711-4g
+- majestic/tab-811-4g
+- majestic/tab-812-4g
+- majestic/tab-912-4g
+- majestic/tab-915-4g
+- majestic/tab-916-4g
+- majestic/tab-918-pro-4g
+- majestic/tab-920-plus-4g
 models:
 - mark: 611 3G
   name: TAB 611 3G
@@ -89,3 +97,67 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - majestic/tab-922-max
+- mark: 711_4G
+  name: TAB_711_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - majestic/tab-711-4g
+- mark: 811_4G
+  name: TAB_811_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - majestic/tab-811-4g
+- mark: 812_4G
+  name: TAB_812_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - majestic/tab-812-4g
+- mark: 912_4G
+  name: TAB_912_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - majestic/tab-912-4g
+- mark: 915_4G
+  name: TAB_915_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - majestic/tab-915-4g
+- mark: 916_4G
+  name: TAB_916_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - majestic/tab-916-4g
+- mark: 918_PRO_4G
+  name: TAB_918_PRO_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - majestic/tab-918-pro-4g
+- mark: 920_PLUS_4G
+  name: TAB_920_PLUS_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - majestic/tab-920-plus-4g

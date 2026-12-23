@@ -9,6 +9,12 @@ versions:
 aliases:
 - gigaset/gs5-lite
 - gigaset/gs5-senior
+- gigaset/gs3
+- gigaset/gs4
+- gigaset/gs5
+- gigaset/gs5-pro
+- gigaset/gs6
+- gigaset/gs6-pro
 models:
 - mark: GS5 LITE
   name: GS5 LITE
@@ -26,3 +32,37 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gigaset/gs5-senior
+- mark: GS3
+  name: GS3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs3
+- mark: GS4
+  name: GS4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs4
+- mark: GS5
+  name: GS5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs5
+  - gigaset/gs5-pro
+- mark: GS6
+  name: GS6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs6
+  - gigaset/gs6-pro

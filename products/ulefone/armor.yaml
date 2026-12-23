@@ -51,6 +51,9 @@ aliases:
 - ulefone/armor-9
 - ulefone/armor-9e
 - ulefone/armor-34-pro
+- ulefone/armor-10-5g
+- ulefone/armor-11-5g
+- ulefone/armor-12-5g
 models:
 - mark: 12S
   name: Armor 12S
@@ -386,3 +389,27 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-9e
+- mark: 10 5G
+  name: Armor 10 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/armor-10-5g
+- mark: 11 5G
+  name: Armor 11 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/armor-11-5g
+- mark: 12 5G
+  name: Armor 12 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/armor-12-5g

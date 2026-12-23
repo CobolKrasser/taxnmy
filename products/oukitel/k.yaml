@@ -16,6 +16,14 @@ aliases:
 - oukitel/k6000-plus
 - oukitel/k7-pro
 - oukitel/k9-pro
+- oukitel/k10
+- oukitel/k12
+- oukitel/k5
+- oukitel/k6
+- oukitel/k7
+- oukitel/k7-power
+- oukitel/k8
+- oukitel/k9
 models:
 - mark: K13 Pro
   name: K13 Pro
@@ -75,3 +83,60 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oukitel/k9-pro
+- mark: K10
+  name: K10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k10
+- mark: K12
+  name: K12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k12
+- mark: K5
+  name: K5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k5
+- mark: K6
+  name: K6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k6
+- mark: K7
+  name: K7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k7
+  - oukitel/k7-power
+- mark: K8
+  name: K8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k8
+- mark: K9
+  name: K9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k9

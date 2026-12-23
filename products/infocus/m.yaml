@@ -11,6 +11,11 @@ aliases:
 - infocus/m535-00ww
 - infocus/m535
 - infocus/m7-lite
+- infocus/m2
+- infocus/m5s
+- infocus/if9002
+- infocus/m6s
+- infocus/m7s
 models:
 - mark: M2+
   name: M2+
@@ -37,3 +42,36 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infocus/m7-lite
+- mark: M2
+  name: M2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m2
+- mark: M5s
+  name: M5s
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m5s
+  - infocus/if9002
+- mark: M6S
+  name: M6S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m6s
+- mark: M7S
+  name: M7S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m7s

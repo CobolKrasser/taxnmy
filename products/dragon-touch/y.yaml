@@ -10,6 +10,7 @@ aliases:
 - dragon-touch/y88x-plus
 - dragon-touch/y88x-pro
 - dragon-touch/y88x-pro-eea
+- dragon-touch/y80
 models:
 - mark: Y88X Plus
   name: Y88X Plus
@@ -28,3 +29,11 @@ models:
   aliases:
   - dragon-touch/y88x-pro
   - dragon-touch/y88x-pro-eea
+- mark: Y80
+  name: Y80
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - dragon-touch/y80
