@@ -11,6 +11,10 @@ aliases:
 - rockwell-automation/controllogix-5580
 - rockwell-automation/controllogix-5580-process
 - rockwell-automation/controllogix5570-redundancy
+- rockwell-automation/controllogix-5570-controllers
+- rockwell-automation/controllogix-5580-controllers
+- rockwell-automation/controllogix-5550-controllers
+- rockwell-automation/controllogix-5560-controllers
 models:
 - mark: '5570'
   name: ControlLogix 5570
@@ -19,6 +23,7 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - rockwell-automation/controllogix-5570
+  - rockwell-automation/controllogix-5570-controllers
 - mark: 5570 redundant
   name: ControlLogix 5570 redundant
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -44,6 +49,7 @@ models:
     source: https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/9xxx/CVE-2026-9636.json
   aliases:
   - rockwell-automation/controllogix-5580
+  - rockwell-automation/controllogix-5580-controllers
 - mark: 5580 Process
   name: ControlLogix 5580 Process
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -64,3 +70,17 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:controllogix_5570_redundancy&resultsPerPage=1
   aliases:
   - rockwell-automation/controllogix5570-redundancy
+- mark: '5550'
+  name: ControlLogix 5550 controllers
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/controllogix-5550-controllers
+- mark: '5560'
+  name: ControlLogix 5560 controllers
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - rockwell-automation/controllogix-5560-controllers

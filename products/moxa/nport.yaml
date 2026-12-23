@@ -17,6 +17,19 @@ aliases:
 - moxa/nport-w2150a
 - moxa/nport-w2250a
 - moxa/nport-5150ai-m12-series
+- moxa/nport-5100a-series
+- moxa/nport-5130-5150-series
+- moxa/nport-5200-series
+- moxa/nport-5210-5230-and-5232
+- moxa/nport-5200a-series
+- moxa/nport-5250ai-m12-series
+- moxa/nport-5400-series
+- moxa/nport-5450ai-m12-series
+- moxa/nport-5600-8-dt-series
+- moxa/nport-5600-8-dtl-series
+- moxa/nport-5600-series
+- moxa/nport-6000-series
+- moxa/nport-iaw5000a-i-o-series
 models:
 - mark: '5110'
   name: NPort 5110
@@ -28,26 +41,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_5110&resultsPerPage=1
   aliases:
   - moxa/nport-5110
-- mark: '5130'
-  name: NPort 5130
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  identifiers:
-  - cpe: cpe:2.3:h:moxa:nport_5130
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_5130&resultsPerPage=1
-  aliases:
-  - moxa/nport-5130
-- mark: '5150'
-  name: NPort 5150
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  identifiers:
-  - cpe: cpe:2.3:h:moxa:nport_5150
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_5150&resultsPerPage=1
-  aliases:
-  - moxa/nport-5150
 - mark: IA5450A
   name: NPort IA5450A
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -95,3 +88,95 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/nport-5150ai-m12-series
+- mark: 5100A Series
+  name: NPort 5100A Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-5100a-series
+- mark: 5130/5150 Series
+  name: NPort 5130/5150 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-5130-5150-series
+  - moxa/nport-5130
+  - moxa/nport-5150
+  identifiers:
+  - cpe: cpe:2.3:h:moxa:nport_5130
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_5130&resultsPerPage=1
+  - cpe: cpe:2.3:h:moxa:nport_5150
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:nport_5150&resultsPerPage=1
+- mark: 5200 Series
+  name: NPort 5200 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-5200-series
+  - moxa/nport-5210-5230-and-5232
+- mark: 5200A Series
+  name: NPort 5200A Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-5200a-series
+- mark: 5250AI-M12 Series
+  name: NPort 5250AI-M12 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-5250ai-m12-series
+- mark: 5400 Series
+  name: NPort 5400 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-5400-series
+- mark: 5450AI-M12 Series
+  name: NPort 5450AI-M12 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-5450ai-m12-series
+- mark: 5600-8-DT Series
+  name: NPort 5600-8-DT Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-5600-8-dt-series
+- mark: 5600-8-DTL Series
+  name: NPort 5600-8-DTL Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-5600-8-dtl-series
+- mark: 5600 Series
+  name: NPort 5600 Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-5600-series
+- mark: 6000 Series
+  name: NPort 6000 series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-6000-series
+- mark: IAW5000A-I/O Series
+  name: NPort IAW5000A-I/O Series
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - moxa/nport-iaw5000a-i-o-series

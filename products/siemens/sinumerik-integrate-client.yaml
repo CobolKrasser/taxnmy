@@ -1,0 +1,33 @@
+key: siemens/sinumerik-integrate-client
+publisher: siemens
+name: SINUMERIK Integrate Client
+kind: software
+source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+versions:
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+aliases:
+- siemens/sinumerik-integrate-client-02
+- siemens/sinumerik-integrate-client-03
+- siemens/sinumerik-integrate-client-04
+models:
+- mark: '02'
+  name: SINUMERIK Integrate Client 02
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/sinumerik-integrate-client-02
+- mark: '03'
+  name: SINUMERIK Integrate Client 03
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/sinumerik-integrate-client-03
+- mark: '04'
+  name: SINUMERIK Integrate Client 04
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  aliases:
+  - siemens/sinumerik-integrate-client-04
