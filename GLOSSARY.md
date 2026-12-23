@@ -5,7 +5,8 @@ same thing. The term is the one the schema and the code use; where they use anot
 glossary says so. A rule number refers to [REQUIREMENTS.md](REQUIREMENTS.md).
 
 **Code** always means *program code*: what decides in a fixed and repeatable way, as opposed to
-the AI. A code that another register gave a product is an **identifier**.
+the AI. A code or name that another register, or the maker of the product itself, gave a product is an
+**identifier**.
 
 ## 1. The register
 
@@ -40,8 +41,12 @@ the AI. A code that another register gave a product is an **identifier**.
 | managed service | a service in which the consumer chooses and upgrades the version (TP6) |
 | software as a service | a service in which the provider decides the version. Does not belong in TAXNMY |
 | provider | whoever offers a service or an AI model; in TAXNMY its publisher |
-| parent | of a product: the product another product runs on. TAXNMY does not record it (TP8). Of a publisher: see *parent publisher* |
+| part | a piece of a product that gets no updates of its own: it is updated with the product, even when it carries a name or a version number of its own. Recorded at the product. It is no product and no alias. With updates of its own it is a child. In the schema `parts` |
+| child | a product that runs only on another product and gets updates of its own apart from it, such as a plug-in installed separately. It has a key of its own and records the product it runs on: its parent |
+| parent | of a product: the product a child runs on. The child records it, with a source; the parent keeps no list of its children. A product that runs on its own has no parent (TP8). In the schema `parent` of a product. Of a publisher: see *parent publisher* |
 | parent publisher | the publisher of which a publisher is a part, such as the company that bought it. Recorded at the part, with a source; the parent records no list of its parts. It records the bond only: the product stays with the publisher that publishes its updates (TP5), and a product at the parent and one at a part are not one product because of it. In the schema `parent` of a publisher |
+| assumed updates | of a device from the initial fill: a fill source lists the device, but no source of its versions has been found yet. The updates are assumed, not confirmed. In the schema `versions.assumed`, with the page of the fill source in `versions.listed` |
+| archived | a product or model of which the publisher has confirmed the end: it gets no more updates. It stays in TAXNMY and keeps its key (TP10). A product that has had no update for a long time is not archived because of it. In the schema `archived` |
 | instance | one unit of a product, with a serial number. TAXNMY does not record it |
 
 ## 3. The key and the identifiers
@@ -51,7 +56,7 @@ the AI. A code that another register gave a product is an **identifier**.
 | key | `brand/product`, with `@version` after it to point to one version. The brand is the publisher, unless the product carries another brand |
 | writing rule | the fixed steps that turn a name into a part of the key ([README](README.md#the-writing-rule)) |
 | alias | an earlier or other key of the same product or model |
-| identifier | a code that another register gave the product or model: CPE, purl, GTIN, winget package identifier, Homebrew token |
+| identifier | a code or name that another register, or the maker of the product itself, gave the product or model: CPE, purl, GTIN, winget package identifier, Homebrew token, LVFS GUID, endoflife.date name, order number, Matter ID, or the name in a CVE record |
 | duplicate | a proposal of a product that is already in TAXNMY |
 | signal | an indication that two products may be the same. Does not reject; the referee decides |
 

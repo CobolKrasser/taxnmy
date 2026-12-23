@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/CobolKrasser/taxnmy/schema/product.schema.json",
   "title": "TAXNMY product",
-  "version": "4.5.0",
-  "description": "One product that can receive updates. Stored as products/<brand>/<product>.yaml; the brand is the publisher, unless the product carries another brand (`brand`). The form of the key (rule TK2) and uniqueness (rule TK3) are checked by tools/lint.py, not by this schema. A product has no parent field: software does not need a parent product. A product with two or more models carries them in `models` (TP3).",
+  "version": "4.6.0",
+  "description": "One product that can receive updates. Stored as products/<brand>/<product>.yaml; the brand is the publisher, unless the product carries another brand (`brand`). The form of the key (rule TK2) and uniqueness (rule TK3) are checked by tools/lint.py, not by this schema. A product may name the product it runs on in `parent`; none is required (TP8). A product with two or more models carries them in `models` (TP3), and a piece that is updated with it stands in `parts`.",
   "type": "object",
   "additionalProperties": false,
   "required": ["key", "publisher", "name", "kind", "source", "versions"],
@@ -95,6 +95,33 @@
       "uniqueItems": true,
       "items": { "$ref": "#/$defs/alias" }
     },
+    "alias_sources": {
+      "description": "Optional: pages per alias of the product itself, such as the page of an edition that is an alias. An alias may stand here more than once, each time with another page. An alias of a model stands in the `alias_sources` of that model (tools/lint.py).",
+      "$ref": "#/$defs/alias_sources"
+    },
+    "parts": {
+      "description": "Optional: the parts of this product: pieces that get no updates of their own and are updated with the product, also when they carry a name or a version number of their own. A part is no product and no alias. It is designated by the key of the product and the key part of its name, brand/product#part (tools/models.py). The same part may stand at more products, each with a source.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/part" }
+    },
+    "parent": {
+      "description": "Optional: the product this product runs on, when it runs only on that product and gets updates of its own, such as a plug-in that is installed separately. `key` is the key of a product in TAXNMY; `source` is a page that shows the bond (TE1). One parent at most; the parent records no list of its children: that list follows from this field. tools/lint.py refuses a parent that is no product and a cycle.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "source"],
+      "properties": {
+        "key": {
+          "description": "The key of the parent: a file products/<key>.yaml.",
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "description": "A page that shows that this product runs on the parent.",
+          "$ref": "#/$defs/url"
+        }
+      }
+    },
     "models": {
       "description": "The models of this product (TP3): editions with an update stream of their own, or that can be affected by a vulnerability on their own. At least two: a product with one model has no `models`. A model is designated by the key of the product and the key part of its mark, brand/product/model (tools/models.py). The `versions` and `identifiers` of the product itself are those that hold for the product as a whole, or for the edition that carries the bare name.",
       "type": "array",
@@ -125,6 +152,11 @@
         "name": {
           "description": "Optional: the whole name of the model as the source writes it, such as Firefox for Android or iPad (10th generation).",
           "$ref": "#/$defs/name"
+        },
+        "publisher": {
+          "description": "Optional: the key of the publisher of this model, only where that is another than the publisher of the product (TP5). Must match a file in publishers/.",
+          "type": "string",
+          "minLength": 1
         },
         "source": {
           "description": "The page where the name of the model can be read. Required on a model of software or of an operating system (tools/lint.py); a model of a device without it has the source of its product.",
@@ -174,6 +206,10 @@
           "uniqueItems": true,
           "items": { "$ref": "#/$defs/alias" }
         },
+        "alias_sources": {
+          "description": "Optional: pages per alias of this model, such as the page of a variant. An alias may stand here more than once, each time with another page.",
+          "$ref": "#/$defs/alias_sources"
+        },
         "archived": {
           "description": "The publisher has ended this model: it gets no more updates (TP10).",
           "$ref": "#/$defs/lifecycle"
@@ -184,6 +220,45 @@
         }
       },
       "not": { "required": ["archived", "resumed"] }
+    },
+    "part": {
+      "description": "One part of a product, with the page where it can be read that it is a part of the product (TE1).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "source"],
+      "properties": {
+        "name": {
+          "description": "The name of the part as the source writes it. Its key part is at most 130 characters (tools/lint.py): longer than that of a product, because a part can carry the name of a program library.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 130,
+          "pattern": "^[^<>\\u0000-\\u001F\\u007F-\\u009F\\u2028\\u2029\\u202A-\\u202E\\u2066-\\u2069]+$"
+        },
+        "source": {
+          "description": "The page where the name of the part can be read, and that it belongs to the product.",
+          "$ref": "#/$defs/url"
+        },
+        "aliases": {
+          "description": "Earlier keys of this part, from when it was a product or an alias. They stand here and not in the `aliases` of the product (TK3).",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/alias" }
+        }
+      }
+    },
+    "alias_sources": {
+      "description": "Pages per alias. Each alias stands also in the `aliases` of the same product or model, and no alias stands twice with the same page (tools/lint.py).",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["alias", "source"],
+        "properties": {
+          "alias": { "$ref": "#/$defs/alias" },
+          "source": { "$ref": "#/$defs/url" }
+        }
+      }
     },
     "regions": {
       "description": "The regions of this product that get updates of their own (TP3, TAX-80). A regional edition of a model is not a product of its own. Each region carries its name as the source writes it (such as EEA or Global) and a page of the publisher itself on which it says that the region gets updates of its own (TE1). One page that names several regions is the source of each of them.",

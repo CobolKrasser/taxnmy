@@ -11,8 +11,16 @@ The key part of the mark follows the writing rule for a product part (README). A
 stands in the `aliases` of its product and in the `aliases` of the model: a lookup of that key finds the
 product and the model.
 
+A part of a product, a piece that is updated with it, is designated by the key of the product and the key part of
+its name, joined by `#`:
+
+    sap/netweaver#message-server     the part Message Server of sap/netweaver
+
+An earlier key of a part stands in the `aliases` of the part and not in those of the product. A lookup of that key,
+or of the address of the part, finds the product and the part; a part that stands at more products gives them all.
+
 Usage:
-    python tools/models.py resolve NAME [NAME ...]          where a key, alias or model address leads
+    python tools/models.py resolve NAME [NAME ...]          where a key, alias, or address of a model or part leads
     python tools/models.py convert PLAN [--write] [--root ROOT]
     python tools/models.py variant PLAN [--write] [--root ROOT]
     python tools/models.py fills [--root ROOT]               the lookup of every fill tool, per earlier key
@@ -23,7 +31,8 @@ product it becomes a model of, and the mark of that model as the publisher write
 the sources of its models as its sources. A code at two or more models of one product goes to the product. Without --write the
 conversion is only counted. With --write the product files are rewritten and the loose files removed. The
 report gives, per product, the models and the number of identifiers, aliases and sources lost: always 0, or
-the conversion stops before it writes anything. No network, no AI, no keys.
+the conversion stops before it writes anything. A product that names a loose file as its `parent` gets the key of
+the product that file goes to. No network, no AI, no keys.
 """
 
 from __future__ import annotations
@@ -31,6 +40,7 @@ from __future__ import annotations
 import argparse
 import copy
 import csv
+import re
 import sys
 from dataclasses import dataclass
 from pathlib import Path
@@ -54,6 +64,29 @@ def address(key: str, mark: str, version: str | None = None) -> str:
     return out + ("@" + keyrule.version_part(version) if version else "")
 
 
+def part_address(key: str, name: str) -> str:
+    """The address of a part: brand/product#part."""
+    return f"{key}#{part(name)}"
+
+
+def part_key(key: str, name: str) -> str:
+    """The name of a part written as a key, under the brand of its product: brand/part. No product and no alias
+    has this key (the lint), so a part with this key at two products is one part."""
+    brand = key.split("/")[0]
+    return f"{brand}/{keyrule.product_part(str(name), brand)}"
+
+
+def keys_of_parts(data: dict) -> list[str]:
+    """The earlier keys of the parts of a product, in order."""
+    return [a for p in data.get("parts") or [] if isinstance(p, dict) for a in p.get("aliases") or []]
+
+
+def other_keys(data: dict) -> list[str]:
+    """Every key besides its own that leads to a product: its aliases (with those of its models) and the earlier keys
+    of its parts. Every fill tool looks up these, so that none writes a part again as a product of its own."""
+    return [*(data.get("aliases") or []), *keys_of_parts(data)]
+
+
 def split(name: str) -> tuple[str, str, str]:
     """(product key, model part, version) of a key, alias or model address; '' where a part is absent."""
     head, _, version = name.partition("@")
@@ -68,18 +101,21 @@ class Hit:
     product: str  # the key of the product
     model: str = ""  # the mark of the model, or '' for the product itself
     version: str = ""
+    part: str = ""  # the name of the part, or ''
 
     def __str__(self) -> str:
-        where = self.product + (f" model {self.model!r}" if self.model else "")
+        where = self.product + (f" model {self.model!r}" if self.model else "") + (f" part {self.part!r}" if self.part else "")
         return where + (f" version {self.version}" if self.version else "")
 
 
 class Index:
-    """Every key, alias and model address of a dataset, and where it leads."""
+    """Every key, alias, model address and part address of a dataset, and where it leads."""
 
     def __init__(self, products: list[dict]):
         self.names: dict[str, Hit] = {}
         self.models: dict[tuple[str, str], str] = {}  # (product key, model part) -> mark
+        self.parts: dict[str, list[Hit]] = {}  # the name of a part as a key, or an earlier key of it -> each product with it
+        self.part_at: dict[str, str] = {}  # the address of a part -> its name as a key
         for data in products:
             key = data.get("key")
             if not isinstance(key, str):
@@ -96,14 +132,34 @@ class Index:
                     owner.setdefault(alias, mark)
             for alias in data.get("aliases") or []:
                 self.names.setdefault(alias, Hit(key, owner.get(alias, "")))
+            for piece in data.get("parts") or []:
+                name = str(piece.get("name", ""))
+                try:
+                    own = part_key(key, name)
+                    self.part_at.setdefault(part_address(key, name), own)
+                except keyrule.KeyRuleError:
+                    continue
+                for value in dict.fromkeys([own, *(piece.get("aliases") or [])]):
+                    self.parts.setdefault(value, []).append(Hit(key, part=name))
 
     @classmethod
     def of(cls, root: Path) -> "Index":
         return cls([yaml.safe_load(p.read_text(encoding="utf-8")) or {}
                     for p in sorted((root / "products").glob("*/*.yaml"))])
 
+    def find(self, name: str) -> list[Hit]:
+        """Every place where a key, an alias, or the address of a model or a part leads (with its version); [] when
+        there is none. Only a part can stand at more products; the product an address names comes first."""
+        hit = self.resolve(name)
+        if hit is not None:
+            return [hit]
+        head, _, version = name.partition("@")
+        found = self.parts.get(self.part_at.get(head, "") if "#" in head else head, [])
+        first = head.split("#")[0]
+        return [Hit(h.product, version=version, part=h.part) for h in sorted(found, key=lambda h: h.product != first)]
+
     def resolve(self, name: str) -> Hit | None:
-        """Where a key, an alias or a model address leads (with its version), or None."""
+        """Where a key, an alias or a model address leads (with its version), or None. A part is found with `find`."""
         product, model, version = split(name)
         if model:
             mark = self.models.get((product, model))
@@ -116,6 +172,7 @@ class Index:
 # model takes over every other field of the file (sources, versions, identifiers, its lifecycle), so that a
 # field the schema of a model takes is never dropped; one it does not take makes the lint refuse the result.
 OWN = ("key", "publisher", "brand", "name", "kind", "aliases", "models")
+NOT_AT_A_MODEL = ("parts", "parent")  # fields of a product that a model does not have
 SAME = ("publisher", "brand", "kind")
 URLS = ("source", "second_source", "updates", "listed")
 
@@ -127,6 +184,9 @@ class ConvertError(Exception):
 def model_of(loose: dict, mark: str) -> dict:
     """The model a loose product file becomes: its mark, its name, and every field it carried. Its key and
     its aliases become the aliases of the model."""
+    for field in NOT_AT_A_MODEL:
+        if loose.get(field):
+            raise ConvertError(f"{loose['key']}: carries `{field}`; a model has none")
     model = {"mark": mark, "name": loose["name"]}
     for field, value in loose.items():
         if field not in OWN and value not in (None, []):
@@ -243,23 +303,48 @@ def values(data: dict) -> dict[str, list]:
     parts = [data, *(data.get("models") or [])]
     return {
         "identifiers": [i for d in parts for i in idents(d)],
-        "aliases": [a for d in parts for a in [d.get("key"), *(d.get("aliases") or [])] if a],
+        "aliases": [a for d in parts for a in [d.get("key"), *other_keys(d)] if a],
         "sources": [s for d in parts for s in sources(d)],
     }
 
 
-def lost(before: list[dict], after: dict) -> dict[str, int]:
-    """Per kind of value, how many of the files before a conversion are not in the product after it."""
-    have = values(after)
+def lost(before: list[dict], *after: dict) -> dict[str, int]:
+    """Per kind of value, how many of the files before a conversion are not in the products after it."""
+    have = [values(d) for d in after]
     out = {}
     for kind in ("identifiers", "aliases", "sources"):
-        wanted = [v for d in before for v in values(d)[kind]]
-        out[kind] = len(set(wanted) - set(have[kind]))
+        wanted = {v for d in before for v in values(d)[kind]}
+        out[kind] = len(wanted - {v for h in have for v in h[kind]})
     return out
 
 
 def dump(data: dict) -> str:
     return yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=200)
+
+
+def children(root: Path, moved: dict[str, str], products: dict[str, dict]) -> int:
+    """Give every product whose parent is a key in `moved` (key -> the key of the product it goes to) the new key as
+    its parent. `products` maps a key to the data that is about to be written: a product in it is changed there, and
+    any other product that changes is added. Returns how many products changed."""
+    changed = 0
+    for path in sorted((root / "products").glob("*/*.yaml")):
+        text = path.read_text(encoding="utf-8")
+        if not re.search(r"^parent:", text, re.M):
+            continue
+        data = yaml.safe_load(text)
+        if data["key"] in moved:
+            continue  # it goes itself
+        data = products.get(data["key"], data)
+        parent = data.get("parent") or {}
+        new = moved.get(parent.get("key"))
+        if not new:
+            continue
+        if new == data["key"]:
+            raise ConvertError(f"{new}: its parent {parent['key']} would go to {new} itself; a product is no parent of itself")
+        data["parent"] = {**parent, "key": new}
+        products[data["key"]] = data
+        changed += 1
+    return changed
 
 
 def read_plan(path: Path) -> dict[str, list[tuple[str, str]]]:
@@ -287,14 +372,15 @@ def read_names(path: Path) -> dict[str, str]:
 def convert(root: Path, plan: dict[str, list[tuple[str, str]]], write: bool = False,
             names: dict[str, str] | None = None) -> list[dict]:
     """Convert per the plan; one report row per product. A product that has no file yet is made when `names`
-    gives its name. Nothing is written unless every product converts and loses nothing."""
+    gives its name. A product that names a loose file as its parent gets the key of the product that file goes to.
+    Nothing is written unless every product converts and loses nothing."""
     def read(key):
         path = root / "products" / f"{key}.yaml"
         if not path.is_file():
             raise ConvertError(f"{key}: no file {path.relative_to(root)}")
         return yaml.safe_load(path.read_text(encoding="utf-8"))
 
-    rows, writes = [], []
+    rows, writes, gone_keys = [], {}, []
     for key, items in plan.items():
         loose = [(read(k), mark) for k, mark in items]
         made = not (root / "products" / f"{key}.yaml").is_file() and key in (names or {})
@@ -307,13 +393,15 @@ def convert(root: Path, plan: dict[str, list[tuple[str, str]]], write: bool = Fa
             raise ConvertError(f"{key}: the conversion would lose {gone}")
         rows.append({"product": key, "new": int(made), "models": len(after["models"]),
                      **{f"lost_{k}": v for k, v in gone.items()}})
-        writes.append((key, after, [d["key"] for d, _ in loose]))
+        writes[key] = after
+        gone_keys += [d["key"] for d, _ in loose]
+    children(root, {k: key for key, items in plan.items() for k, _ in items}, writes)
     if write:
-        for key, after, gone_keys in writes:
+        for key, after in writes.items():
             (root / "products" / f"{key}.yaml").parent.mkdir(parents=True, exist_ok=True)
             (root / "products" / f"{key}.yaml").write_text(dump(after), encoding="utf-8")
-            for k in gone_keys:
-                (root / "products" / f"{k}.yaml").unlink()
+        for k in gone_keys:
+            (root / "products" / f"{k}.yaml").unlink()
     return rows
 
 
@@ -322,8 +410,9 @@ class Variant:
     model. The plan is a CSV file with a semicolon and the header `key;product;basis`, and optionally `into`: an
     earlier key of the model, its product, the mark of the model it is a variant of, and the product of that model
     when it is another one. Its identifiers go with it (a code stands once in a product, TK4). Its pages go to the
-    free page field of that model; a page that finds no free field is reported, as are versions and other
-    fields (its lifecycle) that differ."""
+    free page field of that model; a page that finds no free field goes to the `alias_sources` of that model, as the
+    source of the earlier key in the plan, and is reported. Versions and other fields (its lifecycle) that differ are
+    reported only."""
 
     @staticmethod
     def read(path: Path) -> list[tuple[str, str, str, str]]:
@@ -349,8 +438,8 @@ class Variant:
 
 def make_variant(products: dict[str, dict], key: str, product: str, basis: str, into: str | None = None) -> dict:
     """Make the model with the earlier key `key` a variant of the model `basis` (of `into`, or of its own product).
-    `products` maps a product key to its data and is changed in place. Returns what did not fit: the pages and the
-    versions and other fields of the variant that its basis does not carry."""
+    `products` maps a product key to its data and is changed in place. Returns what did not fit: the pages
+    that went to `alias_sources`, and the versions and other fields of the variant that its basis does not carry."""
     into = into or product
     src, dst = products[product], products[into]
     for field in SAME:
@@ -373,6 +462,7 @@ def make_variant(products: dict[str, dict], key: str, product: str, basis: str, 
     moved = [x for x in model.get("identifiers") or [] if code_of(x) not in have]
     if moved:
         target["identifiers"] = [*(target.get("identifiers") or []), *moved]
+    sources = [*(target.get("alias_sources") or []), *(model.get("alias_sources") or [])]
     left = {"pages": [], "versions": None, "lifecycle": None}
     for field in ("source", "second_source"):
         page = model.get(field)
@@ -382,10 +472,14 @@ def make_variant(products: dict[str, dict], key: str, product: str, basis: str, 
             target["second_source"] = page
         else:
             left["pages"].append(page)
+            if {"alias": key, "source": page} not in sources:
+                sources.append({"alias": key, "source": page})
+    if sources:
+        target["alias_sources"] = sources
     if model.get("versions") and model["versions"] != target.get("versions"):
         left["versions"] = model["versions"]
     def rest(m):
-        return {f: v for f, v in m.items() if f not in ("mark", "name", "aliases", "identifiers", *URLS, "versions")}
+        return {f: v for f, v in m.items() if f not in ("mark", "name", "aliases", "alias_sources", "identifiers", *URLS, "versions")}
     life = rest(model)
     if life != rest(target):
         left["lifecycle"] = life
@@ -405,19 +499,19 @@ def variants(root: Path, plan: list[tuple[str, str, str, str]], write: bool = Fa
             products[key] = yaml.safe_load(path.read_text(encoding="utf-8"))
         return products[key]
 
-    rows = []
+    rows, moved = [], {}
     for key, product, basis, into in plan:
+        model = read(product)["models"][Variant.find(read(product), key)]
+        moved.update({a: into for a in model["aliases"]})
         before = [copy.deepcopy(read(product))] + ([copy.deepcopy(read(into))] if into != product else [])
         left = make_variant(products, key, product, basis, into)
-        after = {"identifiers": [], "aliases": [], "models": [m for k in {product, into} for m in products[k]["models"]]}
-        after["identifiers"] = [x for k in {product, into} for x in products[k].get("identifiers") or []]
-        after["aliases"] = [a for k in {product, into} for a in [k, *(products[k].get("aliases") or [])]]
-        gone = lost(before, after)
+        gone = lost(before, *(products[k] for k in {product, into}))
         if gone["identifiers"] or gone["aliases"]:
             raise ConvertError(f"{key}: making it a variant would lose {gone}")
-        rows.append({"key": key, "product": into, "model": basis, "pages_left": len(left["pages"]),
+        rows.append({"key": key, "product": into, "model": basis, "pages_at_alias": len(left["pages"]),
                      "pages": " ".join(left["pages"]), "versions_differ": int(bool(left["versions"])),
                      "lifecycle_differs": int(left["lifecycle"] is not None)})
+    children(root, moved, products)
     if write:
         for key, data in products.items():
             (root / "products" / f"{key}.yaml").write_text(dump(data), encoding="utf-8")
@@ -425,18 +519,22 @@ def variants(root: Path, plan: list[tuple[str, str, str, str]], write: bool = Fa
 
 
 def earlier_keys(root: Path) -> list[tuple[str, str, str, str]]:
-    """(earlier key, product key, publisher, name of the model) for every earlier key of a model in the dataset."""
+    """(earlier key, product key, publisher, name of the model or part) for every earlier key of a model or a part in
+    the dataset."""
     out = []
     for path in sorted((root / "products").glob("*/*.yaml")):
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
         for model in data.get("models") or []:
             for alias in model.get("aliases") or []:
                 out.append((alias, data["key"], data["publisher"], str(model.get("name") or model["mark"])))
+        for piece in data.get("parts") or []:
+            for alias in piece.get("aliases") or []:
+                out.append((alias, data["key"], data["publisher"], str(piece["name"])))
     return out
 
 
 def fills(root: Path) -> dict[str, list[str]]:
-    """Per fill tool, the earlier keys of models that its own lookup finds nowhere in TAXNMY: those a round of that
+    """Per fill tool, the earlier keys of models and parts that its own lookup finds nowhere in TAXNMY: those a round of that
     tool would write again as a product of its own. A key the lookup leads to another product (the same name under
     another brand of the publisher) is not written. For winget, a key counts when the round would take it in. A
     local check on the whole dataset; the tests check the same on a small one."""
@@ -512,15 +610,14 @@ def main(argv: list[str]) -> int:
     root = Path(args.root)
     if args.command == "fills":
         found = fills(root)
-        print(f"{len(earlier_keys(root))} earlier keys of models")
+        print(f"{len(earlier_keys(root))} earlier keys of models and parts")
         for tool, missed in found.items():
             print(f"{tool}: {len(missed)} would be written again as a product of its own" + (f": {', '.join(missed[:10])}" if missed else ""))
         return 1 if any(found.values()) else 0
     if args.command == "resolve":
         index = Index.of(root)
         for name in args.names:
-            hit = index.resolve(name)
-            print(f"{name}: {hit if hit else 'not in TAXNMY'}")
+            print(f"{name}: {'; '.join(map(str, index.find(name))) or 'not in TAXNMY'}")
         return 0
     if args.command == "variant":
         try:
@@ -530,7 +627,7 @@ def main(argv: list[str]) -> int:
             return 1
         for row in rows:
             print(";".join(f"{k}={v}" for k, v in row.items()))
-        print(f"{len(rows)} variants; pages left: {sum(r['pages_left'] for r in rows)}" + ("" if args.write else " (dry)"))
+        print(f"{len(rows)} variants; pages at an alias: {sum(r['pages_at_alias'] for r in rows)}" + ("" if args.write else " (dry)"))
         return 0
     try:
         rows = convert(root, read_plan(Path(args.plan)), args.write, read_names(Path(args.plan)))

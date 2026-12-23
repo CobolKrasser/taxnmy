@@ -49,6 +49,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import keyrule  # noqa: E402
+import models  # noqa: E402
 import referee  # noqa: E402
 
 REPO = referee.REPO
@@ -155,7 +156,7 @@ def existing_products(data_root: Path, publisher: str, only: list | None = None)
     for path in [*paths, *elsewhere(data_root).get(publisher, [])]:
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
         if only is None or data.get("key") in only:
-            out.append({"key": data["key"], "name": data.get("name", ""), "aliases": list(data.get("aliases", []))})
+            out.append({"key": data["key"], "name": data.get("name", ""), "aliases": models.other_keys(data)})
     if only is not None:
         missing = sorted(set(only) - {p["key"] for p in out})
         if missing:

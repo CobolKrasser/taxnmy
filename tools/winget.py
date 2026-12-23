@@ -47,6 +47,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
+import models  # noqa: E402
 import sites  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -156,7 +157,7 @@ def plan(packages: list[Package], root: Path = ROOT, scope: str = "all") -> tupl
     for f in sorted((root / "products").glob("*/*.yaml")):
         d = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
         key = d.get("key", "")
-        for k in [key, *(d.get("aliases") or [])]:
+        for k in [key, *models.other_keys(d)]:
             owner_of.setdefault(k, key)
         for ident in d.get("identifiers") or []:
             if "winget" in ident:

@@ -111,7 +111,8 @@ publisher without it is valid. What the field means and what it does not:
   is judged per product, as for any proposal (TP3).
 - It is not an alias. A part of a company without a publisher file of its own in TAXNMY, a team or an
   earlier name, is an alias of the publisher (TK3).
-- It is not the parent of a product: a product has no parent (TP8).
+- It is not the parent of a product: that is the product it runs on, in the field `parent` of the product
+  (see [Children](#children)).
 
 The lint refuses a parent that has no file in `publishers/`, and a cycle: a publisher that comes
 back to itself through its parents. TAXNMY fills the field where a fill round or a proposal needs it,
@@ -180,6 +181,10 @@ models lists them in `models`. Each model has:
   `10th generation`, `2022`);
 - `versions`: its own versions source, in the same forms as the versions of a product (without
   `regions`);
+- optional `publisher`, the key of the publisher of this model, only where that is another than the
+  publisher of the product (TP5): a line sold by one publisher of which another publishes the updates
+  of one model;
+- optional `alias_sources`, the pages per alias of the model (see [Aliases](#aliases));
 - optional `name` (the whole name as the source writes it), `source` and `second_source` (the page
   where that name can be read: required for a model of software or of an operating system; a model
   of a device without it has the source of its product), `identifiers`, `aliases`, and `archived` or
@@ -206,14 +211,16 @@ address leads.
 
 The lint refuses a model without its own versions source, two models of one product with the same
 mark (compared by its key part), a model of software or of an operating system without `source`,
-an alias of a model that is no alias of its product, an alias that points to two models, and, as
-for every key, a key that is a product and also an alias (TK3).
+an alias of a model that is no alias of its product, an alias that points to two models, a publisher of
+a model that has no file in `publishers/` or is the publisher of the product, and, as for every key, a
+key that is a product and also an alias (TK3).
 
 **Converting.** `python tools/models.py convert PLAN` makes loose product files the models of one
 product, from a plan of `key;product;mark` rows. A model takes over the name, sources, versions,
 identifiers, aliases and archive state of its file; its key becomes an alias. The conversion counts
-what it would lose and stops before it writes anything when that is more than 0. Without `--write`
-it only counts.
+what it would lose and stops before it writes anything when that is more than 0. A product that names a
+loose file as its parent gets the key of the product that file goes to. A loose file that carries parts
+or a parent of its own is refused: a model has neither. Without `--write` it only counts.
 
 A plan with the columns `product_key` and `product_name` makes a product that has no file yet: it
 takes the publisher, brand and kind of its models, as its sources the sources of its models (the
@@ -225,13 +232,55 @@ once. The lint refuses a code that stands at the product and at a model, or at t
 plan of `key;product;basis` rows, with an optional column `into` for a basis in another product. The
 model leaves its product; its keys become aliases of the basis and of the product of the basis, and
 its codes go to the basis unless that product already carries them. Its pages go to a free page
-field of the basis. A page without a free field, other versions and another archive state are
-reported, not kept. A product that would keep one model is refused. Without `--write` it only
+field of the basis. A page without a free field goes to the `alias_sources` of the basis, as a page of
+the key in the plan, and is reported. Other versions and another archive state are reported, not kept. A product that would keep one model is refused. Without `--write` it only
 reports.
 
 `python tools/models.py fills` runs, on the whole dataset, the lookup of every fill tool for every
-earlier key of a model, and lists per fill tool the keys a round would write again as a product of
-its own. Every list must be empty. It runs locally, not in CI.
+earlier key of a model or a part, and lists per fill tool the keys a round would write again as a
+product of its own. Every list must be empty. It runs locally, not in CI.
+
+### Parts
+
+A part is a piece of a product that gets no updates of its own: it is updated with the product, also
+when it carries a name or a version number of its own. It is no product, no model and no alias. The
+product lists its parts in `parts`, each with:
+
+- `name`: the name as the source writes it;
+- `source`: the page where the name can be read, and that it belongs to the product (TE1);
+- optional `aliases`: the earlier keys of the part, from when it was a product or an alias. They stand
+  at the part and not in the `aliases` of the product (TK3).
+
+```yaml
+key: sap/netweaver
+parts:
+- name: Message Server
+  source: https://www.cve.org/CVERecord?id=CVE-2026-58240
+  aliases: [sap/netweaver-message-server]
+```
+
+**Designating a part.** A part is designated by the key of its product and the key part of its name,
+joined by `#`: `sap/netweaver#message-server`. `python tools/models.py resolve` gives the product and
+the part for that address, and for an earlier key of the part. The same part may stand at more
+products, each with a source; a lookup then gives them all. A reader that looks up keys reads the
+`aliases` of the parts too, as every fill round does.
+
+The lint refuses a part whose name as a key (`brand/part`), or an earlier key of which, is also a
+product or an alias; two parts of one product with the same name; an earlier key that stands at two
+different parts; and a name of which the key part is longer than 130 characters. The limit of 64 does not hold
+for a part: its name can be that of a program library.
+
+### Children
+
+A product that runs only on another product and gets updates of its own, such as a plug-in that is
+installed separately, is a product with a key of its own: a child. It may name the product it runs on in
+`parent`: the key of that product (`parent.key`) and a page that shows the bond (`parent.source`, TE1).
+A product has one parent at most, and none is required (TP8). The parent keeps no list of its children:
+that list follows from the field.
+
+The lint refuses a parent that is no product in TAXNMY (for an alias it names the key), and a
+cycle: a product that comes back to itself through its parents. It checks this on every product,
+also with `--changed`: a change that takes a parent out breaks files it does not touch.
 
 ### Identifiers
 
@@ -247,6 +296,12 @@ referee, which checks with TP3 whether it is a product of its own.
 An alias is an earlier or other key of the same product or model. A proposal that matches a key or an alias
 is a duplicate (TK3). A proposal that is a variant of an existing product or model becomes an alias of it
 (TP3).
+
+`alias_sources` holds pages per alias, such as the page of a variant: a list of `alias` and `source`.
+An alias may stand there more than once, each time with another page. The field is optional and stands
+where the alias stands: at the model for an alias of a model, else at the product. The lint refuses an
+alias that is not in the `aliases` of the same product or model, an alias of a model at the product, and
+the same alias twice with one page (TE1).
 
 ### Archived products
 

@@ -298,6 +298,8 @@ class VariantTest(unittest.TestCase):
         products["mozilla/firefox"]["models"][1]["second_source"] = "https://example.org/"
         left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
         self.assertEqual(left["pages"], ["https://example.org/beta/"])
+        self.assertEqual(products["mozilla/firefox"]["models"][1]["alias_sources"],
+                         [{"alias": "mozilla/firefox-beta", "source": "https://example.org/beta/"}])
         products = self.three()
         products["mozilla/firefox"]["models"][2]["source"] = "https://example.org/beta/"
         left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "iOS")
@@ -338,7 +340,7 @@ class VariantTest(unittest.TestCase):
         root.put("products/mozilla/firefox.yaml", self.three()["mozilla/firefox"])
         plan = [("mozilla/firefox-beta", "mozilla/firefox", "iOS", "mozilla/firefox")]
         rows = models.variants(root.path, plan, write=True)
-        self.assertEqual(rows[0]["pages_left"], 0)
+        self.assertEqual(rows[0]["pages_at_alias"], 0)
         self.assertEqual([f for f in lint.lint(root.path, REPO / "schema") if f.level == "error"], [])
 
 

@@ -98,6 +98,7 @@ import group  # noqa: E402
 import guard  # noqa: E402
 import intake  # noqa: E402
 import keyrule  # noqa: E402
+import models  # noqa: E402
 import pr_referee  # noqa: E402
 import referee  # noqa: E402
 import sites  # noqa: E402
@@ -246,7 +247,7 @@ def existing_index(data_root: Path) -> dict:
             if not isinstance(head, str):
                 continue
             parts = out.setdefault(head, {})
-            for value in [key, *(data.get("aliases") or [])]:
+            for value in [key, *models.other_keys(data)]:
                 parts.setdefault(str(value).split("/", 1)[-1], key)
             parts.setdefault(group.part(str(data.get("name", ""))), key)
     return out
@@ -634,7 +635,7 @@ def files_of(outcomes: list[Outcome], publishers: dict, extra_aliases: dict, dat
             continue
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
         merged = list(data.get("aliases") or [])
-        merged += [a for a in aliases if a not in merged and a != key]
+        merged += [a for a in aliases if a not in models.other_keys(data) and a != key]  # a key of a part stays there
         if merged != list(data.get("aliases") or []):
             data["aliases"] = merged
             files[f"products/{key}.yaml"] = dump(data)

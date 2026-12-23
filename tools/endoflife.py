@@ -42,6 +42,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import census  # noqa: E402
 import keyrule  # noqa: E402
 import lint  # noqa: E402
+import models  # noqa: E402
 import sites  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -127,7 +128,7 @@ class Tax:
         for f in sorted((root / "products").glob("*/*.yaml")):
             d = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
             key = d.get("key", "")
-            for k in [key, *(d.get("aliases") or [])]:
+            for k in [key, *models.other_keys(d)]:
                 self.keys.setdefault(k, key)
             pubname = self.publishers.get(d.get("publisher", ""), "")
             for n in (d.get("name", ""), f"{pubname} {d.get('name', '')}"):

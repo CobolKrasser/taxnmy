@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""The parent of a publisher: the publisher of which it is a part (schema field `parent`).
+"""The parent of a publisher: the publisher of which it is a part (schema field `parent`), and the parent of a
+product: the product it runs on (the same field of a product). The lint checks both.
 
 A publisher records at most one parent, with a source (TE1). The list of the publishers that are part
 of a parent is not recorded: it follows from this field, so a fact stands in one place.
@@ -16,14 +17,14 @@ from __future__ import annotations
 
 
 def parent_of(publisher: dict) -> str | None:
-    """The key of the parent a publisher file gives, or None."""
+    """The key of the parent a publisher file or a product file gives, or None."""
     parent = publisher.get("parent") if isinstance(publisher, dict) else None
     key = parent.get("key") if isinstance(parent, dict) else None
     return key if isinstance(key, str) and key else None
 
 
 class Parents:
-    """The bonds between publishers: publisher key -> the key of its parent."""
+    """The bonds between publishers, or between products: key -> the key of its parent."""
 
     def __init__(self, parent: dict[str, str] | None = None):
         self.parent = dict(parent or {})

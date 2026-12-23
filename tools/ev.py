@@ -49,6 +49,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import keyrule  # noqa: E402
 import lint  # noqa: E402
+import models  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LIST = ROOT / "referee/ev.yaml"
@@ -299,7 +300,7 @@ class Tax:
         for f in sorted((root / "products").glob("*/*.yaml")):
             d = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
             self.files[d.get("key", "")] = d
-            for k in [d.get("key", ""), *(d.get("aliases") or [])]:
+            for k in [d.get("key", ""), *models.other_keys(d)]:
                 self.keys.setdefault(k, d.get("key", ""))
         self.publishers = {f.stem for f in (root / "publishers").glob("*.yaml")}
 
