@@ -86,7 +86,7 @@ class Data:
         self.keys: dict[str, str] = {}             # product key or alias -> product key
         self.owner: dict[str, str] = {}            # product key -> its publisher (a brand may lead the key)
         self.names: dict[str, set] = defaultdict(set)  # folded name -> product keys
-        self.aliases: dict[str, list] = defaultdict(list)  # product key -> its aliases and the earlier keys of its parts
+        self.aliases: dict[str, list] = defaultdict(list)  # product key -> its aliases and the keys of its parts
         for path in sorted((root / "products").glob("*/*.yaml")):
             p = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
             key = p.get("key")

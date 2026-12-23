@@ -77,13 +77,22 @@ def part_key(key: str, name: str) -> str:
 
 
 def keys_of_parts(data: dict) -> list[str]:
-    """The earlier keys of the parts of a product, in order."""
-    return [a for p in data.get("parts") or [] if isinstance(p, dict) for a in p.get("aliases") or []]
+    """The keys that lead to a part of a product: per part its name as a key, and its earlier keys, in order."""
+    out = []
+    for piece in data.get("parts") or []:
+        if not isinstance(piece, dict):
+            continue
+        try:
+            out.append(part_key(data["key"], piece.get("name", "")))
+        except keyrule.KeyRuleError:
+            pass  # a name that gives no key; the lint refuses it
+        out += piece.get("aliases") or []
+    return list(dict.fromkeys(out))
 
 
 def other_keys(data: dict) -> list[str]:
-    """Every key besides its own that leads to a product: its aliases (with those of its models) and the earlier keys
-    of its parts. Every fill tool looks up these, so that none writes a part again as a product of its own."""
+    """Every key besides its own that leads to a product: its aliases (with those of its models), and of its
+    parts the name as a key and the earlier keys. Every fill tool looks up these, so that none writes a part again as a product of its own."""
     return [*(data.get("aliases") or []), *keys_of_parts(data)]
 
 
@@ -519,8 +528,8 @@ def variants(root: Path, plan: list[tuple[str, str, str, str]], write: bool = Fa
 
 
 def earlier_keys(root: Path) -> list[tuple[str, str, str, str]]:
-    """(earlier key, product key, publisher, name of the model or part) for every earlier key of a model or a part in
-    the dataset."""
+    """(key, product key, publisher, name of the model or part) for every earlier key of a model, and every key that
+    leads to a part (its name as a key, its earlier keys), in the dataset."""
     out = []
     for path in sorted((root / "products").glob("*/*.yaml")):
         data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
@@ -528,13 +537,13 @@ def earlier_keys(root: Path) -> list[tuple[str, str, str, str]]:
             for alias in model.get("aliases") or []:
                 out.append((alias, data["key"], data["publisher"], str(model.get("name") or model["mark"])))
         for piece in data.get("parts") or []:
-            for alias in piece.get("aliases") or []:
-                out.append((alias, data["key"], data["publisher"], str(piece["name"])))
+            for key in keys_of_parts({"key": data["key"], "parts": [piece]}):
+                out.append((key, data["key"], data["publisher"], str(piece["name"])))
     return out
 
 
 def fills(root: Path) -> dict[str, list[str]]:
-    """Per fill tool, the earlier keys of models and parts that its own lookup finds nowhere in TAXNMY: those a round of that
+    """Per fill tool, the earlier keys of models and the keys of parts that its own lookup finds nowhere in TAXNMY: those a round of that
     tool would write again as a product of its own. A key the lookup leads to another product (the same name under
     another brand of the publisher) is not written. For winget, a key counts when the round would take it in. A
     local check on the whole dataset; the tests check the same on a small one."""
@@ -610,7 +619,7 @@ def main(argv: list[str]) -> int:
     root = Path(args.root)
     if args.command == "fills":
         found = fills(root)
-        print(f"{len(earlier_keys(root))} earlier keys of models and parts")
+        print(f"{len(earlier_keys(root))} earlier keys of models and keys of parts")
         for tool, missed in found.items():
             print(f"{tool}: {len(missed)} would be written again as a product of its own" + (f": {', '.join(missed[:10])}" if missed else ""))
         return 1 if any(found.values()) else 0

@@ -237,7 +237,7 @@ the key in the plan, and is reported. Other versions and another archive state a
 reports.
 
 `python tools/models.py fills` runs, on the whole dataset, the lookup of every fill tool for every
-earlier key of a model or a part, and lists per fill tool the keys a round would write again as a
+earlier key of a model and every key of a part, and lists per fill tool the keys a round would write again as a
 product of its own. Every list must be empty. It runs locally, not in CI.
 
 ### Parts
@@ -263,11 +263,11 @@ parts:
 joined by `#`: `sap/netweaver#message-server`. `python tools/models.py resolve` gives the product and
 the part for that address, and for an earlier key of the part. The same part may stand at more
 products, each with a source; a lookup then gives them all. A reader that looks up keys reads the
-`aliases` of the parts too, as every fill round does.
+name of each part as a key (`brand/part`) and the `aliases` of the parts too, as every fill round does.
 
 The lint refuses a part whose name as a key (`brand/part`), or an earlier key of which, is also a
-product or an alias; two parts of one product with the same name; an earlier key that stands at two
-different parts; and a name of which the key part is longer than 130 characters. The limit of 64 does not hold
+product or an alias; two parts of one product whose names give the same key (`SAP Kernel` and `Kernel`
+of `sap`); an earlier key that stands at two different parts, or is the name of another part as a key; and a name of which the key part is longer than 130 characters. The limit of 64 does not hold
 for a part: its name can be that of a program library.
 
 ### Children

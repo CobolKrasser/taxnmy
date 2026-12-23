@@ -137,6 +137,26 @@ class PartLintTest(Case):
         self.one("two parts of one product do not carry one name", "TK3",
                  product("acme/server", "Server", parts=[part("Message Hub"), part("message-hub")]))
 
+    def test_two_parts_that_differ_only_in_the_brand_in_front(self):
+        self.one("two parts of one product do not carry one name", "TK3",
+                 product("acme/server", "Server", parts=[part("Acme Kernel"), part("Kernel")]))
+
+    def test_an_earlier_key_that_is_the_name_of_another_part(self):
+        found = self.errors(product("acme/server", "Server", parts=[part("Hub", "acme/radio"), part("Radio")]))
+        self.assertEqual([f.rule for f in found], ["TK3"] * 2, found)
+        self.assertTrue(all("is not the name of another" in f.message for f in found), found)
+
+    def test_an_earlier_key_that_is_the_name_of_a_part_of_another_product(self):
+        """Found from either file, also when only one of the two is changed."""
+        for changed in ("gateway", "server"):
+            with self.subTest(changed=changed):
+                found = self.one("is not the name of another", "TK3", dict(OTHER, parts=[part("Hub", "acme/radio")]),
+                                 product("acme/server", "Server", parts=[part("Radio")]), changed={f"products/acme/{changed}.yaml"})
+                self.assertEqual(found.file, f"products/acme/{changed}.yaml")
+
+    def test_an_earlier_key_that_is_the_name_of_the_part_itself_passes(self):
+        self.assertEqual(self.errors(product("acme/server", "Server", parts=[part("Radio", "acme/radio")])), [])
+
     def test_an_earlier_key_at_two_parts_of_one_product(self):
         found = self.errors(product("acme/server", "Server", parts=[part("Hub", "acme/x"), part("Radio", "acme/x")]))
         self.assertEqual([f.rule for f in found], ["TK3"] * 2, found)
@@ -317,10 +337,12 @@ class FillToolsTest(Case):
     """Every fill tool finds an earlier key of a part at its product. Each test guards the lookup of one tool."""
 
     OLD, NAME = "acme/server-message-hub", "Server Message Hub"
+    PART = part("Message Hub", OLD)
+    KEYS = ["acme/message-hub", OLD]
 
     def setUp(self):
         super().setUp()
-        self.products(SERVER)
+        self.products(dict(SERVER, parts=[self.PART]))
 
     def test_csaf_and_lvfs(self):
         self.assertEqual(csaf.Tax(self.root).has(self.OLD, self.NAME, []), "acme/server")
@@ -338,23 +360,31 @@ class FillToolsTest(Case):
         self.assertEqual(cveround.Data(self.root).keys.get(self.OLD), "acme/server")
 
     def test_importer(self):
-        self.assertEqual(importer.existing_index(self.root)["acme"].get("server-message-hub"), "acme/server")
+        self.assertEqual(importer.existing_index(self.root)["acme"].get(self.OLD.split("/")[1]), "acme/server")
 
     def test_group(self):
         self.assertIn(self.OLD, group.existing_products(self.root, "acme")[0]["aliases"])
 
     def test_winget(self):
-        p = winget.Package(id="Acme.ServerMessageHub", folder="manifests/a/Acme/ServerMessageHub", version="1.0",
+        p = winget.Package(id="Acme.Hub", folder="manifests/a/Acme/Hub", version="1.0",
                            publisher="Acme", name=self.NAME)
         winget.plan([p], self.root)
         self.assertEqual((p.outcome, p.product), ("in-tax", "acme/server"), p.reason)
 
     def test_the_check_of_all_fill_tools_counts_a_part(self):
-        self.assertEqual([k[0] for k in models.earlier_keys(self.root)], [self.OLD])
+        self.assertEqual([k[0] for k in models.earlier_keys(self.root)], self.KEYS)
         self.assertEqual({k: v for k, v in models.fills(self.root).items() if v}, {})
 
     def test_the_importer_does_not_write_a_key_of_a_part_as_an_alias(self):
         self.assertEqual(importer.files_of([], {}, {"acme/server": [self.OLD]}, self.root), {})
+
+
+class FillToolsNameTest(FillToolsTest):
+    """The same for a part without an earlier key: every fill tool finds it on its name as a key."""
+
+    OLD, NAME = "acme/message-hub", "Message Hub"
+    PART = part("Message Hub")
+    KEYS = [OLD]
 
 
 class RefereeTest(Case):

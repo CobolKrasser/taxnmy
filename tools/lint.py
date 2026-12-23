@@ -564,7 +564,7 @@ def _part_key(key: str, name: str) -> str:
 
 def check_parts(rec: Record, findings: list) -> None:
     """The parts of one product: a name that gives a key part of at most MAX_PART_NAME characters, and no two parts
-    with one name (compared by its key part). An earlier key of a part has the form of a key."""
+    with one name (compared as a key, so without the brand in front: "SAP Kernel" of sap is "Kernel"). An earlier key of a part has the form of a key."""
     seen: dict = {}
     for i, piece in enumerate(rec.data.get("parts") or []):
         name = piece["name"]
@@ -576,18 +576,19 @@ def check_parts(rec: Record, findings: list) -> None:
         if len(ppart) > MAX_PART_NAME:
             _s2(rec, findings, ("parts", i, "name"), [f"parts/{i}: the name of the part is {len(ppart)} characters as a key "
                                                       f"part ({ppart!r}); the maximum is {MAX_PART_NAME}"])
-        if ppart in seen:
+        own = _part_key(rec.data["key"], name)
+        if own in seen:
             findings.append(Finding(rec.file, rec.line("parts", i, "name"), "TK3",
-                                    f"parts/{i}: name {name!r} is also the name of part {seen[ppart]} "
-                                    f"({models.part_address(rec.data['key'], name)}); two parts of one product do not carry one name"))
-        seen.setdefault(ppart, i)
+                                    f"parts/{i}: name {name!r} gives the same key as the name of part {seen[own]} "
+                                    f"({own}); two parts of one product do not carry one name"))
+        seen.setdefault(own, i)
         for j, alias in enumerate(piece.get("aliases") or []):
             _s2(rec, findings, ("parts", i, "aliases", j), keyrule.key_problems(alias))
 
 
 def check_part_keys(products: list, findings: list, wanted) -> None:
     """TK3: a part is no product and no alias. Its name as a key, and every earlier key of it, is no key and no alias of
-    a product; and an earlier key stands at one part. The same part (one name as a key) may stand at more products,
+    a product; and an earlier key stands at one part and is not the name of another. The same part (one name as a key) may stand at more products,
     also with the same earlier key. Every record is compared; a finding is made on each side that `wanted` holds."""
     holders = [rec for rec in products if rec.data.get("parts")]
     if not holders:
@@ -611,13 +612,12 @@ def check_part_keys(products: list, findings: list, wanted) -> None:
                     findings.append(Finding(rec.file, rec.line(*path), "TK3",
                                             f"{what} {value!r} is {owhat}, in {other.file}; a part is no product and no alias"))
     for value, places in at.items():
-        earlier = [p for p in places if "aliases" in p[1]]
-        for rec, path, _, own in earlier:
-            others = sorted({f"{r.file} ({r.data['parts'][p[1]]['name']})" for r, p, _, o in earlier if o != own})
+        for rec, path, what, own in places:  # two names that give one key are one part, so one of two others is an earlier key
+            others = sorted({f"{owhat}, in {r.file} ({r.data['parts'][p[1]]['name']})" for r, p, owhat, o in places if o != own})
             if others and wanted(rec):
                 findings.append(Finding(rec.file, rec.line(*path), "TK3",
-                                        f"{'/'.join(map(str, path))}: {value!r} is also an earlier key of the part {', '.join(others)}; "
-                                        "an earlier key stands at one part"))
+                                        f"{'/'.join(map(str, path))}: {value!r}, {what}, is also {'; '.join(others)}; "
+                                        "an earlier key stands at one part and is not the name of another"))
 
 
 def check_product_parents(products: list, findings: list) -> None:
@@ -628,7 +628,7 @@ def check_product_parents(products: list, findings: list) -> None:
     if not bonds:
         return
     keys = {rec.data["key"] for rec in products}
-    leads: dict = {}  # an alias, or an earlier key of a part -> the product it leads to
+    leads: dict = {}  # an alias, or a key of a part -> the product it leads to
     for rec in products:
         for alias in models.other_keys(rec.data):
             leads.setdefault(alias, rec.data["key"])
@@ -638,7 +638,7 @@ def check_product_parents(products: list, findings: list) -> None:
         if parent is None:
             continue
         if parent not in keys:
-            what = (f"is an alias or an earlier key; the key of that product is {leads[parent]!r}" if parent in leads
+            what = (f"is an alias, or a part of a product; the key of that product is {leads[parent]!r}" if parent in leads
                     else f"has no file products/{parent}.yaml; a parent is a product in TAXNMY")
             findings.append(Finding(rec.file, rec.line("parent", "key"), "TE1", f"parent {parent!r} {what}"))
             continue
