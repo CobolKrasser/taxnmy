@@ -17,18 +17,16 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - endress-plus-hauser/levelflex-fmp-2xx
-- name: Levelflex M / FMP 40
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  aliases:
-  - endress-plus-hauser/levelflex-m-fmp-40
 - name: Levelflex M / FMP 4x
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - endress-plus-hauser/levelflex-m-fmp-4x
+  - endress-plus-hauser/levelflex-m-fmp-40
+  alias_sources:
+  - alias: endress-plus-hauser/levelflex-m-fmp-40
+    source: https://bdih-download.endress.com/file/005056A5E3831EDBB8DDE74FEC03D13E/BA245FEN_0707.pdf
 - name: Levelflex M Int / FMP 4x I
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
