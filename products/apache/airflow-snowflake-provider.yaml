@@ -7,3 +7,6 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-81930
 aliases:
 - apache/airflow-providers-snowflake
+parent:
+  key: apache/airflow
+  source: https://www.cve.org/CVERecord?id=CVE-2026-81930

@@ -7,3 +7,6 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2025-69219
 aliases:
 - apache/airflow-providers-http
+parent:
+  key: apache/airflow
+  source: https://www.cve.org/CVERecord?id=CVE-2025-69219

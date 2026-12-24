@@ -7,3 +7,6 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-76186
 aliases:
 - apache/airflow-providers-keycloak
+parent:
+  key: apache/airflow
+  source: https://www.cve.org/CVERecord?id=CVE-2026-40948

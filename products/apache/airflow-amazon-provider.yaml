@@ -7,3 +7,6 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-42526
 aliases:
 - apache/airflow-providers-amazon
+parent:
+  key: apache/airflow
+  source: https://www.cve.org/CVERecord?id=CVE-2026-25604
