@@ -20,7 +20,6 @@ aliases:
 - oppo/k12-5g
 - oppo/k13-5g
 - oppo/k11x-5g
-- oppo/k12s-5g
 - oppo/k13-turbo-5g
 - oppo/k13-turbo-pro-5g
 models:
@@ -115,13 +114,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/k11x-5g
-- name: K12s 5G
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oppo/k12s-5g
 - name: K13 Turbo 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

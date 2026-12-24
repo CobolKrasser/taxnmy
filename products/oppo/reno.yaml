@@ -100,7 +100,6 @@ aliases:
 - oppo/reno10-pro-5g
 - oppo/reno10-pro-plus-5g
 - oppo/reno12-5g
-- oppo/reno15-5g
 - oppo/reno8-pro-5g
 models:
 - name: Reno (1st gen)
@@ -648,13 +647,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/reno12-5g
-- name: Reno15 5G
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - oppo/reno15-5g
 - name: Reno8 Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

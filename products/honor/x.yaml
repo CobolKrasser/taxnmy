@@ -28,7 +28,6 @@ aliases:
 - honor/x7a
 - honor/x7b
 - honor/x7c
-- honor/x7d
 - honor/x7e
 - honor/x8-5g
 - honor/x8a
@@ -158,13 +157,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/x7c
-- name: X7d
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - honor/x7d
 - name: X7e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

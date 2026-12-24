@@ -54,11 +54,9 @@ aliases:
 - tecno/camon-x
 - tecno/camon-slim-air
 - tecno/camon-19-pro-5g
-- tecno/camon-20-premier-5g
 - tecno/camon-20-pro-5g
 - tecno/camon-20s-pro-5g
 - tecno/camon-30-5g
-- tecno/camon-30-premier-5g
 - tecno/camon-30-pro-5g
 - tecno/camon-40-premier-5g
 - tecno/camon-slim-5g
@@ -380,13 +378,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/camon-19-pro-5g
-- name: CAMON 20 Premier 5G
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - tecno/camon-20-premier-5g
 - name: CAMON 20 Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -408,13 +399,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/camon-30-5g
-- name: CAMON 30 Premier 5G
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - tecno/camon-30-premier-5g
 - name: CAMON 30 Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

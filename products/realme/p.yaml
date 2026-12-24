@@ -22,7 +22,6 @@ aliases:
 - realme/p4-power-5g
 - realme/rmx5107
 - realme/p4-pro-5g
-- realme/p4s-5g
 models:
 - name: P3 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -105,10 +104,3 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/p4-pro-5g
-- name: P4s 5G
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - realme/p4s-5g
