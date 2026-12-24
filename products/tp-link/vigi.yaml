@@ -39,6 +39,9 @@ aliases:
 - tp-link/vigi-insight-s655i-series
 - tp-link/vigi-insight-s655i
 - tp-link/vigi-c340-w-2-x-series-c340-w-2-0-c340-w-2-20
+- tp-link/vigi-cx85-series-models-c385-c485
+- tp-link/vigi-cx85-series-c385-c485
+- tp-link/vigi-cx40-w-series-models-c340-w-c440-w-c540-w
 models:
 - name: VIGI C240 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-0629
@@ -72,12 +75,6 @@ models:
   aliases:
   - tp-link/vigi-c440-w-v2
   - tp-link/vigi-c440-w-2-0
-- name: VIGI C485 v1
-  source: https://www.cve.org/CVERecord?id=CVE-2026-1457
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-1457
-  aliases:
-  - tp-link/vigi-c485-v1
 - name: VIGI C540 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-0629
   versions:
@@ -159,3 +156,12 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0629
   aliases:
   - tp-link/vigi-c340-w-2-x-series-c340-w-2-0-c340-w-2-20
+- name: VIGI Cx85 Series Models C385, C485
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-cx85-series-models-c385-c485
+  - tp-link/vigi-cx85-series-c385-c485
+  - tp-link/vigi-c485-v1
+  second_source: https://www.cve.org/CVERecord?id=CVE-2026-1457

@@ -3,6 +3,7 @@ publisher: siemens
 name: SIMOTION D
 kind: device
 source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 identifiers:
@@ -17,6 +18,7 @@ aliases:
 - siemens/simotion-d435-2-dp-pn
 - siemens/simotion-d445-2-dp-pn
 - siemens/simotion-d455-2-dp-pn
+- siemens/simotion-d4xx
 models:
 - name: SIMOTION D410-2 DP
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
