@@ -7,12 +7,16 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2024-10302
 aliases: []
 parts:
-- name: WSO2 API Manager Publisher REST API V4
+- name: org.wso2.carbon.apimgt.rest.api.publisher.v1.common
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
+  aliases:
+  - wso2/api-manager-publisher-rest-api-v4
 - name: WSO2 Carbon API Management API
+  source: https://www.cve.org/CVERecord?id=CVE-2025-4760
+- name: org.wso2.carbon.apimgt.rest.api.common
   source: https://github.com/wso2/product-apim/blob/v4.5.0/api-control-plane/LICENSE.txt
-- name: WSO2 Carbon API Manager Rest API Common Functions
-  source: https://github.com/wso2/product-apim/blob/v4.5.0/api-control-plane/LICENSE.txt
+  aliases:
+  - wso2/carbon-api-manager-rest-api-common-functions
 - name: WSO2 Carbon Email Verification UI
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
 - name: WSO2 Carbon Event Publisher Core
@@ -23,36 +27,54 @@ parts:
   source: https://github.com/wso2/product-apim/blob/v4.5.0/api-control-plane/LICENSE.txt
 - name: WSO2 Carbon Governance
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
-- name: WSO2 Carbon Governance Generic Artifact User Interface
+- name: org.wso2.carbon.governance.generic.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
-- name: WSO2 Carbon Identity Management Endpoint Util
+  aliases:
+  - wso2/carbon-governance-generic-artifact-user-interface
+- name: org.wso2.carbon.identity.mgt.endpoint.util
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
-- name: WSO2 Carbon Identity Management UI1
+  aliases:
+  - wso2/carbon-identity-management-endpoint-util
+- name: org.wso2.carbon.identity.mgt.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
+  aliases:
+  - wso2/carbon-identity-management-ui1
 - name: WSO2 Carbon Identity Recovery Management
-  source: https://github.com/wso2/product-apim/blob/v4.5.0/api-control-plane/LICENSE.txt
-- name: WSO2 Carbon Logging Services
+  source: https://www.cve.org/CVERecord?id=CVE-2024-10302
+- name: org.wso2.carbon.logging.service
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
-- name: WSO2 Carbon New Data Sources UI
+  aliases:
+  - wso2/carbon-logging-services
+- name: org.wso2.carbon.ndatasource.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
+  aliases:
+  - wso2/carbon-new-data-sources-ui
 - name: WSO2 Carbon OAuth
-  source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8995
 - name: WSO2 Carbon Registry Indexing
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
 - name: WSO2 Carbon Registry Properties UI
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
 - name: WSO2 Carbon Registry Relations UI
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
-- name: WSO2 Carbon Secured HTTP Log4j2 Appender
+- name: org.wso2.carbon.logging.appender.http
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
-- name: WSO2 Carbon Security UI
+  aliases:
+  - wso2/carbon-secured-http-log4j2-appender
+- name: org.wso2.carbon.security.mgt.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
-- name: WSO2 Carbon Tasks Core
+  aliases:
+  - wso2/carbon-security-ui
+- name: org.wso2.carbon.ntask.core
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
+  aliases:
+  - wso2/carbon-tasks-core
 - name: Forgerock Key Manager Component
+  source: https://www.cve.org/CVERecord?id=CVE-2025-7043
+- name: org.wso2.carbon.identity.oauth2.grant.jwt
   source: https://github.com/wso2/product-apim/blob/v4.5.0/api-control-plane/LICENSE.txt
-- name: JWT Grant Type For OAuth2
-  source: https://github.com/wso2/product-apim/blob/v4.5.0/api-control-plane/LICENSE.txt
+  aliases:
+  - wso2/jwt-grant-type-for-oauth2
 - name: org.apache.ws.commons.axiom.wso2:axiom
   source: https://github.com/wso2/product-apim/blob/v4.5.0/api-control-plane/LICENSE.txt
 - name: org.wso2.carbon.apimgt:org.wso2.carbon.apimgt.impl
@@ -104,8 +126,12 @@ parts:
   aliases:
   - wso2/carbon-registry-resources-ui
 - name: Siddhi Extension Evaluate Scripts
-  source: https://github.com/wso2/product-apim/blob/v4.5.0/api-control-plane/LICENSE.txt
-- name: WSO2 Stratos SSO Redirector UI Component
+  source: https://www.cve.org/CVERecord?id=CVE-2025-5717
+- name: org.wso2.carbon.tenant.sso.redirector.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
-- name: WSO2 Stratos User Interface For Tenant CRUD Operations
+  aliases:
+  - wso2/stratos-sso-redirector-ui-component
+- name: org.wso2.carbon.tenant.mgt.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/api-control-plane/LICENSE.txt
+  aliases:
+  - wso2/stratos-user-interface-for-tenant-crud-operations

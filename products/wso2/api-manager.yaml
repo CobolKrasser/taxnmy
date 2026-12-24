@@ -7,16 +7,22 @@ versions:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases: []
 parts:
-- name: WSO2 API Manager Publisher REST API V4
+- name: org.wso2.carbon.apimgt.rest.api.publisher.v1.common
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
-- name: WSO2 Carbon API Gateway
+  aliases:
+  - wso2/api-manager-publisher-rest-api-v4
+- name: org.wso2.carbon.apimgt.gateway
   source: https://github.com/wso2/product-apim/blob/v4.5.0/all-in-one-apim/LICENSE.txt
+  aliases:
+  - wso2/carbon-api-gateway
 - name: WSO2 Carbon API Management API
-  source: https://github.com/wso2/product-apim/blob/v4.5.0/all-in-one-apim/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2025-4760
 - name: WSO2 Carbon API Manager Publisher REST API
-  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2026/WSO2-2025-4500.md
-- name: WSO2 Carbon API Manager Rest API Common Functions
+  source: https://www.cve.org/CVERecord?id=CVE-2025-12544
+- name: org.wso2.carbon.apimgt.rest.api.common
   source: https://github.com/wso2/product-apim/blob/v4.5.0/all-in-one-apim/LICENSE.txt
+  aliases:
+  - wso2/carbon-api-manager-rest-api-common-functions
 - name: WSO2 Carbon Email Verification UI
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
 - name: WSO2 Carbon Event Publisher Core
@@ -27,72 +33,98 @@ parts:
   source: https://github.com/wso2/product-apim/blob/v4.5.0/all-in-one-apim/LICENSE.txt
 - name: WSO2 Carbon Event Simulator UI
   source: https://github.com/wso2/product-apim/blob/v4.2.0/LICENSE.txt
-- name: WSO2 Carbon Execution Manager UI
+- name: org.wso2.carbon.event.template.manager.ui
   source: https://github.com/wso2/product-apim/blob/v4.2.0/LICENSE.txt
+  aliases:
+  - wso2/carbon-execution-manager-ui
 - name: WSO2 Carbon Governance
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
-- name: WSO2 Carbon Governance Custom Lifecycle Checklist UI
+- name: org.wso2.carbon.governance.custom.lifecycles.checklist.ui
   source: https://github.com/wso2/product-apim/blob/v4.2.0/LICENSE.txt
-- name: WSO2 Carbon Governance Generic Artifact User Interface
+  aliases:
+  - wso2/carbon-governance-custom-lifecycle-checklist-ui
+- name: org.wso2.carbon.governance.generic.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
-- name: WSO2 Carbon Governance Life Cycles User Interface
+  aliases:
+  - wso2/carbon-governance-generic-artifact-user-interface
+- name: org.wso2.carbon.governance.lcm.ui
   source: https://github.com/wso2/product-apim/blob/v4.2.0/LICENSE.txt
+  aliases:
+  - wso2/carbon-governance-life-cycles-user-interface
 - name: WSO2 Carbon Identity Application
   source: https://github.com/wso2/product-apim/blob/v4.4.0/LICENSE.txt
 - name: WSO2 Carbon Identity Application Authentication Endpoint(Utils)
-  source: https://github.com/wso2/product-apim/blob/v4.0.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-1440
 - name: WSO2 Carbon Identity Application Authentication Framework
   source: https://github.com/wso2/product-apim/blob/v4.0.0/LICENSE.txt
 - name: WSO2 Carbon Identity Core
   source: https://github.com/wso2/product-apim/blob/v4.4.0/LICENSE.txt
-- name: WSO2 Carbon Identity Management
+- name: org.wso2.carbon.identity.mgt
   source: https://github.com/wso2/product-apim/blob/v4.3.0/LICENSE.txt
-- name: WSO2 Carbon Identity Management Endpoint Util
+  aliases:
+  - wso2/carbon-identity-management
+- name: org.wso2.carbon.identity.mgt.endpoint.util
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
-- name: WSO2 Carbon Identity Management UI1
+  aliases:
+  - wso2/carbon-identity-management-endpoint-util
+- name: org.wso2.carbon.identity.mgt.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
+  aliases:
+  - wso2/carbon-identity-management-ui1
 - name: WSO2 Carbon Identity Oauth
   source: https://github.com/wso2/product-apim/blob/v4.4.0/LICENSE.txt
 - name: WSO2 Carbon Identity Recovery Management
-  source: https://github.com/wso2/product-apim/blob/v4.5.0/all-in-one-apim/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-10302
 - name: WSO2 Carbon Identity User Store Configuration
   source: https://github.com/wso2/product-apim/blob/v4.3.0/LICENSE.txt
 - name: WSO2 Carbon Identity User Store Configuration UI
   source: https://github.com/wso2/product-apim/blob/v4.3.0/LICENSE.txt
-- name: WSO2 Carbon Logging Services
+- name: org.wso2.carbon.logging.service
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
-- name: WSO2 Carbon New Data Sources UI
+  aliases:
+  - wso2/carbon-logging-services
+- name: org.wso2.carbon.ndatasource.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
+  aliases:
+  - wso2/carbon-new-data-sources-ui
 - name: WSO2 Carbon OAuth
-  source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8995
 - name: WSO2 Carbon Registry Indexing
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
 - name: WSO2 Carbon Registry Kernel
-  source: https://github.com/wso2/product-apim/blob/v4.3.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-2372
 - name: WSO2 Carbon Registry Properties UI
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
 - name: WSO2 Carbon Registry Relations UI
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
 - name: WSO2 Carbon Registry Search UI
   source: https://github.com/wso2/product-apim/blob/v4.2.0/LICENSE.txt
-- name: WSO2 Carbon Secured HTTP Log4j2 Appender
+- name: org.wso2.carbon.logging.appender.http
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
-- name: WSO2 Carbon Security UI
+  aliases:
+  - wso2/carbon-secured-http-log4j2-appender
+- name: org.wso2.carbon.security.mgt.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
+  aliases:
+  - wso2/carbon-security-ui
 - name: WSO2 Carbon Synapse Artifact Uploader BE
-  source: https://github.com/wso2/product-apim/blob/v4.3.0/LICENSE.txt
-- name: WSO2 Carbon Tasks Core
+  source: https://www.cve.org/CVERecord?id=CVE-2024-7074
+- name: org.wso2.carbon.ntask.core
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
+  aliases:
+  - wso2/carbon-tasks-core
 - name: WSO2 Carbon User Management UI
-  source: https://github.com/wso2/product-apim/blob/v4.3.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-5139
 - name: WSO2 Carbon User Manager Kernel
-  source: https://github.com/wso2/product-apim/blob/v3.2.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-2323
 - name: WSO2 Carborn Identity Handler
-  source: https://github.com/wso2/product-apim/blob/v4.3.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-7478
 - name: Forgerock Key Manager Component
+  source: https://www.cve.org/CVERecord?id=CVE-2025-7043
+- name: org.wso2.carbon.identity.oauth2.grant.jwt
   source: https://github.com/wso2/product-apim/blob/v4.5.0/all-in-one-apim/LICENSE.txt
-- name: JWT Grant Type For OAuth2
-  source: https://github.com/wso2/product-apim/blob/v4.5.0/all-in-one-apim/LICENSE.txt
+  aliases:
+  - wso2/jwt-grant-type-for-oauth2
 - name: org.apache.synapse:synapse-core
   source: https://github.com/wso2/product-apim/blob/v4.5.0/all-in-one-apim/LICENSE.txt
   aliases:
@@ -157,11 +189,17 @@ parts:
   source: https://github.com/wso2/product-apim/blob/v4.5.0/all-in-one-apim/LICENSE.txt
   aliases:
   - wso2/carbon-registry-resources-ui
-- name: SAML2 SSO Authenticator UI Bundle
+- name: org.wso2.carbon.identity.authenticator.saml2.sso.ui
   source: https://github.com/wso2/product-apim/blob/v4.4.0/LICENSE.txt
+  aliases:
+  - wso2/saml2-sso-authenticator-ui-bundle
 - name: Siddhi Extension Evaluate Scripts
-  source: https://github.com/wso2/product-apim/blob/v4.5.0/all-in-one-apim/LICENSE.txt
-- name: WSO2 Stratos SSO Redirector UI Component
+  source: https://www.cve.org/CVERecord?id=CVE-2025-5717
+- name: org.wso2.carbon.tenant.sso.redirector.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
-- name: WSO2 Stratos User Interface For Tenant CRUD Operations
+  aliases:
+  - wso2/stratos-sso-redirector-ui-component
+- name: org.wso2.carbon.tenant.mgt.ui
   source: https://github.com/wso2/product-apim/blob/v4.6.0/all-in-one-apim/LICENSE.txt
+  aliases:
+  - wso2/stratos-user-interface-for-tenant-crud-operations
