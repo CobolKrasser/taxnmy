@@ -13,6 +13,11 @@ aliases:
 - realme/p4x
 - realme/p4x-5g
 - realme/p4-5g
+- realme/p1-5g
+- realme/p2-pro-5g
+- realme/p3-5g
+- realme/narzo-70-5g
+- realme/14-5g
 models:
 - name: P3 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -50,3 +55,26 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/p4-5g
+- name: P1 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/p1-5g
+  - realme/narzo-70-5g
+- name: P2 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/p2-pro-5g
+- name: P3 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/p3-5g
+  - realme/14-5g

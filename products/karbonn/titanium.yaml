@@ -18,6 +18,7 @@ aliases:
 - karbonn/titanium-s5-plus
 - coolpad/karbonn-titanium-s5-plus
 - karbonn/karbonn-titanium-s5-plus
+- karbonn/titanium-vista-4g
 models:
 - name: Titanium Frames S7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -73,3 +74,10 @@ models:
   - karbonn/titanium-s5-plus
   - coolpad/karbonn-titanium-s5-plus
   - karbonn/karbonn-titanium-s5-plus
+- name: Titanium Vista 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/titanium-vista-4g

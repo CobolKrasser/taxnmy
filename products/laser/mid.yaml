@@ -25,6 +25,14 @@ aliases:
 - laser/mid-785
 - laser/mid-787
 - laser/mid-789
+- laser/mid-104gb-968
+- laser/mid-1089ips
+- laser/mid-1089ips-eea
+- laser/mid-1090ips
+- laser/mid-10a16b-404
+- laser/mid-790ips
+- laser/mid-7a15
+- laser/mid-899ips
 models:
 - name: MID_1085A100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -146,3 +154,53 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - laser/mid-789
+- name: MID-104GB-968
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-104gb-968
+- name: MID_1089IPS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-1089ips
+  - laser/mid-1089ips-eea
+- name: MID-1090IPS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-1090ips
+- name: MID-10A16B-404
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-10a16b-404
+- name: MID-790IPS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-790ips
+- name: MID_7A15
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-7a15
+- name: MID_899IPS
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - laser/mid-899ips

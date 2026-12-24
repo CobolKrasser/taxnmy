@@ -12,6 +12,7 @@ aliases:
 - x-tigi/joy7-tv
 - x-tigi/joy8-mate
 - x-tigi/joy7-max
+- x-tigi/joy8-lte
 models:
 - name: JOY10_Mate
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -48,3 +49,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - x-tigi/joy7-max
+- name: JOY8_LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/joy8-lte

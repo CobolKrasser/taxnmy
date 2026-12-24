@@ -10,6 +10,9 @@ aliases:
 - lenovo/xiaoxin-pad-plus
 - lenovo/xiaoxin-pad-pro
 - lenovo/xiaoxin-pad-pro-12-7
+- lenovo/tab-p11-5g
+- lenovo/tab-qt-k11-pro-5g
+- lenovo/tab-qt-k11-pro-wifi
 models:
 - name: XiaoXin Pad (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -23,6 +26,9 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/xiaoxin-pad-plus
+  - lenovo/tab-p11-5g
+  - lenovo/tab-qt-k11-pro-5g
+  - lenovo/tab-qt-k11-pro-wifi
 - name: XiaoXin Pad Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

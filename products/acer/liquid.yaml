@@ -15,6 +15,7 @@ aliases:
 - acer/liquid-mini
 - acer/e310
 - acer/liquid-t2
+- acer/liquid-zest
 models:
 - name: Liquid (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -59,3 +60,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/liquid-t2
+- name: Liquid Zest
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/liquid-zest

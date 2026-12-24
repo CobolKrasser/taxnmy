@@ -192,6 +192,7 @@ aliases:
 - motorola/moto-g-stylus-5g-2024
 - motorola-mobility/moto-g-stylus-5g-2024
 - motorola/moto-g-stylus-5g
+- motorola/moto-g-google-play-edition
 models:
 - name: Moto G (1st Gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -971,3 +972,10 @@ models:
     source: https://wiki.lineageos.org/devices/denver/
   aliases:
   - motorola/moto-g-stylus-5g
+- name: Moto G Google Play edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/moto-g-google-play-edition

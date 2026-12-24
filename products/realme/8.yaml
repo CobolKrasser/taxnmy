@@ -10,6 +10,8 @@ aliases:
 - realme/8i
 - realme/8pro
 - realme/8-pro
+- realme/8-5g
+- realme/narzo-30-5g
 models:
 - name: 8 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -31,3 +33,11 @@ models:
   aliases:
   - realme/8pro
   - realme/8-pro
+- name: 8 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/8-5g
+  - realme/narzo-30-5g

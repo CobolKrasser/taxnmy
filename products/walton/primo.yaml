@@ -105,6 +105,7 @@ aliases:
 - walton/primo-zx3
 - walton/primo-zx4
 - walton/primo-r5-plus
+- walton/primo-ef8-4g
 models:
 - name: PRIMO D10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -786,3 +787,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/primo-zx4
+- name: Primo EF8 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - walton/primo-ef8-4g

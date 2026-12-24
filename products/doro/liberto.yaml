@@ -13,6 +13,10 @@ aliases:
 - doro/liberto-825
 - doro/824
 - doro/825a
+- doro/liberto-822-8030
+- doro/8031
+- doro/822
+- doro/dsb0010
 models:
 - name: Liberto 810
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -44,3 +48,13 @@ models:
   - doro/liberto-825
   - doro/824
   - doro/825a
+- name: Liberto 822 / 8030
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doro/liberto-822-8030
+  - doro/8031
+  - doro/822
+  - doro/dsb0010

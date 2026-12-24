@@ -18,6 +18,7 @@ aliases:
 - logicom/l-ite452
 - logicom/l-ite502
 - logicom/l-ite552
+- logicom/l-ite-tab-870-lte
 models:
 - name: L-ITE 400M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -96,3 +97,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - logicom/l-ite552
+- name: L-ITE Tab 870 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - logicom/l-ite-tab-870-lte

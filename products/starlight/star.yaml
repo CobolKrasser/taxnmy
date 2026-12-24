@@ -10,6 +10,12 @@ aliases:
 - starlight/star-pro
 - starlight/star-two
 - starlight/star-x
+- starlight/star-mix
+- starlight/star-mix-2
+- starlight/star-phone-x
+- starlight/star-plus
+- starlight/star-plus7
+- starlight/starplus-7
 models:
 - name: STAR PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -32,3 +38,39 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - starlight/star-x
+- name: STAR_MIX
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - starlight/star-mix
+- name: Star_Mix_2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - starlight/star-mix-2
+- name: star_phone_x
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - starlight/star-phone-x
+- name: Star_Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - starlight/star-plus
+- name: Star-Plus7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - starlight/star-plus7
+  - starlight/starplus-7

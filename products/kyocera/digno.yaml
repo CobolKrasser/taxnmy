@@ -27,6 +27,7 @@ aliases:
 - kyocera/digno-w
 - kyocera/digno-wx
 - kyocera/digno-bx3-plus
+- kyocera/digno-tab2-5g
 models:
 - name: DIGNO BX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -162,3 +163,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/digno-wx
+- name: DIGNO Tab2 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kyocera/digno-tab2-5g

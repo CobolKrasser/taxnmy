@@ -12,6 +12,7 @@ aliases:
 - masstel/juno-q6
 - masstel/juno-q7
 - masstel/juno-s6
+- masstel/juno-q3
 models:
 - name: Juno Q5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -48,3 +49,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - masstel/juno-s6
+- name: Masstel_Juno_Q3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - masstel/juno-q3

@@ -102,6 +102,12 @@ aliases:
 - oppo/a95-5g
 - oppo/a96-5g
 - oppo/a98-5g
+- oppo/a17
+- oppo/a31
+- oppo/k13x-5g
+- oppo/a5-a5m
+- oppo/f31-5g
+- oppo/f35-5g
 models:
 - name: A11f
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -351,6 +357,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/a5m
+  - oppo/a5-a5m
 - name: A5x
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -547,6 +554,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/a6-pro-5g
+  - oppo/f31-5g
 - name: A6t Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -561,6 +569,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/a5i-pro-5g
+  - oppo/k13x-5g
 - name: A53s 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -610,6 +619,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/a7-pro-5g
+  - oppo/f35-5g
 - name: A3x 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -711,3 +721,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/a98-5g
+- name: A17
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/a17
+- name: A31
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/a31

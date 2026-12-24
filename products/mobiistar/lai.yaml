@@ -13,6 +13,7 @@ aliases:
 - mobiistar/lai-zumbo-s-2017
 - mobiistar/zumbo-s-2017
 - mobiistar/lai-zumbo-s-2017-lite
+- mobiistar/lai-z1-4g
 models:
 - name: LAI YUNA 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -50,3 +51,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobiistar/lai-zumbo-s-2017-lite
+- name: LAI Z1 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiistar/lai-z1-4g

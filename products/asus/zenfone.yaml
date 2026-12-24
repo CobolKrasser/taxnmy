@@ -66,6 +66,10 @@ aliases:
 - asus/zenfone-3-ze552kl
 - asus/zenfone-3-zoom-ze553kl
 - asus/zenfone-6-a600cg
+- asus/zenfone-7-7-pro-zs670ks-zs671ks
+- asus/zenfone-ar
+- asus/zenfone-v
+- asus/zenfone-v-live
 models:
 - name: Zenfone 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -463,3 +467,37 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-6-a600cg
+- name: ZenFone 7 / 7 Pro (ZS670KS/ZS671KS)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenfone-7-7-pro-zs670ks-zs671ks
+- name: ZenFone AR
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:asus:zenfone_ar
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:zenfone_ar&resultsPerPage=1
+  aliases:
+  - asus/zenfone-ar
+- name: ZenFone V
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenfone-v
+- name: ZenFone V Live
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:asus:zenfone_v_live
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:zenfone_v_live&resultsPerPage=1
+  aliases:
+  - asus/zenfone-v-live

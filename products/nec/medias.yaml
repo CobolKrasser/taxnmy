@@ -17,6 +17,7 @@ aliases:
 - nec/medias-pp-n-01d
 - nec/medias-w-n-05e
 - nec/medias-wp-n-06c
+- nec/medias-lte-n-04d
 models:
 - name: MEDIAS BR IS11N
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -88,3 +89,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - nec/medias-wp-n-06c
+- name: MEDIAS LTE N-04D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nec/medias-lte-n-04d

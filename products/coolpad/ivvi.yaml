@@ -9,6 +9,10 @@ versions:
 aliases:
 - coolpad/ivvi-i1-s
 - coolpad/ivvi-sk5-s
+- coolpad/ivvi-i3-01
+- coolpad/ivvi-i3p-02
+- coolpad/ivvi-sk5
+- coolpad/ivvi-v1m-s
 models:
 - name: ivvi i1-S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +28,31 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - coolpad/ivvi-sk5-s
+- name: ivvi i3-01
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - coolpad/ivvi-i3-01
+- name: ivvi i3P-02
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - coolpad/ivvi-i3p-02
+- name: ivvi SK5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - coolpad/ivvi-sk5
+- name: ivvi V1M-S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - coolpad/ivvi-v1m-s

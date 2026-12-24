@@ -9,6 +9,9 @@ versions:
 aliases:
 - umax/visionbook-10q-pro
 - umax/visionbook10q
+- umax/visionbook-p50-plus-lte
+- umax/visionbook-p55-lte-pro
+- umax/visionbook-p55-x2-lte
 models:
 - name: Visionbook_10Q_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +27,24 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - umax/visionbook10q
+- name: VisionBook P50 Plus LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umax/visionbook-p50-plus-lte
+- name: VisionBook_P55_LTE_Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umax/visionbook-p55-lte-pro
+- name: VisionBook P55 X2 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - umax/visionbook-p55-x2-lte

@@ -19,6 +19,8 @@ aliases:
 - azumi/a53
 - azumi/a57b
 - azumi/a57h
+- azumi/a4plus-ac11
+- azumi/a4-plus
 models:
 - name: A4 Go
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -104,3 +106,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - azumi/a57h
+- name: A4PLUS_AC11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - azumi/a4plus-ac11
+  - azumi/a4-plus

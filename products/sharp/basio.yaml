@@ -9,6 +9,7 @@ versions:
 aliases:
 - sharp/basio-active2
 - sharp/basio2-shv36
+- sharp/basio-active
 models:
 - name: BASIO active2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +25,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/basio2-shv36
+- name: BASIO active
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/basio-active

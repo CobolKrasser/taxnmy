@@ -14,6 +14,8 @@ aliases:
 - sigma-mobile/tab-a1035-basic
 - sigma-mobile/tab-a1035-max
 - sigma-mobile/tab-a1035-ultra
+- sigma-mobile/tab-a1015
+- sigma-mobile/tab-a1020
 models:
 - name: Tab_A1010_Neo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -64,3 +66,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sigma-mobile/tab-a1035-ultra
+- name: Tab A1015
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sigma-mobile/tab-a1015
+- name: Tab A1020
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sigma-mobile/tab-a1020

@@ -26,6 +26,7 @@ aliases:
 - ace-france/buzz-8-prime
 - ace-france/buzz-8-pro
 - ace-france/buzz-8-pro-plus
+- ace-france/buzz-neo-5g
 models:
 - name: BUZZ_1_Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -160,3 +161,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ace-france/buzz-8-pro-plus
+- name: buzz Neo 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ace-france/buzz-neo-5g

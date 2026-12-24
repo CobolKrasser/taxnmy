@@ -44,6 +44,9 @@ aliases:
 - htc/one-x9-dual-sim
 - htc/one-s-special-edition
 - htc/one-m8-eye-4g-lte
+- htc/one-e9-dual-sim
+- htc/one-e9s-dual-sim
+- htc/one-me-dual-sim
 models:
 - name: One (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -259,3 +262,24 @@ models:
     listed: https://wiki.lineageos.org/devices/m8d/
   aliases:
   - htc/one-m8-dual-sim
+- name: One E9 dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/one-e9-dual-sim
+- name: One E9s dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/one-e9s-dual-sim
+- name: One ME dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/one-me-dual-sim

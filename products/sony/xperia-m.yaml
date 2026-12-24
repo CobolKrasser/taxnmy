@@ -14,6 +14,7 @@ aliases:
 - sony/xperia-m4-aqua-dual
 - sony/xperia-m5-dual
 - sony/xperia-m2-aqua
+- sony/xperia-m-dual
 models:
 - name: Xperia M (1st gen)
   source: https://wiki.lineageos.org/devices/nicki/
@@ -57,3 +58,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-m2-aqua
+- name: Xperia M Dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-m-dual

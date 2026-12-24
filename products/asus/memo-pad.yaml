@@ -29,6 +29,9 @@ aliases:
 - asus/memo-pad-hd7-dual-sim-me175kg
 - asus/memo-pad-me103k
 - asus/memo-pad-smart-10
+- asus/memo-pad-7-lte-me375cl
+- asus/memo-pad-7-lte-me572cl
+- asus/memo-pad-7-lte-me7530cl
 models:
 - name: MeMO PAD (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -183,3 +186,24 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/memo-pad-smart-10
+- name: MeMO Pad 7 LTE (ME375CL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/memo-pad-7-lte-me375cl
+- name: MeMO Pad 7 LTE (ME572CL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/memo-pad-7-lte-me572cl
+- name: MeMO Pad 7 LTE (ME7530CL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/memo-pad-7-lte-me7530cl

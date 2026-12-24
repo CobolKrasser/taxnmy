@@ -34,6 +34,8 @@ aliases:
 - sky-devices/platinum-o-b1
 - sky-devices/platinum-p4
 - sky-devices/platinum-uno
+- sky-devices/platinum-view
+- sky-devices/platinum-view2
 models:
 - name: PLATINUM 4.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -218,3 +220,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-uno
+- name: PLATINUM VIEW
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sky-devices/platinum-view
+- name: Platinum View2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sky-devices/platinum-view2

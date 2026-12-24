@@ -10,6 +10,9 @@ aliases:
 - yezz/liv-1s
 - yezz/liv-3s
 - yezz/liv1
+- yezz/liv2lte
+- yezz/liv2-lte
+- yezz/liv3-lte
 models:
 - name: LIV 1S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -32,3 +35,18 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - yezz/liv1
+- name: LIV2LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - yezz/liv2lte
+  - yezz/liv2-lte
+- name: LIV3_LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - yezz/liv3-lte

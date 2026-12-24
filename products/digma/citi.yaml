@@ -24,6 +24,18 @@ aliases:
 - digma/citi-kids-80
 - digma/citi-kids-81-cs8233mg
 - digma/citi-octa-10-cs1219pl
+- digma/citi-13-x703-4g
+- digma/citi-1312c-4g
+- digma/citi-1508-4g-cs1114ml
+- digma/citi-1578-4g-cs1196ml
+- digma/citi-3000-4g-cs3001ml
+- digma/citi-7507-4g-cs7113pl
+- digma/cs7113pl
+- digma/citi-8443e-4g
+- digma/citi-8527-4g-cs8139ml
+- digma/citi-8542-4g-cs8152ml
+- digma/citi-kids
+- digma/citi-kids-cs7216mg
 models:
 - name: CITI 1532 3G CS1144MG
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -144,3 +156,75 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - digma/citi-octa-10-cs1219pl
+- name: CITI_13_X703_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/citi-13-x703-4g
+- name: CITI_1312C_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/citi-1312c-4g
+- name: CITI 1508 4G CS1114ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/citi-1508-4g-cs1114ml
+- name: CITI 1578 4G CS1196ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/citi-1578-4g-cs1196ml
+- name: CITI 3000 4G CS3001ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/citi-3000-4g-cs3001ml
+- name: CITI 7507 4G CS7113PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/citi-7507-4g-cs7113pl
+  - digma/cs7113pl
+- name: CITI_8443E_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/citi-8443e-4g
+- name: CITI 8527 4G CS8139ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/citi-8527-4g-cs8139ml
+- name: CITI 8542 4G CS8152ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/citi-8542-4g-cs8152ml
+- name: CITI_Kids
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/citi-kids
+  - digma/citi-kids-cs7216mg

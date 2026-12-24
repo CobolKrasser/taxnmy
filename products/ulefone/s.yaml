@@ -14,6 +14,8 @@ aliases:
 - ulefone/s8-pro
 - ulefone/s9-pro
 - ulefone/s1
+- ulefone/s11
+- ulefone/ulfone-s11
 models:
 - name: S10_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -64,3 +66,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/s1
+- name: Ulefone_S11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/s11
+  - ulefone/ulfone-s11

@@ -44,6 +44,14 @@ aliases:
 - blu/studio-xl-2
 - blu/studio-view-xl
 - blu/studio-x5-max
+- blu/studio-7-0-lte
+- blu/studio-c-8-plus-8-lte
+- blu/studio-g-max
+- blu/studio-g2
+- blu/studio-m-lte
+- blu/studio-m5-plus-lte
+- blu/studio-selfie-lte
+- blu/studio-xl-lte
 models:
 - name: Studio 5.5 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -307,3 +315,59 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/studio-x5-max
+- name: STUDIO 7.0 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/studio-7-0-lte
+- name: STUDIO C 8+8 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/studio-c-8-plus-8-lte
+- name: BLU_Studio_G_Max
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/studio-g-max
+- name: BLU_STUDIO_G2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/studio-g2
+- name: STUDIO M LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/studio-m-lte
+- name: Studio M5 Plus LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/studio-m5-plus-lte
+- name: Studio Selfie LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/studio-selfie-lte
+- name: STUDIO XL LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/studio-xl-lte

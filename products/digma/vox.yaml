@@ -11,6 +11,11 @@ aliases:
 - digma/vox-s508-3g
 - digma/vox-s509-3g
 - digma/vox-v40-3g-vt4055mg
+- digma/vox-e502-4g-vs5036pl
+- digma/vox-fire-4g-vs5037pl
+- digma/vox-flash-4g-vs5015ml
+- digma/vox-g501-4g-vs5033ml
+- digma/vox-s513-4g-vs5035ml
 models:
 - name: VOX G450 3G VS4001PG
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -40,3 +45,38 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - digma/vox-v40-3g-vt4055mg
+- name: VOX E502 4G VS5036PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/vox-e502-4g-vs5036pl
+- name: VOX FIRE 4G VS5037PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/vox-fire-4g-vs5037pl
+- name: VOX Flash 4G VS5015ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/vox-flash-4g-vs5015ml
+- name: VOX G501 4G VS5033ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/vox-g501-4g-vs5033ml
+- name: VOX S513 4G VS5035ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/vox-s513-4g-vs5035ml

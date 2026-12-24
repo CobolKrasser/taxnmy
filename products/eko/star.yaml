@@ -11,6 +11,7 @@ aliases:
 - eko/star-5-0-g50
 - eko/star-5-5-g55
 - eko/star-6-0-g65
+- eko/star-lte-g60
 models:
 - name: Star 4.0 G40
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -40,3 +41,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - eko/star-6-0-g65
+- name: Star LTE G60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - eko/star-lte-g60

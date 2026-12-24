@@ -49,6 +49,10 @@ aliases:
 - tecno/camon-isky
 - tecno/camon-isky2
 - tecno/camon-16-pro
+- tecno/camon-cx-air
+- tecno/camon-slim
+- tecno/camon-x
+- tecno/camon-slim-air
 models:
 - name: CAMON 11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -338,3 +342,25 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/camon-isky2
+- name: Camon CX Air
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/camon-cx-air
+- name: CAMON Slim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/camon-slim
+  - tecno/camon-slim-air
+- name: CAMON X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/camon-x

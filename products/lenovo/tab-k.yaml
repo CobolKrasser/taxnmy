@@ -27,6 +27,12 @@ aliases:
 - lenovo/tab-k11-plus-wifi-tb352fu
 - lenovo/tab-k11e
 - lenovo/tab-k8
+- lenovo/tab-k9-lenovo-tab-one
+- lenovo/tab-k9-tb305fu
+- lenovo/tab-k9-tb305xu
+- lenovo/tab-one-tb305fu
+- lenovo/tab-one-tb305xu
+- lenovo/tab-one-tb305fuxu
 models:
 - name: Tab K10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -84,3 +90,15 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/tab-k8
+- name: Tab K9 / Lenovo Tab One
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-k9-lenovo-tab-one
+  - lenovo/tab-k9-tb305fu
+  - lenovo/tab-k9-tb305xu
+  - lenovo/tab-one-tb305fu
+  - lenovo/tab-one-tb305xu
+  - lenovo/tab-one-tb305fuxu

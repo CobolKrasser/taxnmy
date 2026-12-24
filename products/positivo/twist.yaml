@@ -24,6 +24,9 @@ aliases:
 - positivo/twist-mini-2018
 - positivo/twist-se
 - positivo/twist-xl
+- positivo/twist-metal-32g
+- positivo/twist-tab
+- positivo/twist-tab-kids
 models:
 - name: Twist (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -149,3 +152,18 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/twist-xl
+- name: Twist Metal 32G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - positivo/twist-metal-32g
+- name: Twist Tab
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - positivo/twist-tab
+  - positivo/twist-tab-kids

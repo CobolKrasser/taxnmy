@@ -11,6 +11,9 @@ aliases:
 - honor/honor-play
 - honor/play9a
 - honor/play9c
+- honor/x5b
+- honor/x5b-plus
+- honor/x6c
 models:
 - name: Play (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -27,6 +30,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/play9a
+  - honor/x5b
+  - honor/x5b-plus
 - name: Play9C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -34,3 +39,4 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/play9c
+  - honor/x6c

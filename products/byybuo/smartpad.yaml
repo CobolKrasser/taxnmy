@@ -14,6 +14,10 @@ aliases:
 - byybuo/smartpad-k7-eu
 - byybuo/smartpad-t20
 - byybuo/smartpad-t20-eea
+- byybuo/smartpad-a10
+- byybuo/smartpad-a10-eu
+- byybuo/smartpad-t10
+- byybuo/smartpad-t10-eu
 models:
 - name: SmartPad_A10_L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -46,3 +50,19 @@ models:
   aliases:
   - byybuo/smartpad-t20
   - byybuo/smartpad-t20-eea
+- name: BYYBUO_SmartPad_A10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - byybuo/smartpad-a10
+  - byybuo/smartpad-a10-eu
+- name: BYYBUO_SmartPad_T10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - byybuo/smartpad-t10
+  - byybuo/smartpad-t10-eu

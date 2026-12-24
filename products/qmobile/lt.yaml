@@ -17,6 +17,7 @@ aliases:
 - qmobile/lt650
 - qmobile/lt680
 - qmobile/lt700
+- qmobile/lt900
 models:
 - name: LT500 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -88,3 +89,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/lt700
+- name: LT900
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/lt900

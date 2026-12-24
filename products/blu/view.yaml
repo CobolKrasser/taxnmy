@@ -10,6 +10,8 @@ aliases:
 - blu/view-1
 - blu/view-5
 - blu/view-5-pro
+- blu/view-pro-5g
+- blu/view-speed-ultra-5g
 models:
 - name: VIEW 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -32,3 +34,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/view-5-pro
+- name: VIEW PRO 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/view-pro-5g
+- name: View Speed Ultra 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/view-speed-ultra-5g

@@ -48,6 +48,22 @@ aliases:
 - huawei/y210-0200
 - huawei/y6
 - huawei/y7
+- huawei/y300
+- huawei/y320
+- huawei/y321
+- huawei/y330
+- huawei/y330-u01
+- huawei/y330-u11
+- huawei/y330-u15
+- huawei/y5
+- huawei/y516
+- huawei/y530
+- huawei/y535
+- huawei/y600
+- huawei/y610
+- huawei/y618
+- huawei/y560-l01
+- huawei/y560-l03
 models:
 - name: Y MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -339,3 +355,85 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y7
+- name: Y300
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y300
+- name: Y320
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y320
+- name: Y321
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y321
+- name: Y330
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y330
+  - huawei/y330-u01
+  - huawei/y330-u11
+  - huawei/y330-u15
+- name: Y5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y5
+  - huawei/y560-l01
+  - huawei/y560-l03
+- name: Y516-
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y516
+- name: Y530
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y530
+- name: Y535
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y535
+- name: Y600
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y600
+- name: Y610
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y610
+- name: Y618
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y618

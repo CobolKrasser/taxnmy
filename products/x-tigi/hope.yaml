@@ -16,6 +16,8 @@ aliases:
 - x-tigi/hope7-plus
 - x-tigi/hope7-pro
 - x-tigi/hope8-mate
+- x-tigi/hope7-lte
+- x-tigi/hope8-lte
 models:
 - name: Hope10_Mate
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -74,3 +76,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - x-tigi/hope8-mate
+- name: Hope7_LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/hope7-lte
+- name: Hope8_LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/hope8-lte

@@ -90,6 +90,22 @@ aliases:
 - prestigio/pmt5287-4g
 - prestigio/pmt5877c
 - prestigio/pmt7008-4g
+- prestigio/pmt3101-4g
+- prestigio/pmt3231-4g-d
+- prestigio/pmt3231-4g-d-eea
+- prestigio/pmt3231-4g-d-ru
+- prestigio/pmt3507-4g
+- prestigio/pmt3608-4g
+- prestigio/pmt5588-4g
+- prestigio/pmt5771-4g
+- prestigio/pmt3201-4g
+- prestigio/pmt3301-4g
+- prestigio/multipad-wize-3408-4g
+- prestigio/multipad-wize-3508-4g
+- prestigio/pmt5718-4g
+- prestigio/pmt7788-4g
+- prestigio/pmt5791-4g
+- prestigio/pmt7781-4g-d-cis
 models:
 - name: PMT1177_3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -570,3 +586,55 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - prestigio/pmt7008-4g
+- name: PMT3101_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt3101-4g
+  - prestigio/pmt3201-4g
+  - prestigio/pmt3301-4g
+- name: PMT3231_4G_D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt3231-4g-d
+  - prestigio/pmt3231-4g-d-eea
+  - prestigio/pmt3231-4g-d-ru
+- name: PMT3507_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt3507-4g
+- name: PMT3608_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt3608-4g
+  - prestigio/multipad-wize-3408-4g
+  - prestigio/multipad-wize-3508-4g
+- name: PMT5588_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt5588-4g
+  - prestigio/pmt5718-4g
+  - prestigio/pmt7788-4g
+- name: PMT5771_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt5771-4g
+  - prestigio/pmt5791-4g
+  - prestigio/pmt7781-4g-d-cis

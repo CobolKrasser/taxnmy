@@ -38,6 +38,7 @@ aliases:
 - general-mobile/gm5-plus
 - general-mobile/gm8-go
 - general-mobile/gm-26-5g
+- general-mobile/gm-phoenix-5g-d
 models:
 - name: GM 20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -232,3 +233,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-26-5g
+- name: GM Phoenix 5G d
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - general-mobile/gm-phoenix-5g-d

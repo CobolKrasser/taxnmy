@@ -27,8 +27,9 @@ Usage:
     python tools/models.py fills [--root ROOT]               the lookup of every fill tool, per earlier key
 
 PLAN is a CSV file with a semicolon and the header `key;product`: per loose product file the key of the
-product it becomes a model of. The name of the model is the name in the loose file. With the columns
-`product_key` and `product_name` instead of `product`, a product that has no file yet is made with that name, and
+product it becomes a model of. The name of the model is the name in the loose file. An optional column
+`publisher` names the publisher of the model; it is required where the loose file has another publisher than the
+product. With the columns `product_key` and `product_name` instead of `product`, a product that has no file yet is made with that name, and
 the sources of its models as its sources. A code at two or more models of one product goes to the product. Without --write the
 conversion is only counted. With --write the product files are rewritten and the loose files removed. The
 report gives, per product, the models and the number of identifiers, aliases and sources lost: always 0, or
@@ -212,22 +213,43 @@ def model_of(loose: dict) -> dict:
     return model
 
 
-def merge(product: dict, loose: list[dict]) -> dict:
-    """The product with the loose files as its models. Models it already has stay; an address it has is refused."""
+def brand_of(data: dict) -> str:
+    """The brand of a product: its `brand`, or its publisher where it carries none."""
+    return data.get("brand") or data["publisher"]
+
+
+def publisher_at_model(data: dict, product: dict, named: str | None) -> str | None:
+    """The `publisher` that the loose file `data` gets as a model of `product`, or None for none (TP5). A publisher
+    that is not that of the product never goes along by itself: the plan has to name (`named`) the publisher of
+    the model. The publisher of the product and the brand itself need no field."""
+    if not named:
+        if data["publisher"] != product["publisher"]:
+            raise ConvertError(f"{data['key']}: publisher {data['publisher']!r} is not that of {product['key']} "
+                               f"({product['publisher']!r}); name the publisher of the model in the plan")
+        return None
+    return None if named in (product["publisher"], brand_of(product)) else named
+
+
+def merge(product: dict, loose: list[dict], publishers: dict[str, str] | None = None) -> dict:
+    """The product with the loose files as its models. Models it already has stay; an address it has is refused, and
+    so is another kind or brand. `publishers` gives, per loose key, the publisher that the plan names."""
     out = dict(product)
     models = [dict(m) for m in product.get("models") or []]
     parts = {model_part(product["key"], m["name"]) for m in models}
     aliases = list(product.get("aliases") or [])
     for data in loose:
-        for field in SAME:
-            if data.get(field) != product.get(field):
-                raise ConvertError(f"{data['key']}: {field} {data.get(field)!r} is not that of {product['key']} "
-                                   f"({product.get(field)!r})")
+        for field, theirs, ours in (("kind", data.get("kind"), product.get("kind")),
+                                    ("brand", brand_of(data), brand_of(product))):
+            if theirs != ours:
+                raise ConvertError(f"{data['key']}: {field} {theirs!r} is not that of {product['key']} ({ours!r})")
+        publisher = publisher_at_model(data, product, (publishers or {}).get(data["key"]))
         own = model_part(product["key"], data["name"])
         if own in parts:
             raise ConvertError(f"{data['key']}: {product['key']}/{own} ({data['name']!r}) is already a model of {product['key']}")
         parts.add(own)
         model = model_of(data)
+        if publisher:
+            model["publisher"] = publisher
         models.append(model)
         aliases += [a for a in model["aliases"] if a not in aliases]
     if len(models) < 2:
@@ -383,11 +405,18 @@ def read_names(path: Path) -> dict[str, str]:
     return out
 
 
+def read_publishers(path: Path) -> dict[str, str]:
+    """loose key -> the publisher of the model (column `publisher`), where the plan gives one."""
+    with path.open(encoding="utf-8", newline="") as f:
+        return {row["key"].strip(): row["publisher"].strip() for row in csv.DictReader(f, delimiter=";")
+                if (row.get("publisher") or "").strip()}
+
+
 def convert(root: Path, plan: dict[str, list[str]], write: bool = False,
-            names: dict[str, str] | None = None) -> list[dict]:
+            names: dict[str, str] | None = None, publishers: dict[str, str] | None = None) -> list[dict]:
     """Convert per the plan; one report row per product. A product that has no file yet is made when `names`
-    gives its name. A product that names a loose file as its parent gets the key of the product that file goes to.
-    Nothing is written unless every product converts and loses nothing."""
+    gives its name. `publishers` gives the publisher of a model, per loose key. A product that names a loose
+    file as its parent gets the key of the product that file goes to. Nothing is written unless every product converts and loses nothing."""
     def read(key):
         path = root / "products" / f"{key}.yaml"
         if not path.is_file():
@@ -401,7 +430,7 @@ def convert(root: Path, plan: dict[str, list[str]], write: bool = False,
         product = new_product(key, names[key], loose) if made else read(key)
         if any(d["key"] == key for d in loose):
             raise ConvertError(f"{key}: a product is no model of itself")
-        after = merge(product, loose)
+        after = merge(product, loose, publishers)
         gone = lost([product, *loose], after)
         if any(gone.values()):
             raise ConvertError(f"{key}: the conversion would lose {gone}")
@@ -463,6 +492,10 @@ def make_variant(products: dict[str, dict], key: str, product: str, basis: str, 
     target = Variant.basis(dst, basis)
     if target is src["models"][i]:
         raise ConvertError(f"{key}: a model is no variant of itself")
+    theirs, ours = src["models"][i].get("publisher") or src["publisher"], target.get("publisher") or dst["publisher"]
+    if theirs != ours:
+        raise ConvertError(f"{key}: publisher {theirs!r} is not that of the model {target['name']!r} ({ours!r}); "
+                           "a variant has the publisher of its basis")
     model = src["models"].pop(i)
     if len(src["models"]) < 2:
         raise ConvertError(f"{product}: one model is no model; a product with one model has no `models`")
@@ -644,7 +677,8 @@ def main(argv: list[str]) -> int:
         print(f"{len(rows)} variants; pages at an alias: {sum(r['pages_at_alias'] for r in rows)}" + ("" if args.write else " (dry)"))
         return 0
     try:
-        rows = convert(root, read_plan(Path(args.plan)), args.write, read_names(Path(args.plan)))
+        rows = convert(root, read_plan(Path(args.plan)), args.write, read_names(Path(args.plan)),
+                       read_publishers(Path(args.plan)))
     except ConvertError as exc:
         print(f"not converted: {exc}", file=sys.stderr)
         return 1

@@ -14,6 +14,8 @@ aliases:
 - cubot/tab-60
 - cubot/tab-65
 - cubot/tab-70
+- cubot/tab-kingkong
+- cubot/tab-kingkong-2
 models:
 - name: TAB 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -64,3 +66,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cubot/tab-70
+- name: TAB KINGKONG
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/tab-kingkong
+- name: TAB KINGKONG 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/tab-kingkong-2

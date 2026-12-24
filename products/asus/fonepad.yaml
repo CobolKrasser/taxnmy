@@ -18,6 +18,8 @@ aliases:
 - asus/fonepad-8-fe380cxg
 - asus/fonepad-me371mg
 - asus/fonepad-note-6-me560cg
+- asus/fonepad-7-lte-fe375cl
+- asus/fonepad-7-lte-me372cl
 models:
 - name: Fonepad 7 (FE170CG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -96,3 +98,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/fonepad-note-6-me560cg
+- name: Fonepad 7 LTE (FE375CL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/fonepad-7-lte-fe375cl
+- name: Fonepad 7 LTE (ME372CL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/fonepad-7-lte-me372cl

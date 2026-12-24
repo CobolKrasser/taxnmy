@@ -22,6 +22,8 @@ aliases:
 - doogee/v20
 - doogee/v40
 - doogee/dk10
+- doogee/v-pad
+- doogee/v30
 models:
 - name: V20Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -116,3 +118,17 @@ models:
   aliases:
   - doogee/v40
   - doogee/dk10
+- name: V Pad
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/v-pad
+- name: V30
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/v30

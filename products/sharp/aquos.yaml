@@ -11,6 +11,18 @@ aliases:
 - sharp/aquos-sh-m02
 - sharp/aquos-sh-rm02
 - sharp/aquos-sh-m02-eva20
+- sharp/aquos-c10
+- sharp/aquos-compact-sh-02h
+- sharp/aquos-d10
+- sharp/aquos-ea
+- sharp/aquos-m1
+- sharp/aquos-mini-sh-m03
+- sharp/aquos-p1
+- sharp/aquos-s2
+- sharp/aquos-s3
+- sharp/aquos-u-shv35
+- sharp/aquos-u-shv37
+- sharp/c1
 models:
 - name: AQUOS SH-M01
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -46,3 +58,84 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-sh-m02-eva20
+- name: AQUOS C10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-c10
+- name: AQUOS Compact SH-02H
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-compact-sh-02h
+- name: AQUOS D10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-d10
+- name: AQUOS ea
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-ea
+- name: AQUOS M1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-m1
+  - sharp/c1
+- name: AQUOS mini SH-M03
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:sharp:aquos_mini_sh-m03
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sharp:aquos_mini_sh-m03&resultsPerPage=1
+  aliases:
+  - sharp/aquos-mini-sh-m03
+- name: AQUOS P1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-p1
+- name: AQUOS S2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-s2
+- name: AQUOS S3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-s3
+- name: AQUOS U SHV35
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-u-shv35
+- name: AQUOS U SHV37
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sharp/aquos-u-shv37

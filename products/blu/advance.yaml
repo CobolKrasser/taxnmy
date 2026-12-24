@@ -16,6 +16,7 @@ aliases:
 - blu/advance-a7
 - blu/advance-l4
 - blu/advance-l5
+- blu/advance-a5-lte
 models:
 - name: ADVANCE 4.0 L2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -80,3 +81,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/advance-l5
+- name: Advance A5 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/advance-a5-lte

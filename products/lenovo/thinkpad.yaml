@@ -379,6 +379,7 @@ aliases:
 - lenovo/x1-extreme-2nd-gen-type-20qv-20qw-laptop-thinkpad-bios
 - lenovo/thinkpad-x1-extreme-3rd-gen
 - lenovo/x1-extreme-3rd-gen-type-20tk-20tl-laptop-thinkpad-bios
+- lenovo/thinkpad-stack-projector
 models:
 - name: ThinkPad 11e Chromebook 3rd Gen
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -2502,3 +2503,10 @@ models:
   - lenovo/thinkpad-z13-gen-2
   - lenovo/thinkpad-z16-gen-2
   - lenovo/thinkpad-z13-gen-2-bios
+- name: Thinkpad Stack projector
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/thinkpad-stack-projector

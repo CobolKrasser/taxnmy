@@ -42,6 +42,9 @@ aliases:
 - poco/x3-nfc
 - xiaomi/poco-x3-nfc
 - poco/poco-x3-nfc
+- poco/x4-pro-5g
+- xiaomi/poco-x4-pro-5g
+- poco/poco-x4-pro-5g
 models:
 - name: X2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -139,3 +142,12 @@ models:
   - poco/x3-nfc
   - xiaomi/poco-x3-nfc
   - poco/poco-x3-nfc
+- name: X4 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/x4-pro-5g
+  - xiaomi/poco-x4-pro-5g
+  - poco/poco-x4-pro-5g

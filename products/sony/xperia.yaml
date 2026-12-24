@@ -51,6 +51,18 @@ aliases:
 - sony/xperia-zr
 - sony/c5503
 - sony/xperia-r1-plus
+- sony/xperia-j
+- sony/st26i
+- sony/xperia-j1-compact
+- sony/xperia-s
+- sony/lt26i
+- sony/xperia-tablet-s
+- sony/xperia-tablet-z
+- sony/sgp312
+- sony/xperia-tipo
+- sony/st21i
+- sony/xperia-u
+- sony/xperia-z4
 models:
 - name: Xperia 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -287,3 +299,66 @@ models:
   aliases:
   - sony/xperia-zr
   - sony/c5503
+- name: Xperia J
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-j
+  - sony/st26i
+- name: Xperia J1 Compact
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-j1-compact
+- name: Xperia S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-s
+  - sony/lt26i
+- name: Xperia Tablet S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-tablet-s
+- name: Xperia Tablet Z
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-tablet-z
+  - sony/sgp312
+- name: Xperia Tipo
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-tipo
+  - sony/st21i
+- name: Xperia U
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-u
+- name: Xperia Z4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:sony:xperia_z4
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sony:xperia_z4&resultsPerPage=1
+  aliases:
+  - sony/xperia-z4

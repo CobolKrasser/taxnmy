@@ -29,6 +29,10 @@ aliases:
 - honor/magic5-pro
 - honor/magic6-pro
 - honor/magic7-pro
+- honor/x9
+- honor/x9a-5g
+- honor/x9b-5g
+- honor/x9c
 models:
 - name: Magic (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -60,6 +64,7 @@ models:
   aliases:
   - honor/magic4-lite
   - honor/magic4-lite-5g
+  - honor/x9
 - name: Magic4 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -95,6 +100,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic7-lite
+  - honor/x9c
 - name: Magic8 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -130,6 +136,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic6-lite-5g
+  - honor/x9b-5g
 - name: Magic5 Lite 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -137,6 +144,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/magic5-lite-5g
+  - honor/x9a-5g
 - name: Magic5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

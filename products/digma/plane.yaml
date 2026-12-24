@@ -35,6 +35,26 @@ aliases:
 - digma/plane-8595-3g-ps8212pg
 - digma/plane-9634-3g-ps9146mg
 - digma/plane-9654m-3g-ps9167pg
+- digma/plane-1526-4g-ps1138ml
+- digma/plane-1541e-4g-ps1157ml
+- digma/plane-1551s-4g-ps1164ml
+- digma/plane-1553m-4g-ps1166ml
+- digma/plane-1559-4g-ps1173pl
+- digma/plane-1573n-4g
+- digma/plane-1715t-4g-pt1139pl
+- digma/plane-7006-4g-ps7041pl
+- digma/plane-7539e-4g-ps7155ml
+- digma/plane-7548s-4g-ps7160pl
+- digma/plane-7557-4g-ps7171pl
+- digma/plane-7563n-4g-ps7178ml
+- digma/plane-7574s-4g-ps7191pl
+- digma/plane-7580s-4g-ps7192pl
+- digma/plane-8021n-4g-ps8183ml
+- digma/plane-8540e-4g-ps8156ml
+- digma/plane-8549s-4g
+- digma/plane-8555m-4g-ps8168ml
+- digma/plane-8558-4g-ps8172pl
+- digma/plane-8580-4g-ps8199ml
 models:
 - name: Plane 1523 3G PS1135MG
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -226,3 +246,143 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - digma/plane-9654m-3g-ps9167pg
+- name: Plane 1526 4G PS1138ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-1526-4g-ps1138ml
+- name: Plane 1541E 4G PS1157ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-1541e-4g-ps1157ml
+- name: Plane 1551S 4G PS1164ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-1551s-4g-ps1164ml
+- name: Plane 1553M 4G PS1166ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-1553m-4g-ps1166ml
+- name: Plane 1559 4G PS1173PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-1559-4g-ps1173pl
+- name: Plane_1573N_4G/
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-1573n-4g
+- name: Plane 1715T 4G PT1139PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-1715t-4g-pt1139pl
+- name: Plane 7006 4G PS7041PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-7006-4g-ps7041pl
+- name: Plane 7539E 4G PS7155ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-7539e-4g-ps7155ml
+- name: Plane_7548S_4G_PS7160PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-7548s-4g-ps7160pl
+- name: Plane 7557 4G PS7171PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-7557-4g-ps7171pl
+- name: Plane 7563N 4G PS7178ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-7563n-4g-ps7178ml
+- name: Plane 7574S 4G PS7191PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-7574s-4g-ps7191pl
+- name: Plane 7580S 4G PS7192PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-7580s-4g-ps7192pl
+- name: Plane 8021N 4G PS8183ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-8021n-4g-ps8183ml
+- name: Plane 8540E 4G PS8156ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-8540e-4g-ps8156ml
+- name: Plane_8549S_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-8549s-4g
+- name: Plane 8555M 4G PS8168ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-8555m-4g-ps8168ml
+- name: Plane 8558 4G PS8172PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-8558-4g-ps8172pl
+- name: Plane 8580 4G PS8199ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/plane-8580-4g-ps8199ml

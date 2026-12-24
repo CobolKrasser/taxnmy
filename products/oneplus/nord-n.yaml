@@ -14,6 +14,7 @@ aliases:
 - oneplus/nord-n20-5g
 - oneplus/nord-n200
 - oneplus/nord-n200-5g
+- oneplus/nord-n30-se-5g
 models:
 - name: Nord N10
   source: https://wiki.lineageos.org/devices/billie/
@@ -43,3 +44,10 @@ models:
   aliases:
   - oneplus/nord-n200
   - oneplus/nord-n200-5g
+- name: Nord N30 SE 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oneplus/nord-n30-se-5g

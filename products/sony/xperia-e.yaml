@@ -12,6 +12,8 @@ aliases:
 - sony/xperia-e4
 - sony/xperia-e4g
 - sony/xperia-e5
+- sony/xperia-e-dual
+- sony/xperia-e1-dual
 models:
 - name: Xperia E (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -25,6 +27,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-e1
+  - sony/xperia-e1-dual
 - name: Xperia E3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -53,3 +56,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-e5
+- name: Xperia E dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-e-dual

@@ -9,6 +9,7 @@ versions:
 aliases:
 - innjoo/halo-5-3-g
 - innjoo/halo2-3g
+- innjoo/halo-4-lte
 models:
 - name: Halo 5 3 G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +25,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - innjoo/halo2-3g
+- name: Halo 4 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - innjoo/halo-4-lte

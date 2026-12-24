@@ -226,6 +226,11 @@ what it would lose and stops before it writes anything when that is more than 0.
 loose file as its parent gets the key of the product that file goes to. A loose file that carries parts
 or a parent of its own is refused: a model has neither. Without `--write` it only counts.
 
+A loose file of another kind or another brand than the product is refused; the brand is `brand`, or the
+publisher where there is no `brand`. A loose file with another publisher than the product is refused too,
+unless the plan names the publisher of the model in an optional column `publisher`. A name that is the
+publisher of the product or the brand itself gives no field; any other gives the model its `publisher`.
+
 A plan with the columns `product_key` and `product_name` makes a product that has no file yet: it
 takes the publisher, brand and kind of its models, as its sources the sources of its models (the
 most used first), and the versions most of its models have. A code stands once in a product (TK4):
@@ -237,8 +242,8 @@ plan of `key;product;basis` rows, where `basis` is the name of that other model,
 `into` for a basis in another product. The model leaves its product; its keys become aliases of the basis and of the product of the basis, and
 its codes go to the basis unless that product already carries them. Its pages go to a free page
 field of the basis. A page without a free field goes to the `alias_sources` of the basis, as a page of
-the key in the plan, and is reported. Other versions and another archive state are reported, not kept. A product that would keep one model is refused. Without `--write` it only
-reports.
+the key in the plan, and is reported. Other versions and another archive state are reported, not kept. A product that would keep one model is refused,
+and so is a variant with another publisher than its basis. Without `--write` it only reports.
 
 `python tools/models.py fills` runs, on the whole dataset, the lookup of every fill tool for every
 earlier key of a model and every key of a part, and lists per fill tool the keys a round would write again as a

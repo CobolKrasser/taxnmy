@@ -13,6 +13,9 @@ aliases:
 - kodak/smartway-m2
 - kodak/smartway-t1
 - kodak/smartway-t3
+- kodak/smartway-l1
+- kodak/smartway-t2
+- kodak/smartway-x2
 models:
 - name: SMARTWAY_F1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -56,3 +59,24 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kodak/smartway-t3
+- name: KODAK_SMARTWAY_L1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kodak/smartway-l1
+- name: KODAK_SMARTWAY_T2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kodak/smartway-t2
+- name: KODAK_SMARTWAY_X2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - kodak/smartway-x2

@@ -66,6 +66,8 @@ aliases:
 - vivo/x90-pro
 - vivo/x90-pro-plus
 - vivo/x80-lite-5g
+- vivo/x-flip
+- vivo/x-note
 models:
 - name: X100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -444,3 +446,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/x80-lite-5g
+- name: X Flip
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/x-flip
+- name: X Note
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/x-note

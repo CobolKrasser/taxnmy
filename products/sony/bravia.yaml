@@ -15,6 +15,15 @@ aliases:
 - sony/bravia-4k-ur1
 - sony/bravia-4k-ur2
 - sony/bravia-4k-ur3
+- sony/bravia-bf1-4k-a
+- sony/bravia-bf1
+- sony/bravia-ct1
+- sony/bravia-de1
+- sony/bravia-smart-stick
+- sony/bravia-tl
+- sony/bravia-vu
+- sony/bravia-vu2
+- sony/bravia-vu3
 models:
 - name: BRAVIA 2K GB ATV3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -66,3 +75,60 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/bravia-4k-ur3
+- name: BRAVIA_BF1_4K_A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/bravia-bf1-4k-a
+  - sony/bravia-bf1
+- name: BRAVIA_CT1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/bravia-ct1
+- name: BRAVIA DE1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/bravia-de1
+- name: BRAVIA Smart Stick
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/bravia-smart-stick
+- name: BRAVIA TL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/bravia-tl
+- name: BRAVIA_VU
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/bravia-vu
+- name: BRAVIA_VU2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/bravia-vu2
+- name: BRAVIA_VU3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/bravia-vu3

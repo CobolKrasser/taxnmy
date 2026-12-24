@@ -26,6 +26,9 @@ aliases:
 - zte/blade-v70-design
 - zte/blade-v70-max
 - zte/blade-v70-vita
+- nubia/v60
+- zte/nubia-v60
+- nubia/nubia-v60
 models:
 - name: V50 Vita
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -69,3 +72,12 @@ models:
   - zte/nubia-v70-max
   - nubia/nubia-v70-max
   - zte/blade-v70-max
+- name: V60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nubia/v60
+  - zte/nubia-v60
+  - nubia/nubia-v60

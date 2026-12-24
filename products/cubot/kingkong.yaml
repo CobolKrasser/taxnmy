@@ -22,6 +22,10 @@ aliases:
 - cubot/kingkong-dura
 - cubot/kingkong-e1
 - cubot/kingkong-5-pro
+- cubot/kingkong-star
+- cubot/kingkong-star-2
+- cubot/kingkong-x
+- cubot/kingkong-x-pro
 models:
 - name: KING_KONG_3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -122,3 +126,31 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cubot/kingkong-5-pro
+- name: KINGKONG STAR
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/kingkong-star
+- name: KINGKONG STAR 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/kingkong-star-2
+- name: KINGKONG X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/kingkong-x
+- name: KINGKONG X PRO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cubot/kingkong-x-pro

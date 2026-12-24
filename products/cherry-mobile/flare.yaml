@@ -84,6 +84,8 @@ aliases:
 - cherry-mobile/flare-s7-deluxe
 - cherry-mobile/flare-s8-lite
 - cherry-mobile/flare-s8-max
+- cherry-mobile/flare-tab
+- cherry-mobile/flare-tab-pro
 models:
 - name: Flare 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -621,3 +623,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cherry-mobile/flare-s8-max
+- name: Flare Tab
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-tab
+- name: Flare Tab Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/flare-tab-pro
