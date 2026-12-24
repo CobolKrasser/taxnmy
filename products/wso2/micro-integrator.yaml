@@ -6,3 +6,12 @@ source: https://www.cve.org/CVERecord?id=CVE-2023-6836
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2023-6836
 aliases: []
+parts:
+- name: org.apache.synapse:synapse-core
+  source: https://github.com/wso2/product-micro-integrator/blob/v4.4.0/LICENSE.txt
+  aliases:
+  - wso2/synapse
+- name: org.apache.synapse:synapse-extensions
+  source: https://github.com/wso2/product-micro-integrator/blob/v4.4.0/LICENSE.txt
+- name: org.apache.ws.commons.axiom.wso2:axiom
+  source: https://github.com/wso2/product-micro-integrator/blob/v4.2.0/distribution/src/LICENSE.txt

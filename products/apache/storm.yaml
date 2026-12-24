@@ -6,3 +6,6 @@ source: https://www.cve.org/CVERecord?id=CVE-2026-124495
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-124495
 aliases: []
+parts:
+- name: Apache Storm Prometheus Reporter
+  source: https://github.com/apache/storm/tree/master/external

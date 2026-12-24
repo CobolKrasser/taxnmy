@@ -8,6 +8,9 @@ versions:
 identifiers:
 - winget: Thales.SafeNetAuthenticationClient
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Thales/SafeNetAuthenticationClient
-aliases:
-- thales/safenet-authentication-client-service
-- thales/safenet-authentication-client-sis-token-engine
+aliases: []
+parts:
+- name: Safenet Authentication Client Service
+  source: https://www.cve.org/CVERecord?id=CVE-2026-112109
+- name: Safenet Authentication Client SIS token engine
+  source: https://www.cve.org/CVERecord?id=CVE-2026-94395

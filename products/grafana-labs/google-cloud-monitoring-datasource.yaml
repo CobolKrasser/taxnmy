@@ -1,0 +1,12 @@
+key: grafana-labs/google-cloud-monitoring-datasource
+publisher: grafana-labs
+name: Google Cloud Monitoring Datasource
+kind: software
+source: https://www.cve.org/CVERecord?id=CVE-2026-107365
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-107365
+aliases:
+- grafana-labs/built-in-google-cloud-monitoring-datasource
+parent:
+  key: grafana-labs/grafana
+  source: https://grafana.com/security/security-advisories/cve-2026-107365/

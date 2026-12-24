@@ -1,0 +1,46 @@
+key: wso2/identity-server-as-key-manager
+publisher: wso2
+name: Identity Server as Key Manager
+kind: software
+source: https://www.cve.org/CVERecord?id=CVE-2023-6837
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2023-6837
+aliases:
+- wso2/is-as-key-manager
+parts:
+- name: WSO2 Carbon Event Publisher Core
+  source: https://raw.githubusercontent.com/wso2/docs-security/HEAD/en/docs/security-announcements/security-advisories/2026/WSO2-2025-4897.md
+- name: WSO2 Carbon Identity Application Authentication Endpoint(Utils)
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2024/WSO2-2024-3171.md
+- name: WSO2 Carbon Identity Application Authentication Framework
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2022/WSO2-2021-1573.md
+- name: WSO2 Carbon Identity Recovery Management
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2026/WSO2-2024-3740.md
+- name: WSO2 Carbon OAuth
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2026/WSO2-2024-2753.md
+- name: WSO2 Carbon Policy Editor BE
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2024/WSO2-2024-3562.md
+- name: WSO2 Carbon Registry Kernel
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2025/WSO2-2024-3254.md
+- name: WSO2 Carbon User Management UI
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2025/WSO2-2024-3382.md
+- name: WSO2 Carbon User Manager Kernel
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2025/WSO2-2024-3217.md
+- name: WSO2 Carborn Identity Handler
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2025/WSO2-2024-3606.md
+- name: org.wso2.carbon.commons:org.wso2.carbon.application.upload
+  source: https://raw.githubusercontent.com/wso2/docs-security/HEAD/en/docs/security-announcements/security-advisories/2025/WSO2-2025-3961.md
+- name: org.wso2.carbon.identity.auth.rest:org.wso2.carbon.identity.auth.service
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2025/WSO2-2025-4585.md
+  aliases:
+  - wso2/org-wso2-carbon-identity-auth-service
+- name: org.wso2.carbon.mediation:org.wso2.carbon.localentry
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2025/WSO2-2025-4505.md
+- name: org.wso2.carbon:org.wso2.carbon.ui
+  source: https://raw.githubusercontent.com/wso2/docs-security/HEAD/en/docs/security-announcements/security-advisories/2025/WSO2-2025-4124.md
+  aliases:
+  - wso2/carbon-ui
+- name: org.wso2.carbon.registry:org.wso2.carbon.registry.resource.ui
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2025/WSO2-2025-4486.md
+  aliases:
+  - wso2/carbon-registry-resources-ui

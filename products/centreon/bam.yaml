@@ -1,0 +1,11 @@
+key: centreon/bam
+publisher: centreon
+name: BAM
+kind: software
+source: https://www.cve.org/CVERecord?id=CVE-2025-3767
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2025-3767
+aliases: []
+parent:
+  key: centreon/centreon
+  source: https://thewatch.centreon.com/latest-security-bulletins-64/cve-2024-46924-cve-2025-3767-centreon-bam-high-severity-4459

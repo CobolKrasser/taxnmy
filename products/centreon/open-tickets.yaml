@@ -1,0 +1,13 @@
+key: centreon/open-tickets
+publisher: centreon
+name: Open Tickets
+kind: software
+source: https://www.cve.org/CVERecord?id=CVE-2026-2750
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-2750
+aliases:
+- centreon/infra-monitoring-open-tickets
+- centreon/open-tickets-on-central-server
+parent:
+  key: centreon/centreon
+  source: https://docs.centreon.com/docs/alerts-notifications/ticketing-install/

@@ -5,6 +5,11 @@ kind: software
 source: https://www.cve.org/CVERecord?id=CVE-2023-49058
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2023-49058
-aliases:
-- sap/master-data-governance-material
-- sap/mdg-review-match-groups-application
+aliases: []
+parts:
+- name: SAP Master Data Governance Material
+  source: https://www.cve.org/CVERecord?id=CVE-2024-24741
+- name: Review Match Groups Application
+  source: https://www.cve.org/CVERecord?id=CVE-2026-44750
+  aliases:
+  - sap/mdg-review-match-groups-application

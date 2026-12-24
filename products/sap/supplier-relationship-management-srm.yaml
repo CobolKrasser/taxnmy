@@ -11,6 +11,12 @@ identifiers:
 aliases:
 - sap/sap-supplier-relationship-management-srm
 - sap/supplier-relationship-management
-- sap/supplier-relationship-management-live-auction-cockpit
-- sap/supplier-relationship-management-master-data-management-catalog
-- sap/supplier-relationship-management-sicf-handler-in-srm-catalog
+parts:
+- name: Live Auction Cockpit
+  source: https://www.cve.org/CVERecord?id=CVE-2025-30009
+  aliases:
+  - sap/supplier-relationship-management-live-auction-cockpit
+- name: SICF Handler in SRM Catalog
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0512
+  aliases:
+  - sap/supplier-relationship-management-sicf-handler-in-srm-catalog

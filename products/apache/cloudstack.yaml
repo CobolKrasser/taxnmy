@@ -9,3 +9,6 @@ identifiers:
 - cpe: cpe:2.3:a:apache:cloudstack
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases: []
+parts:
+- name: Apache CloudStack Quota plugin
+  source: https://cloudstack.apache.org/blog/security-release-advisory-4.18.2.4-4.19.1.2

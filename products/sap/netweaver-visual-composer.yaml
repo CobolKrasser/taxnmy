@@ -6,3 +6,8 @@ source: https://www.cve.org/CVERecord?id=CVE-2025-42977
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2025-42977
 aliases: []
+parts:
+- name: Visual Composer development server
+  source: https://www.cve.org/CVERecord?id=CVE-2025-31324
+  aliases:
+  - sap/netweaver-visual-composer-development-server

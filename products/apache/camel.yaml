@@ -18,3 +18,44 @@ identifiers:
   source: https://endoflife.date/apache-camel
 aliases:
 - the-apache-software-foundation/apache-camel
+parts:
+- name: Apache Camel Atmosphere Websocket
+  source: https://camel.apache.org/security/CVE-2026-55993.html
+- name: Apache Camel AWS2 SNS
+  source: https://camel.apache.org/security/CVE-2026-56140.html
+- name: Apache Camel CoAP
+  source: https://camel.apache.org/security/CVE-2026-40453.html
+- name: Apache Camel Dapr
+  source: https://camel.apache.org/security/CVE-2026-49086.html
+- name: Apache Camel DNS
+  source: https://camel.apache.org/security/CVE-2026-48205.html
+- name: Apache Camel Google PubSub
+  source: https://camel.apache.org/security/CVE-2026-40453.html
+- name: Apache Camel Iggy
+  source: https://camel.apache.org/security/CVE-2026-55994.html
+- name: Apache Camel JIRA
+  source: https://camel.apache.org/security/CVE-2026-48206.html
+- name: Apache Camel JMS
+  source: https://camel.apache.org/security/CVE-2026-40453.html
+- name: Apache Camel Keycloak
+  source: https://camel.apache.org/security/CVE-2026-53913.html
+- name: Apache Camel LevelDB
+  source: https://camel.apache.org/security/CVE-2026-25747.html
+- name: Apache Camel Lucene
+  source: https://camel.apache.org/security/CVE-2026-46585.html
+- name: Apache Camel Mail
+  source: https://camel.apache.org/security/CVE-2026-46584.html
+- name: Apache Camel Mina
+  source: https://camel.apache.org/security/CVE-2026-40473.html
+- name: Apache Camel Neo4j
+  source: https://camel.apache.org/security/CVE-2025-66169.html
+- name: Apache Camel Platform HTTP Main
+  source: https://camel.apache.org/security/CVE-2026-40022.html
+- name: Apache Camel PQC
+  source: https://camel.apache.org/security/CVE-2026-40048.html
+- name: Apache Camel Salesforce
+  source: https://camel.apache.org/security/CVE-2026-49099.html
+- name: Apache Camel Undertow
+  source: https://camel.apache.org/security/CVE-2026-56139.html
+- name: Apache Camel Vertx Websocket
+  source: https://camel.apache.org/security/CVE-2026-46726.html

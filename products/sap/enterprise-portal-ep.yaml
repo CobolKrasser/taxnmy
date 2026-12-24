@@ -11,7 +11,16 @@ identifiers:
 aliases:
 - sap/sap-enterprise-portal-ep
 - sap/netweaver-enterprise-portal
-- sap/netweaver-enterprise-portal-administration
-- sap/netweaver-enterprise-portal-federated-portal-network
-- sap/netweaver-enterprise-portal-kmc
-- sap/netweaver-enterprise-portal-obn-component
+parts:
+- name: KMC
+  source: https://www.cve.org/CVERecord?id=CVE-2024-47594
+  aliases:
+  - sap/netweaver-enterprise-portal-kmc
+- name: SAP NetWeaver Enterprise Portal Administration
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42964
+- name: SAP NetWeaver Enterprise Portal Federated Portal Network
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42980
+- name: OBN component
+  source: https://www.cve.org/CVERecord?id=CVE-2025-23194
+  aliases:
+  - sap/netweaver-enterprise-portal-obn-component

@@ -16,4 +16,6 @@ identifiers:
   source: https://endoflife.date/rust
 aliases:
 - the-rust-project-developers/rust
-- rust/std
+parts:
+- name: std
+  source: https://www.cve.org/CVERecord?id=CVE-2025-11233

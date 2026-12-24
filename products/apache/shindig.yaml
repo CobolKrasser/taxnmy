@@ -7,4 +7,6 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-66256
 aliases:
 - apache/shindig-common
-- apache/shindig-social-api
+parts:
+- name: Apache Shindig Social-Api
+  source: https://archive.apache.org/dist/shindig/2.5.2/

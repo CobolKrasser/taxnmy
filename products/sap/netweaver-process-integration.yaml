@@ -7,4 +7,12 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2024-28163
 aliases:
 - sap/netweaver-process-integration-support-web-pages
-- sap/process-integration-soap-adapter
+parts:
+- name: Process Integration Test Tool
+  source: https://learning.sap.com/courses/sap-java-process-integration/setting-up-the-pit-landscape_d8bb9a99-a178-4da4-af67-94d1bc83d9bc
+  aliases:
+  - sap/netweaver-as-java-process-integration-test-tool
+- name: SOAP Adapter
+  source: https://www.cve.org/CVERecord?id=CVE-2026-58234
+  aliases:
+  - sap/process-integration-soap-adapter

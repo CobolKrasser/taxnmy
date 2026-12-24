@@ -9,3 +9,6 @@ identifiers:
 - cpe: cpe:2.3:a:trellix:endpoint_security
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases: []
+parts:
+- name: Trellix Endpoint Security (ENS) Web Control
+  source: https://www.cve.org/CVERecord?id=CVE-2024-0310

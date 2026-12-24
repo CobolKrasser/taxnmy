@@ -6,5 +6,7 @@ source: https://www.cve.org/CVERecord?id=CVE-2024-49595
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2024-49595
 aliases:
-- dell/wyse-management-suite-repository
 - dell/wyse-management-suite-wms
+parts:
+- name: Wyse Management Suite Repository
+  source: https://www.cve.org/CVERecord?id=CVE-2024-49596
