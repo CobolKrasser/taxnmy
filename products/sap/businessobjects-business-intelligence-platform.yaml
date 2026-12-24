@@ -24,10 +24,11 @@ parts:
   source: https://www.cve.org/CVERecord?id=CVE-2025-23192
   aliases:
   - sap/businessobjects-business-intelligence-bi-workspace
-- name: SAP BusinessObjects Web Intelligence
+- name: Web Intelligence
   source: https://www.cve.org/CVERecord?id=CVE-2024-37179
   aliases:
   - sap/businessobjects-business-intelligence-platform-web-intelligence
+  - sap/businessobjects-web-intelligence
 - name: Central Management Console
   source: https://www.cve.org/CVERecord?id=CVE-2026-24325
   aliases:

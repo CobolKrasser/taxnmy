@@ -8,8 +8,6 @@ versions:
 aliases:
 - sap/netweaver-internet-graphics-service
 parts:
-- name: SAP BEx Web Java Runtime Export Web Service
-  source: https://www.cve.org/CVERecord?id=CVE-2024-42374
 - name: Internet Communication Manager
   source: https://www.cve.org/CVERecord?id=CVE-2024-22124
   aliases:
@@ -19,10 +17,6 @@ parts:
   aliases:
   - sap/netweaver-message-server
   - sap/netweaver-sap-message-server
-- name: remote service for Xcelsius
-  source: https://www.cve.org/CVERecord?id=CVE-2025-42874
-  aliases:
-  - sap/netweaver-remote-service-for-xcelsius
 - name: WSRM
   source: https://www.cve.org/CVERecord?id=CVE-2024-25644
   aliases:

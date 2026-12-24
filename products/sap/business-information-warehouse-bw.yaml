@@ -34,3 +34,9 @@ parts:
   source: https://www.cve.org/CVERecord?id=CVE-2026-27686
   aliases:
   - sap/business-warehouse-service-api
+- name: SAP BEx Web Java Runtime Export Web Service
+  source: https://www.cve.org/CVERecord?id=CVE-2024-42374
+- name: remote service for Xcelsius
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42874
+  aliases:
+  - sap/netweaver-remote-service-for-xcelsius
