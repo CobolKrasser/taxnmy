@@ -7,3 +7,6 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-32794
 aliases:
 - apache/airflow-provider-for-databricks
+parent:
+  key: apache/airflow
+  source: https://www.cve.org/CVERecord?id=CVE-2026-32794
