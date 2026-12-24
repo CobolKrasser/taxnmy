@@ -10,6 +10,7 @@ aliases:
 - nvidia/dgx-a100
 - nvidia/dgx-spark
 - nvidia/dgx-spark-tpm-fw
+- nvidia/dgx-spark-soc-fw
 models:
 - name: DGX A100
   source: https://www.cve.org/CVERecord?id=CVE-2023-31024
@@ -24,4 +25,11 @@ models:
   aliases:
   - nvidia/dgx-spark
   - nvidia/dgx-spark-tpm-fw
+  - nvidia/dgx-spark-soc-fw
   second_source: https://fwupd.org/lvfs/devices/com.nvidia.dgx.spark.tpm.firmware
+  identifiers:
+  - lvfs: b488217b-3895-4fc0-b1bf-ab7005a2d45a
+    source: https://fwupd.org/lvfs/devices/com.nvidia.dgx.spark.socfw.firmware
+  alias_sources:
+  - alias: nvidia/dgx-spark-soc-fw
+    source: https://fwupd.org/lvfs/devices/com.nvidia.dgx.spark.socfw.firmware

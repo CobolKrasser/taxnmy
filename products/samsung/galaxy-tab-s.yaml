@@ -68,6 +68,14 @@ aliases:
 - samsung/galaxy-tab-s12-ultra-5g
 - samsung/galaxy-tab-s12-plus-5g
 - samsung/galaxy-tab-s-10-5-lte
+- samsung/galaxy-tab-s7-plus-lte-5g
+- samsung/galaxy-tab-s7-plus-5g
+- samsung/galaxy-tab-s6-lite-lte
+- samsung/galaxy-tab-s5e-lte
+- samsung/galaxy-tab-s7-lte
+- samsung/galaxy-tab-s7-5g
+- samsung/galaxy-tab-s7-wi-fi
+- samsung/galaxy-tab-s2-9-7-wi-fi
 models:
 - name: Galaxy Tab S 10.5
   source: https://endoflife.date/samsung-galaxy-tab
@@ -151,6 +159,8 @@ models:
   aliases:
   - samsung/galaxy-tab-s2-9-7
   - samsung/galaxy-tabs2-9-7
+  - samsung/galaxy-tab-s2-9-7-wi-fi
+  second_source: https://wiki.lineageos.org/devices/gts210wifi/
 - name: Galaxy Tab S3 9.7
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
@@ -178,6 +188,8 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-s5e
+  - samsung/galaxy-tab-s5e-lte
+  second_source: https://wiki.lineageos.org/devices/gts4lv/
 - name: Galaxy Tab S6
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
@@ -202,6 +214,8 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-s6-lite-2020
+  - samsung/galaxy-tab-s6-lite-lte
+  second_source: https://wiki.lineageos.org/devices/gta4xl/
 - name: Galaxy Tab S6 Lite (2024)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
@@ -237,6 +251,17 @@ models:
   aliases:
   - samsung/galaxy-tab-s7
   - samsung/galaxy-tab-s7-plus
+  - samsung/galaxy-tab-s7-plus-lte-5g
+  - samsung/galaxy-tab-s7-plus-5g
+  - samsung/galaxy-tab-s7-lte
+  - samsung/galaxy-tab-s7-5g
+  - samsung/galaxy-tab-s7-wi-fi
+  second_source: https://wiki.lineageos.org/devices/gts7xl/
+  alias_sources:
+  - alias: samsung/galaxy-tab-s7-lte
+    source: https://wiki.lineageos.org/devices/gts7l/
+  - alias: samsung/galaxy-tab-s7-wi-fi
+    source: https://wiki.lineageos.org/devices/gts7lwifi/
 - name: Galaxy Tab S8
   source: https://endoflife.date/samsung-galaxy-tab
   versions:

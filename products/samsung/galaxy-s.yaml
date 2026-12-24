@@ -129,6 +129,13 @@ aliases:
 - samsung/galaxy-s-iii-sprint
 - samsung/galaxy-s-iii-neo-sony-camera
 - samsung/galaxy-s5-lte-a-g901f
+- samsung/galaxy-s5-lte-g900f-m-r4-r7-t-t3-v-w8
+- samsung/galaxy-s4-mini-international-lte
+- samsung/galaxy-s4-mini-international-dual-sim
+- samsung/galaxy-s5-lte-g9006v-8v
+- samsung/galaxy-s4-sch-i545
+- samsung/galaxy-s-iii-verizon
+- samsung/galaxy-s-iii-neo-dual-sim
 models:
 - name: Galaxy S (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -446,7 +453,11 @@ models:
   - samsung/galaxy-s4
   - samsung/galaxy-s4-duos
   - samsung/galaxy-s4-sgh-i337
+  - samsung/galaxy-s4-sch-i545
   second_source: https://wiki.lineageos.org/devices/jflteatt/
+  alias_sources:
+  - alias: samsung/galaxy-s4-sch-i545
+    source: https://wiki.lineageos.org/devices/jfltevzw/
 - name: Galaxy S4 Active
   source: https://wiki.lineageos.org/devices/jactivelte/
   versions:
@@ -465,7 +476,14 @@ models:
   aliases:
   - samsung/galaxy-s4-mini
   - samsung/galaxy-s4-mini-international-3g
+  - samsung/galaxy-s4-mini-international-lte
+  - samsung/galaxy-s4-mini-international-dual-sim
   second_source: https://wiki.lineageos.org/devices/serrano3gxx/
+  alias_sources:
+  - alias: samsung/galaxy-s4-mini-international-lte
+    source: https://wiki.lineageos.org/devices/serranoltexx/
+  - alias: samsung/galaxy-s4-mini-international-dual-sim
+    source: https://wiki.lineageos.org/devices/serranodsdd/
 - name: Galaxy S4 (SCH-R970, SPH-L720)
   source: https://wiki.lineageos.org/devices/jfltespr/
   versions:
@@ -496,7 +514,14 @@ models:
   - samsung/galaxy-s5-dual-sim
   - samsung/galaxy-s5-lte-duos-g900fd-md
   - samsung/galaxy-s5-sport
+  - samsung/galaxy-s5-lte-g900f-m-r4-r7-t-t3-v-w8
+  - samsung/galaxy-s5-lte-g9006v-8v
   second_source: https://wiki.lineageos.org/devices/klteduos/
+  alias_sources:
+  - alias: samsung/galaxy-s5-lte-g900f-m-r4-r7-t-t3-v-w8
+    source: https://wiki.lineageos.org/devices/klte/
+  - alias: samsung/galaxy-s5-lte-g9006v-8v
+    source: https://wiki.lineageos.org/devices/kltechn/
 - name: Galaxy S5 K Sport
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -791,7 +816,11 @@ models:
   aliases:
   - samsung/galaxy-s-iii-neo-samsung-camera
   - samsung/galaxy-s-iii-neo-sony-camera
+  - samsung/galaxy-s-iii-neo-dual-sim
   second_source: https://wiki.lineageos.org/devices/s3ve3gxx/
+  alias_sources:
+  - alias: samsung/galaxy-s-iii-neo-dual-sim
+    source: https://wiki.lineageos.org/devices/s3ve3gds/
 - name: Galaxy S5 Google Play Edition
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -815,7 +844,11 @@ models:
   aliases:
   - samsung/galaxy-s-iii-at-and-t
   - samsung/galaxy-s-iii-sprint
+  - samsung/galaxy-s-iii-verizon
   second_source: https://wiki.lineageos.org/devices/d2spr/
+  alias_sources:
+  - alias: samsung/galaxy-s-iii-verizon
+    source: https://wiki.lineageos.org/devices/d2vzw/
 - name: Galaxy S III (LTE / International)
   source: https://wiki.lineageos.org/devices/i9305/
   versions:

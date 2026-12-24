@@ -181,6 +181,10 @@ aliases:
 - redmi/note-9-pro-max
 - xiaomi/redmi-note-9-pro-max
 - redmi/redmi-note-9-pro-max
+- redmi/note-10-pro-max
+- xiaomi/redmi-note-10-pro-max-india
+- xiaomi/redmi-note-10-pro-max
+- redmi/redmi-note-10-pro-max
 models:
 - name: Note 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -211,6 +215,14 @@ models:
   - xiaomi/redmi-note-10-pro-india
   - xiaomi/redmi-note-10-pro
   - redmi/redmi-note-10-pro
+  - redmi/note-10-pro-max
+  - xiaomi/redmi-note-10-pro-max-india
+  - xiaomi/redmi-note-10-pro-max
+  - redmi/redmi-note-10-pro-max
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
+  alias_sources:
+  - alias: redmi/note-10-pro-max
+    source: https://wiki.lineageos.org/devices/sweet/variant3/
 - name: Note 10S
   source: https://wiki.lineageos.org/devices/rosemary/variant1/
   versions:

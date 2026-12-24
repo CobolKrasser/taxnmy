@@ -154,6 +154,7 @@ models:
   aliases:
   - vodafone/smart-v8
 - name: Smart III
+  publisher: alcatel
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -163,6 +164,7 @@ models:
   - alcatel/vodafone-smart-iii
   - vodafone/vodafone-smart-iii
 - name: Smart ultra 6
+  publisher: zte
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -172,6 +174,7 @@ models:
   - zte/vodafone-smart-ultra-6
   - vodafone/vodafone-smart-ultra-6
 - name: Smart X9
+  publisher: zte
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -8,3 +8,7 @@ versions:
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
 aliases:
 - siemens/blueplanet-gridsafe-110-tl3-s
+- siemens/blueplanet-gridsave-92-0-tl3-s
+alias_sources:
+- alias: siemens/blueplanet-gridsave-92-0-tl3-s
+  source: https://www.cve.org/CVERecord?id=CVE-2025-40946

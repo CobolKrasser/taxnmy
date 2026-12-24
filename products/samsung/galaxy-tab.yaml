@@ -53,6 +53,8 @@ aliases:
 - samsung/galaxy-tab-4-10-1-lte
 - samsung/galaxy-tab-2-10-1-gsm
 - samsung/galaxy-tab-2-7-0-gsm
+- samsung/galaxy-tab-2-10-1-wi-fi-wi-fi-plus-ir
+- samsung/galaxy-tab-2-7-0-wi-fi-wi-fi-plus-ir
 models:
 - name: Galaxy Tab (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -203,7 +205,11 @@ models:
   aliases:
   - samsung/galaxy-tab2-10-1
   - samsung/galaxy-tab-2-10-1-gsm
+  - samsung/galaxy-tab-2-10-1-wi-fi-wi-fi-plus-ir
   second_source: https://wiki.lineageos.org/devices/espresso3g/
+  alias_sources:
+  - alias: samsung/galaxy-tab-2-10-1-wi-fi-wi-fi-plus-ir
+    source: https://wiki.lineageos.org/devices/espressowifi/
 - name: Galaxy Tab2 7.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -212,7 +218,11 @@ models:
   aliases:
   - samsung/galaxy-tab2-7-0
   - samsung/galaxy-tab-2-7-0-gsm
+  - samsung/galaxy-tab-2-7-0-wi-fi-wi-fi-plus-ir
   second_source: https://wiki.lineageos.org/devices/espresso3g/variant1/
+  alias_sources:
+  - alias: samsung/galaxy-tab-2-7-0-wi-fi-wi-fi-plus-ir
+    source: https://wiki.lineageos.org/devices/espressowifi/variant1/
 - name: Galaxy Tab3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

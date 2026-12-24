@@ -47,6 +47,9 @@ aliases:
 - samsung/galaxy-note-3-lte-n9005-p
 - samsung/galaxy-note-2-lte
 - samsung/galaxy-note20-ultra-5g
+- samsung/galaxy-note-3-lte-n9008v
+- samsung/galaxy-note-8-0-gsm
+- samsung/galaxy-note-8-0-lte
 models:
 - name: Galaxy Note (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -123,7 +126,14 @@ models:
   aliases:
   - samsung/galaxy-note-8-0
   - samsung/galaxy-note-8-0-wi-fi
+  - samsung/galaxy-note-8-0-gsm
+  - samsung/galaxy-note-8-0-lte
   second_source: https://wiki.lineageos.org/devices/n5110/
+  alias_sources:
+  - alias: samsung/galaxy-note-8-0-gsm
+    source: https://wiki.lineageos.org/devices/n5100/
+  - alias: samsung/galaxy-note-8-0-lte
+    source: https://wiki.lineageos.org/devices/n5120/
 - name: Galaxy Note 9
   source: https://endoflife.date/samsung-mobile
   versions:
@@ -200,7 +210,11 @@ models:
   - samsung/galaxy-note3
   - samsung/galaxy-note3-duos
   - samsung/galaxy-note-3-lte-n9005-p
+  - samsung/galaxy-note-3-lte-n9008v
   second_source: https://wiki.lineageos.org/devices/hlte/
+  alias_sources:
+  - alias: samsung/galaxy-note-3-lte-n9008v
+    source: https://wiki.lineageos.org/devices/hltechn/
 - name: Galaxy Note4
   source: https://endoflife.date/samsung-mobile
   versions:
