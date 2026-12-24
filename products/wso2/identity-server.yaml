@@ -7,8 +7,10 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2023-6836
 aliases: []
 parts:
-- name: WSO2 Carbon Abstract OTP Authenticator
+- name: org.wso2.carbon.identity.auth.otp.core
   source: https://github.com/wso2/product-is/blob/v7.1.0/LICENSE.txt
+  aliases:
+  - wso2/carbon-abstract-otp-authenticator
 - name: WSO2 Carbon Event Publisher Core
   source: https://github.com/wso2/product-is/blob/v7.2.0/LICENSE.txt
 - name: WSO2 Carbon Identity API Server Configs V1
@@ -20,75 +22,101 @@ parts:
 - name: WSO2 Carbon Identity Application
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
 - name: WSO2 Carbon Identity Application Authentication Endpoint(Utils)
-  source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-1440
 - name: WSO2 Carbon Identity Application Authentication Framework
   source: https://github.com/wso2/product-is/blob/v5.11.0/LICENSE.txt
-- name: WSO2 Carbon Identity Client Attestation Met Data Mgt BE
+- name: org.wso2.carbon.identity.client.attestation.mgt
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
+  aliases:
+  - wso2/carbon-identity-client-attestation-met-data-mgt-be
 - name: WSO2 Carbon Identity Core
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
 - name: WSO2 Carbon Identity Entitlement UI
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
-- name: WSO2 Carbon Identity Management
+- name: org.wso2.carbon.identity.mgt
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
-- name: WSO2 Carbon Identity Management Endpoint Util
+  aliases:
+  - wso2/carbon-identity-management
+- name: org.wso2.carbon.identity.mgt.endpoint.util
   source: https://github.com/wso2/product-is/blob/v7.2.0/LICENSE.txt
-- name: WSO2 Carbon Identity Management UI1
+  aliases:
+  - wso2/carbon-identity-management-endpoint-util
+- name: org.wso2.carbon.identity.mgt.ui
   source: https://github.com/wso2/product-is/blob/v7.2.0/LICENSE.txt
+  aliases:
+  - wso2/carbon-identity-management-ui1
 - name: WSO2 Carbon Identity Oauth
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
 - name: WSO2 Carbon Identity Recovery Management
-  source: https://github.com/wso2/product-is/blob/v5.11.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-10302
 - name: WSO2 Carbon Identity User Store
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
 - name: WSO2 Carbon Identity User Store Configuration
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
 - name: WSO2 Carbon Identity User Store Configuration UI
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
-- name: WSO2 Carbon Logging Services
+- name: org.wso2.carbon.logging.service
   source: https://github.com/wso2/product-is/blob/v7.1.0/LICENSE.txt
+  aliases:
+  - wso2/carbon-logging-services
 - name: WSO2 Carbon MagicLink Authenticator Module
-  source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2025-10470
 - name: WSO2 Carbon OAuth
-  source: https://github.com/wso2/product-is/blob/v6.1.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8995
 - name: WSO2 Carbon Policy Editor BE
-  source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-7073
 - name: WSO2 Carbon Registry Indexing
   source: https://github.com/wso2/product-is/blob/v7.2.0/LICENSE.txt
 - name: WSO2 Carbon Registry Kernel
-  source: https://github.com/wso2/product-is/blob/v6.1.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-2372
 - name: WSO2 Carbon Registry Profiles UI
   source: https://github.com/wso2/product-is/blob/v7.2.0/LICENSE.txt
 - name: WSO2 Carbon Registry Properties UI
   source: https://github.com/wso2/product-is/blob/v7.2.0/LICENSE.txt
 - name: WSO2 Carbon Registry Search UI
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
-- name: WSO2 Carbon SCIM 2.0 Common Component
+- name: org.wso2.carbon.identity.scim2.common
   source: https://github.com/wso2/product-is/blob/v7.1.0/LICENSE.txt
-- name: WSO2 Carbon SCIM Common Component
+  aliases:
+  - wso2/carbon-scim-2-0-common-component
+- name: org.wso2.carbon.identity.scim.common
   source: https://github.com/wso2/product-is/blob/v7.1.0/LICENSE.txt
-- name: WSO2 Carbon Secured HTTP Log4j2 Appender
+  aliases:
+  - wso2/carbon-scim-common-component
+- name: org.wso2.carbon.logging.appender.http
   source: https://github.com/wso2/product-is/blob/v7.1.0/LICENSE.txt
-- name: WSO2 Carbon Security UI
+  aliases:
+  - wso2/carbon-secured-http-log4j2-appender
+- name: org.wso2.carbon.security.mgt.ui
   source: https://github.com/wso2/product-is/blob/v7.2.0/LICENSE.txt
+  aliases:
+  - wso2/carbon-security-ui
 - name: WSO2 Carbon User Management UI
-  source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-5139
 - name: WSO2 Carbon User Manager Kernel
-  source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-2323
 - name: WSO2 Carborn Identity Handler
-  source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2024-7478
 - name: Client Attestation Filter
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
 - name: Conditional Authentication User and Roles Related Functions
-  source: https://github.com/wso2/product-is/blob/v7.1.0/LICENSE.txt
-- name: Email OTP Authenticator
+  source: https://www.cve.org/CVERecord?id=CVE-2025-9973
+- name: org.wso2.carbon.identity.local.auth.emailotp
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
-- name: WSO2 Identity Server Keystore Rest API Commons
+  aliases:
+  - wso2/email-otp-authenticator
+- name: org.wso2.carbon.identity.api.server.keystore.management.common
   source: https://github.com/wso2/product-is/blob/v7.2.0/LICENSE.txt
-- name: WSO2 Identity Server Keystore Rest API V1
+  aliases:
+  - wso2/identity-server-keystore-rest-api-commons
+- name: org.wso2.carbon.identity.api.server.keystore.management.v1
   source: https://github.com/wso2/product-is/blob/v7.2.0/LICENSE.txt
-- name: JWT Grant Type For OAuth2
+  aliases:
+  - wso2/identity-server-keystore-rest-api-v1
+- name: org.wso2.carbon.identity.oauth2.grant.jwt
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
+  aliases:
+  - wso2/jwt-grant-type-for-oauth2
 - name: org.apache.ws.commons.axiom.wso2:axiom
   source: https://github.com/wso2/product-is/blob/v7.1.0/LICENSE.txt
 - name: org.wso2.carbon.commons:org.wso2.carbon.application.upload
@@ -125,11 +153,17 @@ parts:
   source: https://github.com/wso2/product-is/blob/v7.1.0/LICENSE.txt
   aliases:
   - wso2/carbon-registry-resources-ui
-- name: SAML2 SSO Authenticator UI Bundle
+- name: org.wso2.carbon.identity.authenticator.saml2.sso.ui
   source: https://github.com/wso2/product-is/blob/v7.0.0/LICENSE.txt
-- name: WSO2 Stratos SSO Redirector UI Component
+  aliases:
+  - wso2/saml2-sso-authenticator-ui-bundle
+- name: org.wso2.carbon.tenant.sso.redirector.ui
   source: https://github.com/wso2/product-is/blob/v7.2.0/LICENSE.txt
-- name: WSO2 Stratos User Interface For Tenant CRUD Operations
+  aliases:
+  - wso2/stratos-sso-redirector-ui-component
+- name: org.wso2.carbon.tenant.mgt.ui
   source: https://github.com/wso2/product-is/blob/v7.2.0/LICENSE.txt
+  aliases:
+  - wso2/stratos-user-interface-for-tenant-crud-operations
 - name: Token Exchange Grant Type For OAuth
-  source: https://github.com/wso2/product-is/blob/v7.1.0/LICENSE.txt
+  source: https://www.cve.org/CVERecord?id=CVE-2025-11850
