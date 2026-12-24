@@ -3,8 +3,13 @@ publisher: cisco
 name: Secure Firewall Threat Defense
 kind: operating-system
 source: https://www.cisco.com/c/en/us/support/security/firepower-ngfw/series.html
+second_source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 versions:
   source: https://www.cisco.com/c/en/us/support/security/firepower-ngfw/products-release-notes-list.html
 aliases:
 - cisco/cisco-secure-firewall-threat-defense
 - cisco/secure-firewall-threat-defense-ftd-software
+- cisco/firepower-threat-defense
+- cisco/cisco-firepower-threat-defense
+- cisco/firepower-threat-defense-software
+- cisco/cisco-firepower-threat-defense-software

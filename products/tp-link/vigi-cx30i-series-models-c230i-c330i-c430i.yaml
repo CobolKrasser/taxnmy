@@ -8,3 +8,16 @@ versions:
 aliases:
 - tp-link/vigi-cx30i-1-0-series-c230i-1-0-c330i-1-0-c430i-1-0
 - tp-link/vigi-cx30i-1-20-series-c230i-1-20-c330i-1-20-c430i-1-20
+models:
+- name: VIGI Cx30I (1.0)
+  source: https://www.tp-link.com/us/support/faq/4906/
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  aliases:
+  - tp-link/vigi-cx30i-1-0-series-c230i-1-0-c330i-1-0-c430i-1-0
+- name: VIGI Cx30I (1.20)
+  source: https://www.tp-link.com/us/support/faq/4906/
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-0629
+  aliases:
+  - tp-link/vigi-cx30i-1-20-series-c230i-1-20-c330i-1-20-c430i-1-20
