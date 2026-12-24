@@ -7,5 +7,7 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2024-8885
 aliases:
 - sophos/intercept-x-for-windows
-- sophos/intercept-x-for-windows-core-agent
 - sophos/intercept-x-for-windows-installer
+parts:
+- name: Sophos Intercept X for Windows Core Agent
+  source: https://www.sophos.com/en-us/security-advisories/sophos-sa-20250717-cix-lpe

@@ -5,5 +5,11 @@ kind: software
 source: https://www.cve.org/CVERecord?id=CVE-2024-39597
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2024-39597
-aliases:
-- sap/commerce-swagger-ui
+aliases: []
+parts:
+- name: SAP Commerce Backoffice
+  source: https://www.cve.org/CVERecord?id=CVE-2024-41735
+- name: Swagger UI
+  source: https://www.cve.org/CVERecord?id=CVE-2025-27434
+  aliases:
+  - sap/commerce-swagger-ui

@@ -13,4 +13,6 @@ aliases:
 - nvidia/vgpu-software
 - nvidia/vgpu-software-and-cloud-gaming
 - nvidia/vgpu-software-cloud-gaming
-- nvidia/virtual-gpu-manager
+parts:
+- name: Virtual GPU Manager
+  source: https://raw.githubusercontent.com/NVIDIA/product-security/main/2025/5703/5703.md

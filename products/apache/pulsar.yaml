@@ -10,3 +10,8 @@ identifiers:
   source: https://github.com/endoflife-date/endoflife.date/blob/master/products/apache-pulsar.md
 aliases:
 - the-apache-software-foundation/apache-pulsar
+parts:
+- name: Apache Pulsar IO Kafka Connect Adaptor
+  source: https://pulsar.apache.org/security/CVE-2025-30677/
+- name: Apache Pulsar IO Kafka Connector
+  source: https://pulsar.apache.org/security/CVE-2025-30677/

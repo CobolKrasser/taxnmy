@@ -1,0 +1,11 @@
+key: wso2/totp-authenticator
+publisher: wso2
+name: TOTP Authenticator
+kind: software
+source: https://www.cve.org/CVERecord?id=CVE-2025-9804
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2025-9804
+aliases: []
+parent:
+  key: wso2/identity-server
+  source: https://github.com/wso2-extensions/identity-outbound-auth-totp/releases

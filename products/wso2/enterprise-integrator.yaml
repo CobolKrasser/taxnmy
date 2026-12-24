@@ -6,3 +6,100 @@ source: https://www.cve.org/CVERecord?id=CVE-2023-6836
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2023-6836
 aliases: []
+parts:
+- name: BPS profile
+  source: https://wso2docs.atlassian.net/wiki/spaces/EI660/pages/6520843/About+this+Release
+- name: WSO2 Carbon Command Mediator UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Component Andes Event UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Component Andes UI1
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Endpoint Editor UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Eventing UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon HL7 Business Messaging Store UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon HumanTask UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Identity User Store Configuration
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Identity User Store Configuration UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon New Data Sources UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Publish Event Mediator Configuration UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Registry Indexing
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Registry Kernel
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Registry Properties UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Registry Relations UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Registry Search UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Rest API Admin UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Rule Mediator UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Security UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Sequence Editor UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Synapse Artifact Uploader BE
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Task UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Tasks Core
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Template Editor UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon Throttle Mediator UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon User Management UI
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Carbon User Manager Kernel
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.apache.synapse:synapse-core
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+  aliases:
+  - wso2/synapse
+- name: org.apache.synapse:synapse-extensions
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.apache.ws.commons.axiom.wso2:axiom
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.jaggeryjs:org.jaggeryjs.jaggery.app.mgt
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.wso2.carbon.commons:org.wso2.carbon.application.upload
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.wso2.carbon.deployment:org.wso2.carbon.module.mgt
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.wso2.carbon.deployment:org.wso2.carbon.webapp.mgt
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.wso2.carbon.event-processing:org.wso2.carbon.event.simulator.core
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.wso2.carbon.mediation:org.wso2.carbon.localentry
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.wso2.carbon.mediation:org.wso2.carbon.mediation.library
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.wso2.carbon:org.wso2.carbon.base
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.wso2.carbon:org.wso2.carbon.server.admin
+  source: https://github.com/wso2/product-ei/blob/v6.3.0/distribution/LICENSE.txt
+- name: org.wso2.carbon:org.wso2.carbon.ui
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+  aliases:
+  - wso2/carbon-ui
+- name: org.wso2.carbon:org.wso2.carbon.utils
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: org.wso2.carbon.registry:org.wso2.carbon.registry.resource.ui
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+  aliases:
+  - wso2/carbon-registry-resources-ui
+- name: WSO2 Stratos SSO Redirector UI Component
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt
+- name: WSO2 Stratos User Interface For Tenant CRUD Operations
+  source: https://github.com/wso2/product-ei/blob/v6.6.0/distribution/LICENSE.txt

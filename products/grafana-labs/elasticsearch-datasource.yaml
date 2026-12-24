@@ -1,0 +1,11 @@
+key: grafana-labs/elasticsearch-datasource
+publisher: grafana-labs
+name: Elasticsearch Datasource
+kind: software
+source: https://www.cve.org/CVERecord?id=CVE-2026-106475
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-106475
+aliases: []
+parent:
+  key: grafana-labs/grafana
+  source: https://grafana.com/security/security-advisories/cve-2026-106475/

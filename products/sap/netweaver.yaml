@@ -6,20 +6,24 @@ source: https://www.cve.org/CVERecord?id=CVE-2024-27898
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2024-27898
 aliases:
-- sap/netweaver-abap-class-builder
-- sap/netweaver-abap-keyword-documentation
-- sap/netweaver-feedback-notification
-- sap/netweaver-internet-communication-framework
-- sap/netweaver-internet-communication-manager
 - sap/netweaver-internet-graphics-service
-- sap/netweaver-jms-service
-- sap/netweaver-message-server
-- sap/netweaver-remote-service-for-xcelsius
-- sap/netweaver-rfc-enabled-function-module
-- sap/netweaver-rmi-p4
-- sap/netweaver-sap-gui-for-java
-- sap/netweaver-sap-message-server
-- sap/netweaver-service-data-download
-- sap/netweaver-visual-composer-development-server
-- sap/netweaver-wsrm
-- sap/netweaver-xml-data-archiving-service
+parts:
+- name: SAP BEx Web Java Runtime Export Web Service
+  source: https://www.cve.org/CVERecord?id=CVE-2024-42374
+- name: Internet Communication Manager
+  source: https://www.cve.org/CVERecord?id=CVE-2024-22124
+  aliases:
+  - sap/netweaver-internet-communication-manager
+- name: Message Server
+  source: https://www.cve.org/CVERecord?id=CVE-2026-58240
+  aliases:
+  - sap/netweaver-message-server
+  - sap/netweaver-sap-message-server
+- name: remote service for Xcelsius
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42874
+  aliases:
+  - sap/netweaver-remote-service-for-xcelsius
+- name: WSRM
+  source: https://www.cve.org/CVERecord?id=CVE-2024-25644
+  aliases:
+  - sap/netweaver-wsrm

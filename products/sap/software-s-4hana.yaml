@@ -7,41 +7,103 @@ versions:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - sap/sap-software-s-4hana
-- sap/fiori-app-f4044-manage-work-center-groups
-- sap/fiori-app-intercompany-balance-reconciliation
-- sap/fiori-app-manage-payment-blocks
-- sap/fiori-app-manage-service-entry-sheets-lean-services
 - sap/s-4hana
-- sap/s-4hana-backend-odata-service-manage-reference-structures
 - sap/s-4hana-bank-account-application
 - sap/s-4hana-bank-communication-management
 - sap/s-4hana-document-service-handler-for-dps
 - sap/s-4hana-draft-operation
 - sap/s-4hana-enterprise-event-enablement
 - sap/s-4hana-finance-for-advanced-payment-management
-- sap/s-4hana-frontend-odata-service-manage-reference-structures
 - sap/s-4hana-intercompany-matching-and-reconciliation
-- sap/s-4hana-landscape-sap-e-recruiting-bsp
 - sap/s-4hana-linear-asset-management-rap-business-object
 - sap/s-4hana-manage-bank-chains-app
 - sap/s-4hana-manage-bank-statements
 - sap/s-4hana-manage-central-purchase-contract-application
 - sap/s-4hana-manage-incoming-payment-files
-- sap/s-4hana-manage-payment-media
 - sap/s-4hana-manage-processing-rules-for-bank-statement
 - sap/s-4hana-manage-processing-rules-for-bank-statements
-- sap/s-4hana-manage-purchasing-info-records
 - sap/s-4hana-manage-substitution-validation-rules
 - sap/s-4hana-manage-supply-protection
-- sap/s-4hana-odata-service-manage-reference-equipment
-- sap/s-4hana-odata-service-manage-technical-object-structures
 - sap/s-4hana-private-cloud
 - sap/s-4hana-private-cloud-and-on-premise
-- sap/s-4hana-private-cloud-and-on-premise-financials-general-ledger
 - sap/s-4hana-private-cloud-or-on-premise
 - sap/s-4hana-rbd
 - sap/s-4hana-sap-enterprise-search-for-abap
 - sap/s-4hana-supplier-invoice
-- sap/s4-hana-odata-meta-data-property
-- sap/s4core-entity
-- sap/s4core-manage-journal-entries
+parts:
+- name: Backend OData Service (Manage Reference Structures)
+  source: https://www.cve.org/CVERecord?id=CVE-2026-27678
+  aliases:
+  - sap/s-4hana-backend-odata-service-manage-reference-structures
+- name: SAP Document Builder
+  source: https://www.cve.org/CVERecord?id=CVE-2024-34683
+- name: SAP Document Management System
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0505
+- name: SAP E-Recruiting BSP
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42924
+  aliases:
+  - sap/s-4hana-landscape-sap-e-recruiting-bsp
+- name: F4044 Manage Work Center Groups
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42923
+  aliases:
+  - sap/fiori-app-f4044-manage-work-center-groups
+- name: SAP FICA ODN framework
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42947
+- name: SAP Field Logistics
+  source: https://www.cve.org/CVERecord?id=CVE-2025-31327
+- name: SAP Financial Service Claims Management
+  source: https://userapps.support.sap.com/sap/support/knowledge/en/3407803
+- name: Financials - General Ledger
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0501
+  aliases:
+  - sap/s-4hana-private-cloud-and-on-premise-financials-general-ledger
+- name: Frontend OData Service (Manage Reference Structures)
+  source: https://www.cve.org/CVERecord?id=CVE-2026-27679
+  aliases:
+  - sap/s-4hana-frontend-odata-service-manage-reference-structures
+- name: Intercompany Balance Reconciliation
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0493
+  aliases:
+  - sap/fiori-app-intercompany-balance-reconciliation
+- name: Manage Journal Entries
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42899
+  aliases:
+  - sap/s4core-manage-journal-entries
+- name: Manage Payment Blocks
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42915
+  aliases:
+  - sap/fiori-app-manage-payment-blocks
+- name: Manage Payment Media
+  source: https://www.cve.org/CVERecord?id=CVE-2026-24314
+  aliases:
+  - sap/s-4hana-manage-payment-media
+- name: Manage Purchasing Info Records
+  source: https://www.cve.org/CVERecord?id=CVE-2025-26656
+  aliases:
+  - sap/s-4hana-manage-purchasing-info-records
+- name: Manage Service Entry Sheets - Lean Services
+  source: https://www.cve.org/CVERecord?id=CVE-2026-23688
+  aliases:
+  - sap/fiori-app-manage-service-entry-sheets-lean-services
+- name: Material Master Application
+  source: https://www.cve.org/CVERecord?id=CVE-2026-27672
+- name: OData meta-data property
+  source: https://www.cve.org/CVERecord?id=CVE-2025-43002
+  aliases:
+  - sap/s4-hana-odata-meta-data-property
+- name: OData Service (Manage Reference Equipment)
+  source: https://www.cve.org/CVERecord?id=CVE-2026-27677
+  aliases:
+  - sap/s-4hana-odata-service-manage-reference-equipment
+- name: OData Service (Manage Technical Object Structures)
+  source: https://www.cve.org/CVERecord?id=CVE-2026-27676
+  aliases:
+  - sap/s-4hana-odata-service-manage-technical-object-structures
+- name: Product Designer Web UI
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0497
+  aliases:
+  - sap/business-server-pages-application-product-designer-web-ui
+- name: SAP S4CORE entity
+  source: https://www.cve.org/CVERecord?id=CVE-2025-31333
+- name: S4CRM
+  source: https://community.sap.com/t5/enterprise-resource-planning-blogs-by-sap/sap-s-4hana-for-customer-management/ba-p/13418058

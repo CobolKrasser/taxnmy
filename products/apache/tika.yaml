@@ -10,3 +10,8 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - apache/tika-core
+parts:
+- name: Apache Tika parsers
+  source: https://lists.apache.org/thread/s5x3k93nhbkqzztp1olxotoyjpdlps9k
+- name: Apache Tika PDF parser module
+  source: https://lists.apache.org/thread/8xn3rqy6kz5b3l1t83kcofkw0w4mmj1w

@@ -5,5 +5,9 @@ kind: software
 source: https://www.cve.org/CVERecord?id=CVE-2024-27900
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2024-27900
-aliases:
-- sap/abap-platform-abap-build-framework
+aliases: []
+parts:
+- name: ABAP Build Framework
+  source: https://www.cve.org/CVERecord?id=CVE-2025-24872
+  aliases:
+  - sap/abap-platform-abap-build-framework

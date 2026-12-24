@@ -15,10 +15,9 @@ identifiers:
 - endoflife: grafana
   source: https://endoflife.date/grafana
 aliases:
-- grafana-labs/built-in-google-cloud-monitoring-datasource
-- grafana-labs/elasticsearch-datasource
 - grafana-labs/grafana-grafana
-- grafana-labs/microsoft-sql-server-datasource
-- grafana-labs/mysql-datasource
-- grafana-labs/postgresql-datasource
-- grafana-labs/prometheus-datasource
+parts:
+- name: Grafana Alerting
+  source: https://grafana.com/security/security-advisories/cve-2025-12141/
+- name: Grafana Correlations
+  source: https://grafana.com/security/security-advisories/cve-2026-21727/

@@ -7,4 +7,6 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-100985
 aliases:
 - nvidia/aistore-framework
-- nvidia/authn-component-of-nvidia-aistore
+parts:
+- name: AuthN component of NVIDIA AIStore
+  source: https://raw.githubusercontent.com/NVIDIA/product-security/main/2025/5724/5724.md

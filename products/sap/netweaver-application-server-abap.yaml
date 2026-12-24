@@ -6,28 +6,82 @@ source: https://www.cve.org/CVERecord?id=CVE-2024-41732
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2024-41732
 aliases:
-- sap/application-server-for-abap-bapi-browser
-- sap/business-server-pages-application-product-designer-web-ui
-- sap/business-server-pages-application-taf-applauncher
 - sap/netweaver-abap-application-server-and-abap-platform
 - sap/netweaver-abap-platform
 - sap/netweaver-abap-server-and-abap-platform
 - sap/netweaver-and-abap-platform
 - sap/netweaver-and-abap-platform-application-server-abap
-- sap/netweaver-and-abap-platform-sap-message-server
-- sap/netweaver-and-abap-platform-sdccn
-- sap/netweaver-and-abap-platform-service-data-collection
-- sap/netweaver-and-abap-platform-st-pi
 - sap/netweaver-application-server-abap-and-abap-platform
 - sap/netweaver-application-server-abap-bic-document
 - sap/netweaver-application-server-abap-sap-kernel
-- sap/netweaver-application-server-abap-virus-scan-interface
 - sap/netweaver-application-server-for-abap
 - sap/netweaver-application-server-for-abap-and-abap-platform
-- sap/netweaver-application-server-for-abap-background-processing
-- sap/netweaver-application-server-for-abap-migration-workbench
 - sap/netweaver-as-abap-and-abap-platform
-- sap/netweaver-as-abap-and-abap-platform-saml2-service-provider
-- sap/netweaver-as-abap-applications-based-on-sapgui-for-html-webgui
-- sap/netweaver-as-abap-internet-communication-manager
 - sap/netweaver-server-abap
+parts:
+- name: ABAP Class Builder
+  source: https://www.cve.org/CVERecord?id=CVE-2025-26661
+  aliases:
+  - sap/netweaver-abap-class-builder
+- name: ABAP Keyword Documentation
+  source: https://www.cve.org/CVERecord?id=CVE-2025-31325
+  aliases:
+  - sap/netweaver-abap-keyword-documentation
+- name: Background Processing
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42918
+  aliases:
+  - sap/netweaver-application-server-for-abap-background-processing
+- name: BAPI Browser
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42901
+  aliases:
+  - sap/application-server-for-abap-bapi-browser
+- name: SAP Business Workflow
+  source: https://www.cve.org/CVERecord?id=CVE-2026-24312
+- name: SAP Enterprise Search for ABAP
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42891
+- name: Feedback Notification
+  source: https://www.cve.org/CVERecord?id=CVE-2026-27684
+  aliases:
+  - sap/netweaver-feedback-notification
+- name: SAP Fiori Launchpad
+  source: https://www.cve.org/CVERecord?id=CVE-2023-49584
+- name: SAP Gateway
+  source: https://help.sap.com/fiori_bs2013/helpdata/en/f5/5590533e73cc26e10000000a4450e5/content.htm
+- name: SAP Gateway Client
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42997
+- name: Internet Communication Manager
+  source: https://www.cve.org/CVERecord?id=CVE-2026-76964
+  aliases:
+  - sap/netweaver-as-abap-internet-communication-manager
+- name: SAP Message Server
+  source: https://www.cve.org/CVERecord?id=CVE-2026-76973
+  aliases:
+  - sap/netweaver-and-abap-platform-sap-message-server
+- name: Migration Workbench
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42883
+  aliases:
+  - sap/netweaver-application-server-for-abap-migration-workbench
+- name: SAP NetWeaver Internet Communication Framework
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42875
+- name: ODP Data Replication APIs
+  source: https://www.cve.org/CVERecord?id=CVE-2026-44754
+- name: SAML2 Service Provider
+  source: https://www.cve.org/CVERecord?id=CVE-2026-120017
+  aliases:
+  - sap/netweaver-as-abap-and-abap-platform-saml2-service-provider
+- name: Service Data Download
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42911
+  aliases:
+  - sap/netweaver-service-data-download
+- name: Virus Scan Interface
+  source: https://www.cve.org/CVERecord?id=CVE-2025-27437
+  aliases:
+  - sap/netweaver-application-server-abap-virus-scan-interface
+- name: WebFlow Services
+  source: https://www.cve.org/CVERecord?id=CVE-2024-34689
+  aliases:
+  - sap/business-workflow-webflow-services
+- name: WebGUI
+  source: https://www.cve.org/CVERecord?id=CVE-2024-27902
+  aliases:
+  - sap/netweaver-as-abap-applications-based-on-sapgui-for-html-webgui

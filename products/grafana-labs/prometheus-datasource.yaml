@@ -1,0 +1,11 @@
+key: grafana-labs/prometheus-datasource
+publisher: grafana-labs
+name: Prometheus Datasource
+kind: software
+source: https://www.cve.org/CVERecord?id=CVE-2026-106472
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-106472
+aliases: []
+parent:
+  key: grafana-labs/grafana
+  source: https://grafana.com/security/security-advisories/cve-2026-106472/

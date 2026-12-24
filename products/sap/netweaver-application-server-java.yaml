@@ -6,26 +6,82 @@ source: https://www.cve.org/CVERecord?id=CVE-2025-0054
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2025-0054
 aliases:
-- sap/netweaver-application-server-for-java-log-viewer
-- sap/netweaver-application-server-java-configuration-wizard
-- sap/netweaver-application-server-java-logon-application
-- sap/netweaver-application-server-java-nwdi-cockpit
-- sap/netweaver-application-server-java-web-container
-- sap/netweaver-application-server-java-web-dynpro-java
-- sap/netweaver-as-for-java-adobe-document-services
-- sap/netweaver-as-for-java-destination-service
 - sap/netweaver-as-java
-- sap/netweaver-as-java-adobe-document-service
-- sap/netweaver-as-java-adobe-document-services
-- sap/netweaver-as-java-deploy-web-service
-- sap/netweaver-as-java-edm-application
-- sap/netweaver-as-java-guided-procedures
-- sap/netweaver-as-java-iiop-service
-- sap/netweaver-as-java-jdbc-test-servlet
-- sap/netweaver-as-java-logon-application
-- sap/netweaver-as-java-process-integration-test-tool
-- sap/netweaver-as-java-system-landscape-directory
-- sap/netweaver-as-java-user-admin-application
-- sap/netweaver-as-java-user-management-engine
-- sap/netweaver-as-java-web-services
-- sap/netweaver-java-software-update-manager
+parts:
+- name: Administrator Log Viewer plug-in
+  source: https://www.cve.org/CVERecord?id=CVE-2024-22127
+- name: Configuration Wizard
+  source: https://www.cve.org/CVERecord?id=CVE-2026-44752
+  aliases:
+  - sap/netweaver-application-server-java-configuration-wizard
+- name: Deploy Web Service
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42922
+  aliases:
+  - sap/netweaver-as-java-deploy-web-service
+- name: Destination Service
+  source: https://www.cve.org/CVERecord?id=CVE-2024-45283
+  aliases:
+  - sap/netweaver-as-for-java-destination-service
+- name: Guided Procedures
+  source: https://www.cve.org/CVERecord?id=CVE-2024-24743
+  aliases:
+  - sap/netweaver-as-java-guided-procedures
+- name: IIOP Service
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42925
+  aliases:
+  - sap/netweaver-as-java-iiop-service
+- name: JDBC Test Servlet
+  source: https://www.cve.org/CVERecord?id=CVE-2026-44746
+  aliases:
+  - sap/netweaver-as-java-jdbc-test-servlet
+- name: JMS service
+  source: https://www.cve.org/CVERecord?id=CVE-2026-23685
+  aliases:
+  - sap/netweaver-jms-service
+- name: Log Viewer
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42963
+  aliases:
+  - sap/netweaver-application-server-for-java-log-viewer
+- name: Logon Application
+  source: https://www.cve.org/CVERecord?id=CVE-2024-47592
+  aliases:
+  - sap/netweaver-application-server-java-logon-application
+  - sap/netweaver-as-java-logon-application
+- name: SAP NetWeaver AS Java EDM Application
+  source: https://www.cve.org/CVERecord?id=CVE-2026-89114
+- name: SAP NetWeaver AS Java User Management Engine
+  source: https://www.cve.org/CVERecord?id=CVE-2024-27899
+- name: NW AS Java UME User Mapping
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0510
+- name: NWDI Cockpit
+  source: https://www.cve.org/CVERecord?id=CVE-2026-109801
+  aliases:
+  - sap/netweaver-application-server-java-nwdi-cockpit
+- name: RMI-P4
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42944
+  aliases:
+  - sap/netweaver-rmi-p4
+- name: System Landscape Directory
+  source: https://www.cve.org/CVERecord?id=CVE-2024-42372
+  aliases:
+  - sap/netweaver-as-java-system-landscape-directory
+- name: User Admin Application
+  source: https://www.cve.org/CVERecord?id=CVE-2024-22126
+  aliases:
+  - sap/netweaver-as-java-user-admin-application
+- name: Web Container
+  source: https://www.cve.org/CVERecord?id=CVE-2026-40128
+  aliases:
+  - sap/netweaver-application-server-java-web-container
+- name: Web Dynpro Java
+  source: https://www.cve.org/CVERecord?id=CVE-2026-109810
+  aliases:
+  - sap/netweaver-application-server-java-web-dynpro-java
+- name: Web Services
+  source: https://www.cve.org/CVERecord?id=CVE-2026-89129
+  aliases:
+  - sap/netweaver-as-java-web-services
+- name: XML Data Archiving Service
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42966
+  aliases:
+  - sap/netweaver-xml-data-archiving-service

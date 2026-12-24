@@ -12,7 +12,9 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - dell/dell-networker
-- dell/networker-management-console
 - dell/networker-virtual-edition
 - emc/networker
 - emc/emc-networker
+parts:
+- name: NetWorker Management Console
+  source: https://www.cve.org/CVERecord?id=CVE-2024-47476

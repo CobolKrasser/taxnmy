@@ -11,7 +11,26 @@ identifiers:
 aliases:
 - sap/sap-business-information-warehouse-bw
 - sap/business-warehouse-bex-analyzer
-- sap/business-warehouse-process-chains
-- sap/business-warehouse-service-api
 - sap/netweaver-business-warehouse-ccaw-application
 - sap/netweaver-bw-bex-analyzer
+parts:
+- name: SAP Business Warehouse - Business Planning and Simulation
+  source: https://www.cve.org/CVERecord?id=CVE-2024-39594
+- name: SAP BusinessObjects Content Administrator workbench
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42985
+- name: SAP BW/4HANA Transformation and Data Transfer Process
+  source: https://www.cve.org/CVERecord?id=CVE-2024-37176
+- name: ODP Data Replication APIs
+  source: https://www.cve.org/CVERecord?id=CVE-2026-44754
+- name: Process Chains
+  source: https://www.cve.org/CVERecord?id=CVE-2025-25244
+  aliases:
+  - sap/business-warehouse-process-chains
+- name: RFC enabled function module
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42968
+  aliases:
+  - sap/netweaver-rfc-enabled-function-module
+- name: Service API
+  source: https://www.cve.org/CVERecord?id=CVE-2026-27686
+  aliases:
+  - sap/business-warehouse-service-api

@@ -1,0 +1,11 @@
+key: wso2/identity-server-key-manager-connector
+publisher: wso2
+name: Identity Server Key Manager Connector
+kind: software
+source: https://www.cve.org/CVERecord?id=CVE-2026-4052
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2026-4052
+aliases: []
+parent:
+  key: wso2/identity-server
+  source: https://raw.githubusercontent.com/wso2/docs-security/HEAD/en/docs/security-announcements/security-advisories/2026/WSO2-2026-5212.md

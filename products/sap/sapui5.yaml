@@ -7,8 +7,24 @@ versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-66771
 aliases:
 - sap/sapui5-applications
-- sap/sapui5-frame-options-allowlist
-- sap/sapui5-framework-markdown-it-component
-- sap/sapui5-pdfviewer
-- sap/sapui5-search-ui
-- sap/sapui5-support-assistant-overlay
+parts:
+- name: Frame Options Allowlist
+  source: https://www.cve.org/CVERecord?id=CVE-2026-76977
+  aliases:
+  - sap/sapui5-frame-options-allowlist
+- name: Markdown-it component
+  source: https://www.cve.org/CVERecord?id=CVE-2025-42873
+  aliases:
+  - sap/sapui5-framework-markdown-it-component
+- name: PDFViewer
+  source: https://www.cve.org/CVERecord?id=CVE-2024-33007
+  aliases:
+  - sap/sapui5-pdfviewer
+- name: Search UI
+  source: https://www.cve.org/CVERecord?id=CVE-2026-34258
+  aliases:
+  - sap/sapui5-search-ui
+- name: Support Assistant Overlay
+  source: https://www.cve.org/CVERecord?id=CVE-2026-76975
+  aliases:
+  - sap/sapui5-support-assistant-overlay

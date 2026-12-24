@@ -5,4 +5,21 @@ kind: software
 source: https://www.cve.org/CVERecord?id=CVE-2026-109808
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-109808
-aliases: []
+aliases:
+- sap/netweaver-and-abap-platform-st-pi
+parent:
+  key: sap/netweaver-application-server-abap
+  source: https://support.sap.com/en/offerings-programs/support-services/support-tools.html
+parts:
+- name: SDCCN
+  source: https://support.sap.com/en/offerings-programs/support-services/support-tools.html
+  aliases:
+  - sap/netweaver-and-abap-platform-sdccn
+- name: Service Data Collection
+  source: https://support.sap.com/en/offerings-programs/support-services/support-tools.html
+  aliases:
+  - sap/netweaver-and-abap-platform-service-data-collection
+- name: TAF_APPLAUNCHER
+  source: https://www.cve.org/CVERecord?id=CVE-2026-24328
+  aliases:
+  - sap/business-server-pages-application-taf-applauncher

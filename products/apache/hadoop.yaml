@@ -20,4 +20,6 @@ identifiers:
   source: https://endoflife.date/apache-hadoop
 aliases:
 - the-apache-software-foundation/apache-hadoop
-- apache/hdfs-native-client
+parts:
+- name: HDFS native client
+  source: https://lists.apache.org/thread/kwjhyyx0wl2z9b0mw0styjk0hhdbyplh

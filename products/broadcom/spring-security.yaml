@@ -29,4 +29,8 @@ identifiers:
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 aliases:
 - vmware-tanzu/spring-security
-- broadcom/spring-security-oauth2-authorization-server-module
+parts:
+- name: OAuth2 Authorization Server module
+  source: https://spring.io/security/cve-2026-59354
+  aliases:
+  - broadcom/spring-security-oauth2-authorization-server-module

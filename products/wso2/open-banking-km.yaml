@@ -6,3 +6,10 @@ source: https://www.cve.org/CVERecord?id=CVE-2024-6914
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2024-6914
 aliases: []
+parts:
+- name: WSO2 Carbon Policy Editor BE
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2024/WSO2-2024-3562.md
+- name: org.wso2.carbon.identity.auth.rest:org.wso2.carbon.identity.auth.service
+  source: https://github.com/wso2/docs-security/blob/HEAD/en/docs/security-announcements/security-advisories/2025/WSO2-2025-4585.md
+  aliases:
+  - wso2/org-wso2-carbon-identity-auth-service

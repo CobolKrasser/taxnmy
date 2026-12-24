@@ -1,0 +1,107 @@
+key: wso2/traffic-manager
+publisher: wso2
+name: Traffic Manager
+kind: software
+source: https://www.cve.org/CVERecord?id=CVE-2024-10302
+versions:
+  source: https://www.cve.org/CVERecord?id=CVE-2024-10302
+aliases: []
+parts:
+- name: WSO2 API Manager Publisher REST API V4
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon API Management API
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon API Manager Rest API Common Functions
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Email Verification UI
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Event Publisher Core
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Event Publisher UI
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Event Receiver UI
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Governance
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Governance Generic Artifact User Interface
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Identity Management Endpoint Util
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Identity Recovery Management
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Logging Services
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon New Data Sources UI
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon OAuth
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Registry Indexing
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Registry Properties UI
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Registry Relations UI
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Secured HTTP Log4j2 Appender
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Security UI
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Carbon Tasks Core
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: JWT Grant Type For OAuth2
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: org.apache.ws.commons.axiom.wso2:axiom
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: org.wso2.carbon.apimgt:org.wso2.carbon.apimgt.impl
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+  aliases:
+  - wso2/carbon-api-management-implementation
+- name: org.wso2.carbon.apimgt:org.wso2.carbon.apimgt.rest.api.util
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+  aliases:
+  - wso2/carbon-api-manager-rest-api-utility
+- name: org.wso2.carbon.commons:org.wso2.carbon.application.upload
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: org.wso2.carbon.deployment:org.wso2.carbon.module.mgt
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: org.wso2.carbon.deployment:org.wso2.carbon.webapp.mgt
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: org.wso2.carbon.governance:org.wso2.carbon.governance.wsdltool.ui
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+  aliases:
+  - wso2/carbon-governance-wsdl-tool-ui
+- name: org.wso2.carbon.identity.auth.rest:org.wso2.carbon.identity.auth.service
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+  aliases:
+  - wso2/org-wso2-carbon-identity-auth-service
+- name: org.wso2.carbon.identity.auth.rest:org.wso2.carbon.identity.auth.valve
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: org.wso2.carbon.identity.framework:org.wso2.carbon.identity.application.mgt
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+  aliases:
+  - wso2/identity-application-management-component
+- name: org.wso2.carbon.identity.inbound.auth.oauth2:org.wso2.carbon.identity.oauth.ui
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: org.wso2.carbon:org.wso2.carbon.base
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: org.wso2.carbon:org.wso2.carbon.server.admin
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: org.wso2.carbon:org.wso2.carbon.ui
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+  aliases:
+  - wso2/carbon-ui
+- name: org.wso2.carbon:org.wso2.carbon.utils
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: org.wso2.carbon.registry:org.wso2.carbon.registry.info.ui
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+  aliases:
+  - wso2/carbon-registry-info-ui2
+- name: org.wso2.carbon.registry:org.wso2.carbon.registry.resource.ui
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+  aliases:
+  - wso2/carbon-registry-resources-ui
+- name: Siddhi Extension Evaluate Scripts
+  source: https://github.com/wso2/product-apim/blob/v4.5.0/traffic-manager/LICENSE.txt
+- name: WSO2 Stratos SSO Redirector UI Component
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt
+- name: WSO2 Stratos User Interface For Tenant CRUD Operations
+  source: https://github.com/wso2/product-apim/blob/v4.6.0/traffic-manager/LICENSE.txt

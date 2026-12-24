@@ -6,7 +6,19 @@ source: https://www.cve.org/CVERecord?id=CVE-2025-42897
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2025-42897
 aliases:
-- sap/business-one-b1-client-memory-dump-files
-- sap/business-one-job-service
-- sap/business-one-service-layer
 - sap/business-one-sld
+parts:
+- name: B1 Client Memory Dump Files
+  source: https://www.cve.org/CVERecord?id=CVE-2026-24319
+  aliases:
+  - sap/business-one-b1-client-memory-dump-files
+- name: SAP Business One Integration Framework
+  source: https://blogs.sap.com/2018/08/14/integration-framework-for-sap-business-one-b1if-central-blog
+- name: Job Service
+  source: https://www.cve.org/CVERecord?id=CVE-2026-0489
+  aliases:
+  - sap/business-one-job-service
+- name: Service Layer
+  source: https://www.cve.org/CVERecord?id=CVE-2025-26658
+  aliases:
+  - sap/business-one-service-layer
