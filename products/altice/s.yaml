@@ -29,6 +29,7 @@ aliases:
 - altice/s61
 - altice/s64
 - altice/s70
+- altice/s41
 models:
 - name: S32_NFC
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -178,3 +179,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - altice/s70
+- name: S41
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - altice/s41

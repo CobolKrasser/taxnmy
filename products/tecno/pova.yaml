@@ -27,6 +27,10 @@ aliases:
 - tecno/pova-4-pro
 - tecno/pova-7-neo
 - tecno/pova-8-5g
+- tecno/pova-curve-2-5g
+- tecno/pova-curve-5g
+- tecno/pova-slim-5g
+- tecno/spark-slim-5g
 models:
 - name: POVA (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -161,3 +165,25 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-8-5g
+- name: POVA Curve 2 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/pova-curve-2-5g
+- name: POVA Curve 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/pova-curve-5g
+- name: POVA Slim 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/pova-slim-5g
+  - tecno/spark-slim-5g

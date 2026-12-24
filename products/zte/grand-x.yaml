@@ -13,6 +13,7 @@ aliases:
 - zte/grand-x-pro
 - zte/grand-x-quad-lite
 - zte/grand-x-view-3
+- zte/grand-x-in
 models:
 - name: Grand X (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -54,3 +55,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/grand-x-view-3
+- name: Grand X In
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/grand-x-in

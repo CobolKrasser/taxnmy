@@ -9,6 +9,8 @@ versions:
 aliases:
 - qmobile/energy-x1
 - qmobile/energy-x2
+- qmobile/energy-x10-4g
+- qmobile/energy-x5-4g
 models:
 - name: ENERGY X1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +26,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/energy-x2
+- name: Energy X10 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/energy-x10-4g
+- name: Energy X5 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/energy-x5-4g

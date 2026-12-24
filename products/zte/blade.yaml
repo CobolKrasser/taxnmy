@@ -163,6 +163,9 @@ aliases:
 - zte/blade-zmax
 - zte/blade-v-ultra-z982
 - zte/bladeii
+- zte/blade-a75-5g
+- zte/blade-x1-5g
+- zte/blade-a75-5g-s
 models:
 - name: BLADE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -1082,3 +1085,18 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/bladeii
+- name: Blade A75 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/blade-a75-5g
+  - zte/blade-a75-5g-s
+- name: Blade X1 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/blade-x1-5g

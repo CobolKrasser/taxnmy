@@ -74,6 +74,7 @@ aliases:
 - bmobile/ax959
 - bmobile/ax960
 - bmobile/ax965
+- bmobile/ax688
 models:
 - name: AX1073+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -532,3 +533,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/ax965
+- name: AX688
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/ax688

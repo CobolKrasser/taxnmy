@@ -15,6 +15,7 @@ aliases:
 - pantech/vega-secret-note
 - pantech/vega-secret-up
 - pantech/vega-x
+- pantech/vega-lte-m
 models:
 - name: VEGA RACER
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -48,3 +49,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - pantech/vega-x
+- name: Vega LTE M
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - pantech/vega-lte-m

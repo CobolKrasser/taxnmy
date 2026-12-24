@@ -72,6 +72,11 @@ aliases:
 - doogee/s95pro
 - doogee/s98
 - doogee/s99
+- doogee/s-cyber
+- doogee/s-cyber-pro
+- doogee/s-punk-pro
+- doogee/s120
+- doogee/s-punk
 models:
 - name: S100Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -462,3 +467,32 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/s99
+- name: S cyber
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/s-cyber
+- name: S cyber Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/s-cyber-pro
+- name: S punk Pro
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/s-punk-pro
+- name: S120
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/s120
+  - doogee/s-punk

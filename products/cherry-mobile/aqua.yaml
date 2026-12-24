@@ -13,6 +13,8 @@ aliases:
 - cherry-mobile/aqua-s9-max
 - cherry-mobile/aqua-sv
 - cherry-mobile/aqua-s9-lite
+- cherry-mobile/aqua-infinity
+- cherry-mobile/aqua-pad
 models:
 - name: Aqua S10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -50,3 +52,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cherry-mobile/aqua-sv
+- name: Aqua_Infinity
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/aqua-infinity
+- name: Aqua_Pad
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cherry-mobile/aqua-pad

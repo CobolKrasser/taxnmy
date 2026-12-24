@@ -14,6 +14,11 @@ aliases:
 - inoi/a16
 - inoi/a34
 - inoi/a72
+- inoi/a181
+- inoi/a52-lite-32gb
+- inoi/a150
+- inoi/a55-spectre-5g
+- inoi/a62-64gb
 models:
 - name: A35 Adventure
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -58,3 +63,32 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - inoi/a72
+- name: A181
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - inoi/a181
+- name: A52 Lite 32GB
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - inoi/a52-lite-32gb
+  - inoi/a150
+- name: A55 Spectre 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - inoi/a55-spectre-5g
+- name: A62 64GB
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - inoi/a62-64gb

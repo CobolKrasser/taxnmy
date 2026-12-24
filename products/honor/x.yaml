@@ -18,6 +18,9 @@ aliases:
 - honor/x6
 - honor/x7
 - honor/x8
+- honor/x8e
+- honor/x8e-s
+- honor/x9d
 models:
 - name: X5 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -47,6 +50,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/x7e-plus
+  - honor/x8e
+  - honor/x8e-s
 - name: X9c Smart
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -68,6 +73,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - honor/x9e-s
+  - honor/x9d
 - name: X5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

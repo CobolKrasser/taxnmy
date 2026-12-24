@@ -57,6 +57,10 @@ aliases:
 - xiaomi/mi-aiot-ax6000
 - xiaomi/mi-aiot-router-ax3600
 - xiaomi/mi-10t-pro
+- xiaomi/mi-box
+- xiaomi/mi-play
+- xiaomi/mi-smart-projector
+- xiaomi/telebee
 models:
 - name: Mi 10
   source: https://wiki.lineageos.org/devices/umi/
@@ -346,3 +350,25 @@ models:
     source: https://openwrt.org/toh/xiaomi/ax3600
   aliases:
   - xiaomi/mi-aiot-router-ax3600
+- name: Mi Box
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-box
+  - xiaomi/telebee
+- name: MI PLAY
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-play
+- name: Mi smart projector
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-smart-projector

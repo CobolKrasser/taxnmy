@@ -37,6 +37,8 @@ aliases:
 - lava/z91
 - lava/z92
 - lava/z93p
+- lava/z4-z6
+- lava/z41-2gb
 models:
 - name: Z1 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -248,3 +250,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/z93p
+- name: Z4/Z6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/z4-z6
+- name: Z41 2GB
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/z41-2gb

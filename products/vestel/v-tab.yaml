@@ -14,6 +14,7 @@ aliases:
 - vestel/v-tab-8010
 - vestel/v-tab-z1
 - vestel/vtab1050
+- vestel/v-tab-z2-lte
 models:
 - name: V Tab 7010
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -64,3 +65,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vestel/vtab1050
+- name: V TAB Z2 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vestel/v-tab-z2-lte

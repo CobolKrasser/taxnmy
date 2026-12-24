@@ -79,6 +79,13 @@ aliases:
 - itel/a80
 - itel/a90
 - itel/a95-5g
+- itel/a14
+- itel/a23
+- itel/a27-p17-pro-4g
+- itel/a56-lte
+- itel/a60
+- itel/ac12
+- itel/a60e
 models:
 - name: A13 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -566,3 +573,40 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/a95-5g
+- name: A14
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/a14
+  - itel/ac12
+- name: A23
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/a23
+- name: A27(P17 Pro 4G)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/a27-p17-pro-4g
+- name: A56 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/a56-lte
+- name: A60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/a60
+  - itel/a60e

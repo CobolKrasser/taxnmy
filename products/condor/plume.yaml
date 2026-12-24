@@ -29,6 +29,7 @@ aliases:
 - condor/plume-p8-lite
 - condor/pgn610
 - condor/plume-p8-pro
+- condor/plume-p6-pro-lte
 models:
 - name: Plume A8 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -154,3 +155,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - condor/plume-p8-pro
+- name: Plume P6 Pro LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - condor/plume-p6-pro-lte

@@ -9,6 +9,11 @@ versions:
 aliases:
 - safaricom/neon-lite
 - safaricom/neon-plus
+- safaricom/neon-nova
+- safaricom/neon-sky
+- safaricom/neon-storm
+- safaricom/neon-stream
+- safaricom/neon-vision
 models:
 - name: NEON LITE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +29,38 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - safaricom/neon-plus
+- name: NEON_NOVA
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - safaricom/neon-nova
+- name: NEON SKY
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - safaricom/neon-sky
+- name: Neon Storm
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - safaricom/neon-storm
+- name: NEON STREAM
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - safaricom/neon-stream
+- name: NEON VISION
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - safaricom/neon-vision

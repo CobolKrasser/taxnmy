@@ -18,6 +18,7 @@ aliases:
 - awow/creapad-1009s
 - awow/creapad-1009s-eea
 - awow/creapad-1001
+- awow/creapad-1003
 models:
 - name: CreaPad_1002A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -66,3 +67,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - awow/creapad-1001
+- name: AWOW_CreaPad_1003
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - awow/creapad-1003

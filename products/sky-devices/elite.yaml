@@ -94,6 +94,7 @@ aliases:
 - sky-devices/elite-t8pluss
 - sky-devices/elite-t8pusa
 - sky-devices/elite-v55
+- sky-devices/elite-octa
 models:
 - name: ELITE 4.0S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -668,3 +669,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-v55
+- name: Elite Octa
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sky-devices/elite-octa

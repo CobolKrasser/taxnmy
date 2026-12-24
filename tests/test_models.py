@@ -277,6 +277,63 @@ class ConvertTest(unittest.TestCase):
         with self.assertRaises(models.ConvertError):
             models.merge(copy.deepcopy(PRODUCT), [copy.deepcopy(ANDROID), other])
 
+    def phones(self) -> tuple[dict, dict, dict]:
+        """A product of the brand focus that mozilla publishes, and two loose files of that brand."""
+        product = dict(copy.deepcopy(PRODUCT), key="focus/phone", brand="focus", name="Phone")
+        a = dict(copy.deepcopy(ANDROID), key="focus/phone-a", brand="focus", name="Phone A")
+        return product, a, dict(copy.deepcopy(IOS), key="focus/phone-b", brand="focus", name="Phone B")
+
+    def test_another_publisher_goes_along_only_when_the_plan_names_it(self):
+        product, a, b = self.phones()
+        b["publisher"] = "carrier"
+        with self.assertRaisesRegex(models.ConvertError, "focus/phone-b: publisher 'carrier'"):
+            models.merge(product, [a, b])
+        with self.assertRaisesRegex(models.ConvertError, "focus/phone-b: publisher 'carrier'"):
+            models.merge(product, [a, b], {"focus/phone-a": "mozilla"})  # the plan names it for another file
+        for named, field in (("maker", "maker"), ("carrier", "carrier"), ("mozilla", None), ("focus", None)):
+            with self.subTest(named=named):
+                after = models.merge(product, [a, b], {"focus/phone-b": named})
+                self.assertEqual([m.get("publisher") for m in after["models"]], [None, field])
+                self.assertEqual(after["publisher"], "mozilla")
+
+    def test_a_publisher_in_the_plan_counts_also_when_the_files_agree(self):
+        product, a, b = self.phones()
+        after = models.merge(product, [a, b], {"focus/phone-b": "maker"})
+        self.assertEqual([m.get("publisher") for m in after["models"]], [None, "maker"])
+
+    def test_another_brand_or_kind_is_refused_also_with_a_publisher_in_the_plan(self):
+        for field, value in (("brand", "other"), ("brand", None), ("kind", "device")):
+            with self.subTest(field=field, value=value):
+                product, a, b = self.phones()
+                b[field] = value
+                with self.assertRaisesRegex(models.ConvertError, f"focus/phone-b: {field} "):
+                    models.merge(product, [a, b], {"focus/phone-b": "mozilla"})
+
+    def test_a_brand_that_is_the_publisher_needs_no_field_brand(self):
+        """A loose file that its own brand publishes is of the same brand as a product that carries `brand`."""
+        product, a, b = self.phones()
+        b["publisher"] = "focus"
+        del b["brand"]
+        after = models.merge(product, [a, b], {"focus/phone-b": "focus"})
+        self.assertEqual([m.get("publisher") for m in after["models"]], [None, None])
+
+    def test_the_column_publisher_of_a_plan(self):
+        root = Root(self)
+        root.put("publishers/maker.yaml", dict(PUBLISHER, key="maker", name="Maker"))
+        ios = dict(copy.deepcopy(IOS), brand="mozilla", publisher="other")
+        for d in (PRODUCT, ANDROID, ios):
+            root.put(f"products/{d['key']}.yaml", d)
+        plan = root.path / "plan.csv"
+        plan.write_text("key;product;publisher\nmozilla/firefox-for-android;mozilla/firefox;\n"
+                        "mozilla/firefox-for-ios;mozilla/firefox; maker \n", encoding="utf-8")
+        self.assertEqual(models.read_publishers(plan), {"mozilla/firefox-for-ios": "maker"})
+        self.assertEqual(models.main(["models.py", "convert", str(plan), "--write", "--root", str(root.path)]), 0)
+        after = yaml.safe_load((root.path / "products/mozilla/firefox.yaml").read_text(encoding="utf-8"))
+        self.assertEqual([m.get("publisher") for m in after["models"]], [None, "maker"])
+        self.assertEqual([f for f in lint.lint(root.path, REPO / "schema") if f.level == "error"], [])
+        plan.write_text("key;product\na/b;a/c\n", encoding="utf-8")
+        self.assertEqual(models.read_publishers(plan), {})  # a plan without the column
+
     def test_one_model_is_refused(self):
         with self.assertRaises(models.ConvertError):
             models.merge(copy.deepcopy(PRODUCT), [copy.deepcopy(ANDROID)])
@@ -343,6 +400,24 @@ class VariantTest(unittest.TestCase):
         left = models.make_variant(products, "mozilla/firefox-beta", "mozilla/firefox", "Firefox for iOS")
         self.assertEqual(left["lifecycle"], {"archived": {"source": "https://example.org/"}})
         self.assertIsNone(models.make_variant(self.three(), "mozilla/firefox-beta", "mozilla/firefox", "Firefox for iOS")["lifecycle"])
+
+    def test_another_publisher_than_the_basis_is_refused(self):
+        for at_variant, at_basis, right in (("maker", None, False), (None, "maker", False), ("maker", "other", False),
+                                            ("maker", "maker", True), (None, None, True)):
+            with self.subTest(variant=at_variant, basis=at_basis):
+                products = self.three()
+                _, ios, beta = products["mozilla/firefox"]["models"]
+                beta.update({"publisher": at_variant} if at_variant else {})
+                ios.update({"publisher": at_basis} if at_basis else {})
+                before = copy.deepcopy(products)
+                args = (products, "mozilla/firefox-beta", "mozilla/firefox", "Firefox for iOS")
+                if right:
+                    models.make_variant(*args)
+                    self.assertEqual(len(products["mozilla/firefox"]["models"]), 2)
+                else:
+                    with self.assertRaisesRegex(models.ConvertError, "mozilla/firefox-beta: publisher "):
+                        models.make_variant(*args)
+                    self.assertEqual(products, before)
 
     def test_one_model_left_is_refused(self):
         products = {"mozilla/firefox": converted()}

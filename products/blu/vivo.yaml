@@ -29,6 +29,7 @@ aliases:
 - blu/vivo-xl3
 - blu/vivo-xl3-plus
 - blu/vivo-xl4
+- blu/vivo-xl2
 models:
 - name: Vivo 12 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -172,3 +173,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/vivo-xl4
+- name: BLU_Vivo_XL2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blu/vivo-xl2

@@ -15,6 +15,7 @@ aliases:
 - ihunt/titan-p8000-pro-2021
 - ihunt/titan-x
 - ihunt/titan-x-eea
+- ihunt/titan-p15000-pro-5g
 models:
 - name: Titan P10000 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -60,3 +61,10 @@ models:
   aliases:
   - ihunt/titan-x
   - ihunt/titan-x-eea
+- name: TITAN P15000 PRO 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ihunt/titan-p15000-pro-5g

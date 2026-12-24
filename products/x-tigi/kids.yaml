@@ -10,6 +10,7 @@ aliases:
 - x-tigi/kids7-pro
 - x-tigi/kids8-pro
 - x-tigi/kids9-pro
+- x-tigi/kids-tab
 models:
 - name: Kids7_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -26,3 +27,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - x-tigi/kids9-pro
+- name: KIDS_TAB
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - x-tigi/kids-tab

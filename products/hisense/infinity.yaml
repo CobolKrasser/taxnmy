@@ -17,6 +17,7 @@ aliases:
 - hisense/h50-lite
 - hisense/infinity-h50-zoom
 - hisense/infinity-h72-pro
+- hisense/infinity-h60-5g
 models:
 - name: Infinity E30 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -85,3 +86,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hisense/infinity-h72-pro
+- name: Infinity H60 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hisense/infinity-h60-5g

@@ -16,6 +16,15 @@ aliases:
 - infocus/if9002
 - infocus/m6s
 - infocus/m7s
+- infocus/m320
+- infocus/m370
+- infocus/m425
+- infocus/m560
+- infocus/m810
+- infocus/m812
+- infocus/m320u
+- infocus/m372
+- infocus/m808
 models:
 - name: M2+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -68,3 +77,48 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infocus/m7s
+- name: M320
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m320
+  - infocus/m320u
+- name: M370
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m370
+  - infocus/m372
+- name: M425
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m425
+- name: M560
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m560
+  - infocus/m808
+- name: M810
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m810
+- name: M812
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/m812

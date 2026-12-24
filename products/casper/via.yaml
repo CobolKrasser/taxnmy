@@ -55,6 +55,9 @@ aliases:
 - casper/via-x40
 - casper/via-x45
 - casper/via-x30-plus
+- casper/via-a6108
+- foxconn/casper-via-a6108
+- casper/casper-via-a6108
 models:
 - name: VIA_A1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -386,3 +389,12 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - casper/via-x45
+- name: Casper_VIA_A6108
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - casper/via-a6108
+  - foxconn/casper-via-a6108
+  - casper/casper-via-a6108

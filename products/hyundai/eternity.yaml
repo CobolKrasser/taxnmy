@@ -19,6 +19,9 @@ aliases:
 - hyundai/eternity-p7
 - hyundai/eternity-w42
 - hyundai/eternity-w44
+- hyundai/eternity-g50
+- hyundai/eternity-g57
+- hyundai/eternity-g60
 models:
 - name: Eternity A24
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -104,3 +107,24 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hyundai/eternity-w44
+- name: Hyundai_Eternity_G50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/eternity-g50
+- name: Hyundai_Eternity_G57
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/eternity-g57
+- name: Hyundai_Eternity_G60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hyundai/eternity-g60

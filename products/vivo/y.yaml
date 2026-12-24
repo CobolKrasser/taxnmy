@@ -164,6 +164,9 @@ aliases:
 - vivo/y38-5g
 - vivo/y39-5g
 - vivo/y58-5g
+- vivo/y56-5g
+- vivo/t2-5g
+- vivo/t4x-5g
 models:
 - name: Y01A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -258,6 +261,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y100a
+  - vivo/t2-5g
 - name: Y11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -1069,6 +1073,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y31-pro-5g
+  - vivo/t4x-5g
 - name: Y19s 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -1174,3 +1179,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y58-5g
+- name: Y56 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vivo/y56-5g

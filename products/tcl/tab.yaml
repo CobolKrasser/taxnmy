@@ -36,6 +36,10 @@ aliases:
 - tcl/tab-disney-edition-2
 - tcl/tab-lite
 - tcl/tab10-gen2
+- tcl/tab-kids
+- tcl/tab-10s-4g
+- tcl/tab-11-lte
+- tcl/tab10-lte-gen2
 models:
 - name: TAB 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -100,6 +104,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/tab-10s
+  - tcl/tab-10s-4g
 - name: TAB 10s 2022
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -121,6 +126,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/tab-11
+  - tcl/tab-11-lte
 - name: TAB 11 FE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -240,3 +246,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/tab10-gen2
+  - tcl/tab10-lte-gen2
+- name: TAB kids
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/tab-kids

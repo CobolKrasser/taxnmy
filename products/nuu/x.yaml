@@ -13,6 +13,8 @@ aliases:
 - nuu/x4
 - nuu/x5
 - nuu/x7
+- nuu/x10-5g
+- nuu/x6
 models:
 - name: X6 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -56,3 +58,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - nuu/x7
+- name: X10 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/x10-5g
+- name: X6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nuu/x6

@@ -13,6 +13,7 @@ aliases:
 - walton/xanon-x50
 - walton/xanon-x90
 - walton/xanon-x91
+- walton/xanon-x22-5g
 models:
 - name: XANON X1 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -56,3 +57,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - walton/xanon-x91
+- name: XANON X22 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - walton/xanon-x22-5g

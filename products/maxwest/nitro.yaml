@@ -33,6 +33,8 @@ aliases:
 - maxwest/nitro-n67
 - maxwest/nitro-n68
 - maxwest/nitro-phablet-9s
+- maxwest/nitro-4n-lte
+- maxwest/nitro-4s-lte
 models:
 - name: Nitro 4X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -216,3 +218,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - maxwest/nitro-phablet-9s
+- name: Nitro 4N LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - maxwest/nitro-4n-lte
+- name: Nitro_4s_LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - maxwest/nitro-4s-lte

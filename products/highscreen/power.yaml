@@ -9,6 +9,8 @@ versions:
 aliases:
 - highscreen/power-four
 - highscreen/power-ice-evo
+- highscreen/power-ice
+- highscreen/power-rage
 models:
 - name: Power Four
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +26,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - highscreen/power-ice-evo
+- name: Power Ice
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - highscreen/power-ice
+- name: Power Rage
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - highscreen/power-rage

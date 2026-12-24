@@ -59,6 +59,7 @@ aliases:
 - realme/c51
 - oppo/realme-c51
 - realme/realme-c51
+- realme/c83-5g
 models:
 - name: C01
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -328,3 +329,10 @@ models:
   - realme/c51
   - oppo/realme-c51
   - realme/realme-c51
+- name: C83 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/c83-5g

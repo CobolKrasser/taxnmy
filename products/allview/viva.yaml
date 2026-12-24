@@ -24,6 +24,15 @@ aliases:
 - allview/viva-play-804
 - allview/viva-play-804-eea
 - allview/viva-h801-lte
+- allview/viva-h10-lte
+- allview/viva-h1001-lte
+- allview/viva-h1002-lte
+- allview/viva-h1003-lte
+- allview/viva-h1004-lte
+- allview/viva-h7-lte
+- allview/viva-h701-lte
+- allview/viva-h8-lte
+- allview/viva-h802-lte
 models:
 - name: Viva 1001G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -138,3 +147,66 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - allview/viva-h801-lte
+- name: Viva H10 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/viva-h10-lte
+- name: Viva H1001 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/viva-h1001-lte
+- name: Viva H1002 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/viva-h1002-lte
+- name: Viva H1003 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/viva-h1003-lte
+- name: Viva H1004 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/viva-h1004-lte
+- name: Viva H7 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/viva-h7-lte
+- name: Viva_H701_LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/viva-h701-lte
+- name: Viva H8 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/viva-h8-lte
+- name: Viva H802 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - allview/viva-h802-lte

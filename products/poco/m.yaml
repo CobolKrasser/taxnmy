@@ -36,6 +36,12 @@ aliases:
 - poco/m7
 - xiaomi/poco-m7
 - poco/poco-m7
+- poco/m4-5g
+- xiaomi/poco-m4-5g
+- poco/poco-m4-5g
+- poco/m8-5g
+- xiaomi/poco-m8-5g
+- poco/poco-m8-5g
 models:
 - name: M2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -116,3 +122,21 @@ models:
   - poco/m7
   - xiaomi/poco-m7
   - poco/poco-m7
+- name: M4 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m4-5g
+  - xiaomi/poco-m4-5g
+  - poco/poco-m4-5g
+- name: M8 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m8-5g
+  - xiaomi/poco-m8-5g
+  - poco/poco-m8-5g

@@ -10,6 +10,11 @@ aliases:
 - prestigio/muze-3708-3g
 - prestigio/muze-a3
 - prestigio/muze-v3
+- prestigio/muze-e5-lte
+- prestigio/psp5545duo
+- prestigio/muze-u3-lte
+- prestigio/psp3515duo
+- prestigio/psp3515duo-ru
 models:
 - name: Muze 3708 3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -32,3 +37,20 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - prestigio/muze-v3
+- name: MUZE E5 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/muze-e5-lte
+  - prestigio/psp5545duo
+- name: MUZE U3 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/muze-u3-lte
+  - prestigio/psp3515duo
+  - prestigio/psp3515duo-ru

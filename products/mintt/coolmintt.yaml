@@ -9,6 +9,12 @@ versions:
 aliases:
 - mintt/coolmintt-blaze-2
 - mintt/coolmintt-rival-3
+- mintt/coolmintt-niu
+- mintt/coolmintt-p2
+- mintt/coolmintt-rival
+- mintt/coolmintt-x10
+- mintt/coolmintt-x7
+- mintt/coolmintt-x9
 models:
 - name: CoolMintt_Blaze_2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +30,45 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mintt/coolmintt-rival-3
+- name: COOLMINTT NIU
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mintt/coolmintt-niu
+- name: Coolmintt P2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mintt/coolmintt-p2
+- name: CoolMintt Rival
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mintt/coolmintt-rival
+- name: COOLMINTT_X10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mintt/coolmintt-x10
+- name: COOLMINTT_X7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mintt/coolmintt-x7
+- name: COOLMINTT_X9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mintt/coolmintt-x9

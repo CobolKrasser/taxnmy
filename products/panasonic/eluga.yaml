@@ -30,6 +30,10 @@ aliases:
 - panasonic/eluga-y-pro
 - panasonic/eluga-z
 - panasonic/eluga-z1
+- panasonic/eluga-arc
+- panasonic/eluga-arc-2
+- panasonic/eluga-l-4g
+- panasonic/eluga-pulse
 models:
 - name: ELUGA (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -200,3 +204,31 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/eluga-z1
+- name: Eluga Arc
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-arc
+- name: Eluga Arc 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-arc-2
+- name: ELUGA L 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-l-4g
+- name: Eluga Pulse
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/eluga-pulse

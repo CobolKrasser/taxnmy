@@ -18,6 +18,17 @@ aliases:
 - gionee/f301
 - gionee/f303
 - gionee/f9
+- gionee/f100
+- gionee/f100b
+- gionee/f103
+- gionee/f105
+- gionee/f109
+- gionee/f205
+- gionee/f5
+- gionee/f105l
+- gionee/f109l
+- gionee/f205l
+- gionee/f5l
 models:
 - name: F10 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -96,3 +107,56 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/f9
+- name: F100
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f100
+- name: F100B
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f100b
+- name: F103
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f103
+- name: F105
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f105
+  - gionee/f105l
+- name: F109
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f109
+  - gionee/f109l
+- name: F205
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f205
+  - gionee/f205l
+- name: F5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/f5
+  - gionee/f5l

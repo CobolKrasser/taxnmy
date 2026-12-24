@@ -11,6 +11,10 @@ aliases:
 - orbic/r4s14v-visible
 - orbic/r667l5u-vzw
 - orbic/r370h
+- orbic/r10l5tr
+- orbic/r8l5t
+- orbic/rc656lmbtf
+- orbic/rc656ltgl
 models:
 - name: R4S14_VZW
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -19,6 +23,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orbic/r4s14-vzw
+  - orbic/rc656lmbtf
+  - orbic/rc656ltgl
 - name: R4S14V_Visible
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -40,3 +46,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orbic/r370h
+- name: R10L5TR
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orbic/r10l5tr
+- name: R8L5T
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orbic/r8l5t

@@ -11,6 +11,7 @@ aliases:
 - mobiwire/v-45
 - mobiwire/v-lite-2
 - mobiwire/v-smart-2
+- mobiwire/v-pro-2-4g
 models:
 - name: V.40
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -40,3 +41,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobiwire/v-smart-2
+- name: V Pro 2 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/v-pro-2-4g

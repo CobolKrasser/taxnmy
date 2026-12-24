@@ -21,6 +21,8 @@ aliases:
 - zte/axon-11-5g
 - zte/axon-10s-pro-5g
 - zte/axon-30-5g
+- zte/axon-20-5g
+- zte/axon-watch
 models:
 - name: Axon 10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -103,3 +105,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/axon-30-5g
+- name: Axon 20 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/axon-20-5g
+- name: AXON WATCH
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/axon-watch

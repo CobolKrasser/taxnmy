@@ -13,6 +13,8 @@ aliases:
 - iris/vox-pop-plus
 - iris/vox-pop-pro
 - iris/vox-steel-plus
+- iris/vox-alpha
+- iris/vox-energy
 models:
 - name: VOX 4s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -56,3 +58,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iris/vox-steel-plus
+- name: VOX Alpha
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iris/vox-alpha
+- name: VOX Energy
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iris/vox-energy

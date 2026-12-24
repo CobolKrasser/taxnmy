@@ -16,6 +16,7 @@ aliases:
 - multilaser/g-pro-2
 - multilaser/g-pro-3
 - multilaser/g-pro-3s
+- multilaser/g-vivo
 models:
 - name: G (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -85,3 +86,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - multilaser/g-pro-3s
+- name: G VIVO
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - multilaser/g-vivo

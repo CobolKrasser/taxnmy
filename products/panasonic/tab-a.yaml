@@ -9,6 +9,8 @@ versions:
 aliases:
 - panasonic/tab-a05-ba1
 - panasonic/tab-a05-sa2
+- panasonic/tab-a01
+- panasonic/tab-a02
 models:
 - name: TAB-A05-BA1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +26,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/tab-a05-sa2
+- name: TAB-A01
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/tab-a01
+- name: TAB-A02
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - panasonic/tab-a02

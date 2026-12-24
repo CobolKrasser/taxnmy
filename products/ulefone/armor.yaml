@@ -54,6 +54,7 @@ aliases:
 - ulefone/armor-10-5g
 - ulefone/armor-11-5g
 - ulefone/armor-12-5g
+- ulefone/armor-25t-4g
 models:
 - name: Armor 12S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -369,3 +370,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-12-5g
+- name: Armor 25T 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ulefone/armor-25t-4g

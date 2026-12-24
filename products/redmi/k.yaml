@@ -96,6 +96,12 @@ aliases:
 - redmi/k90-pro-max
 - xiaomi/redmi-k90-pro-max
 - redmi/redmi-k90-pro-max
+- redmi/k-pad
+- xiaomi/redmi-k-pad
+- redmi/redmi-k-pad
+- redmi/k-pad-2
+- xiaomi/redmi-k-pad-2
+- redmi/redmi-k-pad-2
 models:
 - name: K100 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -353,3 +359,21 @@ models:
   - redmi/k90-pro-max
   - xiaomi/redmi-k90-pro-max
   - redmi/redmi-k90-pro-max
+- name: K Pad
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/k-pad
+  - xiaomi/redmi-k-pad
+  - redmi/redmi-k-pad
+- name: K Pad 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/k-pad-2
+  - xiaomi/redmi-k-pad-2
+  - redmi/redmi-k-pad-2

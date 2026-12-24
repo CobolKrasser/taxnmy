@@ -28,6 +28,8 @@ aliases:
 - bmobile/bl63
 - bmobile/bl65
 - bmobile/bl70
+- bmobile/bl50
+- bmobile/bl60m-mv05
 models:
 - name: BL50 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -176,3 +178,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmobile/bl70
+- name: BL50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl50
+- name: BL60M_MV05
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bmobile/bl60m-mv05

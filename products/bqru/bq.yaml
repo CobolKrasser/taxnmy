@@ -56,6 +56,8 @@ aliases:
 - bqru/bq-7083g-plus
 - bqru/bq-5202
 - bqru/bq-6042
+- bqru/bq-5044-strike-lte
+- bqru/bq-5510-strike-power-max-4g
 models:
 - name: BQ-4030G Nice Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -388,3 +390,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bqru/bq-6042
+- name: BQ-5044 Strike LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bqru/bq-5044-strike-lte
+- name: BQ-5510 Strike Power Max 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - bqru/bq-5510-strike-power-max-4g

@@ -39,6 +39,8 @@ aliases:
 - positivo/ypy-tq7
 - positivo/ypy-l1050
 - positivo/ypy-l700
+- positivo/ypy-10-3g
+- positivo/ypy-10fta
 models:
 - name: Ypy 07FTB
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -252,3 +254,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - positivo/ypy-tq7
+- name: YPY 10 3G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - positivo/ypy-10-3g
+  - positivo/ypy-10fta

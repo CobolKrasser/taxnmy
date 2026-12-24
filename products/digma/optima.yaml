@@ -27,6 +27,16 @@ aliases:
 - digma/optima-prime-3-3g-ts7131mg
 - digma/optima-prime-4-3g-tt7174pg
 - digma/optima-prime-5-3g-ts7198pg
+- digma/optima-10-x702-4g
+- digma/optima-1024n-4g-tt1188pl
+- digma/optima-1025n-4g-ts1190ml
+- digma/optima-1411d-4g-ts1273pl
+- digma/optima-1440e-4g-ts1269pl
+- digma/optima-7018n-4g-ts7179ml
+- digma/optima-8-x701-4g
+- digma/optima-8-z801-4g
+- digma/optima-8019n-4g
+- digma/optima-8258c-4g-ts8275ml
 models:
 - name: Optima_10_A500S_3G_TS1220PG
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -168,3 +178,73 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - digma/optima-prime-5-3g-ts7198pg
+- name: Optima_10_X702_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/optima-10-x702-4g
+- name: Optima 1024N 4G TT1188PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/optima-1024n-4g-tt1188pl
+- name: Optima 1025N 4G TS1190ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/optima-1025n-4g-ts1190ml
+- name: Optima 1411D 4G TS1273PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/optima-1411d-4g-ts1273pl
+- name: Optima 1440E 4G TS1269PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/optima-1440e-4g-ts1269pl
+- name: Optima 7018N 4G TS7179ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/optima-7018n-4g-ts7179ml
+- name: Optima_8_X701_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/optima-8-x701-4g
+- name: Optima_8_Z801_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/optima-8-z801-4g
+- name: Optima_8019N_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/optima-8019n-4g
+- name: Optima 8258C 4G TS8275ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/optima-8258c-4g-ts8275ml

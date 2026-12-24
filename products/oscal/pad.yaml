@@ -35,6 +35,8 @@ aliases:
 - oscal/pad60-eea
 - oscal/pad60-neu
 - oscal/pad-5-kids
+- oscal/pad-30-wifi
+- oscal/pad-80-wifi
 models:
 - name: Pad_10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -160,3 +162,17 @@ models:
   - oscal/pad60
   - oscal/pad60-eea
   - oscal/pad60-neu
+- name: Pad 30 WiFi
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-30-wifi
+- name: Pad 80 WiFi
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oscal/pad-80-wifi

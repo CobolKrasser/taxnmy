@@ -11,6 +11,21 @@ aliases:
 - huawei/g7-plus
 - huawei/g9-plus
 - huawei/g6
+- huawei/g350
+- huawei/g506
+- huawei/g520
+- huawei/g606
+- huawei/g606-t00
+- huawei/g610
+- huawei/g610-u15
+- huawei/g610-u20
+- huawei/g630
+- huawei/g700
+- huawei/g716
+- huawei/g730
+- huawei/g730-u10
+- huawei/g730-u30
+- huawei/g8
 models:
 - name: G Elite Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -26,6 +41,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/g7-plus
+  - huawei/g8
+  identifiers:
+  - cpe: cpe:2.3:h:huawei:g8
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:g8&resultsPerPage=1
 - name: G9 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -40,3 +59,71 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/g6
+- name: G350
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g350
+- name: G506
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g506
+- name: G520
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g520
+- name: G606
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g606
+  - huawei/g606-t00
+- name: G610
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g610
+  - huawei/g610-u15
+  - huawei/g610-u20
+- name: G630
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g630
+- name: G700
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g700
+- name: G716
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g716
+- name: G730
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g730
+  - huawei/g730-u10
+  - huawei/g730-u30

@@ -17,6 +17,8 @@ aliases:
 - acer/one-8-t9-422l
 - acer/one-t10-22l
 - acer/one-t11-22l
+- acer/one-10-t9-1212l
+- acer/one-8-t2
 models:
 - name: One 10 T4-129L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -82,3 +84,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/one-t11-22l
+- name: Acer_One_10_T9-1212L
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/one-10-t9-1212l
+- name: Acer_one_8_T2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - acer/one-8-t2

@@ -30,6 +30,10 @@ aliases:
 - sky-devices/sky-prestigex1
 - sky-devices/sky-prestigex2
 - sky-devices/sky-pro-iii
+- sky-devices/sky-black
+- sky-devices/sky-black2
+- sky-devices/sky-prestige
+- sky-devices/sky-volt
 models:
 - name: SKY 5.0LM
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -192,3 +196,31 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/sky-pro-iii
+- name: SKY Black
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sky-devices/sky-black
+- name: SKY Black2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sky-devices/sky-black2
+- name: SKY Prestige
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sky-devices/sky-prestige
+- name: SKY Volt
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sky-devices/sky-volt

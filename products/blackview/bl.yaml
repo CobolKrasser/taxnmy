@@ -15,6 +15,7 @@ aliases:
 - blackview/bl8800
 - blackview/bl8800pro
 - blackview/bl9000
+- blackview/bl7000
 models:
 - name: BL6000Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -66,3 +67,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bl9000
+- name: BL7000
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/bl7000

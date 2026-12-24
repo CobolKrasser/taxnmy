@@ -9,6 +9,8 @@ versions:
 aliases:
 - navon/supreme-chief
 - navon/supreme-pro
+- navon/supreme-fine
+- navon/supreme-pure
 models:
 - name: Supreme Chief
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +26,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - navon/supreme-pro
+- name: Supreme Fine
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - navon/supreme-fine
+- name: Supreme Pure
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - navon/supreme-pure

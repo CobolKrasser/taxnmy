@@ -18,6 +18,7 @@ aliases:
 - teclast/t65plus
 - teclast/t65plus-eea
 - teclast/t65plus-row
+- teclast/t65-a5d8
 models:
 - name: T65 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -51,3 +52,10 @@ models:
   - teclast/t65plus
   - teclast/t65plus-eea
   - teclast/t65plus-row
+- name: T65_A5D8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - teclast/t65-a5d8

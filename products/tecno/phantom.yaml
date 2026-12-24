@@ -15,6 +15,12 @@ aliases:
 - tecno/phantom6s
 - tecno/phantom8
 - tecno/phantom8s
+- tecno/phantom-v-flip-5g
+- tecno/phantom-v-flip2-5g
+- tecno/phantom-v-fold
+- tecno/phantom-v-fold2-5g
+- tecno/phantom-x
+- tecno/phantom-x2-5g
 models:
 - name: Phantom 9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -72,3 +78,45 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/phantom8s
+- name: PHANTOM V Flip 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom-v-flip-5g
+- name: PHANTOM V Flip2 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom-v-flip2-5g
+- name: PHANTOM V Fold
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom-v-fold
+- name: PHANTOM V Fold2 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom-v-fold2-5g
+- name: PHANTOM X
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom-x
+- name: PHANTOM X2 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/phantom-x2-5g

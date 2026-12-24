@@ -9,6 +9,8 @@ versions:
 aliases:
 - infocus/jtouch-13e
 - infocus/jtouch-series-13
+- infocus/jtouch-26-advanced-series
+- infocus/jtouch-26-essential-series
 models:
 - name: JTouch 13e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +26,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infocus/jtouch-series-13
+- name: JTOUCH_26_ADVANCED_SERIES
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/jtouch-26-advanced-series
+- name: JTOUCH_26_ESSENTIAL_SERIES
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infocus/jtouch-26-essential-series

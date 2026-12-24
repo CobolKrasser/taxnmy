@@ -31,6 +31,14 @@ aliases:
 - nubia/nubia-z70s-ultra
 - nubia/z18-mini
 - nubia/z9-max
+- nubia/z17
+- nubia/z18
+- nubia/z5
+- zte/nubia-z5
+- nubia/nubia-z5
+- nubia/z80
+- zte/nubia-z80
+- nubia/nubia-z80
 models:
 - name: Z30 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -109,3 +117,33 @@ models:
     listed: https://wiki.lineageos.org/devices/nx512j/
   aliases:
   - nubia/z9-max
+- name: Z17
+  source: https://wiki.lineageos.org/devices/nx563j/
+  versions:
+    source: https://wiki.lineageos.org/devices/nx563j/
+  aliases:
+  - nubia/z17
+- name: Z18
+  source: https://wiki.lineageos.org/devices/nx606j/
+  versions:
+    source: https://wiki.lineageos.org/devices/nx606j/
+  aliases:
+  - nubia/z18
+- name: Z5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nubia/z5
+  - zte/nubia-z5
+  - nubia/nubia-z5
+- name: Z80
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nubia/z80
+  - zte/nubia-z80
+  - nubia/nubia-z80

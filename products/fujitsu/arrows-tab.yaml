@@ -10,6 +10,9 @@ aliases:
 - fujitsu/arrows-tab-f-05e
 - fujitsu/arrows-tab-fjt21
 - fujitsu/arrows-tab-m01t
+- fujitsu/arrows-tab-lte-f-01d
+- fujitsu/arrows-tab-wi-fi-far70b
+- fujitsu/arrows-tab-wi-fi-far75a-70a
 models:
 - name: ARROWS Tab F-05E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -32,3 +35,21 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/arrows-tab-m01t
+- name: ARROWS Tab LTE F-01D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:fujitsu:arrows_tab_lte_f-01d
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:fujitsu:arrows_tab_lte_f-01d&resultsPerPage=1
+  aliases:
+  - fujitsu/arrows-tab-lte-f-01d
+  - fujitsu/arrows-tab-wi-fi-far75a-70a
+- name: ARROWS Tab Wi-Fi FAR70B
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fujitsu/arrows-tab-wi-fi-far70b

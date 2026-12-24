@@ -12,6 +12,15 @@ aliases:
 - lenovo/tab-8
 - lenovo/tab8
 - lenovo/tab6
+- lenovo/tab-extreme
+- lenovo/tab-extreme-tb570fu
+- lenovo/tab-extreme-tb570zu-tb570fu
+- lenovo/tab-extreme-tb570zu
+- lenovo/tab-plus
+- lenovo/tab-plus-tb351fu
+- lenovo/tab-plus-gen-2
+- lenovo/tab-qt-k11
+- lenovo/tab-v7
 models:
 - name: TAB 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -42,3 +51,42 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/tab6
+- name: Tab Extreme
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-extreme
+  - lenovo/tab-extreme-tb570fu
+  - lenovo/tab-extreme-tb570zu-tb570fu
+  - lenovo/tab-extreme-tb570zu
+- name: Tab Plus
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-plus
+  - lenovo/tab-plus-tb351fu
+- name: Tab Plus Gen 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-plus-gen-2
+- name: Tab QT K11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-qt-k11
+- name: Tab V7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-v7

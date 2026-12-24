@@ -25,6 +25,7 @@ aliases:
 - huawei/mate-20-pro
 - huawei/mate-20-pro-ud
 - huawei/mate-9-pro
+- huawei/mate-20-x-5g
 models:
 - name: Mate 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -141,6 +142,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:mate_20_x&resultsPerPage=1
   aliases:
   - huawei/mate-20-x
+  - huawei/mate-20-x-5g
 - name: Mate 10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

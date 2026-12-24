@@ -98,6 +98,13 @@ aliases:
 - htc/desire-830-dual-sim
 - htc/desire-650-dual-sim
 - htc/desire-21-pro-5g
+- htc/desire-210-dual-sim
+- htc/desire-22-5g
+- htc/desire-326g-dual-sim
+- htc/desire-616-dual-sim
+- htc/desire-630-dual-sim
+- htc/desire-l-dual-sim
+- htc/t528w
 models:
 - name: Desire (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -630,3 +637,46 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-21-pro-5g
+- name: Desire 210 dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-210-dual-sim
+- name: Desire 22 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-22-5g
+- name: Desire 326G dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-326g-dual-sim
+- name: Desire 616 dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-616-dual-sim
+- name: Desire 630 dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-630-dual-sim
+- name: Desire L dual sim
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/desire-l-dual-sim
+  - htc/t528w

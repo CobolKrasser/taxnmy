@@ -28,6 +28,7 @@ aliases:
 - asus/zenpad-z10
 - asus/zenpad-z8
 - asus/zenpad-z8s
+- asus/zenpad-3s-10-lte-z500kl
 models:
 - name: ZenPad 10 (Z300C)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -163,3 +164,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenpad-z8s
+- name: ZenPad 3S 10 LTE (Z500KL)
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - asus/zenpad-3s-10-lte-z500kl

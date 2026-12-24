@@ -17,6 +17,8 @@ aliases:
 - prestigio/grace-x3
 - prestigio/grace-x5
 - prestigio/grace-x7
+- prestigio/grace-v7-lte
+- prestigio/grace-y7-lte
 models:
 - name: Grace (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -93,3 +95,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - prestigio/grace-x7
+- name: GRACE V7 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/grace-v7-lte
+- name: Grace Y7 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/grace-y7-lte

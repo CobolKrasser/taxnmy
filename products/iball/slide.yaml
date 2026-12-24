@@ -17,6 +17,11 @@ aliases:
 - iball/slide-snap-4g2
 - iball/slide-twinkle-i5
 - iball/slide-wings-4gp
+- iball/slide-imprint-4g
+- iball/slide-iris-drishti-4g
+- iball/slide-majestic-01
+- iball/slide-skye-03
+- iball/slide-spirit-v2
 models:
 - name: iBall_Slide (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -86,3 +91,38 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iball/slide-wings-4gp
+- name: Slide Imprint 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iball/slide-imprint-4g
+- name: Slide Iris Drishti 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iball/slide-iris-drishti-4g
+- name: iBall_Slide_Majestic_01
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iball/slide-majestic-01
+- name: iBall_Slide_Skye_03
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iball/slide-skye-03
+- name: iBall_Slide_Spirit_V2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iball/slide-spirit-v2

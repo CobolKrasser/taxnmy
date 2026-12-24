@@ -91,6 +91,11 @@ aliases:
 - oppo/cph2237
 - oppo/reno8-5g
 - oppo/reno9-pro-5g
+- oppo/reno16c-5g
+- oppo/f25-pro-5g
+- oppo/reno16-f-5g
+- oppo/reno16-fs-5g-reno16-f-5g
+- oppo/f21-pro-5g
 models:
 - name: Reno (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -179,6 +184,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/reno11-a
+  - oppo/f25-pro-5g
 - name: Reno12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -513,6 +519,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/reno7-z-5g
+  - oppo/f21-pro-5g
 - name: Reno7/F21 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -595,3 +602,12 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/reno9-pro-5g
+- name: Reno16c 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/reno16c-5g
+  - oppo/reno16-f-5g
+  - oppo/reno16-fs-5g-reno16-f-5g

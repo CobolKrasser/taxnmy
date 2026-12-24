@@ -36,6 +36,13 @@ aliases:
 - vodafone/smart-x9
 - zte/vodafone-smart-x9
 - vodafone/vodafone-smart-x9
+- vodafone/smart-chat
+- zte/vodafone-smart-chat
+- vodafone/vodafone-smart-chat
+- vodafone/smart-iii-with-nfc
+- alcatel/vodafone-975n
+- alcatel/vodafone-smart-iii-with-nfc
+- vodafone/vodafone-smart-iii-with-nfc
 models:
 - name: Smart E8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -163,6 +170,10 @@ models:
   - vodafone/smart-iii
   - alcatel/vodafone-smart-iii
   - vodafone/vodafone-smart-iii
+  - vodafone/smart-iii-with-nfc
+  - alcatel/vodafone-975n
+  - alcatel/vodafone-smart-iii-with-nfc
+  - vodafone/vodafone-smart-iii-with-nfc
 - name: Smart ultra 6
   publisher: zte
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -183,3 +194,13 @@ models:
   - vodafone/smart-x9
   - zte/vodafone-smart-x9
   - vodafone/vodafone-smart-x9
+- name: Smart Chat
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - vodafone/smart-chat
+  - zte/vodafone-smart-chat
+  - vodafone/vodafone-smart-chat
+  publisher: zte

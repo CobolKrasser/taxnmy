@@ -65,6 +65,13 @@ aliases:
 - iqoo/z11s
 - iqoo/z11x
 - iqoo/z9-lite
+- iqoo/z10-5g
+- vivo/iqoo-z10-5g
+- iqoo/iqoo-z10-5g
+- iqoo/z10-lite-5g
+- iqoo/z11-5g
+- iqoo/z11-lite-5g
+- iqoo/z11-lite-44w-5g
 models:
 - name: Z10 Turbo Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -273,3 +280,34 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iqoo/z9-lite
+- name: Z10 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z10-5g
+  - vivo/iqoo-z10-5g
+  - iqoo/iqoo-z10-5g
+- name: Z10 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z10-lite-5g
+- name: Z11 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z11-5g
+- name: Z11 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z11-lite-5g
+  - iqoo/z11-lite-44w-5g

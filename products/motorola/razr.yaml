@@ -97,6 +97,8 @@ aliases:
 - motorola/razr-plus-2026
 - motorola-mobility/motorola-razr-plus-2026
 - motorola/motorola-razr-plus-2026
+- motorola/razr-5g
+- motorola/razr-2020
 models:
 - name: razr (2019)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -360,3 +362,11 @@ models:
   - motorola/razr-plus-2026
   - motorola-mobility/motorola-razr-plus-2026
   - motorola/motorola-razr-plus-2026
+- name: razr 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - motorola/razr-5g
+  - motorola/razr-2020

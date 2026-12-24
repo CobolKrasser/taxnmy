@@ -12,6 +12,8 @@ aliases:
 - cloudfone/thrill-plus-2
 - cloudfone/thrill-power-n
 - cloudfone/thrillboost2plus
+- cloudfone/thrill-snap
+- cloudfone/thrill-view
 models:
 - name: Thrill Boost 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -48,3 +50,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cloudfone/thrillboost2plus
+- name: Thrill Snap
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cloudfone/thrill-snap
+- name: Thrill View
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - cloudfone/thrill-view

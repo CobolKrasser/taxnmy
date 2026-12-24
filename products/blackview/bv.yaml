@@ -84,6 +84,8 @@ aliases:
 - blackview/bv9600
 - blackview/bv9800
 - blackview/bv9900
+- blackview/bv6000
+- blackview/bv6000-ru
 models:
 - name: BV4000Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -558,3 +560,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/bv9900
+- name: BV6000
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/bv6000
+  - blackview/bv6000-ru

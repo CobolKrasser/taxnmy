@@ -14,6 +14,7 @@ aliases:
 - lava/v7
 - lava/v8
 - lava/le9910
+- lava/v2-3gb
 models:
 - name: V7 Prime
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -58,3 +59,10 @@ models:
   aliases:
   - lava/v8
   - lava/le9910
+- name: V2 3GB
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/v2-3gb

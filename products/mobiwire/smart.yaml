@@ -14,6 +14,8 @@ aliases:
 - mobiwire/smart-n12
 - mobiwire/smart-p24
 - mobiwire/smart-v25
+- mobiwire/smart-green
+- mobiwire/vodafone-lite-4g
 models:
 - name: Smart C11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -64,3 +66,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobiwire/smart-v25
+- name: Smart Green
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiwire/smart-green
+  - mobiwire/vodafone-lite-4g

@@ -37,6 +37,10 @@ aliases:
 - lenovo/tab-m9-tb310fu
 - lenovo/tab-m9-tb310fu-tb310xu
 - lenovo/tab-m9-tb310xu
+- lenovo/tab-m10-5g
+- lenovo/tb360zu
+- lenovo/tab-m10-5g-tb360zu
+- lenovo/tb360zj
 models:
 - name: Tab M10 (3rd Gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -170,3 +174,13 @@ models:
   - lenovo/tab-m9-tb310fu
   - lenovo/tab-m9-tb310fu-tb310xu
   - lenovo/tab-m9-tb310xu
+- name: Tab M10 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-m10-5g
+  - lenovo/tb360zu
+  - lenovo/tab-m10-5g-tb360zu
+  - lenovo/tb360zj

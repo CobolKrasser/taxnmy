@@ -26,6 +26,7 @@ aliases:
 - lenovo/legion-9-16irx9
 - lenovo/legion-9-16irx9-bios
 - lenovo/legion-y70
+- lenovo/legion-phone-y70-new-generation
 models:
 - name: Legion 5 15AHP10
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
@@ -97,3 +98,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/legion-y70
+- name: Legion Phone Y70 New Generation
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/legion-phone-y70-new-generation

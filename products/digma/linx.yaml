@@ -15,6 +15,10 @@ aliases:
 - digma/linx-b510-3g-lt5037mg
 - digma/linx-joy-3g-lt5048mg
 - digma/linx-x1-pro-3g-ls4051mg
+- digma/linx-base-4g-lt5052ml
+- digma/linx-pay-4g-ls5053ml
+- digma/linx-rage-4g-ls5040pl
+- digma/linx-trix-4g-ls5041pl
 models:
 - name: LINX A452 3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -72,3 +76,31 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - digma/linx-x1-pro-3g-ls4051mg
+- name: LINX BASE 4G LT5052ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/linx-base-4g-lt5052ml
+- name: LINX PAY 4G LS5053ML
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/linx-pay-4g-ls5053ml
+- name: LINX RAGE 4G LS5040PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/linx-rage-4g-ls5040pl
+- name: LINX TRIX 4G LS5041PL
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - digma/linx-trix-4g-ls5041pl

@@ -19,6 +19,7 @@ aliases:
 - compaq/qtab-10-1-with-keyboard
 - compaq/qtab8-lte
 - compaq/qtab10-1-lte
+- compaq/qtab-plus-lte
 models:
 - name: QTab_87
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -98,3 +99,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - compaq/qtab10-1-lte
+- name: QTAB_PLUS_LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - compaq/qtab-plus-lte

@@ -16,6 +16,16 @@ aliases:
 - gionee/s11-lite
 - gionee/s8
 - gionee/s9
+- gionee/s10
+- gionee/s10b
+- gionee/s11
+- gionee/s5-1
+- gionee/s5-5
+- gionee/s6
+- gionee/s10l
+- gionee/s10c
+- gionee/s10bl
+- gionee/s11l
 models:
 - name: S plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -47,6 +57,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/s10-lite
+  - gionee/s10c
 - name: S11 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -68,3 +79,48 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/s9
+- name: S10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/s10
+  - gionee/s10l
+- name: S10B
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/s10b
+  - gionee/s10bl
+- name: S11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/s11
+  - gionee/s11l
+- name: S5.1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/s5-1
+- name: S5.5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/s5-5
+- name: S6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/s6
