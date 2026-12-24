@@ -19,27 +19,12 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2025-2146
   aliases:
   - canon/imageclass-lbp237dw
-- name: imageCLASS MF451dw
-  source: https://www.cve.org/CVERecord?id=CVE-2025-2146
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-2146
-  aliases:
-  - canon/imageclass-mf451dw
-- name: imageCLASS MF452dw
-  source: https://www.cve.org/CVERecord?id=CVE-2025-2146
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-2146
-  aliases:
-  - canon/imageclass-mf452dw
-- name: imageCLASS LBP230
-  source: https://www.cve.org/CVERecord?id=CVE-2025-14231
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-14231
-  aliases:
-  - canon/imageclass-lbp230-series
 - name: imageCLASS MF450
   source: https://www.cve.org/CVERecord?id=CVE-2025-14231
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-14231
   aliases:
   - canon/imageclass-mf450-series
+  - canon/imageclass-mf451dw
+  - canon/imageclass-mf452dw
+  second_source: https://www.cve.org/CVERecord?id=CVE-2025-2146
