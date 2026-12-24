@@ -21,6 +21,9 @@ models:
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/nicki/
+  aliases:
+  - sony/xperia-m-dual
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
 - name: Xperia M2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -58,10 +61,3 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-m2-aqua
-- name: Xperia M Dual
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - sony/xperia-m-dual

@@ -209,9 +209,6 @@ aliases:
 - redmi/note-14-pro-plus-5g
 - xiaomi/redmi-note-14-pro-plus-5g
 - redmi/redmi-note-14-pro-plus-5g
-- redmi/note-15-se-5g
-- xiaomi/redmi-note-15-se-5g
-- redmi/redmi-note-15-se-5g
 - redmi/note-15-pro-5g
 - xiaomi/redmi-note-15-pro-5g
 - redmi/redmi-note-15-pro-5g
@@ -401,9 +398,6 @@ models:
   - redmi/note-12-pro
   - xiaomi/redmi-note-12-pro
   - redmi/redmi-note-12-pro
-  - redmi/note-12-pro-5g
-  - xiaomi/redmi-note-12-pro-5g
-  - redmi/redmi-note-12-pro-5g
 - name: Note 12 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -520,9 +514,6 @@ models:
   - redmi/note-14-pro
   - xiaomi/redmi-note-14-pro
   - redmi/redmi-note-14-pro
-  - redmi/note-14-pro-5g
-  - xiaomi/redmi-note-14-pro-5g
-  - redmi/redmi-note-14-pro-5g
 - name: Note 14 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -553,9 +544,6 @@ models:
   - redmi/note-15
   - xiaomi/redmi-note-15
   - redmi/redmi-note-15
-  - redmi/note-15-se-5g
-  - xiaomi/redmi-note-15-se-5g
-  - redmi/redmi-note-15-se-5g
 - name: Note 15 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -565,9 +553,6 @@ models:
   - redmi/note-15-pro
   - xiaomi/redmi-note-15-pro
   - redmi/redmi-note-15-pro
-  - redmi/note-15-pro-5g
-  - xiaomi/redmi-note-15-pro-5g
-  - redmi/redmi-note-15-pro-5g
 - name: Note 15 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -607,9 +592,6 @@ models:
   - redmi/note-17
   - xiaomi/redmi-note-17
   - redmi/redmi-note-17
-  - redmi/note-17-5g
-  - xiaomi/redmi-note-17-5g
-  - redmi/redmi-note-17-5g
 - name: Note 17 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -791,3 +773,39 @@ models:
   - redmi/note-9-pro-max
   - xiaomi/redmi-note-9-pro-max
   - redmi/redmi-note-9-pro-max
+- name: Note 12 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/note-12-pro-5g
+  - xiaomi/redmi-note-12-pro-5g
+  - redmi/redmi-note-12-pro-5g
+- name: Note 14 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/note-14-pro-5g
+  - xiaomi/redmi-note-14-pro-5g
+  - redmi/redmi-note-14-pro-5g
+- name: Note 15 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/note-15-pro-5g
+  - xiaomi/redmi-note-15-pro-5g
+  - redmi/redmi-note-15-pro-5g
+- name: Note 17 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/note-17-5g
+  - xiaomi/redmi-note-17-5g
+  - redmi/redmi-note-17-5g

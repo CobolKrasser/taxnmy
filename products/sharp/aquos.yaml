@@ -13,7 +13,6 @@ aliases:
 - sharp/aquos-sh-m02-eva20
 - sharp/aquos-c10
 - sharp/aquos-compact-sh-02h
-- sharp/aquos-d10
 - sharp/aquos-ea
 - sharp/aquos-m1
 - sharp/aquos-mini-sh-m03
@@ -72,13 +71,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-compact-sh-02h
-- name: AQUOS D10
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - sharp/aquos-d10
 - name: AQUOS ea
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

@@ -20,6 +20,8 @@ models:
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-e-dual
 - name: Xperia E1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -56,10 +58,3 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-e5
-- name: Xperia E dual
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - sony/xperia-e-dual

@@ -54,7 +54,6 @@ aliases:
 - micromax/canvas-turbo
 - micromax/canvas-turbo-mini
 - micromax/canvas-xpress
-- micromax/canvas-xpress-2
 models:
 - name: Canvas 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -385,10 +384,3 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - micromax/canvas-xpress
-- name: Canvas Xpress 2
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - micromax/canvas-xpress-2

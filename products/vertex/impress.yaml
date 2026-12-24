@@ -34,8 +34,6 @@ aliases:
 - vertex/impress-life
 - vertex/impress-lightning
 - vertex/impress-lotus
-- vertex/impress-luck
-- vertex/impress-luck4g-nfc
 - vertex/impress-nero
 - vertex/impress-new
 - vertex/impress-pear
@@ -249,20 +247,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vertex/impress-lotus
-- name: Impress Luck
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vertex/impress-luck
-- name: Impress_Luck4G_NFC
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vertex/impress-luck4g-nfc
 - name: Impress_Nero
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
