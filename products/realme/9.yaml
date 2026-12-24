@@ -9,6 +9,7 @@ versions:
 aliases:
 - realme/9-pro-plus
 - realme/9i
+- realme/9-5g-speed-edition
 models:
 - name: 9 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -29,3 +30,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/9i
+- name: 9 5G Speed Edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/9-5g-speed-edition

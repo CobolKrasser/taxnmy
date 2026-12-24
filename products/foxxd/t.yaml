@@ -10,6 +10,8 @@ aliases:
 - foxxd/t8plus
 - foxxd/t8pro
 - foxxd/t8
+- foxxd/t10a
+- foxxd/t55
 models:
 - name: T8Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -32,3 +34,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - foxxd/t8
+- name: T10A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/t10a
+- name: T55
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/t55

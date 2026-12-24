@@ -16,6 +16,7 @@ aliases:
 - sigma-mobile/tab-a1035-ultra
 - sigma-mobile/tab-a1015
 - sigma-mobile/tab-a1020
+- sigma-mobile/tab-a802
 models:
 - name: Tab_A1010_Neo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -80,3 +81,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sigma-mobile/tab-a1020
+- name: Tab A802
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sigma-mobile/tab-a802

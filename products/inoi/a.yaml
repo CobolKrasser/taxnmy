@@ -19,6 +19,9 @@ aliases:
 - inoi/a150
 - inoi/a55-spectre-5g
 - inoi/a62-64gb
+- inoi/a126
+- inoi/a151
+- inoi/a160
 models:
 - name: A35 Adventure
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -92,3 +95,24 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - inoi/a62-64gb
+- name: A126
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - inoi/a126
+- name: A151
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - inoi/a151
+- name: A160
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - inoi/a160

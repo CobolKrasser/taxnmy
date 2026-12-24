@@ -26,6 +26,18 @@ aliases:
 - oukitel/ot6-kids
 - oukitel/ot6-kids-eea
 - oukitel/ot9
+- oukitel/ot12
+- oukitel/ot12-eea
+- oukitel/ot12-row
+- oukitel/ot15
+- oukitel/ot15-eea
+- oukitel/ot5
+- oukitel/ot5-eea
+- oukitel/ot7
+- oukitel/ot7-eea
+- oukitel/ot8
+- oukitel/ot8-eea
+- oukitel/ot8-row
 models:
 - name: OT13_A16
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -94,3 +106,45 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oukitel/ot9
+- name: OT12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot12
+  - oukitel/ot12-eea
+  - oukitel/ot12-row
+- name: OT15
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot15
+  - oukitel/ot15-eea
+- name: OT5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot5
+  - oukitel/ot5-eea
+- name: OT7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot7
+  - oukitel/ot7-eea
+- name: OT8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/ot8
+  - oukitel/ot8-eea
+  - oukitel/ot8-row

@@ -12,6 +12,9 @@ aliases:
 - samsung/galaxy-z-fold7
 - samsung/galaxy-z-fold8
 - samsung/galaxy-z-fold8-ultra
+- samsung/galaxy-z-fold2-5g
+- samsung/galaxy-z-fold-2
+- samsung/galaxy-z-fold3-5g
 models:
 - name: Galaxy Z Fold4
   source: https://endoflife.date/samsung-mobile
@@ -44,3 +47,20 @@ models:
   aliases:
   - samsung/galaxy-z-fold8
   - samsung/galaxy-z-fold8-ultra
+- name: Galaxy Z Fold2 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-z-fold2-5g
+  - samsung/galaxy-z-fold-2
+- name: Galaxy Z Fold3 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-z-fold3-5g

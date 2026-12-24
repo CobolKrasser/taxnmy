@@ -41,6 +41,9 @@ aliases:
 - samsung/galaxy-m40
 - samsung/galaxy-m51
 - samsung/galaxy-m62
+- samsung/galaxy-m35-5g
+- samsung/galaxy-m44-5g
+- samsung/galaxy-m52-5g
 models:
 - name: Galaxy M Pro2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -273,3 +276,23 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m62
+- name: Galaxy M35 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-m35-5g
+- name: Galaxy M44 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-m44-5g
+- name: Galaxy M52 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-m52-5g

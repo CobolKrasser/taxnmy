@@ -15,6 +15,21 @@ aliases:
 - gigaset/gs5-pro
 - gigaset/gs6
 - gigaset/gs6-pro
+- gigaset/gs100
+- gigaset/gs110
+- gigaset/gs160
+- gigaset/gs170
+- gigaset/gs180
+- gigaset/gs185
+- gigaset/gs190
+- gigaset/gs195
+- gigaset/gs270
+- gigaset/gs270-plus
+- gigaset/gs280
+- gigaset/gs290
+- gigaset/gs370
+- gigaset/gs370-plus
+- gigaset/gs80
 models:
 - name: GS5 LITE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -60,3 +75,96 @@ models:
   aliases:
   - gigaset/gs6
   - gigaset/gs6-pro
+- name: GS100
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs100
+- name: GS110
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs110
+- name: GS160
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs160
+- name: GS170
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs170
+- name: GS180
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs180
+- name: GS185
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs185
+- name: GS190
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs190
+- name: GS195
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs195
+- name: GS270
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs270
+  - gigaset/gs270-plus
+- name: GS280
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs280
+- name: GS290
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs290
+- name: GS370
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs370
+  - gigaset/gs370-plus
+- name: GS80
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gs80

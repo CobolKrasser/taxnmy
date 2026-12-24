@@ -22,6 +22,7 @@ aliases:
 - lava/x46
 - lava/x50
 - lava/x81
+- lava/x3
 models:
 - name: X28 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -122,3 +123,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/x81
+- name: X3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/x3

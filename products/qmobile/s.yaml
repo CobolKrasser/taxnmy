@@ -18,6 +18,7 @@ aliases:
 - qmobile/s6
 - qmobile/s8
 - qmobile/s9
+- qmobile/s15
 models:
 - name: S1 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -96,3 +97,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s9
+- name: S15
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/s15

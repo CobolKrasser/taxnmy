@@ -50,6 +50,9 @@ aliases:
 - samsung/galaxy-note-3-lte-n9008v
 - samsung/galaxy-note-8-0-gsm
 - samsung/galaxy-note-8-0-lte
+- samsung/galaxy-note-pro-12-2
+- samsung/galaxy-note-pro
+- samsung/galaxy-note10-5g
 models:
 - name: Galaxy Note (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -254,6 +257,7 @@ models:
   aliases:
   - samsung/galaxy-note10
   - samsung/galaxy-note10-plus
+  - samsung/galaxy-note10-5g
 - name: Galaxy Note 10.1 Wi-Fi (2014)
   source: https://wiki.lineageos.org/devices/n1awifi/
   versions:
@@ -297,3 +301,12 @@ models:
     listed: https://wiki.lineageos.org/devices/ha3g/
   aliases:
   - samsung/galaxy-note-3-international-3g
+- name: Galaxy Note Pro 12.2
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-note-pro-12-2
+  - samsung/galaxy-note-pro

@@ -21,6 +21,10 @@ aliases:
 - lg/l70-cdma
 - lg/l7-ii-dual
 - lg/l90-dual
+- lg/l-bello
+- lg/lbello
+- lg/l-fino
+- lg/l39c
 models:
 - name: L20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -108,3 +112,25 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/l7-ii-dual
+- name: L Bello
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/l-bello
+  - lg/lbello
+- name: L Fino
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/l-fino
+- name: L39C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/l39c

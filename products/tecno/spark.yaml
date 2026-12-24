@@ -55,6 +55,10 @@ aliases:
 - tecno/spark-pro
 - tecno/spark-slim
 - tecno/spark-youth
+- tecno/spark-10-5g
+- tecno/spark-20-pro-5g
+- tecno/spark-40-5g
+- tecno/spark-50-5g
 models:
 - name: SPARK (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -394,3 +398,31 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/spark-youth
+- name: SPARK 10 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/spark-10-5g
+- name: SPARK 20 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/spark-20-pro-5g
+- name: SPARK 40 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/spark-40-5g
+- name: SPARK 50 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/spark-50-5g

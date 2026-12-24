@@ -21,6 +21,7 @@ aliases:
 - lenovo/tab-plus-gen-2
 - lenovo/tab-qt-k11
 - lenovo/tab-v7
+- lenovo/tab-10
 models:
 - name: TAB 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -90,3 +91,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/tab-v7
+- name: TAB 10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lenovo/tab-10

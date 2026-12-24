@@ -13,6 +13,9 @@ aliases:
 - oneplus/nord-ce5
 - oneplus/nord-ce6
 - oneplus/nord-ce6-lite
+- oneplus/nord-ce-3-lite-5g
+- oneplus/nord-n30-5g
+- oneplus/nord-ce-5g
 models:
 - name: Nord CE 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -48,3 +51,16 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oneplus/nord-ce6-lite
+- name: Nord CE 3 Lite 5G
+  source: https://wiki.lineageos.org/devices/larry/
+  versions:
+    source: https://wiki.lineageos.org/devices/larry/variant1/
+  aliases:
+  - oneplus/nord-ce-3-lite-5g
+  - oneplus/nord-n30-5g
+- name: Nord CE 5G
+  source: https://wiki.lineageos.org/devices/ebba/
+  versions:
+    source: https://wiki.lineageos.org/devices/ebba/
+  aliases:
+  - oneplus/nord-ce-5g

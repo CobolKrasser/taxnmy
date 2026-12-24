@@ -15,6 +15,11 @@ aliases:
 - amazon/kindle-5th-generation
 - amazon/kindle-7th-generation
 - amazon/kindle-8th-generation
+- amazon/kindle-colorsoft-1st-generation
+- amazon/kindle-dx-2nd-generation
+- amazon/kindle-keyboard-3rd-generation
+- amazon/kindle-touch-4th-generation
+- amazon/kindle-voyage-7th-generation
 models:
 - name: Kindle (10th Generation)
   source: https://endoflife.date/kindle
@@ -82,3 +87,41 @@ models:
     source: https://endoflife.date/kindle
   aliases:
   - amazon/kindle-8th-generation
+- name: Kindle Colorsoft (1st Generation)
+  source: https://endoflife.date/kindle
+  versions:
+    source: https://endoflife.date/kindle
+  aliases:
+  - amazon/kindle-colorsoft-1st-generation
+- name: Kindle DX (2nd Generation)
+  source: https://endoflife.date/kindle
+  versions:
+    source: https://endoflife.date/kindle
+  archived:
+    source: https://endoflife.date/kindle
+  aliases:
+  - amazon/kindle-dx-2nd-generation
+- name: Kindle Keyboard (3rd Generation)
+  source: https://endoflife.date/kindle
+  versions:
+    source: https://endoflife.date/kindle
+  archived:
+    source: https://endoflife.date/kindle
+  aliases:
+  - amazon/kindle-keyboard-3rd-generation
+- name: Kindle Touch (4th Generation)
+  source: https://endoflife.date/kindle
+  versions:
+    source: https://endoflife.date/kindle
+  archived:
+    source: https://endoflife.date/kindle
+  aliases:
+  - amazon/kindle-touch-4th-generation
+- name: Kindle Voyage (7th Generation)
+  source: https://endoflife.date/kindle
+  versions:
+    source: https://endoflife.date/kindle
+  archived:
+    source: https://endoflife.date/kindle
+  aliases:
+  - amazon/kindle-voyage-7th-generation

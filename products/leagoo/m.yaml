@@ -10,6 +10,11 @@ aliases:
 - leagoo/m9-pro
 - leagoo/m9a-pro
 - leagoo/m9
+- leagoo/m10
+- leagoo/m11
+- leagoo/m12
+- leagoo/m13
+- leagoo/m15
 models:
 - name: M9 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -32,3 +37,38 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - leagoo/m9
+- name: M10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - leagoo/m10
+- name: M11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - leagoo/m11
+- name: M12
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - leagoo/m12
+- name: M13
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - leagoo/m13
+- name: M15
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - leagoo/m15

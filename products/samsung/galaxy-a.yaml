@@ -98,6 +98,24 @@ aliases:
 - samsung/galaxy-a8-2018
 - samsung/galaxy-a8-plus-2018
 - samsung/galaxy-a52s-5g
+- samsung/galaxy-a14-5g
+- samsung/galaxy-a23-5g
+- samsung/galaxy-a23-5g-uw
+- samsung/galaxy-a25-5g
+- samsung/galaxy-a26-5g
+- samsung/galaxy-a33-5g
+- samsung/galaxy-a34-5g
+- samsung/galaxy-a35-5g
+- samsung/galaxy-a36-5g
+- samsung/galaxy-a37-5g
+- samsung/galaxy-a51-5g
+- samsung/galaxy-a52-4g
+- samsung/galaxy-a52-5g
+- samsung/galaxy-a53-5g
+- samsung/galaxy-a53-5g-uw
+- samsung/galaxy-a73-5g
+- samsung/galaxy-a82-5g
+- samsung/galaxy-a90-5g
 models:
 - name: Galaxy A01
   source: https://endoflife.date/samsung-mobile
@@ -528,6 +546,8 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-a52
+  - samsung/galaxy-a52-4g
+  second_source: https://wiki.lineageos.org/devices/a52q/
 - name: Galaxy A60
   source: https://endoflife.date/samsung-mobile
   versions:
@@ -763,3 +783,105 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-a52s-5g
+- name: Galaxy A14 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a14-5g
+- name: Galaxy A23 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a23-5g
+  - samsung/galaxy-a23-5g-uw
+- name: Galaxy A25 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a25-5g
+- name: Galaxy A26 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a26-5g
+- name: Galaxy A33 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a33-5g
+- name: Galaxy A34 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a34-5g
+- name: Galaxy A35 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a35-5g
+- name: Galaxy A36 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a36-5g
+- name: Galaxy A37 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a37-5g
+- name: Galaxy A51 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a51-5g
+- name: Galaxy A52 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a52-5g
+- name: Galaxy A53 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a53-5g
+  - samsung/galaxy-a53-5g-uw
+- name: Galaxy A73 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a73-5g
+- name: Galaxy A82 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a82-5g
+- name: Galaxy A90 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a90-5g

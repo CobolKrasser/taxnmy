@@ -11,6 +11,8 @@ aliases:
 - hotwav/t7-pro
 - hotwav/t7-pro-eea
 - hotwav/t8
+- hotwav/t7
+- hotwav/t7-eea
 models:
 - name: T5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -34,3 +36,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/t8
+- name: T7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - hotwav/t7
+  - hotwav/t7-eea

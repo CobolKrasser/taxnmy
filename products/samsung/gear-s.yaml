@@ -13,6 +13,7 @@ aliases:
 - samsung/gear-s2-classic-3g
 - samsung/gear-s3-frontier-lte
 - samsung/gear-s3-classic-lte
+- samsung/gear-s2-3g
 models:
 - name: Gear S (1st gen)
   source: https://endoflife.date/samsung-mobile
@@ -61,3 +62,11 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/gear-s2-classic-3g
+- name: Gear S2 3G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/gear-s2-3g

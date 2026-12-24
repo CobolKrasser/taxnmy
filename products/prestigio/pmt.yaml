@@ -106,6 +106,24 @@ aliases:
 - prestigio/pmt7788-4g
 - prestigio/pmt5791-4g
 - prestigio/pmt7781-4g-d-cis
+- prestigio/pmt4138-4g
+- prestigio/pmt4138-4g-eea
+- prestigio/pmt4231-4g-d
+- prestigio/pmt4231-4g-d-eea
+- prestigio/pmt4231-4g-d-ru
+- prestigio/pmt4338-4g-e
+- prestigio/pmt4338-4g-e-eea
+- prestigio/pmt4511-4g
+- prestigio/pmt4511-4g-eea
+- prestigio/pmt4511-4g-ru
+- prestigio/pmt4518-4g-e
+- prestigio/pmt4518-4g-e-ru
+- prestigio/pmt4528-4g-e
+- prestigio/pmt4528-4g-e-ru
+- prestigio/pmt4541-4g-e
+- prestigio/pmt4541-4g-e-ru
+- prestigio/pmt4881-4g-f
+- prestigio/pmt4881-4g-f-eea
 models:
 - name: PMT1177_3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -638,3 +656,69 @@ models:
   - prestigio/pmt5771-4g
   - prestigio/pmt5791-4g
   - prestigio/pmt7781-4g-d-cis
+- name: PMT4138_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt4138-4g
+  - prestigio/pmt4138-4g-eea
+- name: PMT4231_4G_D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt4231-4g-d
+  - prestigio/pmt4231-4g-d-eea
+  - prestigio/pmt4231-4g-d-ru
+- name: PMT4338_4G_E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt4338-4g-e
+  - prestigio/pmt4338-4g-e-eea
+- name: PMT4511_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt4511-4g
+  - prestigio/pmt4511-4g-eea
+  - prestigio/pmt4511-4g-ru
+- name: PMT4518_4G_E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt4518-4g-e
+  - prestigio/pmt4518-4g-e-ru
+- name: PMT4528_4G_E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt4528-4g-e
+  - prestigio/pmt4528-4g-e-ru
+- name: PMT4541_4G_E
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt4541-4g-e
+  - prestigio/pmt4541-4g-e-ru
+- name: PMT4881_4G_F
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - prestigio/pmt4881-4g-f
+  - prestigio/pmt4881-4g-f-eea

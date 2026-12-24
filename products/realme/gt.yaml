@@ -20,6 +20,7 @@ aliases:
 - realme/gt5-pro
 - realme/gt7-pro
 - realme/gt-7-pro
+- realme/gt-5g
 models:
 - name: GT 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -98,3 +99,10 @@ models:
   aliases:
   - realme/gt7-pro
   - realme/gt-7-pro
+- name: GT 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/gt-5g

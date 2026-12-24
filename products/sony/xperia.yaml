@@ -63,6 +63,18 @@ aliases:
 - sony/st21i
 - sony/xperia-u
 - sony/xperia-z4
+- sony/xperia-mini
+- sony/st15i
+- sony/xperia-pro
+- sony/mk16a
+- sony/mk16i
+- sony/xperia-v
+- sony/xperia-z
+- sony/c6616
+- sony/xperia-z2
+- sony/xperia-z3
+- sony/xperia-z3-plus
+- sony/xperia-z5
 models:
 - name: Xperia 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -362,3 +374,67 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sony:xperia_z4&resultsPerPage=1
   aliases:
   - sony/xperia-z4
+- name: Xperia mini
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-mini
+  - sony/st15i
+- name: Xperia PRO
+  source: https://endoflife.date/sony-xperia
+  versions:
+    source: https://endoflife.date/sony-xperia
+  identifiers:
+  - cpe: cpe:2.3:h:sony:xperia_pro
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sony:xperia_pro&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/sony-xperia
+  aliases:
+  - sony/xperia-pro
+  - sony/mk16a
+  - sony/mk16i
+- name: Xperia V
+  source: https://wiki.lineageos.org/devices/tsubasa/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/tsubasa/
+  aliases:
+  - sony/xperia-v
+- name: Xperia Z
+  source: https://wiki.lineageos.org/devices/yuga/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/yuga/
+  aliases:
+  - sony/xperia-z
+  - sony/c6616
+- name: Xperia Z2
+  source: https://wiki.lineageos.org/devices/sirius/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/sirius/
+  aliases:
+  - sony/xperia-z2
+- name: Xperia Z3
+  source: https://wiki.lineageos.org/devices/z3/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/z3/
+  aliases:
+  - sony/xperia-z3
+- name: Xperia Z3+
+  source: https://wiki.lineageos.org/devices/ivy/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/ivy/
+  aliases:
+  - sony/xperia-z3-plus
+- name: Xperia Z5
+  source: https://wiki.lineageos.org/devices/sumire/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/sumire/
+  aliases:
+  - sony/xperia-z5

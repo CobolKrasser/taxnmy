@@ -17,6 +17,7 @@ aliases:
 - orbic/rc8l1t-rw
 - orbic/rc8l1t-rw1
 - orbic/t1003r
+- orbic/rc608l2
 models:
 - name: RC10RL1T-RW
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -64,3 +65,10 @@ models:
   - orbic/rc8l1t
   - orbic/rc8l1t-rw
   - orbic/rc8l1t-rw1
+- name: RC608L2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - orbic/rc608l2

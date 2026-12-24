@@ -13,6 +13,7 @@ aliases:
 - samsung/galaxy-z-flip7-fe
 - samsung/galaxy-z-flip8
 - samsung/galaxy-z-flip-5g
+- samsung/galaxy-z-flip3-5g
 models:
 - name: Galaxy Z Flip (1st gen)
   source: https://endoflife.date/samsung-mobile
@@ -64,3 +65,11 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-z-flip-5g
+- name: Galaxy Z Flip3 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-z-flip3-5g

@@ -9,6 +9,8 @@ versions:
 aliases:
 - ihunt/s24-plus
 - ihunt/s24-ultra
+- ihunt/s24-xtreme
+- ihunt/s24-xtreme-eea
 models:
 - name: S24 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +26,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/s24-ultra
+- name: iHunt_S24_Xtreme
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ihunt/s24-xtreme
+  - ihunt/s24-xtreme-eea

@@ -15,6 +15,7 @@ aliases:
 - qmobile/x33
 - qmobile/x36
 - qmobile/x75
+- qmobile/x1s
 models:
 - name: X32 Power
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -72,3 +73,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/x75
+- name: X1S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/x1s

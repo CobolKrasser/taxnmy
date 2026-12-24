@@ -21,6 +21,9 @@ aliases:
 - lanix/x750
 - lanix/x770
 - lanix/x860
+- lanix/x1s
+- lanix/x5
+- lanix/x7
 models:
 - name: X230A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -120,3 +123,24 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lanix/x860
+- name: X1S
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/x1s
+- name: X5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/x5
+- name: X7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lanix/x7

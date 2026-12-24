@@ -26,6 +26,8 @@ aliases:
 - oukitel/k9
 - oukitel/k3
 - oukitel/coosea
+- oukitel/k16
+- oukitel/k16-eea
 models:
 - name: K13 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -136,3 +138,11 @@ models:
   aliases:
   - oukitel/k3
   - oukitel/coosea
+- name: K16
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/k16
+  - oukitel/k16-eea

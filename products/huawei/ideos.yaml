@@ -15,6 +15,8 @@ aliases:
 - huawei/ideos-x1
 - huawei/ideos-x3
 - huawei/ideos-y-200
+- huawei/ideos-x5
+- huawei/u8800
 models:
 - name: Ideos (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -65,3 +67,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/ideos-y-200
+- name: HUAWEI_IDEOS_X5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/ideos-x5
+  - huawei/u8800

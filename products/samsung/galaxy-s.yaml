@@ -136,6 +136,8 @@ aliases:
 - samsung/galaxy-s4-sch-i545
 - samsung/galaxy-s-iii-verizon
 - samsung/galaxy-s-iii-neo-dual-sim
+- samsung/galaxy-s10-5g
+- samsung/galaxy-s21-5g
 models:
 - name: Galaxy S (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -637,6 +639,7 @@ models:
   aliases:
   - samsung/galaxy-s10
   - samsung/galaxy-s10-plus
+  - samsung/galaxy-s10-5g
 - name: Galaxy S20
   source: https://endoflife.date/samsung-mobile
   versions:
@@ -880,3 +883,11 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-s20-fe-5g
+- name: Galaxy S21 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-s21-5g

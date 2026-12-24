@@ -51,6 +51,11 @@ aliases:
 - lg/g8x-thinq-g850qm-um
 - lg/g3-at-and-t
 - lg/g3-canada
+- lg/g-flex
+- lg/g-flex2
+- lg/g-stylo
+- lg/g-vista
+- lg/g-vista-2
 models:
 - name: G2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -286,3 +291,38 @@ models:
     listed: https://wiki.lineageos.org/devices/d800/
   aliases:
   - lg/g2-at-and-t
+- name: G Flex
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-flex
+- name: G Flex2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-flex2
+- name: G Stylo
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-stylo
+- name: G Vista
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-vista
+- name: G Vista 2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/g-vista-2

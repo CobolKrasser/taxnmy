@@ -16,6 +16,7 @@ aliases:
 - samsung/w25
 - samsung/w25-flip
 - samsung/w26
+- samsung/w22-5g
 models:
 - name: W2016
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -73,3 +74,9 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/w26
+- name: W22 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/w22-5g

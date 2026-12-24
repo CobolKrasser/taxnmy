@@ -20,6 +20,9 @@ aliases:
 - oppo/f27-pro-plus-5g
 - oppo/f29-5g
 - oppo/f33-5g
+- oppo/f29-pro-5g
+- oppo/f31-pro-5g
+- oppo/f35-pro-5g
 models:
 - name: F11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -94,3 +97,24 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/f33-5g
+- name: F29 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/f29-pro-5g
+- name: F31 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/f31-pro-5g
+- name: F35 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/f35-pro-5g

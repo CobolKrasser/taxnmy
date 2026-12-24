@@ -9,6 +9,7 @@ versions:
 aliases:
 - mobicel/mx2-plus
 - mobicel/mx3-plus
+- mobicel/mx1
 models:
 - name: MX2 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +25,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobicel/mx3-plus
+- name: MX1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/mx1

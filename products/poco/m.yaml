@@ -42,6 +42,36 @@ aliases:
 - poco/m8-5g
 - xiaomi/poco-m8-5g
 - poco/poco-m8-5g
+- poco/m3-pro-5g
+- xiaomi/poco-m3-pro-5g
+- poco/poco-m3-pro-5g
+- poco/m4-pro-5g
+- xiaomi/poco-m4-pro-5g
+- poco/poco-m4-pro-5g
+- poco/m6-plus-5g
+- xiaomi/poco-m6-plus-5g
+- poco/poco-m6-plus-5g
+- poco/m6-pro-5g
+- xiaomi/poco-m6-pro-5g
+- poco/poco-m6-pro-5g
+- poco/m7-5g
+- xiaomi/poco-m7-5g
+- poco/poco-m7-5g
+- poco/m7-plus-5g
+- xiaomi/poco-m7-plus-5g
+- poco/poco-m7-plus-5g
+- poco/m7-pro-5g
+- xiaomi/poco-m7-pro-5g
+- poco/poco-m7-pro-5g
+- poco/m8-power-5g
+- xiaomi/poco-m8-power-5g
+- poco/poco-m8-power-5g
+- poco/m8-pro-5g
+- xiaomi/poco-m8-pro-5g
+- poco/poco-m8-pro-5g
+- poco/m8x-5g
+- xiaomi/poco-m8x-5g
+- poco/poco-m8x-5g
 models:
 - name: M2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -140,3 +170,93 @@ models:
   - poco/m8-5g
   - xiaomi/poco-m8-5g
   - poco/poco-m8-5g
+- name: M3 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m3-pro-5g
+  - xiaomi/poco-m3-pro-5g
+  - poco/poco-m3-pro-5g
+- name: M4 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m4-pro-5g
+  - xiaomi/poco-m4-pro-5g
+  - poco/poco-m4-pro-5g
+- name: M6 Plus 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m6-plus-5g
+  - xiaomi/poco-m6-plus-5g
+  - poco/poco-m6-plus-5g
+- name: M6 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m6-pro-5g
+  - xiaomi/poco-m6-pro-5g
+  - poco/poco-m6-pro-5g
+- name: M7 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m7-5g
+  - xiaomi/poco-m7-5g
+  - poco/poco-m7-5g
+- name: M7 Plus 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m7-plus-5g
+  - xiaomi/poco-m7-plus-5g
+  - poco/poco-m7-plus-5g
+- name: M7 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m7-pro-5g
+  - xiaomi/poco-m7-pro-5g
+  - poco/poco-m7-pro-5g
+- name: M8 Power 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m8-power-5g
+  - xiaomi/poco-m8-power-5g
+  - poco/poco-m8-power-5g
+- name: M8 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m8-pro-5g
+  - xiaomi/poco-m8-pro-5g
+  - poco/poco-m8-pro-5g
+- name: M8x 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/m8x-5g
+  - xiaomi/poco-m8x-5g
+  - poco/poco-m8x-5g

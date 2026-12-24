@@ -11,6 +11,9 @@ aliases:
 - qmobile/v6-metal
 - qmobile/v7-metal
 - qmobile/v8-plus
+- qmobile/v100
+- qmobile/v200
+- qmobile/v500
 models:
 - name: V2 2018
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -40,3 +43,24 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/v8-plus
+- name: V100
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/v100
+- name: V200
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/v200
+- name: V500
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - qmobile/v500

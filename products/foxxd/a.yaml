@@ -21,6 +21,7 @@ aliases:
 - foxxd/a67u
 - foxxd/a67w
 - foxxd/a67x
+- foxxd/a551
 models:
 - name: A5Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -120,3 +121,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - foxxd/a67x
+- name: A551
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - foxxd/a551

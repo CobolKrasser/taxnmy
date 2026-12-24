@@ -76,6 +76,8 @@ aliases:
 - samsung/galaxy-tab-s7-5g
 - samsung/galaxy-tab-s7-wi-fi
 - samsung/galaxy-tab-s2-9-7-wi-fi
+- samsung/galaxy-tab-s5e-wi-fi
+- samsung/galaxy-tab-s7-plus-wi-fi
 models:
 - name: Galaxy Tab S 10.5
   source: https://endoflife.date/samsung-galaxy-tab
@@ -189,7 +191,11 @@ models:
   aliases:
   - samsung/galaxy-tab-s5e
   - samsung/galaxy-tab-s5e-lte
+  - samsung/galaxy-tab-s5e-wi-fi
   second_source: https://wiki.lineageos.org/devices/gts4lv/
+  alias_sources:
+  - alias: samsung/galaxy-tab-s5e-wi-fi
+    source: https://wiki.lineageos.org/devices/gts4lvwifi/
 - name: Galaxy Tab S6
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
@@ -256,12 +262,15 @@ models:
   - samsung/galaxy-tab-s7-lte
   - samsung/galaxy-tab-s7-5g
   - samsung/galaxy-tab-s7-wi-fi
+  - samsung/galaxy-tab-s7-plus-wi-fi
   second_source: https://wiki.lineageos.org/devices/gts7xl/
   alias_sources:
   - alias: samsung/galaxy-tab-s7-lte
     source: https://wiki.lineageos.org/devices/gts7l/
   - alias: samsung/galaxy-tab-s7-wi-fi
     source: https://wiki.lineageos.org/devices/gts7lwifi/
+  - alias: samsung/galaxy-tab-s7-plus-wi-fi
+    source: https://wiki.lineageos.org/devices/gts7xlwifi/
 - name: Galaxy Tab S8
   source: https://endoflife.date/samsung-galaxy-tab
   versions:

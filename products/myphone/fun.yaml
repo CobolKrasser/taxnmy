@@ -15,6 +15,7 @@ aliases:
 - myphone/fun-9
 - myphone/fun-8
 - myphone/fun7-lte
+- myphone/fun-lte
 models:
 - name: FUN_18x9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -66,3 +67,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/fun7-lte
+- name: Fun_LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/fun-lte

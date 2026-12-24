@@ -9,6 +9,7 @@ versions:
 aliases:
 - mobiistar/x1-notch
 - mobiistar/x1-selfie
+- mobiistar/x1-dual
 models:
 - name: X1 Notch
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +25,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobiistar/x1-selfie
+- name: X1 Dual
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobiistar/x1-dual

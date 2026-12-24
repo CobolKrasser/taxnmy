@@ -18,6 +18,8 @@ aliases:
 - samsung/galaxy-watch8
 - samsung/galaxy-watch8-classic
 - samsung/galaxy-watch9
+- samsung/galaxy-watch-active
+- samsung/galaxy-watch-active2
 models:
 - name: Galaxy Watch (1st gen)
   source: https://endoflife.date/samsung-galaxy-watch
@@ -106,3 +108,25 @@ models:
     source: https://endoflife.date/samsung-galaxy-watch
   aliases:
   - samsung/galaxy-watch9
+- name: Galaxy Watch Active
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch_active
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_active&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/samsung-galaxy-watch
+  aliases:
+  - samsung/galaxy-watch-active
+- name: Galaxy Watch Active2
+  source: https://endoflife.date/samsung-galaxy-watch
+  versions:
+    source: https://endoflife.date/samsung-galaxy-watch
+  identifiers:
+  - cpe: cpe:2.3:h:samsung:galaxy_watch_active_2
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:galaxy_watch_active_2&resultsPerPage=1
+  archived:
+    source: https://endoflife.date/samsung-galaxy-watch
+  aliases:
+  - samsung/galaxy-watch-active2

@@ -9,6 +9,7 @@ versions:
 aliases:
 - tcl/50-le
 - tcl/50-se
+- tcl/50-5g
 models:
 - name: 50 LE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +25,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/50-se
+- name: 50 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/50-5g

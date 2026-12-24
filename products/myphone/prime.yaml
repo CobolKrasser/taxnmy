@@ -12,6 +12,7 @@ aliases:
 - myphone/prime-3-lite
 - myphone/prime-4-lite
 - myphone/prime-5
+- myphone/prime-2
 models:
 - name: Prime 18x9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -48,3 +49,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/prime-5
+- name: myPhone_Prime_2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/prime-2

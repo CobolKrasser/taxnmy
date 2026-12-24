@@ -10,6 +10,7 @@ aliases:
 - myphone/c-smart-glam
 - myphone/c-smart-iiis
 - myphone/c-smart-pix
+- myphone/c-smart-4
 models:
 - name: C-Smart Glam
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -32,3 +33,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/c-smart-pix
+- name: myPhone_C-Smart _4
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - myphone/c-smart-4

@@ -12,6 +12,7 @@ aliases:
 - advan/tab-8
 - advan/tab-a8-plus
 - advan/tab-vx
+- advan/tab-gallilea
 models:
 - name: TAB 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -48,3 +49,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - advan/tab-vx
+- name: TAB Gallilea
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - advan/tab-gallilea
