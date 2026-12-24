@@ -35,36 +35,12 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-1789
   aliases:
   - canon/i-sensys-c1533if-ii
-- name: i-SENSYS LBP233dw
-  source: https://www.cve.org/CVERecord?id=CVE-2025-2146
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-2146
-  aliases:
-  - canon/i-sensys-lbp233dw
-- name: i-SENSYS LBP631Cdw
-  source: https://www.cve.org/CVERecord?id=CVE-2024-12647
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2024-12647
-  aliases:
-  - canon/i-sensys-lbp631cdw
 - name: i-SENSYS LBP673Cdw
   source: https://www.cve.org/CVERecord?id=CVE-2023-6229
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2023-6229
   aliases:
   - canon/i-sensys-lbp673cdw
-- name: i-SENSYS MF552dw
-  source: https://www.cve.org/CVERecord?id=CVE-2025-2146
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-2146
-  aliases:
-  - canon/i-sensys-mf552dw
-- name: i-SENSYS MF553dw
-  source: https://www.cve.org/CVERecord?id=CVE-2025-2146
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-2146
-  aliases:
-  - canon/i-sensys-mf553dw
 - name: i-SENSYS MF651Cdw
   source: https://www.cve.org/CVERecord?id=CVE-2024-12647
   versions:
@@ -95,6 +71,8 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2025-14231
   aliases:
   - canon/i-sensys-lbp230-series
+  - canon/i-sensys-lbp233dw
+  second_source: https://www.cve.org/CVERecord?id=CVE-2025-2146
 - name: i-SENSYS LBP620C
   source: https://www.cve.org/CVERecord?id=CVE-2024-2184
   versions:
@@ -107,6 +85,8 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2025-14231
   aliases:
   - canon/i-sensys-lbp630c-series
+  - canon/i-sensys-lbp631cdw
+  second_source: https://www.cve.org/CVERecord?id=CVE-2024-12647
 - name: i-SENSYS LBP660C
   source: https://www.cve.org/CVERecord?id=CVE-2024-2184
   versions:
@@ -125,18 +105,15 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2025-14231
   aliases:
   - canon/i-sensys-mf550-series
+  - canon/i-sensys-mf552dw
+  - canon/i-sensys-mf553dw
+  second_source: https://www.cve.org/CVERecord?id=CVE-2025-2146
 - name: i-SENSYS MF640C
   source: https://www.cve.org/CVERecord?id=CVE-2024-2184
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-2184
   aliases:
   - canon/i-sensys-mf640c-series
-- name: i-SENSYS MF650C
-  source: https://www.cve.org/CVERecord?id=CVE-2025-14231
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-14231
-  aliases:
-  - canon/i-sensys-mf650c-series
 - name: i-SENSYS MF740C
   source: https://www.cve.org/CVERecord?id=CVE-2024-2184
   versions:
