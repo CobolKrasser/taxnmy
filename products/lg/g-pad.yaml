@@ -44,6 +44,9 @@ aliases:
 - lg/g-pad-7-0-wifi
 - lg/g-pad-ii-10-1-fhd-4g-lte
 - lg/g-pad-iii-10-1-fhd-lte
+- lg/g-pad-8-0-wi-fi
+- lg/g-pad-7-0-lte
+- lg/gpad-7-0-lte
 models:
 - name: G Pad 5 10.1 FHD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -63,7 +66,15 @@ models:
   - lg/g-pad-7-0
   - lg/gpad-7-0
   - lg/g-pad-7-0-wifi
+  - lg/g-pad-8-0-wi-fi
+  - lg/g-pad-7-0-lte
+  - lg/gpad-7-0-lte
   second_source: https://wiki.lineageos.org/devices/v400/
+  alias_sources:
+  - alias: lg/g-pad-8-0-wi-fi
+    source: https://wiki.lineageos.org/devices/v480/
+  - alias: lg/g-pad-7-0-lte
+    source: https://wiki.lineageos.org/devices/v410/
 - name: G Pad 8.3
   source: https://wiki.lineageos.org/devices/v500/
   versions:

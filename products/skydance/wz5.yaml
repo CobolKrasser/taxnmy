@@ -10,3 +10,16 @@ second_source: https://www.zigbee2mqtt.io/devices/WZ5_rgbw.html
 aliases:
 - skydance/wz5-rgbcct
 - skydance/wz5-rgbw
+- skydance/wz5-cct
+- skydance/wz5-dim-1
+- skydance/wz5-dim-2
+- skydance/wz5-rgb
+alias_sources:
+- alias: skydance/wz5-cct
+  source: https://www.zigbee2mqtt.io/devices/WZ5_cct.html
+- alias: skydance/wz5-dim-1
+  source: https://www.zigbee2mqtt.io/devices/WZ5_dim_1.html
+- alias: skydance/wz5-dim-2
+  source: https://www.zigbee2mqtt.io/devices/WZ5_dim_2.html
+- alias: skydance/wz5-rgb
+  source: https://www.zigbee2mqtt.io/devices/WZ5_rgb.html

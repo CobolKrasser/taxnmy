@@ -10,6 +10,7 @@ aliases:
 - govee/smart-air-purifier-2
 - govee/smart-air-purifier-2-pro
 - govee/smart-air-purifier-2-sensor
+- govee/smart-air-purifier-2-pro-sensor
 models:
 - name: Smart Air Purifier 2
   source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28972
@@ -27,8 +28,15 @@ models:
   identifiers:
   - matter: 1387:7128
     source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28968
+  - matter: 1387:7129
+    source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28969
   aliases:
   - govee/smart-air-purifier-2-pro
+  - govee/smart-air-purifier-2-pro-sensor
+  second_source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28969
+  alias_sources:
+  - alias: govee/smart-air-purifier-2-pro-sensor
+    source: https://on.dcl.csa-iot.org/dcl/model/versions/4999/28969
 - name: Smart Air Purifier 2 (Sensor)
   source: https://on.dcl.csa-iot.org/dcl/model/models/4999/28964
   versions:

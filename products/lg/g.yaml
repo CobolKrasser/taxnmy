@@ -49,6 +49,8 @@ aliases:
 - lg/g2-at-and-t
 - lg/g8x-thinq-g850em-emw
 - lg/g8x-thinq-g850qm-um
+- lg/g3-at-and-t
+- lg/g3-canada
 models:
 - name: G2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -81,6 +83,13 @@ models:
   - lg/g3-international
   - lg/g3-t-mobile
   - lg/g3-korea
+  - lg/g3-at-and-t
+  - lg/g3-canada
+  alias_sources:
+  - alias: lg/g3-at-and-t
+    source: https://wiki.lineageos.org/devices/d850/
+  - alias: lg/g3-canada
+    source: https://wiki.lineageos.org/devices/d852/
 - name: G3 A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
