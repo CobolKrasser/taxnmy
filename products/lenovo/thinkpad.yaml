@@ -380,16 +380,14 @@ aliases:
 - lenovo/thinkpad-x1-extreme-3rd-gen
 - lenovo/x1-extreme-3rd-gen-type-20tk-20tl-laptop-thinkpad-bios
 models:
-- mark: 11e Chromebook 3rd Gen
-  name: ThinkPad 11e Chromebook 3rd Gen
+- name: ThinkPad 11e Chromebook 3rd Gen
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/thinkpad-11e-chromebook-3rd-gen
-- mark: 11e5thGen
-  name: ThinkPad 11e5thGen
+- name: ThinkPad 11e5thGen
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1DET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1DET.firmware
@@ -400,8 +398,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_11e_5th_gen&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-11e5thgen
-- mark: 13 Chromebook
-  name: Thinkpad 13 Chromebook
+- name: Thinkpad 13 Chromebook
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -411,8 +408,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_13_chromebook&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-13-chromebook
-- mark: A275
-  name: ThinkPad A275
+- name: ThinkPad A275
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0NET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0NET.firmware
@@ -423,8 +419,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_a275&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-a275
-- mark: A285
-  name: ThinkPad A285
+- name: ThinkPad A285
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0XET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0XET.firmware
@@ -435,8 +430,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_a285&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-a285
-- mark: A475
-  name: ThinkPad A475
+- name: ThinkPad A475
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR04ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR04ET.firmware
@@ -447,8 +441,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_a475&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-a475
-- mark: A485
-  name: ThinkPad A485
+- name: ThinkPad A485
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0WET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0WET.firmware
@@ -459,16 +452,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_a485&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-a485
-- mark: E14 Gen 4
-  name: ThinkPad E14 Gen 4
+- name: ThinkPad E14 Gen 4
   source: https://www.cve.org/CVERecord?id=CVE-2025-10238
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10238
   aliases:
   - lenovo/thinkpad-e14-gen-4
   - lenovo/e14-gen-4-type-21e3-21e4-laptops-thinkpad-bios
-- mark: E14 Gen 5
-  name: ThinkPad E14 Gen 5
+- name: ThinkPad E14 Gen 5
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2AET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2AET.firmware
@@ -480,8 +471,7 @@ models:
   - lenovo/thinkpad-r14-gen-5
   - lenovo/thinkpad-e16-gen-1-intel
   - lenovo/e14-gen-5-type-21jr-21js-laptop-thinkpad-bios
-- mark: E14 Gen 6
-  name: ThinkPad E14 Gen 6
+- name: ThinkPad E14 Gen 6
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2JET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2JET.firmware
@@ -493,8 +483,7 @@ models:
   - lenovo/thinkpad-r14-gen-6
   - lenovo/thinkpad-e16-gen-2-intel
   - lenovo/e14-gen-6-type-21m3-21m4-laptops-thinkpad-bios
-- mark: E14 Gen 7
-  name: ThinkPad E14 Gen 7
+- name: ThinkPad E14 Gen 7
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2YET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2YET.firmware
@@ -508,8 +497,7 @@ models:
   - lenovo/thinkpad-l14p-gen-6
   - lenovo/thinkpad-e16-gen-3-intel
   - lenovo/e14-gen-7-type-21t9-21ta-laptops-thinkpad-bios
-- mark: E14 Gen 8
-  name: ThinkPad E14 Gen 8
+- name: ThinkPad E14 Gen 8
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR36SGXXW.New.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR36SGXXW.New.firmware
@@ -520,8 +508,7 @@ models:
   - lenovo/thinkpad-e14-gen-8
   - lenovo/thinkpad-l14p-gen-7
   - lenovo/thinkpad-e16-gen-4-intel
-- mark: E14 GEN4 AMD
-  name: ThinkPad E14 GEN4 AMD
+- name: ThinkPad E14 GEN4 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR20CZNTC7231.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR20CZNTC7231.firmware
@@ -531,32 +518,28 @@ models:
   aliases:
   - lenovo/thinkpad-e14-gen4-amd
   - lenovo/thinkpad-e15-gen4-amd
-- mark: E15 Gen 3
-  name: ThinkPad E15 Gen 3
+- name: ThinkPad E15 Gen 3
   source: https://www.cve.org/CVERecord?id=CVE-2025-10238
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10238
   aliases:
   - lenovo/thinkpad-e15-gen-3
   - lenovo/e15-gen-3-type-20yg-20yh-20yj-20yk-laptop-thinkpad-bios
-- mark: E15 Gen 4
-  name: ThinkPad E15 Gen 4
+- name: ThinkPad E15 Gen 4
   source: https://www.cve.org/CVERecord?id=CVE-2025-10238
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10238
   aliases:
   - lenovo/thinkpad-e15-gen-4
   - lenovo/e15-gen-4-type-21ed-21ee-laptop-thinkpad-bios
-- mark: E16 Gen 2
-  name: ThinkPad E16 Gen 2
+- name: ThinkPad E16 Gen 2
   source: https://www.cve.org/CVERecord?id=CVE-2025-10238
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10238
   aliases:
   - lenovo/thinkpad-e16-gen-2
   - lenovo/e16-gen-2-type-21ma-21mb-laptops-thinkpad-bios
-- mark: E16 Gen 3
-  name: ThinkPad E16 Gen 3
+- name: ThinkPad E16 Gen 3
   source: https://www.cve.org/CVERecord?id=CVE-2025-10238
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10238
@@ -565,8 +548,7 @@ models:
   - lenovo/e16-gen-3-type-21sr-21ss-laptops-thinkpad-bios
   - lenovo/e16-gen-3-type-21st-21su-laptops-thinkpad-bios
   - lenovo/e16-gen-3-type-22ay-22b0-laptop-thinkpad-bios
-- mark: Gen2 USB HUB Q7
-  name: ThinkPad Gen2 USB HUB Q7
+- name: ThinkPad Gen2 USB HUB Q7
   source: https://fwupd.org/lvfs/devices/com.lenovo.Gen2.VLIUSBQ7.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.Gen2.VLIUSBQ7.firmware
@@ -575,8 +557,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.Gen2.VLIUSBQ7.firmware
   aliases:
   - lenovo/thinkpad-gen2-usb-hub-q7
-- mark: L13
-  name: ThinkPad L13
+- name: ThinkPad L13
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR15EP.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR15EP.firmware
@@ -598,8 +579,7 @@ models:
   - lenovo/l13-type-20r3-20r4-laptops-thinkpad-bios
   - lenovo/thinkpad-l13-gen-1
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR15MB.firmware
-- mark: L13 2-in-1 Gen 6
-  name: ThinkPad L13 2-in-1 Gen 6
+- name: ThinkPad L13 2-in-1 Gen 6
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
@@ -607,8 +587,7 @@ models:
   - lenovo/thinkpad-l13-2-in-1-gen-6
   - lenovo/l13-2-in-1-gen-6-type-21r7-21r8-laptops-thinkpad-bios
   - lenovo/thinkpad-l13-gen-6-2-in-1-bios
-- mark: L13 Gen 2
-  name: ThinkPad L13 Gen 2
+- name: ThinkPad L13 Gen 2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1FET.firmware
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1FRM.firmware
   versions:
@@ -626,8 +605,7 @@ models:
   - lenovo/thinkpad-l13-gen-2
   - lenovo/thinkpad-l13-gen2
   - lenovo/thinkpad-l13-gen2-consumer
-- mark: L13 Gen 3
-  name: ThinkPad L13 Gen 3
+- name: ThinkPad L13 Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1UMA.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1UMA.firmware
@@ -643,16 +621,14 @@ models:
   aliases:
   - lenovo/thinkpad-l13-gen-3
   - lenovo/thinkpad-l13gen3
-- mark: L13 Gen 4
-  name: ThinkPad L13 Gen 4
+- name: ThinkPad L13 Gen 4
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-l13-gen-4
   - lenovo/l13-gen-4-type-21fg-21fh-laptop-thinkpad-bios
-- mark: L13 Gen 4 AMD
-  name: ThinkPad L13 Gen 4 AMD
+- name: ThinkPad L13 Gen 4 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR26ET.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR26ET.BIOS.firmware
@@ -661,8 +637,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR26ET.BIOS.firmware
   aliases:
   - lenovo/thinkpad-l13-gen-4-amd
-- mark: L13 Gen 5
-  name: ThinkPad L13 Gen 5
+- name: ThinkPad L13 Gen 5
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2GET.firmware
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2GCZNTC7251.firmware
   versions:
@@ -676,8 +651,7 @@ models:
   - lenovo/thinkpad-l13-gen-5
   - lenovo/l13-gen-5-type-21lb-21lc-laptops-thinkpad-bios
   - lenovo/thinkpad-l13-gen-5-nuvoton-tpm
-- mark: L13 Gen 6
-  name: ThinkPad L13 Gen 6
+- name: ThinkPad L13 Gen 6
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
@@ -685,8 +659,7 @@ models:
   - lenovo/thinkpad-l13-gen-6
   - lenovo/l13-gen-6-type-21rb-21rc-laptops-thinkpad-bios
   - lenovo/thinkpad-l13-gen-6-bios
-- mark: L13 Gen7
-  name: ThinkPad L13 Gen7
+- name: ThinkPad L13 Gen7
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3MSG.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3MSG.firmware
@@ -695,8 +668,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3MSG.firmware
   aliases:
   - lenovo/thinkpad-l13-gen7
-- mark: L13YogaGen3
-  name: ThinkPad L13YogaGen3
+- name: ThinkPad L13YogaGen3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1TET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1TET.firmware
@@ -708,8 +680,7 @@ models:
   aliases:
   - lenovo/thinkpad-l13yogagen3
   - lenovo/l13-yoga-gen-3-type-21b5-21b6-laptop-thinkpad-bios
-- mark: L14 AMD
-  name: ThinkPad L14 AMD
+- name: ThinkPad L14 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR19ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR19ET.firmware
@@ -719,8 +690,7 @@ models:
   aliases:
   - lenovo/thinkpad-l14-amd
   - lenovo/thinkpad-l15-amd
-- mark: L14 AMD Gen2
-  name: ThinkPad L14 AMD Gen2
+- name: ThinkPad L14 AMD Gen2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1KET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1KET.firmware
@@ -731,8 +701,7 @@ models:
   - lenovo/thinkpad-l14-amd-gen2
   - lenovo/thinkpad-l15-amd-gen2
   - lenovo/l14-gen-2-type-20x5-20x6-laptop-thinkpad-bios
-- mark: L14 Gen 1
-  name: ThinkPad L14 Gen 1
+- name: ThinkPad L14 Gen 1
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR17ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR17ET.firmware
@@ -748,8 +717,7 @@ models:
   aliases:
   - lenovo/thinkpad-l14-gen-1
   - lenovo/thinkpad-l15-gen-1
-- mark: L14 Gen 2
-  name: ThinkPad L14 Gen 2
+- name: ThinkPad L14 Gen 2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1JET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1JET.firmware
@@ -766,8 +734,7 @@ models:
   - lenovo/thinkpad-l14-gen-2
   - lenovo/thinkpad-l15-gen-2
   - lenovo/l14-gen-2-type-20x1-20x2-laptops-thinkpad-bios
-- mark: L14 Gen 3
-  name: ThinkPad L14 Gen 3
+- name: ThinkPad L14 Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1XET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1XET.firmware
@@ -784,8 +751,7 @@ models:
   - lenovo/thinkpad-l14-gen-3
   - lenovo/thinkpad-l15-gen-3
   - lenovo/l14-gen-3-type-21c1-21c2-laptops-thinkpad-bios
-- mark: L14 Gen 4
-  name: ThinkPad L14 Gen 4
+- name: ThinkPad L14 Gen 4
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR24ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR24ET.firmware
@@ -798,8 +764,7 @@ models:
   - lenovo/thinkpad-l14-gen-4
   - lenovo/thinkpad-l15-gen-4
   - lenovo/l14-gen-4-type-21h1-21h2-laptop-thinkpad-bios
-- mark: L14 Gen 5
-  name: ThinkPad L14 Gen 5
+- name: ThinkPad L14 Gen 5
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2HET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2HET.firmware
@@ -812,8 +777,7 @@ models:
   - lenovo/thinkpad-l14-gen-5
   - lenovo/thinkpad-l16-gen-1
   - lenovo/l14-gen-5-type-21l1-21l2-laptops-thinkpad-bios
-- mark: L14 Gen 6
-  name: ThinkPad L14 Gen 6
+- name: ThinkPad L14 Gen 6
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2UET.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2UET.BIOS.firmware
@@ -832,8 +796,7 @@ models:
   - lenovo/l14-gen-6-type-21s6-21s7-laptops-thinkpad-bios
   - lenovo/l14-gen-6-type-21se-21sf-laptops-thinkpad-bios
   - lenovo/thinkpad-l14-gen-6-bios
-- mark: L14 Gen 7
-  name: ThinkPad L14 Gen 7
+- name: ThinkPad L14 Gen 7
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3ESG.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3ESG.firmware
@@ -847,8 +810,7 @@ models:
   - lenovo/thinkpad-l16-gen-3
   - lenovo/thinkpad-l14-gen7
   - lenovo/thinkpad-l16-gen3
-- mark: L380
-  name: ThinkPad L380
+- name: ThinkPad L380
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0RET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0RET.firmware
@@ -859,24 +821,21 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_l380&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-l380
-- mark: L390
-  name: ThinkPad L390
+- name: ThinkPad L390
   source: https://www.cve.org/CVERecord?id=CVE-2024-7756
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-7756
   aliases:
   - lenovo/thinkpad-l390
   - lenovo/l390-type-20nr-20ns-laptops-thinkpad-bios
-- mark: L390 Yoga
-  name: ThinkPad L390 Yoga
+- name: ThinkPad L390 Yoga
   source: https://www.cve.org/CVERecord?id=CVE-2024-7756
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-7756
   aliases:
   - lenovo/thinkpad-l390-yoga
   - lenovo/l390-yoga-type-20nt-20nu-laptops-thinkpad-bios
-- mark: L470
-  name: ThinkPad L470
+- name: ThinkPad L470
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0GET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0GET.firmware
@@ -887,8 +846,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_l470&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-l470
-- mark: L480
-  name: ThinkPad L480
+- name: ThinkPad L480
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0QET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0QET.firmware
@@ -904,8 +862,7 @@ models:
   aliases:
   - lenovo/thinkpad-l480
   - lenovo/thinkpad-l580
-- mark: L490
-  name: ThinkPad L490
+- name: ThinkPad L490
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0ZETxxP.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0ZETxxP.firmware
@@ -918,8 +875,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_l490&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-l490
-- mark: L560
-  name: ThinkPad L560
+- name: ThinkPad L560
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1HET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1HET.firmware
@@ -930,8 +886,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_l560&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-l560
-- mark: L570
-  name: ThinkPad L570
+- name: ThinkPad L570
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1XET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1XET.firmware
@@ -946,8 +901,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_l570&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-l570
-- mark: P1
-  name: ThinkPad P1
+- name: ThinkPad P1
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2ERM.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2ERM.firmware
@@ -961,8 +915,7 @@ models:
   aliases:
   - lenovo/thinkpad-p1
   - lenovo/thinkpad-x1-extreme
-- mark: P1 Gen 2
-  name: ThinkPad P1 Gen 2
+- name: ThinkPad P1 Gen 2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2OETXXP.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2OETXXP.firmware
@@ -985,8 +938,7 @@ models:
   - lenovo/thinkpad-x1-extreme-2nd-gen
   - lenovo/x1-extreme-2nd-gen-type-20qv-20qw-laptop-thinkpad-bios
   second_source: https://www.cve.org/CVERecord?id=CVE-2025-10237
-- mark: P1 Gen 3
-  name: ThinkPad P1 Gen 3
+- name: ThinkPad P1 Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2VRN.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2VRN.firmware
@@ -1003,8 +955,7 @@ models:
   - lenovo/thinkpad-x1-extreme-3rd-gen
   - lenovo/x1-extreme-3rd-gen-type-20tk-20tl-laptop-thinkpad-bios
   second_source: https://www.cve.org/CVERecord?id=CVE-2025-10237
-- mark: P1 Gen 4
-  name: ThinkPad P1 Gen 4
+- name: ThinkPad P1 Gen 4
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN40RM.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN40RM.firmware
@@ -1017,8 +968,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_p1_gen_4&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-p1-gen-4
-- mark: P1 Gen 6
-  name: ThinkPad P1 Gen 6
+- name: ThinkPad P1 Gen 6
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ZET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ZET.firmware
@@ -1028,8 +978,7 @@ models:
   aliases:
   - lenovo/thinkpad-p1-gen-6
   - lenovo/p1-gen-6-type-21fv-21fw-laptop-thinkpad-bios
-- mark: P1 Gen 7
-  name: ThinkPad P1 Gen 7
+- name: ThinkPad P1 Gen 7
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN48ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN48ET.firmware
@@ -1039,8 +988,7 @@ models:
   aliases:
   - lenovo/thinkpad-p1-gen-7
   - lenovo/p1-gen-7-type-21kv-21kw-laptop-thinkpad-bios
-- mark: P1 Gen5
-  name: ThinkPad P1 Gen5
+- name: ThinkPad P1 Gen5
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3JRO.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3JRO.firmware
@@ -1059,8 +1007,7 @@ models:
   - lenovo/thinkpad-p1-gen5
   - lenovo/thinkpad-x1-extreme-5
   - lenovo/p1-gen-5-type-21dc-21dd-laptop-thinkpad-bios
-- mark: P15 Gen 1
-  name: ThinkPad P15 Gen 1
+- name: ThinkPad P15 Gen 1
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN30ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN30ET.firmware
@@ -1081,8 +1028,7 @@ models:
   - lenovo/thinkpad-p15g-gen-1
   - lenovo/thinkpad-t15p-gen-1
   - lenovo/thinkpad-p15v-gen-1
-- mark: P15 Gen 2i
-  name: ThinkPad P15 Gen 2i
+- name: ThinkPad P15 Gen 2i
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN37ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN37ET.firmware
@@ -1097,8 +1043,7 @@ models:
   - lenovo/thinkpad-p15-gen-2i
   - lenovo/thinkpad-p17-gen-2i
   - lenovo/thinkpad-t15g-gen-2i
-- mark: P15v Gen 3
-  name: ThinkPad P15v Gen 3
+- name: ThinkPad P15v Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3EET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3EET.firmware
@@ -1111,8 +1056,7 @@ models:
   - lenovo/thinkpad-p15v-gen-3
   - lenovo/thinkpad-t15p-gen-3
   - lenovo/thinkpad-p15v-gen-3-bios
-- mark: P15v Gen 3 AMD
-  name: ThinkPad P15v Gen 3 AMD
+- name: ThinkPad P15v Gen 3 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3KET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3KET.firmware
@@ -1122,8 +1066,7 @@ models:
   aliases:
   - lenovo/thinkpad-p15v-gen-3-amd
   - lenovo/p15v-gen-3-type-21en-21em-laptop-thinkpad-bios
-- mark: P16 Gen 1
-  name: ThinkPad P16 Gen 1
+- name: ThinkPad P16 Gen 1
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3FET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3FET.firmware
@@ -1138,8 +1081,7 @@ models:
   - lenovo/thinkpad-p16-gen-1
   - lenovo/thinkpad-p16-gen1
   - lenovo/p16-gen-1-type-21d6-21d7-laptop-thinkpad-bios
-- mark: P16 Gen 2
-  name: ThinkPad P16 Gen 2
+- name: ThinkPad P16 Gen 2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3TET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3TET.firmware
@@ -1151,8 +1093,7 @@ models:
   aliases:
   - lenovo/thinkpad-p16-gen-2
   - lenovo/p16-gen-2-type-21fa-21fb-laptop-thinkpad-bios
-- mark: P16s Gen5 AMD
-  name: ThinkPad P16s Gen5 AMD
+- name: ThinkPad P16s Gen5 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3HET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3HET.firmware
@@ -1163,8 +1104,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3HET.firmware
   aliases:
   - lenovo/thinkpad-p16s-gen5-amd
-- mark: P16V Gen 1
-  name: ThinkPad P16V Gen 1
+- name: ThinkPad P16V Gen 1
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3UET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3UET.firmware
@@ -1178,8 +1118,7 @@ models:
   - lenovo/p16v-gen-1-type-21fc-21fd-laptop-thinkpad-bios
   - lenovo/p16v-gen-1-type-21fe-21ff-laptop-thinkpad-bios
   - lenovo/thinkpad-p16v-gen-1-bios
-- mark: P16v Gen 2
-  name: ThinkPad P16v Gen 2
+- name: ThinkPad P16v Gen 2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN44ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN44ET.firmware
@@ -1189,8 +1128,7 @@ models:
   aliases:
   - lenovo/thinkpad-p16v-gen-2
   - lenovo/p16v-gen-2-type-21kx-21ky-laptops-thinkpad-bios
-- mark: P16v Gen 3
-  name: ThinkPad P16v Gen 3
+- name: ThinkPad P16v Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4GET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4GET.firmware
@@ -1202,16 +1140,14 @@ models:
   aliases:
   - lenovo/thinkpad-p16v-gen-3
   - lenovo/p16v-gen-3-type-21rs-21rt-laptop-thinkpad-bios
-- mark: P17 Gen 2
-  name: ThinkPad P17 Gen 2
+- name: ThinkPad P17 Gen 2
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-p17-gen-2
   - lenovo/p17-gen-2-type-20yu-20yv-laptops-thinkpad-bios
-- mark: P50
-  name: ThinkPad P50
+- name: ThinkPad P50
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1EET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1EET.firmware
@@ -1224,8 +1160,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_p50&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-p50
-- mark: P51
-  name: ThinkPad P51
+- name: ThinkPad P51
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1UET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1UET.firmware
@@ -1240,8 +1175,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_p51&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-p51
-- mark: P52
-  name: ThinkPad P52
+- name: ThinkPad P52
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2CET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2CET.firmware
@@ -1257,8 +1191,7 @@ models:
   aliases:
   - lenovo/thinkpad-p52
   - lenovo/thinkpad-p72
-- mark: P53
-  name: ThinkPad P53
+- name: ThinkPad P53
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2NET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2NET.firmware
@@ -1276,8 +1209,7 @@ models:
   aliases:
   - lenovo/thinkpad-p53
   - lenovo/thinkpad-p73
-- mark: P70
-  name: ThinkPad P70
+- name: ThinkPad P70
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1DET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1DET.firmware
@@ -1290,8 +1222,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_p70&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-p70
-- mark: P71
-  name: ThinkPad P71
+- name: ThinkPad P71
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1TET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1TET.firmware
@@ -1306,16 +1237,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_p71&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-p71
-- mark: S2 Gen 7
-  name: ThinkPad S2 Gen 7
+- name: ThinkPad S2 Gen 7
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-s2-gen-7
   - lenovo/thinkpad-s2-gen-7-type-21bd-bios
-- mark: S2 Yoga Gen 6
-  name: ThinkPad S2 Yoga Gen 6
+- name: ThinkPad S2 Yoga Gen 6
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
@@ -1323,16 +1252,14 @@ models:
   - lenovo/thinkpad-s2-yoga-gen-6
   - lenovo/thinkpad-s2-yoga-gen-6-type-20vn-china-only-bios
   - lenovo/thinkpad-s2-yoga-gen-6-type-21ag-china-only-bios
-- mark: S2 Yoga Gen 8
-  name: ThinkPad S2 Yoga Gen 8
+- name: ThinkPad S2 Yoga Gen 8
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-s2-yoga-gen-8
   - lenovo/s2-yoga-gen-8-types-21fu-china-only-laptop-thinkpad-bios
-- mark: T14
-  name: ThinkPad T14
+- name: ThinkPad T14
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2YA2.camera.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2YA2.camera.firmware
@@ -1357,8 +1284,7 @@ models:
   - lenovo/thinkpad-t14-gen-1
   - lenovo/thinkpad-p14s-gen-1
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2XBL_00060108.firmware
-- mark: T14 Gen 2
-  name: ThinkPad T14 Gen 2
+- name: ThinkPad T14 Gen 2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN34ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN34ET.firmware
@@ -1384,8 +1310,7 @@ models:
   - lenovo/thinkpad-p14s-gen-2
   - lenovo/thinkpad-t15-gen-2
   - lenovo/thinkpad-p15s-gen-2
-- mark: T14 Gen 2i
-  name: ThinkPad T14 Gen 2i
+- name: ThinkPad T14 Gen 2i
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN34ET_00060108.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN34ET_00060108.firmware
@@ -1397,8 +1322,7 @@ models:
   aliases:
   - lenovo/thinkpad-t14-gen-2i
   - lenovo/thinkpad-p14s-gen-2i
-- mark: T14 Gen 3
-  name: ThinkPad T14 Gen 3
+- name: ThinkPad T14 Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3BET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3BET.firmware
@@ -1454,8 +1378,7 @@ models:
   - lenovo/thinkpad-t16-gen1
   - lenovo/thinkpad-p16s-gen1
   - lenovo/t14-gen-3-type-21ah-21aj-laptop-thinkpad-bios
-- mark: T14 Gen 4
-  name: ThinkPad T14 Gen 4
+- name: ThinkPad T14 Gen 4
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3QET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3QET.firmware
@@ -1467,8 +1390,7 @@ models:
   - lenovo/thinkpad-p14s-gen-4
   - lenovo/thinkpad-t16-gen-2
   - lenovo/thinkpad-p16s-gen-2
-- mark: T14 Gen 5
-  name: ThinkPad T14 Gen 5
+- name: ThinkPad T14 Gen 5
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN47ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN47ET.firmware
@@ -1480,8 +1402,7 @@ models:
   - lenovo/thinkpad-t16-gen-3
   - lenovo/t14-gen-5-type-21mc-21md-laptops-thinkpad-bios
   - lenovo/thinkpad-t14-gen-5-bios
-- mark: T14 Gen 6
-  name: ThinkPad T14 Gen 6
+- name: ThinkPad T14 Gen 6
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4HSGXXW.VproNew.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4HSGXXW.VproNew.firmware
@@ -1492,8 +1413,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4HSGXXW.NonVproNew.firmware
   aliases:
   - lenovo/thinkpad-t14-gen-6
-- mark: T14 Gen 7
-  name: ThinkPad T14 Gen 7
+- name: ThinkPad T14 Gen 7
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4TSG05W.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4TSG05W.firmware
@@ -1503,8 +1423,7 @@ models:
   aliases:
   - lenovo/thinkpad-t14-gen-7
   - lenovo/thinkpad-t16-gen-5
-- mark: T14 GEN3 AMD
-  name: ThinkPad T14 GEN3 AMD
+- name: ThinkPad T14 GEN3 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR23CZNTC7231.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR23CZNTC7231.firmware
@@ -1517,8 +1436,7 @@ models:
   - lenovo/thinkpad-t14-gen3-amd
   - lenovo/thinkpad-t16-gen1-amd
   - lenovo/thinkpad-p16s-gen1-amd
-- mark: T14p Gen 2
-  name: ThinkPad T14p Gen 2
+- name: ThinkPad T14p Gen 2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2DET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2DET.firmware
@@ -1529,8 +1447,7 @@ models:
   - lenovo/thinkpad-t14p-gen-2
   - lenovo/thinkpad-p14s-gen-5
   - lenovo/thinkpad-p16s-gen-3
-- mark: T14p Gen 3
-  name: ThinkPad T14p Gen 3
+- name: ThinkPad T14p Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2WSGXXW.NonVprofirmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2WSGXXW.NonVprofirmware
@@ -1543,8 +1460,7 @@ models:
   - lenovo/thinkpad-t14p-gen-3
   - lenovo/thinkpad-p14s-gen-6
   - lenovo/thinkpad-p16s-gen-4
-- mark: T14p Gen 4
-  name: ThinkPad T14p Gen 4
+- name: ThinkPad T14p Gen 4
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4WSG08W.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4WSG08W.firmware
@@ -1555,8 +1471,7 @@ models:
   - lenovo/thinkpad-t14p-gen-4
   - lenovo/thinkpad-p14s-gen-7
   - lenovo/thinkpad-p16s-gen-5
-- mark: T14s
-  name: ThinkPad T14s
+- name: ThinkPad T14s
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2WHA.camera.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2WHA.camera.firmware
@@ -1575,8 +1490,7 @@ models:
   - lenovo/thinkpad-t14s-gen-1
   - lenovo/thinkpad-x13-gen-1
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2YET.firmware
-- mark: T14s Gen 2 AMD
-  name: ThinkPad T14s Gen 2 AMD
+- name: ThinkPad T14s Gen 2 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1NBL_00070225.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1NBL_00070225.firmware
@@ -1585,8 +1499,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1NBL_00070225.firmware
   aliases:
   - lenovo/thinkpad-t14s-gen-2-amd
-- mark: T14s Gen 2i
-  name: ThinkPad T14s Gen 2i
+- name: ThinkPad T14s Gen 2i
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN35BL_00060100.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN35BL_00060100.firmware
@@ -1599,8 +1512,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t14s_gen_2i&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-t14s-gen-2i
-- mark: T14s Gen 4
-  name: ThinkPad T14s Gen 4
+- name: ThinkPad T14s Gen 4
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3PET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3PET.firmware
@@ -1610,8 +1522,7 @@ models:
   aliases:
   - lenovo/thinkpad-t14s-gen-4
   - lenovo/t14s-gen-4-type-21f6-21f7-laptop-thinkpad-bios
-- mark: T14s Gen 4 AMD
-  name: ThinkPad T14s Gen 4 AMD
+- name: ThinkPad T14s Gen 4 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2EET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2EET.firmware
@@ -1621,8 +1532,7 @@ models:
   aliases:
   - lenovo/thinkpad-t14s-gen-4-amd
   - lenovo/t14s-gen-4-type-21f8-21f9-laptop-thinkpad-bios
-- mark: T14s Gen 5
-  name: ThinkPad T14s Gen 5
+- name: ThinkPad T14s Gen 5
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN46ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN46ET.firmware
@@ -1632,8 +1542,7 @@ models:
   aliases:
   - lenovo/thinkpad-t14s-gen-5
   - lenovo/t14s-gen-5-type-21ls-21lt-laptop-thinkpad-bios
-- mark: T14s Gen 6
-  name: ThinkPad T14s Gen 6
+- name: ThinkPad T14s Gen 6
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR33SG.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR33SG.firmware
@@ -1655,8 +1564,7 @@ models:
   - lenovo/t14s-gen-6-type-21qx-21qy-laptops-thinkpad-bios
   - lenovo/t14s-gen-6-type-21r1-21r2-laptops-thinkpad-bios
   - lenovo/t14s-gen-6-type-21tb-21tc-laptops-thinkpad-bios
-- mark: T14s Gen 6 AMD
-  name: ThinkPad T14s Gen 6 AMD
+- name: ThinkPad T14s Gen 6 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2NET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR2NET.firmware
@@ -1668,8 +1576,7 @@ models:
   aliases:
   - lenovo/thinkpad-t14s-gen-6-amd
   - lenovo/t14s-gen-6-type-21m1-21m2-laptops-thinkpad-bios
-- mark: T14s Gen 7
-  name: ThinkPad T14s Gen 7
+- name: ThinkPad T14s Gen 7
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3CSG.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3CSG.firmware
@@ -1678,16 +1585,14 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3CSG.firmware
   aliases:
   - lenovo/thinkpad-t14s-gen-7
-- mark: T15g Gen 1
-  name: ThinkPad T15g Gen 1
+- name: ThinkPad T15g Gen 1
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-t15g-gen-1
   - lenovo/t15g-gen-1-type-20ur-20us-laptop-thinkpad-bios
-- mark: T15p Gen 2i
-  name: ThinkPad T15p Gen 2i
+- name: ThinkPad T15p Gen 2i
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN38ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN38ET.firmware
@@ -1702,8 +1607,7 @@ models:
   - lenovo/thinkpad-t15p-gen-2i
   - lenovo/thinkpad-p15v-gen-2i
   - lenovo/t15p-gen-2-type-21a7-21a8-laptop-thinkpad-bios
-- mark: T15P GEN3
-  name: ThinkPad T15P GEN3
+- name: ThinkPad T15P GEN3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ECZNTC7231.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ECZNTC7231.firmware
@@ -1719,8 +1623,7 @@ models:
   - lenovo/thinkpad-t15p-gen-3i
   - lenovo/thinkpad-p15v-gen-3i
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ERM.firmware
-- mark: T16 Gen 4
-  name: ThinkPad T16 Gen 4
+- name: ThinkPad T16 Gen 4
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
@@ -1728,8 +1631,7 @@ models:
   - lenovo/thinkpad-t16-gen-4
   - lenovo/t16-gen-4-type-21qe-21qf-laptops-thinkpad-bios
   - lenovo/t16-gen-4-type-22aw-22ax-laptops-thinkpad-bios
-- mark: T460
-  name: ThinkPad T460
+- name: ThinkPad T460
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR06ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR06ET.firmware
@@ -1740,8 +1642,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t460&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-t460
-- mark: T460p
-  name: ThinkPad T460p
+- name: ThinkPad T460p
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR07ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR07ET.firmware
@@ -1754,8 +1655,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t460p&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-t460p
-- mark: T460s
-  name: ThinkPad T460s
+- name: ThinkPad T460s
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1CET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1CET.firmware
@@ -1770,8 +1670,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t460s&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-t460s
-- mark: T470
-  name: ThinkPad T470
+- name: ThinkPad T470
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1QET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1QET.firmware
@@ -1786,8 +1685,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t470&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-t470
-- mark: T470p
-  name: ThinkPad T470p
+- name: ThinkPad T470p
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0FET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0FET.firmware
@@ -1802,8 +1700,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t470p&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-t470p
-- mark: T470s
-  name: ThinkPad T470s
+- name: ThinkPad T470s
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1WET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1WET.firmware
@@ -1818,8 +1715,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t470s&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-t470s
-- mark: T480
-  name: ThinkPad T480
+- name: ThinkPad T480
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN24ETXXP.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN24ETXXP.firmware
@@ -1836,8 +1732,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t480&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-t480
-- mark: T480s
-  name: ThinkPad T480s
+- name: ThinkPad T480s
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN22ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN22ET.firmware
@@ -1854,8 +1749,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t480s&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-t480s
-- mark: T490
-  name: ThinkPad T490
+- name: ThinkPad T490
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2RET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2RET.firmware
@@ -1869,8 +1763,7 @@ models:
   aliases:
   - lenovo/thinkpad-t490
   - lenovo/t490-type-20n2-20n3-laptop-thinkpad-bios
-- mark: T495
-  name: ThinkPad T495
+- name: ThinkPad T495
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR12ETXXP.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR12ETXXP.firmware
@@ -1883,8 +1776,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_t495&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-t495
-- mark: T560
-  name: ThinkPad T560
+- name: ThinkPad T560
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1KET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1KET.firmware
@@ -1898,8 +1790,7 @@ models:
   aliases:
   - lenovo/thinkpad-t560
   - lenovo/thinkpad-p50s
-- mark: T570
-  name: ThinkPad T570
+- name: ThinkPad T570
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1VET.firmware
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1VRG-consumer.firmware
   versions:
@@ -1914,8 +1805,7 @@ models:
   - lenovo/thinkpad-p51s
   - lenovo/thinkpad-t570p51s-consumermanagementengine
   - lenovo/thinkpad-t570p51s
-- mark: T580
-  name: ThinkPad T580
+- name: ThinkPad T580
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN27ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN27ET.firmware
@@ -1933,8 +1823,7 @@ models:
   aliases:
   - lenovo/thinkpad-t580
   - lenovo/thinkpad-p52s
-- mark: ThinkPad X13 Gen 7
-  name: ThinkPad ThinkPad X13 Gen 7
+- name: ThinkPad ThinkPad X13 Gen 7
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4VSG07W.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4VSG07W.firmware
@@ -1943,8 +1832,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4VSG07W.firmware
   aliases:
   - lenovo/thinkpad-thinkpad-x13-gen-7
-- mark: Thunderbolt 4 SmartDock Gen 2 7500
-  name: ThinkPad Thunderbolt 4 SmartDock Gen 2 7500
+- name: ThinkPad Thunderbolt 4 SmartDock Gen 2 7500
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadThunderbolt4SmartDockGen2.ccgx.dmc.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadThunderbolt4SmartDockGen2.ccgx.dmc.firmware
@@ -1953,8 +1841,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadThunderbolt4SmartDockGen2.ccgx.dmc.firmware
   aliases:
   - lenovo/thinkpad-thunderbolt-4-smartdock-gen-2-7500
-- mark: X1 2-in-1 Gen 10
-  name: ThinkPad X1 2-in-1 Gen 10
+- name: ThinkPad X1 2-in-1 Gen 10
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4MSG.VPRO.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4MSG.VPRO.firmware
@@ -1967,8 +1854,7 @@ models:
   - lenovo/thinkpad-x1-2-in-1-gen-10
   - lenovo/thinkpad-x1-carbon-gen-13
   - lenovo/x1-2-in-1-gen-10-type-21nu-21nv-laptop-thinkpad-bios
-- mark: X1 Carbon 11th
-  name: ThinkPad X1 Carbon 11th
+- name: ThinkPad X1 Carbon 11th
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3XETXXW.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3XETXXW.firmware
@@ -1980,8 +1866,7 @@ models:
   aliases:
   - lenovo/thinkpad-x1-carbon-11th
   - lenovo/thinkpad-x1-yoga-8th
-- mark: X1 Carbon 12th
-  name: ThinkPad X1 Carbon 12th
+- name: ThinkPad X1 Carbon 12th
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3YETXXW.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3YETXXW.firmware
@@ -1996,8 +1881,7 @@ models:
   - lenovo/thinkpad-x1-carbon-gen-12
   - lenovo/thinkpad-x1-2-in-1-gen-9
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3YRM.firmware
-- mark: X1 Carbon 13th
-  name: ThinkPad X1 Carbon 13th
+- name: ThinkPad X1 Carbon 13th
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4BSGXXW.Vpro.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4BSGXXW.Vpro.firmware
@@ -2014,8 +1898,7 @@ models:
   - lenovo/thinkpad-x1-carbon-13th
   - lenovo/thinkpad-x1-2-in-1-10th
   - lenovo/x1-carbon-13th-gen-type-21nx-21ny-laptops-thinkpad-bios
-- mark: X1 Carbon 14th
-  name: ThinkPad X1 Carbon 14th
+- name: ThinkPad X1 Carbon 14th
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4OSGXXW.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4OSGXXW.firmware
@@ -2025,8 +1908,7 @@ models:
   aliases:
   - lenovo/thinkpad-x1-carbon-14th
   - lenovo/thinkpad-x1-2-in-1-11th
-- mark: X1 Carbon 5th
-  name: ThinkPad X1 Carbon 5th
+- name: ThinkPad X1 Carbon 5th
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1MET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1MET.firmware
@@ -2041,8 +1923,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1MCZXXXX.firmware
   aliases:
   - lenovo/thinkpad-x1-carbon-5th
-- mark: X1 Carbon 6th
-  name: ThinkPad X1 Carbon 6th
+- name: ThinkPad X1 Carbon 6th
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN23ETXXP.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN23ETXXP.firmware
@@ -2059,8 +1940,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN23CZXXXX.firmware
   aliases:
   - lenovo/thinkpad-x1-carbon-6th
-- mark: X1 Carbon 7th
-  name: ThinkPad X1 Carbon 7th
+- name: ThinkPad X1 Carbon 7th
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2HETXXP.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2HETXXP.firmware
@@ -2082,8 +1962,7 @@ models:
   aliases:
   - lenovo/thinkpad-x1-carbon-7th
   - lenovo/thinkpad-x1-yoga-4th
-- mark: X1 Carbon Gen 10
-  name: ThinkPad X1 Carbon Gen 10
+- name: ThinkPad X1 Carbon Gen 10
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3ATR.firmware
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3AETXXW.firmware
   versions:
@@ -2098,8 +1977,7 @@ models:
   - lenovo/thinkpad-x1-yoga-gen-7
   - lenovo/thinkpad-x1-carbon-10th
   - lenovo/thinkpad-x1-yoga-7th
-- mark: X1 Carbon Gen 8
-  name: ThinkPad X1 Carbon Gen 8
+- name: ThinkPad X1 Carbon Gen 8
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2WBL_00050299.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2WBL_00050299.firmware
@@ -2112,8 +1990,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x1_carbon_gen_8&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-x1-carbon-gen-8
-- mark: X1 Carbon Gen 9
-  name: ThinkPad X1 Carbon Gen 9
+- name: ThinkPad X1 Carbon Gen 9
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN32TR.firmware
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN32ETXXW.firmware
   versions:
@@ -2134,32 +2011,28 @@ models:
   - lenovo/thinkpad-x1-yoga-gen-6
   - lenovo/thinkpad-x1-carbon-9th
   - lenovo/thinkpad-x1-yoga-6th
-- mark: X1 Extreme 4th Gen
-  name: ThinkPad X1 Extreme 4th Gen
+- name: ThinkPad X1 Extreme 4th Gen
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-x1-extreme-4th-gen
   - lenovo/x1-extreme-4th-gen-type-20y5-20y6-laptop-thinkpad-bios
-- mark: X1 Fold 16 Gen 1
-  name: ThinkPad X1 Fold 16 Gen 1
+- name: ThinkPad X1 Fold 16 Gen 1
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-x1-fold-16-gen-1
   - lenovo/x1-fold-16-gen-1-type-21es-21et-laptop-thinkpad-bios
-- mark: X1 Fold Gen 1
-  name: ThinkPad X1 Fold Gen 1
+- name: ThinkPad X1 Fold Gen 1
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-x1-fold-gen-1
   - lenovo/x1-fold-gen-1-type-20rk-20rl-laptop-thinkpad-bios
-- mark: X1 Nano Gen 1
-  name: ThinkPad X1 Nano Gen 1
+- name: ThinkPad X1 Nano Gen 1
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2TET.firmware
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2TCZSTM10303.firmware
   versions:
@@ -2183,8 +2056,7 @@ models:
   - lenovo/thinkpad-x1-nano-gen-1
   - lenovo/x1-nano-gen-1-type-20un-20uq-laptop-thinkpad-bios
   - lenovo/thinkpad-x1-nano-gen-1-stmicroelectronics-tpm
-- mark: X1 Nano Gen 2
-  name: ThinkPad X1 Nano Gen 2
+- name: ThinkPad X1 Nano Gen 2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3IET.firmware
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3IRN.firmware
   versions:
@@ -2209,8 +2081,7 @@ models:
   - lenovo/thinkpad-x1-nano-gen-2-corporate
   - lenovo/thinkpad-x1-nano-gen-2-nuvoton-tpm
   - lenovo/thinkpad-x1-nano-gen-2-stmicroelectronics-tpm
-- mark: X1 Nano Gen 3
-  name: ThinkPad X1 Nano Gen 3
+- name: ThinkPad X1 Nano Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3NET.firmware
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3NRN_FirmwareId.firmware
   versions:
@@ -2231,8 +2102,7 @@ models:
   - lenovo/thinkpad-x1-nano-gen-3-corporate
   - lenovo/thinkpad-x1-nano-gen-3-nuvoton-tpm
   - lenovo/thinkpad-x1-nano-gen-3-stmicroelectronics-tpm
-- mark: X1 Titanium Gen 1
-  name: ThinkPad X1 Titanium Gen 1
+- name: ThinkPad X1 Titanium Gen 1
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2MET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2MET.firmware
@@ -2248,8 +2118,7 @@ models:
   aliases:
   - lenovo/thinkpad-x1-titanium-gen-1
   - lenovo/x1-titanium-type-20qa-20qb-laptop-thinkpad-bios
-- mark: X1 Yoga 1st
-  name: ThinkPad X1 Yoga 1st
+- name: ThinkPad X1 Yoga 1st
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1FRM.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1FRM.firmware
@@ -2260,8 +2129,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1FRN.firmware
   aliases:
   - lenovo/thinkpad-x1-yoga-1st
-- mark: X1 Yoga 2nd
-  name: ThinkPad X1 Yoga 2nd
+- name: ThinkPad X1 Yoga 2nd
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1NET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1NET.firmware
@@ -2274,8 +2142,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN1NRN.firmware
   aliases:
   - lenovo/thinkpad-x1-yoga-2nd
-- mark: X1 Yoga 3rd
-  name: ThinkPad X1 Yoga 3rd
+- name: ThinkPad X1 Yoga 3rd
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN25RG.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN25RG.firmware
@@ -2291,16 +2158,14 @@ models:
   aliases:
   - lenovo/thinkpad-x1-yoga-3rd
   - lenovo/thinkpad-x1yoga3rd
-- mark: X1 Yoga 5th Gen
-  name: ThinkPad X1 Yoga 5th Gen
+- name: ThinkPad X1 Yoga 5th Gen
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-x1-yoga-5th-gen
   - lenovo/x1-yoga-5th-gen-type-20ub-20uc-laptop-thinkpad-bios
-- mark: X1 Yoga Gen 8
-  name: ThinkPad X1 Yoga Gen 8
+- name: ThinkPad X1 Yoga Gen 8
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3XRM.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3XRM.firmware
@@ -2308,24 +2173,21 @@ models:
   - lenovo/thinkpad-x1-yoga-gen-8
   - lenovo/thinkpad-x1-carbon-gen-11
   - lenovo/x1-yoga-8th-gen-type-21hq-21hr-laptop-thinkpad-bios
-- mark: X12 Detachable Gen 1
-  name: ThinkPad X12 Detachable Gen 1
+- name: ThinkPad X12 Detachable Gen 1
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-x12-detachable-gen-1
   - lenovo/x12-detachable-gen-1-type-20uw-20uv-laptop-thinkpad-bios
-- mark: X12 Detachable Gen 2
-  name: ThinkPad X12 Detachable Gen 2
+- name: ThinkPad X12 Detachable Gen 2
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-x12-detachable-gen-2
   - lenovo/x12-detachable-gen-2-type-21lk-21ll-laptops-thinkpad-bios
-- mark: X13 Detachable Gen 1
-  name: ThinkPad X13 Detachable Gen 1
+- name: ThinkPad X13 Detachable Gen 1
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3ISG.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3ISG.BIOS.firmware
@@ -2334,8 +2196,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3ISG.BIOS.firmware
   aliases:
   - lenovo/thinkpad-x13-detachable-gen-1
-- mark: X13 Gen 2
-  name: ThinkPad X13 Gen 2
+- name: ThinkPad X13 Gen 2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN35BL_00070216.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN35BL_00070216.firmware
@@ -2349,8 +2210,7 @@ models:
   aliases:
   - lenovo/thinkpad-x13-gen-2
   - lenovo/x13-gen-2-type-20wk-20wl-laptop-thinkpad-bios
-- mark: X13 Gen 2 AMD
-  name: ThinkPad X13 Gen 2 AMD
+- name: ThinkPad X13 Gen 2 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1NBL_00070216.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1NBL_00070216.firmware
@@ -2362,8 +2222,7 @@ models:
   aliases:
   - lenovo/thinkpad-x13-gen-2-amd
   - lenovo/x13-gen-2-type-20xh-20xj-laptop-thinkpad-bios
-- mark: X13 Gen 3
-  name: ThinkPad X13 Gen 3
+- name: ThinkPad X13 Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3CLU_00050529.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3CLU_00050529.firmware
@@ -2386,8 +2245,7 @@ models:
   - lenovo/thinkpad-x13-gen-3
   - lenovo/thinkpad-x13-gen3
   - lenovo/thinkpad-t14s-gen3
-- mark: X13 Gen 4
-  name: ThinkPad X13 Gen 4
+- name: ThinkPad X13 Gen 4
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR29ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR29ET.firmware
@@ -2397,16 +2255,14 @@ models:
   aliases:
   - lenovo/thinkpad-x13-gen-4
   - lenovo/x13-gen-4-type-21j3-21j4-laptop-thinkpad-bios
-- mark: X13 Gen 5
-  name: ThinkPad X13 Gen 5
+- name: ThinkPad X13 Gen 5
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-x13-gen-5
   - lenovo/x13-gen-5-type-21lu-21lv-laptop-thinkpad-bios
-- mark: X13 Gen 6
-  name: ThinkPad X13 Gen 6
+- name: ThinkPad X13 Gen 6
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4LSGXXW.VproNew.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN4LSGXXW.VproNew.firmware
@@ -2419,8 +2275,7 @@ models:
   - lenovo/thinkpad-x13-gen-6
   - lenovo/x13-gen-6-type-21rk-21rl-laptops-thinkpad-bios
   - lenovo/x13-gen-6-type-21rm-21rn-laptops-thinkpad-bios
-- mark: X13 Gen3 AMD
-  name: ThinkPad X13 Gen3 AMD
+- name: ThinkPad X13 Gen3 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR22CZIFX152216832.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR22CZIFX152216832.firmware
@@ -2430,8 +2285,7 @@ models:
   aliases:
   - lenovo/thinkpad-x13-gen3-amd
   - lenovo/thinkpad-t14s-gen3-amd
-- mark: X13 Gen6 AMD
-  name: ThinkPad X13 Gen6 AMD
+- name: ThinkPad X13 Gen6 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR32ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR32ET.firmware
@@ -2442,8 +2296,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR32ET.firmware
   aliases:
   - lenovo/thinkpad-x13-gen6-amd
-- mark: X13 Gen7 AMD
-  name: ThinkPad X13 Gen7 AMD
+- name: ThinkPad X13 Gen7 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3BET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3BET.firmware
@@ -2454,8 +2307,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR3BET.firmware
   aliases:
   - lenovo/thinkpad-x13-gen7-amd
-- mark: X13 Yoga Gen 1
-  name: ThinkPad X13 Yoga Gen 1
+- name: ThinkPad X13 Yoga Gen 1
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2URM.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2URM.firmware
@@ -2473,8 +2325,7 @@ models:
   - lenovo/thinkpad-x13-yoga-gen1
   - lenovo/thinkpad-x13yogagen1
   - lenovo/x13-yoga-gen-1-type-20sx-20sy-laptop-thinkpad-bios
-- mark: X13 Yoga Gen 2
-  name: ThinkPad X13 Yoga Gen 2
+- name: ThinkPad X13 Yoga Gen 2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN39RM.firmware
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN39BL_00050441.firmware
   versions:
@@ -2493,8 +2344,7 @@ models:
   - lenovo/thinkpad-thinkpad-x13-yoga-gen-2
   - lenovo/thinkpad-x13-yoga-gen-2-consumer-mefw
   - lenovo/thinkpad-x13-yoga-gen-2-corporate-mefw
-- mark: X13 Yoga Gen 3
-  name: ThinkPad X13 Yoga Gen 3
+- name: ThinkPad X13 Yoga Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1ZET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1ZET.firmware
@@ -2510,16 +2360,14 @@ models:
   aliases:
   - lenovo/thinkpad-x13-yoga-gen-3
   - lenovo/x13-yoga-gen-3-type-21aw-21ax-laptop-thinkpad-bios
-- mark: X13 Yoga Gen 4
-  name: ThinkPad X13 Yoga Gen 4
+- name: ThinkPad X13 Yoga Gen 4
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   aliases:
   - lenovo/thinkpad-x13-yoga-gen-4
   - lenovo/x13-yoga-gen-4-type-21f2-21f3-laptop-thinkpad-bios
-- mark: X260
-  name: ThinkPad X260
+- name: ThinkPad X260
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR02ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR02ET.firmware
@@ -2530,8 +2378,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x260&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-x260
-- mark: X270
-  name: ThinkPad X270
+- name: ThinkPad X270
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0IET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0IET.firmware
@@ -2546,8 +2393,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x270&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-x270
-- mark: X280
-  name: ThinkPad X280
+- name: ThinkPad X280
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN20ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN20ET.firmware
@@ -2566,8 +2412,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkpad_x280&resultsPerPage=1
   aliases:
   - lenovo/thinkpad-x280
-- mark: X380 Yoga
-  name: ThinkPad X380 Yoga
+- name: ThinkPad X380 Yoga
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0SET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR0SET.firmware
@@ -2577,8 +2422,7 @@ models:
   aliases:
   - lenovo/thinkpad-x380-yoga
   - lenovo/thinkpad-s1-4th-generation
-- mark: X390
-  name: ThinkPad X390
+- name: ThinkPad X390
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2JET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2JET.firmware
@@ -2594,8 +2438,7 @@ models:
   aliases:
   - lenovo/thinkpad-x390
   - lenovo/x390-type-20sc-20sd-laptop-thinkpad-bios
-- mark: X390 Yoga
-  name: ThinkPad X390 Yoga
+- name: ThinkPad X390 Yoga
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2LET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN2LET.firmware
@@ -2613,8 +2456,7 @@ models:
   aliases:
   - lenovo/thinkpad-x390-yoga
   - lenovo/x390-yoga-type-20nn-20nq-laptop-thinkpad-bios
-- mark: X395
-  name: ThinkPad X395
+- name: ThinkPad X395
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR13ETXXP.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR13ETXXP.firmware
@@ -2628,8 +2470,7 @@ models:
   aliases:
   - lenovo/thinkpad-x395
   - lenovo/thinkpad-t495s
-- mark: Z13 Gen 1
-  name: ThinkPad Z13 Gen 1
+- name: ThinkPad Z13 Gen 1
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3GDH.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN3GDH.firmware
@@ -2650,8 +2491,7 @@ models:
   - lenovo/thinkpad-z13-gen-1
   - lenovo/thinkpad-z16-gen-1
   - lenovo/thinkpad-z13-gen-1-bios
-- mark: Z13 Gen 2
-  name: ThinkPad Z13 Gen 2
+- name: ThinkPad Z13 Gen 2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN41ET.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadN41ET.firmware

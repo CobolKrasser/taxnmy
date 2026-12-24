@@ -10,16 +10,14 @@ aliases:
 - tecno/phonepad-3
 - tecno/phonepad-7-ii
 models:
-- mark: '3'
-  name: PhonePad 3
+- name: PhonePad 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/phonepad-3
-- mark: 7 II
-  name: PhonePad 7 II
+- name: PhonePad 7 II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

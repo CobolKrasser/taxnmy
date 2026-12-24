@@ -45,8 +45,7 @@ aliases:
 - lava/iris88-lite
 - lava/iris88s
 models:
-- mark: '46'
-  name: iris 46
+- name: iris 46
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -54,32 +53,28 @@ models:
   aliases:
   - lava/iris-46
   - lava/iris46
-- mark: 50_Pro
-  name: Iris 50_Pro
+- name: Iris 50_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris-50-pro
-- mark: '505'
-  name: Iris 505
+- name: Iris 505
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris-505
-- mark: '54'
-  name: iris 54
+- name: iris 54
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris-54
-- mark: '821'
-  name: iris 821
+- name: iris 821
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -87,8 +82,7 @@ models:
   aliases:
   - lava/iris-821
   - lava/iris821
-- mark: '880'
-  name: iris 880
+- name: iris 880
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -96,64 +90,56 @@ models:
   aliases:
   - lava/iris-880
   - lava/iris880
-- mark: atom
-  name: iris atom
+- name: iris atom
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris-atom
-- mark: atom 3
-  name: iris atom 3
+- name: iris atom 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris-atom-3
-- mark: Fuel F2
-  name: iris Fuel F2
+- name: iris Fuel F2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris-fuel-f2
-- mark: iris30
-  name: iris30
+- name: iris30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris30
-- mark: iris31
-  name: iris31
+- name: iris31
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris31
-- mark: iris40
-  name: iris40
+- name: iris40
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris40
-- mark: iris42
-  name: iris42
+- name: iris42
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris42
-- mark: iris50c
-  name: iris50c
+- name: iris50c
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -161,152 +147,133 @@ models:
   aliases:
   - lava/iris50c
   - lava/iris50
-- mark: iris51
-  name: iris51
+- name: iris51
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris51
-- mark: iris512
-  name: iris512
+- name: iris512
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris512
-- mark: iris515
-  name: iris515
+- name: iris515
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris515
-- mark: iris53
-  name: iris53
+- name: iris53
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris53
-- mark: iris560
-  name: iris560
+- name: iris560
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris560
-- mark: iris565
-  name: iris565
+- name: iris565
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris565
-- mark: iris60
-  name: iris60
+- name: iris60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris60
-- mark: iris605
-  name: iris605
+- name: iris605
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris605
-- mark: iris60c
-  name: iris60c
+- name: iris60c
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris60c
-- mark: Iris61
-  name: Iris61
+- name: Iris61
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris61
-- mark: iris65
-  name: iris65
+- name: iris65
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris65
-- mark: iris702
-  name: iris702
+- name: iris702
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris702
-- mark: iris80
-  name: iris80
+- name: iris80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris80
-- mark: Iris820
-  name: Iris820
+- name: Iris820
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris820
-- mark: iris870
-  name: iris870
+- name: iris870
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris870
-- mark: IRIS88
-  name: IRIS88
+- name: IRIS88
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris88
-- mark: iris88_go
-  name: iris88_go
+- name: iris88_go
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris88-go
-- mark: iris88_lite
-  name: iris88_lite
+- name: iris88_lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/iris88-lite
-- mark: IRIS88S
-  name: IRIS88S
+- name: IRIS88S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

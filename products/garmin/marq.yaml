@@ -32,32 +32,28 @@ aliases:
 - garmin/marq-gen-3-diver
 - garmin/marq-gen-3-golfer
 models:
-- mark: Adventurer
-  name: MARQ Adventurer
+- name: MARQ Adventurer
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/marq-adventurer
-- mark: Athlete
-  name: MARQ Athlete
+- name: MARQ Athlete
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/marq-athlete
-- mark: Aviator
-  name: MARQ Aviator
+- name: MARQ Aviator
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/marq-aviator
-- mark: Captain
-  name: MARQ Captain
+- name: MARQ Captain
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -66,32 +62,28 @@ models:
   - garmin/marq-captain
   - garmin/marq-captain-marq-captain-american-magic-edition
   - garmin/marq-captain-american-magic-edition
-- mark: Commander
-  name: MARQ Commander
+- name: MARQ Commander
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/marq-commander
-- mark: Driver
-  name: MARQ Driver
+- name: MARQ Driver
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/marq-driver
-- mark: Expedition
-  name: MARQ Expedition
+- name: MARQ Expedition
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/marq-expedition
-- mark: (Gen 2) Adventurer
-  name: MARQ (Gen 2) Adventurer
+- name: MARQ (Gen 2) Adventurer
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -103,16 +95,14 @@ models:
   - garmin/marq-gen-2-carbon-edition
   - garmin/marq-gen-2-commander-carbon-edition
   - garmin/marq-gen-2-golfer
-- mark: (Gen 2) Aviator
-  name: MARQ (Gen 2) Aviator
+- name: MARQ (Gen 2) Aviator
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/marq-gen-2-aviator
-- mark: (Gen 3) Adventurer
-  name: MARQ (Gen 3) Adventurer
+- name: MARQ (Gen 3) Adventurer
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -125,8 +115,7 @@ models:
   - garmin/marq-gen-3-commander
   - garmin/marq-gen-3-diver
   - garmin/marq-gen-3-golfer
-- mark: Golfer
-  name: MARQ Golfer
+- name: MARQ Golfer
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true

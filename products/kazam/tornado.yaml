@@ -12,32 +12,28 @@ aliases:
 - kazam/tornado-455l
 - kazam/tornado2-50
 models:
-- mark: '348'
-  name: Tornado 348
+- name: Tornado 348
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kazam/tornado-348
-- mark: '350'
-  name: Tornado 350
+- name: Tornado 350
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kazam/tornado-350
-- mark: 455L
-  name: Tornado 455L
+- name: Tornado 455L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kazam/tornado-455l
-- mark: Tornado2 50
-  name: Tornado2 50
+- name: Tornado2 50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

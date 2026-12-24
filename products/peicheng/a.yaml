@@ -11,24 +11,21 @@ aliases:
 - peicheng/a5-air
 - peicheng/a5
 models:
-- mark: A3_MAX
-  name: A3_MAX
+- name: A3_MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - peicheng/a3-max
-- mark: A5_Air
-  name: A5_Air
+- name: A5_Air
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - peicheng/a5-air
-- mark: A5
-  name: A5
+- name: A5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

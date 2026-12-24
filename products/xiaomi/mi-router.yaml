@@ -17,57 +17,49 @@ aliases:
 - xiaomi/mi-router-cr6606
 - xiaomi/mi-router-cr6608
 models:
-- mark: 3 Pro
-  name: Mi Router 3 Pro
+- name: Mi Router 3 Pro
   source: https://openwrt.org/toh/xiaomi/mi_router_3_pro
   versions:
     source: https://openwrt.org/toh/xiaomi/mi_router_3_pro
   aliases:
   - xiaomi/mi-router-3-pro
-- mark: 4A
-  name: Mi Router 4A
+- name: Mi Router 4A
   source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_router_4a_gbit
   versions:
     source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_router_4a_gbit
   aliases:
   - xiaomi/mi-router-4a
-- mark: 4A (MIR4A)
-  name: Mi Router 4A (MIR4A)
+- name: Mi Router 4A (MIR4A)
   source: https://openwrt.org/toh/xiaomi/mi_router_4a_mir4a_100m
   versions:
     source: https://openwrt.org/toh/xiaomi/mi_router_4a_mir4a_100m
   aliases:
   - xiaomi/mi-router-4a-mir4a
-- mark: 4A (R4AC)
-  name: Mi Router 4A (R4AC)
+- name: Mi Router 4A (R4AC)
   source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_router_4a_r4ac_100m_international_v2
   versions:
     source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_router_4a_r4ac_100m_international_v2
   aliases:
   - xiaomi/mi-router-4a-r4ac
-- mark: 4C
-  name: Mi Router 4C
+- name: Mi Router 4C
   source: https://openwrt.org/toh/xiaomi/xiaomi_mi_router_4c
   versions:
     source: https://openwrt.org/toh/xiaomi/xiaomi_mi_router_4c
   aliases:
   - xiaomi/mi-router-4c
-- mark: 4Q
-  name: Mi Router 4Q
+- name: Mi Router 4Q
   source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_router_4q
   versions:
     source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_router_4q
   aliases:
   - xiaomi/mi-router-4q
-- mark: AC2100
-  name: Mi Router AC2100
+- name: Mi Router AC2100
   source: https://openwrt.org/toh/xiaomi/mi_router_ac2100
   versions:
     source: https://openwrt.org/toh/xiaomi/mi_router_ac2100
   aliases:
   - xiaomi/mi-router-ac2100
-- mark: CR6606
-  name: Mi Router CR6606
+- name: Mi Router CR6606
   source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_router_cr6606
   versions:
     source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_router_cr6606

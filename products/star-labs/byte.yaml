@@ -11,8 +11,7 @@ aliases:
 - star-labs/byte-mkii-coreboot
 - star-labs/byte-mkiii-coreboot
 models:
-- mark: MkI coreboot
-  name: Byte MkI coreboot
+- name: Byte MkI coreboot
   source: https://fwupd.org/lvfs/devices/com.starlabs.byte.cezanne
   versions:
     source: https://fwupd.org/lvfs/devices/com.starlabs.byte.cezanne
@@ -21,8 +20,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.starlabs.byte.cezanne
   aliases:
   - star-labs/byte-mki-coreboot
-- mark: MkII coreboot
-  name: Byte MkII coreboot
+- name: Byte MkII coreboot
   source: https://fwupd.org/lvfs/devices/com.starlabs.byte.adl
   versions:
     source: https://fwupd.org/lvfs/devices/com.starlabs.byte.adl
@@ -31,8 +29,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.starlabs.byte.adl
   aliases:
   - star-labs/byte-mkii-coreboot
-- mark: MkIII coreboot
-  name: Byte MkIII coreboot
+- name: Byte MkIII coreboot
   source: https://fwupd.org/lvfs/devices/com.starlabs.byte.twl
   versions:
     source: https://fwupd.org/lvfs/devices/com.starlabs.byte.twl

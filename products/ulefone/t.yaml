@@ -10,16 +10,14 @@ aliases:
 - ulefone/t1
 - ulefone/t2
 models:
-- mark: T1
-  name: T1
+- name: T1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/t1
-- mark: T2
-  name: T2
+- name: T2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

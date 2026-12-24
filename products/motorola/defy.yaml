@@ -14,37 +14,32 @@ aliases:
 - motorola/xt560
 - motorola/defy-x
 models:
-- mark: 1st gen
-  name: Defy (1st gen)
+- name: Defy (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Defy 2
+- name: Defy 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/defy-2
-- mark: '2021'
-  name: defy 2021
+- name: defy 2021
   source: https://wiki.lineageos.org/devices/bathena/
   versions:
     source: https://wiki.lineageos.org/devices/bathena/
   aliases:
   - motorola/defy-2021
-- mark: Mini
-  name: Defy Mini
+- name: Defy Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/defy-mini
-- mark: Pro
-  name: Defy Pro
+- name: Defy Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -52,8 +47,7 @@ models:
   aliases:
   - motorola/defy-pro
   - motorola/xt560
-- mark: x
-  name: defy x
+- name: defy x
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

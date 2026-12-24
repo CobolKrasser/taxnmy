@@ -10,16 +10,14 @@ aliases:
 - cloudfone/excite-prime-2
 - cloudfone/excite-prime-2-pro
 models:
-- mark: '2'
-  name: Excite Prime 2
+- name: Excite Prime 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cloudfone/excite-prime-2
-- mark: 2 Pro
-  name: Excite Prime 2 Pro
+- name: Excite Prime 2 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

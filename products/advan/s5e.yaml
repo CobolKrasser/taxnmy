@@ -10,16 +10,14 @@ aliases:
 - advan/s5e-full-view
 - advan/s5e-nxt
 models:
-- mark: FULL VIEW
-  name: S5E FULL VIEW
+- name: S5E FULL VIEW
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - advan/s5e-full-view
-- mark: NXT
-  name: S5E_NXT
+- name: S5E_NXT
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

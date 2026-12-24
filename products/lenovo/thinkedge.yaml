@@ -26,8 +26,7 @@ aliases:
 - lenovo/thinkedge-se50a-gen1
 - lenovo/thinkedge-se60n-gen2
 models:
-- mark: SE10
-  name: ThinkEdge SE10
+- name: ThinkEdge SE10
   source: https://fwupd.org/lvfs/devices/com.lenovo.M4X.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M4X.BIOS.firmware
@@ -38,8 +37,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M4X.ME.firmware
   aliases:
   - lenovo/thinkedge-se10
-- mark: SE10n Gen2
-  name: ThinkEdge SE10n Gen2
+- name: ThinkEdge SE10n Gen2
   source: https://fwupd.org/lvfs/devices/com.lenovo.M6N.TPM.IFX.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M6N.TPM.IFX.firmware
@@ -50,8 +48,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M6N.BIOS.firmware
   aliases:
   - lenovo/thinkedge-se10n-gen2
-- mark: SE30
-  name: ThinkEdge SE30
+- name: ThinkEdge SE30
   source: https://fwupd.org/lvfs/devices/com.lenovo.M3F.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M3F.BIOS.firmware
@@ -66,8 +63,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkedge_se30&resultsPerPage=1
   aliases:
   - lenovo/thinkedge-se30
-- mark: SE30n Gen2
-  name: ThinkEdge SE30n Gen2
+- name: ThinkEdge SE30n Gen2
   source: https://fwupd.org/lvfs/devices/com.lenovo.se30n.gen2.bios
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.se30n.gen2.bios
@@ -76,8 +72,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.se30n.gen2.bios
   aliases:
   - lenovo/thinkedge-se30n-gen2
-- mark: SE350 V2
-  name: ThinkEdge SE350 V2
+- name: ThinkEdge SE350 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -85,8 +80,7 @@ models:
   - lenovo/thinkedge-se350-v2
   - lenovo/se350-v2-thinkedge-xcc
   - lenovo/se350-v2-thinkedge-bios
-- mark: SE360 V2
-  name: ThinkEdge SE360 V2
+- name: ThinkEdge SE360 V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -94,8 +88,7 @@ models:
   - lenovo/thinkedge-se360-v2
   - lenovo/se360-v2-thinkedge-xcc
   - lenovo/se360-v2-thinkedge-bios
-- mark: SE450
-  name: ThinkEdge SE450
+- name: ThinkEdge SE450
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -103,8 +96,7 @@ models:
   - lenovo/thinkedge-se450
   - lenovo/se450-thinkedge-xcc
   - lenovo/se450-thinkedge-bios
-- mark: SE455 V3
-  name: ThinkEdge SE455 V3
+- name: ThinkEdge SE455 V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -112,8 +104,7 @@ models:
   - lenovo/thinkedge-se455-v3
   - lenovo/se455-v3-thinkedge-xcc
   - lenovo/se455-v3-thinkedge-bios
-- mark: SE50a Gen1
-  name: ThinkEdge SE50a Gen1
+- name: ThinkEdge SE50a Gen1
   source: https://fwupd.org/lvfs/devices/com.lenovo.se50a.gen1.bios
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.se50a.gen1.bios
@@ -122,8 +113,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.se50a.gen1.bios
   aliases:
   - lenovo/thinkedge-se50a-gen1
-- mark: SE60n Gen2
-  name: ThinkEdge SE60n Gen2
+- name: ThinkEdge SE60n Gen2
   source: https://fwupd.org/lvfs/devices/com.lenovo.se60n.gen2.bios
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.se60n.gen2.bios

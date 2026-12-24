@@ -18,38 +18,33 @@ aliases:
 - wiko/sunny5
 - wiko/sunny5-lite
 models:
-- mark: 1st gen
-  name: SUNNY (1st gen)
+- name: SUNNY (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: MAX
-  name: SUNNY MAX
+- name: SUNNY MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/sunny-max
-- mark: SUNNY2
-  name: SUNNY2
+- name: SUNNY2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/sunny2
-- mark: Sunny2 Plus
-  name: Sunny2 Plus
+- name: Sunny2 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/sunny2-plus
-- mark: Sunny3
-  name: Sunny3
+- name: Sunny3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -57,40 +52,35 @@ models:
   aliases:
   - wiko/sunny3
   - wiko/w-k120
-- mark: Sunny3 Mini
-  name: Sunny3 Mini
+- name: Sunny3 Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/sunny3-mini
-- mark: Sunny4
-  name: Sunny4
+- name: Sunny4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/sunny4
-- mark: sunny4 Plus
-  name: sunny4 Plus
+- name: sunny4 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/sunny4-plus
-- mark: Sunny5
-  name: Sunny5
+- name: Sunny5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/sunny5
-- mark: Sunny5 Lite
-  name: Sunny5 Lite
+- name: Sunny5 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

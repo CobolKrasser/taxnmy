@@ -12,15 +12,13 @@ aliases:
 - dell/14-premium-da14250
 - dell/xps-14-14-premium-da14250
 models:
-- mark: DC14250
-  name: 14 DC14250
+- name: 14 DC14250
   source: https://www.cve.org/CVERecord?id=CVE-2025-36579
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-36579
   aliases:
   - dell/14-dc14250
-- mark: DC14255
-  name: 14 DC14255
+- name: 14 DC14255
   source: https://fwupd.org/lvfs/devices/com.dell.uefid262dad7e.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefid262dad7e.firmware
@@ -31,8 +29,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.dell.uefida17a5a2c.firmware
   aliases:
   - dell/14-dc14255
-- mark: Premium DA14250
-  name: 14 Premium DA14250
+- name: 14 Premium DA14250
   source: https://www.cve.org/CVERecord?id=CVE-2025-36579
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-36579

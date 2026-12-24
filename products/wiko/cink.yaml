@@ -19,8 +19,7 @@ aliases:
 - wiko/wiko-cink-plus
 - wiko/cink-slim-2
 models:
-- mark: FIVE
-  name: CINK FIVE
+- name: CINK FIVE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -29,8 +28,7 @@ models:
   - wiko/cink-five
   - enspert/wiko-cink-five
   - wiko/wiko-cink-five
-- mark: PEAX
-  name: CINK PEAX
+- name: CINK PEAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -39,8 +37,7 @@ models:
   - wiko/cink-peax
   - enspert/wiko-cink-peax
   - wiko/wiko-cink-peax
-- mark: +
-  name: CINK+
+- name: CINK+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -49,8 +46,7 @@ models:
   - wiko/cink-plus
   - enspert/wiko-cink-plus
   - wiko/wiko-cink-plus
-- mark: SLIM 2
-  name: CINK SLIM 2
+- name: CINK SLIM 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

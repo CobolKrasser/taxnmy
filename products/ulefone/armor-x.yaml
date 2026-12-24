@@ -37,38 +37,33 @@ aliases:
 - ulefone/armor-x7-pro
 - ulefone/armor-x9-pro
 models:
-- mark: 1st gen
-  name: Armor X (1st gen)
+- name: Armor X (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: X10
-  name: Armor X10
+- name: Armor X10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x10
-- mark: X10 Pro
-  name: Armor X10 Pro
+- name: Armor X10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x10-pro
-- mark: X12
-  name: Armor X12
+- name: Armor X12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x12
-- mark: X13
-  name: Armor X13
+- name: Armor X13
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -76,80 +71,70 @@ models:
   aliases:
   - ulefone/armor-x13
   - ulefone/armor-x12-pro
-- mark: X16
-  name: Armor X16
+- name: Armor X16
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x16
-- mark: X17
-  name: Armor X17
+- name: Armor X17
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x17
-- mark: X17 Pro
-  name: Armor X17 Pro
+- name: Armor X17 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x17-pro
-- mark: X17 Ultra
-  name: Armor X17 Ultra
+- name: Armor X17 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x17-ultra
-- mark: X2
-  name: Armor X2
+- name: Armor X2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x2
-- mark: X31
-  name: Armor X31
+- name: Armor X31
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x31
-- mark: X31 Pro
-  name: Armor X31 Pro
+- name: Armor X31 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x31-pro
-- mark: X32
-  name: Armor X32
+- name: Armor X32
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x32
-- mark: X32 Pro
-  name: Armor X32 Pro
+- name: Armor X32 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x32-pro
-- mark: X33 Pro
-  name: Armor X33 Pro
+- name: Armor X33 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -157,8 +142,7 @@ models:
   aliases:
   - ulefone/armor-x33-pro
   - ulefone/armor-x16-pro
-- mark: X5
-  name: Armor X5
+- name: Armor X5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -166,32 +150,28 @@ models:
   aliases:
   - ulefone/armor-x5
   - ulefone/armor-x5-q
-- mark: X5 Pro
-  name: Armor X5 Pro
+- name: Armor X5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x5-pro
-- mark: X6
-  name: Armor_X6
+- name: Armor_X6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x6
-- mark: X6 Pro
-  name: Armor X6 Pro
+- name: Armor X6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x6-pro
-- mark: X7
-  name: Armor X7
+- name: Armor X7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -199,8 +179,7 @@ models:
   aliases:
   - ulefone/armor-x7
   - ulefone/armor-x7-pro
-- mark: X8
-  name: Armor X8
+- name: Armor X8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -209,16 +188,14 @@ models:
   - ulefone/armor-x8
   - ulefone/armor-x8-r
   - ulefone/armor-x8-r-eea
-- mark: X8i
-  name: Armor X8i
+- name: Armor X8i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/armor-x8i
-- mark: X9
-  name: Armor X9
+- name: Armor X9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -39,170 +39,147 @@ aliases:
 - tp-link/tapo-s505-v1-6
 - tp-link/tapo-tc70-v3
 models:
-- mark: C100 v5
-  name: Tapo C100 v5
+- name: Tapo C100 v5
   source: https://www.cve.org/CVERecord?id=CVE-2025-14300
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-14300
   aliases:
   - tp-link/tapo-c100-v5
-- mark: C101 v5
-  name: Tapo C101 v5
+- name: Tapo C101 v5
   source: https://www.cve.org/CVERecord?id=CVE-2026-34118
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-34118
   aliases:
   - tp-link/tapo-c101-v5
-- mark: C110 v2
-  name: Tapo C110 v2
+- name: Tapo C110 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-6250
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-6250
   aliases:
   - tp-link/tapo-c110-v2
-- mark: C120 v1
-  name: Tapo C120 v1
+- name: Tapo C120 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-102369
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-102369
   aliases:
   - tp-link/tapo-c120-v1
-- mark: C200 v3
-  name: Tapo C200 v3
+- name: Tapo C200 v3
   source: https://www.cve.org/CVERecord?id=CVE-2025-14299
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-14299
   aliases:
   - tp-link/tapo-c200-v3
-- mark: C200 v5
-  name: Tapo C200 v5
+- name: Tapo C200 v5
   source: https://www.cve.org/CVERecord?id=CVE-2026-102369
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-102369
   aliases:
   - tp-link/tapo-c200-v5
-- mark: C210 v3
-  name: Tapo C210 v3
+- name: Tapo C210 v3
   source: https://www.cve.org/CVERecord?id=CVE-2026-0919
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0919
   aliases:
   - tp-link/tapo-c210-v3
   - tp-link/tapo-c210-v3-6
-- mark: C211 v2
-  name: Tapo C211 v2
+- name: Tapo C211 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-0651
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0651
   aliases:
   - tp-link/tapo-c211-v2
-- mark: C220 v1
-  name: Tapo C220 v1
+- name: Tapo C220 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-0918
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0918
   aliases:
   - tp-link/tapo-c220-v1
-- mark: C260 v1
-  name: Tapo C260 v1
+- name: Tapo C260 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-0651
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0651
   aliases:
   - tp-link/tapo-c260-v1
-- mark: C320WS v2
-  name: Tapo C320WS v2
+- name: Tapo C320WS v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-105810
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-105810
   aliases:
   - tp-link/tapo-c320ws-v2
-- mark: C325WB v2
-  name: Tapo C325WB v2
+- name: Tapo C325WB v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-105672
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-105672
   aliases:
   - tp-link/tapo-c325wb-v2
-- mark: C425 v1
-  name: Tapo C425 v1
+- name: Tapo C425 v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-14300
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-14300
   aliases:
   - tp-link/tapo-c425-v1
   - tp-link/tapo-c425-v1-2
-- mark: C500 v2
-  name: Tapo C500 v2
+- name: Tapo C500 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-104944
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-104944
   aliases:
   - tp-link/tapo-c500-v2
   - tp-link/tapo-c500-v2-0
-- mark: C520WS v2
-  name: Tapo C520WS v2
+- name: Tapo C520WS v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-0918
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0918
   aliases:
   - tp-link/tapo-c520ws-v2
   - tp-link/tapo-c520ws-v2-6
-- mark: D100C v1
-  name: Tapo D100C v1
+- name: Tapo D100C v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-34126
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-34126
   aliases:
   - tp-link/tapo-d100c-v1
   - tp-link/tapo-d100c-v1-0
-- mark: D230S1 v1
-  name: Tapo D230S1 v1
+- name: Tapo D230S1 v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-10991
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10991
   aliases:
   - tp-link/tapo-d230s1-v1
   - tp-link/tapo-d230s1-v1-20
-- mark: D235 v1
-  name: Tapo D235 v1
+- name: Tapo D235 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-0651
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0651
   aliases:
   - tp-link/tapo-d235-v1
-- mark: H100 v1
-  name: Tapo H100 v1
+- name: Tapo H100 v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-15557
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15557
   aliases:
   - tp-link/tapo-h100-v1
-- mark: P100 v1
-  name: Tapo P100 v1
+- name: Tapo P100 v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-15557
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15557
   aliases:
   - tp-link/tapo-p100-v1
-- mark: P300 v1
-  name: Tapo P300 v1
+- name: Tapo P300 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-34126
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-34126
   aliases:
   - tp-link/tapo-p300-v1
   - tp-link/tapo-p300-v1-0
-- mark: S505 v1
-  name: Tapo S505 v1
+- name: Tapo S505 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-102368
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-102368
   aliases:
   - tp-link/tapo-s505-v1
   - tp-link/tapo-s505-v1-6
-- mark: TC70 v3
-  name: Tapo TC70 v3
+- name: Tapo TC70 v3
   source: https://www.cve.org/CVERecord?id=CVE-2026-34118
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-34118

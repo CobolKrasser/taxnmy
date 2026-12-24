@@ -18,8 +18,7 @@ aliases:
 - xiaomi/redmi-6a
 - redmi/redmi-6a
 models:
-- mark: 1st gen
-  name: 6 (1st gen)
+- name: 6 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -29,8 +28,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:mi:redmi_6&resultsPerPage=1
   - cpe: cpe:2.3:h:xiaomi:redmi_6
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:xiaomi:redmi_6&resultsPerPage=1
-- mark: Pro
-  name: 6 Pro
+- name: 6 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -43,8 +41,7 @@ models:
   - xiaomi/redmi-6pro
   - xiaomi/redmi-6-pro
   - redmi/redmi-6-pro
-- mark: 6A
-  name: 6A
+- name: 6A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

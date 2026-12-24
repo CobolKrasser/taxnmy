@@ -12,8 +12,7 @@ aliases:
 - asus/zenfone-max-pro-m1-zb602kl-ww-max-pro-m1-zb601kl-in
 - asus/zenfone-max-pro-m2-zb631kl-ww-max-pro-m2-zb630kl-in
 models:
-- mark: M1
-  name: Zenfone Max Pro M1
+- name: Zenfone Max Pro M1
   source: https://wiki.lineageos.org/devices/X00TD/
   versions:
     source: https://wiki.lineageos.org/devices/X00TD/
@@ -21,8 +20,7 @@ models:
   - asus/zenfone-max-pro-m1
   - asus/zenfone-max-pro-m1-zb602kl-ww-max-pro-m1-zb601kl-in
   second_source: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: M2
-  name: Zenfone Max Pro M2
+- name: Zenfone Max Pro M2
   source: https://wiki.lineageos.org/devices/X01BD/
   versions:
     assumed: true

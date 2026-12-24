@@ -11,30 +11,26 @@ aliases:
 - oppo/watch-x2-mini
 - oppo/watch-x3
 models:
-- mark: 1st gen
-  name: Watch X (1st gen)
+- name: Watch X (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: X2
-  name: Watch X2
+- name: Watch X2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/watch-x2
-- mark: X2 Mini
-  name: Watch X2 Mini
+- name: Watch X2 Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/watch-x2-mini
-- mark: X3
-  name: Watch X3
+- name: Watch X3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

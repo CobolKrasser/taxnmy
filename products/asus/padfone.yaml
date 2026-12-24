@@ -15,62 +15,54 @@ aliases:
 - asus/padfone-x-a91
 - asus/padfone-x-mini-pf450cl
 models:
-- mark: 1st gen
-  name: PadFone (1st gen)
+- name: PadFone (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: PadFone 2
+- name: PadFone 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/padfone-2
-- mark: E (A68M)
-  name: PadFone E (A68M)
+- name: PadFone E (A68M)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/padfone-e-a68m
-- mark: Infinity
-  name: PadFone Infinity
+- name: PadFone Infinity
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/padfone-infinity
-- mark: Mini
-  name: PadFone Mini
+- name: PadFone Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/padfone-mini
-- mark: S (PF500KL)
-  name: PadFone S (PF500KL)
+- name: PadFone S (PF500KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/padfone-s-pf500kl
-- mark: X (A91)
-  name: PadFone X (A91)
+- name: PadFone X (A91)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/padfone-x-a91
-- mark: X mini (PF450CL)
-  name: PadFone X mini (PF450CL)
+- name: PadFone X mini (PF450CL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

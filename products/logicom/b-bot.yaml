@@ -10,16 +10,14 @@ aliases:
 - logicom/b-bot-50
 - logicom/b-bot-550
 models:
-- mark: '50'
-  name: B bot 50
+- name: B bot 50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - logicom/b-bot-50
-- mark: '550'
-  name: B bot 550
+- name: B bot 550
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

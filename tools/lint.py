@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), a star in the name of any product (TP3, a signal, TAX-100), and a name that starts with the brand of its publisher (rule 8 of the fill, an error; a signal when the name is only the brand, TAX-101), and the models of a product: one mark per model, a source on a model of software, and an earlier key of a model that stands also at its product, and no key of a product as its own alias (TP3, TK3, TAX-102), and the parts of a product, its parent, the pages per alias, and the publisher of a model (TE1, TK3, TP5).
+"""Lint the TAXNMY data: the writing rule, referee rules TE1, TK2 (the key starts with the brand, TAX-81) and TK3 (with only public addresses as sources, TAX-34) and lookalikes (TV3), where a second source stands (TV4), the parent of a publisher (a publisher in TAXNMY, no cycle), a product's second source that repeats its first, and a publisher name that is a sentence of law or a longer form of its winget id (TP5, a signal), and a trademark sign in a name (TK2, TAX-86), and on a new or changed product a region in its name or an alias that is its key with a version (TP3, a signal, TAX-98), a star in the name of any product (TP3, a signal, TAX-100), and a name that starts with the brand of its publisher (rule 8 of the fill, an error; a signal when the name is only the brand, TAX-101), and the models of a product: one address per model, a source on a model of software, and an earlier key of a model that stands also at its product, and no key of a product as its own alias (TP3, TK3, TAX-102), and the parts of a product, its parent, the pages per alias, and the publisher of a model (TE1, TK3, TP5).
 
 Usage: python tools/lint.py [ROOT] [--changed FILE [--base REV]]
 
@@ -505,49 +505,49 @@ def check_own_key(rec: Record, findings: list) -> None:
         for j, alias in enumerate(model.get("aliases") or []):
             if alias == key:
                 findings.append(Finding(rec.file, rec.line("models", i, "aliases", j), "TK3",
-                                        f"models/{i}: alias {alias!r} of model {model.get('mark')!r} is the key of the "
+                                        f"models/{i}: alias {alias!r} of model {model['name']!r} is the key of the "
                                         "product; the key stands for the product, not for one of its models"))
 
 
 def check_models(rec: Record, findings: list) -> None:
-    """TP3 (TAX-102): the models of a product. Two models do not carry one mark (compared by its key part); a
+    """TP3 (TAX-102): the models of a product. Two models do not have one address (it follows from their names); a
     model of software or of an operating system names its own source; an earlier key of a model stands also in
     the aliases of the product, so that every lookup and every fill round finds the product; one alias points to
     one model. A model without its own versions source is refused by the schema."""
     data = rec.data
     own = set(data.get("aliases") or [])
-    marks: dict = {}
+    parts: dict = {}
     pointed: dict = {}
     for i, model in enumerate(data.get("models") or []):
-        mark = model["mark"]
+        name = model["name"]
         try:
-            mpart = models.part(mark)
+            mpart = models.model_part(data["key"], name)
         except keyrule.KeyRuleError as exc:
-            _s2(rec, findings, ("models", i, "mark"), [f"models/{i}: mark {mark!r}: {exc}"])
+            _s2(rec, findings, ("models", i, "name"), [f"models/{i}: name {name!r}: {exc}"])
             continue
         problems = keyrule.part_problems(mpart, "model part")
-        _s2(rec, findings, ("models", i, "mark"), [f"models/{i}: {p}" for p in problems])
-        if mpart in marks:
-            findings.append(Finding(rec.file, rec.line("models", i, "mark"), "TP3",
-                                    f"models/{i}: mark {mark!r} is also the mark of model {marks[mpart]} "
-                                    f"({models.address(data['key'], mark)}); two models of one product do not carry one mark"))
-        marks.setdefault(mpart, i)
+        _s2(rec, findings, ("models", i, "name"), [f"models/{i}: {p}" for p in problems])
+        if mpart in parts:
+            findings.append(Finding(rec.file, rec.line("models", i, "name"), "TP3",
+                                    f"models/{i}: name {name!r} gives the same address as the name of model {parts[mpart]} "
+                                    f"({models.address(data['key'], name)}); two models of one product do not have one address"))
+        parts.setdefault(mpart, i)
         if data["kind"] in ("software", "operating-system") and not model.get("source"):
             findings.append(Finding(rec.file, rec.line("models", i), "TE1",
-                                    f"models/{i}: model {mark!r} of {data['kind']} has no `source`; a model of software or "
+                                    f"models/{i}: model {name!r} of {data['kind']} has no `source`; a model of software or "
                                     "of an operating system names the page where its name can be read"))
         for j, alias in enumerate(model.get("aliases") or []):
             _s2(rec, findings, ("models", i, "aliases", j), keyrule.key_problems(alias))
             if alias not in own:
                 findings.append(Finding(rec.file, rec.line("models", i, "aliases", j), "TK3",
-                                        f"models/{i}: alias {alias!r} of model {mark!r} is no alias of the product; an "
+                                        f"models/{i}: alias {alias!r} of model {name!r} is no alias of the product; an "
                                         "earlier key of a model stands also in the product's `aliases`, or a lookup "
                                         "of it does not find the product"))
             if alias in pointed:
                 findings.append(Finding(rec.file, rec.line("models", i, "aliases", j), "TK3",
                                         f"models/{i}: alias {alias!r} also points to model {pointed[alias]!r}; an alias "
                                         "points to one model"))
-            pointed.setdefault(alias, mark)
+            pointed.setdefault(alias, name)
     check_model_codes(rec, findings)
 
 
@@ -569,7 +569,7 @@ def check_parts(rec: Record, findings: list) -> None:
     for i, piece in enumerate(rec.data.get("parts") or []):
         name = piece["name"]
         try:
-            ppart = models.part(name)
+            ppart = models.part_key(rec.data["key"], name).partition("/")[2]
         except keyrule.KeyRuleError as exc:
             _s2(rec, findings, ("parts", i, "name"), [f"parts/{i}: name {name!r}: {exc}"])
             continue
@@ -652,9 +652,9 @@ def check_product_parents(products: list, findings: list) -> None:
 def check_alias_sources(rec: Record, findings: list) -> None:
     """TE1: a page per alias stands where the alias does: at the model whose alias it is, else at the product. No alias
     stands twice with one page."""
-    of_model = {a: str(m.get("mark")) for m in rec.data.get("models") or [] for a in m.get("aliases") or []}
+    of_model = {a: m["name"] for m in rec.data.get("models") or [] for a in m.get("aliases") or []}
     places = [((), "the product", rec.data)]
-    places += [(("models", j), f"model {m.get('mark')!r}", m) for j, m in enumerate(rec.data.get("models") or [])]
+    places += [(("models", j), f"model {m['name']!r}", m) for j, m in enumerate(rec.data.get("models") or [])]
     for at, who, holder in places:
         seen = set()
         for i, entry in enumerate(holder.get("alias_sources") or []):
@@ -704,7 +704,7 @@ def check_model_codes(rec: Record, findings: list) -> None:
     at the product."""
     seen: dict = {}
     places = [(("identifiers",), "the product", rec.data)]
-    places += [(("models", j, "identifiers"), f"model {m.get('mark')!r}", m) for j, m in enumerate(rec.data.get("models") or [])]
+    places += [(("models", j, "identifiers"), f"model {m['name']!r}", m) for j, m in enumerate(rec.data.get("models") or [])]
     for at, who, holder in places:
         for i, ident in enumerate(holder.get("identifiers") or []):
             code = _code(ident) if isinstance(ident, dict) else None

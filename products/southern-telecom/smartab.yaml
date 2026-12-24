@@ -10,16 +10,14 @@ aliases:
 - southern-telecom/smartab-st10
 - southern-telecom/smartab-st7
 models:
-- mark: ST10
-  name: Smartab ST10
+- name: Smartab ST10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - southern-telecom/smartab-st10
-- mark: ST7
-  name: Smartab ST7
+- name: Smartab ST7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

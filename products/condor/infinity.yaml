@@ -13,40 +13,35 @@ aliases:
 - condor/infinity-e5-pro
 - condor/infinity-i5
 models:
-- mark: a4
-  name: Infinity_a4
+- name: Infinity_a4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - condor/infinity-a4
-- mark: E4
-  name: Infinity_E4
+- name: Infinity_E4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - condor/infinity-e4
-- mark: E5
-  name: Infinity E5
+- name: Infinity E5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - condor/infinity-e5
-- mark: E5 Pro
-  name: Infinity E5 Pro
+- name: Infinity E5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - condor/infinity-e5-pro
-- mark: i5
-  name: Infinity_i5
+- name: Infinity_i5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

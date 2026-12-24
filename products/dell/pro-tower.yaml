@@ -21,8 +21,7 @@ aliases:
 - dell/pro-micro-plus-qbm1250
 - dell/pro-micro-plus-qbm1250-pro-micro-qcm1250
 models:
-- mark: Essential QVT1260
-  name: Pro Tower Essential QVT1260
+- name: Pro Tower Essential QVT1260
   source: https://fwupd.org/lvfs/devices/com.dell.uefi02e60b29.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi02e60b29.firmware
@@ -34,8 +33,7 @@ models:
   aliases:
   - dell/pro-tower-essential-qvt1260
   - dell/pro-slim-essential-qvs1260
-- mark: Plus QBT1250
-  name: Pro Tower Plus QBT1250
+- name: Pro Tower Plus QBT1250
   source: https://www.cve.org/CVERecord?id=CVE-2025-36579
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-36579
@@ -43,8 +41,7 @@ models:
   - dell/pro-tower-plus-qbt1250
   - dell/pro-tower-plus-qbt1250-dell-pro-tower-qct1250
   - dell/pro-tower-plus-qbt1250-pro-tower-qct1250
-- mark: QCT1250
-  name: Pro Tower QCT1250
+- name: Pro Tower QCT1250
   source: https://fwupd.org/lvfs/devices/com.dell.uefi3490edef.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi3490edef.firmware
@@ -60,8 +57,7 @@ models:
   - dell/pro-micro-plus-qbm1250
   - dell/pro-micro-plus-qbm1250-pro-micro-qcm1250
   second_source: https://www.cve.org/CVERecord?id=CVE-2026-35159
-- mark: QCT1255
-  name: Pro Tower QCT1255
+- name: Pro Tower QCT1255
   source: https://fwupd.org/lvfs/devices/com.dell.uefi8882d275.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi8882d275.firmware

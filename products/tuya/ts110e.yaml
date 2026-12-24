@@ -13,31 +13,27 @@ aliases:
 - tuya/ts110e-2gang-1
 - tuya/ts110e-2gang-2
 models:
-- mark: 1gang_1
-  name: TS110E_1gang_1
+- name: TS110E_1gang_1
   source: https://www.zigbee2mqtt.io/devices/TS110E_1gang_1.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS110E_1gang_1.html
   aliases:
   - tuya/ts110e-1gang-1
-- mark: 1gang_2
-  name: TS110E_1gang_2
+- name: TS110E_1gang_2
   source: https://www.zigbee2mqtt.io/devices/TS110E_1gang_2.html
   versions:
     source: https://www.zigbee2mqtt.io/devices/TS110E_1gang_2.html
   aliases:
   - tuya/ts110e-1gang-2
-- mark: 2gang_1
-  name: TS110E_2gang_1
+- name: TS110E_2gang_1
   source: https://www.zigbee2mqtt.io/devices/TS110E_2gang_1.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS110E_2gang_1.html
   aliases:
   - tuya/ts110e-2gang-1
-- mark: 2gang_2
-  name: TS110E_2gang_2
+- name: TS110E_2gang_2
   source: https://www.zigbee2mqtt.io/devices/TS110E_2gang_2.html
   versions:
     assumed: true

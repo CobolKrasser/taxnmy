@@ -15,22 +15,19 @@ aliases:
 - sony/xperia-m5-dual
 - sony/xperia-m2-aqua
 models:
-- mark: 1st gen
-  name: Xperia M (1st gen)
+- name: Xperia M (1st gen)
   source: https://wiki.lineageos.org/devices/nicki/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/nicki/
-- mark: M2
-  name: Xperia M2
+- name: Xperia M2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-m2
-- mark: M4 Aqua
-  name: Xperia M4 Aqua
+- name: Xperia M4 Aqua
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -38,8 +35,7 @@ models:
   aliases:
   - sony/xperia-m4-aqua
   - sony/xperia-m4-aqua-dual
-- mark: M5
-  name: Xperia M5
+- name: Xperia M5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -47,16 +43,14 @@ models:
   aliases:
   - sony/xperia-m5
   - sony/xperia-m5-dual
-- mark: Xperia M2 Dual
-  name: Xperia M2 Dual
+- name: Xperia M2 Dual
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-m2-dual
-- mark: M2 Aqua
-  name: Xperia M2 Aqua
+- name: Xperia M2 Aqua
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

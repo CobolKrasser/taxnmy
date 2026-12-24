@@ -35,144 +35,126 @@ aliases:
 - sky-devices/platinum-p4
 - sky-devices/platinum-uno
 models:
-- mark: '4.0'
-  name: PLATINUM 4.0
+- name: PLATINUM 4.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-4-0
-- mark: 4.0+
-  name: PLATINUM 4.0+
+- name: PLATINUM 4.0+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-4-0-plus
-- mark: 5.0M
-  name: PLATINUM 5.0M
+- name: PLATINUM 5.0M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-5-0m
-- mark: A5
-  name: PLATINUM A5
+- name: PLATINUM A5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-a5
-- mark: A55
-  name: PLATINUM A55
+- name: PLATINUM A55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-a55
-- mark: A57
-  name: PLATINUM A57
+- name: PLATINUM A57
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-a57
-- mark: A7
-  name: Platinum A7
+- name: Platinum A7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-a7
-- mark: B4
-  name: Platinum B4
+- name: Platinum B4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-b4
-- mark: B5
-  name: PLATINUM B5
+- name: PLATINUM B5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-b5
-- mark: C4
-  name: Platinum C4
+- name: Platinum C4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-c4
-- mark: C55
-  name: Platinum C55
+- name: Platinum C55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-c55
-- mark: D5
-  name: PLATINUM D5
+- name: PLATINUM D5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-d5
-- mark: E5
-  name: PLATINUM_E5
+- name: PLATINUM_E5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-e5
-- mark: F5
-  name: PLATINUM_F5
+- name: PLATINUM_F5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-f5
-- mark: G5
-  name: Platinum G5
+- name: Platinum G5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-g5
-- mark: G55
-  name: Platinum G55
+- name: Platinum G55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-g55
-- mark: H5
-  name: Platinum_H5
+- name: Platinum_H5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-h5
-- mark: J5US
-  name: Platinum_J5US
+- name: Platinum_J5US
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -180,64 +162,56 @@ models:
   aliases:
   - sky-devices/platinum-j5us
   - sky-devices/platinum-j5
-- mark: K5
-  name: Platinum_K5
+- name: Platinum_K5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-k5
-- mark: K55
-  name: Platinum K55
+- name: Platinum K55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-k55
-- mark: M4
-  name: PLATINUM M4
+- name: PLATINUM M4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-m4
-- mark: M5
-  name: Platinum M5
+- name: Platinum M5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-m5
-- mark: O
-  name: PLATINUM_O
+- name: PLATINUM_O
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-o
-- mark: O_B1
-  name: PLATINUM_O_B1
+- name: PLATINUM_O_B1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-o-b1
-- mark: P4
-  name: Platinum P4
+- name: Platinum P4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/platinum-p4
-- mark: UNO
-  name: Platinum_UNO
+- name: Platinum_UNO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

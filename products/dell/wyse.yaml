@@ -11,8 +11,7 @@ aliases:
 - dell/wyse-5070-thin-client
 - dell/wyse-5470
 models:
-- mark: '3040'
-  name: Wyse 3040
+- name: Wyse 3040
   source: https://fwupd.org/lvfs/devices/com.dell.uefi60aa5c8d.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi60aa5c8d.firmware
@@ -23,8 +22,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:wyse_3040&resultsPerPage=1
   aliases:
   - dell/wyse-3040
-- mark: 5070 Thin Client
-  name: Wyse 5070 Thin Client
+- name: Wyse 5070 Thin Client
   source: https://fwupd.org/lvfs/devices/com.dell.uefib68b18a3.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefib68b18a3.firmware
@@ -33,8 +31,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.dell.uefib68b18a3.firmware
   aliases:
   - dell/wyse-5070-thin-client
-- mark: '5470'
-  name: Wyse 5470
+- name: Wyse 5470
   source: https://fwupd.org/lvfs/devices/com.dell.uefib6972c97.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefib6972c97.firmware

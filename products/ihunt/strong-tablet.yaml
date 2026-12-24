@@ -10,16 +10,14 @@ aliases:
 - ihunt/strong-tablet-p15000-pro
 - ihunt/strong-tablet-p15000-ultra
 models:
-- mark: P15000 Pro
-  name: Strong Tablet P15000 Pro
+- name: Strong Tablet P15000 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/strong-tablet-p15000-pro
-- mark: P15000 Ultra
-  name: Strong Tablet P15000 Ultra
+- name: Strong Tablet P15000 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

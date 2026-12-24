@@ -14,48 +14,42 @@ aliases:
 - blackview/link-8
 - blackview/link-mini-kids
 models:
-- mark: 1 Kids
-  name: LINK 1 Kids
+- name: LINK 1 Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/link-1-kids
-- mark: '2'
-  name: LINK 2
+- name: LINK 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/link-2
-- mark: '3'
-  name: LINK 3
+- name: LINK 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/link-3
-- mark: '5'
-  name: LINK 5
+- name: LINK 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/link-5
-- mark: '8'
-  name: LINK 8
+- name: LINK 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/link-8
-- mark: Mini Kids
-  name: LINK Mini Kids
+- name: LINK Mini Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

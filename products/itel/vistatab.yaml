@@ -13,40 +13,35 @@ aliases:
 - itel/vistatab-30s
 - itel/vistatab-go
 models:
-- mark: '10'
-  name: VistaTab 10
+- name: VistaTab 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/vistatab-10
-- mark: '11'
-  name: VistaTab 11
+- name: VistaTab 11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/vistatab-11
-- mark: '30'
-  name: VistaTab 30
+- name: VistaTab 30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/vistatab-30
-- mark: 30S
-  name: VistaTab 30S
+- name: VistaTab 30S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/vistatab-30s
-- mark: go
-  name: VistaTab go
+- name: VistaTab go
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

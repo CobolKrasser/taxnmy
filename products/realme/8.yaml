@@ -11,22 +11,19 @@ aliases:
 - realme/8pro
 - realme/8-pro
 models:
-- mark: 1st gen
-  name: 8 (1st gen)
+- name: 8 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: 8i
-  name: 8i
+- name: 8i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/8i
-- mark: 8Pro
-  name: 8Pro
+- name: 8Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

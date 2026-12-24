@@ -15,8 +15,7 @@ aliases:
 - kruger-and-matz/drive-8
 - kruger-and-matz/drive9
 models:
-- mark: '11'
-  name: DRIVE_11
+- name: DRIVE_11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -24,40 +23,35 @@ models:
   aliases:
   - kruger-and-matz/drive-11
   - kruger-and-matz/drive-11-eea
-- mark: '5'
-  name: DRIVE 5
+- name: DRIVE 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kruger-and-matz/drive-5
-- mark: '6'
-  name: DRIVE_6
+- name: DRIVE_6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kruger-and-matz/drive-6
-- mark: 6SS
-  name: DRIVE_6SS
+- name: DRIVE_6SS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kruger-and-matz/drive-6ss
-- mark: '8'
-  name: DRIVE 8
+- name: DRIVE 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kruger-and-matz/drive-8
-- mark: DRIVE9
-  name: DRIVE9
+- name: DRIVE9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

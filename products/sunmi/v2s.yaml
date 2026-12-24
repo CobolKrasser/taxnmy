@@ -10,22 +10,19 @@ aliases:
 - sunmi/v2snc
 - sunmi/v2splus
 models:
-- mark: 1st gen
-  name: V2s (1st gen)
+- name: V2s (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: V2sNC
-  name: V2sNC
+- name: V2sNC
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sunmi/v2snc
-- mark: V2sPLUS
-  name: V2sPLUS
+- name: V2sPLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -11,30 +11,26 @@ aliases:
 - tcl/k70-se
 - tcl/k70-xe
 models:
-- mark: 1st gen
-  name: K70 (1st gen)
+- name: K70 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: NXTPAPER
-  name: K70 NXTPAPER
+- name: K70 NXTPAPER
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/k70-nxtpaper
-- mark: SE
-  name: K70 SE
+- name: K70 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/k70-se
-- mark: XE
-  name: K70 XE
+- name: K70 XE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

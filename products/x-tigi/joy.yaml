@@ -13,40 +13,35 @@ aliases:
 - x-tigi/joy8-mate
 - x-tigi/joy7-max
 models:
-- mark: JOY10_Mate
-  name: JOY10_Mate
+- name: JOY10_Mate
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - x-tigi/joy10-mate
-- mark: JOY7_Mate
-  name: JOY7_Mate
+- name: JOY7_Mate
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - x-tigi/joy7-mate
-- mark: JOY7_TV
-  name: JOY7_TV
+- name: JOY7_TV
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - x-tigi/joy7-tv
-- mark: JOY8_Mate
-  name: JOY8_Mate
+- name: JOY8_Mate
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - x-tigi/joy8-mate
-- mark: JOY7_MAX
-  name: X-TIGI_JOY7_MAX
+- name: X-TIGI_JOY7_MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

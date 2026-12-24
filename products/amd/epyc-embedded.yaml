@@ -24,57 +24,49 @@ aliases:
 - amd/epyc-embedded-9004-series-processors-genoa
 - amd/epyc-embedded-97x4-series-processors
 models:
-- mark: '2005'
-  name: EPYC Embedded 2005
+- name: EPYC Embedded 2005
   source: https://www.cve.org/CVERecord?id=CVE-2024-36350
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36350
   aliases:
   - amd/epyc-embedded-2005-series-processors
-- mark: '3000'
-  name: EPYC Embedded 3000
+- name: EPYC Embedded 3000
   source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   aliases:
   - amd/epyc-embedded-3000-series-processors
-- mark: '4004'
-  name: EPYC Embedded 4004
+- name: EPYC Embedded 4004
   source: https://www.cve.org/CVERecord?id=CVE-2025-0045
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-0045
   aliases:
   - amd/epyc-embedded-4004-series-processors
-- mark: '4005'
-  name: EPYC Embedded 4005
+- name: EPYC Embedded 4005
   source: https://www.cve.org/CVERecord?id=CVE-2024-36309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36309
   aliases:
   - amd/epyc-embedded-4005-series-processors
-- mark: '7002'
-  name: EPYC Embedded 7002
+- name: EPYC Embedded 7002
   source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   aliases:
   - amd/epyc-embedded-7002-series-processors
-- mark: '7003'
-  name: EPYC Embedded 7003
+- name: EPYC Embedded 7003
   source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   aliases:
   - amd/epyc-embedded-7003-series-processors
-- mark: '8004'
-  name: EPYC Embedded 8004
+- name: EPYC Embedded 8004
   source: https://www.cve.org/CVERecord?id=CVE-2023-31364
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2023-31364
   aliases:
   - amd/epyc-embedded-8004-series-processors
-- mark: '9004'
-  name: EPYC Embedded 9004
+- name: EPYC Embedded 9004
   source: https://www.cve.org/CVERecord?id=CVE-2023-20585
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2023-20585
@@ -86,8 +78,7 @@ models:
   - amd/epyc-embedded-9004-series-processors-bergamo
   - amd/epyc-embedded-9004-series-processors-genoa
   - amd/epyc-embedded-97x4-series-processors
-- mark: '9005'
-  name: EPYC Embedded 9005
+- name: EPYC Embedded 9005
   source: https://www.cve.org/CVERecord?id=CVE-2024-36350
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36350

@@ -235,22 +235,19 @@ aliases:
 - mozilla/firefox-esr-en-us
 - mozilla/mozilla-firefox-esr-en-us
 models:
-- mark: Android
-  name: Firefox for Android
+- name: Firefox for Android
   source: https://www.cve.org/CVERecord?id=CVE-2024-8897
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-8897
   aliases:
   - mozilla/firefox-for-android
-- mark: iOS
-  name: Firefox for iOS
+- name: Firefox for iOS
   source: https://www.cve.org/CVERecord?id=CVE-2024-0953
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-0953
   aliases:
   - mozilla/firefox-for-ios
-- mark: ESR
-  name: Firefox ESR
+- name: Firefox ESR
   source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Firefox/ESR/af
   versions:
     source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Mozilla/Firefox/ESR/af

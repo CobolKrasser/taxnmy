@@ -14,48 +14,42 @@ aliases:
 - konrow/ktab-1004
 - konrow/ktab704
 models:
-- mark: TAB1005
-  name: K-TAB1005
+- name: K-TAB1005
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - konrow/k-tab1005
-- mark: TAB703
-  name: K-TAB703
+- name: K-TAB703
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - konrow/k-tab703
-- mark: TAB801
-  name: K-TAB801
+- name: K-TAB801
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - konrow/k-tab801
-- mark: '1003'
-  name: KTAB_1003
+- name: KTAB_1003
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - konrow/ktab-1003
-- mark: '1004'
-  name: KTAB_1004
+- name: KTAB_1004
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - konrow/ktab-1004
-- mark: KTAB704
-  name: KTAB704
+- name: KTAB704
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

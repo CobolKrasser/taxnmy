@@ -18,8 +18,7 @@ aliases:
 - zte/nubia-pad-se
 - nubia/nubia-pad-se
 models:
-- mark: 3D
-  name: Pad 3D
+- name: Pad 3D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -28,8 +27,7 @@ models:
   - nubia/pad-3d
   - zte/nubia-pad-3d
   - nubia/nubia-pad-3d
-- mark: 3D II
-  name: Pad 3D II
+- name: Pad 3D II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -38,8 +36,7 @@ models:
   - nubia/pad-3d-ii
   - zte/nubia-pad-3d-ii
   - nubia/nubia-pad-3d-ii
-- mark: SE
-  name: Pad SE
+- name: Pad SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

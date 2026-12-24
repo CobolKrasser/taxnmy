@@ -16,8 +16,7 @@ aliases:
 - siemens/iec-3ph-22kw-parent-socket-shutter
 - siemens/iec-3ph-22kw-parent-socket-shutter-sim
 models:
-- mark: Child cable 7m
-  name: IEC 3Ph 22kW Child cable 7m
+- name: IEC 3Ph 22kW Child cable 7m
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -26,8 +25,7 @@ models:
     source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2025/icsa-25-135-08.json
   aliases:
   - siemens/iec-3ph-22kw-child-cable-7m
-- mark: Child socket
-  name: IEC 3Ph 22kW Child socket
+- name: IEC 3Ph 22kW Child socket
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -39,8 +37,7 @@ models:
   aliases:
   - siemens/iec-3ph-22kw-child-socket
   - siemens/iec-3ph-22kw-child-socket-shutter
-- mark: Parent cable 7m
-  name: IEC 3Ph 22kW Parent cable 7m
+- name: IEC 3Ph 22kW Parent cable 7m
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -52,8 +49,7 @@ models:
   aliases:
   - siemens/iec-3ph-22kw-parent-cable-7m
   - siemens/iec-3ph-22kw-parent-cable-7m-incl-sim
-- mark: Parent socket
-  name: IEC 3Ph 22kW Parent socket
+- name: IEC 3Ph 22kW Parent socket
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

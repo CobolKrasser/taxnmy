@@ -15,56 +15,49 @@ aliases:
 - oscal/c70
 - oscal/c80
 models:
-- mark: C20 Pro
-  name: C20 Pro
+- name: C20 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/c20-pro
-- mark: C30 Pro
-  name: C30 Pro
+- name: C30 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/c30-pro
-- mark: C20
-  name: C20
+- name: C20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/c20
-- mark: C30
-  name: C30
+- name: C30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/c30
-- mark: C60
-  name: C60
+- name: C60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/c60
-- mark: C70
-  name: C70
+- name: C70
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oscal/c70
-- mark: C80
-  name: C80
+- name: C80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

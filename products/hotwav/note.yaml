@@ -23,32 +23,28 @@ aliases:
 - hotwav/note-13-pro
 - hotwav/note-13-pro-eea
 models:
-- mark: '12'
-  name: Note 12
+- name: Note 12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/note-12
-- mark: 12 _EF
-  name: Note _12 _EF
+- name: Note _12 _EF
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/note-12-ef
-- mark: 12E
-  name: Note 12E
+- name: Note 12E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/note-12e
-- mark: '13'
-  name: Note_13
+- name: Note_13
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -57,16 +53,14 @@ models:
   - hotwav/note-13
   - hotwav/note-13-pro
   - hotwav/note-13-pro-eea
-- mark: 13 Max
-  name: Note 13 Max
+- name: Note 13 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/note-13-max
-- mark: '15'
-  name: Note 15
+- name: Note 15
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -75,40 +69,35 @@ models:
   - hotwav/note-15
   - hotwav/note-15-eea
   - hotwav/note15
-- mark: 15 Pro
-  name: Note 15 Pro
+- name: Note 15 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/note-15-pro
-- mark: '16'
-  name: Note 16
+- name: Note 16
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/note-16
-- mark: '18'
-  name: Note_18
+- name: Note_18
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/note-18
-- mark: 18 GT
-  name: Note 18 GT
+- name: Note 18 GT
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hotwav/note-18-gt
-- mark: 18 Pro
-  name: Note 18 Pro
+- name: Note 18 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

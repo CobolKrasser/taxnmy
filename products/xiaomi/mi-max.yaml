@@ -10,22 +10,19 @@ aliases:
 - xiaomi/mi-max-2
 - xiaomi/mi-max-3
 models:
-- mark: 1st gen
-  name: Mi Max (1st gen)
+- name: Mi Max (1st gen)
   source: https://wiki.lineageos.org/devices/hydrogen/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/hydrogen/
-- mark: '2'
-  name: MI MAX 2
+- name: MI MAX 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/mi-max-2
-- mark: '3'
-  name: MI MAX 3
+- name: MI MAX 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

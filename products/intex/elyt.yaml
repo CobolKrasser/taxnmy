@@ -10,16 +10,14 @@ aliases:
 - intex/elyt-e1
 - intex/elyt-e7
 models:
-- mark: E1
-  name: ELYT E1
+- name: ELYT E1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - intex/elyt-e1
-- mark: E7
-  name: ELYT E7
+- name: ELYT E7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

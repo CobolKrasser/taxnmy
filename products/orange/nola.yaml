@@ -19,48 +19,42 @@ aliases:
 - itel/orange-nola-up
 - orange/orange-nola-up
 models:
-- mark: fun
-  name: Nola fun
+- name: Nola fun
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orange/nola-fun
-- mark: play
-  name: Nola play
+- name: Nola play
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orange/nola-play
-- mark: play plus
-  name: Nola play plus
+- name: Nola play plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orange/nola-play-plus
-- mark: XL
-  name: Nola XL
+- name: Nola XL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orange/nola-xl
-- mark: XL 2
-  name: Nola XL 2
+- name: Nola XL 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - orange/nola-xl-2
-- mark: fun 3
-  name: Nola fun 3
+- name: Nola fun 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -69,8 +63,7 @@ models:
   - orange/nola-fun-3
   - itel/orange-nola-fun-3
   - orange/orange-nola-fun-3
-- mark: Up
-  name: Nola Up
+- name: Nola Up
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -15,8 +15,7 @@ aliases:
 - asus/eeepad-slider-sl101
 - asus/eee-pad-tf101-wimax
 models:
-- mark: Slider
-  name: Eee Pad Slider
+- name: Eee Pad Slider
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -24,8 +23,7 @@ models:
   aliases:
   - asus/eee-pad-slider
   - asus/eeepad-slider-sl101
-- mark: TF101
-  name: Eee Pad TF101
+- name: Eee Pad TF101
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -33,16 +31,14 @@ models:
   aliases:
   - asus/eee-pad-tf101
   - asus/eee-pad-tf101-wimax
-- mark: Transformer
-  name: Eee Pad Transformer
+- name: Eee Pad Transformer
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/eee-pad-transformer
-- mark: Transformer Prime
-  name: Eee Pad Transformer Prime
+- name: Eee Pad Transformer Prime
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

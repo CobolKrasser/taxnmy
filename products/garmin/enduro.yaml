@@ -14,22 +14,19 @@ aliases:
 - garmin/enduro-4
 - garmin/endurotm-4
 models:
-- mark: 1st gen
-  name: Enduro (1st gen)
+- name: Enduro (1st gen)
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
-- mark: '2'
-  name: Enduro 2
+- name: Enduro 2
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/enduro-2
-- mark: '3'
-  name: Enduro 3
+- name: Enduro 3
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -37,8 +34,7 @@ models:
   aliases:
   - garmin/enduro-3
   - garmin/endurotm-3
-- mark: '4'
-  name: Enduro 4
+- name: Enduro 4
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true

@@ -11,24 +11,21 @@ aliases:
 - fly/era-life-2
 - fly/era-style-3
 models:
-- mark: Energy 1
-  name: Era Energy 1
+- name: Era Energy 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fly/era-energy-1
-- mark: Life 2
-  name: Era Life 2
+- name: Era Life 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fly/era-life-2
-- mark: Style 3
-  name: Era Style 3
+- name: Era Style 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

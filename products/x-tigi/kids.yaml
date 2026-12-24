@@ -11,8 +11,7 @@ aliases:
 - x-tigi/kids8-pro
 - x-tigi/kids9-pro
 models:
-- mark: Kids7_Pro
-  name: Kids7_Pro
+- name: Kids7_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -20,8 +19,7 @@ models:
   aliases:
   - x-tigi/kids7-pro
   - x-tigi/kids8-pro
-- mark: Kids9 Pro
-  name: Kids9 Pro
+- name: Kids9 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

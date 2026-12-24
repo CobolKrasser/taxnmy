@@ -11,30 +11,26 @@ aliases:
 - meizu/16s-pro
 - meizu/16th-plus
 models:
-- mark: 1st gen
-  name: 16 (1st gen)
+- name: 16 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: X
-  name: 16 X
+- name: 16 X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - meizu/16-x
-- mark: 16s pro
-  name: 16s pro
+- name: 16s pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - meizu/16s-pro
-- mark: 16th Plus
-  name: 16th Plus
+- name: 16th Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

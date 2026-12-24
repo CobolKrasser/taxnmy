@@ -17,8 +17,7 @@ aliases:
 - rockwell-automation/compact-guardlogix-5370-controllers
 - rockwell-automation/compact-guardlogix-5380-controllers
 models:
-- mark: '5370'
-  name: Compact GuardLogix 5370
+- name: Compact GuardLogix 5370
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -31,8 +30,7 @@ models:
   - rockwell-automation/allen-bradley-compact-guardlogix-5370-controllers
   - rockwell-automation/armor-compact-guardlogix-5370-controllers
   - rockwell-automation/compact-guardlogix-5370-controllers
-- mark: '5380'
-  name: Compact GuardLogix 5380
+- name: Compact GuardLogix 5380
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -46,8 +44,7 @@ models:
   aliases:
   - rockwell-automation/compact-guardlogix-5380
   - rockwell-automation/compact-guardlogix-5380-controllers
-- mark: 5380 SIL 2
-  name: Compact GuardLogix 5380 SIL 2
+- name: Compact GuardLogix 5380 SIL 2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -57,8 +54,7 @@ models:
   aliases:
   - rockwell-automation/compact-guardlogix-5380-sil-2
   - rockwell-automation/compact-guardlogix-5380-5069-l3zs2
-- mark: 5380 SIL 3
-  name: Compact GuardLogix 5380 SIL 3
+- name: Compact GuardLogix 5380 SIL 3
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

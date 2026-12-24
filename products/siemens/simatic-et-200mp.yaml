@@ -10,8 +10,7 @@ aliases:
 - siemens/simatic-et-200mp-im-155-5-pn-hf
 - siemens/simatic-et-200mp-im-155-5-pn-st
 models:
-- mark: IM 155-5 PN BA
-  name: SIMATIC ET 200MP IM 155-5 PN BA
+- name: SIMATIC ET 200MP IM 155-5 PN BA
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -22,8 +21,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_et_200mp_im_155-5_pn_ba&resultsPerPage=1
   aliases:
   - siemens/simatic-et-200mp-im-155-5-pn-ba
-- mark: IM 155-5 PN HF
-  name: SIMATIC ET 200MP IM 155-5 PN HF
+- name: SIMATIC ET 200MP IM 155-5 PN HF
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -32,8 +30,7 @@ models:
     source: https://cert-portal.siemens.com/productcert/csaf/ssa-674753.json
   aliases:
   - siemens/simatic-et-200mp-im-155-5-pn-hf
-- mark: IM 155-5 PN ST
-  name: SIMATIC ET 200MP IM 155-5 PN ST
+- name: SIMATIC ET 200MP IM 155-5 PN ST
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

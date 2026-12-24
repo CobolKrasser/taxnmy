@@ -177,46 +177,50 @@ An edition that differs only in colour, memory, storage or region is a variant: 
 A product with one model has no models field: its file stays as it is. A product with two or more
 models lists them in `models`. Each model has:
 
-- `mark`: what sets it apart within the product, as the publisher writes it (`Android`, `ESR`,
-  `10th generation`, `2022`);
+- `name`: the whole name of the model as the source writes it, without the brand (`iPhone 16 Pro`,
+  `Firefox for Android`);
 - `versions`: its own versions source, in the same forms as the versions of a product (without
   `regions`);
 - optional `publisher`, the key of the publisher of this model, only where that is another than the
   publisher of the product (TP5): a line sold by one publisher of which another publishes the updates
   of one model;
 - optional `alias_sources`, the pages per alias of the model (see [Aliases](#aliases));
-- optional `name` (the whole name as the source writes it), `source` and `second_source` (the page
-  where that name can be read: required for a model of software or of an operating system; a model
-  of a device without it has the source of its product), `identifiers`, `aliases`, and `archived` or
-  `resumed`.
+- optional `source` and `second_source` (the page where that name can be read: required for a model of
+  software or of an operating system; a model of a device without it has the source of its product),
+  `identifiers`, `aliases`, and `archived` or `resumed`.
 
 The `versions` and `identifiers` of the product itself hold for the product as a whole, or for the
 edition that carries the bare name (the desktop of Firefox). An identifier that a source uses for
 the whole product stands at the product; an identifier of one model stands at that model (TK4).
 
 **Designating a model.** A model is designated by the key of its product and the key part of its
-mark, written with the writing rule for a product part, joined by a slash:
+name, joined by a slash. The key part is the name written with the writing rule for a product part, so
+without the brand at its start (step 6). When it then starts with the product part of the key, with a
+dash after it, that product part falls away too:
 
-| model | designated as |
-| --- | --- |
-| Firefox for Android | `mozilla/firefox/android` |
-| iPad (10th generation), version 18.1 | `apple/ipad/10th-generation@18.1` |
-| Windows Server 2008 R2 | `microsoft/windows-server/2008-r2` |
+| model | product | designated as |
+| --- | --- | --- |
+| iPhone 16 Pro | `apple/iphone` | `apple/iphone/16-pro` |
+| iPad (10th generation), version 18.1 | `apple/ipad` | `apple/ipad/10th-generation@18.1` |
+| Firefox for Android | `mozilla/firefox` | `mozilla/firefox/for-android` |
+| Galaxy S20 FE | `samsung/galaxy-s` | `samsung/galaxy-s/galaxy-s20-fe` |
+| Edge+ (2023) | `motorola/edge` | `motorola/edge/plus-2023` |
+| Ulefone_S1 | `ulefone/s` | `ulefone/s/s1` |
 
 **An earlier key of a model** stands in the `aliases` of the product and in the `aliases` of the
 model. A lookup of `mozilla/firefox-for-android` finds the product `mozilla/firefox` and its model
-Android; every fill round that looks up keys and aliases finds the product, and writes no product of
-its own for that key. `python tools/models.py resolve NAME` shows where a key, an alias or a model
-address leads.
+Firefox for Android; every fill round that looks up keys and aliases finds the product, and writes no
+product of its own for that key. `python tools/models.py resolve NAME` shows where a key, an alias or a
+model address leads.
 
-The lint refuses a model without its own versions source, two models of one product with the same
-mark (compared by its key part), a model of software or of an operating system without `source`,
-an alias of a model that is no alias of its product, an alias that points to two models, a publisher of
-a model that has no file in `publishers/` or is the publisher of the product, and, as for every key, a
+The lint refuses a model without its own versions source, a model name without letters or
+digits, two models of one product with the same address, a model of software or of an operating system
+without `source`, an alias of a model that is no alias of its product, an alias that points to two
+models, a publisher of a model that has no file in `publishers/` or is the publisher of the product, and, as for every key, a
 key that is a product and also an alias (TK3).
 
 **Converting.** `python tools/models.py convert PLAN` makes loose product files the models of one
-product, from a plan of `key;product;mark` rows. A model takes over the name, sources, versions,
+product, from a plan of `key;product` rows. A model takes over the name, sources, versions,
 identifiers, aliases and archive state of its file; its key becomes an alias. The conversion counts
 what it would lose and stops before it writes anything when that is more than 0. A product that names a
 loose file as its parent gets the key of the product that file goes to. A loose file that carries parts
@@ -229,8 +233,8 @@ a code the product carries leaves its models, and a code at two or more models g
 once. The lint refuses a code that stands at the product and at a model, or at two models.
 
 **Variants.** `python tools/models.py variant PLAN` makes a model a variant of another model, from a
-plan of `key;product;basis` rows, with an optional column `into` for a basis in another product. The
-model leaves its product; its keys become aliases of the basis and of the product of the basis, and
+plan of `key;product;basis` rows, where `basis` is the name of that other model, with an optional column
+`into` for a basis in another product. The model leaves its product; its keys become aliases of the basis and of the product of the basis, and
 its codes go to the basis unless that product already carries them. Its pages go to a free page
 field of the basis. A page without a free field goes to the `alias_sources` of the basis, as a page of
 the key in the plan, and is reported. Other versions and another archive state are reported, not kept. A product that would keep one model is refused. Without `--write` it only
@@ -260,8 +264,10 @@ parts:
 ```
 
 **Designating a part.** A part is designated by the key of its product and the key part of its name,
-joined by `#`: `sap/netweaver#message-server`. `python tools/models.py resolve` gives the product and
-the part for that address, and for an earlier key of the part. The same part may stand at more
+without the brand at its start (step 6 of the writing rule), joined by `#`: Message Server is
+`sap/netweaver#message-server` and SAP Kernel is `sap/netweaver#kernel`. The product part stays: Apache
+Camel AWS2 SNS of `apache/camel` is `apache/camel#camel-aws2-sns`.
+`python tools/models.py resolve` gives the product and the part for that address, and for an earlier key of the part. The same part may stand at more
 products, each with a source; a lookup then gives them all. A reader that looks up keys reads the
 name of each part as a key (`brand/part`) and the `aliases` of the parts too, as every fill round does.
 

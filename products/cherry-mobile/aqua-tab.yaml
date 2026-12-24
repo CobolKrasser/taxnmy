@@ -12,32 +12,28 @@ aliases:
 - cherry-mobile/aqua-tab-s2-pro
 - cherry-mobile/aqua-tab-ultra
 models:
-- mark: Deluxe
-  name: Aqua Tab Deluxe
+- name: Aqua Tab Deluxe
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cherry-mobile/aqua-tab-deluxe
-- mark: S1_2023
-  name: Aqua_Tab_S1_2023
+- name: Aqua_Tab_S1_2023
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cherry-mobile/aqua-tab-s1-2023
-- mark: S2_Pro
-  name: Aqua_Tab_S2_Pro
+- name: Aqua_Tab_S2_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cherry-mobile/aqua-tab-s2-pro
-- mark: Ultra
-  name: Aqua_Tab_Ultra
+- name: Aqua_Tab_Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

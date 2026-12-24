@@ -11,24 +11,21 @@ aliases:
 - hp/pro-slate-12
 - hp/pro-slate-8
 models:
-- mark: 10 EE G1
-  name: Pro Slate 10 EE G1
+- name: Pro Slate 10 EE G1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hp/pro-slate-10-ee-g1
-- mark: '12'
-  name: Pro Slate 12
+- name: Pro Slate 12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hp/pro-slate-12
-- mark: '8'
-  name: Pro Slate 8
+- name: Pro Slate 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

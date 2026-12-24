@@ -35,24 +35,21 @@ aliases:
 - garmin/edge-540-solar
 - garmin/edge-840-solar
 models:
-- mark: '1000'
-  name: Edge 1000
+- name: Edge 1000
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-1000
-- mark: 1000 Explore
-  name: Edge 1000 Explore
+- name: Edge 1000 Explore
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-1000-explore
-- mark: '1030'
-  name: Edge 1030
+- name: Edge 1030
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -60,16 +57,14 @@ models:
   aliases:
   - garmin/edge-1030
   - garmin/edge-1030-bontrager
-- mark: 1030 Plus
-  name: Edge 1030 Plus
+- name: Edge 1030 Plus
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-1030-plus
-- mark: '1040'
-  name: Edge 1040
+- name: Edge 1040
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -78,64 +73,56 @@ models:
   - garmin/edge-1040
   - garmin/edge-1040-1040-solar
   - garmin/edge-1040-solar
-- mark: '1050'
-  name: Edge 1050
+- name: Edge 1050
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-1050
-- mark: '1060'
-  name: Edge 1060
+- name: Edge 1060
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-1060
-- mark: '130'
-  name: Edge 130
+- name: Edge 130
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-130
-- mark: 130 Plus
-  name: Edge 130 Plus
+- name: Edge 130 Plus
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-130-plus
-- mark: '520'
-  name: Edge 520
+- name: Edge 520
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-520
-- mark: 520 Plus
-  name: Edge 520 Plus
+- name: Edge 520 Plus
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-520-plus
-- mark: '530'
-  name: Edge 530
+- name: Edge 530
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-530
-- mark: '540'
-  name: Edge 540
+- name: Edge 540
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -144,40 +131,35 @@ models:
   - garmin/edge-540
   - garmin/edge-540-540-solar
   - garmin/edge-540-solar
-- mark: '550'
-  name: Edge 550
+- name: Edge 550
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-550
-- mark: '820'
-  name: Edge 820
+- name: Edge 820
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-820
-- mark: 820 Explore
-  name: Edge 820 Explore
+- name: Edge 820 Explore
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-820-explore
-- mark: '830'
-  name: Edge 830
+- name: Edge 830
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-830
-- mark: '840'
-  name: Edge 840
+- name: Edge 840
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -186,16 +168,14 @@ models:
   - garmin/edge-840
   - garmin/edge-840-840-solar
   - garmin/edge-840-solar
-- mark: '850'
-  name: Edge 850
+- name: Edge 850
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/edge-850
-- mark: MTB
-  name: Edge MTB
+- name: Edge MTB
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true

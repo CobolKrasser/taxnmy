@@ -12,38 +12,33 @@ aliases:
 - samsung/galaxy-buddy4
 - samsung/galaxy-buddy5
 models:
-- mark: 1st gen
-  name: Galaxy Buddy (1st gen)
+- name: Galaxy Buddy (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Buddy2
-  name: Galaxy Buddy2
+- name: Galaxy Buddy2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-buddy2
-- mark: Buddy3
-  name: Galaxy Buddy3
+- name: Galaxy Buddy3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-buddy3
-- mark: Buddy4
-  name: Galaxy Buddy4
+- name: Galaxy Buddy4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-buddy4
-- mark: Buddy5
-  name: Galaxy Buddy5
+- name: Galaxy Buddy5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

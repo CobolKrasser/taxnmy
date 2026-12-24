@@ -10,16 +10,14 @@ aliases:
 - asteroid/sensor-unit-t1-z
 - asteroid/sensor-unit-tp1-z
 models:
-- mark: T1 Z
-  name: Sensor Unit T1 Z
+- name: Sensor Unit T1 Z
   source: https://cdn.jsdelivr.net/npm/zigbee-herdsman-converters@26.139.0/dist/devices/asteroid.js
   versions:
     assumed: true
     listed: https://cdn.jsdelivr.net/npm/zigbee-herdsman-converters@26.139.0/dist/devices/asteroid.js
   aliases:
   - asteroid/sensor-unit-t1-z
-- mark: TP1 Z
-  name: Sensor Unit TP1 Z
+- name: Sensor Unit TP1 Z
   source: https://cdn.jsdelivr.net/npm/zigbee-herdsman-converters@26.139.0/dist/devices/asteroid.js
   versions:
     assumed: true

@@ -11,30 +11,26 @@ aliases:
 - blu/tank-xtreme-5-0
 - blu/tank-xtreme-pro
 models:
-- mark: 1st gen
-  name: Tank_Xtreme (1st gen)
+- name: Tank_Xtreme (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '4.0'
-  name: Tank Xtreme 4.0
+- name: Tank Xtreme 4.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/tank-xtreme-4-0
-- mark: '5.0'
-  name: Tank Xtreme 5.0
+- name: Tank Xtreme 5.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/tank-xtreme-5-0
-- mark: Pro
-  name: Tank Xtreme Pro
+- name: Tank Xtreme Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

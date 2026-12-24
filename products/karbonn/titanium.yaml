@@ -19,48 +19,42 @@ aliases:
 - coolpad/karbonn-titanium-s5-plus
 - karbonn/karbonn-titanium-s5-plus
 models:
-- mark: Frames S7
-  name: Titanium Frames S7
+- name: Titanium Frames S7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/titanium-frames-s7
-- mark: Jumbo
-  name: Titanium Jumbo
+- name: Titanium Jumbo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/titanium-jumbo
-- mark: Jumbo 2
-  name: Titanium Jumbo 2
+- name: Titanium Jumbo 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/titanium-jumbo-2
-- mark: S501
-  name: Titanium S501
+- name: Titanium S501
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/titanium-s501
-- mark: S601
-  name: Titanium S601
+- name: Titanium S601
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/titanium-s601
-- mark: S9 Plus
-  name: Titanium S9 Plus
+- name: Titanium S9 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -69,8 +63,7 @@ models:
   - karbonn/titanium-s9-plus
   - karbonn/titanium-s9plus
   - karbonn/titaniums9-plus
-- mark: S5 Plus
-  name: Titanium S5 Plus
+- name: Titanium S5 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -37,30 +37,26 @@ aliases:
 - infinix/smart-6-hd
 - infinix/smart-series
 models:
-- mark: 1st gen
-  name: SMART (1st gen)
+- name: SMART (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '10'
-  name: SMART 10
+- name: SMART 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-10
-- mark: 10 HD
-  name: SMART 10 HD
+- name: SMART 10 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-10-hd
-- mark: '2'
-  name: Smart 2
+- name: Smart 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -68,144 +64,126 @@ models:
   aliases:
   - infinix/smart-2
   - infinix/smart-2-pro
-- mark: 2 HD
-  name: Smart 2 HD
+- name: Smart 2 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-2-hd
-- mark: '20'
-  name: SMART 20
+- name: SMART 20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-20
-- mark: 20e
-  name: SMART 20e
+- name: SMART 20e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-20e
-- mark: '3'
-  name: Smart 3
+- name: Smart 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-3
-- mark: '4'
-  name: SMART 4
+- name: SMART 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-4
-- mark: 4 Plus
-  name: SMART 4 Plus
+- name: SMART 4 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-4-plus
-- mark: '5'
-  name: SMART 5
+- name: SMART 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-5
-- mark: 5 HD
-  name: SMART 5 HD
+- name: SMART 5 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-5-hd
-- mark: '6'
-  name: SMART 6
+- name: SMART 6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-6
-- mark: 6 PLUS
-  name: SMART 6 PLUS
+- name: SMART 6 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-6-plus
-- mark: '8'
-  name: SMART 8
+- name: SMART 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-8
-- mark: 8 HD
-  name: SMART 8 HD
+- name: SMART 8 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-8-hd
-- mark: 8 Plus
-  name: SMART 8 Plus
+- name: SMART 8 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-8-plus
-- mark: 8 PRO
-  name: SMART 8 PRO
+- name: SMART 8 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-8-pro
-- mark: '9'
-  name: SMART 9
+- name: SMART 9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-9
-- mark: 9 HD
-  name: SMART 9 HD
+- name: SMART 9 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-9-hd
-- mark: HD
-  name: SMART HD
+- name: SMART HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-hd
-- mark: '7'
-  name: SMART 7
+- name: SMART 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -214,32 +192,28 @@ models:
   - infinix/smart-7
   - tecno/infinix-smart-7
   - infinix/infinix-smart-7
-- mark: 7 HD
-  name: SMART 7 HD
+- name: SMART 7 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-7-hd
-- mark: 10 PLUS
-  name: SMART 10 PLUS
+- name: SMART 10 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-10-plus
-- mark: 3 Plus
-  name: Smart 3 Plus
+- name: Smart 3 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/smart-3-plus
-- mark: 6 HD
-  name: SMART 6 HD
+- name: SMART 6 HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -10,16 +10,14 @@ aliases:
 - konrow/soft5
 - konrow/soft5p
 models:
-- mark: SOFT5
-  name: SOFT5
+- name: SOFT5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - konrow/soft5
-- mark: SOFT5P
-  name: SOFT5P
+- name: SOFT5P
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

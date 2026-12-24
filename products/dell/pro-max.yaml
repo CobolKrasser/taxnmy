@@ -23,8 +23,7 @@ aliases:
 - dell/pro-max-with-gb10-fcm1253
 - dell/pro-max-with-gb10-fcm1253-tpm-fw-fw
 models:
-- mark: '14'
-  name: Pro Max 14
+- name: Pro Max 14
   source: https://fwupd.org/lvfs/devices/com.dell.uefi1db0a61a.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi1db0a61a.firmware
@@ -36,22 +35,19 @@ models:
   aliases:
   - dell/pro-max-14
   - dell/pro-max-16
-- mark: 14 MC14250
-  name: Pro Max 14 MC14250
+- name: Pro Max 14 MC14250
   source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   aliases:
   - dell/pro-max-14-mc14250
-- mark: 14 MC14255
-  name: Pro Max 14 MC14255
+- name: Pro Max 14 MC14255
   source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   aliases:
   - dell/pro-max-14-mc14255
-- mark: 14 Premium MA14250
-  name: Pro Max 14 Premium MA14250
+- name: Pro Max 14 Premium MA14250
   source: https://fwupd.org/lvfs/devices/com.dell.uefi5ab695d6.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi5ab695d6.firmware
@@ -61,15 +57,13 @@ models:
   aliases:
   - dell/pro-max-14-premium-ma14250
   - dell/pro-max-16-premium-ma16250
-- mark: 16 MC16250
-  name: Pro Max 16 MC16250
+- name: Pro Max 16 MC16250
   source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   aliases:
   - dell/pro-max-16-mc16250
-- mark: 16 MC16255
-  name: Pro Max 16 MC16255
+- name: Pro Max 16 MC16255
   source: https://fwupd.org/lvfs/devices/com.dell.uefi5d9d9f06.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi5d9d9f06.firmware
@@ -78,8 +72,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi5d9d9f06.firmware
   aliases:
   - dell/pro-max-16-mc16255
-- mark: 16 Plus MB16250
-  name: Pro Max 16 Plus MB16250
+- name: Pro Max 16 Plus MB16250
   source: https://fwupd.org/lvfs/devices/com.dell.uefi8f2b3e1a.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi8f2b3e1a.firmware
@@ -91,8 +84,7 @@ models:
   aliases:
   - dell/pro-max-16-plus-mb16250
   - dell/pro-max-18-plus-mb18250
-- mark: Micro FCM2250
-  name: Pro Max Micro FCM2250
+- name: Pro Max Micro FCM2250
   source: https://fwupd.org/lvfs/devices/com.dell.uefib2f23729.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefib2f23729.firmware
@@ -103,8 +95,7 @@ models:
   - dell/pro-max-micro-fcm2250
   - dell/pro-max-slim-fcs1250
   - dell/pro-max-tower-t2-fct2250
-- mark: with GB10 FCM1253
-  name: Pro Max with GB10 FCM1253
+- name: Pro Max with GB10 FCM1253
   source: https://fwupd.org/lvfs/devices/com.dell.uefic8a8158c.firmware
   second_source: https://fwupd.org/lvfs/devices/com.dell.uefi0eb9bda9.firmware
   versions:

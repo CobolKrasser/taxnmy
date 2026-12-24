@@ -10,22 +10,19 @@ aliases:
 - gigaset/me-pro
 - gigaset/me-pure
 models:
-- mark: 1st gen
-  name: ME (1st gen)
+- name: ME (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Pro
-  name: ME Pro
+- name: ME Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gigaset/me-pro
-- mark: Pure
-  name: ME Pure
+- name: ME Pure
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

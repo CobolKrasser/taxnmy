@@ -11,24 +11,21 @@ aliases:
 - lesia/future-10c
 - lesia/future-18-pro
 models:
-- mark: '10'
-  name: FUTURE 10
+- name: FUTURE 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lesia/future-10
-- mark: 10C
-  name: FUTURE_10C
+- name: FUTURE_10C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lesia/future-10c
-- mark: 18_PRO
-  name: FUTURE_18_PRO
+- name: FUTURE_18_PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

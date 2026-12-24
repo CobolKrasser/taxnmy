@@ -10,22 +10,19 @@ aliases:
 - meizu/m8-lite
 - meizu/m8c
 models:
-- mark: 1st gen
-  name: M8 (1st gen)
+- name: M8 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: lite
-  name: M8 lite
+- name: M8 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - meizu/m8-lite
-- mark: M8c
-  name: M8c
+- name: M8c
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

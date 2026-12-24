@@ -12,32 +12,28 @@ aliases:
 - blaupunkt/sm-05
 - blaupunkt/sm-02
 models:
-- mark: '01'
-  name: SM 01
+- name: SM 01
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blaupunkt/sm-01
-- mark: 02_2019
-  name: SM_02_2019
+- name: SM_02_2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blaupunkt/sm-02-2019
-- mark: '05'
-  name: SM 05
+- name: SM 05
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blaupunkt/sm-05
-- mark: '02'
-  name: Blaupunkt_SM_02
+- name: Blaupunkt_SM_02
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

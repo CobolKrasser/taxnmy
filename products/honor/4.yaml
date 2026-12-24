@@ -20,14 +20,12 @@ aliases:
 - huawei/honor-4x-china-telecom
 - honor/honor-4x-china-telecom
 models:
-- mark: 1st gen
-  name: 4 (1st gen)
+- name: 4 (1st gen)
   source: https://wiki.lineageos.org/devices/cherry/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/cherry/
-- mark: 4A
-  name: 4A
+- name: 4A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -36,8 +34,7 @@ models:
   - honor/4a
   - huawei/honor-4a
   - honor/honor-4a
-- mark: 4X
-  name: 4X
+- name: 4X
   source: https://wiki.lineageos.org/devices/cherry/variant2/
   versions:
     assumed: true
@@ -46,8 +43,7 @@ models:
   - honor/4x
   - huawei/honor-4x
   - honor/honor-4x
-- mark: 4x (China Telecom)
-  name: 4x (China Telecom)
+- name: 4x (China Telecom)
   source: https://wiki.lineageos.org/devices/che10/
   versions:
     assumed: true

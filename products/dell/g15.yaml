@@ -13,8 +13,7 @@ aliases:
 - dell/g15-5521
 - dell/g15-5530
 models:
-- mark: '5510'
-  name: G15 5510
+- name: G15 5510
   source: https://fwupd.org/lvfs/devices/com.dell.uefi49cd5d71.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi49cd5d71.firmware
@@ -25,8 +24,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:g15_5510&resultsPerPage=1
   aliases:
   - dell/g15-5510
-- mark: '5511'
-  name: G15 5511
+- name: G15 5511
   source: https://fwupd.org/lvfs/devices/com.dell.uefi0320a545.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi0320a545.firmware
@@ -37,8 +35,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:g15_5511&resultsPerPage=1
   aliases:
   - dell/g15-5511
-- mark: '5520'
-  name: G15 5520
+- name: G15 5520
   source: https://fwupd.org/lvfs/devices/com.dell.uefib94a01c2.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefib94a01c2.firmware
@@ -50,8 +47,7 @@ models:
   aliases:
   - dell/g15-5520
   - dell/g15-5521
-- mark: '5530'
-  name: G15 5530
+- name: G15 5530
   source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-35159

@@ -19,22 +19,19 @@ aliases:
 - panasonic/eluga-ray-max
 - panasonic/eluga-ray-x
 models:
-- mark: 1st gen
-  name: Eluga Ray (1st gen)
+- name: Eluga Ray (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '500'
-  name: ELUGA Ray 500
+- name: ELUGA Ray 500
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/eluga-ray-500
-- mark: '530'
-  name: Eluga Ray 530
+- name: Eluga Ray 530
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -44,16 +41,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:panasonic:eluga_ray_530&resultsPerPage=1
   aliases:
   - panasonic/eluga-ray-530
-- mark: '550'
-  name: ELUGA Ray 550
+- name: ELUGA Ray 550
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/eluga-ray-550
-- mark: '600'
-  name: ELUGA Ray 600
+- name: ELUGA Ray 600
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -63,56 +58,49 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:panasonic:eluga_ray_600&resultsPerPage=1
   aliases:
   - panasonic/eluga-ray-600
-- mark: '610'
-  name: ELUGA Ray 610
+- name: ELUGA Ray 610
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/eluga-ray-610
-- mark: '700'
-  name: ELUGA Ray 700
+- name: ELUGA Ray 700
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/eluga-ray-700
-- mark: '710'
-  name: Eluga Ray 710
+- name: Eluga Ray 710
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/eluga-ray-710
-- mark: '800'
-  name: Eluga Ray 800
+- name: Eluga Ray 800
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/eluga-ray-800
-- mark: '810'
-  name: ELUGA Ray 810
+- name: ELUGA Ray 810
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/eluga-ray-810
-- mark: Max
-  name: Eluga Ray Max
+- name: Eluga Ray Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/eluga-ray-max
-- mark: X
-  name: Eluga Ray X
+- name: Eluga Ray X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

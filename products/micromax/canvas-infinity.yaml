@@ -10,22 +10,19 @@ aliases:
 - micromax/canvas-infinity-life
 - micromax/canvas-infinity-pro
 models:
-- mark: 1st gen
-  name: Canvas Infinity (1st gen)
+- name: Canvas Infinity (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Life
-  name: Canvas Infinity Life
+- name: Canvas Infinity Life
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - micromax/canvas-infinity-life
-- mark: Pro
-  name: Canvas Infinity Pro
+- name: Canvas Infinity Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

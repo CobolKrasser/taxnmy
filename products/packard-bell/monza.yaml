@@ -10,16 +10,14 @@ aliases:
 - packard-bell/monza-t5
 - packard-bell/monza-t7
 models:
-- mark: T5
-  name: MONZA-T5
+- name: MONZA-T5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - packard-bell/monza-t5
-- mark: T7
-  name: MONZA-T7
+- name: MONZA-T7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

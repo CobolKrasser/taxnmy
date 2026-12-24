@@ -20,40 +20,35 @@ aliases:
 - compaq/qtab8-lte
 - compaq/qtab10-1-lte
 models:
-- mark: '87'
-  name: QTab_87
+- name: QTab_87
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - compaq/qtab-87
-- mark: NOTE
-  name: QTAB_NOTE
+- name: QTAB_NOTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - compaq/qtab-note
-- mark: Ultra
-  name: Qtab_Ultra
+- name: Qtab_Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - compaq/qtab-ultra
-- mark: QTAB10_1
-  name: QTAB10_1
+- name: QTAB10_1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - compaq/qtab10-1
-- mark: QTAB10_PLUS
-  name: QTAB10_PLUS
+- name: QTAB10_PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -61,48 +56,42 @@ models:
   aliases:
   - compaq/qtab10-plus
   - compaq/qtab10plus
-- mark: Qtab11
-  name: Qtab11
+- name: Qtab11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - compaq/qtab11
-- mark: QTAB8
-  name: QTAB8
+- name: QTAB8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - compaq/qtab8
-- mark: QTabPro
-  name: QTabPro
+- name: QTabPro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - compaq/qtabpro
-- mark: 10.1 with keyboard
-  name: Qtab 10.1 with keyboard
+- name: Qtab 10.1 with keyboard
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - compaq/qtab-10-1-with-keyboard
-- mark: QTab8_LTE
-  name: QTab8_LTE
+- name: QTab8_LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - compaq/qtab8-lte
-- mark: QTab10.1_LTE
-  name: QTab10.1_LTE
+- name: QTab10.1_LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -10,16 +10,14 @@ aliases:
 - explay/imperium-7
 - explay/imperium-8
 models:
-- mark: '7'
-  name: Imperium 7
+- name: Imperium 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - explay/imperium-7
-- mark: '8'
-  name: Imperium 8
+- name: Imperium 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

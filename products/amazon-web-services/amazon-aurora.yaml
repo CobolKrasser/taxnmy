@@ -10,15 +10,13 @@ aliases:
 - amazon-web-services/amazon-aurora-mysql
 - amazon-web-services/amazon-aurora-postgresql
 models:
-- mark: MySQL
-  name: Amazon Aurora MySQL
+- name: Amazon Aurora MySQL
   source: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraMySQLReleaseNotes/AuroraMySQL.release-calendars.html
   versions:
     source: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraMySQLReleaseNotes/AuroraMySQL.release-calendars.html
   aliases:
   - amazon-web-services/amazon-aurora-mysql
-- mark: PostgreSQL
-  name: Amazon Aurora PostgreSQL
+- name: Amazon Aurora PostgreSQL
   source: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html
   versions:
     source: https://docs.aws.amazon.com/AmazonRDS/latest/AuroraPostgreSQLReleaseNotes/aurorapostgresql-release-calendar.html

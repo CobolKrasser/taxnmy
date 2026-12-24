@@ -13,20 +13,17 @@ aliases:
 - hitachi/virtual-storage-platform-f1500
 - hitachi/virtual-storage-platform-vp9500
 models:
-- mark: 1st gen
-  name: Virtual Storage Platform (1st gen)
+- name: Virtual Storage Platform (1st gen)
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
   versions:
     source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-- mark: F1500
-  name: Virtual Storage Platform F1500
+- name: Virtual Storage Platform F1500
   source: https://www.cve.org/CVERecord?id=CVE-2022-36407
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2022-36407
   aliases:
   - hitachi/virtual-storage-platform-f1500
-- mark: VP9500
-  name: Virtual Storage Platform VP9500
+- name: Virtual Storage Platform VP9500
   source: https://www.cve.org/CVERecord?id=CVE-2022-36407
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2022-36407

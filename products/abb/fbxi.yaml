@@ -12,8 +12,7 @@ aliases:
 - abb/fbxi-x48
 - abb/fbxi-8r8-x96-s
 models:
-- mark: 8R8-X96
-  name: FBXi-8R8-X96
+- name: FBXi-8R8-X96
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -21,15 +20,13 @@ models:
   - abb/fbxi-8r8-x96
   - abb/fbxi-8r8-x96-s
   - abb/fbxi-8r8-h-x96
-- mark: X256
-  name: FBXi-X256
+- name: FBXi-X256
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - abb/fbxi-x256
-- mark: X48
-  name: FBXi-X48
+- name: FBXi-X48
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

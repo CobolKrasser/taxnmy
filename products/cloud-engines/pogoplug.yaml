@@ -13,36 +13,31 @@ aliases:
 - cloud-engines/pogoplug-v3-pro
 - cloud-engines/pogoplug-v4
 models:
-- mark: Mobile
-  name: Pogoplug Mobile
+- name: Pogoplug Mobile
   source: https://openwrt.org/toh/cloud_engines/pogoplug_v4
   versions:
     source: https://openwrt.org/toh/cloud_engines/pogoplug_v4
   aliases:
   - cloud-engines/pogoplug-mobile
-- mark: V2
-  name: Pogoplug V2
+- name: Pogoplug V2
   source: https://openwrt.org/toh/cloud_engines/pogoplug
   versions:
     source: https://openwrt.org/toh/cloud_engines/pogoplug
   aliases:
   - cloud-engines/pogoplug-v2
-- mark: V3
-  name: Pogoplug V3
+- name: Pogoplug V3
   source: https://openwrt.org/toh/cloud_engines/pogoplugpro
   versions:
     source: https://openwrt.org/toh/cloud_engines/pogoplugpro
   aliases:
   - cloud-engines/pogoplug-v3
-- mark: V3 Pro
-  name: Pogoplug V3 Pro
+- name: Pogoplug V3 Pro
   source: https://openwrt.org/toh/cloud_engines/pogoplugpro
   versions:
     source: https://openwrt.org/toh/cloud_engines/pogoplugpro
   aliases:
   - cloud-engines/pogoplug-v3-pro
-- mark: V4
-  name: Pogoplug V4
+- name: Pogoplug V4
   source: https://openwrt.org/toh/cloud_engines/pogoplug_v4
   versions:
     source: https://openwrt.org/toh/cloud_engines/pogoplug_v4

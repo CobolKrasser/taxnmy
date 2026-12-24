@@ -11,24 +11,21 @@ aliases:
 - symphony/symtab25
 - symphony/symtab60
 models:
-- mark: '80'
-  name: SYMTAB 80
+- name: SYMTAB 80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - symphony/symtab-80
-- mark: SYMTAB25
-  name: SYMTAB25
+- name: SYMTAB25
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - symphony/symtab25
-- mark: SYMTAB60
-  name: SYMTAB60
+- name: SYMTAB60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

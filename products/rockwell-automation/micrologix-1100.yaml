@@ -23,8 +23,7 @@ aliases:
 - rockwell/micrologix-1100-plc-series-a-b
 - rockwell-automation/micrologix-1100-controllers
 models:
-- mark: 1st gen
-  name: MicroLogix 1100 (1st gen)
+- name: MicroLogix 1100 (1st gen)
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -43,8 +42,7 @@ models:
   - rockwell-automation/micrologix-1100-controller-1763-l16dwd-series-b
   - rockwell-automation/micrologix-1100-plc-series-a-b
   - rockwell/micrologix-1100-plc-series-a-b
-- mark: controller 1763-L16AWA Series A
-  name: MicroLogix 1100 controller 1763-L16AWA Series A
+- name: MicroLogix 1100 controller 1763-L16AWA Series A
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

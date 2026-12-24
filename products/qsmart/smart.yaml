@@ -10,16 +10,14 @@ aliases:
 - qsmart/smart-8
 - qsmart/smart-hd-pro
 models:
-- mark: '8'
-  name: Smart 8
+- name: Smart 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qsmart/smart-8
-- mark: HD Pro
-  name: Smart HD Pro
+- name: Smart HD Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

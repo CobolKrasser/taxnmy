@@ -22,8 +22,7 @@ aliases:
 - zte/axon-10s-pro-5g
 - zte/axon-30-5g
 models:
-- mark: 10 Pro
-  name: Axon 10 Pro
+- name: Axon 10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -32,63 +31,55 @@ models:
   - zte/axon-10-pro
   - zte/axon-10-pro-5g
   - zte/a2020n2-pro
-- mark: '11'
-  name: Axon 11
+- name: Axon 11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/axon-11
-- mark: '60'
-  name: Axon 60
+- name: Axon 60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/axon-60
-- mark: 60 Lite
-  name: Axon 60 Lite
+- name: Axon 60 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/axon-60-lite
-- mark: '7'
-  name: Axon 7
+- name: Axon 7
   source: https://wiki.lineageos.org/devices/axon7/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/axon7/
   aliases:
   - zte/axon-7
-- mark: 7 Mini
-  name: Axon 7 Mini
+- name: Axon 7 Mini
   source: https://wiki.lineageos.org/devices/tulip/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/tulip/
   aliases:
   - zte/axon-7-mini
-- mark: 9 Pro
-  name: Axon 9 Pro
+- name: Axon 9 Pro
   source: https://wiki.lineageos.org/devices/akershus/
   versions:
     source: https://wiki.lineageos.org/devices/akershus/
   aliases:
   - zte/axon-9-pro
-- mark: 11 SE 5G
-  name: Axon 11 SE 5G
+- name: Axon 11 SE 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/axon-11-se-5g
-- mark: 11 5G
-  name: Axon 11 5G
+- name: Axon 11 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -98,16 +89,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zte:axon_11_5g&resultsPerPage=1
   aliases:
   - zte/axon-11-5g
-- mark: 10s Pro 5G
-  name: Axon 10s Pro 5G
+- name: Axon 10s Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/axon-10s-pro-5g
-- mark: 30 5G
-  name: Axon 30 5G
+- name: Axon 30 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

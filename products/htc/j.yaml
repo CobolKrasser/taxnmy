@@ -11,24 +11,21 @@ aliases:
 - htc/j-one
 - htc/j-z321e
 models:
-- mark: Butterfly
-  name: J Butterfly
+- name: J Butterfly
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/j-butterfly
-- mark: One
-  name: J One
+- name: J One
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/j-one
-- mark: Z321e
-  name: J Z321e
+- name: J Z321e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

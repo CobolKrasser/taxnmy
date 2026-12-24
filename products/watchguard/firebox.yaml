@@ -18,13 +18,11 @@ aliases:
 - watchguard/firebox-t15-w-ms1ae3w
 - watchguard/firebox-t40-fs4ae5
 models:
-- mark: 1st gen
-  name: Firebox (1st gen)
+- name: Firebox (1st gen)
   source: https://www.watchguard.com/wgrd-products/firewalls
   versions:
     source: https://www.watchguard.com/wgrd-help/documentation/release-notes/fireware
-- mark: M300
-  name: Firebox M300
+- name: Firebox M300
   source: https://openwrt.org/toh/watchguard/firebox-m300
   versions:
     source: https://openwrt.org/toh/watchguard/firebox-m300
@@ -33,8 +31,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:watchguard:firebox_m300&resultsPerPage=1
   aliases:
   - watchguard/firebox-m300
-- mark: T10 (DS1AE3)
-  name: Firebox T10 (DS1AE3)
+- name: Firebox T10 (DS1AE3)
   source: https://openwrt.org/toh/hwdata/watchguard/watchguard_firebox_t10
   versions:
     source: https://openwrt.org/toh/hwdata/watchguard/watchguard_firebox_t10
@@ -42,22 +39,19 @@ models:
   - watchguard/firebox-t10-ds1ae3
   - watchguard/firebox-t10-w-ds3ae3
   second_source: https://openwrt.org/toh/hwdata/watchguard/watchguard_firebox_t10-w_ds3ae3
-- mark: T15 (MS1AE3)
-  name: Firebox T15 (MS1AE3)
+- name: Firebox T15 (MS1AE3)
   source: https://openwrt.org/toh/hwdata/watchguard/watchguard_t15_ms1ae3
   versions:
     source: https://openwrt.org/toh/hwdata/watchguard/watchguard_t15_ms1ae3
   aliases:
   - watchguard/firebox-t15-ms1ae3
-- mark: T15-W (MS1AE3W)
-  name: Firebox T15-W (MS1AE3W)
+- name: Firebox T15-W (MS1AE3W)
   source: https://openwrt.org/toh/hwdata/watchguard/watchguard_t15-w_ms1ae3w
   versions:
     source: https://openwrt.org/toh/hwdata/watchguard/watchguard_t15-w_ms1ae3w
   aliases:
   - watchguard/firebox-t15-w-ms1ae3w
-- mark: T40 (FS4AE5)
-  name: Firebox T40 (FS4AE5)
+- name: Firebox T40 (FS4AE5)
   source: https://openwrt.org/toh/hwdata/watchguard/watchguard_firebox_t40_fs4ae5
   versions:
     assumed: true

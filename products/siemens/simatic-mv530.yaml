@@ -9,8 +9,7 @@ aliases:
 - siemens/simatic-mv530-h
 - siemens/simatic-mv530-s
 models:
-- mark: H
-  name: SIMATIC MV530 H
+- name: SIMATIC MV530 H
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -19,8 +18,7 @@ models:
     source: https://cert-portal.siemens.com/productcert/csaf/ssa-434797.json
   aliases:
   - siemens/simatic-mv530-h
-- mark: S
-  name: SIMATIC MV530 S
+- name: SIMATIC MV530 S
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

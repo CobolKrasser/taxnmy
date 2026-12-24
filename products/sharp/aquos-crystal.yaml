@@ -10,16 +10,14 @@ aliases:
 - sharp/aquos-crystal-2
 - sharp/aquos-crystal-x
 models:
-- mark: '2'
-  name: AQUOS CRYSTAL 2
+- name: AQUOS CRYSTAL 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-crystal-2
-- mark: X
-  name: AQUOS CRYSTAL X
+- name: AQUOS CRYSTAL X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

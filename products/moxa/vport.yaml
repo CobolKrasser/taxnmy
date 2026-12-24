@@ -19,29 +19,25 @@ aliases:
 - moxa/vport-p16-1mp-m12-series
 - moxa/vport-07-3-series
 models:
-- mark: '351'
-  name: VPort 351
+- name: VPort 351
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/vport-351
-- mark: '354'
-  name: VPort 354
+- name: VPort 354
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/vport-354
-- mark: '451'
-  name: VPort 451
+- name: VPort 451
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/vport-451
-- mark: '461'
-  name: VPort 461
+- name: VPort 461
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -50,57 +46,49 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:moxa:vport_461&resultsPerPage=1
   aliases:
   - moxa/vport-461
-- mark: P06-1MP-M12
-  name: VPort P06-1MP-M12
+- name: VPort P06-1MP-M12
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/vport-p06-1mp-m12
-- mark: 26A-1MP
-  name: VPort 26A-1MP Series
+- name: VPort 26A-1MP Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/vport-26a-1mp-series
-- mark: 36-1MP
-  name: VPort 36-1MP Series
+- name: VPort 36-1MP Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/vport-36-1mp-series
-- mark: 364A
-  name: VPort 364A Series
+- name: VPort 364A Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/vport-364a-series
-- mark: P06HC-1MP-M12
-  name: VPort P06HC-1MP-M12 Series
+- name: VPort P06HC-1MP-M12 Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/vport-p06hc-1mp-m12-series
-- mark: P16-1MP-M12-IR
-  name: VPort P16-1MP-M12-IR Series
+- name: VPort P16-1MP-M12-IR Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/vport-p16-1mp-m12-ir-series
-- mark: P16-1MP-M12
-  name: VPort P16-1MP-M12 Series
+- name: VPort P16-1MP-M12 Series
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - moxa/vport-p16-1mp-m12-series
-- mark: 07-3
-  name: VPort 07-3
+- name: VPort 07-3
   source: https://www.moxa.com/en/support/product-support/security-advisory/mpsa-240930-cve-2024-9404-denial-of-service-vulnerability-identified-in-the-vport-07-3-series
   versions:
     source: https://www.moxa.com/en/support/product-support/security-advisory/mpsa-240930-cve-2024-9404-denial-of-service-vulnerability-identified-in-the-vport-07-3-series

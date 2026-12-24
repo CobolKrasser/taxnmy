@@ -19,8 +19,7 @@ aliases:
 - sick/rfu610-10618
 - sick/rfu610-10700
 models:
-- mark: '10600'
-  name: RFU610-10600
+- name: RFU610-10600
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json
@@ -81,8 +80,7 @@ models:
   - sick/rfu610-10613
   - sick/rfu610-10614
   - sick/rfu610-10618
-- mark: '10700'
-  name: RFU610-10700
+- name: RFU610-10700
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json

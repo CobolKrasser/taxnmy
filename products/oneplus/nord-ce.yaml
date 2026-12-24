@@ -14,39 +14,34 @@ aliases:
 - oneplus/nord-ce6
 - oneplus/nord-ce6-lite
 models:
-- mark: '2'
-  name: Nord CE 2
+- name: Nord CE 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oneplus/nord-ce-2
-- mark: CE4
-  name: Nord CE4
+- name: Nord CE4
   source: https://wiki.lineageos.org/devices/benz/
   versions:
     source: https://wiki.lineageos.org/devices/benz/
   aliases:
   - oneplus/nord-ce4
-- mark: CE5
-  name: Nord CE5
+- name: Nord CE5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oneplus/nord-ce5
-- mark: CE6
-  name: Nord CE6
+- name: Nord CE6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oneplus/nord-ce6
-- mark: CE6 Lite
-  name: Nord CE6 Lite
+- name: Nord CE6 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

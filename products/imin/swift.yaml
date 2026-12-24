@@ -15,16 +15,14 @@ aliases:
 - imin/iminswift2pro
 - imin/swift2ultra
 models:
-- mark: '1'
-  name: Swift 1
+- name: Swift 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - imin/swift-1
-- mark: 1 Pro (A15)
-  name: Swift 1 Pro (A15)
+- name: Swift 1 Pro (A15)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -32,16 +30,14 @@ models:
   aliases:
   - imin/swift-1-pro-a15
   - imin/swift-1-pro
-- mark: '2'
-  name: Swift 2
+- name: Swift 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - imin/swift-2
-- mark: 2 Pro
-  name: Swift 2 Pro
+- name: Swift 2 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -49,8 +45,7 @@ models:
   aliases:
   - imin/swift-2-pro
   - imin/iminswift2pro
-- mark: Swift2Ultra
-  name: Swift2Ultra
+- name: Swift2Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

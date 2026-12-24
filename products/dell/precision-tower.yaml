@@ -12,8 +12,7 @@ aliases:
 - dell/precision-tower-3431
 - dell/precision-tower-3620
 models:
-- mark: '3420'
-  name: Precision Tower 3420
+- name: Precision Tower 3420
   source: https://fwupd.org/lvfs/devices/com.dell.uefi222e3362.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi222e3362.firmware
@@ -22,8 +21,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi222e3362.firmware
   aliases:
   - dell/precision-tower-3420
-- mark: '3430'
-  name: Precision Tower 3430
+- name: Precision Tower 3430
   source: https://fwupd.org/lvfs/devices/com.dell.uefi46166434.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi46166434.firmware
@@ -34,8 +32,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.dell.uefid5e264f9.firmware
   aliases:
   - dell/precision-tower-3430
-- mark: '3431'
-  name: Precision Tower 3431
+- name: Precision Tower 3431
   source: https://fwupd.org/lvfs/devices/com.dell.uefi2712bb02.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi2712bb02.firmware
@@ -46,8 +43,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi93a87665.firmware
   aliases:
   - dell/precision-tower-3431
-- mark: '3620'
-  name: Precision Tower 3620
+- name: Precision Tower 3620
   source: https://fwupd.org/lvfs/devices/com.dell.uefic915b5a4.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefic915b5a4.firmware

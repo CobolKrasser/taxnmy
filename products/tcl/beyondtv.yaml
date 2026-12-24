@@ -12,32 +12,28 @@ aliases:
 - tcl/beyondtv6
 - tcl/beyondtv7
 models:
-- mark: BeyondTV2
-  name: BeyondTV2
+- name: BeyondTV2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/beyondtv2
-- mark: BeyondTV4
-  name: BeyondTV4
+- name: BeyondTV4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/beyondtv4
-- mark: BeyondTV6
-  name: BeyondTV6
+- name: BeyondTV6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/beyondtv6
-- mark: BeyondTV7
-  name: BeyondTV7
+- name: BeyondTV7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

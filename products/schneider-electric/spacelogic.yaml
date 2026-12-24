@@ -9,15 +9,13 @@ aliases:
 - schneider-electric/spacelogic-as-b
 - schneider-electric/spacelogic-as-p
 models:
-- mark: AS-B
-  name: SpaceLogic AS-B
+- name: SpaceLogic AS-B
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
   aliases:
   - schneider-electric/spacelogic-as-b
-- mark: AS-P
-  name: SpaceLogic AS-P
+- name: SpaceLogic AS-P
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json

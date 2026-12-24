@@ -10,16 +10,14 @@ aliases:
 - caixun/aiplus2k
 - caixun/aiplus4k
 models:
-- mark: AiPlus2K
-  name: AiPlus2K
+- name: AiPlus2K
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - caixun/aiplus2k
-- mark: AiPlus4K
-  name: AiPlus4K
+- name: AiPlus4K
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

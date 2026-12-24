@@ -98,14 +98,12 @@ aliases:
 - motorola-mobility/motorola-razr-plus-2026
 - motorola/motorola-razr-plus-2026
 models:
-- mark: (2019)
-  name: razr (2019)
+- name: razr (2019)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: (2022)
-  name: Razr (2022)
+- name: Razr (2022)
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -115,8 +113,7 @@ models:
   - motorola/razr-2022
   - motorola-mobility/motorola-razr-2022
   - motorola/motorola-razr-2022
-- mark: '40'
-  name: Razr 40
+- name: Razr 40
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -124,8 +121,7 @@ models:
   - motorola/razr-40
   - motorola-mobility/motorola-razr-40
   - motorola/motorola-razr-40
-- mark: (2023)
-  name: Razr (2023)
+- name: Razr (2023)
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -133,8 +129,7 @@ models:
   - motorola/razr-2023
   - motorola-mobility/motorola-razr-2023
   - motorola/motorola-razr-2023
-- mark: 40 Ultra
-  name: Razr 40 Ultra
+- name: Razr 40 Ultra
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -145,8 +140,7 @@ models:
   - motorola/razr-plus-2023
   - motorola-mobility/motorola-razr-plus-2023
   - motorola/motorola-razr-plus-2023
-- mark: 40S
-  name: Razr 40S
+- name: Razr 40S
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -154,8 +148,7 @@ models:
   - motorola/razr-40s
   - motorola-mobility/motorola-razr-40s
   - motorola/motorola-razr-40s
-- mark: '50'
-  name: Razr 50
+- name: Razr 50
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -172,8 +165,7 @@ models:
   - motorola/razr-2024
   - motorola-mobility/motorola-razr-2024
   - motorola/motorola-razr-2024
-- mark: 50 Ultra
-  name: Razr 50 Ultra
+- name: Razr 50 Ultra
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -184,16 +176,14 @@ models:
   - motorola/razr-plus-2024
   - motorola-mobility/motorola-razr-plus-2024
   - motorola/motorola-razr-plus-2024
-- mark: 50d M-51E
-  name: razr 50d M-51E
+- name: razr 50d M-51E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/razr-50d-m-51e
-- mark: '60'
-  name: Razr 60
+- name: Razr 60
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -204,8 +194,7 @@ models:
   - motorola/razr-2025
   - motorola-mobility/motorola-razr-2025
   - motorola/motorola-razr-2025
-- mark: 60 Ultra
-  name: Razr 60 Ultra
+- name: Razr 60 Ultra
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -213,8 +202,7 @@ models:
   - motorola/razr-60-ultra
   - motorola-mobility/motorola-razr-60-ultra
   - motorola/motorola-razr-60-ultra
-- mark: 60d
-  name: Razr 60d
+- name: Razr 60d
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -222,16 +210,14 @@ models:
   - motorola/razr-60d
   - motorola-mobility/motorola-razr-60d
   - motorola/motorola-razr-60d
-- mark: 60d M-51F
-  name: razr 60d M-51F
+- name: razr 60d M-51F
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/razr-60d-m-51f
-- mark: 60s
-  name: Razr 60s
+- name: Razr 60s
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -239,8 +225,7 @@ models:
   - motorola/razr-60s
   - motorola-mobility/motorola-razr-60s
   - motorola/motorola-razr-60s
-- mark: '70'
-  name: razr 70
+- name: razr 70
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -248,8 +233,7 @@ models:
   - motorola/razr-70
   - motorola-mobility/motorola-razr-70
   - motorola/motorola-razr-70
-- mark: 70 Plus
-  name: razr 70 Plus
+- name: razr 70 Plus
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -257,8 +241,7 @@ models:
   - motorola/razr-70-plus
   - motorola-mobility/motorola-razr-70-plus
   - motorola/motorola-razr-70-plus
-- mark: 70 Ultra
-  name: razr 70 Ultra
+- name: razr 70 Ultra
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -266,24 +249,21 @@ models:
   - motorola/razr-70-ultra
   - motorola-mobility/motorola-razr-70-ultra
   - motorola/motorola-razr-70-ultra
-- mark: D1
-  name: RAZR D1
+- name: RAZR D1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/razr-d1
-- mark: D3
-  name: RAZR D3
+- name: RAZR D3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/razr-d3
-- mark: Fold
-  name: razr Fold
+- name: razr Fold
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -291,8 +271,7 @@ models:
   - motorola/razr-fold
   - motorola-mobility/motorola-razr-fold
   - motorola/motorola-razr-fold
-- mark: Fold 2026
-  name: razr Fold 2026
+- name: razr Fold 2026
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -300,8 +279,7 @@ models:
   - motorola/razr-fold-2026
   - motorola-mobility/motorola-razr-fold-2026
   - motorola/motorola-razr-fold-2026
-- mark: HD
-  name: RAZR HD
+- name: RAZR HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -311,16 +289,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:motorola:razr_hd&resultsPerPage=1
   aliases:
   - motorola/razr-hd
-- mark: i
-  name: RAZR i
+- name: RAZR i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/razr-i
-- mark: M
-  name: RAZR M
+- name: RAZR M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -330,16 +306,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:motorola:razr_m&resultsPerPage=1
   aliases:
   - motorola/razr-m
-- mark: MAXX
-  name: RAZR MAXX
+- name: RAZR MAXX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/razr-maxx
-- mark: Ultra 2025
-  name: Razr Ultra 2025
+- name: Razr Ultra 2025
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -347,8 +321,7 @@ models:
   - motorola/razr-ultra-2025
   - motorola-mobility/motorola-razr-ultra-2025
   - motorola/motorola-razr-ultra-2025
-- mark: Ultra 2026
-  name: razr Ultra 2026
+- name: razr Ultra 2026
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -356,16 +329,14 @@ models:
   - motorola/razr-ultra-2026
   - motorola-mobility/motorola-razr-ultra-2026
   - motorola/motorola-razr-ultra-2026
-- mark: V
-  name: Razr V
+- name: Razr V
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/razr-v
-- mark: '2026'
-  name: razr 2026
+- name: razr 2026
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -373,8 +344,7 @@ models:
   - motorola/razr-2026
   - motorola-mobility/motorola-razr-2026
   - motorola/motorola-razr-2026
-- mark: + 2025
-  name: Razr+ 2025
+- name: Razr+ 2025
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility
@@ -382,8 +352,7 @@ models:
   - motorola/razr-plus-2025
   - motorola-mobility/motorola-razr-plus-2025
   - motorola/motorola-razr-plus-2025
-- mark: + 2026
-  name: razr+ 2026
+- name: razr+ 2026
   source: https://endoflife.date/motorola-mobility
   versions:
     source: https://endoflife.date/motorola-mobility

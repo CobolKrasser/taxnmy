@@ -12,8 +12,7 @@ aliases:
 - qmobile/qtab-y2
 - qmobile/qtab-y3
 models:
-- mark: Y1_2M
-  name: QTab_Y1_2M
+- name: QTab_Y1_2M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -21,16 +20,14 @@ models:
   aliases:
   - qmobile/qtab-y1-2m
   - qmobile/qtab-y1
-- mark: Y2
-  name: QTab_Y2
+- name: QTab_Y2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/qtab-y2
-- mark: Y3
-  name: QTab_Y3
+- name: QTab_Y3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

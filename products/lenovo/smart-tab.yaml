@@ -11,8 +11,7 @@ aliases:
 - lenovo/smrat-tab-m8
 - lenovo/smart-tab-m8-3rd-gen
 models:
-- mark: M8
-  name: Smart Tab M8
+- name: Smart Tab M8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -20,8 +19,7 @@ models:
   aliases:
   - lenovo/smart-tab-m8
   - lenovo/smrat-tab-m8
-- mark: M8 (3rd Gen)
-  name: Smart Tab M8 (3rd Gen)
+- name: Smart Tab M8 (3rd Gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

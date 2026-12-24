@@ -52,24 +52,21 @@ aliases:
 - sony/c5503
 - sony/xperia-r1-plus
 models:
-- mark: '8'
-  name: Xperia 8
+- name: Xperia 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-8
-- mark: 8 Lite
-  name: Xperia 8 Lite
+- name: Xperia 8 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-8-lite
-- mark: active
-  name: Xperia active
+- name: Xperia active
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -77,8 +74,7 @@ models:
   aliases:
   - sony/xperia-active
   - sony/st17i
-- mark: Arc
-  name: Xperia Arc
+- name: Xperia Arc
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -86,8 +82,7 @@ models:
   aliases:
   - sony/xperia-arc
   - sony/lt15a
-- mark: arc S
-  name: Xperia arc S
+- name: Xperia arc S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -95,40 +90,35 @@ models:
   aliases:
   - sony/xperia-arc-s
   - sony/lt18i
-- mark: AX
-  name: Xperia AX
+- name: Xperia AX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-ax
-- mark: Go
-  name: Xperia Go
+- name: Xperia Go
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-go
-- mark: GX
-  name: Xperia GX
+- name: Xperia GX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-gx
-- mark: Hello
-  name: Xperia Hello
+- name: Xperia Hello
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-hello
-- mark: ion
-  name: Xperia ion
+- name: Xperia ion
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -137,16 +127,14 @@ models:
   - sony/xperia-ion
   - sony/lt28h
   - sony/lt28i
-- mark: live
-  name: Xperia live
+- name: Xperia live
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-live
-- mark: Miro
-  name: Xperia Miro
+- name: Xperia Miro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -154,8 +142,7 @@ models:
   aliases:
   - sony/xperia-miro
   - sony/st23i
-- mark: P
-  name: Xperia P
+- name: Xperia P
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -163,8 +150,7 @@ models:
   aliases:
   - sony/xperia-p
   - sony/lt22i
-- mark: PLAY
-  name: Xperia PLAY
+- name: Xperia PLAY
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -172,8 +158,7 @@ models:
   aliases:
   - sony/xperia-play
   - sony/r800x
-- mark: R1
-  name: Xperia R1
+- name: Xperia R1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -181,8 +166,7 @@ models:
   aliases:
   - sony/xperia-r1
   - sony/xperia-r1-plus
-- mark: ray
-  name: Xperia ray
+- name: Xperia ray
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -190,16 +174,14 @@ models:
   aliases:
   - sony/xperia-ray
   - sony/st18i
-- mark: SL
-  name: Xperia SL
+- name: Xperia SL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-sl
-- mark: sola
-  name: Xperia sola
+- name: Xperia sola
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -207,24 +189,21 @@ models:
   aliases:
   - sony/xperia-sola
   - sony/mt27i
-- mark: SP
-  name: Xperia SP
+- name: Xperia SP
   source: https://wiki.lineageos.org/devices/huashan/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/huashan/
   aliases:
   - sony/xperia-sp
-- mark: SX
-  name: Xperia SX
+- name: Xperia SX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-sx
-- mark: Touch
-  name: Xperia Touch
+- name: Xperia Touch
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -234,56 +213,49 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sony:xperia_touch&resultsPerPage=1
   aliases:
   - sony/xperia-touch
-- mark: TX
-  name: Xperia TX
+- name: Xperia TX
   source: https://wiki.lineageos.org/devices/hayabusa/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/hayabusa/
   aliases:
   - sony/xperia-tx
-- mark: UL
-  name: Xperia UL
+- name: Xperia UL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-ul
-- mark: VL
-  name: Xperia VL
+- name: Xperia VL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-vl
-- mark: X10
-  name: Xperia X10
+- name: Xperia X10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-x10
-- mark: X10 Mini
-  name: Xperia X10 Mini
+- name: Xperia X10 Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-x10-mini
-- mark: X10 Mini Pro
-  name: Xperia X10 Mini Pro
+- name: Xperia X10 Mini Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-x10-mini-pro
-- mark: XZs
-  name: Xperia XZs
+- name: Xperia XZs
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -293,24 +265,21 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sony:xperia_xzs&resultsPerPage=1
   aliases:
   - sony/xperia-xzs
-- mark: ZL
-  name: Xperia ZL
+- name: Xperia ZL
   source: https://wiki.lineageos.org/devices/odin/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/odin/
   aliases:
   - sony/xperia-zl
-- mark: ZL2
-  name: Xperia ZL2
+- name: Xperia ZL2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-zl2
-- mark: ZR
-  name: Xperia ZR
+- name: Xperia ZR
   source: https://wiki.lineageos.org/devices/dogo/
   versions:
     assumed: true

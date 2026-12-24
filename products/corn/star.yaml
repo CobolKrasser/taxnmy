@@ -16,64 +16,56 @@ aliases:
 - corn/star9-pro
 - corn/star9-4g
 models:
-- mark: Star10_3G
-  name: Star10_3G
+- name: Star10_3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - corn/star10-3g
-- mark: Star10_Pro
-  name: Star10_Pro
+- name: Star10_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - corn/star10-pro
-- mark: Star7_3G
-  name: Star7_3G
+- name: Star7_3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - corn/star7-3g
-- mark: Star8
-  name: Star8
+- name: Star8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - corn/star8
-- mark: Star8_3G
-  name: Star8_3G
+- name: Star8_3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - corn/star8-3g
-- mark: Star9_Max
-  name: Star9_Max
+- name: Star9_Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - corn/star9-max
-- mark: Star9_Pro
-  name: Star9_Pro
+- name: Star9_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - corn/star9-pro
-- mark: Star9_4G
-  name: Star9_4G
+- name: Star9_4G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -14,48 +14,42 @@ aliases:
 - philco/hit-p6
 - philco/hit-p8
 models:
-- mark: Max
-  name: Hit Max
+- name: Hit Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philco/hit-max
-- mark: P10
-  name: Hit P10
+- name: Hit P10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philco/hit-p10
-- mark: P10a
-  name: HIT P10a
+- name: HIT P10a
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philco/hit-p10a
-- mark: P12
-  name: Hit P12
+- name: Hit P12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philco/hit-p12
-- mark: P6
-  name: Hit P6
+- name: Hit P6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - philco/hit-p6
-- mark: P8
-  name: HIT_P8
+- name: HIT_P8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

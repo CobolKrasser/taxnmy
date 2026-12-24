@@ -12,32 +12,28 @@ aliases:
 - myphone/mywx2
 - myphone/mywx2-pro
 models:
-- mark: myWX1 Lite
-  name: myWX1 Lite
+- name: myWX1 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/mywx1-lite
-- mark: myWX1 Plus
-  name: myWX1 Plus
+- name: myWX1 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/mywx1-plus
-- mark: myWX2
-  name: myWX2
+- name: myWX2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/mywx2
-- mark: myWX2 Pro
-  name: myWX2 Pro
+- name: myWX2 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -9,20 +9,17 @@ aliases:
 - digilent/zybo-z7-10
 - digilent/zybo-z7-20
 models:
-- mark: 1st gen
-  name: Zybo (1st gen)
+- name: Zybo (1st gen)
   source: https://openwrt.org/toh/hwdata/digilent/digilent_zybo
   versions:
     source: https://openwrt.org/toh/hwdata/digilent/digilent_zybo
-- mark: Z7-10
-  name: Zybo Z7-10
+- name: Zybo Z7-10
   source: https://openwrt.org/toh/hwdata/digilent/digilent_zybo_z7-10
   versions:
     source: https://openwrt.org/toh/hwdata/digilent/digilent_zybo_z7-10
   aliases:
   - digilent/zybo-z7-10
-- mark: Z7-20
-  name: Zybo Z7-20
+- name: Zybo Z7-20
   source: https://openwrt.org/toh/hwdata/digilent/digilent_zybo_z7-20
   versions:
     source: https://openwrt.org/toh/hwdata/digilent/digilent_zybo_z7-20

@@ -10,8 +10,7 @@ aliases:
 - siemens/simatic-et-200clean-di-16x24vdc
 - siemens/simatic-et-200clean-diq-16x24vdc-0-5a
 models:
-- mark: ', CM 8x IO-Link'
-  name: SIMATIC ET 200clean, CM 8x IO-Link
+- name: SIMATIC ET 200clean, CM 8x IO-Link
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -20,8 +19,7 @@ models:
     source: https://cert-portal.siemens.com/productcert/csaf/ssa-915282.json
   aliases:
   - siemens/simatic-et-200clean-cm-8x-io-link
-- mark: ', DI 16x24VDC'
-  name: SIMATIC ET 200clean, DI 16x24VDC
+- name: SIMATIC ET 200clean, DI 16x24VDC
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -30,8 +28,7 @@ models:
     source: https://cert-portal.siemens.com/productcert/csaf/ssa-915282.json
   aliases:
   - siemens/simatic-et-200clean-di-16x24vdc
-- mark: ', DIQ 16x24VDC/0,5A'
-  name: SIMATIC ET 200clean, DIQ 16x24VDC/0,5A
+- name: SIMATIC ET 200clean, DIQ 16x24VDC/0,5A
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

@@ -18,80 +18,70 @@ aliases:
 - xiaomi/hm-2lte-in
 - xiaomi/hm-2lte-sa
 models:
-- mark: 1SC
-  name: HM 1SC
+- name: HM 1SC
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/hm-1sc
-- mark: 1SLTETD
-  name: HM 1SLTETD
+- name: HM 1SLTETD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/hm-1sltetd
-- mark: 1STD
-  name: HM 1STD
+- name: HM 1STD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/hm-1std
-- mark: 2A
-  name: HM 2A
+- name: HM 2A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/hm-2a
-- mark: 2LTE-BR
-  name: HM 2LTE-BR
+- name: HM 2LTE-BR
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/hm-2lte-br
-- mark: 2LTE-CMCC
-  name: HM 2LTE-CMCC
+- name: HM 2LTE-CMCC
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/hm-2lte-cmcc
-- mark: 2LTE-CT
-  name: HM 2LTE-CT
+- name: HM 2LTE-CT
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/hm-2lte-ct
-- mark: 2LTE-CU
-  name: HM 2LTE-CU
+- name: HM 2LTE-CU
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/hm-2lte-cu
-- mark: 2LTE-IN
-  name: HM 2LTE-IN
+- name: HM 2LTE-IN
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/hm-2lte-in
-- mark: 2LTE-SA
-  name: HM 2LTE-SA
+- name: HM 2LTE-SA
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

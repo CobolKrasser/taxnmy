@@ -10,16 +10,14 @@ aliases:
 - sharp/aquos-l-shv37
 - sharp/aquos-l2
 models:
-- mark: SHV37
-  name: AQUOS L SHV37
+- name: AQUOS L SHV37
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-l-shv37
-- mark: L2
-  name: AQUOS L2
+- name: AQUOS L2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

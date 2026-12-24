@@ -13,8 +13,7 @@ aliases:
 - wago/852-1813-010-000
 - wago/852-1813-010-001
 models:
-- mark: /000-001
-  name: 852-1813/000-001
+- name: 852-1813/000-001
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -23,8 +22,7 @@ models:
     source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-085-01.json
   aliases:
   - wago/852-1813-000-001
-- mark: /010-000
-  name: 852-1813/010-000
+- name: 852-1813/010-000
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

@@ -14,8 +14,7 @@ aliases:
 - intel/arc-battlemage-b65
 - intel/arc-battlemage-b70
 models:
-- mark: B50
-  name: Arc Battlemage B50
+- name: Arc Battlemage B50
   source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.fwcode.firmware
@@ -38,8 +37,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.intel.arc.b50.intel.ibc.opromdata.firmware
   aliases:
   - intel/arc-battlemage-b50
-- mark: B570
-  name: Arc Battlemage B570
+- name: Arc Battlemage B570
   source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.fwcode.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.fwcode.firmware
@@ -62,8 +60,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.intel.arc.b570.fwcode.firmware
   aliases:
   - intel/arc-battlemage-b570
-- mark: B580
-  name: Arc Battlemage B580
+- name: Arc Battlemage B580
   source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.fwcode.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.fwcode.firmware
@@ -86,8 +83,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.intel.arc.b580.fwcode.firmware
   aliases:
   - intel/arc-battlemage-b580
-- mark: B60
-  name: Arc Battlemage B60
+- name: Arc Battlemage B60
   source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.fwcode.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.fwcode.firmware
@@ -146,8 +142,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.intel.arc.b60.maxsun.k2btmg4_p5dual_gpu2.fwdata.firmware
   aliases:
   - intel/arc-battlemage-b60
-- mark: B65
-  name: Arc Battlemage B65
+- name: Arc Battlemage B65
   source: https://fwupd.org/lvfs/devices/com.intel.arc.b65.intel.ibc.fwcode.update.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.intel.arc.b65.intel.ibc.fwcode.update.firmware
@@ -166,8 +161,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.intel.arc.b65.intel.ibc.opromcode.update.firmware
   aliases:
   - intel/arc-battlemage-b65
-- mark: B70
-  name: Arc Battlemage B70
+- name: Arc Battlemage B70
   source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.fwcode.update.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.intel.arc.b70_c91.intel.ibc.fwcode.update.firmware

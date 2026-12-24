@@ -11,24 +11,21 @@ aliases:
 - fossibot/tab-12
 - fossibot/tab-13
 models:
-- mark: '11'
-  name: Tab 11
+- name: Tab 11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fossibot/tab-11
-- mark: '12'
-  name: Tab_12
+- name: Tab_12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fossibot/tab-12
-- mark: '13'
-  name: Tab 13
+- name: Tab 13
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

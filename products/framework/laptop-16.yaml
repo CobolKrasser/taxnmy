@@ -10,8 +10,7 @@ aliases:
 - framework/laptop-16-amd-ryzen-7040
 - framework/laptop-16-amd-ryzen-ai-300
 models:
-- mark: AMD Ryzen 7040
-  name: Laptop 16 AMD Ryzen 7040
+- name: Laptop 16 AMD Ryzen 7040
   source: https://fwupd.org/lvfs/devices/work.frame.Laptop16.Ryzen7040.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop16.Ryzen7040.BIOS.firmware
@@ -20,8 +19,7 @@ models:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop16.Ryzen7040.BIOS.firmware
   aliases:
   - framework/laptop-16-amd-ryzen-7040
-- mark: AMD Ryzen AI 300
-  name: Laptop 16 AMD Ryzen AI 300
+- name: Laptop 16 AMD Ryzen AI 300
   source: https://fwupd.org/lvfs/devices/work.frame.Laptop16.RyzenAI300.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop16.RyzenAI300.BIOS.firmware

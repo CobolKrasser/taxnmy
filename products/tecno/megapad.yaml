@@ -13,40 +13,35 @@ aliases:
 - tecno/megapad-se
 - tecno/megapad-se-2
 models:
-- mark: '11'
-  name: MegaPad 11
+- name: MegaPad 11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/megapad-11
-- mark: '2'
-  name: MEGAPAD 2
+- name: MEGAPAD 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/megapad-2
-- mark: Pro
-  name: MEGAPAD Pro
+- name: MEGAPAD Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/megapad-pro
-- mark: SE
-  name: MEGAPAD SE
+- name: MEGAPAD SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/megapad-se
-- mark: SE 2
-  name: MEGAPAD SE 2
+- name: MEGAPAD SE 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

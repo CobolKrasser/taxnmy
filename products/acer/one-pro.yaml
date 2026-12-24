@@ -10,16 +10,14 @@ aliases:
 - acer/one-pro-11
 - acer/one-pro-87
 models:
-- mark: '11'
-  name: One Pro 11
+- name: One Pro 11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/one-pro-11
-- mark: '87'
-  name: One Pro 87
+- name: One Pro 87
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

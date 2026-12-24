@@ -13,46 +13,40 @@ aliases:
 - oppo/find-n5
 - oppo/find-n6
 models:
-- mark: 1st gen
-  name: Find N (1st gen)
+- name: Find N (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: N2 Flip
-  name: Find N2 Flip
+- name: Find N2 Flip
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-n2-flip
-- mark: N3
-  name: Find N3
+- name: Find N3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-n3
-- mark: N3 Flip
-  name: Find N3 Flip
+- name: Find N3 Flip
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-n3-flip
-- mark: N5
-  name: Find N5
+- name: Find N5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/find-n5
-- mark: N6
-  name: Find N6
+- name: Find N6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

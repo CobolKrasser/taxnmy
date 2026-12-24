@@ -12,20 +12,17 @@ aliases:
 - 8bitdo/fc30-joystick
 - 8bitdo/fc30-pro
 models:
-- mark: 1st gen
-  name: FC30 (1st gen)
+- name: FC30 (1st gen)
   source: https://fwupd.org/lvfs/devices/com.8bitdo.fc30.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.8bitdo.fc30.firmware
-- mark: Joystick
-  name: FC30 Joystick
+- name: FC30 Joystick
   source: https://fwupd.org/lvfs/devices/com.8bitdo.fc30arcade.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.8bitdo.fc30arcade.firmware
   aliases:
   - 8bitdo/fc30-joystick
-- mark: Pro
-  name: FC30 Pro
+- name: FC30 Pro
   source: https://fwupd.org/lvfs/devices/com.8bitdo.fc30pro.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.8bitdo.fc30pro.firmware

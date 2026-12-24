@@ -11,24 +11,21 @@ aliases:
 - sharp/aquos-k-shf32
 - sharp/aquos-k-shf33
 models:
-- mark: SHF31
-  name: AQUOS K SHF31
+- name: AQUOS K SHF31
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-k-shf31
-- mark: SHF32
-  name: AQUOS K SHF32
+- name: AQUOS K SHF32
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-k-shf32
-- mark: SHF33
-  name: AQUOS K SHF33
+- name: AQUOS K SHF33
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

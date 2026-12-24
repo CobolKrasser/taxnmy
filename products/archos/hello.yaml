@@ -10,16 +10,14 @@ aliases:
 - archos/hello-5
 - archos/hello-7
 models:
-- mark: '5'
-  name: Hello 5
+- name: Hello 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - archos/hello-5
-- mark: '7'
-  name: Hello 7
+- name: Hello 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

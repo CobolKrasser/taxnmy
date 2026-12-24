@@ -11,8 +11,7 @@ aliases:
 - hp/zbook-studio-g10-mobile-workstation-pc
 - hp/zbook-studio-g9-mobile-workstation-pc-u99
 models:
-- mark: 16 inch G11 Mobile Workstation PC W99
-  name: ZBook Studio 16 inch G11 Mobile Workstation PC W99
+- name: ZBook Studio 16 inch G11 Mobile Workstation PC W99
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W99.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W99.firmware
@@ -21,8 +20,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.W99.firmware
   aliases:
   - hp/zbook-studio-16-inch-g11-mobile-workstation-pc-w99
-- mark: G10 Mobile Workstation PC
-  name: ZBook Studio G10 Mobile Workstation PC
+- name: ZBook Studio G10 Mobile Workstation PC
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V99.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V99.firmware
@@ -31,8 +29,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.V99.firmware
   aliases:
   - hp/zbook-studio-g10-mobile-workstation-pc
-- mark: G9 Mobile Workstation PC U99
-  name: ZBook Studio G9 Mobile Workstation PC U99
+- name: ZBook Studio G9 Mobile Workstation PC U99
   source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U99.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.laptop.system.U99.firmware

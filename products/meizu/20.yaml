@@ -11,30 +11,26 @@ aliases:
 - meizu/20-inf-sat
 - meizu/20-pro
 models:
-- mark: 1st gen
-  name: 20 (1st gen)
+- name: 20 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Inf
-  name: 20 Inf
+- name: 20 Inf
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - meizu/20-inf
-- mark: Inf.sat
-  name: 20 Inf.sat
+- name: 20 Inf.sat
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - meizu/20-inf-sat
-- mark: Pro
-  name: 20 Pro
+- name: 20 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

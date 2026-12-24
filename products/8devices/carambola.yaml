@@ -12,23 +12,20 @@ aliases:
 - 8devices/carambola-2
 - 8devices/carambola-3
 models:
-- mark: '1'
-  name: Carambola 1
+- name: Carambola 1
   source: https://openwrt.org/toh/8devices/carambola
   versions:
     assumed: true
     listed: https://openwrt.org/toh/8devices/carambola
   aliases:
   - 8devices/carambola-1
-- mark: '2'
-  name: Carambola 2
+- name: Carambola 2
   source: https://openwrt.org/toh/8devices/carambola2
   versions:
     source: https://openwrt.org/toh/8devices/carambola2
   aliases:
   - 8devices/carambola-2
-- mark: '3'
-  name: Carambola 3
+- name: Carambola 3
   source: https://openwrt.org/toh/hwdata/8devices/8devices_carambola3
   versions:
     source: https://openwrt.org/toh/hwdata/8devices/8devices_carambola3

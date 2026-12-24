@@ -10,16 +10,14 @@ aliases:
 - mobiistar/x1-notch
 - mobiistar/x1-selfie
 models:
-- mark: Notch
-  name: X1 Notch
+- name: X1 Notch
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobiistar/x1-notch
-- mark: Selfie
-  name: X1 Selfie
+- name: X1 Selfie
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

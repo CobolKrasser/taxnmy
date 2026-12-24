@@ -11,24 +11,21 @@ aliases:
 - ihunt/s10-tank-2020
 - ihunt/s10-tank-pro-2020
 models:
-- mark: '2019'
-  name: S10_Tank_2019
+- name: S10_Tank_2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/s10-tank-2019
-- mark: '2020'
-  name: S10 Tank 2020
+- name: S10 Tank 2020
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/s10-tank-2020
-- mark: PRO 2020
-  name: S10 Tank PRO 2020
+- name: S10 Tank PRO 2020
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

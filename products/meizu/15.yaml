@@ -10,22 +10,19 @@ aliases:
 - meizu/15-lite
 - meizu/15-plus
 models:
-- mark: 1st gen
-  name: 15 (1st gen)
+- name: 15 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Lite
-  name: 15 Lite
+- name: 15 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - meizu/15-lite
-- mark: Plus
-  name: 15 Plus
+- name: 15 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

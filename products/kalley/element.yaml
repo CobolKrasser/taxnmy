@@ -17,24 +17,21 @@ aliases:
 - kalley/element-pro
 - kalley/element-pro-2
 models:
-- mark: '4'
-  name: Element 4
+- name: Element 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kalley/element-4
-- mark: 4 Plus
-  name: Element 4 Plus
+- name: Element 4 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kalley/element-4-plus
-- mark: 5 Plus
-  name: Element 5 Plus
+- name: Element 5 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -42,40 +39,35 @@ models:
   aliases:
   - kalley/element-5-plus
   - kalley/element-5
-- mark: MAX
-  name: ELEMENT MAX
+- name: ELEMENT MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kalley/element-max
-- mark: Play
-  name: Element Play
+- name: Element Play
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kalley/element-play
-- mark: PLUS
-  name: ELEMENT PLUS
+- name: ELEMENT PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kalley/element-plus
-- mark: PRO
-  name: ELEMENT_PRO
+- name: ELEMENT_PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kalley/element-pro
-- mark: PRO_2
-  name: ELEMENT_PRO_2
+- name: ELEMENT_PRO_2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

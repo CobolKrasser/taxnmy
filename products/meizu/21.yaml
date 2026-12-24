@@ -10,22 +10,19 @@ aliases:
 - meizu/21-note
 - meizu/21-pro
 models:
-- mark: 1st gen
-  name: 21 (1st gen)
+- name: 21 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Note
-  name: 21 Note
+- name: 21 Note
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - meizu/21-note
-- mark: PRO
-  name: 21 PRO
+- name: 21 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

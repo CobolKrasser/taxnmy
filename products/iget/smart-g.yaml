@@ -13,40 +13,35 @@ aliases:
 - iget/smart-g81
 - iget/smart-g81h
 models:
-- mark: G101
-  name: SMART_G101
+- name: SMART_G101
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-g101
-- mark: G102
-  name: SMART_G102
+- name: SMART_G102
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-g102
-- mark: G71
-  name: SMART_G71
+- name: SMART_G71
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-g71
-- mark: G81
-  name: SMART_G81
+- name: SMART_G81
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-g81
-- mark: G81H
-  name: SMART_G81H
+- name: SMART_G81H
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

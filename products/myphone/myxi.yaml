@@ -12,32 +12,28 @@ aliases:
 - myphone/myxi1-pro
 - myphone/myxi3
 models:
-- mark: myXI1
-  name: myXI1
+- name: myXI1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/myxi1
-- mark: myXI1 Plus
-  name: myXI1 Plus
+- name: myXI1 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/myxi1-plus
-- mark: myXI1 Pro
-  name: myXI1 Pro
+- name: myXI1 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - myphone/myxi1-pro
-- mark: myXI3
-  name: myXI3
+- name: myXI3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

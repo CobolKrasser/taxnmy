@@ -10,16 +10,14 @@ aliases:
 - panasonic/tab-a05-ba1
 - panasonic/tab-a05-sa2
 models:
-- mark: A05-BA1
-  name: TAB-A05-BA1
+- name: TAB-A05-BA1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - panasonic/tab-a05-ba1
-- mark: A05-SA2
-  name: TAB-A05-SA2
+- name: TAB-A05-SA2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

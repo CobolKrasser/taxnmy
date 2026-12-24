@@ -13,40 +13,35 @@ aliases:
 - logicom/id-bot-56
 - logicom/idbot53plus
 models:
-- mark: '53'
-  name: ID bot 53
+- name: ID bot 53
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - logicom/id-bot-53
-- mark: '553'
-  name: ID bot 553
+- name: ID bot 553
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - logicom/id-bot-553
-- mark: 553+
-  name: ID bot 553+
+- name: ID bot 553+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - logicom/id-bot-553-plus
-- mark: '56'
-  name: ID bot 56
+- name: ID bot 56
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - logicom/id-bot-56
-- mark: IDbot53plus
-  name: IDbot53plus
+- name: IDbot53plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

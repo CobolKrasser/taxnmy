@@ -11,24 +11,21 @@ aliases:
 - ace-france/urban-2
 - ace-france/urban-3
 models:
-- mark: '1'
-  name: URBAN 1
+- name: URBAN 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ace-france/urban-1
-- mark: '2'
-  name: URBAN 2
+- name: URBAN 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ace-france/urban-2
-- mark: '3'
-  name: URBAN 3
+- name: URBAN 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

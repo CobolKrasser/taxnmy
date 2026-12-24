@@ -11,30 +11,26 @@ aliases:
 - spc/lightyear-pro-2
 - spc/lightyear2-4g
 models:
-- mark: 1st gen
-  name: LIGHTYEAR (1st gen)
+- name: LIGHTYEAR (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: LIGHTYEAR-2
+- name: LIGHTYEAR-2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/lightyear-2
-- mark: PRO-2
-  name: LIGHTYEAR-PRO-2
+- name: LIGHTYEAR-PRO-2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/lightyear-pro-2
-- mark: LIGHTYEAR2-4G
-  name: LIGHTYEAR2-4G
+- name: LIGHTYEAR2-4G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

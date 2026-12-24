@@ -11,16 +11,14 @@ aliases:
 - bitmain/antminer-s1
 - bitmain/antminer-s3
 models:
-- mark: S1
-  name: Antminer S1
+- name: Antminer S1
   source: https://openwrt.org/toh/bitmain/s1
   versions:
     assumed: true
     listed: https://openwrt.org/toh/bitmain/s1
   aliases:
   - bitmain/antminer-s1
-- mark: S3
-  name: Antminer S3
+- name: Antminer S3
   source: https://openwrt.org/toh/bitmain/s3
   versions:
     assumed: true

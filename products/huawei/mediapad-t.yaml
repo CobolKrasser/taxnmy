@@ -14,48 +14,42 @@ aliases:
 - huawei/mediapad-t3-7
 - huawei/mediapad-t5
 models:
-- mark: T2 10.0 Pro
-  name: MediaPad T2 10.0 Pro
+- name: MediaPad T2 10.0 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-t2-10-0-pro
-- mark: T2 7.0
-  name: MediaPad T2 7.0
+- name: MediaPad T2 7.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-t2-7-0
-- mark: T2 8.0 Pro
-  name: MediaPad T2 8.0 Pro
+- name: MediaPad T2 8.0 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-t2-8-0-pro
-- mark: T3 10
-  name: MediaPad T3 10
+- name: MediaPad T3 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-t3-10
-- mark: T3 7
-  name: MediaPad T3 7
+- name: MediaPad T3 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-t3-7
-- mark: T5
-  name: MediaPad T5
+- name: MediaPad T5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

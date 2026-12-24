@@ -16,14 +16,12 @@ aliases:
 - doogee/v-max-s
 - doogee/v-max-2-pro
 models:
-- mark: 1st gen
-  name: V MAX (1st gen)
+- name: V MAX (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: V Max 2
+- name: V Max 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -31,48 +29,42 @@ models:
   aliases:
   - doogee/v-max-2
   - doogee/v-max-2-pro
-- mark: LR
-  name: V Max LR
+- name: V Max LR
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/v-max-lr
-- mark: Play
-  name: V Max Play
+- name: V Max Play
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/v-max-play
-- mark: Play Pro
-  name: V Max Play Pro
+- name: V Max Play Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/v-max-play-pro
-- mark: Plus
-  name: V Max Plus
+- name: V Max Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/v-max-plus
-- mark: Pro
-  name: V Max Pro
+- name: V Max Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/v-max-pro
-- mark: S
-  name: V Max S
+- name: V Max S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

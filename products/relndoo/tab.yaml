@@ -21,32 +21,28 @@ aliases:
 - relndoo/tab10-row
 - relndoo/tab10-us
 models:
-- mark: TAB10_O
-  name: TAB10_O
+- name: TAB10_O
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - relndoo/tab10-o
-- mark: TAB10-Pro
-  name: TAB10-Pro
+- name: TAB10-Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - relndoo/tab10-pro
-- mark: TAB10_U
-  name: TAB10_U
+- name: TAB10_U
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - relndoo/tab10-u
-- mark: TAB9-E
-  name: TAB9-E
+- name: TAB9-E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -54,8 +50,7 @@ models:
   aliases:
   - relndoo/tab9-e
   - relndoo/tab9-e-eea
-- mark: TAB9-M
-  name: TAB9-M
+- name: TAB9-M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -63,8 +58,7 @@ models:
   aliases:
   - relndoo/tab9-m
   - relndoo/tab9-m-us
-- mark: TAB10
-  name: TAB10
+- name: TAB10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -13,40 +13,35 @@ aliases:
 - lesia/bright-6
 - lesia/bright-9
 models:
-- mark: '18'
-  name: BRIGHT_18
+- name: BRIGHT_18
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lesia/bright-18
-- mark: '20'
-  name: BRIGHT_20
+- name: BRIGHT_20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lesia/bright-20
-- mark: '3'
-  name: BRIGHT_3
+- name: BRIGHT_3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lesia/bright-3
-- mark: '6'
-  name: BRIGHT_6
+- name: BRIGHT_6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lesia/bright-6
-- mark: '9'
-  name: BRIGHT_9
+- name: BRIGHT_9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

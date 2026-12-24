@@ -13,14 +13,12 @@ aliases:
 - huawei/p-smart-pro
 - huawei/p-smart-z
 models:
-- mark: (2017)
-  name: P Smart (2017)
+- name: P Smart (2017)
   source: https://wiki.lineageos.org/devices/figo/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/figo/
-- mark: '2019'
-  name: P smart 2019
+- name: P smart 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -30,32 +28,28 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p_smart_2019&resultsPerPage=1
   aliases:
   - huawei/p-smart-2019
-- mark: '2020'
-  name: P smart 2020
+- name: P smart 2020
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p-smart-2020
-- mark: + 2019
-  name: P smart+ 2019
+- name: P smart+ 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p-smart-plus-2019
-- mark: Pro
-  name: P smart Pro
+- name: P smart Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p-smart-pro
-- mark: Z
-  name: P smart Z
+- name: P smart Z
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

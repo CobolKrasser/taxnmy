@@ -14,32 +14,28 @@ aliases:
 - mobiistar/zumbo-s-2017
 - mobiistar/lai-zumbo-s-2017-lite
 models:
-- mark: YUNA 1
-  name: LAI YUNA 1
+- name: LAI YUNA 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobiistar/lai-yuna-1
-- mark: Z2
-  name: LAI Z2
+- name: LAI Z2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobiistar/lai-z2
-- mark: Zoro 3
-  name: LAI Zoro 3
+- name: LAI Zoro 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobiistar/lai-zoro-3
-- mark: Zumbo S 2017
-  name: LAI Zumbo S 2017
+- name: LAI Zumbo S 2017
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -47,8 +43,7 @@ models:
   aliases:
   - mobiistar/lai-zumbo-s-2017
   - mobiistar/zumbo-s-2017
-- mark: Zumbo S 2017 Lite
-  name: LAI Zumbo S 2017 Lite
+- name: LAI Zumbo S 2017 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

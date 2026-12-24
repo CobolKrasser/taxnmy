@@ -29,14 +29,12 @@ aliases:
 - teclast/m40plus-e-eea
 - teclast/m40plus-e-row
 models:
-- mark: 1st gen
-  name: M40 (1st gen)
+- name: M40 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Pro
-  name: M40 Pro
+- name: M40 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -49,8 +47,7 @@ models:
   - teclast/m40pro-eea
   - teclast/m40pro-row
   - teclast/m40pro-rus
-- mark: M40Air
-  name: M40Air
+- name: M40Air
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -60,8 +57,7 @@ models:
   - teclast/m40air-eea
   - teclast/m40air-kr
   - teclast/m40air-row
-- mark: M40Plus
-  name: M40Plus
+- name: M40Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -72,8 +68,7 @@ models:
   - teclast/m40-plus-row
   - teclast/m40plus-eea
   - teclast/m40plus-row
-- mark: M40Plus_E
-  name: M40Plus_E
+- name: M40Plus_E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

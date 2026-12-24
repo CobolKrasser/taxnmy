@@ -11,22 +11,19 @@ aliases:
 - dell/streak-7
 - dell/streak7
 models:
-- mark: 1st gen
-  name: Streak (1st gen)
+- name: Streak (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: 10 Pro
-  name: Streak 10 Pro
+- name: Streak 10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - dell/streak-10-pro
-- mark: '7'
-  name: Streak 7
+- name: Streak 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

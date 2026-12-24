@@ -24,14 +24,12 @@ aliases:
 - xiaomi/redmi-4-x
 - redmi/redmi-4-x
 models:
-- mark: 1st gen
-  name: 4 (1st gen)
+- name: 4 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Pro
-  name: 4 Pro
+- name: 4 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -40,8 +38,7 @@ models:
   - redmi/4-pro
   - xiaomi/redmi-4-pro
   - redmi/redmi-4-pro
-- mark: 4A
-  name: 4A
+- name: 4A
   source: https://wiki.lineageos.org/devices/Mi8917/
   versions:
     assumed: true
@@ -53,8 +50,7 @@ models:
   - redmi/4a
   - xiaomi/redmi-4a
   - redmi/redmi-4a
-- mark: 4X
-  name: 4X
+- name: 4X
   source: https://wiki.lineageos.org/devices/Mi8937/variant4/
   versions:
     assumed: true

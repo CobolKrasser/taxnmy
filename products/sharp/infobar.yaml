@@ -10,16 +10,14 @@ aliases:
 - sharp/infobar-a01
 - sharp/infobar-c01
 models:
-- mark: A01
-  name: INFOBAR A01
+- name: INFOBAR A01
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/infobar-a01
-- mark: C01
-  name: INFOBAR C01
+- name: INFOBAR C01
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -10,22 +10,19 @@ aliases:
 - tuya/sdm01v1-5
 - tuya/sdm01v1-gt
 models:
-- mark: 1st gen
-  name: SDM01 (1st gen)
+- name: SDM01 (1st gen)
   source: https://www.zigbee2mqtt.io/devices/SDM01.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/SDM01.html
-- mark: SDM01V1.5
-  name: SDM01V1.5
+- name: SDM01V1.5
   source: https://www.zigbee2mqtt.io/devices/SDM01V1.5.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/SDM01V1.5.html
   aliases:
   - tuya/sdm01v1-5
-- mark: SDM01V1-GT
-  name: SDM01V1-GT
+- name: SDM01V1-GT
   source: https://www.zigbee2mqtt.io/devices/SDM01V1-GT.html
   versions:
     assumed: true

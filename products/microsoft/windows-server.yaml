@@ -38,8 +38,7 @@ aliases:
 - microsoft/windows-server-2025
 - microsoft/windows-server-2025-server-core-installation
 models:
-- mark: '2003'
-  name: Windows Server 2003
+- name: Windows Server 2003
   source: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2003-
   versions:
     source: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2003-
@@ -50,8 +49,7 @@ models:
   - microsoft/windows-server-2003
   - microsoft/windows-server-x64-edition-service-pack-2
   - microsoft/windows-server-with-sp2-for-itanium-based-systems
-- mark: '2008'
-  name: Windows Server 2008
+- name: Windows Server 2008
   source: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2008
   versions:
     source: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2008
@@ -68,8 +66,7 @@ models:
   - microsoft/windows-server-for-itanium-based-systems-service-pack-2
   - microsoft/windows-server-2008-service-pack-2
   - microsoft/windows-server-2008-service-pack-2-server-core-installation
-- mark: 2008 R2
-  name: Windows Server 2008 R2
+- name: Windows Server 2008 R2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2008-r2
@@ -82,8 +79,7 @@ models:
   - microsoft/microsoft-windows-server-r2-sp1
   - microsoft/windows-server-2008-r2-service-pack-1
   - microsoft/windows-server-2008-r2-service-pack-1-server-core-installation
-- mark: '2012'
-  name: Windows Server 2012
+- name: Windows Server 2012
   source: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2012
   versions:
     source: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2012
@@ -93,8 +89,7 @@ models:
   aliases:
   - microsoft/windows-server-2012
   - microsoft/windows-server-2012-server-core-installation
-- mark: 2012 R2
-  name: Windows Server 2012 R2
+- name: Windows Server 2012 R2
   source: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2012-r2
   versions:
     source: https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2012-r2
@@ -104,8 +99,7 @@ models:
   aliases:
   - microsoft/windows-server-2012-r2
   - microsoft/windows-server-2012-r2-server-core-installation
-- mark: '2016'
-  name: Windows Server 2016
+- name: Windows Server 2016
   source: https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info
   versions:
     source: https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info
@@ -115,8 +109,7 @@ models:
   aliases:
   - microsoft/windows-server-2016
   - microsoft/windows-server-2016-server-core-installation
-- mark: '2019'
-  name: Windows Server 2019
+- name: Windows Server 2019
   source: https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info
   versions:
     source: https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info
@@ -126,8 +119,7 @@ models:
   aliases:
   - microsoft/windows-server-2019
   - microsoft/windows-server-2019-server-core-installation
-- mark: '2022'
-  name: Windows Server 2022
+- name: Windows Server 2022
   source: https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info
   versions:
     source: https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info
@@ -137,8 +129,7 @@ models:
   aliases:
   - microsoft/windows-server-2022
   - microsoft/windows-server-2022-23h2-edition-server-core-installation
-- mark: '2025'
-  name: Windows Server 2025
+- name: Windows Server 2025
   source: https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info
   versions:
     source: https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info

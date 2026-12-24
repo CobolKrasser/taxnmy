@@ -11,8 +11,7 @@ aliases:
 - yezz/epic-3-max
 - yezz/epic-t
 models:
-- mark: MAX
-  name: EPIC_MAX
+- name: EPIC_MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -20,8 +19,7 @@ models:
   aliases:
   - yezz/epic-max
   - yezz/epic-3-max
-- mark: T
-  name: EPIC_T
+- name: EPIC_T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

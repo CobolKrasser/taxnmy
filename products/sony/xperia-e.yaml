@@ -13,46 +13,40 @@ aliases:
 - sony/xperia-e4g
 - sony/xperia-e5
 models:
-- mark: 1st gen
-  name: Xperia E (1st gen)
+- name: Xperia E (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: E1
-  name: Xperia E1
+- name: Xperia E1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-e1
-- mark: E3
-  name: Xperia E3
+- name: Xperia E3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-e3
-- mark: E4
-  name: Xperia E4
+- name: Xperia E4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-e4
-- mark: E4g
-  name: Xperia E4g
+- name: Xperia E4g
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-e4g
-- mark: E5
-  name: Xperia E5
+- name: Xperia E5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

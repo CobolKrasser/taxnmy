@@ -18,76 +18,66 @@ aliases:
 - motorola/one-fusion-plus
 - motorola/one-fusion-plus-india
 models:
-- mark: 1st gen
-  name: one (1st gen)
+- name: one (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: action
-  name: one action
+- name: one action
   source: https://wiki.lineageos.org/devices/troika/
   versions:
     source: https://wiki.lineageos.org/devices/troika/
   aliases:
   - motorola/one-action
-- mark: hyper
-  name: one hyper
+- name: one hyper
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/one-hyper
-- mark: macro
-  name: one macro
+- name: one macro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/one-macro
-- mark: power
-  name: one power
+- name: one power
   source: https://wiki.lineageos.org/devices/chef/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/chef/
   aliases:
   - motorola/one-power
-- mark: vision
-  name: one vision
+- name: one vision
   source: https://wiki.lineageos.org/devices/kane/
   versions:
     source: https://wiki.lineageos.org/devices/kane/variant1/
   aliases:
   - motorola/one-vision
-- mark: vision plus
-  name: one vision plus
+- name: one vision plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/one-vision-plus
-- mark: zoom
-  name: one zoom
+- name: one zoom
   source: https://wiki.lineageos.org/devices/parker/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/parker/
   aliases:
   - motorola/one-zoom
-- mark: fusion
-  name: one fusion
+- name: one fusion
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/one-fusion
-- mark: fusion+
-  name: one fusion+
+- name: one fusion+
   source: https://wiki.lineageos.org/devices/liber/
   versions:
     assumed: true

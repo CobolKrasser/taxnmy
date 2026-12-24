@@ -14,16 +14,14 @@ aliases:
 - acer/aspire-a515-53
 - acer/aspire-a515-53g
 models:
-- mark: A3
-  name: Aspire A3
+- name: Aspire A3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/aspire-a3
-- mark: A315-55
-  name: Aspire A315-55
+- name: Aspire A315-55
   source: https://fwupd.org/lvfs/devices/com.Acer.Happy_WC.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.Acer.Happy_WC.firmware
@@ -33,8 +31,7 @@ models:
   aliases:
   - acer/aspire-a315-55
   - acer/aspire-a315-55g
-- mark: A515-53
-  name: Aspire A515-53
+- name: Aspire A515-53
   source: https://fwupd.org/lvfs/devices/com.Acer.Pikachu_WL.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.Acer.Pikachu_WL.firmware

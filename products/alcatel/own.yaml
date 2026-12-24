@@ -11,24 +11,21 @@ aliases:
 - alcatel/own-s4025
 - alcatel/own-s5010
 models:
-- mark: S4010
-  name: OWN S4010
+- name: OWN S4010
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/own-s4010
-- mark: S4025
-  name: OWN_S4025
+- name: OWN_S4025
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/own-s4025
-- mark: S5010
-  name: OWN S5010
+- name: OWN S5010
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

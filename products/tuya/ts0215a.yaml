@@ -11,16 +11,14 @@ aliases:
 - tuya/ts0215a-remote
 - tuya/ts0215a-sos
 models:
-- mark: remote
-  name: TS0215A_remote
+- name: TS0215A_remote
   source: https://www.zigbee2mqtt.io/devices/TS0215A_remote.html
   versions:
     assumed: true
     listed: https://www.zigbee2mqtt.io/devices/TS0215A_remote.html
   aliases:
   - tuya/ts0215a-remote
-- mark: sos
-  name: TS0215A_sos
+- name: TS0215A_sos
   source: https://www.zigbee2mqtt.io/devices/TS0215A_sos.html
   versions:
     assumed: true

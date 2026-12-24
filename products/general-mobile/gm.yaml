@@ -39,24 +39,21 @@ aliases:
 - general-mobile/gm8-go
 - general-mobile/gm-26-5g
 models:
-- mark: '20'
-  name: GM 20
+- name: GM 20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-20
-- mark: 20 PRO
-  name: GM 20 PRO
+- name: GM 20 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-20-pro
-- mark: '21'
-  name: GM 21
+- name: GM 21
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -64,120 +61,105 @@ models:
   aliases:
   - general-mobile/gm-21
   - general-mobile/g310
-- mark: 21 Plus
-  name: GM 21 Plus
+- name: GM 21 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-21-plus
-- mark: 21 Pro
-  name: GM 21 Pro
+- name: GM 21 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-21-pro
-- mark: '22'
-  name: GM 22
+- name: GM 22
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-22
-- mark: 22 Plus
-  name: GM 22 Plus
+- name: GM 22 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-22-plus
-- mark: 22 Pro
-  name: GM 22 Pro
+- name: GM 22 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-22-pro
-- mark: 23 Dual
-  name: GM 23 Dual
+- name: GM 23 Dual
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-23-dual
-- mark: 23 SE Dual
-  name: GM 23 SE Dual
+- name: GM 23 SE Dual
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-23-se-dual
-- mark: 23 SE Single
-  name: GM 23 SE Single
+- name: GM 23 SE Single
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-23-se-single
-- mark: 23 Single
-  name: GM 23 Single
+- name: GM 23 Single
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-23-single
-- mark: '24'
-  name: GM 24
+- name: GM 24
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-24
-- mark: 24 Pro
-  name: GM 24 Pro
+- name: GM 24 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-24-pro
-- mark: 6 d
-  name: GM 6 d
+- name: GM 6 d
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-6-d
-- mark: 6 ds
-  name: GM 6 ds
+- name: GM 6 ds
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-6-ds
-- mark: 6 s
-  name: GM 6 s
+- name: GM 6 s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-6-s
-- mark: '8'
-  name: GM 8
+- name: GM 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -186,56 +168,49 @@ models:
   - general-mobile/gm-8
   - general-mobile/gm8
   - general-mobile/gm-8-d
-- mark: 9 Go
-  name: GM 9 Go
+- name: GM 9 Go
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-9-go
-- mark: 9 Plus
-  name: GM 9 Plus
+- name: GM 9 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-9-plus
-- mark: 9 Pro
-  name: GM 9 Pro
+- name: GM 9 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-9-pro
-- mark: Era 50
-  name: GM Era 50
+- name: GM Era 50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm-era-50
-- mark: GM10
-  name: GM10
+- name: GM10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm10
-- mark: GM5 Plus d
-  name: GM5 Plus d
+- name: GM5 Plus d
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm5-plus-d
-- mark: GM5 Plus Turkcell
-  name: GM5 Plus Turkcell
+- name: GM5 Plus Turkcell
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -243,16 +218,14 @@ models:
   aliases:
   - general-mobile/gm5-plus-turkcell
   - general-mobile/gm5-plus
-- mark: GM8 Go
-  name: GM8 Go
+- name: GM8 Go
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - general-mobile/gm8-go
-- mark: 26 5G
-  name: GM 26 5G
+- name: GM 26 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

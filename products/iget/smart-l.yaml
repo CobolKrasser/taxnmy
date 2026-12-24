@@ -21,16 +21,14 @@ aliases:
 - iget/smart-l42
 - iget/smart-l43
 models:
-- mark: L102
-  name: SMART_L102
+- name: SMART_L102
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-l102
-- mark: L103
-  name: SMART_L103
+- name: SMART_L103
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -38,8 +36,7 @@ models:
   aliases:
   - iget/smart-l103
   - iget/smart-l103-eea
-- mark: L104
-  name: SMART_L104
+- name: SMART_L104
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -47,64 +44,56 @@ models:
   aliases:
   - iget/smart-l104
   - iget/smart-l104-eea
-- mark: L11
-  name: SMART_L11
+- name: SMART_L11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-l11
-- mark: L206
-  name: SMART_L206
+- name: SMART_L206
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-l206
-- mark: L20X
-  name: SMART_L20X
+- name: SMART_L20X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-l20x
-- mark: L30
-  name: SMART_L30
+- name: SMART_L30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-l30
-- mark: L31
-  name: SMART_L31
+- name: SMART_L31
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-l31
-- mark: L32
-  name: SMART_L32
+- name: SMART_L32
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-l32
-- mark: L42
-  name: SMART_L42
+- name: SMART_L42
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - iget/smart-l42
-- mark: L43
-  name: SMART_L43
+- name: SMART_L43
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

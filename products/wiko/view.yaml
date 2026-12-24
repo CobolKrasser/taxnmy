@@ -20,102 +20,89 @@ aliases:
 - wiko/view5
 - wiko/view5-plus
 models:
-- mark: 1st gen
-  name: VIEW (1st gen)
+- name: VIEW (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Max
-  name: View Max
+- name: View Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/view-max
-- mark: Prime
-  name: View Prime
+- name: View Prime
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/view-prime
-- mark: XL
-  name: View XL
+- name: View XL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/view-xl
-- mark: View2 Go
-  name: View2 Go
+- name: View2 Go
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/view2-go
-- mark: View2 Plus
-  name: View2 Plus
+- name: View2 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/view2-plus
-- mark: VIEW3
-  name: VIEW3
+- name: VIEW3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/view3
-- mark: View3 Lite
-  name: View3 Lite
+- name: View3 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/view3-lite
-- mark: View3 Pro
-  name: View3 Pro
+- name: View3 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/view3-pro
-- mark: View4
-  name: View4
+- name: View4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/view4
-- mark: View4 Lite
-  name: View4 Lite
+- name: View4 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/view4-lite
-- mark: View5
-  name: View5
+- name: View5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/view5
-- mark: View5 Plus
-  name: View5 Plus
+- name: View5 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

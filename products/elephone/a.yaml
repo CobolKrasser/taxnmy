@@ -16,48 +16,42 @@ aliases:
 - elephone/a5
 - elephone/a7h
 models:
-- mark: A3_Pro
-  name: A3_Pro
+- name: A3_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elephone/a3-pro
-- mark: A4_Pro
-  name: A4_Pro
+- name: A4_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elephone/a4-pro
-- mark: A6_Max
-  name: A6_Max
+- name: A6_Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elephone/a6-max
-- mark: A6_mini
-  name: A6_mini
+- name: A6_mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elephone/a6-mini
-- mark: A2
-  name: A2
+- name: A2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elephone/a2
-- mark: A4
-  name: A4
+- name: A4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -67,16 +61,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:elephone:a4&resultsPerPage=1
   aliases:
   - elephone/a4
-- mark: A5
-  name: A5
+- name: A5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elephone/a5
-- mark: A7H
-  name: A7H
+- name: A7H
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

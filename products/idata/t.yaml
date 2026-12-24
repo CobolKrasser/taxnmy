@@ -17,56 +17,49 @@ aliases:
 - idata/idatat2
 - idata/t5
 models:
-- mark: T1 Pro
-  name: T1 Pro
+- name: T1 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - idata/t1-pro
-- mark: T1S
-  name: T1S
+- name: T1S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - idata/t1s
-- mark: T1UHF
-  name: T1UHF
+- name: T1UHF
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - idata/t1uhf
-- mark: T3 Pro
-  name: T3 Pro
+- name: T3 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - idata/t3-pro
-- mark: T5X
-  name: T5X
+- name: T5X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - idata/t5x
-- mark: T1
-  name: T1
+- name: T1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - idata/t1
-- mark: T2
-  name: T2
+- name: T2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -74,8 +67,7 @@ models:
   aliases:
   - idata/t2
   - idata/idatat2
-- mark: T5
-  name: T5
+- name: T5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

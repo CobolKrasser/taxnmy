@@ -11,14 +11,12 @@ aliases:
 - samsung/galaxy-young2
 - samsung/galaxy-young2-pro
 models:
-- mark: 1st gen
-  name: Galaxy Young (1st gen)
+- name: Galaxy Young (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Galaxy Young 2
+- name: Galaxy Young 2
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -27,8 +25,7 @@ models:
   aliases:
   - samsung/galaxy-young-2
   - samsung/galaxy-young2
-- mark: Young2 Pro
-  name: Galaxy Young2 Pro
+- name: Galaxy Young2 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -12,36 +12,31 @@ aliases:
 - ge-healthcare/signa-hdxx
 - ge-healthcare/signa-vibrant
 models:
-- mark: Hdi
-  name: Signa Hdi
+- name: Signa Hdi
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - ge-healthcare/signa-hdi
-- mark: Hdx
-  name: Signa Hdx
+- name: Signa Hdx
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - ge-healthcare/signa-hdx
-- mark: Hdxt
-  name: Signa Hdxt
+- name: Signa Hdxt
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - ge-healthcare/signa-hdxt
-- mark: HDXx
-  name: Signa HDXx
+- name: Signa HDXx
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - ge-healthcare/signa-hdxx
-- mark: VIBRANT
-  name: Signa VIBRANT
+- name: Signa VIBRANT
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

@@ -14,8 +14,7 @@ aliases:
 - siemens/siplus-net-tim-3v-ie
 - siemens/siplus-net-tim-3v-ie-dnp3
 models:
-- mark: 1st gen
-  name: TIM 3V-IE (1st gen)
+- name: TIM 3V-IE (1st gen)
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -26,8 +25,7 @@ models:
     source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2015/icsa-15-335-03.json
   aliases:
   - siemens/siplus-net-tim-3v-ie
-- mark: Advanced
-  name: TIM 3V-IE Advanced
+- name: TIM 3V-IE Advanced
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -38,8 +36,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:tim_3v-ie_advanced&resultsPerPage=1
   aliases:
   - siemens/tim-3v-ie-advanced
-- mark: DNP3
-  name: TIM 3V-IE DNP3
+- name: TIM 3V-IE DNP3
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

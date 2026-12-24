@@ -18,8 +18,7 @@ aliases:
 - nvidia/shield-tv-2019-pro-tablet
 - nvidia/shield-tv-2015-pro
 models:
-- mark: (2015)
-  name: Shield TV (2015)
+- name: Shield TV (2015)
   source: https://wiki.lineageos.org/devices/foster/variant1/
   versions:
     source: https://wiki.lineageos.org/devices/foster/variant1/
@@ -28,23 +27,20 @@ models:
   - nvidia/shield-tv-2015-2015-pro-2017-2019-pro-android-tv
   - nvidia/shield-tv-2015-2015-pro-2017-2019-pro-tablet
   - nvidia/shield-tv-2015-pro
-- mark: (2017)
-  name: Shield TV (2017)
+- name: Shield TV (2017)
   source: https://wiki.lineageos.org/devices/foster/variant1/
   versions:
     source: https://wiki.lineageos.org/devices/foster/variant1/
   aliases:
   - nvidia/shield-tv-2017
-- mark: (2019)
-  name: Shield TV (2019)
+- name: Shield TV (2019)
   source: https://wiki.lineageos.org/devices/sif/
   versions:
     source: https://wiki.lineageos.org/devices/sif/
   aliases:
   - nvidia/shield-tv-2019
   - nvidia/shield-tv-2019-android-tv
-- mark: 2019 Pro
-  name: Shield TV 2019 Pro
+- name: Shield TV 2019 Pro
   source: https://wiki.lineageos.org/devices/mdarcy/
   versions:
     assumed: true

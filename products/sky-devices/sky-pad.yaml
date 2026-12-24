@@ -16,40 +16,35 @@ aliases:
 - sky-devices/sky-pad8max
 - sky-devices/sky-pad8pro
 models:
-- mark: Max
-  name: SKY_Pad_Max
+- name: SKY_Pad_Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/sky-pad-max
-- mark: PAD10MAX
-  name: SKY PAD10MAX
+- name: SKY PAD10MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/sky-pad10max
-- mark: PAD10MaxB
-  name: SKY_PAD10MaxB
+- name: SKY_PAD10MaxB
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/sky-pad10maxb
-- mark: PAD10MXUSNA
-  name: SKY_PAD10MXUSNA
+- name: SKY_PAD10MXUSNA
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/sky-pad10mxusna
-- mark: PAD10us
-  name: SKY_PAD10us
+- name: SKY_PAD10us
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -57,16 +52,14 @@ models:
   aliases:
   - sky-devices/sky-pad10us
   - sky-devices/sky-pad10
-- mark: PAD8MAX
-  name: SKY_PAD8MAX
+- name: SKY_PAD8MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/sky-pad8max
-- mark: PAD8PRO
-  name: SKY PAD8PRO
+- name: SKY PAD8PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

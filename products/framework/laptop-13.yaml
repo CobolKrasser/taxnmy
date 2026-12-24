@@ -14,8 +14,7 @@ aliases:
 - framework/laptop-13-intel-core-ultra-series-1
 - framework/laptop-13-intel-core-ultra-series-3
 models:
-- mark: AMD Ryzen 7040
-  name: Laptop 13 AMD Ryzen 7040
+- name: Laptop 13 AMD Ryzen 7040
   source: https://fwupd.org/lvfs/devices/work.frame.Laptop.Ryzen7040.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop.Ryzen7040.BIOS.firmware
@@ -24,8 +23,7 @@ models:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop.Ryzen7040.BIOS.firmware
   aliases:
   - framework/laptop-13-amd-ryzen-7040
-- mark: AMD Ryzen AI 300
-  name: Laptop 13 AMD Ryzen AI 300
+- name: Laptop 13 AMD Ryzen AI 300
   source: https://fwupd.org/lvfs/devices/work.frame.Laptop.RyzenAI300.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop.RyzenAI300.BIOS.firmware
@@ -34,8 +32,7 @@ models:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop.RyzenAI300.BIOS.firmware
   aliases:
   - framework/laptop-13-amd-ryzen-ai-300
-- mark: Intel 12th Gen Core
-  name: Laptop 13 Intel 12th Gen Core
+- name: Laptop 13 Intel 12th Gen Core
   source: https://fwupd.org/lvfs/devices/work.frame.Laptop.ADL.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop.ADL.BIOS.firmware
@@ -44,8 +41,7 @@ models:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop.ADL.BIOS.firmware
   aliases:
   - framework/laptop-13-intel-12th-gen-core
-- mark: Intel 13th Gen Core
-  name: Laptop 13 Intel 13th Gen Core
+- name: Laptop 13 Intel 13th Gen Core
   source: https://fwupd.org/lvfs/devices/work.frame.Laptop.RPL.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop.RPL.BIOS.firmware
@@ -54,8 +50,7 @@ models:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop.RPL.BIOS.firmware
   aliases:
   - framework/laptop-13-intel-13th-gen-core
-- mark: Intel Core Ultra Series 1
-  name: Laptop 13 Intel Core Ultra Series 1
+- name: Laptop 13 Intel Core Ultra Series 1
   source: https://fwupd.org/lvfs/devices/work.frame.Laptop.MTL.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop.MTL.BIOS.firmware
@@ -64,8 +59,7 @@ models:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop.MTL.BIOS.firmware
   aliases:
   - framework/laptop-13-intel-core-ultra-series-1
-- mark: Intel Core Ultra Series 3
-  name: Laptop 13 Intel Core Ultra Series 3
+- name: Laptop 13 Intel Core Ultra Series 3
   source: https://fwupd.org/lvfs/devices/work.frame.Laptop.PTL.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/work.frame.Laptop.PTL.BIOS.firmware

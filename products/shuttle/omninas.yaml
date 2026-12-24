@@ -10,15 +10,13 @@ aliases:
 - shuttle/omninas-kd20
 - shuttle/omninas-kd22
 models:
-- mark: KD20
-  name: OMNINAS KD20
+- name: OMNINAS KD20
   source: https://openwrt.org/toh/shuttle/kd20
   versions:
     source: https://openwrt.org/toh/shuttle/kd20
   aliases:
   - shuttle/omninas-kd20
-- mark: KD22
-  name: OMNINAS KD22
+- name: OMNINAS KD22
   source: https://openwrt.org/toh/shuttle/kd22
   versions:
     assumed: true

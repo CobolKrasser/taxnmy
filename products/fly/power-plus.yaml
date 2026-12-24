@@ -13,40 +13,35 @@ aliases:
 - fly/power-plus-fhd
 - fly/power-plus-xxl
 models:
-- mark: '1'
-  name: Power Plus 1
+- name: Power Plus 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fly/power-plus-1
-- mark: '2'
-  name: Power Plus 2
+- name: Power Plus 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fly/power-plus-2
-- mark: '3'
-  name: Power Plus 3
+- name: Power Plus 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fly/power-plus-3
-- mark: FHD
-  name: Power Plus FHD
+- name: Power Plus FHD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fly/power-plus-fhd
-- mark: XXL
-  name: Power Plus XXL
+- name: Power Plus XXL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

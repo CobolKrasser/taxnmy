@@ -12,8 +12,7 @@ aliases:
 - hpe/compute-scale-up-server-3250
 - hpe/compute-scale-up-server-3250-platform
 models:
-- mark: '3200'
-  name: Compute Scale-up Server 3200
+- name: Compute Scale-up Server 3200
   source: https://www.cve.org/CVERecord?id=CVE-2026-76739
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-76739
@@ -21,8 +20,7 @@ models:
   - hpe/compute-scale-up-server-3200
   - hpe/compute-scale-up-server-3200-platform
   - hpe/compute-scale-up-server-3200-server
-- mark: '3250'
-  name: Compute Scale-up Server 3250
+- name: Compute Scale-up Server 3250
   source: https://www.cve.org/CVERecord?id=CVE-2026-76739
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-76739

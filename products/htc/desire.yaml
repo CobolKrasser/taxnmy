@@ -99,8 +99,7 @@ aliases:
 - htc/desire-650-dual-sim
 - htc/desire-21-pro-5g
 models:
-- mark: 1st gen
-  name: Desire (1st gen)
+- name: Desire (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -108,104 +107,91 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:htc:desire
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:htc:desire&resultsPerPage=1
-- mark: 10 compact
-  name: Desire 10 compact
+- name: Desire 10 compact
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-10-compact
-- mark: 10 lifestyle
-  name: Desire 10 lifestyle
+- name: Desire 10 lifestyle
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-10-lifestyle
-- mark: 10 pro
-  name: Desire 10 pro
+- name: Desire 10 pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-10-pro
-- mark: '12'
-  name: Desire 12
+- name: Desire 12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-12
-- mark: 12+
-  name: Desire 12+
+- name: Desire 12+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-12-plus
-- mark: 12s
-  name: Desire 12s
+- name: Desire 12s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-12s
-- mark: 19s
-  name: Desire 19s
+- name: Desire 19s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-19s
-- mark: 20+
-  name: Desire 20+
+- name: Desire 20+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-20-plus
-- mark: 20 Pro
-  name: Desire 20 Pro
+- name: Desire 20 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-20-pro
-- mark: '200'
-  name: Desire 200
+- name: Desire 200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-200
-- mark: '300'
-  name: Desire 300
+- name: Desire 300
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-300
-- mark: '310'
-  name: Desire 310
+- name: Desire 310
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-310
-- mark: '320'
-  name: Desire 320
+- name: Desire 320
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -213,80 +199,70 @@ models:
   aliases:
   - htc/desire-320
   - htc/desire320
-- mark: '500'
-  name: Desire 500
+- name: Desire 500
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-500
-- mark: '501'
-  name: Desire 501
+- name: Desire 501
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-501
-- mark: '5088'
-  name: Desire 5088
+- name: Desire 5088
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-5088
-- mark: '510'
-  name: Desire 510
+- name: Desire 510
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-510
-- mark: '512'
-  name: Desire 512
+- name: Desire 512
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-512
-- mark: '516'
-  name: Desire 516
+- name: Desire 516
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-516
-- mark: '520'
-  name: Desire 520
+- name: Desire 520
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-520
-- mark: '526'
-  name: Desire 526
+- name: Desire 526
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-526
-- mark: 526GPLUS
-  name: Desire 526GPLUS
+- name: Desire 526GPLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-526gplus
-- mark: '600'
-  name: Desire 600
+- name: Desire 600
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -295,8 +271,7 @@ models:
   - htc/desire-600
   - htc/desire-609d
   - htc/desire-600-dual-sim
-- mark: '601'
-  name: Desire 601
+- name: Desire 601
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -304,8 +279,7 @@ models:
   aliases:
   - htc/desire-601
   - htc/0p4e2
-- mark: 606w
-  name: Desire 606w
+- name: Desire 606w
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -313,8 +287,7 @@ models:
   aliases:
   - htc/desire-606w
   - htc/606w
-- mark: 608t
-  name: desire 608t
+- name: desire 608t
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -322,32 +295,28 @@ models:
   aliases:
   - htc/desire-608t
   - htc/608t
-- mark: '610'
-  name: Desire 610
+- name: Desire 610
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-610
-- mark: '612'
-  name: Desire 612
+- name: Desire 612
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-612
-- mark: '620'
-  name: Desire 620
+- name: Desire 620
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-620
-- mark: '626'
-  name: Desire 626
+- name: Desire 626
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -355,8 +324,7 @@ models:
   aliases:
   - htc/desire-626
   - htc/desire626
-- mark: 626s
-  name: Desire 626s
+- name: Desire 626s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -364,16 +332,14 @@ models:
   aliases:
   - htc/desire-626s
   - htc/desire626s
-- mark: '628'
-  name: Desire 628
+- name: Desire 628
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-628
-- mark: '650'
-  name: Desire 650
+- name: Desire 650
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -381,24 +347,21 @@ models:
   aliases:
   - htc/desire-650
   - htc/desire-650-dual-sim
-- mark: '7088'
-  name: Desire 7088
+- name: Desire 7088
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-7088
-- mark: '728'
-  name: Desire 728
+- name: Desire 728
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-728
-- mark: '816'
-  name: Desire 816
+- name: Desire 816
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -407,8 +370,7 @@ models:
   - htc/desire-816
   - htc/desire-816-dual-sim
   - htc/0p9c8
-- mark: '820'
-  name: Desire 820
+- name: Desire 820
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -416,8 +378,7 @@ models:
   aliases:
   - htc/desire-820
   - htc/desire-820-dual-sim
-- mark: 820s
-  name: Desire 820s
+- name: Desire 820s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -425,8 +386,7 @@ models:
   aliases:
   - htc/desire-820s
   - htc/desire-820s-dual-sim
-- mark: '825'
-  name: Desire 825
+- name: Desire 825
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -434,8 +394,7 @@ models:
   aliases:
   - htc/desire-825
   - htc/desire-825-dual-sim
-- mark: '826'
-  name: Desire 826
+- name: Desire 826
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -443,8 +402,7 @@ models:
   aliases:
   - htc/desire-826
   - htc/desire-826-dual-sim
-- mark: '828'
-  name: Desire 828
+- name: Desire 828
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -452,8 +410,7 @@ models:
   aliases:
   - htc/desire-828
   - htc/desire-828-dual-sim
-- mark: '830'
-  name: Desire 830
+- name: Desire 830
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -461,88 +418,77 @@ models:
   aliases:
   - htc/desire-830
   - htc/desire-830-dual-sim
-- mark: C
-  name: Desire C
+- name: Desire C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-c
-- mark: D626w
-  name: Desire D626w
+- name: Desire D626w
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-d626w
-- mark: D820mini
-  name: Desire D820mini
+- name: Desire D820mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-d820mini
-- mark: D826
-  name: Desire D826
+- name: Desire D826
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-d826
-- mark: EYE
-  name: Desire EYE
+- name: Desire EYE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-eye
-- mark: HD
-  name: Desire HD
+- name: Desire HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-hd
-- mark: L by HTC
-  name: Desire L by HTC
+- name: Desire L by HTC
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-l-by-htc
-- mark: P
-  name: Desire P
+- name: Desire P
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-p
-- mark: S
-  name: Desire S
+- name: Desire S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-s
-- mark: SV
-  name: Desire SV
+- name: Desire SV
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-sv
-- mark: V
-  name: Desire V
+- name: Desire V
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -550,128 +496,112 @@ models:
   aliases:
   - htc/desire-v
   - htc/desire-vc
-- mark: X
-  name: Desire X
+- name: Desire X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-x
-- mark: Desire19+
-  name: Desire19+
+- name: Desire19+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire19-plus
-- mark: Desire815G
-  name: Desire815G
+- name: Desire815G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire815g
-- mark: 728G dual sim
-  name: Desire 728G dual sim
+- name: Desire 728G dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-728g-dual-sim
-- mark: 820q dual sim
-  name: Desire 820q dual sim
+- name: Desire 820q dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-820q-dual-sim
-- mark: 626G+ dual sim
-  name: Desire 626G+ dual sim
+- name: Desire 626G+ dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-626g-plus-dual-sim
-- mark: 620G dual sim
-  name: Desire 620G dual sim
+- name: Desire 620G dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-620g-dual-sim
-- mark: 628 dual sim
-  name: Desire 628 dual sim
+- name: Desire 628 dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-628-dual-sim
-- mark: 601 dual sim
-  name: Desire 601 dual sim
+- name: Desire 601 dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-601-dual-sim
-- mark: 820G PLUS dual sim
-  name: Desire 820G PLUS dual sim
+- name: Desire 820G PLUS dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-820g-plus-dual-sim
-- mark: 526G+ dual sim
-  name: Desire 526G+ dual sim
+- name: Desire 526G+ dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-526g-plus-dual-sim
-- mark: 600c Dual SIM
-  name: Desire 600c Dual SIM
+- name: Desire 600c Dual SIM
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-600c-dual-sim
-- mark: X dual sim
-  name: Desire X dual sim
+- name: Desire X dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-x-dual-sim
-- mark: 501 dual sim
-  name: Desire 501 dual sim
+- name: Desire 501 dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-501-dual-sim
-- mark: 516 dual sim
-  name: Desire 516 dual sim
+- name: Desire 516 dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-516-dual-sim
-- mark: 816G dual
-  name: Desire 816G dual
+- name: Desire 816G dual
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -679,24 +609,21 @@ models:
   aliases:
   - htc/desire-816g-dual
   - htc/desire-816g-dual-sim
-- mark: XC dual sim
-  name: Desire XC dual sim
+- name: Desire XC dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-xc-dual-sim
-- mark: 620 dual sim
-  name: Desire 620 dual sim
+- name: Desire 620 dual sim
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/desire-620-dual-sim
-- mark: 21 Pro 5G
-  name: Desire 21 Pro 5G
+- name: Desire 21 Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

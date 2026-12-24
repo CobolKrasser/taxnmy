@@ -26,8 +26,7 @@ aliases:
 - huawei/honor-20s
 - honor/honor-20s
 models:
-- mark: 1st gen
-  name: 20 (1st gen)
+- name: 20 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -41,8 +40,7 @@ models:
   - honor/20-pro
   - huawei/honor-20-pro
   - honor/honor-20-pro
-- mark: LITE
-  name: 20 LITE
+- name: 20 LITE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -54,8 +52,7 @@ models:
   - honor/20i
   - huawei/honor-20i
   - honor/honor-20i
-- mark: 20e
-  name: 20e
+- name: 20e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -64,8 +61,7 @@ models:
   - honor/20e
   - huawei/honor-20e
   - honor/honor-20e
-- mark: 20S
-  name: 20S
+- name: 20S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

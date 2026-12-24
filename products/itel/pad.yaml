@@ -14,8 +14,7 @@ aliases:
 - itel/pad1
 - itel/pad2-mini
 models:
-- mark: 1 mini
-  name: Pad 1 mini
+- name: Pad 1 mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -23,32 +22,28 @@ models:
   aliases:
   - itel/pad-1-mini
   - itel/ikp-31
-- mark: '2'
-  name: Pad-2
+- name: Pad-2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/pad-2
-- mark: 2-Pro
-  name: Pad-2-Pro
+- name: Pad-2-Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/pad-2-pro
-- mark: Pad1
-  name: Pad1
+- name: Pad1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/pad1
-- mark: Pad2 mini
-  name: Pad2 mini
+- name: Pad2 mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

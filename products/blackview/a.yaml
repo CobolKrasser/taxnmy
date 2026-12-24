@@ -41,56 +41,49 @@ aliases:
 - blackview/a95
 - blackview/a96
 models:
-- mark: A20 Pro
-  name: A20 Pro
+- name: A20 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a20-pro
-- mark: A200 Pro
-  name: A200 Pro
+- name: A200 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a200-pro
-- mark: A52 Pro
-  name: A52 Pro
+- name: A52 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a52-pro
-- mark: A53 Pro
-  name: A53 Pro
+- name: A53 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a53-pro
-- mark: A55 Pro
-  name: A55 Pro
+- name: A55 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a55-pro
-- mark: A60 Plus
-  name: A60 Plus
+- name: A60 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a60-plus
-- mark: A60 Pro
-  name: A60 Pro
+- name: A60 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -98,88 +91,77 @@ models:
   aliases:
   - blackview/a60-pro
   - blackview/a60pro
-- mark: A70 Pro
-  name: A70 Pro
+- name: A70 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a70-pro
-- mark: A7PRO
-  name: A7PRO
+- name: A7PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a7pro
-- mark: A8 MAX
-  name: A8 MAX
+- name: A8 MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a8-max
-- mark: A80Plus
-  name: A80Plus
+- name: A80Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a80plus
-- mark: A80Pro
-  name: A80Pro
+- name: A80Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a80pro
-- mark: A80S
-  name: A80S
+- name: A80S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a80s
-- mark: A9 Pro
-  name: A9 Pro
+- name: A9 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a9-pro
-- mark: A10
-  name: A10
+- name: A10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a10
-- mark: A100
-  name: A100
+- name: A100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a100
-- mark: A20
-  name: A20
+- name: A20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a20
-- mark: A30
-  name: A30
+- name: A30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -187,104 +169,91 @@ models:
   aliases:
   - blackview/a30
   - blackview/a30-ru
-- mark: A5
-  name: A5
+- name: A5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a5
-- mark: A50
-  name: A50
+- name: A50
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a50
-- mark: A52
-  name: A52
+- name: A52
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a52
-- mark: A53
-  name: A53
+- name: A53
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a53
-- mark: A55
-  name: A55
+- name: A55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a55
-- mark: A60
-  name: A60
+- name: A60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a60
-- mark: A7
-  name: A7
+- name: A7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a7
-- mark: A70
-  name: A70
+- name: A70
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a70
-- mark: A80
-  name: A80
+- name: A80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a80
-- mark: A85
-  name: A85
+- name: A85
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a85
-- mark: A90
-  name: A90
+- name: A90
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a90
-- mark: A95
-  name: A95
+- name: A95
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/a95
-- mark: A96
-  name: A96
+- name: A96
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -15,16 +15,14 @@ aliases:
 - invens/note-18p
 - invens/note-18p-ru
 models:
-- mark: 12P
-  name: NOTE_12P
+- name: NOTE_12P
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - invens/note-12p
-- mark: 15P
-  name: NOTE_15P
+- name: NOTE_15P
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -32,24 +30,21 @@ models:
   aliases:
   - invens/note-15p
   - invens/note-15p-eea
-- mark: 18_GO
-  name: NOTE_18_GO
+- name: NOTE_18_GO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - invens/note-18-go
-- mark: 18_ROW_GO
-  name: NOTE_18_ROW_GO
+- name: NOTE_18_ROW_GO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - invens/note-18-row-go
-- mark: 18P
-  name: NOTE_18P
+- name: NOTE_18P
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

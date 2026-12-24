@@ -17,78 +17,68 @@ aliases:
 - huawei/mediapad-youth
 - huawei/mediapad7
 models:
-- mark: 1st gen
-  name: MediaPad (1st gen)
+- name: MediaPad (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: 10 Link+
-  name: MediaPad 10 Link+
+- name: MediaPad 10 Link+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-10-link-plus
-- mark: 7 Lite
-  name: MediaPad 7 Lite
+- name: MediaPad 7 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-7-lite
-- mark: 7 Lite Quad
-  name: MediaPad 7 Lite Quad
+- name: MediaPad 7 Lite Quad
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-7-lite-quad
-- mark: 7 Vogue
-  name: MediaPad 7 Vogue
+- name: MediaPad 7 Vogue
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-7-vogue
-- mark: 7 Youth2
-  name: MediaPad 7 Youth2
+- name: MediaPad 7 Youth2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-7-youth2
-- mark: Vogue
-  name: MediaPad Vogue
+- name: MediaPad Vogue
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-vogue
-- mark: X1 7.0
-  name: MediaPad X1 7.0
+- name: MediaPad X1 7.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-x1-7-0
-- mark: Youth
-  name: MediaPad Youth
+- name: MediaPad Youth
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/mediapad-youth
-- mark: MediaPad7
-  name: MediaPad7
+- name: MediaPad7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

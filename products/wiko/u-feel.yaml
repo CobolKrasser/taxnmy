@@ -12,38 +12,33 @@ aliases:
 - wiko/u-feel-lite
 - wiko/u-feel-prime
 models:
-- mark: 1st gen
-  name: U FEEL (1st gen)
+- name: U FEEL (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: FAB
-  name: U FEEL FAB
+- name: U FEEL FAB
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/u-feel-fab
-- mark: GO
-  name: U FEEL GO
+- name: U FEEL GO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/u-feel-go
-- mark: LITE
-  name: U FEEL LITE
+- name: U FEEL LITE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/u-feel-lite
-- mark: PRIME
-  name: U FEEL PRIME
+- name: U FEEL PRIME
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -14,8 +14,7 @@ aliases:
 - hisense/sero-8-pro
 - hisense/sero7-le
 models:
-- mark: '7'
-  name: Sero 7
+- name: Sero 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -23,8 +22,7 @@ models:
   aliases:
   - hisense/sero-7
   - hisense/sero7
-- mark: '8'
-  name: Sero 8
+- name: Sero 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -32,16 +30,14 @@ models:
   aliases:
   - hisense/sero-8
   - hisense/sero8
-- mark: 8 pro
-  name: Sero 8 pro
+- name: Sero 8 pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hisense/sero-8-pro
-- mark: Sero7 LE
-  name: Sero7 LE
+- name: Sero7 LE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

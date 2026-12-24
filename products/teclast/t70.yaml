@@ -16,14 +16,12 @@ aliases:
 - teclast/t70pro
 - teclast/t70pro-row
 models:
-- mark: 1st gen
-  name: T70 (1st gen)
+- name: T70 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: T70Max
-  name: T70Max
+- name: T70Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -33,8 +31,7 @@ models:
   - teclast/t70max-eea
   - teclast/t70max-row
   - teclast/t70max-us
-- mark: T70Pro
-  name: T70Pro
+- name: T70Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

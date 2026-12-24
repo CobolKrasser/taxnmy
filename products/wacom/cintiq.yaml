@@ -14,8 +14,7 @@ aliases:
 - wacom/cintiq-24-touch
 - wacom-technology/cintiq-24-touch
 models:
-- mark: 16 Third Generation
-  name: Cintiq 16 Third Generation
+- name: Cintiq 16 Third Generation
   source: https://fwupd.org/lvfs/devices/com.wacom.DTK168.main.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.wacom.DTK168.main.firmware
@@ -25,8 +24,7 @@ models:
   aliases:
   - wacom/cintiq-16-third-generation
   - wacom-technology/cintiq-16-third-generation
-- mark: '24'
-  name: Cintiq 24
+- name: Cintiq 24
   source: https://fwupd.org/lvfs/devices/com.wacom.DTK246.main.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.wacom.DTK246.main.firmware
@@ -36,8 +34,7 @@ models:
   aliases:
   - wacom/cintiq-24
   - wacom-technology/cintiq-24
-- mark: 24 Touch
-  name: Cintiq 24 Touch
+- name: Cintiq 24 Touch
   source: https://fwupd.org/lvfs/devices/com.wacom.DTH246.main.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.wacom.DTH246.main.firmware

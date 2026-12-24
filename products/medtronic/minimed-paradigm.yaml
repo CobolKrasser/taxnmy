@@ -9,15 +9,13 @@ aliases:
 - medtronic/minimed-paradigm-511-pump
 - medtronic/minimed-paradigm-712e-pump
 models:
-- mark: 511 pump
-  name: MiniMed Paradigm 511 pump
+- name: MiniMed Paradigm 511 pump
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - medtronic/minimed-paradigm-511-pump
-- mark: 712E pump
-  name: MiniMed Paradigm 712E pump
+- name: MiniMed Paradigm 712E pump
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

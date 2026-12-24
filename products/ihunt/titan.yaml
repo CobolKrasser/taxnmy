@@ -16,24 +16,21 @@ aliases:
 - ihunt/titan-x
 - ihunt/titan-x-eea
 models:
-- mark: P10000 Pro
-  name: Titan P10000 Pro
+- name: Titan P10000 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/titan-p10000-pro
-- mark: P11000 PRO
-  name: TITAN P11000 PRO
+- name: TITAN P11000 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/titan-p11000-pro
-- mark: P4000_Pro_2021
-  name: Titan_P4000_Pro_2021
+- name: Titan_P4000_Pro_2021
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -41,24 +38,21 @@ models:
   aliases:
   - ihunt/titan-p4000-pro-2021
   - ihunt/titan-p4000-pro-2021-eea
-- mark: P6000_PRO
-  name: Titan_P6000_PRO
+- name: Titan_P6000_PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/titan-p6000-pro
-- mark: P8000 PRO 2021
-  name: Titan P8000 PRO 2021
+- name: Titan P8000 PRO 2021
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ihunt/titan-p8000-pro-2021
-- mark: X
-  name: Titan_X
+- name: Titan_X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

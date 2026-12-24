@@ -11,30 +11,26 @@ aliases:
 - acer/liquid-jade-s
 - acer/liquid-jade-z
 models:
-- mark: 1st gen
-  name: Liquid Jade (1st gen)
+- name: Liquid Jade (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Liquid Jade 2
+- name: Liquid Jade 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/liquid-jade-2
-- mark: S
-  name: Liquid Jade S
+- name: Liquid Jade S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - acer/liquid-jade-s
-- mark: Z
-  name: Liquid Jade Z
+- name: Liquid Jade Z
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

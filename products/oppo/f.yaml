@@ -20,8 +20,7 @@ aliases:
 - oppo/f27-pro-plus-5g
 - oppo/f29-5g
 models:
-- mark: F11
-  name: F11
+- name: F11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -32,8 +31,7 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:oppo:oppo_f11_pro
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:oppo:oppo_f11_pro&resultsPerPage=1
-- mark: F17 Pro
-  name: F17 Pro
+- name: F17 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -43,16 +41,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:oppo:f17_pro&resultsPerPage=1
   aliases:
   - oppo/f17-pro
-- mark: F19 Pro
-  name: F19 Pro
+- name: F19 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/f19-pro
-- mark: F1f
-  name: F1f
+- name: F1f
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -62,32 +58,28 @@ models:
   - oppo/f1fw
   - oppo/f1w
   - oppo/f1-international
-- mark: F7
-  name: F7
+- name: F7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/f7
-- mark: F9
-  name: F9
+- name: F9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/f9
-- mark: F27 Pro+ 5G
-  name: F27 Pro+ 5G
+- name: F27 Pro+ 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/f27-pro-plus-5g
-- mark: F29 5G
-  name: F29 5G
+- name: F29 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

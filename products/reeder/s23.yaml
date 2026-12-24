@@ -11,8 +11,7 @@ aliases:
 - reeder/s23-se
 - reeder/s23-pro-max-256gb
 models:
-- mark: Pro Max
-  name: S23 Pro Max
+- name: S23 Pro Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -20,8 +19,7 @@ models:
   aliases:
   - reeder/s23-pro-max
   - reeder/s23-pro-max-256gb
-- mark: SE
-  name: S23 SE
+- name: S23 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -11,30 +11,26 @@ aliases:
 - lenovo/k5-plus
 - lenovo/k5-s
 models:
-- mark: 1st gen
-  name: K5 (1st gen)
+- name: K5 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Note
-  name: K5 Note
+- name: K5 Note
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/k5-note
-- mark: Plus
-  name: K5 Plus
+- name: K5 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/k5-plus
-- mark: S
-  name: K5 S
+- name: K5 S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

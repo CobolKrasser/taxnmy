@@ -11,24 +11,21 @@ aliases:
 - haier/power-p11
 - haier/power-p8
 models:
-- mark: P10
-  name: Power P10
+- name: Power P10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - haier/power-p10
-- mark: P11
-  name: Power P11
+- name: Power P11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - haier/power-p11
-- mark: P8
-  name: Power P8
+- name: Power P8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

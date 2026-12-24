@@ -10,22 +10,19 @@ aliases:
 - hmd-global/hmd-pulse-plus
 - hmd-global/hmd-pulse-pro
 models:
-- mark: 1st gen
-  name: HMD Pulse (1st gen)
+- name: HMD Pulse (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: +
-  name: HMD Pulse+
+- name: HMD Pulse+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hmd-global/hmd-pulse-plus
-- mark: Pro
-  name: HMD Pulse Pro
+- name: HMD Pulse Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

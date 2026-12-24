@@ -10,16 +10,14 @@ aliases:
 - casper/pad-h10-pen
 - casper/pad-h10-pro
 models:
-- mark: H10_PEN
-  name: Pad_H10_PEN
+- name: Pad_H10_PEN
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - casper/pad-h10-pen
-- mark: H10_PRO
-  name: Pad_H10_PRO
+- name: Pad_H10_PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

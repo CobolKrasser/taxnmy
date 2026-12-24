@@ -11,16 +11,14 @@ aliases:
 - xerox/xerox-phaser-3635mfp
 - xerox/phaser-6510
 models:
-- mark: 3635MFP
-  name: Phaser 3635MFP
+- name: Phaser 3635MFP
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
   versions:
     source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
   aliases:
   - xerox/phaser-3635mfp
   - xerox/xerox-phaser-3635mfp
-- mark: '6510'
-  name: Phaser 6510
+- name: Phaser 6510
   source: https://www.cve.org/CVERecord?id=CVE-2024-12510
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-12510

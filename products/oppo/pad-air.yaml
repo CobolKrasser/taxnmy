@@ -10,22 +10,19 @@ aliases:
 - oppo/pad-air5
 - oppo/pad-air6
 models:
-- mark: 1st gen
-  name: Pad Air (1st gen)
+- name: Pad Air (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Air5
-  name: Pad Air5
+- name: Pad Air5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/pad-air5
-- mark: Air6
-  name: Pad Air6
+- name: Pad Air6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

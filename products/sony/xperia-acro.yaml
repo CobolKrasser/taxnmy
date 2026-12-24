@@ -10,22 +10,19 @@ aliases:
 - sony/xperia-acro-hd
 - sony/xperia-acro-s
 models:
-- mark: 1st gen
-  name: Xperia acro (1st gen)
+- name: Xperia acro (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: HD
-  name: Xperia acro HD
+- name: Xperia acro HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-acro-hd
-- mark: S
-  name: Xperia acro S
+- name: Xperia acro S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

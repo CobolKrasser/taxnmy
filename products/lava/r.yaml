@@ -14,16 +14,14 @@ aliases:
 - lava/r2
 - lava/r3
 models:
-- mark: R1LITE
-  name: R1LITE
+- name: R1LITE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/r1lite
-- mark: R3 Prime
-  name: R3 Prime
+- name: R3 Prime
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -31,24 +29,21 @@ models:
   aliases:
   - lava/r3-prime
   - lava/iris90
-- mark: R1
-  name: R1
+- name: R1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/r1
-- mark: R2
-  name: R2
+- name: R2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/r2
-- mark: R3
-  name: R3
+- name: R3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

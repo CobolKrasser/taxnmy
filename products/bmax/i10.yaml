@@ -11,22 +11,19 @@ aliases:
 - bmax/i10-s
 - bmax/i10-s-pro
 models:
-- mark: 1st gen
-  name: I10 (1st gen)
+- name: I10 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: S
-  name: I10_S
+- name: I10_S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - bmax/i10-s
-- mark: S_Pro
-  name: I10_S_Pro
+- name: I10_S_Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

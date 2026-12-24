@@ -12,38 +12,33 @@ aliases:
 - black-shark/shark-prs-a0
 - black-shark/shark-prs-h0
 models:
-- mark: 1st gen
-  name: Shark (1st gen)
+- name: Shark (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: 1S
-  name: Shark 1S
+- name: Shark 1S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - black-shark/shark-1s
-- mark: KSR-A0
-  name: SHARK KSR-A0
+- name: SHARK KSR-A0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - black-shark/shark-ksr-a0
-- mark: PRS-A0
-  name: SHARK PRS-A0
+- name: SHARK PRS-A0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - black-shark/shark-prs-a0
-- mark: PRS-H0
-  name: SHARK PRS-H0
+- name: SHARK PRS-H0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

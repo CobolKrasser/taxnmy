@@ -182,8 +182,7 @@ aliases:
 - xiaomi/redmi-note-9-pro-max
 - redmi/redmi-note-9-pro-max
 models:
-- mark: '10'
-  name: Note 10
+- name: Note 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -192,8 +191,7 @@ models:
   - redmi/note-10
   - xiaomi/redmi-note-10
   - redmi/redmi-note-10
-- mark: 10 Lite
-  name: Note 10 Lite
+- name: Note 10 Lite
   source: https://wiki.lineageos.org/devices/miatoll/variant6/
   versions:
     source: https://wiki.lineageos.org/devices/miatoll/variant6/
@@ -201,8 +199,7 @@ models:
   - redmi/note-10-lite
   - xiaomi/redmi-note-10-lite
   - redmi/redmi-note-10-lite
-- mark: 10 Pro
-  name: Note 10 Pro
+- name: Note 10 Pro
   source: https://wiki.lineageos.org/devices/sweet/
   versions:
     source: https://wiki.lineageos.org/devices/sweet/variant1/
@@ -214,8 +211,7 @@ models:
   - xiaomi/redmi-note-10-pro-india
   - xiaomi/redmi-note-10-pro
   - redmi/redmi-note-10-pro
-- mark: 10S
-  name: Note 10S
+- name: Note 10S
   source: https://wiki.lineageos.org/devices/rosemary/variant1/
   versions:
     source: https://wiki.lineageos.org/devices/rosemary/variant1/
@@ -224,8 +220,7 @@ models:
   - xiaomi/redmi-note-10s-latin-america
   - xiaomi/redmi-note-10s
   - redmi/redmi-note-10s
-- mark: 10T
-  name: Note 10T
+- name: Note 10T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -234,8 +229,7 @@ models:
   - redmi/note-10t
   - xiaomi/redmi-note-10t
   - redmi/redmi-note-10t
-- mark: '11'
-  name: Note 11
+- name: Note 11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -247,8 +241,7 @@ models:
   - redmi/note-11
   - xiaomi/redmi-note-11
   - redmi/redmi-note-11
-- mark: 11 Pro
-  name: Note 11 Pro
+- name: Note 11 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -257,8 +250,7 @@ models:
   - redmi/note-11-pro
   - xiaomi/redmi-note-11-pro
   - redmi/redmi-note-11-pro
-- mark: 11 Pro+
-  name: Note 11 Pro+
+- name: Note 11 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -267,8 +259,7 @@ models:
   - redmi/note-11-pro-plus
   - xiaomi/redmi-note-11-pro-plus
   - redmi/redmi-note-11-pro-plus
-- mark: 11 SE
-  name: Note 11 SE
+- name: Note 11 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -277,8 +268,7 @@ models:
   - redmi/note-11-se
   - xiaomi/redmi-note-11-se
   - redmi/redmi-note-11-se
-- mark: 11E
-  name: Note 11E
+- name: Note 11E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -287,8 +277,7 @@ models:
   - redmi/note-11e
   - xiaomi/redmi-note-11e
   - redmi/redmi-note-11e
-- mark: 11E Pro
-  name: Note 11E Pro
+- name: Note 11E Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -297,8 +286,7 @@ models:
   - redmi/note-11e-pro
   - xiaomi/redmi-note-11e-pro
   - redmi/redmi-note-11e-pro
-- mark: 11S
-  name: Note 11S
+- name: Note 11S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -307,8 +295,7 @@ models:
   - redmi/note-11s
   - xiaomi/redmi-note-11s
   - redmi/redmi-note-11s
-- mark: 11T Pro
-  name: Note 11T Pro
+- name: Note 11T Pro
   source: https://wiki.lineageos.org/devices/xaga/variant2/
   versions:
     source: https://wiki.lineageos.org/devices/xaga/variant2/
@@ -316,8 +303,7 @@ models:
   - redmi/note-11t-pro
   - xiaomi/redmi-note-11t-pro
   - redmi/redmi-note-11t-pro
-- mark: 11T Pro+
-  name: Note 11T Pro+
+- name: Note 11T Pro+
   source: https://wiki.lineageos.org/devices/xaga/variant3/
   versions:
     source: https://wiki.lineageos.org/devices/xaga/variant3/
@@ -325,8 +311,7 @@ models:
   - redmi/note-11t-pro-plus
   - xiaomi/redmi-note-11t-pro-plus
   - redmi/redmi-note-11t-pro-plus
-- mark: '12'
-  name: Note 12
+- name: Note 12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -335,8 +320,7 @@ models:
   - redmi/note-12
   - xiaomi/redmi-note-12
   - redmi/redmi-note-12
-- mark: 12 DISCOVERY EDITION
-  name: Note 12 DISCOVERY EDITION
+- name: Note 12 DISCOVERY EDITION
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -345,8 +329,7 @@ models:
   - redmi/note-12-discovery-edition
   - xiaomi/redmi-note-12-discovery-edition
   - redmi/redmi-note-12-discovery-edition
-- mark: 12 Pro
-  name: Note 12 Pro
+- name: Note 12 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -355,8 +338,7 @@ models:
   - redmi/note-12-pro
   - xiaomi/redmi-note-12-pro
   - redmi/redmi-note-12-pro
-- mark: 12 Pro+
-  name: Note 12 Pro+
+- name: Note 12 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -365,8 +347,7 @@ models:
   - redmi/note-12-pro-plus
   - xiaomi/redmi-note-12-pro-plus
   - redmi/redmi-note-12-pro-plus
-- mark: 12 Pro Speed
-  name: Note 12 Pro Speed
+- name: Note 12 Pro Speed
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -375,8 +356,7 @@ models:
   - redmi/note-12-pro-speed
   - xiaomi/redmi-note-12-pro-speed
   - redmi/redmi-note-12-pro-speed
-- mark: 12 Turbo
-  name: Note 12 Turbo
+- name: Note 12 Turbo
   source: https://wiki.lineageos.org/devices/marble/variant3/
   versions:
     source: https://wiki.lineageos.org/devices/marble/variant3/
@@ -384,8 +364,7 @@ models:
   - redmi/note-12-turbo
   - xiaomi/redmi-note-12-turbo
   - redmi/redmi-note-12-turbo
-- mark: 12S
-  name: Note 12S
+- name: Note 12S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -394,8 +373,7 @@ models:
   - redmi/note-12s
   - xiaomi/redmi-note-12s
   - redmi/redmi-note-12s
-- mark: 12T Pro
-  name: Note 12T Pro
+- name: Note 12T Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -404,8 +382,7 @@ models:
   - redmi/note-12t-pro
   - xiaomi/redmi-note-12t-pro
   - redmi/redmi-note-12t-pro
-- mark: '13'
-  name: Note 13
+- name: Note 13
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -414,8 +391,7 @@ models:
   - redmi/note-13
   - xiaomi/redmi-note-13
   - redmi/redmi-note-13
-- mark: 13 Pro
-  name: Note 13 Pro
+- name: Note 13 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -424,8 +400,7 @@ models:
   - redmi/note-13-pro
   - xiaomi/redmi-note-13-pro
   - redmi/redmi-note-13-pro
-- mark: 13 Pro+
-  name: Note 13 Pro+
+- name: Note 13 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -434,8 +409,7 @@ models:
   - redmi/note-13-pro-plus
   - xiaomi/redmi-note-13-pro-plus
   - redmi/redmi-note-13-pro-plus
-- mark: 13R
-  name: Note 13R
+- name: Note 13R
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -444,8 +418,7 @@ models:
   - redmi/note-13r
   - xiaomi/redmi-note-13r
   - redmi/redmi-note-13r
-- mark: 13R Pro
-  name: Note 13R Pro
+- name: Note 13R Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -454,8 +427,7 @@ models:
   - redmi/note-13r-pro
   - xiaomi/redmi-note-13r-pro
   - redmi/redmi-note-13r-pro
-- mark: '14'
-  name: Note 14
+- name: Note 14
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -464,8 +436,7 @@ models:
   - redmi/note-14
   - xiaomi/redmi-note-14
   - redmi/redmi-note-14
-- mark: 14 Pro
-  name: Note 14 Pro
+- name: Note 14 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -474,8 +445,7 @@ models:
   - redmi/note-14-pro
   - xiaomi/redmi-note-14-pro
   - redmi/redmi-note-14-pro
-- mark: 14 Pro+
-  name: Note 14 Pro+
+- name: Note 14 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -484,8 +454,7 @@ models:
   - redmi/note-14-pro-plus
   - xiaomi/redmi-note-14-pro-plus
   - redmi/redmi-note-14-pro-plus
-- mark: 14S
-  name: Note 14S
+- name: Note 14S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -494,8 +463,7 @@ models:
   - redmi/note-14s
   - xiaomi/redmi-note-14s
   - redmi/redmi-note-14s
-- mark: '15'
-  name: Note 15
+- name: Note 15
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -504,8 +472,7 @@ models:
   - redmi/note-15
   - xiaomi/redmi-note-15
   - redmi/redmi-note-15
-- mark: 15 Pro
-  name: Note 15 Pro
+- name: Note 15 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -514,8 +481,7 @@ models:
   - redmi/note-15-pro
   - xiaomi/redmi-note-15-pro
   - redmi/redmi-note-15-pro
-- mark: 15 Pro+
-  name: Note 15 Pro+
+- name: Note 15 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -524,8 +490,7 @@ models:
   - redmi/note-15-pro-plus
   - xiaomi/redmi-note-15-pro-plus
   - redmi/redmi-note-15-pro-plus
-- mark: 15R
-  name: Note 15R
+- name: Note 15R
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -534,8 +499,7 @@ models:
   - redmi/note-15r
   - xiaomi/redmi-note-15r
   - redmi/redmi-note-15r
-- mark: 15R Pro
-  name: Note 15R Pro
+- name: Note 15R Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -544,8 +508,7 @@ models:
   - redmi/note-15r-pro
   - xiaomi/redmi-note-15r-pro
   - redmi/redmi-note-15r-pro
-- mark: '17'
-  name: Note 17
+- name: Note 17
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -554,8 +517,7 @@ models:
   - redmi/note-17
   - xiaomi/redmi-note-17
   - redmi/redmi-note-17
-- mark: 17 Pro
-  name: Note 17 Pro
+- name: Note 17 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -564,8 +526,7 @@ models:
   - redmi/note-17-pro
   - xiaomi/redmi-note-17-pro
   - redmi/redmi-note-17-pro
-- mark: '3'
-  name: Note 3
+- name: Note 3
   source: https://wiki.lineageos.org/devices/kenzo/
   versions:
     assumed: true
@@ -574,8 +535,7 @@ models:
   - redmi/note-3
   - xiaomi/redmi-note-3
   - redmi/redmi-note-3
-- mark: '4'
-  name: Note 4
+- name: Note 4
   source: https://wiki.lineageos.org/devices/mido/
   versions:
     assumed: true
@@ -587,8 +547,7 @@ models:
   - redmi/note-4
   - xiaomi/redmi-note-4
   - redmi/redmi-note-4
-- mark: 5 Pro
-  name: Note 5 Pro
+- name: Note 5 Pro
   source: https://wiki.lineageos.org/devices/whyred/
   versions:
     assumed: true
@@ -601,8 +560,7 @@ models:
   - xiaomi/redmi-note-5
   - xiaomi/redmi-note-5-pro
   - redmi/redmi-note-5-pro
-- mark: 5A
-  name: Note 5A
+- name: Note 5A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -611,8 +569,7 @@ models:
   - redmi/note-5a
   - xiaomi/redmi-note-5a
   - redmi/redmi-note-5a
-- mark: 5A Lite
-  name: Note 5A Lite
+- name: Note 5A Lite
   source: https://wiki.lineageos.org/devices/Mi8917/variant3/
   versions:
     assumed: true
@@ -622,8 +579,7 @@ models:
   - xiaomi/redmi-y1-lite
   - xiaomi/redmi-note-5a-lite
   - redmi/redmi-note-5a-lite
-- mark: 5A Prime
-  name: Note 5A Prime
+- name: Note 5A Prime
   source: https://wiki.lineageos.org/devices/Mi8937/variant5/
   versions:
     assumed: true
@@ -636,8 +592,7 @@ models:
   - xiaomi/redmi-y1-prime
   - xiaomi/redmi-note-5a-prime
   - redmi/redmi-note-5a-prime
-- mark: 6 Pro
-  name: Note 6 Pro
+- name: Note 6 Pro
   source: https://wiki.lineageos.org/devices/twolip/
   versions:
     assumed: true
@@ -649,8 +604,7 @@ models:
   - redmi/note-6-pro
   - xiaomi/redmi-note-6-pro
   - redmi/redmi-note-6-pro
-- mark: '7'
-  name: Note 7
+- name: Note 7
   source: https://wiki.lineageos.org/devices/lavender/
   versions:
     assumed: true
@@ -662,8 +616,7 @@ models:
   - redmi/note-7
   - xiaomi/redmi-note-7
   - redmi/redmi-note-7
-- mark: 7 Pro
-  name: Note 7 Pro
+- name: Note 7 Pro
   source: https://wiki.lineageos.org/devices/violet/
   versions:
     source: https://wiki.lineageos.org/devices/violet/
@@ -671,8 +624,7 @@ models:
   - redmi/note-7-pro
   - xiaomi/redmi-note-7-pro
   - redmi/redmi-note-7-pro
-- mark: '8'
-  name: Note 8
+- name: Note 8
   source: https://wiki.lineageos.org/devices/ginkgo/
   versions:
     source: https://wiki.lineageos.org/devices/ginkgo/variant1/
@@ -680,8 +632,7 @@ models:
   - redmi/note-8
   - xiaomi/redmi-note-8
   - redmi/redmi-note-8
-- mark: 8 Pro
-  name: Note 8 Pro
+- name: Note 8 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -690,8 +641,7 @@ models:
   - redmi/note-8-pro
   - xiaomi/redmi-note-8-pro
   - redmi/redmi-note-8-pro
-- mark: 8T
-  name: Note 8T
+- name: Note 8T
   source: https://wiki.lineageos.org/devices/ginkgo/variant2/
   versions:
     source: https://wiki.lineageos.org/devices/ginkgo/variant2/
@@ -699,8 +649,7 @@ models:
   - redmi/note-8t
   - xiaomi/redmi-note-8t
   - redmi/redmi-note-8t
-- mark: '9'
-  name: Note 9
+- name: Note 9
   source: https://wiki.lineageos.org/devices/merlinx/
   versions:
     source: https://wiki.lineageos.org/devices/merlinx/
@@ -708,8 +657,7 @@ models:
   - redmi/note-9
   - xiaomi/redmi-note-9
   - redmi/redmi-note-9
-- mark: 9 Pro
-  name: Note 9 Pro
+- name: Note 9 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     source: https://wiki.lineageos.org/devices/miatoll/variant3/
@@ -719,8 +667,7 @@ models:
   - xiaomi/redmi-note-9-pro-india
   - xiaomi/redmi-note-9-pro
   - redmi/redmi-note-9-pro
-- mark: 9S
-  name: Note 9S
+- name: Note 9S
   source: https://wiki.lineageos.org/devices/miatoll/variant2/
   versions:
     source: https://wiki.lineageos.org/devices/miatoll/variant2/
@@ -728,8 +675,7 @@ models:
   - redmi/note-9s
   - xiaomi/redmi-note-9s
   - redmi/redmi-note-9s
-- mark: 9T
-  name: Note 9T
+- name: Note 9T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -741,8 +687,7 @@ models:
   - redmi/note-9t
   - xiaomi/redmi-note-9t
   - redmi/redmi-note-9t
-- mark: 9 Pro Max
-  name: Note 9 Pro Max
+- name: Note 9 Pro Max
   source: https://wiki.lineageos.org/devices/miatoll/variant5/
   versions:
     source: https://wiki.lineageos.org/devices/miatoll/variant5/

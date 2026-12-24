@@ -10,16 +10,14 @@ aliases:
 - sparx/edge-20
 - sparx/edge-20-pro
 models:
-- mark: '20'
-  name: Edge 20
+- name: Edge 20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sparx/edge-20
-- mark: 20 Pro
-  name: Edge 20 Pro
+- name: Edge 20 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

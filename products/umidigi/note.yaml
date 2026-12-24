@@ -11,8 +11,7 @@ aliases:
 - umidigi/note-100x
 - umidigi/note-100a
 models:
-- mark: '100'
-  name: Note 100
+- name: Note 100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -20,8 +19,7 @@ models:
   aliases:
   - umidigi/note-100
   - umidigi/note-100a
-- mark: 100x
-  name: Note 100x
+- name: Note 100x
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

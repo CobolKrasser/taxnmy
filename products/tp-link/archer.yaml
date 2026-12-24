@@ -92,66 +92,57 @@ aliases:
 - tp-link/archer-vx1800v-v1
 - tp-link/archer-c20-ac750
 models:
-- mark: A6 v4
-  name: Archer A6 v4
+- name: Archer A6 v4
   source: https://www.cve.org/CVERecord?id=CVE-2026-9030
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-9030
   aliases:
   - tp-link/archer-a6-v4
-- mark: AX10 v3
-  name: Archer AX10 v3
+- name: Archer AX10 v3
   source: https://www.cve.org/CVERecord?id=CVE-2026-0631
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0631
   aliases:
   - tp-link/archer-ax10-v3
-- mark: AX12 v1
-  name: Archer AX12 v1
+- name: Archer AX12 v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-62673
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-62673
   aliases:
   - tp-link/archer-ax12-v1
-- mark: AX1300 v1
-  name: Archer AX1300 v1
+- name: Archer AX1300 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-9151
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-9151
   aliases:
   - tp-link/archer-ax1300-v1
   - tp-link/archer-ax1300-v1-6
-- mark: AX17 v1
-  name: Archer AX17 v1
+- name: Archer AX17 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-9151
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-9151
   aliases:
   - tp-link/archer-ax17-v1
-- mark: AX18 v1
-  name: Archer AX18 v1
+- name: Archer AX18 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-9151
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-9151
   aliases:
   - tp-link/archer-ax18-v1
-- mark: AX20 v2
-  name: Archer AX20 v2
+- name: Archer AX20 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-10562
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10562
   aliases:
   - tp-link/archer-ax20-v2
   - tp-link/archer-ax20-v2-0
-- mark: AX3000 v2
-  name: Archer AX3000 v2
+- name: Archer AX3000 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-118865
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-118865
   aliases:
   - tp-link/archer-ax3000-v2
-- mark: AX53 v1
-  name: Archer AX53 v1
+- name: Archer AX53 v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-58077
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-58077
@@ -160,37 +151,32 @@ models:
   - tp-link/archer-ax53-v1-0
   - tp-link/ax53-v1
   - tp-link/ax53-v1-0
-- mark: AX72 v1
-  name: Archer AX72 v1
+- name: Archer AX72 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-5511
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-5511
   aliases:
   - tp-link/archer-ax72-v1
   - tp-link/archer-ax72-sg-v1-0
-- mark: AX73 v2
-  name: Archer AX73 v2
+- name: Archer AX73 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-22226
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-22226
   aliases:
   - tp-link/archer-ax73-v2
-- mark: AX75 v1
-  name: Archer AX75 v1
+- name: Archer AX75 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-9254
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-9254
   aliases:
   - tp-link/archer-ax75-v1
-- mark: AX90 v1
-  name: Archer AX90 v1
+- name: Archer AX90 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-84682
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-84682
   aliases:
   - tp-link/archer-ax90-v1
-- mark: AXE75 v1
-  name: Archer AXE75 v1
+- name: Archer AXE75 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-0631
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0631
@@ -199,219 +185,189 @@ models:
   - tp-link/archer-axe75-v1-6
   - tp-link/axe75-v1
   - tp-link/axe75-v1-0
-- mark: AXE75 v2
-  name: Archer AXE75 v2
+- name: Archer AXE75 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-22222
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-22222
   aliases:
   - tp-link/archer-axe75-v2
-- mark: BE230 v1
-  name: Archer BE230 v1
+- name: Archer BE230 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-0630
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0630
   aliases:
   - tp-link/archer-be230-v1
   - tp-link/archer-be230-v1-2
-- mark: BE3600 v1
-  name: Archer BE3600 v1
+- name: Archer BE3600 v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-62501
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-62501
   aliases:
   - tp-link/archer-be3600-v1
   - tp-link/archer-be3600-v1-2
-- mark: BE450 v1
-  name: Archer BE450 v1
+- name: Archer BE450 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-5509
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-5509
   aliases:
   - tp-link/archer-be450-v1
-- mark: BE7200 v1
-  name: Archer BE7200 v1
+- name: Archer BE7200 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-5509
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-5509
   aliases:
   - tp-link/archer-be7200-v1
-- mark: BE800 v1
-  name: Archer BE800 v1
+- name: Archer BE800 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-16348
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-16348
   aliases:
   - tp-link/archer-be800-v1
-- mark: BE805 v1
-  name: Archer BE805 v1
+- name: Archer BE805 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-109683
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-109683
   aliases:
   - tp-link/archer-be805-v1
-- mark: C2 AC750
-  name: Archer C2 AC750
+- name: Archer C2 AC750
   source: https://openwrt.org/toh/tp-link/archer_c2_ac750
   versions:
     source: https://openwrt.org/toh/tp-link/archer_c2_ac750
   aliases:
   - tp-link/archer-c2-ac750
-- mark: C2 AC900
-  name: Archer C2 AC900
+- name: Archer C2 AC900
   source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c2_v3
   versions:
     source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_c2_v3
   aliases:
   - tp-link/archer-c2-ac900
-- mark: C20 v5
-  name: Archer C20 v5
+- name: Archer C20 v5
   source: https://www.cve.org/CVERecord?id=CVE-2025-15551
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15551
   aliases:
   - tp-link/archer-c20-v5
-- mark: C20 v6
-  name: Archer C20 v6
+- name: Archer C20 v6
   source: https://www.cve.org/CVERecord?id=CVE-2025-15551
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15551
   aliases:
   - tp-link/archer-c20-v6
-- mark: C5 v6
-  name: Archer C5 v6
+- name: Archer C5 v6
   source: https://www.cve.org/CVERecord?id=CVE-2026-8699
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-8699
   aliases:
   - tp-link/archer-c5-v6
   - tp-link/archer-c5-v6-8
-- mark: C50 v3
-  name: Archer C50 v3
+- name: Archer C50 v3
   source: https://www.cve.org/CVERecord?id=CVE-2025-6982
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-6982
   aliases:
   - tp-link/archer-c50-v3
-- mark: C50 v4
-  name: Archer C50 v4
+- name: Archer C50 v4
   source: https://www.cve.org/CVERecord?id=CVE-2025-6982
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-6982
   aliases:
   - tp-link/archer-c50-v4
-- mark: C50 v5
-  name: Archer C50 v5
+- name: Archer C50 v5
   source: https://www.cve.org/CVERecord?id=CVE-2025-6982
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-6982
   aliases:
   - tp-link/archer-c50-v5
-- mark: C6 v2
-  name: Archer C6 v2
+- name: Archer C6 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-89052
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-89052
   aliases:
   - tp-link/archer-c6-v2
-- mark: C60 v3
-  name: Archer C60 v3
+- name: Archer C60 v3
   source: https://www.cve.org/CVERecord?id=CVE-2026-1571
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-1571
   aliases:
   - tp-link/archer-c60-v3
-- mark: C64 v1
-  name: Archer C64 v1
+- name: Archer C64 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-8697
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-8697
   aliases:
   - tp-link/archer-c64-v1
   - tp-link/archer-c64-v1-0
-- mark: C7 v2
-  name: Archer C7 v2
+- name: Archer C7 v2
   source: https://www.cve.org/CVERecord?id=CVE-2025-9377
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-9377
   aliases:
   - tp-link/archer-c7-v2
   - tp-link/archer-c7-eu-v2
-- mark: C7 v5
-  name: Archer C7 v5
+- name: Archer C7 v5
   source: https://www.cve.org/CVERecord?id=CVE-2026-102812
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-102812
   aliases:
   - tp-link/archer-c7-v5
-- mark: D7b
-  name: Archer D7b
+- name: Archer D7b
   source: https://openwrt.org/toh/tp-link/archer_d7
   versions:
     source: https://openwrt.org/toh/tp-link/archer_d7
   aliases:
   - tp-link/archer-d7b
-- mark: MR200 v5
-  name: Archer MR200 v5
+- name: Archer MR200 v5
   source: https://www.cve.org/CVERecord?id=CVE-2026-12001
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-12001
   aliases:
   - tp-link/archer-mr200-v5
   - tp-link/archer-mr200-v5-2
-- mark: MR200 v7
-  name: Archer MR200 v7
+- name: Archer MR200 v7
   source: https://www.cve.org/CVERecord?id=CVE-2026-12339
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-12339
   aliases:
   - tp-link/archer-mr200-v7
-- mark: MR200 v8
-  name: Archer MR200 v8
+- name: Archer MR200 v8
   source: https://www.cve.org/CVERecord?id=CVE-2026-11834
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-11834
   aliases:
   - tp-link/archer-mr200-v8
-- mark: MR402 v1
-  name: Archer MR402 v1
+- name: Archer MR402 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-11834
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-11834
   aliases:
   - tp-link/archer-mr402-v1
-- mark: MR600 v2
-  name: Archer MR600 v2
+- name: Archer MR600 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-12339
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-12339
   aliases:
   - tp-link/archer-mr600-v2
-- mark: MR600 v3
-  name: Archer MR600 v3
+- name: Archer MR600 v3
   source: https://www.cve.org/CVERecord?id=CVE-2026-8913
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-8913
   aliases:
   - tp-link/archer-mr600-v3
-- mark: MR600 v5
-  name: Archer MR600 v5
+- name: Archer MR600 v5
   source: https://www.cve.org/CVERecord?id=CVE-2026-8913
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-8913
   aliases:
   - tp-link/archer-mr600-v5
   - tp-link/archer-mr600-v5-0
-- mark: NX200 v1
-  name: Archer NX200 v1
+- name: Archer NX200 v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   aliases:
   - tp-link/archer-nx200-v1
   - tp-link/archer-nx200-v1-0
-- mark: NX200 v2
-  name: Archer NX200 v2
+- name: Archer NX200 v2
   source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15517
@@ -419,106 +375,92 @@ models:
   - tp-link/archer-nx200-v2
   - tp-link/archer-nx200-v2-0
   - tp-link/archer-nx200-v2-20
-- mark: NX200 v3
-  name: Archer NX200 v3
+- name: Archer NX200 v3
   source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   aliases:
   - tp-link/archer-nx200-v3
   - tp-link/archer-nx200-v3-0
-- mark: NX210 v3
-  name: Archer NX210 v3
+- name: Archer NX210 v3
   source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   aliases:
   - tp-link/archer-nx210-v3
   - tp-link/archer-nx210-v3-0
-- mark: NX500 v1
-  name: Archer NX500 v1
+- name: Archer NX500 v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   aliases:
   - tp-link/archer-nx500-v1
   - tp-link/archer-nx500-v1-0
-- mark: NX500 v2
-  name: Archer NX500 v2
+- name: Archer NX500 v2
   source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   aliases:
   - tp-link/archer-nx500-v2
   - tp-link/archer-nx500-v2-0
-- mark: NX600 v1
-  name: Archer NX600 v1
+- name: Archer NX600 v1
   source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   aliases:
   - tp-link/archer-nx600-v1
   - tp-link/archer-nx600-v1-0
-- mark: NX600 v2
-  name: Archer NX600 v2
+- name: Archer NX600 v2
   source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   aliases:
   - tp-link/archer-nx600-v2
   - tp-link/archer-nx600-v2-0
-- mark: NX600 v3
-  name: Archer NX600 v3
+- name: Archer NX600 v3
   source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-15517
   aliases:
   - tp-link/archer-nx600-v3
   - tp-link/archer-nx600-v3-0
-- mark: RE305 v1
-  name: Archer RE305 v1
+- name: Archer RE305 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-3294
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-3294
   aliases:
   - tp-link/archer-re305-v1
-- mark: RE360 v1
-  name: Archer RE360 v1
+- name: Archer RE360 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-3294
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-3294
   aliases:
   - tp-link/archer-re360-v1
-- mark: RE650 v1
-  name: Archer RE650 v1
+- name: Archer RE650 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-3294
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-3294
   aliases:
   - tp-link/archer-re650-v1
-- mark: VR2100 v1
-  name: Archer VR2100 v1
+- name: Archer VR2100 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-11834
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-11834
   aliases:
   - tp-link/archer-vr2100-v1
-- mark: VR2600v
-  name: Archer VR2600v
+- name: Archer VR2600v
   source: https://openwrt.org/toh/tp-link/archer_vr2600v_v1
   versions:
     source: https://openwrt.org/toh/tp-link/archer_vr2600v_v1
   aliases:
   - tp-link/archer-vr2600v
-- mark: VX1800v v1
-  name: Archer VX1800v v1
+- name: Archer VX1800v v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-15427
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-15427
   aliases:
   - tp-link/archer-vx1800v-v1
-- mark: C20 AC750
-  name: Archer C20 AC750
+- name: Archer C20 AC750
   source: https://openwrt.org/toh/tp-link/archer_c20_v1
   versions:
     source: https://openwrt.org/toh/tp-link/archer_c20_v1

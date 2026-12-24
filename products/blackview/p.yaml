@@ -13,40 +13,35 @@ aliases:
 - blackview/p2
 - blackview/p6000
 models:
-- mark: P10000 Pro
-  name: P10000 Pro
+- name: P10000 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/p10000-pro
-- mark: P2 Lite
-  name: P2 Lite
+- name: P2 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/p2-lite
-- mark: P6000Plus
-  name: P6000Plus
+- name: P6000Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/p6000plus
-- mark: P2
-  name: P2
+- name: P2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/p2
-- mark: P6000
-  name: P6000
+- name: P6000
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -14,16 +14,14 @@ aliases:
 - hp/engage-one-pro-g2-aio
 - hp/engage-one-pro-s30
 models:
-- mark: Essential All-in-One System
-  name: Engage One Essential All-in-One System
+- name: Engage One Essential All-in-One System
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hp/engage-one-essential-all-in-one-system
-- mark: G2 Aio
-  name: Engage One G2 Aio
+- name: Engage One G2 Aio
   source: https://fwupd.org/lvfs/devices/com.hp.EngageOneG2.firmware.engageoneg2
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.EngageOneG2.firmware.engageoneg2
@@ -32,8 +30,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.EngageOneG2.firmware.engageoneg2
   aliases:
   - hp/engage-one-g2-aio
-- mark: Pro AIO System
-  name: Engage One Pro AIO System
+- name: Engage One Pro AIO System
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -43,8 +40,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:hp:engage_one_pro_aio_system&resultsPerPage=1
   aliases:
   - hp/engage-one-pro-aio-system
-- mark: Pro G2 AiO
-  name: Engage One Pro G2 AiO
+- name: Engage One Pro G2 AiO
   source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.W30.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.W30.firmware
@@ -53,8 +49,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.W30.firmware
   aliases:
   - hp/engage-one-pro-g2-aio
-- mark: Pro S30
-  name: Engage One Pro S30
+- name: Engage One Pro S30
   source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.S30.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.hp.desktop.system.S30.firmware

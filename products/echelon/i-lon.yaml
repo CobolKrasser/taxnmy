@@ -9,8 +9,7 @@ aliases:
 - echelon/i-lon-100
 - echelon/i-lon-600
 models:
-- mark: '100'
-  name: i.LON 100
+- name: i.LON 100
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -19,8 +18,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:echelon:i.lon_100&resultsPerPage=1
   aliases:
   - echelon/i-lon-100
-- mark: '600'
-  name: i.LON 600
+- name: i.LON 600
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

@@ -20,8 +20,7 @@ aliases:
 - rockwell/micrologix-1400-plc-series-a-b
 - rockwell-automation/allen-bradley-micrologix-1400-controllers
 models:
-- mark: 1st gen
-  name: MicroLogix 1400 (1st gen)
+- name: MicroLogix 1400 (1st gen)
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -33,8 +32,7 @@ models:
   - rockwell-automation/micrologix-1400-controller
   - rockwell-automation/micrologix-1400-plc-series-a-b
   - rockwell/micrologix-1400-plc-series-a-b
-- mark: Controllers Series A
-  name: MicroLogix 1400 Controllers Series A
+- name: MicroLogix 1400 Controllers Series A
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -45,8 +43,7 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:rockwellautomation:micrologix_1400-a
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:micrologix_1400-a&resultsPerPage=1
-- mark: Controllers Series B
-  name: MicroLogix 1400 Controllers Series B
+- name: MicroLogix 1400 Controllers Series B
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -55,8 +52,7 @@ models:
   - rockwell-automation/1766-lxxxxx-series-b
   - rockwell-automation/micrologix-1400-b-c
   - rockwell-automation/micrologix-1400-controllers-series-b-and-c
-- mark: Controllers Series C
-  name: MicroLogix 1400 Controllers Series C
+- name: MicroLogix 1400 Controllers Series C
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

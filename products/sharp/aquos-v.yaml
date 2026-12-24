@@ -10,22 +10,19 @@ aliases:
 - sharp/aquos-v1mini
 - sharp/aquos-v7-plus
 models:
-- mark: 1st gen
-  name: AQUOS V (1st gen)
+- name: AQUOS V (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: V1mini
-  name: AQUOS V1mini
+- name: AQUOS V1mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sharp/aquos-v1mini
-- mark: V7 plus
-  name: AQUOS V7 plus
+- name: AQUOS V7 plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

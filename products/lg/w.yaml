@@ -10,16 +10,14 @@ aliases:
 - lg/w10-alpha
 - lg/w30-pro
 models:
-- mark: W10 Alpha
-  name: W10 Alpha
+- name: W10 Alpha
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/w10-alpha
-- mark: W30 Pro
-  name: W30 Pro
+- name: W30 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

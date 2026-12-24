@@ -11,30 +11,26 @@ aliases:
 - wiko/rainbow-lite
 - wiko/rainbow-up
 models:
-- mark: 1st gen
-  name: RAINBOW (1st gen)
+- name: RAINBOW (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: JAM
-  name: RAINBOW JAM
+- name: RAINBOW JAM
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/rainbow-jam
-- mark: LITE
-  name: RAINBOW LITE
+- name: RAINBOW LITE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - wiko/rainbow-lite
-- mark: UP
-  name: RAINBOW UP
+- name: RAINBOW UP
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

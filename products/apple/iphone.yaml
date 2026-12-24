@@ -59,16 +59,14 @@ aliases:
 - apple/iphone-xs
 - apple/iphone-xs-max
 models:
-- mark: 1st generation
-  name: iPhone 1st generation
+- name: iPhone 1st generation
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
   versions:
     source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
   identifiers:
   - cpe: cpe:2.3:h:apple:iphone
     source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
-- mark: '11'
-  name: iPhone 11
+- name: iPhone 11
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -77,8 +75,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_11&resultsPerPage=1
   aliases:
   - apple/iphone-11
-- mark: 11 Pro
-  name: iPhone 11 Pro
+- name: iPhone 11 Pro
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -87,8 +84,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_11_pro&resultsPerPage=1
   aliases:
   - apple/iphone-11-pro
-- mark: 11 Pro Max
-  name: iPhone 11 Pro Max
+- name: iPhone 11 Pro Max
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -97,8 +93,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_11_pro_max&resultsPerPage=1
   aliases:
   - apple/iphone-11-pro-max
-- mark: '12'
-  name: iPhone 12
+- name: iPhone 12
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -107,8 +102,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_12&resultsPerPage=1
   aliases:
   - apple/iphone-12
-- mark: 12 Mini
-  name: iPhone 12 Mini
+- name: iPhone 12 Mini
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -117,8 +111,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_12_mini&resultsPerPage=1
   aliases:
   - apple/iphone-12-mini
-- mark: 12 Pro
-  name: iPhone 12 Pro
+- name: iPhone 12 Pro
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -127,8 +120,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_12_pro&resultsPerPage=1
   aliases:
   - apple/iphone-12-pro
-- mark: 12 Pro Max
-  name: iPhone 12 Pro Max
+- name: iPhone 12 Pro Max
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -137,8 +129,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_12_pro_max&resultsPerPage=1
   aliases:
   - apple/iphone-12-pro-max
-- mark: '13'
-  name: iPhone 13
+- name: iPhone 13
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -147,8 +138,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_13&resultsPerPage=1
   aliases:
   - apple/iphone-13
-- mark: 13 Mini
-  name: iPhone 13 Mini
+- name: iPhone 13 Mini
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -157,8 +147,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_13_mini&resultsPerPage=1
   aliases:
   - apple/iphone-13-mini
-- mark: 13 Pro
-  name: iPhone 13 Pro
+- name: iPhone 13 Pro
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -167,8 +156,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_13_pro&resultsPerPage=1
   aliases:
   - apple/iphone-13-pro
-- mark: 13 Pro Max
-  name: iPhone 13 Pro Max
+- name: iPhone 13 Pro Max
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -177,148 +165,127 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:apple:iphone_13_pro_max&resultsPerPage=1
   aliases:
   - apple/iphone-13-pro-max
-- mark: '14'
-  name: iPhone 14
+- name: iPhone 14
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-14
-- mark: 14 Plus
-  name: iPhone 14 Plus
+- name: iPhone 14 Plus
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-14-plus
-- mark: 14 Pro
-  name: iPhone 14 Pro
+- name: iPhone 14 Pro
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-14-pro
-- mark: 14 Pro Max
-  name: iPhone 14 Pro Max
+- name: iPhone 14 Pro Max
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-14-pro-max
-- mark: '15'
-  name: iPhone 15
+- name: iPhone 15
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-15
-- mark: 15 Plus
-  name: iPhone 15 Plus
+- name: iPhone 15 Plus
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-15-plus
-- mark: 15 Pro
-  name: iPhone 15 Pro
+- name: iPhone 15 Pro
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-15-pro
-- mark: 15 Pro Max
-  name: iPhone 15 Pro Max
+- name: iPhone 15 Pro Max
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-15-pro-max
-- mark: '16'
-  name: iPhone 16
+- name: iPhone 16
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-16
-- mark: 16 Plus
-  name: iPhone 16 Plus
+- name: iPhone 16 Plus
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-16-plus
-- mark: 16 Pro
-  name: iPhone 16 Pro
+- name: iPhone 16 Pro
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-16-pro
-- mark: 16 Pro Max
-  name: iPhone 16 Pro Max
+- name: iPhone 16 Pro Max
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-16-pro-max
-- mark: 16e
-  name: iPhone 16e
+- name: iPhone 16e
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-16e
-- mark: '17'
-  name: iPhone 17
+- name: iPhone 17
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-17
-- mark: 17 Air
-  name: iPhone 17 Air
+- name: iPhone 17 Air
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-17-air
-- mark: 17 Pro
-  name: iPhone 17 Pro
+- name: iPhone 17 Pro
   source: https://support.apple.com/en-us/108044
   versions:
     source: https://support.apple.com/en-us/123075
   aliases:
   - apple/iphone-17-pro
-- mark: 17 Pro Max
-  name: iPhone 17 Pro Max
+- name: iPhone 17 Pro Max
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-17-pro-max
-- mark: 17e
-  name: iPhone 17e
+- name: iPhone 17e
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-17e
-- mark: 18 Pro
-  name: iPhone 18 Pro
+- name: iPhone 18 Pro
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-18-pro
-- mark: 18 Pro Max
-  name: iPhone 18 Pro Max
+- name: iPhone 18 Pro Max
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-18-pro-max
-- mark: 3G
-  name: iPhone 3G
+- name: iPhone 3G
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -329,8 +296,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-3g
-- mark: 3GS
-  name: iPhone 3GS
+- name: iPhone 3GS
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -341,8 +307,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-3gs
-- mark: '4'
-  name: iPhone 4
+- name: iPhone 4
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -353,8 +318,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-4
-- mark: 4S
-  name: iPhone 4S
+- name: iPhone 4S
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -365,8 +329,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-4s
-- mark: '5'
-  name: iPhone 5
+- name: iPhone 5
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -377,8 +340,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-5
-- mark: 5C
-  name: iPhone 5C
+- name: iPhone 5C
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -389,8 +351,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-5c
-- mark: 5S
-  name: iPhone 5S
+- name: iPhone 5S
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -401,8 +362,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-5s
-- mark: '6'
-  name: iPhone 6
+- name: iPhone 6
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -413,8 +373,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-6
-- mark: 6 Plus
-  name: iPhone 6 Plus
+- name: iPhone 6 Plus
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -425,8 +384,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-6-plus
-- mark: 6S
-  name: iPhone 6S
+- name: iPhone 6S
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -437,8 +395,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-6s
-- mark: 6S Plus
-  name: iPhone 6S Plus
+- name: iPhone 6S Plus
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -449,8 +406,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-6s-plus
-- mark: '7'
-  name: iPhone 7
+- name: iPhone 7
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -461,8 +417,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-7
-- mark: 7 Plus
-  name: iPhone 7 Plus
+- name: iPhone 7 Plus
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -473,8 +428,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-7-plus
-- mark: '8'
-  name: iPhone 8
+- name: iPhone 8
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -485,8 +439,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-8
-- mark: 8 Plus
-  name: iPhone 8 Plus
+- name: iPhone 8 Plus
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -497,15 +450,13 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-8-plus
-- mark: Duo
-  name: iPhone Duo
+- name: iPhone Duo
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-duo
-- mark: X
-  name: iPhone X
+- name: iPhone X
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -516,8 +467,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-x
-- mark: XR
-  name: iPhone XR
+- name: iPhone XR
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -528,8 +478,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-xr
-- mark: XS
-  name: iPhone XS
+- name: iPhone XS
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone
@@ -540,8 +489,7 @@ models:
     source: https://endoflife.date/iphone
   aliases:
   - apple/iphone-xs
-- mark: XS Max
-  name: iPhone XS Max
+- name: iPhone XS Max
   source: https://endoflife.date/iphone
   versions:
     source: https://endoflife.date/iphone

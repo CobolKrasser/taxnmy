@@ -27,8 +27,7 @@ aliases:
 - schneider-electric/sage-rtu-4400
 - schneider-electric/sage-rtu-cpu-c3414
 models:
-- mark: '1410'
-  name: Sage 1410
+- name: Sage 1410
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -40,8 +39,7 @@ models:
   aliases:
   - schneider-electric/sage-1410
   - schneider-electric/sage-rtu-1410
-- mark: '1430'
-  name: Sage 1430
+- name: Sage 1430
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -54,8 +52,7 @@ models:
   - schneider-electric/sage-1430
   - schneider-electric/sage1430
   - schneider-electric/sage-rtu-1430
-- mark: '1450'
-  name: Sage 1450
+- name: Sage 1450
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -67,8 +64,7 @@ models:
   aliases:
   - schneider-electric/sage-1450
   - schneider-electric/sage-rtu-1450
-- mark: '2300'
-  name: Sage 2300
+- name: Sage 2300
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -79,8 +75,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider_electric:sage_2300&resultsPerPage=1
   aliases:
   - schneider-electric/sage-2300
-- mark: '2400'
-  name: Sage 2400
+- name: Sage 2400
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -92,8 +87,7 @@ models:
   aliases:
   - schneider-electric/sage-2400
   - schneider-electric/sage-rtu-2400
-- mark: 3030M
-  name: Sage 3030M
+- name: Sage 3030M
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -109,8 +103,7 @@ models:
   - schneider-electric/sage-3030-magnum
   - schneider-electric/sage-rtu-3030-magnum
   second_source: https://www.se.com/.well-known/csaf/provider-metadata.json
-- mark: '4400'
-  name: Sage 4400
+- name: Sage 4400
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -120,22 +113,19 @@ models:
   aliases:
   - schneider-electric/sage-4400
   - schneider-electric/sage-rtu-4400
-- mark: C3412 CPU
-  name: SAGE RTU C3412 CPU
+- name: SAGE RTU C3412 CPU
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
   aliases:
   - schneider-electric/sage-rtu-c3412-cpu
-- mark: C3413 CPU
-  name: SAGE RTU C3413 CPU
+- name: SAGE RTU C3413 CPU
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
   aliases:
   - schneider-electric/sage-rtu-c3413-cpu
-- mark: C3414 CPU
-  name: SAGE RTU - C3414 CPU
+- name: SAGE RTU - C3414 CPU
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json

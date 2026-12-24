@@ -11,24 +11,21 @@ aliases:
 - alcatel/tkee-mini
 - alcatel/tkee-mini-new
 models:
-- mark: MAX
-  name: TKEE MAX
+- name: TKEE MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/tkee-max
-- mark: MINI
-  name: TKEE MINI
+- name: TKEE MINI
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/tkee-mini
-- mark: MINI NEW
-  name: TKEE MINI NEW
+- name: TKEE MINI NEW
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

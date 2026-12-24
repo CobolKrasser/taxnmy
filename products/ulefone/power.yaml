@@ -17,24 +17,21 @@ aliases:
 - ulefone/power-6
 - ulefone/power-6-eea
 models:
-- mark: '2'
-  name: Power 2
+- name: Power 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/power-2
-- mark: '3'
-  name: Power 3
+- name: Power 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/power-3
-- mark: 3L
-  name: Power_3L
+- name: Power_3L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -42,32 +39,28 @@ models:
   aliases:
   - ulefone/power-3l
   - ulefone/power-3l-eea
-- mark: 3S
-  name: Power 3S
+- name: Power 3S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/power-3s
-- mark: '5'
-  name: Power 5
+- name: Power 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/power-5
-- mark: 5S
-  name: Power 5S
+- name: Power 5S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ulefone/power-5s
-- mark: '6'
-  name: Power_6
+- name: Power_6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

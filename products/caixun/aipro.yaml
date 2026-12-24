@@ -11,24 +11,21 @@ aliases:
 - caixun/aipro4k
 - caixun/aipro4k-tv
 models:
-- mark: AiPro2K
-  name: AiPro2K
+- name: AiPro2K
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - caixun/aipro2k
-- mark: Aipro4K
-  name: Aipro4K
+- name: Aipro4K
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - caixun/aipro4k
-- mark: AiPro4K TV
-  name: AiPro4K TV
+- name: AiPro4K TV
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

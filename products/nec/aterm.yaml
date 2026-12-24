@@ -167,105 +167,91 @@ aliases:
 - nec/aterm-wx5400hp
 - nec/aterm-wx7800t8
 models:
-- mark: 19000T12BE
-  name: Aterm 19000T12BE
+- name: Aterm 19000T12BE
   source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   aliases:
   - nec/aterm-19000t12be
-- mark: CM51FD
-  name: Aterm CM51FD
+- name: Aterm CM51FD
   source: https://www.cve.org/CVERecord?id=CVE-2026-8652
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-8652
   aliases:
   - nec/aterm-cm51fd
-- mark: CR2500P
-  name: Aterm CR2500P
+- name: Aterm CR2500P
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-cr2500p
   - nec/cr2500p
-- mark: GB1200PE
-  name: Aterm GB1200PE
+- name: Aterm GB1200PE
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-gb1200pe
   - nec/gb1200pe
-- mark: GX1200HP
-  name: Aterm GX1200HP
+- name: Aterm GX1200HP
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-gx1200hp
-- mark: GX1200HS4
-  name: Aterm GX1200HS4
+- name: Aterm GX1200HS4
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-gx1200hs4
-- mark: GX621A1
-  name: Aterm GX621A1
+- name: Aterm GX621A1
   source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   aliases:
   - nec/aterm-gx621a1
-- mark: MR01LN
-  name: Aterm MR01LN
+- name: Aterm MR01LN
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-mr01ln
   - nec/mr01ln
-- mark: MR02LN
-  name: Aterm MR02LN
+- name: Aterm MR02LN
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-mr02ln
   - nec/mr02ln
-- mark: MR51FN
-  name: Aterm MR51FN
+- name: Aterm MR51FN
   source: https://www.cve.org/CVERecord?id=CVE-2026-8652
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-8652
   aliases:
   - nec/aterm-mr51fn
-- mark: SH621A1
-  name: Aterm SH621A1
+- name: Aterm SH621A1
   source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   aliases:
   - nec/aterm-sh621a1
-- mark: W1200EX(-MS)
-  name: Aterm W1200EX(-MS)
+- name: Aterm W1200EX(-MS)
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-w1200ex-ms
   - nec/w1200ex-ms
-- mark: W300P
-  name: Aterm W300P
+- name: Aterm W300P
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-w300p
   - nec/w300p
-- mark: WF1200CR
-  name: Aterm WF1200CR
+- name: Aterm WF1200CR
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wf1200cr
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wf1200cr
@@ -275,8 +261,7 @@ models:
   aliases:
   - nec/aterm-wf1200cr
   - nec/wf1200cr
-- mark: WF1200HP
-  name: Aterm WF1200HP
+- name: Aterm WF1200HP
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wf1200hp
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wf1200hp
@@ -286,8 +271,7 @@ models:
   aliases:
   - nec/aterm-wf1200hp
   - nec/wf1200hp
-- mark: WF1200HP2
-  name: Aterm WF1200HP2
+- name: Aterm WF1200HP2
   source: https://openwrt.org/toh/hwdata/nec/nec_nec_aterm_wf1200hp2
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_nec_aterm_wf1200hp2
@@ -297,32 +281,28 @@ models:
   aliases:
   - nec/aterm-wf1200hp2
   - nec/wf1200hp2
-- mark: WF300HP
-  name: Aterm WF300HP
+- name: Aterm WF300HP
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wf300hp
   - nec/wf300hp
-- mark: WF300HP2
-  name: Aterm WF300HP2
+- name: Aterm WF300HP2
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wf300hp2
   - nec/wf300hp2
-- mark: WF800HP
-  name: Aterm WF800HP
+- name: Aterm WF800HP
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wf800hp
   - nec/wf800hp
-- mark: WG1200CR
-  name: Aterm WG1200CR
+- name: Aterm WG1200CR
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1200cr
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1200cr
@@ -332,77 +312,67 @@ models:
   aliases:
   - nec/aterm-wg1200cr
   - nec/wg1200cr
-- mark: WG1200DM4
-  name: Aterm WG1200DM4
+- name: Aterm WG1200DM4
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg1200dm4
-- mark: WG1200HP
-  name: Aterm WG1200HP
+- name: Aterm WG1200HP
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wg1200hp
   - nec/wg1200hp
-- mark: WG1200HP2
-  name: Aterm WG1200HP2
+- name: Aterm WG1200HP2
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg1200hp2
   - nec/wg1200hp2
-- mark: WG1200HP3
-  name: Aterm WG1200HP3
+- name: Aterm WG1200HP3
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg1200hp3
   - nec/wg1200hp3
-- mark: WG1200HP4
-  name: Aterm WG1200HP4
+- name: Aterm WG1200HP4
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg1200hp4
-- mark: WG1200HS
-  name: Aterm WG1200HS
+- name: Aterm WG1200HS
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wg1200hs
   - nec/wg1200hs
-- mark: WG1200HS2
-  name: Aterm WG1200HS2
+- name: Aterm WG1200HS2
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg1200hs2
   - nec/wg1200hs2
-- mark: WG1200HS3
-  name: Aterm WG1200HS3
+- name: Aterm WG1200HS3
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg1200hs3
   - nec/wg1200hs3
-- mark: WG1200HS4
-  name: Aterm WG1200HS4
+- name: Aterm WG1200HS4
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg1200hs4
-- mark: WG1400HP
-  name: Aterm WG1400HP
+- name: Aterm WG1400HP
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1400hp
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1400hp
@@ -412,8 +382,7 @@ models:
   aliases:
   - nec/aterm-wg1400hp
   - nec/wg1400hp
-- mark: WG1800HP
-  name: Aterm WG1800HP
+- name: Aterm WG1800HP
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1800hp
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1800hp
@@ -423,8 +392,7 @@ models:
   aliases:
   - nec/aterm-wg1800hp
   - nec/wg1800hp
-- mark: WG1800HP2
-  name: Aterm WG1800HP2
+- name: Aterm WG1800HP2
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1800hp2
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg1800hp2
@@ -434,56 +402,49 @@ models:
   aliases:
   - nec/aterm-wg1800hp2
   - nec/wg1800hp2
-- mark: WG1800HP3
-  name: Aterm WG1800HP3
+- name: Aterm WG1800HP3
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg1800hp3
   - nec/wg1800hp3
-- mark: WG1800HP4
-  name: Aterm WG1800HP4
+- name: Aterm WG1800HP4
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg1800hp4
   - nec/wg1800hp4
-- mark: WG1810HP(JE)
-  name: Aterm WG1810HP(JE)
+- name: Aterm WG1810HP(JE)
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wg1810hp-je
   - nec/wg1810hp-je
-- mark: WG1810HP(MF)
-  name: Aterm WG1810HP(MF)
+- name: Aterm WG1810HP(MF)
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wg1810hp-mf
   - nec/wg1810hp-mf
-- mark: WG1900HP
-  name: Aterm WG1900HP
+- name: Aterm WG1900HP
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg1900hp
   - nec/wg1900hp
-- mark: WG1900HP2
-  name: Aterm WG1900HP2
+- name: Aterm WG1900HP2
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg1900hp2
   - nec/wg1900hp2
-- mark: WG2200HP
-  name: Aterm WG2200HP
+- name: Aterm WG2200HP
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg2200hp
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg2200hp
@@ -493,16 +454,14 @@ models:
   aliases:
   - nec/aterm-wg2200hp
   - nec/wg2200hp
-- mark: WG2600HM4
-  name: Aterm WG2600HM4
+- name: Aterm WG2600HM4
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg2600hm4
   - nec/wg2600hm4
-- mark: WG2600HP
-  name: Aterm WG2600HP
+- name: Aterm WG2600HP
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg2600hp
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg2600hp
@@ -511,8 +470,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:nec:aterm_wg2600hp&resultsPerPage=1
   aliases:
   - nec/aterm-wg2600hp
-- mark: WG2600HP2
-  name: Aterm WG2600HP2
+- name: Aterm WG2600HP2
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg2600hp2
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg2600hp2
@@ -521,47 +479,41 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:nec:aterm_wg2600hp2&resultsPerPage=1
   aliases:
   - nec/aterm-wg2600hp2
-- mark: WG2600HP3
-  name: Aterm WG2600HP3
+- name: Aterm WG2600HP3
   source: https://openwrt.org/toh/nec/aterm_wg2600hp3
   versions:
     source: https://openwrt.org/toh/nec/aterm_wg2600hp3
   aliases:
   - nec/aterm-wg2600hp3
-- mark: WG2600HP4
-  name: Aterm WG2600HP4
+- name: Aterm WG2600HP4
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg2600hp4
   - nec/wg2600hp4
-- mark: WG2600HS
-  name: Aterm WG2600HS
+- name: Aterm WG2600HS
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg2600hs
   - nec/wg2600hs
-- mark: WG2600HS2
-  name: Aterm WG2600HS2
+- name: Aterm WG2600HS2
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wg2600hs2
   - nec/wg2600hs2
-- mark: WG300HP
-  name: Aterm WG300HP
+- name: Aterm WG300HP
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wg300hp
   - nec/wg300hp
-- mark: WG600HP
-  name: Aterm WG600HP
+- name: Aterm WG600HP
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg600hp
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg600hp
@@ -571,239 +523,209 @@ models:
   aliases:
   - nec/aterm-wg600hp
   - nec/wg600hp
-- mark: WG800HP
-  name: Aterm WG800HP
+- name: Aterm WG800HP
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg800hp
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wg800hp
   aliases:
   - nec/aterm-wg800hp
-- mark: WM3400RN
-  name: Aterm WM3400RN
+- name: Aterm WM3400RN
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wm3400rn
   - nec/wm3400rn
-- mark: WM3450RN
-  name: Aterm WM3450RN
+- name: Aterm WM3450RN
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wm3450rn
   - nec/wm3450rn
-- mark: WM3500R
-  name: Aterm WM3500R
+- name: Aterm WM3500R
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wm3500r
   - nec/wm3500r
-- mark: WM3600R
-  name: Aterm WM3600R
+- name: Aterm WM3600R
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wm3600r
   - nec/wm3600r
-- mark: WM3800R
-  name: Aterm WM3800R
+- name: Aterm WM3800R
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wm3800r
   - nec/wm3800r
-- mark: WR1200H
-  name: Aterm WR1200H
+- name: Aterm WR1200H
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr1200h
   - nec/wr1200h
-- mark: WR4100N
-  name: Aterm WR4100N
+- name: Aterm WR4100N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr4100n
   - nec/wr4100n
-- mark: WR4500N
-  name: Aterm WR4500N
+- name: Aterm WR4500N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr4500n
   - nec/wr4500n
-- mark: WR6600H
-  name: Aterm WR6600H
+- name: Aterm WR6600H
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr6600h
   - nec/wr6600h
-- mark: WR6650S
-  name: Aterm WR6650S
+- name: Aterm WR6650S
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr6650s
   - nec/wr6650s
-- mark: WR6670S
-  name: Aterm WR6670S
+- name: Aterm WR6670S
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr6670s
   - nec/wr6670s
-- mark: WR7800H
-  name: Aterm WR7800H
+- name: Aterm WR7800H
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr7800h
   - nec/wr7800h
-- mark: WR7850S
-  name: Aterm WR7850S
+- name: Aterm WR7850S
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr7850s
   - nec/wr7850s
-- mark: WR7870S
-  name: Aterm WR7870S
+- name: Aterm WR7870S
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr7870s
   - nec/wr7870s
-- mark: WR8100N
-  name: Aterm WR8100N
+- name: Aterm WR8100N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8100n
   - nec/wr8100n
-- mark: WR8150N
-  name: Aterm WR8150N
+- name: Aterm WR8150N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8150n
   - nec/wr8150n
-- mark: WR8160N
-  name: Aterm WR8160N
+- name: Aterm WR8160N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8160n
   - nec/wr8160n
-- mark: WR8165N
-  name: Aterm WR8165N
+- name: Aterm WR8165N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8165n
   - nec/wr8165n
-- mark: WR8166N
-  name: Aterm WR8166N
+- name: Aterm WR8166N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8166n
   - nec/wr8166n
-- mark: WR8170N
-  name: Aterm WR8170N
+- name: Aterm WR8170N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8170n
   - nec/wr8170n
-- mark: WR8175N
-  name: Aterm WR8175N
+- name: Aterm WR8175N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8175n
   - nec/wr8175n
-- mark: WR8200N
-  name: Aterm WR8200N
+- name: Aterm WR8200N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8200n
   - nec/wr8200n
-- mark: WR8300N
-  name: Aterm WR8300N
+- name: Aterm WR8300N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8300n
   - nec/wr8300n
-- mark: WR8370N
-  name: Aterm WR8370N
+- name: Aterm WR8370N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8370n
   - nec/wr8370n
-- mark: WR8400N
-  name: Aterm WR8400N
+- name: Aterm WR8400N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8400n
   - nec/wr8400n
-- mark: WR8500N
-  name: Aterm WR8500N
+- name: Aterm WR8500N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8500n
   - nec/wr8500n
-- mark: WR8600N
-  name: Aterm WR8600N
+- name: Aterm WR8600N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8600n
   - nec/wr8600n
-- mark: WR8700N
-  name: Aterm WR8700N
+- name: Aterm WR8700N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr8700n
   - nec/wr8700n
-- mark: WR8750N
-  name: Aterm WR8750N
+- name: Aterm WR8750N
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wr8750n
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wr8750n
@@ -813,16 +735,14 @@ models:
   aliases:
   - nec/aterm-wr8750n
   - nec/wr8750n
-- mark: WR9300N
-  name: Aterm WR9300N
+- name: Aterm WR9300N
   source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-28005
   aliases:
   - nec/aterm-wr9300n
   - nec/wr9300n
-- mark: WR9500N
-  name: Aterm WR9500N
+- name: Aterm WR9500N
   source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wr9500n
   versions:
     source: https://openwrt.org/toh/hwdata/nec/nec_aterm_wr9500n
@@ -832,68 +752,59 @@ models:
   aliases:
   - nec/aterm-wr9500n
   - nec/wr9500n
-- mark: WX11000T12
-  name: Aterm WX11000T12
+- name: Aterm WX11000T12
   source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   aliases:
   - nec/aterm-wx11000t12
-- mark: WX1500HP
-  name: Aterm WX1500HP
+- name: Aterm WX1500HP
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wx1500hp
   - nec/wx1500hp
-- mark: WX1800HP
-  name: Aterm WX1800HP
+- name: Aterm WX1800HP
   source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   aliases:
   - nec/aterm-wx1800hp
-- mark: WX3000HP
-  name: Aterm WX3000HP
+- name: Aterm WX3000HP
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wx3000hp
   - nec/wx3000hp
-- mark: WX3000HP2
-  name: Aterm WX3000HP2
+- name: Aterm WX3000HP2
   source: https://www.cve.org/CVERecord?id=CVE-2026-4621
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4621
   aliases:
   - nec/aterm-wx3000hp2
-- mark: WX3600HP
-  name: Aterm WX3600HP
+- name: Aterm WX3600HP
   source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-4309
   aliases:
   - nec/aterm-wx3600hp
   - nec/wx3600hp
-- mark: WX4200D5
-  name: Aterm WX4200D5
+- name: Aterm WX4200D5
   source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   aliases:
   - nec/aterm-wx4200d5
   - nec/wx4200d5
-- mark: WX5400HP
-  name: Aterm WX5400HP
+- name: Aterm WX5400HP
   source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   aliases:
   - nec/aterm-wx5400hp
-- mark: WX7800T8
-  name: Aterm WX7800T8
+- name: Aterm WX7800T8
   source: https://www.cve.org/CVERecord?id=CVE-2026-6059
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-6059

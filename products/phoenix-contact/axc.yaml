@@ -12,8 +12,7 @@ aliases:
 - phoenix-contact/axc-1050-xc
 - phoenix-contact/axc-1050xc
 models:
-- mark: '1050'
-  name: AXC 1050
+- name: AXC 1050
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -26,8 +25,7 @@ models:
   - phoenix-contact/axc-1050
   - phoenix-contact/axc-1050-xc
   - phoenix-contact/axc-1050xc
-- mark: '3050'
-  name: AXC 3050
+- name: AXC 3050
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -36,8 +34,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:axc_3050&resultsPerPage=1
   aliases:
   - phoenix-contact/axc-3050
-- mark: F 2152
-  name: AXC F 2152
+- name: AXC F 2152
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

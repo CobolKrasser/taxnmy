@@ -13,8 +13,7 @@ aliases:
 - asus/zenpadc-7-0-z170mg
 - asus/zenpad-c-7-0-z170cg
 models:
-- mark: '7.0'
-  name: ZenPad C 7.0
+- name: ZenPad C 7.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -23,8 +22,7 @@ models:
   - asus/zenpad-c-7-0
   - asus/zenpad-c-7-0-z170c
   - asus/zenpad-c-7-0-z170cg
-- mark: 7.0 (Z170MG)
-  name: ZenPad C 7.0 (Z170MG)
+- name: ZenPad C 7.0 (Z170MG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

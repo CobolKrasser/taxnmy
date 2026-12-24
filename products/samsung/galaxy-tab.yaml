@@ -54,14 +54,12 @@ aliases:
 - samsung/galaxy-tab-2-10-1-gsm
 - samsung/galaxy-tab-2-7-0-gsm
 models:
-- mark: 1st gen
-  name: Galaxy Tab (1st gen)
+- name: Galaxy Tab (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '10.1'
-  name: Galaxy Tab 10.1
+- name: Galaxy Tab 10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -69,16 +67,14 @@ models:
   aliases:
   - samsung/galaxy-tab-10-1
   - samsung/galaxy-tab-10-1-n
-- mark: 10.1 v
-  name: Galaxy Tab 10.1 v
+- name: Galaxy Tab 10.1 v
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-10-1-v
-- mark: 3 Lite 7.0
-  name: Galaxy Tab 3 Lite 7.0
+- name: Galaxy Tab 3 Lite 7.0
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -87,8 +83,7 @@ models:
   aliases:
   - samsung/galaxy-tab-3-lite-7-0
   - samsung/galaxy-tab3-lite-7-0
-- mark: 3 Lite 7.0 VE
-  name: Galaxy Tab 3 Lite 7.0 VE
+- name: Galaxy Tab 3 Lite 7.0 VE
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -96,8 +91,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-3-lite-7-0-ve
-- mark: 3 V
-  name: Galaxy Tab 3 V
+- name: Galaxy Tab 3 V
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -107,8 +101,7 @@ models:
   - samsung/galaxy-tab-3-v
   - samsung/galaxy-tab-3v-7-0
   - samsung/galaxy-tab3v-7-0
-- mark: 4 10.1
-  name: Galaxy Tab 4 10.1
+- name: Galaxy Tab 4 10.1
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -119,8 +112,7 @@ models:
   - samsung/galaxy-tab4-10-1
   - samsung/galaxy-tab4
   - samsung/galaxy-tab-4-10-1-lte
-- mark: 4 7.0
-  name: Galaxy Tab 4 7.0
+- name: Galaxy Tab 4 7.0
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -129,8 +121,7 @@ models:
   aliases:
   - samsung/galaxy-tab-4-7-0
   - samsung/galaxy-tab4-7-0
-- mark: 4 8.0
-  name: Galaxy Tab 4 8.0
+- name: Galaxy Tab 4 8.0
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -139,48 +130,42 @@ models:
   aliases:
   - samsung/galaxy-tab-4-8-0
   - samsung/galaxy-tab4-8-0
-- mark: '7.0'
-  name: Galaxy Tab 7.0
+- name: Galaxy Tab 7.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-7-0
-- mark: 7.0 Plus
-  name: Galaxy Tab 7.0 Plus
+- name: Galaxy Tab 7.0 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-7-0-plus
-- mark: '7.7'
-  name: Galaxy Tab 7.7
+- name: Galaxy Tab 7.7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-7-7
-- mark: 7.7 Plus
-  name: Galaxy Tab 7.7 Plus
+- name: Galaxy Tab 7.7 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-7-7-plus
-- mark: '8.9'
-  name: Galaxy Tab 8.9
+- name: Galaxy Tab 8.9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-8-9
-- mark: Advanced2
-  name: Galaxy Tab Advanced2
+- name: Galaxy Tab Advanced2
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -188,8 +173,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-advanced2
-- mark: J
-  name: Galaxy Tab J
+- name: Galaxy Tab J
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -197,24 +181,21 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-j
-- mark: Plus 7.0
-  name: Galaxy Tab Plus 7.0
+- name: Galaxy Tab Plus 7.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-plus-7-0
-- mark: Q
-  name: Galaxy Tab Q
+- name: Galaxy Tab Q
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab-q
-- mark: Tab2 10.1
-  name: Galaxy Tab2 10.1
+- name: Galaxy Tab2 10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -223,8 +204,7 @@ models:
   - samsung/galaxy-tab2-10-1
   - samsung/galaxy-tab-2-10-1-gsm
   second_source: https://wiki.lineageos.org/devices/espresso3g/
-- mark: Tab2 7.0
-  name: Galaxy Tab2 7.0
+- name: Galaxy Tab2 7.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -233,48 +213,42 @@ models:
   - samsung/galaxy-tab2-7-0
   - samsung/galaxy-tab-2-7-0-gsm
   second_source: https://wiki.lineageos.org/devices/espresso3g/variant1/
-- mark: Tab3
-  name: Galaxy Tab3
+- name: Galaxy Tab3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab3
-- mark: Tab3 10.1
-  name: Galaxy Tab3 10.1
+- name: Galaxy Tab3 10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab3-10-1
-- mark: Tab3 7.0
-  name: Galaxy Tab3 7.0
+- name: Galaxy Tab3 7.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab3-7-0
-- mark: Tab3 8.0
-  name: Galaxy Tab3 8.0
+- name: Galaxy Tab3 8.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab3-8-0
-- mark: Tab3 Kids
-  name: Galaxy Tab3 Kids
+- name: Galaxy Tab3 Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab3-kids
-- mark: TAB3 Lite
-  name: Galaxy TAB3 Lite
+- name: Galaxy TAB3 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -282,16 +256,14 @@ models:
   aliases:
   - samsung/galaxy-tab3-lite
   - samsung/galaxy-tab-3-lite
-- mark: Tab3 VE 7.0
-  name: Galaxy Tab3 VE 7.0
+- name: Galaxy Tab3 VE 7.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab3-ve-7-0
-- mark: Tab4 7
-  name: Galaxy Tab4 7
+- name: Galaxy Tab4 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -299,24 +271,21 @@ models:
   aliases:
   - samsung/galaxy-tab4-7
   - samsung/sm-t230nz
-- mark: Tab4 Active
-  name: Galaxy Tab4 Active
+- name: Galaxy Tab4 Active
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab4-active
-- mark: Tab4 Nook 10.1
-  name: Galaxy Tab4 Nook 10.1
+- name: Galaxy Tab4 Nook 10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-tab4-nook-10-1
-- mark: 3 Lite 7.0 3G
-  name: Galaxy Tab 3 Lite 7.0 3G
+- name: Galaxy Tab 3 Lite 7.0 3G
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -324,8 +293,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-3-lite-7-0-3g
-- mark: 4 8.0 LTE
-  name: Galaxy Tab 4 8.0 LTE
+- name: Galaxy Tab 4 8.0 LTE
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -333,8 +301,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-4-8-0-lte
-- mark: 4 7.0 LTE
-  name: Galaxy Tab 4 7.0 LTE
+- name: Galaxy Tab 4 7.0 LTE
   source: https://endoflife.date/samsung-galaxy-tab
   versions:
     source: https://endoflife.date/samsung-galaxy-tab
@@ -342,8 +309,7 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-4-7-0-lte
-- mark: 3 7.0 LTE
-  name: Galaxy Tab 3 7.0 LTE
+- name: Galaxy Tab 3 7.0 LTE
   source: https://wiki.lineageos.org/devices/lt02ltespr/
   versions:
     assumed: true

@@ -24,64 +24,56 @@ aliases:
 - lenovo/v15-g6-arp
 - lenovo/v15-g6-arp-bios
 models:
-- mark: G2-ALC
-  name: V15 G2-ALC
+- name: V15 G2-ALC
   source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   aliases:
   - lenovo/v15-g2-alc
   - lenovo/v15-g2-alc-laptop-lenovo-bios
-- mark: G2 IJL
-  name: V15 G2 IJL
+- name: V15 G2 IJL
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/v15-g2-ijl
   - lenovo/v15-g2-ijl-laptop-bios
-- mark: G3 ABA
-  name: V15 G3 ABA
+- name: V15 G3 ABA
   source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   aliases:
   - lenovo/v15-g3-aba
   - lenovo/v15-g3-aba-laptop-bios
-- mark: G4 ABP
-  name: V15 G4 ABP
+- name: V15 G4 ABP
   source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   aliases:
   - lenovo/v15-g4-abp
   - lenovo/v15-g4-abp-bios
-- mark: G4 AMN
-  name: V15 G4 AMN
+- name: V15 G4 AMN
   source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-3100
   aliases:
   - lenovo/v15-g4-amn
   - lenovo/v15-g4-amn-bios
-- mark: G4 IAH
-  name: V15 G4 IAH
+- name: V15 G4 IAH
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/v15-g4-iah
   - lenovo/v15-g4-iah-bios
-- mark: G5 IRL
-  name: V15 G5 IRL
+- name: V15 G5 IRL
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   aliases:
   - lenovo/v15-g5-irl
   - lenovo/v15-g5-irl-bios
-- mark: G6 ARP
-  name: V15 G6 ARP
+- name: V15 G6 ARP
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-10587

@@ -18,86 +18,75 @@ aliases:
 - spc/smart-pro
 - spc/smart-ultimate
 models:
-- mark: 1st gen
-  name: SMART (1st gen)
+- name: SMART (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: SMART 2
+- name: SMART 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/smart-2
-- mark: '3'
-  name: SMART 3
+- name: SMART 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/smart-3
-- mark: LITE
-  name: SMART LITE
+- name: SMART LITE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/smart-lite
-- mark: MAX
-  name: SMART MAX
+- name: SMART MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/smart-max
-- mark: MAX_2
-  name: SMART_MAX_2
+- name: SMART_MAX_2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/smart-max-2
-- mark: MAX_3
-  name: SMART_MAX_3
+- name: SMART_MAX_3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/smart-max-3
-- mark: PLUS
-  name: SMART PLUS
+- name: SMART PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/smart-plus
-- mark: PLUS_2
-  name: SMART_PLUS_2
+- name: SMART_PLUS_2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/smart-plus-2
-- mark: PRO
-  name: SMART_PRO
+- name: SMART_PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/smart-pro
-- mark: ULTIMATE
-  name: SMART_ULTIMATE
+- name: SMART_ULTIMATE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

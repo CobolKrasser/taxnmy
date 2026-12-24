@@ -9,15 +9,13 @@ aliases:
 - abb/coresense-hm
 - abb/coresense-m10
 models:
-- mark: HM
-  name: CoreSense HM
+- name: CoreSense HM
   source: https://www.cve.org/CVERecord?id=CVE-2025-3465
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-3465
   aliases:
   - abb/coresense-hm
-- mark: M10
-  name: CoreSense M10
+- name: CoreSense M10
   source: https://www.cve.org/CVERecord?id=CVE-2025-3465
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-3465

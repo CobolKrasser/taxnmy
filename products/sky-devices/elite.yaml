@@ -95,72 +95,63 @@ aliases:
 - sky-devices/elite-t8pusa
 - sky-devices/elite-v55
 models:
-- mark: 4.0S
-  name: ELITE 4.0S
+- name: ELITE 4.0S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-4-0s
-- mark: 45T
-  name: ELITE 45T
+- name: ELITE 45T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-45t
-- mark: 4T
-  name: ELITE 4T
+- name: ELITE 4T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-4t
-- mark: 5.0T
-  name: ELITE 5.0T
+- name: ELITE 5.0T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-5-0t
-- mark: 5T
-  name: ELITE 5T
+- name: ELITE 5T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-5t
-- mark: 63Pro
-  name: Elite 63Pro
+- name: Elite 63Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-63pro
-- mark: 65Max
-  name: Elite_65Max
+- name: Elite_65Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-65max
-- mark: 65Pro
-  name: Elite 65Pro
+- name: Elite 65Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-65pro
-- mark: 67ProLi
-  name: Elite_67ProLi
+- name: Elite_67ProLi
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -168,16 +159,14 @@ models:
   aliases:
   - sky-devices/elite-67proli
   - sky-devices/elite-67pro
-- mark: 6Max
-  name: Elite 6Max
+- name: Elite 6Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-6max
-- mark: 6Pras
-  name: Elite_6Pras
+- name: Elite_6Pras
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -185,72 +174,63 @@ models:
   aliases:
   - sky-devices/elite-6pras
   - sky-devices/elite-6pro
-- mark: A5
-  name: Elite A5
+- name: Elite A5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-a5
-- mark: A55
-  name: Elite A55
+- name: Elite A55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-a55
-- mark: A55Max
-  name: Elite A55Max
+- name: Elite A55Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-a55max
-- mark: A6
-  name: Elite A6
+- name: Elite A6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-a6
-- mark: A63
-  name: Elite A63
+- name: Elite A63
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-a63
-- mark: A63Max
-  name: Elite A63Max
+- name: Elite A63Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-a63max
-- mark: A63Mxca
-  name: Elite A63Mxca
+- name: Elite A63Mxca
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-a63mxca
-- mark: A65
-  name: Elite_A65
+- name: Elite_A65
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-a65
-- mark: B5MS
-  name: Elite_B5MS
+- name: Elite_B5MS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -258,160 +238,140 @@ models:
   aliases:
   - sky-devices/elite-b5ms
   - sky-devices/elite-b5
-- mark: B65
-  name: Elite B65
+- name: Elite B65
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-b65
-- mark: C5
-  name: Elite C5
+- name: Elite C5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-c5
-- mark: C55
-  name: Elite C55
+- name: Elite C55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-c55
-- mark: C63
-  name: Elite C63
+- name: Elite C63
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-c63
-- mark: D5
-  name: Elite_D5
+- name: Elite_D5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-d5
-- mark: D55
-  name: Elite D55
+- name: Elite D55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-d55
-- mark: D55T
-  name: Elite D55T
+- name: Elite D55T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-d55t
-- mark: D5Max
-  name: Elite D5Max
+- name: Elite D5Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-d5max
-- mark: D5T
-  name: Elite_D5T
+- name: Elite_D5T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-d5t
-- mark: D65LIUS
-  name: Elite_D65LIUS
+- name: Elite_D65LIUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-d65lius
-- mark: D65US
-  name: Elite_D65US
+- name: Elite_D65US
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-d65us
-- mark: E5
-  name: Elite_E5
+- name: Elite_E5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-e5
-- mark: E55
-  name: Elite E55
+- name: Elite E55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-e55
-- mark: E55Max
-  name: Elite E55Max
+- name: Elite E55Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-e55max
-- mark: F5
-  name: Elite_F5
+- name: Elite_F5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-f5
-- mark: F55
-  name: Elite F55
+- name: Elite F55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-f55
-- mark: G55
-  name: Elite G55
+- name: Elite G55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-g55
-- mark: G63
-  name: Elite_G63
+- name: Elite_G63
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-g63
-- mark: Go
-  name: Elite Go
+- name: Elite Go
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-go
-- mark: H5
-  name: Elite H5
+- name: Elite H5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -419,184 +379,161 @@ models:
   aliases:
   - sky-devices/elite-h5
   - sky-devices/elite-h5-fw
-- mark: H55_HD
-  name: Elite_H55_HD
+- name: Elite_H55_HD
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-h55-hd
-- mark: I55
-  name: Elite I55
+- name: Elite I55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-i55
-- mark: J55
-  name: Elite_J55
+- name: Elite_J55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-j55
-- mark: J55US
-  name: Elite_J55US
+- name: Elite_J55US
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-j55us
-- mark: M45
-  name: Elite M45
+- name: Elite M45
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-m45
-- mark: M55
-  name: Elite M55
+- name: Elite M55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-m55
-- mark: M5Plus
-  name: Elite M5Plus
+- name: Elite M5Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-m5plus
-- mark: Max
-  name: Elite Max
+- name: Elite Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-max
-- mark: N55
-  name: Elite N55
+- name: Elite N55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-n55
-- mark: N55Max
-  name: Elite N55Max
+- name: Elite N55Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-n55max
-- mark: OctaMax
-  name: Elite OctaMax
+- name: Elite OctaMax
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-octamax
-- mark: OctaX
-  name: Elite OctaX
+- name: Elite OctaX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-octax
-- mark: P5
-  name: Elite P5
+- name: Elite P5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-p5
-- mark: P55_CMax
-  name: Elite_P55_CMax
+- name: Elite_P55_CMax
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-p55-cmax
-- mark: P55_Max_D
-  name: Elite_P55_Max_D
+- name: Elite_P55_Max_D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-p55-max-d
-- mark: P55BMax
-  name: Elite_P55BMax
+- name: Elite_P55BMax
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-p55bmax
-- mark: P55MANAL
-  name: Elite_P55MANAL
+- name: Elite_P55MANAL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-p55manal
-- mark: P55Max
-  name: ELITE_P55Max
+- name: ELITE_P55Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-p55max
-- mark: P55MAXA
-  name: Elite_P55MAXA
+- name: Elite_P55MAXA
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-p55maxa
-- mark: P55MUSAN
-  name: Elite_P55MUSAN
+- name: Elite_P55MUSAN
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-p55musan
-- mark: P55MxUS
-  name: Elite_P55MxUS
+- name: Elite_P55MxUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-p55mxus
-- mark: P55Pro
-  name: Elite P55Pro
+- name: Elite P55Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-p55pro
-- mark: P55US
-  name: ELITE_P55US
+- name: ELITE_P55US
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -604,16 +541,14 @@ models:
   aliases:
   - sky-devices/elite-p55us
   - sky-devices/elite-p55
-- mark: P55XUSA2
-  name: Elite_P55XUSA2
+- name: Elite_P55XUSA2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-p55xusa2
-- mark: PAD8USA
-  name: Elite_PAD8USA
+- name: Elite_PAD8USA
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -621,128 +556,112 @@ models:
   aliases:
   - sky-devices/elite-pad8usa
   - sky-devices/sky-pad8
-- mark: Q55
-  name: Elite_Q55
+- name: Elite_Q55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-q55
-- mark: R55
-  name: Elite R55
+- name: Elite R55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-r55
-- mark: T10
-  name: Elite T10
+- name: Elite T10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t10
-- mark: T10_PRO
-  name: Elite_T10_PRO
+- name: Elite_T10_PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t10-pro
-- mark: T11 Max
-  name: Elite T11 Max
+- name: Elite T11 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t11-max
-- mark: T11Pro2
-  name: Elite_T11Pro2
+- name: Elite_T11Pro2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t11pro2
-- mark: T14PRO
-  name: Elite_T14PRO
+- name: Elite_T14PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t14pro
-- mark: T4
-  name: Elite T4
+- name: Elite T4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t4
-- mark: T45
-  name: Elite T45
+- name: Elite T45
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t45
-- mark: T55
-  name: Elite T55
+- name: Elite T55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t55
-- mark: T57
-  name: ELITE T57
+- name: ELITE T57
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t57
-- mark: T6
-  name: Elite T6
+- name: Elite T6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t6
-- mark: T8
-  name: ELITE T8
+- name: ELITE T8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t8
-- mark: T8Pluss
-  name: Elite_T8Pluss
+- name: Elite_T8Pluss
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t8pluss
-- mark: T8PUSA
-  name: Elite_T8PUSA
+- name: Elite_T8PUSA
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sky-devices/elite-t8pusa
-- mark: V55
-  name: Elite_V55
+- name: Elite_V55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

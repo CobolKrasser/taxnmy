@@ -27,8 +27,7 @@ aliases:
 - rockwell-automation/1768-compactlogix-controllers
 - rockwell-automation/compactlogix-l32e-and-l35e-controllers
 models:
-- mark: '5370'
-  name: CompactLogix 5370
+- name: CompactLogix 5370
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -38,8 +37,7 @@ models:
   aliases:
   - rockwell-automation/compactlogix-5370
   - rockwell-automation/compactlogix-5370-controllers
-- mark: 5370 L1
-  name: CompactLogix 5370 L1
+- name: CompactLogix 5370 L1
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -50,8 +48,7 @@ models:
   - rockwell-automation/compactlogix-5370-l1
   - rockwell-automation/allen-bradley-compactlogix-5370-l1-controllers
   - rockwell-automation/compactlogix-5370-l1-controllers
-- mark: 5370 L2
-  name: CompactLogix 5370 L2
+- name: CompactLogix 5370 L2
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -62,8 +59,7 @@ models:
   - rockwell-automation/compactlogix-5370-l2
   - rockwell-automation/allen-bradley-compactlogix-5370-l2-controllers
   - rockwell-automation/compactlogix-5370-l2-controllers
-- mark: 5370 L3
-  name: CompactLogix 5370 L3
+- name: CompactLogix 5370 L3
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -75,8 +71,7 @@ models:
   - rockwell-automation/allen-bradley-armor-compactlogix-5370-l3-controllers
   - rockwell-automation/allen-bradley-compactlogix-5370-l3-controllers
   - rockwell-automation/compactlogix-5370-l3-controllers
-- mark: '5380'
-  name: CompactLogix 5380
+- name: CompactLogix 5380
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -94,8 +89,7 @@ models:
   aliases:
   - rockwell-automation/compactlogix-5380
   - rockwell-automation/compactlogix-5380-controllers
-- mark: 5380 Process
-  name: CompactLogix 5380 Process
+- name: CompactLogix 5380 Process
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -104,8 +98,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5380_process&resultsPerPage=1
   aliases:
   - rockwell-automation/compactlogix-5380-process
-- mark: '5480'
-  name: CompactLogix 5480
+- name: CompactLogix 5480
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -116,15 +109,13 @@ models:
   - rockwell-automation/compactlogix-5480
   - rockwell-automation/compactlogix-5480-5069-l4
   - rockwell-automation/compactlogix-5480-controllers
-- mark: '1768'
-  name: 1768 CompactLogix controllers
+- name: 1768 CompactLogix controllers
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - rockwell-automation/1768-compactlogix-controllers
-- mark: L32E/L35E
-  name: CompactLogix L32E and L35E controllers
+- name: CompactLogix L32E and L35E controllers
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

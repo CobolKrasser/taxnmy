@@ -17,15 +17,13 @@ aliases:
 - d-link/dgs-1210-28p
 - d-link/dgs-1210-52
 models:
-- mark: 10MP
-  name: DGS-1210-10MP
+- name: DGS-1210-10MP
   source: https://openwrt.org/toh/d-link/dgs-1210-10mp_f1
   versions:
     source: https://openwrt.org/toh/d-link/dgs-1210-10mp_f1
   aliases:
   - d-link/dgs-1210-10mp
-- mark: 10P
-  name: DGS-1210-10P
+- name: DGS-1210-10P
   source: https://openwrt.org/toh/d-link/dgs-1210-16_g1
   versions:
     source: https://openwrt.org/toh/d-link/dgs-1210-16_g1
@@ -34,8 +32,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dgs-1210-10p&resultsPerPage=1
   aliases:
   - d-link/dgs-1210-10p
-- mark: '16'
-  name: DGS-1210-16
+- name: DGS-1210-16
   source: https://openwrt.org/toh/d-link/dgs-1210-16_g1
   versions:
     source: https://openwrt.org/toh/d-link/dgs-1210-16_g1
@@ -44,8 +41,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dgs-1210-16&resultsPerPage=1
   aliases:
   - d-link/dgs-1210-16
-- mark: '20'
-  name: DGS-1210-20
+- name: DGS-1210-20
   source: https://openwrt.org/toh/d-link/dgs-1210-16_g1
   versions:
     source: https://openwrt.org/toh/d-link/dgs-1210-16_g1
@@ -54,15 +50,13 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dgs-1210-20&resultsPerPage=1
   aliases:
   - d-link/dgs-1210-20
-- mark: '26'
-  name: DGS-1210-26
+- name: DGS-1210-26
   source: https://openwrt.org/toh/hwdata/d-link/d-link_dgs-1210-26_f1
   versions:
     source: https://openwrt.org/toh/hwdata/d-link/d-link_dgs-1210-26_f1
   aliases:
   - d-link/dgs-1210-26
-- mark: '28'
-  name: DGS-1210-28
+- name: DGS-1210-28
   source: https://openwrt.org/toh/d-link/dgs-1210-28_f2
   versions:
     source: https://openwrt.org/toh/d-link/dgs-1210-28_f2
@@ -71,8 +65,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dgs-1210-28&resultsPerPage=1
   aliases:
   - d-link/dgs-1210-28
-- mark: 28MP
-  name: DGS-1210-28MP
+- name: DGS-1210-28MP
   source: https://openwrt.org/toh/d-link/dgs-1210-28_f2
   versions:
     source: https://openwrt.org/toh/d-link/dgs-1210-28_f2
@@ -81,8 +74,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dgs-1210-28mp&resultsPerPage=1
   aliases:
   - d-link/dgs-1210-28mp
-- mark: 28P
-  name: DGS-1210-28P
+- name: DGS-1210-28P
   source: https://openwrt.org/toh/d-link/dgs-1210-28_f2
   versions:
     source: https://openwrt.org/toh/d-link/dgs-1210-28_f2
@@ -91,8 +83,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dlink:dgs-1210-28p&resultsPerPage=1
   aliases:
   - d-link/dgs-1210-28p
-- mark: '52'
-  name: DGS-1210-52
+- name: DGS-1210-52
   source: https://openwrt.org/toh/hwdata/d-link/d-link_dgs-1210-52
   versions:
     source: https://openwrt.org/toh/hwdata/d-link/d-link_dgs-1210-52

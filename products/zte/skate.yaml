@@ -10,22 +10,19 @@ aliases:
 - zte/skate-pro
 - zte/skate4-3-h
 models:
-- mark: 1st gen
-  name: Skate (1st gen)
+- name: Skate (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Pro
-  name: Skate Pro
+- name: Skate Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/skate-pro
-- mark: Skate4.3 H
-  name: Skate4.3 H
+- name: Skate4.3 H
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

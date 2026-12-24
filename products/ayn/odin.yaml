@@ -14,44 +14,38 @@ aliases:
 - ayn/odin2-mini
 - ayn/odin2-portal
 models:
-- mark: '2'
-  name: Odin 2
+- name: Odin 2
   source: https://wiki.lineageos.org/devices/odin2/
   versions:
     source: https://wiki.lineageos.org/devices/odin2/
   aliases:
   - ayn/odin-2
-- mark: '3'
-  name: Odin 3
+- name: Odin 3
   source: https://wiki.lineageos.org/devices/odin3/
   versions:
     source: https://wiki.lineageos.org/devices/odin3/
   aliases:
   - ayn/odin-3
-- mark: (M0)
-  name: Odin (M0)
+- name: Odin (M0)
   source: https://wiki.lineageos.org/devices/odin_m0/
   versions:
     source: https://wiki.lineageos.org/devices/odin_m0/
   aliases:
   - ayn/odin-m0
-- mark: (M2)
-  name: Odin (M2)
+- name: Odin (M2)
   source: https://wiki.lineageos.org/devices/odin_m2/
   versions:
     source: https://wiki.lineageos.org/devices/odin_m2/
   aliases:
   - ayn/odin-m2
-- mark: Odin2 Mini
-  name: Odin2 Mini
+- name: Odin2 Mini
   source: https://wiki.lineageos.org/devices/odin2mini/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/odin2mini/
   aliases:
   - ayn/odin2-mini
-- mark: Odin2 Portal
-  name: Odin2 Portal
+- name: Odin2 Portal
   source: https://wiki.lineageos.org/devices/odin2portal/
   versions:
     source: https://wiki.lineageos.org/devices/odin2portal/

@@ -12,38 +12,33 @@ aliases:
 - multilaser/f-pro-2
 - multilaser/f2
 models:
-- mark: 1st gen
-  name: F (1st gen)
+- name: F (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Max 2
-  name: F Max 2
+- name: F Max 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - multilaser/f-max-2
-- mark: Pro
-  name: F Pro
+- name: F Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - multilaser/f-pro
-- mark: Pro 2
-  name: F Pro 2
+- name: F Pro 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - multilaser/f-pro-2
-- mark: F2
-  name: F2
+- name: F2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

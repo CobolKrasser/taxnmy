@@ -15,61 +15,53 @@ aliases:
 - realme/q2-5g
 - realme/q3-5g
 models:
-- mark: 1st gen
-  name: Q (1st gen)
+- name: Q (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Q3 Pro Play
-  name: Q3 Pro Play
+- name: Q3 Pro Play
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/q3-pro-play
-- mark: Q3s
-  name: Q3s
+- name: Q3s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/q3s
-- mark: Q5
-  name: Q5
+- name: Q5
   source: https://wiki.lineageos.org/devices/oscarc/
   versions:
     source: https://wiki.lineageos.org/devices/oscarc/
   aliases:
   - realme/q5
-- mark: Q5 Pro
-  name: Q5 Pro
+- name: Q5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/q5-pro
-- mark: Q5i
-  name: Q5i
+- name: Q5i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/q5i
-- mark: Q2 5G
-  name: Q2 5G
+- name: Q2 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/q2-5g
-- mark: Q3 5G
-  name: Q3 5G
+- name: Q3 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

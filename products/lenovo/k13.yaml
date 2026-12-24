@@ -15,14 +15,12 @@ aliases:
 - lenovo/lenovo-k13-note
 - lenovo/k13-pro
 models:
-- mark: 1st gen
-  name: K13 (1st gen)
+- name: K13 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Note
-  name: K13 Note
+- name: K13 Note
   source: https://wiki.lineageos.org/devices/capri/
   versions:
     source: https://wiki.lineageos.org/devices/capri/variant3/
@@ -30,8 +28,7 @@ models:
   - lenovo/k13-note
   - motorola/lenovo-k13-note
   - lenovo/lenovo-k13-note
-- mark: Pro
-  name: K13 Pro
+- name: K13 Pro
   source: https://wiki.lineageos.org/devices/caprip/
   versions:
     source: https://wiki.lineageos.org/devices/caprip/variant2/

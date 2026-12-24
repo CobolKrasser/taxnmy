@@ -11,24 +11,21 @@ aliases:
 - blu/pure-xl
 - blu/pure-xr
 models:
-- mark: View
-  name: Pure View
+- name: Pure View
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/pure-view
-- mark: XL
-  name: PURE XL
+- name: PURE XL
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/pure-xl
-- mark: XR
-  name: PURE XR
+- name: PURE XR
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

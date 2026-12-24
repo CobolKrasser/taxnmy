@@ -11,22 +11,19 @@ aliases:
 - tecno/s1-pro
 - tecno/s1e-pro
 models:
-- mark: 1st gen
-  name: S1 (1st gen)
+- name: S1 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Lite
-  name: S1 Lite
+- name: S1 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/s1-lite
-- mark: Pro
-  name: S1 Pro
+- name: S1 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

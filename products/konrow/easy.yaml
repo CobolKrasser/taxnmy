@@ -15,32 +15,28 @@ aliases:
 - konrow/easy55
 - konrow/easy62
 models:
-- mark: K55
-  name: EASY_K55
+- name: EASY_K55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - konrow/easy-k55
-- mark: S55P
-  name: EASY_S55P
+- name: EASY_S55P
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - konrow/easy-s55p
-- mark: S55P 2021
-  name: EASY S55P 2021
+- name: EASY S55P 2021
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - konrow/easy-s55p-2021
-- mark: EASY5
-  name: EASY5
+- name: EASY5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -48,16 +44,14 @@ models:
   aliases:
   - konrow/easy5
   - konrow/easy-5
-- mark: EASY55
-  name: EASY55
+- name: EASY55
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - konrow/easy55
-- mark: EASY62
-  name: EASY62
+- name: EASY62
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

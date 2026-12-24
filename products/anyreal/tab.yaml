@@ -11,24 +11,21 @@ aliases:
 - anyreal/tab-e3-max
 - anyreal/tab-g5
 models:
-- mark: A9
-  name: Tab A9
+- name: Tab A9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - anyreal/tab-a9
-- mark: E3 Max
-  name: Tab E3 Max
+- name: Tab E3 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - anyreal/tab-e3-max
-- mark: G5
-  name: Tab G5
+- name: Tab G5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

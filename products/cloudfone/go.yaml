@@ -10,16 +10,14 @@ aliases:
 - cloudfone/go-connect-lite-2
 - cloudfone/go-sp-2
 models:
-- mark: Connect Lite 2
-  name: Go Connect Lite 2
+- name: Go Connect Lite 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - cloudfone/go-connect-lite-2
-- mark: SP 2
-  name: Go SP 2
+- name: Go SP 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

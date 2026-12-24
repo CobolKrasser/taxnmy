@@ -10,16 +10,14 @@ aliases:
 - qsmart/hot-1
 - qsmart/hot-5
 models:
-- mark: '1'
-  name: Hot 1
+- name: Hot 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qsmart/hot-1
-- mark: '5'
-  name: Hot 5
+- name: Hot 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

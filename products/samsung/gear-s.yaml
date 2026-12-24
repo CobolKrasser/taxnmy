@@ -14,8 +14,7 @@ aliases:
 - samsung/gear-s3-frontier-lte
 - samsung/gear-s3-classic-lte
 models:
-- mark: 1st gen
-  name: Gear S (1st gen)
+- name: Gear S (1st gen)
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -24,8 +23,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:samsung:gear_s&resultsPerPage=1
   archived:
     source: https://endoflife.date/samsung-mobile
-- mark: S2
-  name: Gear S2
+- name: Gear S2
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -37,8 +35,7 @@ models:
   aliases:
   - samsung/gear-s2
   - samsung/gear-s2-classic
-- mark: S3 classic
-  name: Gear S3 classic
+- name: Gear S3 classic
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -47,8 +44,7 @@ models:
   aliases:
   - samsung/gear-s3-classic
   - samsung/gear-s3-classic-lte
-- mark: S3 frontier
-  name: Gear S3 frontier
+- name: Gear S3 frontier
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -57,8 +53,7 @@ models:
   aliases:
   - samsung/gear-s3-frontier
   - samsung/gear-s3-frontier-lte
-- mark: Gear S2 classic 3G
-  name: Gear S2 classic 3G
+- name: Gear S2 classic 3G
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile

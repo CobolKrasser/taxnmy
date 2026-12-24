@@ -11,30 +11,26 @@ aliases:
 - spc/gen-max
 - spc/gen-plus
 models:
-- mark: 1st gen
-  name: GEN (1st gen)
+- name: GEN (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: LITE
-  name: GEN LITE
+- name: GEN LITE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gen-lite
-- mark: MAX
-  name: GEN MAX
+- name: GEN MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - spc/gen-max
-- mark: PLUS
-  name: GEN PLUS
+- name: GEN PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

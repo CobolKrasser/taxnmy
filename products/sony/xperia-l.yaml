@@ -12,14 +12,12 @@ aliases:
 - sony/xperia-l3
 - sony/xperia-l4
 models:
-- mark: 1st gen
-  name: Xperia L (1st gen)
+- name: Xperia L (1st gen)
   source: https://wiki.lineageos.org/devices/taoshan/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/taoshan/
-- mark: L1
-  name: Xperia L1
+- name: Xperia L1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -29,16 +27,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sony:xperia_l1&resultsPerPage=1
   aliases:
   - sony/xperia-l1
-- mark: L2
-  name: Xperia L2
+- name: Xperia L2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - sony/xperia-l2
-- mark: L3
-  name: Xperia L3
+- name: Xperia L3
   source: https://endoflife.date/sony-xperia
   versions:
     source: https://endoflife.date/sony-xperia
@@ -46,8 +42,7 @@ models:
     source: https://endoflife.date/sony-xperia
   aliases:
   - sony/xperia-l3
-- mark: L4
-  name: Xperia L4
+- name: Xperia L4
   source: https://endoflife.date/sony-xperia
   versions:
     source: https://endoflife.date/sony-xperia

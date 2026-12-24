@@ -29,14 +29,12 @@ aliases:
 - teclast/t50pro-w-eea
 - teclast/t50pro-w-row
 models:
-- mark: 1st gen
-  name: T50 (1st gen)
+- name: T50 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2022'
-  name: T50_2022
+- name: T50_2022
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -46,8 +44,7 @@ models:
   - teclast/t50-2022-eea
   - teclast/t50-2022-row
   - teclast/t50-2022-rus
-- mark: T50Air
-  name: T50Air
+- name: T50Air
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -55,8 +52,7 @@ models:
   aliases:
   - teclast/t50air
   - teclast/t50air-eea
-- mark: T50Max
-  name: T50Max
+- name: T50Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -65,8 +61,7 @@ models:
   - teclast/t50max
   - teclast/t50max-eea
   - teclast/t50max-row
-- mark: T50Mini
-  name: T50Mini
+- name: T50Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -74,8 +69,7 @@ models:
   aliases:
   - teclast/t50mini
   - teclast/t50mini-eea
-- mark: T50Mini_A
-  name: T50Mini_A
+- name: T50Mini_A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -84,8 +78,7 @@ models:
   - teclast/t50mini-a
   - teclast/t50mini-a-eea
   - teclast/t50mini-a-row
-- mark: T50Plus_E
-  name: T50Plus_E
+- name: T50Plus_E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -93,8 +86,7 @@ models:
   aliases:
   - teclast/t50plus-e
   - teclast/t50plus-e-eea
-- mark: T50Pro_W
-  name: T50Pro_W
+- name: T50Pro_W
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

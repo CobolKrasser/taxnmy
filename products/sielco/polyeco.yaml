@@ -10,8 +10,7 @@ aliases:
 - sielco/polyeco300
 - sielco/polyeco500
 models:
-- mark: PolyEco1000
-  name: PolyEco1000
+- name: PolyEco1000
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -20,8 +19,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sielco:polyeco1000&resultsPerPage=1
   aliases:
   - sielco/polyeco1000
-- mark: PolyEco300
-  name: PolyEco300
+- name: PolyEco300
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -30,8 +28,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:sielco:polyeco300&resultsPerPage=1
   aliases:
   - sielco/polyeco300
-- mark: PolyEco500
-  name: PolyEco500
+- name: PolyEco500
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

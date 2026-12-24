@@ -10,16 +10,14 @@ aliases:
 - lenovo/moto-e3
 - lenovo/moto-e3-power
 models:
-- mark: E3
-  name: Moto E3
+- name: Moto E3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/moto-e3
-- mark: E3 Power
-  name: Moto E3 Power
+- name: Moto E3 Power
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

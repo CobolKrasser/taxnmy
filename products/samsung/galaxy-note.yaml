@@ -48,30 +48,26 @@ aliases:
 - samsung/galaxy-note-2-lte
 - samsung/galaxy-note20-ultra-5g
 models:
-- mark: 1st gen
-  name: Galaxy Note (1st gen)
+- name: Galaxy Note (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '10.1'
-  name: Galaxy Note 10.1
+- name: Galaxy Note 10.1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-note-10-1
-- mark: 10.1 2014 Edition
-  name: Galaxy Note 10.1 2014 Edition
+- name: Galaxy Note 10.1 2014 Edition
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-note-10-1-2014-edition
-- mark: 3 Neo
-  name: Galaxy Note 3 Neo
+- name: Galaxy Note 3 Neo
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -80,8 +76,7 @@ models:
   aliases:
   - samsung/galaxy-note-3-neo
   - samsung/galaxy-note3-neo
-- mark: 3 Neo Duos
-  name: Galaxy Note 3 Neo Duos
+- name: Galaxy Note 3 Neo Duos
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -89,8 +84,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-note-3-neo-duos
-- mark: 4 Duos
-  name: Galaxy Note 4 Duos
+- name: Galaxy Note 4 Duos
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -98,8 +92,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-note-4-duos
-- mark: '5'
-  name: Galaxy Note 5
+- name: Galaxy Note 5
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -113,8 +106,7 @@ models:
   - samsung/galaxy-note5
   - samsung/galaxy-note-5-usa
   - samsung/galaxy-note-5-duos
-- mark: '7'
-  name: Galaxy Note 7
+- name: Galaxy Note 7
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -123,8 +115,7 @@ models:
   aliases:
   - samsung/galaxy-note-7
   - samsung/galaxy-note-7-usa
-- mark: '8.0'
-  name: Galaxy Note 8.0
+- name: Galaxy Note 8.0
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -133,8 +124,7 @@ models:
   - samsung/galaxy-note-8-0
   - samsung/galaxy-note-8-0-wi-fi
   second_source: https://wiki.lineageos.org/devices/n5110/
-- mark: '9'
-  name: Galaxy Note 9
+- name: Galaxy Note 9
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -143,8 +133,7 @@ models:
   aliases:
   - samsung/galaxy-note-9
   - samsung/galaxy-note9
-- mark: Edge
-  name: Galaxy Note Edge
+- name: Galaxy Note Edge
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -155,8 +144,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-note-edge
-- mark: FE
-  name: Galaxy Note FE
+- name: Galaxy Note FE
   source: https://endoflife.date/samsung-mobile
   second_source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -166,8 +154,7 @@ models:
   aliases:
   - samsung/galaxy-note-fe
   - samsung/galaxy-note-fan-edition
-- mark: Note10 Lite
-  name: Galaxy Note10 Lite
+- name: Galaxy Note10 Lite
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -175,8 +162,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-note10-lite
-- mark: Note2
-  name: Galaxy Note2
+- name: Galaxy Note2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -189,8 +175,7 @@ models:
   - samsung/galaxy-note-ii
   - samsung/galaxy-note-2-lte
   second_source: https://wiki.lineageos.org/devices/t0lte/
-- mark: Note20
-  name: Galaxy Note20
+- name: Galaxy Note20
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -203,8 +188,7 @@ models:
   - samsung/galaxy-note20
   - samsung/galaxy-note20-ultra
   - samsung/galaxy-note20-ultra-5g
-- mark: Note3
-  name: Galaxy Note3
+- name: Galaxy Note3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -217,8 +201,7 @@ models:
   - samsung/galaxy-note3-duos
   - samsung/galaxy-note-3-lte-n9005-p
   second_source: https://wiki.lineageos.org/devices/hlte/
-- mark: Note4
-  name: Galaxy Note4
+- name: Galaxy Note4
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -229,8 +212,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-note4
-- mark: Note7
-  name: Galaxy Note7
+- name: Galaxy Note7
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -238,8 +220,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-note7
-- mark: Note8
-  name: Galaxy Note8
+- name: Galaxy Note8
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -250,8 +231,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-note8
-- mark: Note10
-  name: Galaxy Note10
+- name: Galaxy Note10
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -260,24 +240,21 @@ models:
   aliases:
   - samsung/galaxy-note10
   - samsung/galaxy-note10-plus
-- mark: 10.1 Wi-Fi (2014)
-  name: Galaxy Note 10.1 Wi-Fi (2014)
+- name: Galaxy Note 10.1 Wi-Fi (2014)
   source: https://wiki.lineageos.org/devices/n1awifi/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/n1awifi/
   aliases:
   - samsung/galaxy-note-10-1-wi-fi-2014
-- mark: Galaxy Note4 S-LTE
-  name: Galaxy Note4 S-LTE
+- name: Galaxy Note4 S-LTE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-note4-s-lte
-- mark: Galaxy Note10+ 5G
-  name: Galaxy Note10+ 5G
+- name: Galaxy Note10+ 5G
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -285,24 +262,21 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-note10-plus-5g
-- mark: 3 LTE (N900T/V/W8)
-  name: Galaxy Note 3 LTE (N900T/V/W8)
+- name: Galaxy Note 3 LTE (N900T/V/W8)
   source: https://wiki.lineageos.org/devices/hltetmo/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/hltetmo/
   aliases:
   - samsung/galaxy-note-3-lte-n900t-v-w8
-- mark: 3 LTE (N900K/L/S)
-  name: Galaxy Note 3 LTE (N900K/L/S)
+- name: Galaxy Note 3 LTE (N900K/L/S)
   source: https://wiki.lineageos.org/devices/hltekor/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/hltekor/
   aliases:
   - samsung/galaxy-note-3-lte-n900k-l-s
-- mark: 3 (International 3G)
-  name: Galaxy Note 3 (International 3G)
+- name: Galaxy Note 3 (International 3G)
   source: https://wiki.lineageos.org/devices/ha3g/
   versions:
     assumed: true

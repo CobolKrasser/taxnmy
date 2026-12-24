@@ -10,16 +10,14 @@ aliases:
 - micromax/in-note1
 - micromax/in-note2
 models:
-- mark: Note1
-  name: IN_Note1
+- name: IN_Note1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - micromax/in-note1
-- mark: Note2
-  name: IN_Note2
+- name: IN_Note2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

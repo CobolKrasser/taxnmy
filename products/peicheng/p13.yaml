@@ -13,24 +13,21 @@ aliases:
 - peicheng/p13tmax-eea
 - peicheng/p13ultra
 models:
-- mark: P13Max
-  name: P13Max
+- name: P13Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - peicheng/p13max
-- mark: P13PRO
-  name: P13PRO
+- name: P13PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - peicheng/p13pro
-- mark: P13TMax
-  name: P13TMax
+- name: P13TMax
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -38,8 +35,7 @@ models:
   aliases:
   - peicheng/p13tmax
   - peicheng/p13tmax-eea
-- mark: P13Ultra
-  name: P13Ultra
+- name: P13Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

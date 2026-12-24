@@ -100,8 +100,7 @@ aliases:
 - blackview/tab-90-wifi-neu
 - blackview/tab-60-pro-kids
 models:
-- mark: '10'
-  name: Tab 10
+- name: Tab 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -109,24 +108,21 @@ models:
   aliases:
   - blackview/tab-10
   - blackview/tab10
-- mark: 10 Pro
-  name: Tab 10 Pro
+- name: Tab 10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-10-pro
-- mark: '13'
-  name: Tab 13
+- name: Tab 13
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-13
-- mark: 13 Pro
-  name: Tab 13 Pro
+- name: Tab 13 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -135,8 +131,7 @@ models:
   - blackview/tab-13-pro
   - blackview/tab13pro-eea
   - blackview/tab13pro-neu
-- mark: '15'
-  name: Tab_15
+- name: Tab_15
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -151,48 +146,42 @@ models:
   - blackview/tab15pro-eea
   - blackview/tab15pro-neu
   - blackview/tab15pro-ru
-- mark: 16 Pro
-  name: Tab 16 Pro
+- name: Tab 16 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-16-pro
-- mark: '18'
-  name: Tab 18
+- name: Tab 18
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-18
-- mark: 20 Kids
-  name: Tab 20 Kids
+- name: Tab 20 Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-20-kids
-- mark: 3 Kids
-  name: Tab 3 Kids
+- name: Tab 3 Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-3-kids
-- mark: 50 Kids
-  name: Tab 50 Kids
+- name: Tab 50 Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-50-kids
-- mark: '60'
-  name: Tab 60
+- name: Tab 60
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -200,16 +189,14 @@ models:
   aliases:
   - blackview/tab-60
   - blackview/tab-60-kids
-- mark: 60 Pro
-  name: Tab 60 Pro
+- name: Tab 60 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-60-pro
-- mark: '7'
-  name: Tab_7
+- name: Tab_7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -218,24 +205,21 @@ models:
   - blackview/tab-7
   - blackview/tab-7-eea
   - blackview/tab-7-neu
-- mark: '80'
-  name: Tab 80
+- name: Tab 80
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-80
-- mark: 80 Kids
-  name: Tab 80 Kids
+- name: Tab 80 Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-80-kids
-- mark: '90'
-  name: Tab 90
+- name: Tab 90
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -245,24 +229,21 @@ models:
   - blackview/tab-90-wifi
   - blackview/tab-90-wifi-eea
   - blackview/tab-90-wifi-neu
-- mark: A5 Kids
-  name: Tab A5 Kids
+- name: Tab A5 Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-a5-kids
-- mark: A6 Kids
-  name: Tab A6 Kids
+- name: Tab A6 Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-a6-kids
-- mark: Tab11
-  name: Tab11
+- name: Tab11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -274,8 +255,7 @@ models:
   - blackview/tab11-neu
   - blackview/tab11-row
   - blackview/tab11-ru
-- mark: Tab11SE
-  name: Tab11SE
+- name: Tab11SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -285,8 +265,7 @@ models:
   - blackview/tab11se-eea
   - blackview/tab11se-neu
   - blackview/tab11se-ru
-- mark: Tab12
-  name: Tab12
+- name: Tab12
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -296,8 +275,7 @@ models:
   - blackview/tab12-eea
   - blackview/tab12-neu
   - blackview/tab12-ruu
-- mark: Tab12Pro
-  name: Tab12Pro
+- name: Tab12Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -307,8 +285,7 @@ models:
   - blackview/tab12pro-eea
   - blackview/tab12pro-neu
   - blackview/tab12pro-ru
-- mark: Tab16
-  name: Tab16
+- name: Tab16
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -318,8 +295,7 @@ models:
   - blackview/tab16-eea
   - blackview/tab16-neu
   - blackview/tab16-ru
-- mark: Tab6
-  name: Tab6
+- name: Tab6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -331,8 +307,7 @@ models:
   - blackview/tab6kids
   - blackview/tab6kids-eea
   - blackview/tab6kids-ru
-- mark: Tab6s
-  name: Tab6s
+- name: Tab6s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -341,8 +316,7 @@ models:
   - blackview/tab6s
   - blackview/tab6s-eea
   - blackview/tab6s-neu
-- mark: Tab7Pro
-  name: Tab7Pro
+- name: Tab7Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -351,8 +325,7 @@ models:
   - blackview/tab7pro
   - blackview/tab7pro-eea
   - blackview/tab7pro-neu
-- mark: Tab8
-  name: Tab8
+- name: Tab8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -364,8 +337,7 @@ models:
   - blackview/tab8-row
   - blackview/tab8-ru
   - blackview/tab8-rus
-- mark: Tab9
-  name: Tab9
+- name: Tab9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -375,8 +347,7 @@ models:
   - blackview/tab9-eea
   - blackview/tab9-neu
   - blackview/tab9-ru
-- mark: 7_WiFi
-  name: Tab_7_WiFi
+- name: Tab_7_WiFi
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -385,24 +356,21 @@ models:
   - blackview/tab-7-wifi
   - blackview/tab-7-wifi-eea
   - blackview/tab-7-wifi-neu
-- mark: 9 WiFi
-  name: Tab 9 WiFi
+- name: Tab 9 WiFi
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-9-wifi
-- mark: 10 WiFi
-  name: Tab 10 WiFi
+- name: Tab 10 WiFi
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-10-wifi
-- mark: 60 WiFi
-  name: Tab 60 WiFi
+- name: Tab 60 WiFi
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -410,8 +378,7 @@ models:
   aliases:
   - blackview/tab-60-wifi
   - blackview/tab-60-wifi-eea
-- mark: Tab11WiFi
-  name: Tab11WiFi
+- name: Tab11WiFi
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -421,16 +388,14 @@ models:
   - blackview/tab11wifi-eea
   - blackview/tab11wifi-neu
   - blackview/tab11wifi-ru
-- mark: 8 WiFi
-  name: Tab 8 WiFi
+- name: Tab 8 WiFi
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/tab-8-wifi
-- mark: 60 Pro Kids
-  name: Tab 60 Pro Kids
+- name: Tab 60 Pro Kids
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -10,16 +10,14 @@ aliases:
 - asus/zenfone-max-plus-m1-zb570tl
 - asus/zenfone-max-plus-m2-zb634kl
 models:
-- mark: M1 (ZB570TL)
-  name: ZenFone Max Plus M1 (ZB570TL)
+- name: ZenFone Max Plus M1 (ZB570TL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-max-plus-m1-zb570tl
-- mark: M2 (ZB634KL)
-  name: ZenFone Max Plus M2 (ZB634KL)
+- name: ZenFone Max Plus M2 (ZB634KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

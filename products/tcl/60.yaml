@@ -11,24 +11,21 @@ aliases:
 - tcl/60-se
 - tcl/60-se-nxtpaper-5g
 models:
-- mark: NXTPAPER
-  name: 60 NXTPAPER
+- name: 60 NXTPAPER
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/60-nxtpaper
-- mark: SE
-  name: 60 SE
+- name: 60 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/60-se
-- mark: SE NXTPAPER 5G
-  name: 60 SE NXTPAPER 5G
+- name: 60 SE NXTPAPER 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

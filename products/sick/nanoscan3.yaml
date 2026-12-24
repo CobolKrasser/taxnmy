@@ -9,8 +9,7 @@ aliases:
 - sick/nanoscan3-core-i-o
 - sick/nanoscan3-pro-i-o
 models:
-- mark: Core I/O
-  name: nanoScan3 Core I/O
+- name: nanoScan3 Core I/O
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json
@@ -19,8 +18,7 @@ models:
     source: https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0003.json
   aliases:
   - sick/nanoscan3-core-i-o
-- mark: Pro I/O
-  name: nanoScan3 Pro I/O
+- name: nanoScan3 Pro I/O
   source: https://www.sick.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.sick.com/.well-known/csaf/provider-metadata.json

@@ -67,152 +67,133 @@ aliases:
 - asus/zenfone-3-zoom-ze553kl
 - asus/zenfone-6-a600cg
 models:
-- mark: '10'
-  name: Zenfone 10
+- name: Zenfone 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-10
-- mark: 11 Ultra
-  name: Zenfone 11 Ultra
+- name: Zenfone 11 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-11-ultra
-- mark: 12 Ultra
-  name: Zenfone 12 Ultra
+- name: Zenfone 12 Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-12-ultra
-- mark: 2 (1080p)
-  name: Zenfone 2 (1080p)
+- name: Zenfone 2 (1080p)
   source: https://wiki.lineageos.org/devices/Z00A/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/Z00A/
   aliases:
   - asus/zenfone-2-1080p
-- mark: 2 (720p)
-  name: Zenfone 2 (720p)
+- name: Zenfone 2 (720p)
   source: https://wiki.lineageos.org/devices/Z008/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/Z008/
   aliases:
   - asus/zenfone-2-720p
-- mark: 2 Laser (1080p)
-  name: Zenfone 2 Laser (1080p)
+- name: Zenfone 2 Laser (1080p)
   source: https://wiki.lineageos.org/devices/Z00T/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/Z00T/
   aliases:
   - asus/zenfone-2-laser-1080p
-- mark: 2 Laser (720p)
-  name: Zenfone 2 Laser (720p)
+- name: Zenfone 2 Laser (720p)
   source: https://wiki.lineageos.org/devices/Z00L/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/Z00L/
   aliases:
   - asus/zenfone-2-laser-720p
-- mark: 2 Laser (ZE500KG)
-  name: ZenFone 2 Laser (ZE500KG)
+- name: ZenFone 2 Laser (ZE500KG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-2-laser-ze500kg
-- mark: 2 Laser (ZE500KL)
-  name: ZenFone 2 Laser (ZE500KL)
+- name: ZenFone 2 Laser (ZE500KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-2-laser-ze500kl
-- mark: 2 Laser (ZE550KG)
-  name: ZenFone 2 Laser (ZE550KG)
+- name: ZenFone 2 Laser (ZE550KG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-2-laser-ze550kg
-- mark: 2 Laser (ZE550KL)
-  name: ZenFone 2 Laser (ZE550KL)
+- name: ZenFone 2 Laser (ZE550KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-2-laser-ze550kl
-- mark: 2 Laser (ZE551KL)
-  name: ZenFone 2 Laser (ZE551KL)
+- name: ZenFone 2 Laser (ZE551KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-2-laser-ze551kl
-- mark: 2 Laser (ZE600KL)
-  name: ZenFone 2 Laser (ZE600KL)
+- name: ZenFone 2 Laser (ZE600KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-2-laser-ze600kl
-- mark: 2 Laser (ZE601KL)
-  name: ZenFone 2 Laser (ZE601KL)
+- name: ZenFone 2 Laser (ZE601KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-2-laser-ze601kl
-- mark: 2 Selfie (1080p)
-  name: Zenfone 2 Selfie (1080p)
+- name: Zenfone 2 Selfie (1080p)
   source: https://wiki.lineageos.org/devices/Z00T/variant2/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/Z00T/variant2/
   aliases:
   - asus/zenfone-2-selfie-1080p
-- mark: 2 (ZE500CL)
-  name: Zenfone 2 (ZE500CL)
+- name: Zenfone 2 (ZE500CL)
   source: https://wiki.lineageos.org/devices/Z00D/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/Z00D/
   aliases:
   - asus/zenfone-2-ze500cl
-- mark: 2 (ZE550ML)
-  name: ZenFone 2 (ZE550ML)
+- name: ZenFone 2 (ZE550ML)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-2-ze550ml
-- mark: 2 (ZE551ML)
-  name: ZenFone 2 (ZE551ML)
+- name: ZenFone 2 (ZE551ML)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-2-ze551ml
-- mark: '3'
-  name: Zenfone 3
+- name: Zenfone 3
   source: https://wiki.lineageos.org/devices/zenfone3/
   versions:
     assumed: true
@@ -222,223 +203,195 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:zenfone_3&resultsPerPage=1
   aliases:
   - asus/zenfone-3
-- mark: 3 Deluxe (ZS550KL)
-  name: ZenFone 3 Deluxe (ZS550KL)
+- name: ZenFone 3 Deluxe (ZS550KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-3-deluxe-zs550kl
-- mark: 3 Deluxe (ZS570KL)
-  name: ZenFone 3 Deluxe (ZS570KL)
+- name: ZenFone 3 Deluxe (ZS570KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-3-deluxe-zs570kl
-- mark: 3 Laser (ZC551KL)
-  name: ZenFone 3 Laser (ZC551KL)
+- name: ZenFone 3 Laser (ZC551KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-3-laser-zc551kl
-- mark: 3 Max (ZC520TL)
-  name: ZenFone 3 Max (ZC520TL)
+- name: ZenFone 3 Max (ZC520TL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-3-max-zc520tl
-- mark: 3 Max (ZC553KL)
-  name: ZenFone 3 Max (ZC553KL)
+- name: ZenFone 3 Max (ZC553KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-3-max-zc553kl
-- mark: 3 Ultra (ZU680KL)
-  name: ZenFone 3 Ultra (ZU680KL)
+- name: ZenFone 3 Ultra (ZU680KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-3-ultra-zu680kl
-- mark: 3 (ZE520KL)
-  name: ZenFone 3 (ZE520KL)
+- name: ZenFone 3 (ZE520KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-3-ze520kl
-- mark: 3s Max (ZC521TL)
-  name: ZenFone 3s Max (ZC521TL)
+- name: ZenFone 3s Max (ZC521TL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-3s-max-zc521tl
-- mark: 4 (A400CG)
-  name: ZenFone 4 (A400CG)
+- name: ZenFone 4 (A400CG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-4-a400cg
-- mark: 4 (A450CG)
-  name: ZenFone 4 (A450CG)
+- name: ZenFone 4 (A450CG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-4-a450cg
-- mark: 4 Max (ZC520KL)
-  name: ZenFone 4 Max (ZC520KL)
+- name: ZenFone 4 Max (ZC520KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-4-max-zc520kl
-- mark: 4 Max (ZC554KL)
-  name: ZenFone 4 Max (ZC554KL)
+- name: ZenFone 4 Max (ZC554KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-4-max-zc554kl
-- mark: 4 Pro (ZS551KL)
-  name: ZenFone 4 Pro (ZS551KL)
+- name: ZenFone 4 Pro (ZS551KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-4-pro-zs551kl
-- mark: 4 Selfie Lite (ZB520KL)
-  name: ZenFone 4 Selfie Lite (ZB520KL)
+- name: ZenFone 4 Selfie Lite (ZB520KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-4-selfie-lite-zb520kl
-- mark: 4 Selfie Pro (ZD552KL)
-  name: ZenFone 4 Selfie Pro (ZD552KL)
+- name: ZenFone 4 Selfie Pro (ZD552KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-4-selfie-pro-zd552kl
-- mark: 4 Selfie (ZD553KL)
-  name: ZenFone 4 Selfie (ZD553KL)
+- name: ZenFone 4 Selfie (ZD553KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-4-selfie-zd553kl
-- mark: 4 (ZE554KL)
-  name: ZenFone 4 (ZE554KL)
+- name: ZenFone 4 (ZE554KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-4-ze554kl
-- mark: '5'
-  name: ZenFone 5
+- name: ZenFone 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-5
-- mark: 5 (A500CG)
-  name: ZenFone 5 (A500CG)
+- name: ZenFone 5 (A500CG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-5-a500cg
-- mark: 5 (A501CG)
-  name: ZenFone 5 (A501CG)
+- name: ZenFone 5 (A501CG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-5-a501cg
-- mark: 5 (A502CG)
-  name: ZenFone 5 (A502CG)
+- name: ZenFone 5 (A502CG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-5-a502cg
-- mark: 5 Lite (ZC600KL)
-  name: ZenFone 5 Lite (ZC600KL)
+- name: ZenFone 5 Lite (ZC600KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-5-lite-zc600kl
-- mark: 5 (ZE620KL)
-  name: ZenFone 5 (ZE620KL)
+- name: ZenFone 5 (ZE620KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-5-ze620kl
-- mark: 5Z (ZS620KL)
-  name: Zenfone 5Z (ZS620KL)
+- name: Zenfone 5Z (ZS620KL)
   source: https://wiki.lineageos.org/devices/Z01R/
   versions:
     source: https://wiki.lineageos.org/devices/Z01R/
   aliases:
   - asus/zenfone-5z-zs620kl
-- mark: '6'
-  name: ZenFone 6
+- name: ZenFone 6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-6
-- mark: 6 (A601CG)
-  name: ZenFone 6 (A601CG)
+- name: ZenFone 6 (A601CG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-6-a601cg
-- mark: 6 (ZS630KL)
-  name: Zenfone 6 (ZS630KL)
+- name: Zenfone 6 (ZS630KL)
   source: https://wiki.lineageos.org/devices/I01WD/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/I01WD/
   aliases:
   - asus/zenfone-6-zs630kl
-- mark: '8'
-  name: ZenFone 8
+- name: ZenFone 8
   source: https://wiki.lineageos.org/devices/sake/
   versions:
     source: https://wiki.lineageos.org/devices/sake/
@@ -447,72 +400,63 @@ models:
   - asus/zenfone-8-asus-8z
   - asus/zenfone-8-flip
   second_source: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '9'
-  name: Zenfone 9
+- name: Zenfone 9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-9
-- mark: Ares (ZS572KL)
-  name: ZenFone Ares (ZS572KL)
+- name: ZenFone Ares (ZS572KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-ares-zs572kl
-- mark: C (ZC451CG)
-  name: ZenFone C (ZC451CG)
+- name: ZenFone C (ZC451CG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-c-zc451cg
-- mark: Lite L1 (G553KL)
-  name: ZenFone Lite L1 (G553KL)
+- name: ZenFone Lite L1 (G553KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-lite-l1-g553kl
-- mark: Selfie (ZD551KL)
-  name: ZenFone Selfie (ZD551KL)
+- name: ZenFone Selfie (ZD551KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-selfie-zd551kl
-- mark: Zoom (ZX551ML)
-  name: ZenFone Zoom (ZX551ML)
+- name: ZenFone Zoom (ZX551ML)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-zoom-zx551ml
-- mark: 3 (ZE552KL)
-  name: ZenFone 3 (ZE552KL)
+- name: ZenFone 3 (ZE552KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-3-ze552kl
-- mark: 3 Zoom (ZE553KL)
-  name: ZenFone 3 Zoom (ZE553KL)
+- name: ZenFone 3 Zoom (ZE553KL)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/zenfone-3-zoom-ze553kl
-- mark: 6 (A600CG)
-  name: ZenFone 6 (A600CG)
+- name: ZenFone 6 (A600CG)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

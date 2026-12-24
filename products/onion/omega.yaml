@@ -9,20 +9,17 @@ aliases:
 - onion/omega2
 - onion/omega2-plus
 models:
-- mark: 1st gen
-  name: Omega (1st gen)
+- name: Omega (1st gen)
   source: https://openwrt.org/toh/hwdata/onion/onion_omega
   versions:
     source: https://openwrt.org/toh/hwdata/onion/onion_omega
-- mark: Omega2
-  name: Omega2
+- name: Omega2
   source: https://openwrt.org/toh/hwdata/onion/onion_omega2
   versions:
     source: https://openwrt.org/toh/hwdata/onion/onion_omega2
   aliases:
   - onion/omega2
-- mark: Omega2+
-  name: Omega2+
+- name: Omega2+
   source: https://openwrt.org/toh/hwdata/onion/onion_omega2plus
   versions:
     source: https://openwrt.org/toh/hwdata/onion/onion_omega2plus

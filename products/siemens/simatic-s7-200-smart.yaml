@@ -24,8 +24,7 @@ aliases:
 - siemens/simatic-s7-200-smart-cpu-st40
 - siemens/simatic-s7-200-smart-cpu-st60
 models:
-- mark: CPU CR20s
-  name: SIMATIC S7-200 SMART CPU CR20s
+- name: SIMATIC S7-200 SMART CPU CR20s
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -43,8 +42,7 @@ models:
   - siemens/simatic-s7-200-smart-cpu-cr30s
   - siemens/simatic-s7-200-smart-cpu-cr40s
   - siemens/simatic-s7-200-smart-cpu-cr60s
-- mark: CPU CR40
-  name: SIMATIC S7-200 SMART CPU CR40
+- name: SIMATIC S7-200 SMART CPU CR40
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
@@ -60,8 +58,7 @@ models:
   aliases:
   - siemens/simatic-s7-200-smart-cpu-cr40
   - siemens/simatic-s7-200-smart-cpu-cr60
-- mark: CPU SR20
-  name: SIMATIC S7-200 SMART CPU SR20
+- name: SIMATIC S7-200 SMART CPU SR20
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
     source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json

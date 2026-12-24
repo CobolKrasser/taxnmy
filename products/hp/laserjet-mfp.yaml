@@ -11,15 +11,13 @@ aliases:
 - hp/laserjet-pro-mfp-m428-m429-series
 - hp/laserjet-pro-mfp-m428-m429-f-series
 models:
-- mark: M232-M237
-  name: LaserJet MFP M232-M237
+- name: LaserJet MFP M232-M237
   source: https://support.hp.com/soar-attachment/206/col102750-releasenotesfile_20250209.html
   versions:
     source: https://support.hp.com/soar-attachment/206/col102750-releasenotesfile_20250209.html
   aliases:
   - hp/laserjet-mfp-m232-m237-printer-series
-- mark: Pro M428-M429
-  name: LaserJet MFP Pro M428-M429
+- name: LaserJet MFP Pro M428-M429
   source: https://www.cve.org/CVERecord?id=CVE-2025-12784
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-12784

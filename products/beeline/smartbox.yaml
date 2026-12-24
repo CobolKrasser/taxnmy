@@ -13,36 +13,31 @@ aliases:
 - beeline/smartbox-turbo
 - beeline/smartbox-turbo-plus
 models:
-- mark: Flash
-  name: Smartbox Flash
+- name: Smartbox Flash
   source: https://openwrt.org/toh/beeline/smartbox_flash
   versions:
     source: https://openwrt.org/toh/beeline/smartbox_flash
   aliases:
   - beeline/smartbox-flash
-- mark: GIGA
-  name: Smartbox GIGA
+- name: Smartbox GIGA
   source: https://openwrt.org/toh/beeline/smartbox_giga
   versions:
     source: https://openwrt.org/toh/beeline/smartbox_giga
   aliases:
   - beeline/smartbox-giga
-- mark: PRO
-  name: SmartBox PRO
+- name: SmartBox PRO
   source: https://openwrt.org/toh/beeline/smartbox_pro
   versions:
     source: https://openwrt.org/toh/beeline/smartbox_pro
   aliases:
   - beeline/smartbox-pro
-- mark: TURBO
-  name: SmartBox TURBO
+- name: SmartBox TURBO
   source: https://openwrt.org/toh/beeline/smartbox_turbo
   versions:
     source: https://openwrt.org/toh/beeline/smartbox_turbo
   aliases:
   - beeline/smartbox-turbo
-- mark: TURBO+
-  name: SmartBox TURBO+
+- name: SmartBox TURBO+
   source: https://openwrt.org/toh/beeline/smartbox_turbo_plus
   versions:
     source: https://openwrt.org/toh/beeline/smartbox_turbo_plus

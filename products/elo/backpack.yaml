@@ -12,32 +12,28 @@ aliases:
 - elo/backpack-5
 - elo/backpack-5-value
 models:
-- mark: '4'
-  name: Backpack-4
+- name: Backpack-4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elo/backpack-4
-- mark: 4-Value
-  name: Backpack-4-Value
+- name: Backpack-4-Value
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elo/backpack-4-value
-- mark: '5'
-  name: Backpack-5
+- name: Backpack-5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - elo/backpack-5
-- mark: 5-Value
-  name: Backpack-5-Value
+- name: Backpack-5-Value
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

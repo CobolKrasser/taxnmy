@@ -10,16 +10,14 @@ aliases:
 - vertex/tab-x10
 - vertex/tab-x8
 models:
-- mark: X10
-  name: TAB-X10
+- name: TAB-X10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vertex/tab-x10
-- mark: X8
-  name: TAB-X8
+- name: TAB-X8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

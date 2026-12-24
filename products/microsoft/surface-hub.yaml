@@ -14,8 +14,7 @@ aliases:
 - microsoft/surface-hub-55
 - microsoft/surface-hub-84
 models:
-- mark: (v1)
-  name: Surface Hub (v1)
+- name: Surface Hub (v1)
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
   second_source: https://endoflife.date/surface
   versions:
@@ -25,8 +24,7 @@ models:
   aliases:
   - microsoft/surface-hub-55
   - microsoft/surface-hub-84
-- mark: 2S
-  name: Surface Hub 2S
+- name: Surface Hub 2S
   source: https://endoflife.date/surface
   versions:
     source: https://endoflife.date/surface

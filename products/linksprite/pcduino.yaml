@@ -12,29 +12,25 @@ aliases:
 - linksprite/pcduino3
 - linksprite/pcduino3-nano
 models:
-- mark: pcDuino1
-  name: pcDuino1
+- name: pcDuino1
   source: https://openwrt.org/toh/linksprite/pcduino
   versions:
     source: https://openwrt.org/toh/linksprite/pcduino
   aliases:
   - linksprite/pcduino1
-- mark: pcDuino2
-  name: pcDuino2
+- name: pcDuino2
   source: https://openwrt.org/toh/linksprite/pcduino
   versions:
     source: https://openwrt.org/toh/linksprite/pcduino
   aliases:
   - linksprite/pcduino2
-- mark: pcDuino3
-  name: pcDuino3
+- name: pcDuino3
   source: https://openwrt.org/toh/linksprite/pcduino3
   versions:
     source: https://openwrt.org/toh/linksprite/pcduino3
   aliases:
   - linksprite/pcduino3
-- mark: pcDuino3 nano
-  name: pcDuino3 nano
+- name: pcDuino3 nano
   source: https://openwrt.org/toh/hwdata/linksprite/linksprite_pcduino3_nano
   versions:
     source: https://openwrt.org/toh/hwdata/linksprite/linksprite_pcduino3_nano

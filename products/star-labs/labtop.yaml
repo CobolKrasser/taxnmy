@@ -10,8 +10,7 @@ aliases:
 - star-labs/labtop-mkiii-coreboot
 - star-labs/labtop-mkiv-coreboot
 models:
-- mark: MkIII coreboot
-  name: LabTop MkIII coreboot
+- name: LabTop MkIII coreboot
   source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.kbl
   versions:
     source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.kbl
@@ -20,8 +19,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.kbl
   aliases:
   - star-labs/labtop-mkiii-coreboot
-- mark: MkIV coreboot
-  name: LabTop MkIV coreboot
+- name: LabTop MkIV coreboot
   source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.cml
   versions:
     source: https://fwupd.org/lvfs/devices/com.starlabs.labtop.cml

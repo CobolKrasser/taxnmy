@@ -25,14 +25,12 @@ aliases:
 - teclast/m50pro-row
 - teclast/m50pro-rus
 models:
-- mark: 1st gen
-  name: M50 (1st gen)
+- name: M50 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: M50Mini_W
-  name: M50Mini_W
+- name: M50Mini_W
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -44,8 +42,7 @@ models:
   - teclast/m50mini
   - teclast/m50mini-eea
   - teclast/m50mini-row
-- mark: M50Plus
-  name: M50Plus
+- name: M50Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -54,8 +51,7 @@ models:
   - teclast/m50plus
   - teclast/m50plus-eea
   - teclast/m50plus-row
-- mark: M50Pro
-  name: M50Pro
+- name: M50Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -22,32 +22,28 @@ aliases:
 - garmin/quatix-6x-dual-power
 - garmin/quatix-6x-solar
 models:
-- mark: '3'
-  name: quatix 3
+- name: quatix 3
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/quatix-3
-- mark: '5'
-  name: quatix 5
+- name: quatix 5
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/quatix-5
-- mark: '6'
-  name: quatix 6
+- name: quatix 6
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/quatix-6
-- mark: 6X
-  name: quatix 6X
+- name: quatix 6X
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -56,40 +52,35 @@ models:
   - garmin/quatix-6x
   - garmin/quatix-6x-dual-power
   - garmin/quatix-6x-solar
-- mark: '7'
-  name: quatix 7
+- name: quatix 7
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/quatix-7
-- mark: 7 Pro
-  name: quatix 7 Pro
+- name: quatix 7 Pro
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/quatix-7-pro
-- mark: 7 Sapphire
-  name: quatix 7 Sapphire
+- name: quatix 7 Sapphire
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/quatix-7-sapphire
-- mark: 7X Solar
-  name: quatix 7X Solar
+- name: quatix 7X Solar
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
     listed: https://developer.garmin.com/connect-iq/compatible-devices/
   aliases:
   - garmin/quatix-7x-solar
-- mark: 8 47mm
-  name: quatix 8 47mm
+- name: quatix 8 47mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true
@@ -97,8 +88,7 @@ models:
   aliases:
   - garmin/quatix-8-47mm
   - garmin/quatix-8-51mm
-- mark: 8 Pro 47mm
-  name: quatix 8 Pro 47mm
+- name: quatix 8 Pro 47mm
   source: https://developer.garmin.com/connect-iq/compatible-devices/
   versions:
     assumed: true

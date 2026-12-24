@@ -17,24 +17,21 @@ aliases:
 - t-mobile/tcl-20-xe
 - tcl/tcl-20-xe
 models:
-- mark: SE
-  name: 20 SE
+- name: 20 SE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/20-se
-- mark: 20E
-  name: 20E
+- name: 20E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/20e
-- mark: 20L
-  name: 20L
+- name: 20L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -42,24 +39,21 @@ models:
   aliases:
   - tcl/20l
   - tcl/20l-plus
-- mark: 20S
-  name: 20S
+- name: 20S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/20s
-- mark: 20Y
-  name: 20Y
+- name: 20Y
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/20y
-- mark: XE
-  name: 20 XE
+- name: 20 XE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -19,78 +19,67 @@ aliases:
 - arm/cortex-a78ae
 - arm/cortex-a78c
 models:
-- mark: A57
-  name: Cortex-A57
+- name: Cortex-A57
   source: https://www.cve.org/CVERecord?id=CVE-2024-10929
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-10929
   aliases:
   - arm/cortex-a57
-- mark: A710
-  name: Cortex-A710
+- name: Cortex-A710
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/cortex-a710
-- mark: A72
-  name: Cortex-A72
+- name: Cortex-A72
   source: https://www.cve.org/CVERecord?id=CVE-2024-10929
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-10929
   aliases:
   - arm/cortex-a72
-- mark: A73
-  name: Cortex-A73
+- name: Cortex-A73
   source: https://www.cve.org/CVERecord?id=CVE-2024-10929
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-10929
   aliases:
   - arm/cortex-a73
-- mark: A75
-  name: Cortex-A75
+- name: Cortex-A75
   source: https://www.cve.org/CVERecord?id=CVE-2024-10929
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-10929
   aliases:
   - arm/cortex-a75
-- mark: A76
-  name: Cortex-A76
+- name: Cortex-A76
   source: https://www.cve.org/CVERecord?id=CVE-2025-10263
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10263
   aliases:
   - arm/cortex-a76
-- mark: A76AE
-  name: Cortex-A76AE
+- name: Cortex-A76AE
   source: https://www.cve.org/CVERecord?id=CVE-2025-10263
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10263
   aliases:
   - arm/cortex-a76ae
-- mark: A77
-  name: Cortex-A77
+- name: Cortex-A77
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/cortex-a77
-- mark: A78
-  name: Cortex-A78
+- name: Cortex-A78
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/cortex-a78
-- mark: A78AE
-  name: Cortex-A78AE
+- name: Cortex-A78AE
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/cortex-a78ae
-- mark: A78C
-  name: Cortex-A78C
+- name: Cortex-A78C
   source: https://www.cve.org/CVERecord?id=CVE-2025-10263
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-10263

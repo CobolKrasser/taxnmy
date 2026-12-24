@@ -22,8 +22,7 @@ aliases:
 - rockwell-automation/1756-en2txt-series-c
 - rockwell-automation/1756-en2txt-series-d
 models:
-- mark: 1st gen
-  name: 1756-EN2T (1st gen)
+- name: 1756-EN2T (1st gen)
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -58,8 +57,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2txt_series_b&resultsPerPage=1
   - cpe: cpe:2.3:h:rockwellautomation:1756-en2txt_series_c
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:1756-en2txt_series_c&resultsPerPage=1
-- mark: Series D
-  name: 1756-EN2T Series D
+- name: 1756-EN2T Series D
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

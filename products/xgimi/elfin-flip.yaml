@@ -12,32 +12,28 @@ aliases:
 - xgimi/elfin-flip-plus
 - xgimi/elfin-flip-pro
 models:
-- mark: 4K
-  name: Elfin Flip 4K
+- name: Elfin Flip 4K
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xgimi/elfin-flip-4k
-- mark: Laser
-  name: Elfin Flip Laser
+- name: Elfin Flip Laser
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xgimi/elfin-flip-laser
-- mark: Plus
-  name: Elfin Flip Plus
+- name: Elfin Flip Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xgimi/elfin-flip-plus
-- mark: Pro
-  name: Elfin Flip Pro
+- name: Elfin Flip Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -11,29 +11,25 @@ aliases:
 - arm/neoverse-v3
 - arm/neoverse-v3ae
 models:
-- mark: V1
-  name: Neoverse V1
+- name: Neoverse V1
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/neoverse-v1
-- mark: V2
-  name: Neoverse V2
+- name: Neoverse V2
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/neoverse-v2
-- mark: V3
-  name: Neoverse V3
+- name: Neoverse V3
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   aliases:
   - arm/neoverse-v3
-- mark: V3AE
-  name: Neoverse V3AE
+- name: Neoverse V3AE
   source: https://www.cve.org/CVERecord?id=CVE-2024-5660
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-5660

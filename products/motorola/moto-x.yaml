@@ -24,48 +24,42 @@ aliases:
 - motorola/moto-x70-air
 - motorola/moto-x70-pro
 models:
-- mark: (1st Gen)
-  name: Moto X (1st Gen)
+- name: Moto X (1st Gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-x-1st-gen
-- mark: (2014)
-  name: moto x (2014)
+- name: moto x (2014)
   source: https://wiki.lineageos.org/devices/victara/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/victara/
   aliases:
   - motorola/moto-x-2014
-- mark: (2nd Gen)
-  name: Moto X (2nd Gen)
+- name: Moto X (2nd Gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-x-2nd-gen
-- mark: Force
-  name: Moto X Force
+- name: Moto X Force
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-x-force
-- mark: play
-  name: moto x play
+- name: moto x play
   source: https://wiki.lineageos.org/devices/lux/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/lux/
   aliases:
   - motorola/moto-x-play
-- mark: Pro
-  name: Moto X Pro
+- name: Moto X Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -73,16 +67,14 @@ models:
   aliases:
   - motorola/moto-x-pro
   - motorola/moto-x-pro-china
-- mark: Pure Edition
-  name: Moto X Pure Edition
+- name: Moto X Pure Edition
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-x-pure-edition
-- mark: pure edition (2015)
-  name: moto x pure edition (2015)
+- name: moto x pure edition (2015)
   source: https://wiki.lineageos.org/devices/clark/
   versions:
     assumed: true
@@ -90,40 +82,35 @@ models:
   aliases:
   - motorola/moto-x-pure-edition-2015
   - motorola/moto-x-style-2015
-- mark: Style
-  name: Moto X Style
+- name: Moto X Style
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-x-style
-- mark: x4
-  name: moto x4
+- name: moto x4
   source: https://wiki.lineageos.org/devices/payton/
   versions:
     source: https://wiki.lineageos.org/devices/payton/
   aliases:
   - motorola/moto-x4
   - motorola/moto-x-4
-- mark: X40
-  name: moto X40
+- name: moto X40
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-x40
-- mark: X70 Air
-  name: moto X70 Air
+- name: moto X70 Air
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-x70-air
-- mark: X70 Pro
-  name: moto X70 Pro
+- name: moto X70 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -164,8 +164,7 @@ aliases:
 - zte/blade-v-ultra-z982
 - zte/bladeii
 models:
-- mark: 1st gen
-  name: BLADE
+- name: BLADE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -173,40 +172,35 @@ models:
   aliases:
   - zte/orange-tactile-internet-2
   - zte/v880
-- mark: A0722
-  name: Blade A0722
+- name: Blade A0722
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a0722
-- mark: A110
-  name: BLADE A110
+- name: BLADE A110
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a110
-- mark: A210
-  name: Blade A210
+- name: Blade A210
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a210
-- mark: A3
-  name: BLADE A3
+- name: BLADE A3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a3
-- mark: A3 2019
-  name: Blade A3 2019
+- name: Blade A3 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -214,24 +208,21 @@ models:
   aliases:
   - zte/blade-a3-2019
   - zte/blade-a3-lite
-- mark: A3 2020
-  name: Blade A3 2020
+- name: Blade A3 2020
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a3-2020
-- mark: A3 Plus
-  name: Blade A3 Plus
+- name: Blade A3 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a3-plus
-- mark: A31
-  name: Blade A31
+- name: Blade A31
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -241,8 +232,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zte:blade_a31&resultsPerPage=1
   aliases:
   - zte/blade-a31
-- mark: A31 Lite
-  name: Blade A31 Lite
+- name: Blade A31 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -250,8 +240,7 @@ models:
   aliases:
   - zte/blade-a31-lite
   - zte/blade-a31-lite-ru
-- mark: A31 Plus
-  name: Blade A31 Plus
+- name: Blade A31 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -262,32 +251,28 @@ models:
   aliases:
   - zte/blade-a31-plus
   - zte/blade-a31-plus-ru
-- mark: A310
-  name: BLADE A310
+- name: BLADE A310
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a310
-- mark: A32
-  name: Blade A32
+- name: Blade A32
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a32
-- mark: A33
-  name: Blade A33
+- name: Blade A33
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a33
-- mark: A33 Cor
-  name: Blade A33 Cor
+- name: Blade A33 Cor
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -295,128 +280,112 @@ models:
   aliases:
   - zte/blade-a33-cor
   - zte/blade-a33-core
-- mark: A33+
-  name: Blade A33+
+- name: Blade A33+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a33-plus
-- mark: A330
-  name: BLADE A330
+- name: BLADE A330
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a330
-- mark: A33s
-  name: Blade A33s
+- name: Blade A33s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a33s
-- mark: A34
-  name: Blade A34
+- name: Blade A34
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a34
-- mark: A35 Core
-  name: Blade A35 Core
+- name: Blade A35 Core
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a35-core
-- mark: A35 Lite
-  name: Blade A35 Lite
+- name: Blade A35 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a35-lite
-- mark: A35e
-  name: Blade A35e
+- name: Blade A35e
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a35e
-- mark: A410
-  name: Blade A410
+- name: Blade A410
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a410
-- mark: A452
-  name: Blade A452
+- name: Blade A452
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a452
-- mark: A460
-  name: Blade A460
+- name: Blade A460
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a460
-- mark: A462
-  name: Blade A462
+- name: Blade A462
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a462
-- mark: A465
-  name: Blade A465
+- name: Blade A465
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a465
-- mark: A470
-  name: Blade A470
+- name: Blade A470
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a470
-- mark: A475
-  name: Blade A475
+- name: Blade A475
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a475
-- mark: A476
-  name: Blade A476
+- name: Blade A476
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a476
-- mark: A5 2019
-  name: Blade A5 2019
+- name: Blade A5 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -426,8 +395,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zte:blade_a5_2019&resultsPerPage=1
   aliases:
   - zte/blade-a5-2019
-- mark: A5 2020
-  name: Blade A5 2020
+- name: Blade A5 2020
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -437,16 +405,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zte:blade_a5_2020&resultsPerPage=1
   aliases:
   - zte/blade-a5-2020
-- mark: A506
-  name: BLADE A506
+- name: BLADE A506
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a506
-- mark: A51
-  name: Blade A51
+- name: Blade A51
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -457,8 +423,7 @@ models:
   aliases:
   - zte/blade-a51
   - zte/a51
-- mark: A510
-  name: BLADE A510
+- name: BLADE A510
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -466,24 +431,21 @@ models:
   aliases:
   - zte/blade-a510
   - zte/blade-a601
-- mark: A512
-  name: BLADE A512
+- name: BLADE A512
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a512
-- mark: A515
-  name: Blade A515
+- name: Blade A515
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a515
-- mark: A52
-  name: Blade A52
+- name: Blade A52
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -493,40 +455,35 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zte:blade_a52&resultsPerPage=1
   aliases:
   - zte/blade-a52
-- mark: A52 Lite
-  name: Blade A52 Lite
+- name: Blade A52 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a52-lite
-- mark: A520
-  name: BLADE A520
+- name: BLADE A520
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a520
-- mark: A520C
-  name: BLADE A520C
+- name: BLADE A520C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a520c
-- mark: A521
-  name: BLADE A521
+- name: BLADE A521
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a521
-- mark: A53
-  name: Blade A53
+- name: Blade A53
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -534,40 +491,35 @@ models:
   aliases:
   - zte/blade-a53
   - zte/a53
-- mark: A53+
-  name: Blade A53+
+- name: Blade A53+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a53-plus
-- mark: A53 Pro
-  name: Blade A53 Pro
+- name: Blade A53 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a53-pro
-- mark: A530
-  name: BLADE A530
+- name: BLADE A530
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a530
-- mark: A54
-  name: Blade A54
+- name: Blade A54
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a54
-- mark: A56
-  name: Blade A56
+- name: Blade A56
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -577,24 +529,21 @@ models:
   - nubia/a56
   - zte/nubia-a56
   - nubia/nubia-a56
-- mark: A56 Pro
-  name: Blade A56 Pro
+- name: Blade A56 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a56-pro
-- mark: A570
-  name: Blade A570
+- name: Blade A570
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a570
-- mark: A6
-  name: BLADE A6
+- name: BLADE A6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -606,64 +555,56 @@ models:
   - zte/blade-a0620
   - zte/blade-a0621
   - zte/blade-a0622
-- mark: A602
-  name: BLADE A602
+- name: BLADE A602
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a602
-- mark: A610C
-  name: BLADE A610C
+- name: BLADE A610C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a610c
-- mark: A612
-  name: BLADE A612
+- name: BLADE A612
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a612
-- mark: A7 2019
-  name: Blade A7 2019
+- name: Blade A7 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a7-2019
-- mark: A7 2020
-  name: Blade A7 2020
+- name: Blade A7 2020
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a7-2020
-- mark: A72s
-  name: Blade A72s
+- name: Blade A72s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a72s
-- mark: A73
-  name: Blade A73
+- name: Blade A73
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a73
-- mark: A76
-  name: Blade A76
+- name: Blade A76
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -673,8 +614,7 @@ models:
   - nubia/a76
   - zte/nubia-a76
   - nubia/nubia-a76
-- mark: A7s
-  name: Blade A7s
+- name: Blade A7s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -684,8 +624,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zte:blade_a7s&resultsPerPage=1
   aliases:
   - zte/blade-a7s
-- mark: A7s 2020
-  name: Blade A7s 2020
+- name: Blade A7s 2020
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -693,72 +632,63 @@ models:
   aliases:
   - zte/blade-a7s-2020
   - zte/a7020
-- mark: A910
-  name: BLADE A910
+- name: BLADE A910
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-a910
-- mark: Apex
-  name: Blade Apex
+- name: Blade Apex
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-apex
-- mark: Apex2
-  name: Blade Apex2
+- name: Blade Apex2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-apex2
-- mark: Apex3
-  name: Blade Apex3
+- name: Blade Apex3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-apex3
-- mark: Force
-  name: Blade Force
+- name: Blade Force
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-force
-- mark: G
-  name: Blade G
+- name: Blade G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-g
-- mark: G Lux
-  name: Blade G Lux
+- name: Blade G Lux
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-g-lux
-- mark: HN
-  name: Blade HN
+- name: Blade HN
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-hn
-- mark: III
-  name: BLADE III
+- name: BLADE III
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -766,16 +696,14 @@ models:
   aliases:
   - zte/blade-iii
   - zte/blade-iii-il
-- mark: III Pro
-  name: Blade III Pro
+- name: Blade III Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-iii-pro
-- mark: L0510
-  name: BLADE L0510
+- name: BLADE L0510
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -783,32 +711,28 @@ models:
   aliases:
   - zte/blade-l0510
   - zte/blade-l5-plus
-- mark: L110
-  name: BLADE L110
+- name: BLADE L110
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l110
-- mark: L130
-  name: Blade L130
+- name: Blade L130
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l130
-- mark: L2
-  name: Blade L2
+- name: Blade L2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l2
-- mark: L210
-  name: Blade L210
+- name: Blade L210
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -818,128 +742,112 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zte:blade_l210&resultsPerPage=1
   aliases:
   - zte/blade-l210
-- mark: L220
-  name: Blade L220
+- name: Blade L220
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l220
-- mark: L3
-  name: Blade L3
+- name: Blade L3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l3
-- mark: L3 Plus
-  name: Blade L3 Plus
+- name: Blade L3 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l3-plus
-- mark: L370
-  name: Blade L370
+- name: Blade L370
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l370
-- mark: L5
-  name: Blade L5
+- name: Blade L5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l5
-- mark: L6
-  name: Blade L6
+- name: Blade L6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l6
-- mark: L7
-  name: BLADE L7
+- name: BLADE L7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l7
-- mark: L7A
-  name: BLADE L7A
+- name: BLADE L7A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l7a
-- mark: L8
-  name: BLADE L8
+- name: BLADE L8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l8
-- mark: L9
-  name: Blade L9
+- name: Blade L9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l9
-- mark: Q Lux
-  name: Blade Q Lux
+- name: Blade Q Lux
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-q-lux
-- mark: Q Mini
-  name: Blade Q Mini
+- name: Blade Q Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-q-mini
-- mark: S
-  name: Blade S
+- name: Blade S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-s
-- mark: S6
-  name: Blade S6
+- name: Blade S6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-s6
-- mark: S6 Flex
-  name: Blade S6 Flex
+- name: Blade S6 Flex
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-s6-flex
-- mark: S6 Lite
-  name: Blade S6 Lite
+- name: Blade S6 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -947,24 +855,21 @@ models:
   aliases:
   - zte/blade-s6-lite
   - zte/t912
-- mark: V
-  name: Blade V
+- name: Blade V
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v
-- mark: V 2020
-  name: Blade V 2020
+- name: Blade V 2020
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v-2020
-- mark: V+
-  name: Blade V+
+- name: Blade V+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -972,24 +877,21 @@ models:
   aliases:
   - zte/blade-v-plus
   - zte/blade-v580
-- mark: V0710
-  name: BLADE V0710
+- name: BLADE V0710
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v0710
-- mark: V0730
-  name: BLADE V0730
+- name: BLADE V0730
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v0730
-- mark: V10 Vita
-  name: Blade V10 Vita
+- name: Blade V10 Vita
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -997,24 +899,21 @@ models:
   aliases:
   - zte/blade-v10-vita
   - zte/blade-v10-vita-ru
-- mark: V2
-  name: Blade V2
+- name: Blade V2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v2
-- mark: V2020 Vita
-  name: Blade V2020 Vita
+- name: Blade V2020 Vita
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v2020-vita
-- mark: V220
-  name: Blade V220
+- name: Blade V220
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -1022,8 +921,7 @@ models:
   aliases:
   - zte/blade-v220
   - zte/avea-intouch-4
-- mark: V41 Smart
-  name: Blade V41 Smart
+- name: Blade V41 Smart
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -1031,40 +929,35 @@ models:
   aliases:
   - zte/blade-v41-smart
   - zte/a7050
-- mark: V50 Design
-  name: Blade V50 Design
+- name: Blade V50 Design
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v50-design
-- mark: V6
-  name: Blade V6
+- name: Blade V6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v6
-- mark: V6 Plus
-  name: Blade V6 Plus
+- name: Blade V6 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v6-plus
-- mark: V7
-  name: BLADE V7
+- name: BLADE V7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v7
-- mark: V7 LITE
-  name: BLADE V7 LITE
+- name: BLADE V7 LITE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -1072,24 +965,21 @@ models:
   aliases:
   - zte/blade-v7-lite
   - zte/blade-v0720
-- mark: V7 PLUS
-  name: BLADE V7 PLUS
+- name: BLADE V7 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v7-plus
-- mark: V770
-  name: Blade V770
+- name: Blade V770
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v770
-- mark: V8
-  name: BLADE V8
+- name: BLADE V8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -1098,8 +988,7 @@ models:
   - zte/blade-v8
   - zte/bv0800
   - zte/blade-v0800
-- mark: V8 MINI
-  name: BLADE V8 MINI
+- name: BLADE V8 MINI
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -1108,88 +997,77 @@ models:
   - zte/blade-v8-mini
   - zte/bv0850
   - zte/blade-v0850
-- mark: V8Q
-  name: BLADE V8Q
+- name: BLADE V8Q
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v8q
-- mark: V9
-  name: BLADE V9
+- name: BLADE V9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-v9
-- mark: VEC
-  name: Blade VEC
+- name: Blade VEC
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-vec
-- mark: Vec Pro
-  name: Blade Vec Pro
+- name: Blade Vec Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-vec-pro
-- mark: X Max
-  name: Blade X Max
+- name: Blade X Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-x-max
-- mark: X10
-  name: Blade X10
+- name: Blade X10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-x10
-- mark: X10 II
-  name: Blade X10 II
+- name: Blade X10 II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-x10-ii
-- mark: X10 Pro
-  name: Blade X10 Pro
+- name: Blade X10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-x10-pro
-- mark: X1001
-  name: Blade X1001
+- name: Blade X1001
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-x1001
-- mark: X1101
-  name: Blade X1101
+- name: Blade X1101
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-x1101
-- mark: Zmax
-  name: BLade Zmax
+- name: BLade Zmax
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -1197,8 +1075,7 @@ models:
   aliases:
   - zte/blade-zmax
   - zte/blade-v-ultra-z982
-- mark: II
-  name: BLADEII
+- name: BLADEII
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

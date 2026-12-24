@@ -24,22 +24,19 @@ aliases:
 - motorola/droid-x
 - motorola/droid-x2
 models:
-- mark: 1st gen
-  name: Droid (1st gen)
+- name: Droid (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '3'
-  name: Droid 3
+- name: Droid 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/droid-3
-- mark: '4'
-  name: DROID 4
+- name: DROID 4
   source: https://wiki.lineageos.org/devices/maserati/
   versions:
     assumed: true
@@ -47,48 +44,42 @@ models:
   aliases:
   - motorola/droid-4
   - motorola/droid4
-- mark: BIONIC
-  name: DROID BIONIC
+- name: DROID BIONIC
   source: https://wiki.lineageos.org/devices/targa/
   versions:
     assumed: true
     listed: https://wiki.lineageos.org/devices/targa/
   aliases:
   - motorola/droid-bionic
-- mark: II
-  name: Droid II
+- name: Droid II
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/droid-ii
-- mark: MAXX
-  name: Droid MAXX
+- name: Droid MAXX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/droid-maxx
-- mark: MAXX 2
-  name: DROID MAXX 2
+- name: DROID MAXX 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/droid-maxx-2
-- mark: Mini
-  name: Droid Mini
+- name: Droid Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/droid-mini
-- mark: Pro
-  name: Droid Pro
+- name: Droid Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -96,40 +87,35 @@ models:
   aliases:
   - motorola/droid-pro
   - motorola/xt610
-- mark: Turbo
-  name: Droid Turbo
+- name: Droid Turbo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/droid-turbo
-- mark: Turbo 2
-  name: DROID Turbo 2
+- name: DROID Turbo 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/droid-turbo-2
-- mark: Ultra
-  name: Droid Ultra
+- name: Droid Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/droid-ultra
-- mark: X
-  name: Droid X
+- name: Droid X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/droid-x
-- mark: X2
-  name: Droid X2
+- name: Droid X2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

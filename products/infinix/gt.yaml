@@ -13,40 +13,35 @@ aliases:
 - infinix/gt-30-pro
 - infinix/gt-50-pro
 models:
-- mark: 10 Pro
-  name: GT 10 Pro
+- name: GT 10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/gt-10-pro
-- mark: 20 Pro
-  name: GT 20 Pro
+- name: GT 20 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/gt-20-pro
-- mark: '30'
-  name: GT 30
+- name: GT 30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/gt-30
-- mark: 30 Pro
-  name: GT 30 Pro
+- name: GT 30 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/gt-30-pro
-- mark: 50 Pro
-  name: GT 50 Pro
+- name: GT 50 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

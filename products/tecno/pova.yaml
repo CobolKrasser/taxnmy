@@ -28,70 +28,61 @@ aliases:
 - tecno/pova-7-neo
 - tecno/pova-8-5g
 models:
-- mark: 1st gen
-  name: POVA (1st gen)
+- name: POVA (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: POVA 2
+- name: POVA 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-2
-- mark: '3'
-  name: POVA 3
+- name: POVA 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-3
-- mark: '4'
-  name: POVA 4
+- name: POVA 4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-4
-- mark: '5'
-  name: POVA 5
+- name: POVA 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-5
-- mark: '6'
-  name: POVA 6
+- name: POVA 6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-6
-- mark: 6 Neo
-  name: POVA 6 Neo
+- name: POVA 6 Neo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-6-neo
-- mark: '7'
-  name: POVA 7
+- name: POVA 7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-7
-- mark: 7 Pro 5G
-  name: POVA 7 Pro 5G
+- name: POVA 7 Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -99,24 +90,21 @@ models:
   aliases:
   - tecno/pova-7-pro-5g
   - tecno/pova7-pro-5g
-- mark: 6 Neo 5G
-  name: POVA 6 Neo 5G
+- name: POVA 6 Neo 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-6-neo-5g
-- mark: 5G
-  name: POVA 5G
+- name: POVA 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-5g
-- mark: 6 Pro 5G
-  name: POVA 6 Pro 5G
+- name: POVA 6 Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -124,56 +112,49 @@ models:
   aliases:
   - tecno/pova-6-pro-5g
   - tecno/pova6-pro-5g
-- mark: 7 Ultra 5G
-  name: POVA 7 Ultra 5G
+- name: POVA 7 Ultra 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-7-ultra-5g
-- mark: 5 Pro 5G
-  name: POVA 5 Pro 5G
+- name: POVA 5 Pro 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-5-pro-5g
-- mark: 6 5G
-  name: POVA 6 5G
+- name: POVA 6 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-6-5g
-- mark: 7 5G
-  name: POVA 7 5G
+- name: POVA 7 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-7-5g
-- mark: 4 Pro
-  name: POVA 4 Pro
+- name: POVA 4 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-4-pro
-- mark: 7 Neo
-  name: POVA 7 Neo
+- name: POVA 7 Neo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pova-7-neo
-- mark: 8 5G
-  name: POVA 8 5G
+- name: POVA 8 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

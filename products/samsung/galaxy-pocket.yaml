@@ -13,14 +13,12 @@ aliases:
 - samsung/galaxy-pocket-plus
 - samsung/galaxy-pocket-ss
 models:
-- mark: 1st gen
-  name: Galaxy Pocket (1st gen)
+- name: Galaxy Pocket (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: '2'
-  name: Galaxy Pocket 2
+- name: Galaxy Pocket 2
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -29,24 +27,21 @@ models:
   aliases:
   - samsung/galaxy-pocket-2
   - samsung/galaxy-pocket2
-- mark: Neo
-  name: Galaxy Pocket Neo
+- name: Galaxy Pocket Neo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-pocket-neo
-- mark: Plus
-  name: Galaxy Pocket Plus
+- name: Galaxy Pocket Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-pocket-plus
-- mark: SS
-  name: Galaxy Pocket SS
+- name: Galaxy Pocket SS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

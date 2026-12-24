@@ -10,8 +10,7 @@ aliases:
 - meinberg/ims-lantime-m3000
 - meinberg/ims-lantime-m500
 models:
-- mark: M1000
-  name: IMS-LANTIME M1000
+- name: IMS-LANTIME M1000
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -20,8 +19,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:meinberg:ims-lantime_m1000&resultsPerPage=1
   aliases:
   - meinberg/ims-lantime-m1000
-- mark: M3000
-  name: IMS-LANTIME M3000
+- name: IMS-LANTIME M3000
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -30,8 +28,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:meinberg:ims-lantime_m3000&resultsPerPage=1
   aliases:
   - meinberg/ims-lantime-m3000
-- mark: M500
-  name: IMS-LANTIME M500
+- name: IMS-LANTIME M500
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

@@ -10,16 +10,14 @@ aliases:
 - micromax/canvas-space-2
 - micromax/canvas-space-2-plus
 models:
-- mark: '2'
-  name: Canvas Space 2
+- name: Canvas Space 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - micromax/canvas-space-2
-- mark: 2+
-  name: Canvas Space 2+
+- name: Canvas Space 2+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

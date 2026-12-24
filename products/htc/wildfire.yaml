@@ -41,46 +41,40 @@ aliases:
 - htc/wildfire-e-ultra
 - htc/wildfire-e4-plus
 models:
-- mark: 1st gen
-  name: Wildfire (1st gen)
+- name: Wildfire (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: E
-  name: Wildfire E
+- name: Wildfire E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e
-- mark: E Lite
-  name: Wildfire E Lite
+- name: Wildfire E Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e-lite
-- mark: E plus
-  name: Wildfire E plus
+- name: Wildfire E plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e-plus
-- mark: E star
-  name: Wildfire E star
+- name: Wildfire E star
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e-star
-- mark: E1
-  name: Wildfire E1
+- name: Wildfire E1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -88,216 +82,189 @@ models:
   aliases:
   - htc/wildfire-e1
   - htc/wildfire-e1-plus
-- mark: E2
-  name: Wildfire E2
+- name: Wildfire E2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e2
-- mark: E2 play
-  name: Wildfire E2 play
+- name: Wildfire E2 play
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e2-play
-- mark: E2 plus
-  name: Wildfire E2 plus
+- name: Wildfire E2 plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e2-plus
-- mark: E3
-  name: Wildfire E3
+- name: Wildfire E3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e3
-- mark: E3 lite
-  name: Wildfire E3 lite
+- name: Wildfire E3 lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e3-lite
-- mark: E4
-  name: Wildfire E4
+- name: Wildfire E4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e4
-- mark: E5
-  name: Wildfire E5
+- name: Wildfire E5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e5
-- mark: E5 Elite
-  name: Wildfire E5 Elite
+- name: Wildfire E5 Elite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e5-elite
-- mark: E5 Life
-  name: Wildfire E5 Life
+- name: Wildfire E5 Life
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e5-life
-- mark: E5 Plus
-  name: Wildfire E5 Plus
+- name: Wildfire E5 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e5-plus
-- mark: E6
-  name: Wildfire E6
+- name: Wildfire E6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e6
-- mark: E6 Elite
-  name: Wildfire E6 Elite
+- name: Wildfire E6 Elite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e6-elite
-- mark: E6 Plus
-  name: Wildfire E6 Plus
+- name: Wildfire E6 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e6-plus
-- mark: E6 Star
-  name: Wildfire E6 Star
+- name: Wildfire E6 Star
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e6-star
-- mark: E7
-  name: Wildfire E7
+- name: Wildfire E7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e7
-- mark: E7 Elite
-  name: Wildfire E7 Elite
+- name: Wildfire E7 Elite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e7-elite
-- mark: E7 Life
-  name: Wildfire E7 Life
+- name: Wildfire E7 Life
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e7-life
-- mark: E7 Plus
-  name: Wildfire E7 Plus
+- name: Wildfire E7 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e7-plus
-- mark: E8
-  name: Wildfire E8
+- name: Wildfire E8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e8
-- mark: E8 Plus
-  name: Wildfire E8 Plus
+- name: Wildfire E8 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e8-plus
-- mark: E9 Plus
-  name: Wildfire E9 Plus
+- name: Wildfire E9 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e9-plus
-- mark: R70
-  name: Wildfire_R70
+- name: Wildfire_R70
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-r70
-- mark: S
-  name: Wildfire S
+- name: Wildfire S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-s
-- mark: S A515c
-  name: Wildfire S A515c
+- name: Wildfire S A515c
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-s-a515c
-- mark: X
-  name: Wildfire X
+- name: Wildfire X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-x
-- mark: E ultra
-  name: Wildfire E ultra
+- name: Wildfire E ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/wildfire-e-ultra
-- mark: E4 Plus
-  name: Wildfire E4 Plus
+- name: Wildfire E4 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

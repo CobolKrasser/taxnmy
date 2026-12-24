@@ -38,8 +38,7 @@ aliases:
 - huawei/honor-8a-pro
 - honor/honor-8a-pro
 models:
-- mark: 1st gen
-  name: 8 (1st gen)
+- name: 8 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -47,8 +46,7 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:huawei:honor_8
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:honor_8&resultsPerPage=1
-- mark: Lite
-  name: 8 Lite
+- name: 8 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -60,8 +58,7 @@ models:
   - honor/8-lite
   - huawei/honor-8-lite
   - honor/honor-8-lite
-- mark: Pro
-  name: 8 Pro
+- name: 8 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -73,8 +70,7 @@ models:
   - honor/8-pro
   - huawei/honor-8-pro
   - honor/honor-8-pro
-- mark: Smart
-  name: 8 Smart
+- name: 8 Smart
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -83,8 +79,7 @@ models:
   - honor/8-smart
   - huawei/honor-8-smart
   - honor/honor-8-smart
-- mark: 8A
-  name: 8A
+- name: 8A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -99,8 +94,7 @@ models:
   - honor/8a-pro
   - huawei/honor-8a-pro
   - honor/honor-8a-pro
-- mark: 8C
-  name: 8C
+- name: 8C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -109,8 +103,7 @@ models:
   - honor/8c
   - huawei/honor-8c
   - honor/honor-8c
-- mark: 8S
-  name: 8S
+- name: 8S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -119,8 +112,7 @@ models:
   - honor/8s
   - huawei/honor-8s
   - honor/honor-8s
-- mark: 8X
-  name: 8X
+- name: 8X
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -132,8 +124,7 @@ models:
   - honor/8x
   - huawei/honor-8x
   - honor/honor-8x
-- mark: 8X Max
-  name: 8X Max
+- name: 8X Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

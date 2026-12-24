@@ -15,8 +15,7 @@ aliases:
 - sinovoip/banana-pi-bpi-r4-pro
 - banana-pi/banana-pi-bpi-r4-pro
 models:
-- mark: R3 Mini
-  name: BPi-R3 Mini
+- name: BPi-R3 Mini
   source: https://openwrt.org/toh/sinovoip/bananapi_bpi_r3_mini
   versions:
     source: https://openwrt.org/toh/sinovoip/bananapi_bpi_r3_mini
@@ -24,8 +23,7 @@ models:
   - banana-pi/bpi-r3-mini
   - sinovoip/banana-pi-bpi-r3-mini
   - banana-pi/banana-pi-bpi-r3-mini
-- mark: R4 Pro
-  name: BPI-R4 Pro
+- name: BPI-R4 Pro
   source: https://openwrt.org/toh/sinovoip/bananapi_bpi-r4_pro
   versions:
     assumed: true

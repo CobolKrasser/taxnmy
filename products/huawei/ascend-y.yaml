@@ -10,16 +10,14 @@ aliases:
 - huawei/ascend-y-210
 - huawei/ascend-y-210d
 models:
-- mark: '210'
-  name: Ascend Y 210
+- name: Ascend Y 210
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/ascend-y-210
-- mark: 210D
-  name: Ascend Y 210D
+- name: Ascend Y 210D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

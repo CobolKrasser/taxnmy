@@ -19,15 +19,13 @@ aliases:
 - gallagher-group/controller-6000
 - gallagher-group/controller-7000
 models:
-- mark: '6000'
-  name: Controller 6000
+- name: Controller 6000
   source: https://www.cve.org/CVERecord?id=CVE-2023-24590
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2023-24590
   aliases:
   - gallagher-group/controller-6000
-- mark: '7000'
-  name: Controller 7000
+- name: Controller 7000
   source: https://www.cve.org/CVERecord?id=CVE-2023-6355
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2023-6355

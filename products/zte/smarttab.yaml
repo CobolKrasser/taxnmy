@@ -10,16 +10,14 @@ aliases:
 - zte/smarttab10
 - zte/smarttab7
 models:
-- mark: SmartTab10
-  name: SmartTab10
+- name: SmartTab10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/smarttab10
-- mark: SmartTab7
-  name: SmartTab7
+- name: SmartTab7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

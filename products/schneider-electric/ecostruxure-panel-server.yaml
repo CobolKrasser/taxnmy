@@ -14,8 +14,7 @@ aliases:
 - schneider-electric/ecostruxure-panel-server-pas800
 - schneider-electric/ecostruxure-panel-server-pas800v2
 models:
-- mark: Box
-  name: EcoStruxure Panel Server Box
+- name: EcoStruxure Panel Server Box
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -25,8 +24,7 @@ models:
   aliases:
   - schneider-electric/ecostruxure-panel-server-box
   - schneider-electric/ecostruxuretm-panel-server-box
-- mark: PAS400
-  name: EcoStruxure Panel Server PAS400
+- name: EcoStruxure Panel Server PAS400
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -37,8 +35,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:ecostruxure_panel_server_pas400&resultsPerPage=1
   aliases:
   - schneider-electric/ecostruxure-panel-server-pas400
-- mark: PAS600
-  name: EcoStruxure Panel Server PAS600
+- name: EcoStruxure Panel Server PAS600
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -49,8 +46,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:ecostruxure_panel_server_pas600&resultsPerPage=1
   aliases:
   - schneider-electric/ecostruxure-panel-server-pas600
-- mark: PAS600V2
-  name: EcoStruxure Panel Server PAS600V2
+- name: EcoStruxure Panel Server PAS600V2
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -61,8 +57,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:ecostruxure_panel_server_pas600v2&resultsPerPage=1
   aliases:
   - schneider-electric/ecostruxure-panel-server-pas600v2
-- mark: PAS800
-  name: EcoStruxure Panel Server PAS800
+- name: EcoStruxure Panel Server PAS800
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -73,8 +68,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:ecostruxure_panel_server_pas800&resultsPerPage=1
   aliases:
   - schneider-electric/ecostruxure-panel-server-pas800
-- mark: PAS800V2
-  name: EcoStruxure Panel Server PAS800V2
+- name: EcoStruxure Panel Server PAS800V2
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json

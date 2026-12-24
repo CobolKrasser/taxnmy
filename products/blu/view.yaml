@@ -11,24 +11,21 @@ aliases:
 - blu/view-5
 - blu/view-5-pro
 models:
-- mark: '1'
-  name: VIEW 1
+- name: VIEW 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/view-1
-- mark: '5'
-  name: VIEW 5
+- name: VIEW 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/view-5
-- mark: 5 Pro
-  name: View 5 Pro
+- name: View 5 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -12,32 +12,28 @@ aliases:
 - hp/chromebook-x2
 - hp/chromebook-x360-11-g1-ee
 models:
-- mark: 11 G5 / 11-vxxx
-  name: Chromebook 11 G5 / 11-vxxx
+- name: Chromebook 11 G5 / 11-vxxx
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hp/chromebook-11-g5-11-vxxx
-- mark: 13 G1
-  name: Chromebook 13 G1
+- name: Chromebook 13 G1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hp/chromebook-13-g1
-- mark: x2
-  name: Chromebook x2
+- name: Chromebook x2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - hp/chromebook-x2
-- mark: x360 11 G1 EE
-  name: Chromebook x360 11 G1 EE
+- name: Chromebook x360 11 G1 EE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

@@ -18,16 +18,14 @@ aliases:
 - unitech/ea630
 - unitech/ea660
 models:
-- mark: EA500Plus
-  name: EA500Plus
+- name: EA500Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - unitech/ea500plus
-- mark: EA630Plus
-  name: EA630Plus
+- name: EA630Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -35,24 +33,21 @@ models:
   aliases:
   - unitech/ea630plus
   - unitech/ea630-plus
-- mark: EA320
-  name: EA320
+- name: EA320
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - unitech/ea320
-- mark: EA510
-  name: EA510
+- name: EA510
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - unitech/ea510
-- mark: EA520
-  name: EA520
+- name: EA520
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -60,24 +55,21 @@ models:
   aliases:
   - unitech/ea520
   - unitech/ea520-us
-- mark: EA530
-  name: EA530
+- name: EA530
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - unitech/ea530
-- mark: EA630
-  name: EA630
+- name: EA630
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - unitech/ea630
-- mark: EA660
-  name: EA660
+- name: EA660
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

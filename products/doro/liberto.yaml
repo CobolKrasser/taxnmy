@@ -14,32 +14,28 @@ aliases:
 - doro/824
 - doro/825a
 models:
-- mark: '810'
-  name: Liberto 810
+- name: Liberto 810
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doro/liberto-810
-- mark: '820'
-  name: Liberto 820
+- name: Liberto 820
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doro/liberto-820
-- mark: 820 Mini
-  name: Liberto 820 Mini
+- name: Liberto 820 Mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doro/liberto-820-mini
-- mark: '825'
-  name: Liberto 825
+- name: Liberto 825
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

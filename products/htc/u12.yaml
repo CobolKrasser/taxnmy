@@ -10,16 +10,14 @@ aliases:
 - htc/u12-life
 - htc/u12-plus
 models:
-- mark: Life
-  name: U12 Life
+- name: U12 Life
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/u12-life
-- mark: +
-  name: U12 +
+- name: U12 +
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

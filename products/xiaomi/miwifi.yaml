@@ -13,36 +13,31 @@ aliases:
 - xiaomi/miwifi-nano
 - xiaomi/miwifi-r4
 models:
-- mark: 3A
-  name: MiWiFi 3A
+- name: MiWiFi 3A
   source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_miwifi_3a
   versions:
     source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_miwifi_3a
   aliases:
   - xiaomi/miwifi-3a
-- mark: 3C
-  name: MiWifi 3C
+- name: MiWifi 3C
   source: https://openwrt.org/toh/xiaomi/mir3c
   versions:
     source: https://openwrt.org/toh/xiaomi/mir3c
   aliases:
   - xiaomi/miwifi-3c
-- mark: 3G
-  name: MiWiFi 3G
+- name: MiWiFi 3G
   source: https://openwrt.org/toh/xiaomi/mir3g
   versions:
     source: https://openwrt.org/toh/xiaomi/mir3g
   aliases:
   - xiaomi/miwifi-3g
-- mark: Nano
-  name: MiWiFi Nano
+- name: MiWiFi Nano
   source: https://openwrt.org/toh/xiaomi/miwifi_nano
   versions:
     source: https://openwrt.org/toh/xiaomi/miwifi_nano
   aliases:
   - xiaomi/miwifi-nano
-- mark: R4
-  name: MiWiFi R4
+- name: MiWiFi R4
   source: https://openwrt.org/toh/xiaomi/mi_router_4
   versions:
     source: https://openwrt.org/toh/xiaomi/mi_router_4

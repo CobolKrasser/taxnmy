@@ -11,8 +11,7 @@ aliases:
 - asus/chromebook-flip-c101pa
 - asus/chromebook-flip-c302
 models:
-- mark: C100PA
-  name: Chromebook Flip C100PA
+- name: Chromebook Flip C100PA
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -22,16 +21,14 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:chromebook_flip_c100pa&resultsPerPage=1
   aliases:
   - asus/chromebook-flip-c100pa
-- mark: C101PA
-  name: Chromebook Flip C101PA
+- name: Chromebook Flip C101PA
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - asus/chromebook-flip-c101pa
-- mark: C302
-  name: Chromebook Flip C302
+- name: Chromebook Flip C302
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

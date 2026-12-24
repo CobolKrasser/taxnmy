@@ -14,8 +14,7 @@ aliases:
 - blackview/rock-1-pro
 - blackview/rock-2-pro
 models:
-- mark: '1'
-  name: ROCK 1
+- name: ROCK 1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -23,32 +22,28 @@ models:
   aliases:
   - blackview/rock-1
   - blackview/rock-1-pro
-- mark: '2'
-  name: ROCK 2
+- name: ROCK 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/rock-2
-- mark: '3'
-  name: ROCK 3
+- name: ROCK 3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/rock-3
-- mark: '5'
-  name: ROCK 5
+- name: ROCK 5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blackview/rock-5
-- mark: 2 Pro
-  name: ROCK 2 Pro
+- name: ROCK 2 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

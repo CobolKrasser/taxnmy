@@ -56,8 +56,7 @@ aliases:
 - lenovo/thinkcentre-m60e-tiny
 - lenovo/thinkcentre-m70q-6-q870-b860
 models:
-- mark: M60e
-  name: Thinkcentre M60e
+- name: Thinkcentre M60e
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkcentreM60e.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkcentreM60e.firmware
@@ -65,8 +64,7 @@ models:
   - lenovo/thinkcentre-m60e
   - lenovo/thinkcentre-m60e-tiny
   second_source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkcentreM60eTiny.firmware
-- mark: M625q
-  name: ThinkCentre M625q
+- name: ThinkCentre M625q
   source: https://fwupd.org/lvfs/devices/com.lenovo.M1W.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M1W.BIOS.firmware
@@ -77,8 +75,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkcentre_m625q&resultsPerPage=1
   aliases:
   - lenovo/thinkcentre-m625q
-- mark: M67
-  name: Thinkcentre M67
+- name: Thinkcentre M67
   source: https://fwupd.org/lvfs/devices/com.lenovo.Thinkcentre_M67.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.Thinkcentre_M67.BIOS.firmware
@@ -87,8 +84,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.Thinkcentre_M67.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m67
-- mark: M68
-  name: Thinkcentre M68
+- name: Thinkcentre M68
   source: https://fwupd.org/lvfs/devices/com.lenovo.Thinkcentre_M68.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.Thinkcentre_M68.BIOS.firmware
@@ -97,8 +93,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.Thinkcentre_M68.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m68
-- mark: M70a Gen 3
-  name: ThinkCentre M70a Gen 3
+- name: ThinkCentre M70a Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.M4E.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M4E.BIOS.firmware
@@ -109,8 +104,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkcentre_m70a_gen_3&resultsPerPage=1
   aliases:
   - lenovo/thinkcentre-m70a-gen-3
-- mark: M70a Gen 6
-  name: ThinkCentre M70a Gen 6
+- name: ThinkCentre M70a Gen 6
   source: https://fwupd.org/lvfs/devices/com.lenovo.M5V.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5V.BIOS.firmware
@@ -121,8 +115,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5V.TPM.firmware
   aliases:
   - lenovo/thinkcentre-m70a-gen-6
-- mark: M70q
-  name: ThinkCentre M70q
+- name: ThinkCentre M70q
   source: https://fwupd.org/lvfs/devices/com.lenovo.M43.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M43.BIOS.firmware
@@ -132,8 +125,7 @@ models:
   aliases:
   - lenovo/thinkcentre-m70q
   - lenovo/thinkcentre-m750q
-- mark: M70q-5 M760
-  name: ThinkCentre M70q-5 M760
+- name: ThinkCentre M70q-5 M760
   source: https://fwupd.org/lvfs/devices/com.lenovo.M5H.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5H.BIOS.firmware
@@ -142,16 +134,14 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5H.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m70q-5-m760
-- mark: M70q-6 Q870
-  name: ThinkCentre M70q-6 Q870
+- name: ThinkCentre M70q-6 Q870
   source: https://fwupd.org/lvfs/devices/com.lenovo.M5Q.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5Q.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m70q-6-q870
   - lenovo/thinkcentre-m70q-6-q870-b860
-- mark: M70t
-  name: ThinkCentre M70t
+- name: ThinkCentre M70t
   source: https://fwupd.org/lvfs/devices/com.lenovo.M70t_M70s.ME.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M70t_M70s.ME.firmware
@@ -161,8 +151,7 @@ models:
   aliases:
   - lenovo/thinkcentre-m70t
   - lenovo/thinkcentre-m70s
-- mark: M75n
-  name: ThinkCentre M75n
+- name: ThinkCentre M75n
   source: https://fwupd.org/lvfs/devices/com.lenovo.M33.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M33.BIOS.firmware
@@ -171,8 +160,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M33.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m75n
-- mark: M75n-1
-  name: ThinkCentre M75n-1
+- name: ThinkCentre M75n-1
   source: https://fwupd.org/lvfs/devices/com.lenovo.M33.ECFW.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M33.ECFW.firmware
@@ -181,8 +169,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M33.ECFW.firmware
   aliases:
   - lenovo/thinkcentre-m75n-1
-- mark: M75q-2
-  name: ThinkCentre M75q-2
+- name: ThinkCentre M75q-2
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkCentre.M75q-2.Bios01.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkCentre.M75q-2.Bios01.firmware
@@ -191,8 +178,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkCentre.M75q-2.Bios01.firmware
   aliases:
   - lenovo/thinkcentre-m75q-2
-- mark: M75q-2CZN
-  name: ThinkCentre M75q-2CZN
+- name: ThinkCentre M75q-2CZN
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkCentre.M75q-2CZN.System.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkCentre.M75q-2CZN.System.firmware
@@ -201,8 +187,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkCentre.M75q-2CZN.System.firmware
   aliases:
   - lenovo/thinkcentre-m75q-2czn
-- mark: M75q Gen5
-  name: ThinkCentre M75q Gen5
+- name: ThinkCentre M75q Gen5
   source: https://fwupd.org/lvfs/devices/com.lenovo.M55.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M55.BIOS.firmware
@@ -213,8 +198,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M63.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m75q-gen5
-- mark: M75q Gen6
-  name: ThinkCentre M75q Gen6
+- name: ThinkCentre M75q Gen6
   source: https://fwupd.org/lvfs/devices/com.lenovo.M6C.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M6C.BIOS.firmware
@@ -223,8 +207,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M6C.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m75q-gen6
-- mark: M75s gen2
-  name: ThinkCentre M75s gen2
+- name: ThinkCentre M75s gen2
   source: https://fwupd.org/lvfs/devices/com.lenovo.M75s.gen2.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M75s.gen2.BIOS.firmware
@@ -233,8 +216,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M75s.gen2.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m75s-gen2
-- mark: M75s Gen5
-  name: ThinkCentre M75s Gen5
+- name: ThinkCentre M75s Gen5
   source: https://fwupd.org/lvfs/devices/com.lenovo.M75s-5.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M75s-5.BIOS.firmware
@@ -243,8 +225,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M75s-5.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m75s-gen5
-- mark: M75ts Gen5
-  name: ThinkCentre M75ts Gen5
+- name: ThinkCentre M75ts Gen5
   source: https://fwupd.org/lvfs/devices/com.lenovo.M75ts-5.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M75ts-5.BIOS.firmware
@@ -253,8 +234,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M75ts-5.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m75ts-gen5
-- mark: M80q-3
-  name: ThinkCentre M80q-3
+- name: ThinkCentre M80q-3
   source: https://fwupd.org/lvfs/devices/com.lenovo.M4G.EC.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M4G.EC.firmware
@@ -267,8 +247,7 @@ models:
   - lenovo/thinkcentre-m80q-3
   - lenovo/thinkcentre-m90q-3
   - lenovo/thinkstation-p360tiny
-- mark: M90a-5
-  name: ThinkCentre M90a-5
+- name: ThinkCentre M90a-5
   source: https://fwupd.org/lvfs/devices/com.lenovo.M5E.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5E.BIOS.firmware
@@ -281,8 +260,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5E.TPM.firmware
   aliases:
   - lenovo/thinkcentre-m90a-5
-- mark: M90a Gen 3
-  name: ThinkCentre M90a Gen 3
+- name: ThinkCentre M90a Gen 3
   source: https://fwupd.org/lvfs/devices/com.lenovo.M4I.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M4I.BIOS.firmware
@@ -291,8 +269,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkcentre_m90a_gen_3&resultsPerPage=1
   aliases:
   - lenovo/thinkcentre-m90a-gen-3
-- mark: M90a Gen 6
-  name: ThinkCentre M90a Gen 6
+- name: ThinkCentre M90a Gen 6
   source: https://fwupd.org/lvfs/devices/com.lenovo.M5U.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5U.BIOS.firmware
@@ -303,15 +280,13 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5U.TPM.firmware
   aliases:
   - lenovo/thinkcentre-m90a-gen-6
-- mark: M90a PRC Gen3
-  name: ThinkCentre M90a PRC Gen3
+- name: ThinkCentre M90a PRC Gen3
   source: https://fwupd.org/lvfs/devices/com.lenovo.M4J.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M4J.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m90a-prc-gen3
-- mark: M90a Pro Gen3
-  name: ThinkCentre M90a Pro Gen3
+- name: ThinkCentre M90a Pro Gen3
   source: https://fwupd.org/lvfs/devices/com.lenovo.M4H.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M4H.BIOS.firmware
@@ -320,8 +295,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkcentre_m90a_pro_gen_3&resultsPerPage=1
   aliases:
   - lenovo/thinkcentre-m90a-pro-gen3
-- mark: M90a Pro Gen4
-  name: ThinkCentre M90a Pro Gen4
+- name: ThinkCentre M90a Pro Gen4
   source: https://fwupd.org/lvfs/devices/com.lenovo.M90aPro-4.EC.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M90aPro-4.EC.firmware
@@ -334,8 +308,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M90aPro-4.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m90a-pro-gen4
-- mark: M90a Pro Gen6
-  name: ThinkCentre M90a Pro Gen6
+- name: ThinkCentre M90a Pro Gen6
   source: https://fwupd.org/lvfs/devices/com.lenovo.M5S.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5S.BIOS.firmware
@@ -346,8 +319,7 @@ models:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M5S.TPM.firmware
   aliases:
   - lenovo/thinkcentre-m90a-pro-gen6
-- mark: M90n-1
-  name: ThinkCentre M90n-1
+- name: ThinkCentre M90n-1
   source: https://fwupd.org/lvfs/devices/com.lenovo.M2A.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M2A.BIOS.firmware
@@ -358,15 +330,13 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lenovo:thinkcentre_m90n-1&resultsPerPage=1
   aliases:
   - lenovo/thinkcentre-m90n-1
-- mark: M90n-2
-  name: ThinkCentre M90n-2
+- name: ThinkCentre M90n-2
   source: https://fwupd.org/lvfs/devices/com.lenovo.M3F.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M3F.BIOS.firmware
   aliases:
   - lenovo/thinkcentre-m90n-2
-- mark: M90q-2
-  name: ThinkCentre M90q-2
+- name: ThinkCentre M90q-2
   source: https://fwupd.org/lvfs/devices/com.lenovo.M3J.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M3J.BIOS.firmware
@@ -378,8 +348,7 @@ models:
   - lenovo/thinkcentre-m70q-2
   - lenovo/thinkcentre-m740q
   - lenovo/thinkstation-p350tiny
-- mark: M90t
-  name: ThinkCentre M90t
+- name: ThinkCentre M90t
   source: https://fwupd.org/lvfs/devices/com.lenovo.M90t_M90s_M80t_M80s.ME.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M90t_M90s_M80t_M80s.ME.firmware
@@ -393,8 +362,7 @@ models:
   - lenovo/thinkcentre-m90s
   - lenovo/thinkcentre-m80t
   - lenovo/thinkcentre-m80s
-- mark: M90ts
-  name: ThinkCentre M90ts
+- name: ThinkCentre M90ts
   source: https://fwupd.org/lvfs/devices/com.lenovo.M90ts_M80ts_M70ts.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M90ts_M80ts_M70ts.BIOS.firmware
@@ -402,8 +370,7 @@ models:
   - lenovo/thinkcentre-m90ts
   - lenovo/thinkcentre-m80ts
   - lenovo/thinkcentre-m70ts
-- mark: M950ts
-  name: ThinkCentre M950ts
+- name: ThinkCentre M950ts
   source: https://fwupd.org/lvfs/devices/com.lenovo.M950ts_M70ts-4.BIOS.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.lenovo.M950ts_M70ts-4.BIOS.firmware

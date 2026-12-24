@@ -15,8 +15,7 @@ aliases:
 - samsung/galaxy-c8
 - samsung/galaxy-c9-pro
 models:
-- mark: C5
-  name: Galaxy C5
+- name: Galaxy C5
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -24,8 +23,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-c5
-- mark: C5 Pro
-  name: Galaxy C5 Pro
+- name: Galaxy C5 Pro
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -33,8 +31,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-c5-pro
-- mark: C7
-  name: Galaxy C7
+- name: Galaxy C7
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -42,8 +39,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-c7
-- mark: C7 (2017)
-  name: Galaxy C7 (2017)
+- name: Galaxy C7 (2017)
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -51,8 +47,7 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-c7-2017
-- mark: C7 Pro
-  name: Galaxy C7 Pro
+- name: Galaxy C7 Pro
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile
@@ -60,16 +55,14 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-c7-pro
-- mark: C8
-  name: Galaxy C8
+- name: Galaxy C8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-c8
-- mark: C9 Pro
-  name: Galaxy C9 Pro
+- name: Galaxy C9 Pro
   source: https://endoflife.date/samsung-mobile
   versions:
     source: https://endoflife.date/samsung-mobile

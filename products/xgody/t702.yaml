@@ -16,22 +16,19 @@ aliases:
 - xgody/t702pro-a
 - xgody/t702pro-s
 models:
-- mark: 1st gen
-  name: T702 (1st gen)
+- name: T702 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: T702A
-  name: T702A
+- name: T702A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xgody/t702a
-- mark: T702E
-  name: T702E
+- name: T702E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -39,8 +36,7 @@ models:
   aliases:
   - xgody/t702e
   - xgody/t702e-eea
-- mark: T702Pro
-  name: T702Pro
+- name: T702Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -48,16 +44,14 @@ models:
   aliases:
   - xgody/t702pro
   - xgody/t702pro-eea
-- mark: T702Pro-A
-  name: T702Pro-A
+- name: T702Pro-A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xgody/t702pro-a
-- mark: T702Pro_S
-  name: T702Pro_S
+- name: T702Pro_S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

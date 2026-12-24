@@ -19,88 +19,77 @@ aliases:
 - qmobile/s8
 - qmobile/s9
 models:
-- mark: S1 Lite
-  name: S1 Lite
+- name: S1 Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s1-lite
-- mark: S1 PRO
-  name: S1 PRO
+- name: S1 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s1-pro
-- mark: S2 Plus
-  name: S2 Plus
+- name: S2 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s2-plus
-- mark: S2 Pro
-  name: S2 Pro
+- name: S2 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s2-pro
-- mark: S6 PLUS
-  name: S6 PLUS
+- name: S6 PLUS
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s6-plus
-- mark: S8_Lite
-  name: S8_Lite
+- name: S8_Lite
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s8-lite
-- mark: S8 Plus
-  name: S8 Plus
+- name: S8 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s8-plus
-- mark: S4
-  name: S4
+- name: S4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s4
-- mark: S6
-  name: S6
+- name: S6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s6
-- mark: S8
-  name: S8
+- name: S8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/s8
-- mark: S9
-  name: S9
+- name: S9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

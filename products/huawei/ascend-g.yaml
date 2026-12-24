@@ -12,32 +12,28 @@ aliases:
 - huawei/ascend-g510
 - huawei/ascend-g525
 models:
-- mark: '300'
-  name: Ascend G 300
+- name: Ascend G 300
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/ascend-g-300
-- mark: '330'
-  name: Ascend G 330
+- name: Ascend G 330
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/ascend-g-330
-- mark: G510
-  name: Ascend G510
+- name: Ascend G510
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/ascend-g510
-- mark: G525
-  name: Ascend G525
+- name: Ascend G525
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

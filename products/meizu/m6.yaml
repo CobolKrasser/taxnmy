@@ -11,30 +11,26 @@ aliases:
 - meizu/m6s
 - meizu/m6t
 models:
-- mark: 1st gen
-  name: M6 (1st gen)
+- name: M6 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Note
-  name: M6 Note
+- name: M6 Note
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - meizu/m6-note
-- mark: M6s
-  name: M6s
+- name: M6s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - meizu/m6s
-- mark: M6T
-  name: M6T
+- name: M6T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

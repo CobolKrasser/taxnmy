@@ -15,32 +15,28 @@ aliases:
 - reeder/s19-max-pro-s-edge
 - reeder/s19-max-pro-s-zoom
 models:
-- mark: Max
-  name: S19 Max
+- name: S19 Max
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - reeder/s19-max
-- mark: Max Pro
-  name: S19 Max Pro
+- name: S19 Max Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - reeder/s19-max-pro
-- mark: Max Pro S
-  name: S19 Max Pro S
+- name: S19 Max Pro S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - reeder/s19-max-pro-s
-- mark: Max_Pro_S_108_MP_N
-  name: S19_Max_Pro_S_108_MP_N
+- name: S19_Max_Pro_S_108_MP_N
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -48,16 +44,14 @@ models:
   aliases:
   - reeder/s19-max-pro-s-108-mp-n
   - reeder/s19-max-pro-s-108-mp
-- mark: Max Pro S Edge
-  name: S19 Max Pro S Edge
+- name: S19 Max Pro S Edge
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - reeder/s19-max-pro-s-edge
-- mark: Max Pro S Zoom
-  name: S19 Max Pro S Zoom
+- name: S19 Max Pro S Zoom
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

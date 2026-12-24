@@ -10,16 +10,14 @@ aliases:
 - safaricom/neon-smarta-2
 - safaricom/neon-smarta-3
 models:
-- mark: '2'
-  name: Neon_Smarta_2
+- name: Neon_Smarta_2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - safaricom/neon-smarta-2
-- mark: '3'
-  name: Neon_Smarta_3
+- name: Neon_Smarta_3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

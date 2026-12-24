@@ -13,40 +13,35 @@ aliases:
 - atozee/yq10m
 - atozee/yq10sk
 models:
-- mark: YQ10S_Gold
-  name: YQ10S_Gold
+- name: YQ10S_Gold
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/yq10s-gold
-- mark: YQ10S_MAX
-  name: YQ10S_MAX
+- name: YQ10S_MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/yq10s-max
-- mark: YQ10S_PRO
-  name: YQ10S_PRO
+- name: YQ10S_PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/yq10s-pro
-- mark: YQ10M
-  name: YQ10M
+- name: YQ10M
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - atozee/yq10m
-- mark: YQ10SK
-  name: YQ10SK
+- name: YQ10SK
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

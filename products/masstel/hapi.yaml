@@ -11,24 +11,21 @@ aliases:
 - masstel/hapi-30
 - masstel/hapi-20
 models:
-- mark: '15'
-  name: Hapi 15
+- name: Hapi 15
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - masstel/hapi-15
-- mark: '30'
-  name: Hapi_30
+- name: Hapi_30
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - masstel/hapi-30
-- mark: '20'
-  name: Masstel_Hapi_20
+- name: Masstel_Hapi_20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

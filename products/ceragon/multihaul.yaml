@@ -11,23 +11,20 @@ aliases:
 - ceragon/multihaul-mh-t201-cnn
 - ceragon/multihaul-mh-t200-cnn
 models:
-- mark: MH-B100-CCS
-  name: MultiHaul MH-B100-CCS
+- name: MultiHaul MH-B100-CCS
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - ceragon/multihaul-mh-b100-ccs
-- mark: MH-T200-CCC
-  name: MultiHaul MH-T200-CCC
+- name: MultiHaul MH-T200-CCC
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - ceragon/multihaul-mh-t200-ccc
   - ceragon/multihaul-mh-t200-cnn
-- mark: MH-T201-CNN
-  name: MultiHaul MH-T201-CNN
+- name: MultiHaul MH-T201-CNN
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

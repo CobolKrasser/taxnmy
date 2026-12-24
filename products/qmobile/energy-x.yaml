@@ -10,16 +10,14 @@ aliases:
 - qmobile/energy-x1
 - qmobile/energy-x2
 models:
-- mark: X1
-  name: ENERGY X1
+- name: ENERGY X1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - qmobile/energy-x1
-- mark: X2
-  name: ENERGY X2
+- name: ENERGY X2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

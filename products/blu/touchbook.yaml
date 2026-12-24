@@ -10,16 +10,14 @@ aliases:
 - blu/touchbook-m7
 - blu/touchbook-m7-pro
 models:
-- mark: M7
-  name: TOUCHBOOK M7
+- name: TOUCHBOOK M7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - blu/touchbook-m7
-- mark: M7 Pro
-  name: Touchbook M7 Pro
+- name: Touchbook M7 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

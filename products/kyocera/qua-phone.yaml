@@ -10,22 +10,19 @@ aliases:
 - kyocera/qua-phone-kyv37
 - kyocera/qua-phone-qz
 models:
-- mark: 1st gen
-  name: Qua phone (1st gen)
+- name: Qua phone (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: (KYV37)
-  name: Qua phone (KYV37)
+- name: Qua phone (KYV37)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - kyocera/qua-phone-kyv37
-- mark: QZ
-  name: Qua phone QZ
+- name: Qua phone QZ
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

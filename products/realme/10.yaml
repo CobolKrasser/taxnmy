@@ -11,30 +11,26 @@ aliases:
 - realme/10-pro-plus
 - realme/10s
 models:
-- mark: 1st gen
-  name: 10 (1st gen)
+- name: 10 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
-- mark: Pro
-  name: 10 Pro
+- name: 10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/10-pro
-- mark: Pro+
-  name: 10 Pro+
+- name: 10 Pro+
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/10-pro-plus
-- mark: 10s
-  name: 10s
+- name: 10s
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

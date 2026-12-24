@@ -18,32 +18,28 @@ aliases:
 - fujitsu/arrows-s-em01f
 - fujitsu/arrows-v-f-04e
 models:
-- mark: Be4 F-41A
-  name: arrows Be4 F-41A
+- name: arrows Be4 F-41A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/arrows-be4-f-41a
-- mark: ef FJL21
-  name: ARROWS ef FJL21
+- name: ARROWS ef FJL21
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/arrows-ef-fjl21
-- mark: ES IS12F
-  name: ARROWS ES IS12F
+- name: ARROWS ES IS12F
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/arrows-es-is12f
-- mark: Me F-11D
-  name: ARROWS Me F-11D
+- name: ARROWS Me F-11D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
@@ -53,48 +49,42 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:fujitsu:arrows_me_f-11d&resultsPerPage=1
   aliases:
   - fujitsu/arrows-me-f-11d
-- mark: mu F-07D
-  name: ARROWS mu F-07D
+- name: ARROWS mu F-07D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/arrows-mu-f-07d
-- mark: NX F-06E
-  name: ARROWS NX F-06E
+- name: ARROWS NX F-06E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/arrows-nx-f-06e
-- mark: NX9 F-52A
-  name: arrows NX9 F-52A
+- name: arrows NX9 F-52A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/arrows-nx9-f-52a
-- mark: RX
-  name: arrows RX
+- name: arrows RX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/arrows-rx
-- mark: S EM01F
-  name: ARROWS S EM01F
+- name: ARROWS S EM01F
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fujitsu/arrows-s-em01f
-- mark: V F-04E
-  name: ARROWS V F-04E
+- name: ARROWS V F-04E
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

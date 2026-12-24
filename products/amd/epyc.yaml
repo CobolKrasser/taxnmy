@@ -35,8 +35,7 @@ alias_sources:
 - alias: amd/prozessor-epyc
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
 models:
-- mark: '4004'
-  name: EPYC 4004
+- name: EPYC 4004
   source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36347
@@ -44,31 +43,27 @@ models:
   - amd/epyc-4004-series
   - amd/epyc-4004-series-processors
   - amd/epycseries-4004-processors
-- mark: '4005'
-  name: EPYC 4005
+- name: EPYC 4005
   source: https://www.cve.org/CVERecord?id=CVE-2024-21963
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-21963
   aliases:
   - amd/epyc-4005-series-processors
-- mark: '7001'
-  name: EPYC 7001
+- name: EPYC 7001
   source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   aliases:
   - amd/epyc-7001-series
   - amd/epyc-7001-series-processors
-- mark: '7002'
-  name: EPYC 7002
+- name: EPYC 7002
   source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   aliases:
   - amd/epyc-7002-series
   - amd/epyc-7002-series-processors
-- mark: '7003'
-  name: EPYC 7003
+- name: EPYC 7003
   source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36347
@@ -76,22 +71,19 @@ models:
   - amd/epyc-7003-series
   - amd/epyc-7003-series-processors
   - amd/epyc-7003-series-processors-formerly-codenamed-milan
-- mark: '8004'
-  name: EPYC 8004
+- name: EPYC 8004
   source: https://www.cve.org/CVERecord?id=CVE-2023-31351
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2023-31351
   aliases:
   - amd/epyc-8004-series-processors
-- mark: '8005'
-  name: EPYC 8005
+- name: EPYC 8005
   source: https://www.cve.org/CVERecord?id=CVE-2024-36350
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36350
   aliases:
   - amd/epyc-8005-series-processors
-- mark: '9004'
-  name: EPYC 9004
+- name: EPYC 9004
   source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36347
@@ -100,8 +92,7 @@ models:
   - amd/epyc-9004-series-processor
   - amd/epyc-9004-series-processors
   - amd/epyc-series-9004-processors
-- mark: '9005'
-  name: EPYC 9005
+- name: EPYC 9005
   source: https://www.cve.org/CVERecord?id=CVE-2024-36347
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36347
@@ -109,8 +100,7 @@ models:
   - amd/epyc-9005-series
   - amd/epyc-9005-series-processors
   - amd/epyc-9005-series-processors-formerly-codenamed-turin
-- mark: 9V64H
-  name: EPYC 9V64H
+- name: EPYC 9V64H
   source: https://www.cve.org/CVERecord?id=CVE-2024-36348
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-36348

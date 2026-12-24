@@ -13,40 +13,35 @@ aliases:
 - motorola/moto-pad-70
 - motorola/moto-pad-70-groove
 models:
-- mark: '2026'
-  name: moto pad – 2026
+- name: moto pad – 2026
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-pad-2026
-- mark: 60 neo
-  name: moto pad 60 neo
+- name: moto pad 60 neo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-pad-60-neo
-- mark: 60 pro
-  name: moto pad 60 pro
+- name: moto pad 60 pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-pad-60-pro
-- mark: '70'
-  name: moto pad 70
+- name: moto pad 70
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-pad-70
-- mark: 70 groove
-  name: moto pad 70 groove
+- name: moto pad 70 groove
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true

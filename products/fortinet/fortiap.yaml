@@ -10,22 +10,19 @@ aliases:
 - fortinet/fortiap-u
 - fortinet/fortiap-w2
 models:
-- mark: S
-  name: FortiAP-S
+- name: FortiAP-S
   source: https://www.cve.org/CVERecord?id=CVE-2024-26012
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-26012
   aliases:
   - fortinet/fortiap-s
-- mark: U
-  name: FortiAP-U
+- name: FortiAP-U
   source: https://www.cve.org/CVERecord?id=CVE-2025-53680
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-53680
   aliases:
   - fortinet/fortiap-u
-- mark: W2
-  name: FortiAP-W2
+- name: FortiAP-W2
   source: https://www.cve.org/CVERecord?id=CVE-2024-26012
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2024-26012

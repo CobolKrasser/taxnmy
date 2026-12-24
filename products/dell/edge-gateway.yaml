@@ -16,8 +16,7 @@ aliases:
 - dell/edge-gateway-5100
 - dell/edge-gateway-5200
 models:
-- mark: '3000'
-  name: Edge Gateway 3000
+- name: Edge Gateway 3000
   source: https://fwupd.org/lvfs/devices/com.dell.uefi21f94926.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi21f94926.firmware
@@ -31,8 +30,7 @@ models:
   - dell/edge-gateway-3001
   - dell/edge-gateway-3002
   - dell/edge-gateway-3003
-- mark: '3200'
-  name: Edge Gateway 3200
+- name: Edge Gateway 3200
   source: https://fwupd.org/lvfs/devices/com.dell.uefi80a2f406.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi80a2f406.firmware
@@ -43,8 +41,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:edge_gateway_3200&resultsPerPage=1
   aliases:
   - dell/edge-gateway-3200
-- mark: '5000'
-  name: Edge Gateway 5000
+- name: Edge Gateway 5000
   source: https://fwupd.org/lvfs/devices/com.dell.uefie0f614ed.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefie0f614ed.firmware
@@ -56,8 +53,7 @@ models:
   aliases:
   - dell/edge-gateway-5000
   - dell/edge-gateway-5100
-- mark: '5200'
-  name: Edge Gateway 5200
+- name: Edge Gateway 5200
   source: https://fwupd.org/lvfs/devices/com.dell.uefi963b673e.firmware
   versions:
     source: https://fwupd.org/lvfs/devices/com.dell.uefi963b673e.firmware
