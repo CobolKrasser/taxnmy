@@ -10,6 +10,12 @@ aliases:
 - emerson-process-management/roc800l
 - emerson/roc809l
 - emerson/roc827l
+- emerson/roc800
+- emerson-process-management/roc800
+- emerson/roc809
+- emerson/roc809-hardware-series
+- emerson/roc827
+- emerson/roc827-hardware-series
 models:
 - name: ROC800L
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -18,24 +24,40 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:emerson:roc800l
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:emerson:roc800l&resultsPerPage=1
-  aliases:
-  - emerson/roc800l
-  - emerson-process-management/roc800l
-- name: ROC809L
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  identifiers:
   - cpe: cpe:2.3:h:emerson:roc809l
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:emerson:roc809l&resultsPerPage=1
-  aliases:
-  - emerson/roc809l
-- name: ROC827L
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  identifiers:
   - cpe: cpe:2.3:h:emerson:roc827l
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:emerson:roc827l&resultsPerPage=1
   aliases:
+  - emerson/roc800l
+  - emerson-process-management/roc800l
+  - emerson/roc809l
   - emerson/roc827l
+  alias_sources:
+  - alias: emerson/roc809l
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-206-03.json
+  - alias: emerson/roc827l
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-206-03.json
+- name: ROC800
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:emerson:roc800
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:emerson:roc800&resultsPerPage=1
+  - cpe: cpe:2.3:h:emerson:roc809
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:emerson:roc809&resultsPerPage=1
+  - cpe: cpe:2.3:h:emerson:roc827
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:emerson:roc827&resultsPerPage=1
+  aliases:
+  - emerson/roc800
+  - emerson-process-management/roc800
+  - emerson/roc809
+  - emerson/roc809-hardware-series
+  - emerson/roc827
+  - emerson/roc827-hardware-series
+  alias_sources:
+  - alias: emerson/roc809
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-206-03.json
+  - alias: emerson/roc827
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2023/icsa-23-206-03.json
