@@ -14,6 +14,7 @@ aliases:
 - invens/note-18-row-go
 - invens/note-18p
 - invens/note-18p-ru
+- invens/note-5g
 models:
 - name: NOTE_12P
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -52,3 +53,10 @@ models:
   aliases:
   - invens/note-18p
   - invens/note-18p-ru
+- name: NOTE_5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - invens/note-5g

@@ -17,6 +17,7 @@ aliases:
 - karbonn/aura-power-4g-plus
 - karbonn/aura-note-4g
 - karbonn/aura-sleek-4g
+- karbonn/aura-4g
 models:
 - name: Aura Champ
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -82,3 +83,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/aura-sleek-4g
+- name: Aura 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/aura-4g

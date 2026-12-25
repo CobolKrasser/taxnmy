@@ -23,6 +23,7 @@ aliases:
 - infinix/zero-6-pro
 - infinix/zero-x-pro
 - infinix/zero-x-neo
+- infinix/zero-5g
 models:
 - name: Zero 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -124,3 +125,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/zero-x-neo
+- name: ZERO 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/zero-5g

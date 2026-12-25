@@ -15,6 +15,7 @@ aliases:
 - samsung/galaxy-tab-active5-5g
 - samsung/galaxy-tab-active5-pro
 - samsung/galaxy-tab-active5-pro-5g
+- samsung/galaxy-tab-active-lte
 models:
 - name: Galaxy Tab Active (1st gen)
   source: https://endoflife.date/samsung-galaxy-tab
@@ -22,6 +23,8 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   archived:
     source: https://endoflife.date/samsung-galaxy-tab
+  aliases:
+  - samsung/galaxy-tab-active-lte
 - name: Galaxy Tab Active Pro
   source: https://endoflife.date/samsung-galaxy-tab
   versions:

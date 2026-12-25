@@ -16,6 +16,7 @@ aliases:
 - starlight/star-plus
 - starlight/star-plus7
 - starlight/starplus-7
+- starlight/star-10wf
 models:
 - name: STAR PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -74,3 +75,10 @@ models:
   aliases:
   - starlight/star-plus7
   - starlight/starplus-7
+- name: Star-10WF
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - starlight/star-10wf

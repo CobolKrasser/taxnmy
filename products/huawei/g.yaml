@@ -26,6 +26,10 @@ aliases:
 - huawei/g730-u10
 - huawei/g730-u30
 - huawei/g8
+- huawei/g526
+- huawei/g527
+- huawei/g718
+- huawei/g740
 models:
 - name: G Elite Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -127,3 +131,31 @@ models:
   - huawei/g730
   - huawei/g730-u10
   - huawei/g730-u30
+- name: G526
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g526
+- name: G527
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g527
+- name: G718
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g718
+- name: G740
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/g740

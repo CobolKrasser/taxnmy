@@ -20,6 +20,20 @@ aliases:
 - fly/iq4516-octa
 - fly/iq458-quad-evo-tech-2
 - fly/iq434
+- fly/iq4401
+- fly/iq4415
+- fly/iq4416
+- fly/iq4418
+- fly/iq4490i
+- fly/iq4503
+- fly/iq4505
+- fly/iq4505-quad
+- fly/iq4509
+- fly/iq4513
+- fly/iq4513-octa
+- fly/iq4551
+- fly/iq4601
+- fly/iq4602
 models:
 - name: IQ4409 Quad
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -112,3 +126,89 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - fly/iq434
+- name: IQ4401
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4401
+- name: IQ4415
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4415
+- name: IQ4416
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4416
+- name: IQ4418
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4418
+- name: IQ4490i
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4490i
+- name: IQ4503
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4503
+- name: IQ4505
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4505
+  - fly/iq4505-quad
+- name: IQ4509
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4509
+- name: IQ4513
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4513
+  - fly/iq4513-octa
+- name: IQ4551
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4551
+- name: IQ4601
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4601
+- name: IQ4602
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - fly/iq4602

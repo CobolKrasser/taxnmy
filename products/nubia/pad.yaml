@@ -17,6 +17,9 @@ aliases:
 - nubia/pad-se
 - zte/nubia-pad-se
 - nubia/nubia-pad-se
+- nubia/pad-5g
+- zte/nubia-pad-5g
+- nubia/nubia-pad-5g
 models:
 - name: Pad 3D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -45,3 +48,12 @@ models:
   - nubia/pad-se
   - zte/nubia-pad-se
   - nubia/nubia-pad-se
+- name: Pad 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - nubia/pad-5g
+  - zte/nubia-pad-5g
+  - nubia/nubia-pad-5g

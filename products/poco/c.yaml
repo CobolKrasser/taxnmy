@@ -50,6 +50,15 @@ aliases:
 - poco/c85
 - xiaomi/poco-c85
 - poco/poco-c85
+- poco/c75-5g
+- xiaomi/poco-c75-5g
+- poco/poco-c75-5g
+- poco/c85-5g
+- xiaomi/poco-c85-5g
+- poco/poco-c85-5g
+- poco/c85x-5g
+- xiaomi/poco-c85x-5g
+- poco/poco-c85x-5g
 models:
 - name: C3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -168,3 +177,30 @@ models:
   - poco/c85
   - xiaomi/poco-c85
   - poco/poco-c85
+- name: C75 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/c75-5g
+  - xiaomi/poco-c75-5g
+  - poco/poco-c75-5g
+- name: C85 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/c85-5g
+  - xiaomi/poco-c85-5g
+  - poco/poco-c85-5g
+- name: C85x 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/c85x-5g
+  - xiaomi/poco-c85x-5g
+  - poco/poco-c85x-5g

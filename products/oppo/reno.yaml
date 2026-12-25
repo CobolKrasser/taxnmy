@@ -96,6 +96,11 @@ aliases:
 - oppo/reno16-f-5g
 - oppo/reno16-fs-5g-reno16-f-5g
 - oppo/f21-pro-5g
+- oppo/reno-4z-5g
+- oppo/reno10-pro-5g
+- oppo/reno10-pro-plus-5g
+- oppo/reno12-5g
+- oppo/reno8-pro-5g
 models:
 - name: Reno (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -611,3 +616,41 @@ models:
   - oppo/reno16c-5g
   - oppo/reno16-f-5g
   - oppo/reno16-fs-5g-reno16-f-5g
+- name: Reno 4Z 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:oppo:oppo_reno4_z_5g
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:oppo:oppo_reno4_z_5g&resultsPerPage=1
+  aliases:
+  - oppo/reno-4z-5g
+- name: Reno10 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/reno10-pro-5g
+- name: Reno10 Pro+ 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/reno10-pro-plus-5g
+- name: Reno12 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/reno12-5g
+- name: Reno8 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/reno8-pro-5g

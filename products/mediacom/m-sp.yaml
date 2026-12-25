@@ -25,6 +25,10 @@ aliases:
 - mediacom/m-sp8kid2
 - mediacom/m-sp8mxa
 - mediacom/m-sp11az48
+- mediacom/m-sp1az2tw
+- mediacom/m-sp1az2tw-eea
+- mediacom/m-sp1az3
+- mediacom/m-sp1az3-eea
 models:
 - name: M-SP1AGO3G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -146,3 +150,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mediacom/m-sp8mxa
+- name: M-SP1AZ2TW
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mediacom/m-sp1az2tw
+  - mediacom/m-sp1az2tw-eea
+- name: M-SP1AZ3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mediacom/m-sp1az3
+  - mediacom/m-sp1az3-eea

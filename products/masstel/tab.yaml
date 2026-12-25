@@ -22,6 +22,8 @@ aliases:
 - masstel/tab10
 - masstel/tab11-pro-4g
 - masstel/tab11-ultra-4g
+- masstel/tab-101
+- masstel/tab-104
 models:
 - name: Tab_10A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -128,3 +130,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - masstel/tab11-ultra-4g
+- name: Masstel_Tab_101
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - masstel/tab-101
+- name: Masstel_Tab_104
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - masstel/tab-104

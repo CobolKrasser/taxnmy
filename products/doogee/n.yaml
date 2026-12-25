@@ -29,6 +29,7 @@ aliases:
 - doogee/n55
 - doogee/n56
 - doogee/n70
+- doogee/n100
 models:
 - name: N20Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -172,3 +173,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/n70
+- name: N100
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/n100

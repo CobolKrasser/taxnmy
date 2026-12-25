@@ -24,6 +24,26 @@ aliases:
 - huawei/u8950n-1
 - huawei/u8950n-51
 - huawei/u9202l-3
+- huawei/u8120
+- huawei/u8185
+- huawei/u8186
+- huawei/u8230
+- huawei/u8520
+- huawei/u8600
+- huawei/u8652
+- huawei/u8661
+- huawei/u8667
+- huawei/u8681
+- huawei/u8687
+- huawei/u8812d
+- huawei/u8818
+- huawei/u8820
+- huawei/u8832d
+- huawei/u8836d
+- huawei/u8867z
+- huawei/u9000
+- huawei/u9508
+- huawei/u9510
 models:
 - name: U8350-51
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -40,6 +60,7 @@ models:
   aliases:
   - huawei/u8650-1
   - huawei/u8652-51
+  - huawei/u8652
 - name: U8655-1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -108,3 +129,136 @@ models:
   aliases:
   - huawei/u9202l-1
   - huawei/u9202l-3
+- name: U8120
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8120
+- name: U8185
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8185
+- name: U8186
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8186
+- name: U8230
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8230
+- name: U8520
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8520
+- name: U8600
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8600
+- name: U8661
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8661
+- name: U8667
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8667
+- name: U8681
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8681
+- name: U8687
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8687
+- name: U8812D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8812d
+- name: U8818
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8818
+- name: U8820
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8820
+- name: U8832D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8832d
+- name: U8836D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8836d
+- name: U8867Z
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8867z
+- name: U9000
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u9000
+- name: U9508
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u9508
+- name: U9510
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u9510

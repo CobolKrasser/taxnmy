@@ -23,6 +23,10 @@ aliases:
 - gionee/m6
 - gionee/m6splus
 - gionee/m7
+- gionee/m100
+- gionee/m11
+- gionee/m15
+- gionee/m61
 models:
 - name: M2mini
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -136,3 +140,31 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gionee/m7
+- name: GIONEE_M100
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/m100
+- name: GIONEE_M11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/m11
+- name: M15
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/m15
+- name: M61
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gionee/m61

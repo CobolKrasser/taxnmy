@@ -166,6 +166,10 @@ aliases:
 - zte/blade-a75-5g
 - zte/blade-x1-5g
 - zte/blade-a75-5g-s
+- zte/blade-l130ru
+- zte/blade-l210ru
+- zte/blade-l8ru
+- zte/blade-l9ru
 models:
 - name: BLADE
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -728,6 +732,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l130
+  - zte/blade-l130ru
 - name: Blade L2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -745,6 +750,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zte:blade_l210&resultsPerPage=1
   aliases:
   - zte/blade-l210
+  - zte/blade-l210ru
 - name: Blade L220
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -808,6 +814,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l8
+  - zte/blade-l8ru
 - name: Blade L9
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -815,6 +822,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - zte/blade-l9
+  - zte/blade-l9ru
 - name: Blade Q Lux
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

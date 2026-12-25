@@ -14,6 +14,10 @@ aliases:
 - karbonn/k9-smart-selfie
 - karbonn/k9-smart-yuva
 - karbonn/k9-viraat-plus
+- karbonn/k9-kavach-4g
+- karbonn/k9-music-4g
+- karbonn/k9-smart-4g
+- karbonn/k9-viraat-4g
 models:
 - name: K9 Smart Eco
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -64,3 +68,31 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - karbonn/k9-viraat-plus
+- name: K9 Kavach 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/k9-kavach-4g
+- name: K9 Music 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/k9-music-4g
+- name: K9 Smart 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/k9-smart-4g
+- name: K9 Viraat 4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - karbonn/k9-viraat-4g

@@ -60,6 +60,7 @@ aliases:
 - oppo/realme-c51
 - realme/realme-c51
 - realme/c83-5g
+- realme/c15-qualcomm-edition
 models:
 - name: C01
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -336,3 +337,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/c83-5g
+- name: C15 Qualcomm Edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/c15-qualcomm-edition

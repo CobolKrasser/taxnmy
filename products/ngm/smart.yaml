@@ -9,6 +9,8 @@ versions:
 aliases:
 - ngm/smart5-5
 - ngm/smart5-5plus
+- ngm/smart5
+- ngm/smart5plus
 models:
 - name: Smart5.5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +26,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ngm/smart5-5plus
+- name: Smart5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ngm/smart5
+  - ngm/smart5plus

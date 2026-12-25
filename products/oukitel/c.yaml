@@ -92,6 +92,95 @@ aliases:
 - oukitel/c8-eea
 - oukitel/c8-row
 - oukitel/c9
+- oukitel/c1
+- oukitel/c1-eea
+- oukitel/c1-pro
+- oukitel/c1-pro-eea
+- oukitel/c25
+- oukitel/c25-eea
+- oukitel/c25-ru
+- oukitel/c26
+- oukitel/c26-eea
+- oukitel/c31
+- oukitel/c31-eea
+- oukitel/c32
+- oukitel/c32-eea
+- oukitel/c32-pro
+- oukitel/c32-pro-eea
+- oukitel/c33
+- oukitel/c33-eea
+- oukitel/c35
+- oukitel/c35-eea
+- oukitel/c37
+- oukitel/c37-eea
+- oukitel/c38
+- oukitel/c38-eea
+- oukitel/c50
+- oukitel/c50-eea
+- oukitel/c50-row
+- oukitel/c51
+- oukitel/c51-eea
+- oukitel/c58
+- oukitel/c58-eea
+- oukitel/c58-pro
+- oukitel/c58-pro-eea
+- oukitel/c59
+- oukitel/c59-a15-eea
+- oukitel/c59-eea
+- oukitel/c59-pro
+- oukitel/c59-pro-a15-eea
+- oukitel/c59-pro-eea
+- oukitel/c6
+- oukitel/c6-eea
+- oukitel/c6-row
+- oukitel/c60
+- oukitel/c60-eea
+- oukitel/c60-pro
+- oukitel/c60-pro-eea
+- oukitel/c61
+- oukitel/c61-a15-eea
+- oukitel/c61-eea
+- oukitel/c61-row
+- oukitel/c62
+- oukitel/c62-a15-eea
+- oukitel/c62-a15-row
+- oukitel/c62-eea
+- oukitel/c62-pro
+- oukitel/c62-pro-a15-eea
+- oukitel/c62-pro-a15-row
+- oukitel/c62-pro-eea
+- oukitel/c63
+- oukitel/c63-eea
+- oukitel/c65
+- oukitel/c65-eea
+- oukitel/c66
+- oukitel/c66-eea
+- oukitel/c67
+- oukitel/c67-eea
+- oukitel/c67-row
+- oukitel/c68
+- oukitel/c68-eea
+- oukitel/c68-row
+- oukitel/c68-nfc
+- oukitel/c68-nfc-eea
+- oukitel/c68-nfc-row
+- oukitel/c69
+- oukitel/c69-eea
+- oukitel/c69-row
+- oukitel/c69-nfc
+- oukitel/c69-nfc-eea
+- oukitel/c69-nfc-row
+- oukitel/c7
+- oukitel/c7-eea
+- oukitel/c7-row
+- oukitel/c71
+- oukitel/c71-eea
+- oukitel/c71-row
+- oukitel/c72
+- oukitel/c72-eea
+- oukitel/c72-row
+- oukitel/c90
+- oukitel/c90-eea
 models:
 - name: C10 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -454,3 +543,254 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oukitel/c9
+- name: OUKITEL_C1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c1
+  - oukitel/c1-eea
+  - oukitel/c1-pro
+  - oukitel/c1-pro-eea
+- name: C25
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c25
+  - oukitel/c25-eea
+  - oukitel/c25-ru
+- name: C26
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c26
+  - oukitel/c26-eea
+- name: C31
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c31
+  - oukitel/c31-eea
+- name: C32
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c32
+  - oukitel/c32-eea
+  - oukitel/c32-pro
+  - oukitel/c32-pro-eea
+- name: C33
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c33
+  - oukitel/c33-eea
+- name: C35
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c35
+  - oukitel/c35-eea
+- name: C37
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c37
+  - oukitel/c37-eea
+- name: C38
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c38
+  - oukitel/c38-eea
+- name: C50
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c50
+  - oukitel/c50-eea
+  - oukitel/c50-row
+- name: C51
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c51
+  - oukitel/c51-eea
+- name: C58
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c58
+  - oukitel/c58-eea
+  - oukitel/c58-pro
+  - oukitel/c58-pro-eea
+- name: OUKITEL_C59
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c59
+  - oukitel/c59-a15-eea
+  - oukitel/c59-eea
+  - oukitel/c59-pro
+  - oukitel/c59-pro-a15-eea
+  - oukitel/c59-pro-eea
+- name: C6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c6
+  - oukitel/c6-eea
+  - oukitel/c6-row
+- name: OUKITEL_C60
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c60
+  - oukitel/c60-eea
+  - oukitel/c60-pro
+  - oukitel/c60-pro-eea
+- name: OUKITEL_C61
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c61
+  - oukitel/c61-a15-eea
+  - oukitel/c61-eea
+  - oukitel/c61-row
+- name: OUKITEL_C62
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c62
+  - oukitel/c62-a15-eea
+  - oukitel/c62-a15-row
+  - oukitel/c62-eea
+  - oukitel/c62-pro
+  - oukitel/c62-pro-a15-eea
+  - oukitel/c62-pro-a15-row
+  - oukitel/c62-pro-eea
+- name: C63
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c63
+  - oukitel/c63-eea
+- name: C65
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c65
+  - oukitel/c65-eea
+- name: C66
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c66
+  - oukitel/c66-eea
+- name: C67
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c67
+  - oukitel/c67-eea
+  - oukitel/c67-row
+- name: C68
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c68
+  - oukitel/c68-eea
+  - oukitel/c68-row
+  - oukitel/c68-nfc
+  - oukitel/c68-nfc-eea
+  - oukitel/c68-nfc-row
+- name: C69
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c69
+  - oukitel/c69-eea
+  - oukitel/c69-row
+  - oukitel/c69-nfc
+  - oukitel/c69-nfc-eea
+  - oukitel/c69-nfc-row
+- name: C7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c7
+  - oukitel/c7-eea
+  - oukitel/c7-row
+- name: C71
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c71
+  - oukitel/c71-eea
+  - oukitel/c71-row
+- name: C72
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c72
+  - oukitel/c72-eea
+  - oukitel/c72-row
+- name: C90
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/c90
+  - oukitel/c90-eea

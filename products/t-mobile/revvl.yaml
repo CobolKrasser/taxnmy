@@ -26,6 +26,7 @@ aliases:
 - t-mobile/revvl-6-pro
 - t-mobile/revvl-7-pro
 - t-mobile/revvl-8-pro
+- t-mobile/revvl-5g
 models:
 - name: REVVL 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -137,3 +138,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - t-mobile/revvl-8-pro
+- name: REVVL 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - t-mobile/revvl-5g

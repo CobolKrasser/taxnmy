@@ -15,6 +15,7 @@ aliases:
 - gigaset/gx4
 - gigaset/gx50
 - gigaset/gx6
+- gigaset/gx290
 models:
 - name: GX30 EP
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -72,3 +73,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - gigaset/gx6
+- name: GX290
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - gigaset/gx290

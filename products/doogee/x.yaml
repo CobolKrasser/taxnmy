@@ -42,6 +42,7 @@ aliases:
 - doogee/x97
 - doogee/x98
 - doogee/x9s
+- doogee/x100
 models:
 - name: X20L
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -288,3 +289,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/x9s
+- name: X100
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/x100

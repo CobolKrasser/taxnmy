@@ -72,6 +72,30 @@ aliases:
 - iqoo/z11-5g
 - iqoo/z11-lite-5g
 - iqoo/z11-lite-44w-5g
+- iqoo/z10r-5g
+- vivo/iqoo-z10r-5g
+- iqoo/iqoo-z10r-5g
+- iqoo/z6-lite-5g
+- vivo/iqoo-z6-lite-5g
+- iqoo/iqoo-z6-lite-5g
+- iqoo/z7-5g
+- vivo/iqoo-z7-5g
+- iqoo/iqoo-z7-5g
+- iqoo/z7-pro-5g
+- vivo/iqoo-z7-pro-5g
+- iqoo/iqoo-z7-pro-5g
+- iqoo/z7s-5g
+- vivo/iqoo-z7s-5g
+- iqoo/iqoo-z7s-5g
+- iqoo/z9-5g
+- vivo/iqoo-z9-5g
+- iqoo/iqoo-z9-5g
+- iqoo/z9s-5g
+- vivo/iqoo-z9s-5g
+- iqoo/iqoo-z9s-5g
+- iqoo/z9x-5g
+- vivo/iqoo-z9x-5g
+- iqoo/iqoo-z9x-5g
 models:
 - name: Z10 Turbo Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -311,3 +335,75 @@ models:
   aliases:
   - iqoo/z11-lite-5g
   - iqoo/z11-lite-44w-5g
+- name: Z10R 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z10r-5g
+  - vivo/iqoo-z10r-5g
+  - iqoo/iqoo-z10r-5g
+- name: Z6 Lite 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z6-lite-5g
+  - vivo/iqoo-z6-lite-5g
+  - iqoo/iqoo-z6-lite-5g
+- name: Z7 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z7-5g
+  - vivo/iqoo-z7-5g
+  - iqoo/iqoo-z7-5g
+- name: Z7 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z7-pro-5g
+  - vivo/iqoo-z7-pro-5g
+  - iqoo/iqoo-z7-pro-5g
+- name: Z7s 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z7s-5g
+  - vivo/iqoo-z7s-5g
+  - iqoo/iqoo-z7s-5g
+- name: Z9 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z9-5g
+  - vivo/iqoo-z9-5g
+  - iqoo/iqoo-z9-5g
+- name: Z9s 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z9s-5g
+  - vivo/iqoo-z9s-5g
+  - iqoo/iqoo-z9s-5g
+- name: Z9x 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - iqoo/z9x-5g
+  - vivo/iqoo-z9x-5g
+  - iqoo/iqoo-z9x-5g

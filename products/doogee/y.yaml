@@ -16,6 +16,7 @@ aliases:
 - doogee/y6
 - doogee/y8
 - doogee/y7
+- doogee/y10
 models:
 - name: Y6 C
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -80,3 +81,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - doogee/y7
+- name: Y10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - doogee/y10

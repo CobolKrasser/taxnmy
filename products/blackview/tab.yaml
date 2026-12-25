@@ -103,6 +103,13 @@ aliases:
 - blackview/tab70wifi-eea
 - blackview/tab5eea
 - blackview/tab5neu
+- blackview/tab-30-wifi
+- blackview/tab-30-wifi-eea
+- blackview/tab-30-wifi-neu
+- blackview/tab-30-wifi-ru
+- blackview/tab-30-kids
+- blackview/tab-30-kids-eea
+- blackview/tab-30-kids-neu
 models:
 - name: Tab 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -422,3 +429,16 @@ models:
   aliases:
   - blackview/tab5eea
   - blackview/tab5neu
+- name: Tab_30_WiFi
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - blackview/tab-30-wifi
+  - blackview/tab-30-wifi-eea
+  - blackview/tab-30-wifi-neu
+  - blackview/tab-30-wifi-ru
+  - blackview/tab-30-kids
+  - blackview/tab-30-kids-eea
+  - blackview/tab-30-kids-neu

@@ -14,12 +14,15 @@ aliases:
 - xiaomi/mi-note-3
 - xiaomi/mi-note-pro
 - xiaomi/mi-note-10-pro
+- xiaomi/mi-note-lte
 models:
 - name: Mi Note (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - xiaomi/mi-note-lte
 - name: Mi Note 10
   source: https://wiki.lineageos.org/devices/tucana/variant1/
   versions:

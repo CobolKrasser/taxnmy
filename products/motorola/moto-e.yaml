@@ -62,6 +62,7 @@ aliases:
 - motorola/moto-e7-plus
 - motorola/lenovo-xt2081-4
 - motorola/moto-e-7-plus
+- motorola/moto-e-lte-2015
 models:
 - name: Moto E (1st Gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -308,3 +309,10 @@ models:
   - motorola/moto-e7-plus
   - motorola/lenovo-xt2081-4
   - motorola/moto-e-7-plus
+- name: moto e LTE (2015)
+  source: https://wiki.lineageos.org/devices/surnia/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/surnia/
+  aliases:
+  - motorola/moto-e-lte-2015

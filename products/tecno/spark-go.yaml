@@ -17,6 +17,7 @@ aliases:
 - tecno/spark-go-2025
 - tecno/spark-go-3
 - tecno/spark-go-plus
+- tecno/spark-go-5g
 models:
 - name: SPARK Go (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -93,3 +94,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/spark-go-plus
+- name: SPARK Go 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/spark-go-5g

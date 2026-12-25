@@ -61,6 +61,8 @@ aliases:
 - xiaomi/mi-play
 - xiaomi/mi-smart-projector
 - xiaomi/telebee
+- xiaomi/mi-10-lite-5g
+- xiaomi/mi-10i-5g
 models:
 - name: Mi 10
   source: https://wiki.lineageos.org/devices/umi/
@@ -97,6 +99,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/mi-10i
+  - xiaomi/mi-10i-5g
+  second_source: https://wiki.lineageos.org/devices/gauguin/variant2/
 - name: Mi 10S
   source: https://wiki.lineageos.org/devices/thyme/
   versions:
@@ -372,3 +376,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - xiaomi/mi-smart-projector
+- name: Mi 10 Lite 5G
+  source: https://wiki.lineageos.org/devices/monet/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/monet/
+  aliases:
+  - xiaomi/mi-10-lite-5g

@@ -9,6 +9,9 @@ versions:
 aliases:
 - ngm/e505-plus
 - ngm/e506plus
+- ngm/e407
+- ngm/e451
+- ngm/e553
 models:
 - name: E505 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -24,3 +27,24 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - ngm/e506plus
+- name: E407
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ngm/e407
+- name: E451
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ngm/e451
+- name: E553
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - ngm/e553

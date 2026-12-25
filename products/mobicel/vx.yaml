@@ -10,6 +10,10 @@ aliases:
 - mobicel/vx18-1
 - mobicel/vx20-pro
 - mobicel/vx21
+- mobicel/vx16
+- mobicel/vx18
+- mobicel/vx-18
+- mobicel/vx20
 models:
 - name: VX18_1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -32,3 +36,25 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - mobicel/vx21
+- name: VX16
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/vx16
+- name: VX18
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/vx18
+  - mobicel/vx-18
+- name: VX20
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - mobicel/vx20

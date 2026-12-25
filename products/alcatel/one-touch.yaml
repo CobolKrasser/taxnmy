@@ -128,6 +128,15 @@ aliases:
 - alcatel/one-touch-8020e
 - alcatel/one-touch-8020x
 - alcatel/one-touch-985n
+- alcatel/one-touch-4027a
+- alcatel/pixi3-4-5
+- alcatel/one-touch-891
+- alcatel/one-touch-906
+- alcatel/one-touch-906y
+- alcatel/one-touch-910
+- alcatel/one-touch-913d
+- alcatel/one-touch-976
+- alcatel/one-touch-978
 models:
 - name: ONE TOUCH 4005D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -760,3 +769,54 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/onetouch-victory
+- name: ALCATEL_ONE_TOUCH_4027A
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-4027a
+  - alcatel/pixi3-4-5
+- name: ALCATEL_one_touch_891
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-891
+- name: ALCATEL_one_touch_906
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-906
+  - alcatel/one-touch-906y
+- name: ALCATEL_one_touch_910
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-910
+- name: ALCATEL_one_touch_913D
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-913d
+- name: ALCATEL_one_touch_976
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-976
+- name: ALCATEL_one_touch_978
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - alcatel/one-touch-978

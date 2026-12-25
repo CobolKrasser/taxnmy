@@ -19,6 +19,24 @@ aliases:
 - oukitel/rt7-titan-eea
 - oukitel/rt1
 - oukitel/rt1-eea
+- oukitel/rt10
+- oukitel/rt10-eea
+- oukitel/rt10-pro
+- oukitel/rt10-pro-eea
+- oukitel/rt11
+- oukitel/rt11-eea
+- oukitel/rt2
+- oukitel/rt2-eea
+- oukitel/rt5
+- oukitel/rt5-eea
+- oukitel/rt6
+- oukitel/rt6-eea
+- oukitel/rt6-nfc
+- oukitel/rt6-nfc-eea
+- oukitel/rt8
+- oukitel/rt8-eea
+- oukitel/rt9
+- oukitel/rt9-eea
 models:
 - name: RT3_Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -68,3 +86,63 @@ models:
   aliases:
   - oukitel/rt1
   - oukitel/rt1-eea
+- name: RT10
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/rt10
+  - oukitel/rt10-eea
+  - oukitel/rt10-pro
+  - oukitel/rt10-pro-eea
+- name: RT11
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/rt11
+  - oukitel/rt11-eea
+- name: RT2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/rt2
+  - oukitel/rt2-eea
+- name: RT5
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/rt5
+  - oukitel/rt5-eea
+- name: RT6
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/rt6
+  - oukitel/rt6-eea
+  - oukitel/rt6-nfc
+  - oukitel/rt6-nfc-eea
+- name: RT8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/rt8
+  - oukitel/rt8-eea
+- name: RT9
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oukitel/rt9
+  - oukitel/rt9-eea

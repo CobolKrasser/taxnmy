@@ -40,6 +40,8 @@ aliases:
 - tecno/pop-x
 - tecno/pop-x5
 - tecno/pop1
+- tecno/pop-4-lte
+- tecno/pop-5-lte
 models:
 - name: POP 1 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -272,3 +274,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/pop1
+- name: POP 4 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/pop-4-lte
+- name: POP 5 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/pop-5-lte

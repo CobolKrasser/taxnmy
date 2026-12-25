@@ -20,6 +20,7 @@ aliases:
 - realme/narzo-n53
 - realme/narzo-60-5g
 - realme/narzo-80-pro-5g
+- realme/narzo-50-5g
 models:
 - name: Narzo 20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -112,3 +113,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/narzo-80-pro-5g
+- name: narzo 50 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/narzo-50-5g

@@ -11,6 +11,7 @@ aliases:
 - lava/t71n-m
 - lava/t71
 - lava/t81
+- lava/t101
 models:
 - name: T71_w
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -40,3 +41,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lava/t81
+- name: T101
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lava/t101

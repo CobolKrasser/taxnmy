@@ -40,6 +40,8 @@ aliases:
 - samsung/galaxy-tab-a-9-7-and-s-pen
 - samsung/galaxy-tab-a-2016-with-s-pen
 - samsung/galaxy-tab-a-kids-edition
+- samsung/galaxy-tab-a7-10-4-2020-lte
+- samsung/galaxy-tab-a7-10-4-2020-wi-fi
 models:
 - name: Galaxy Tab A 10.1 (2016)
   source: https://endoflife.date/samsung-galaxy-tab
@@ -151,6 +153,12 @@ models:
     source: https://endoflife.date/samsung-galaxy-tab
   aliases:
   - samsung/galaxy-tab-a7-10-4-2020
+  - samsung/galaxy-tab-a7-10-4-2020-lte
+  - samsung/galaxy-tab-a7-10-4-2020-wi-fi
+  second_source: https://wiki.lineageos.org/devices/gta4l/
+  alias_sources:
+  - alias: samsung/galaxy-tab-a7-10-4-2020-wi-fi
+    source: https://wiki.lineageos.org/devices/gta4lwifi/
 - name: Galaxy Tab A7 10.4 (2022)
   source: https://endoflife.date/samsung-galaxy-tab
   versions:

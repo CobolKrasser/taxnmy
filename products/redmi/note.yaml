@@ -224,6 +224,29 @@ aliases:
 - redmi/10-5g
 - xiaomi/redmi-10-5g
 - redmi/redmi-10-5g
+- redmi/note-10-je
+- xiaomi/redmi-note-10-je
+- redmi/redmi-note-10-je
+- redmi/note-10s-nfc
+- xiaomi/redmi-note-10s-nfc
+- redmi/redmi-note-10s-nfc
+- redmi/note-11s-5g
+- xiaomi/redmi-note-11s-5g
+- redmi/redmi-note-11s-5g
+- redmi/note-12-5g
+- xiaomi/redmi-note-12-5g
+- redmi/redmi-note-12-5g
+- redmi/note-13-pro-5g
+- xiaomi/redmi-note-13-pro-5g-india
+- xiaomi/redmi-note-13-pro-5g-china
+- xiaomi/redmi-note-13-pro-5g
+- redmi/redmi-note-13-pro-5g
+- redmi/note-17-pro-max-5g
+- xiaomi/redmi-note-17-pro-max-5g
+- redmi/redmi-note-17-pro-max-5g
+- redmi/note-9-pro-5g
+- xiaomi/redmi-note-9-pro-5g
+- redmi/redmi-note-9-pro-5g
 models:
 - name: Note 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -271,6 +294,10 @@ models:
   - xiaomi/redmi-note-10s-latin-america
   - xiaomi/redmi-note-10s
   - redmi/redmi-note-10s
+  - redmi/note-10s-nfc
+  - xiaomi/redmi-note-10s-nfc
+  - redmi/redmi-note-10s-nfc
+  second_source: https://wiki.lineageos.org/devices/rosemary/variant2/
 - name: Note 10T
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -809,3 +836,57 @@ models:
   - redmi/note-17-5g
   - xiaomi/redmi-note-17-5g
   - redmi/redmi-note-17-5g
+- name: Note 10 JE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/note-10-je
+  - xiaomi/redmi-note-10-je
+  - redmi/redmi-note-10-je
+- name: Note 11S 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/note-11s-5g
+  - xiaomi/redmi-note-11s-5g
+  - redmi/redmi-note-11s-5g
+- name: Note 12 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/note-12-5g
+  - xiaomi/redmi-note-12-5g
+  - redmi/redmi-note-12-5g
+- name: Note 13 Pro 5G
+  source: https://wiki.lineageos.org/devices/garnet/variant1/
+  versions:
+    source: https://wiki.lineageos.org/devices/garnet/variant1/
+  aliases:
+  - redmi/note-13-pro-5g
+  - xiaomi/redmi-note-13-pro-5g-india
+  - xiaomi/redmi-note-13-pro-5g-china
+  - xiaomi/redmi-note-13-pro-5g
+  - redmi/redmi-note-13-pro-5g
+- name: Note 17 Pro Max 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/note-17-pro-max-5g
+  - xiaomi/redmi-note-17-pro-max-5g
+  - redmi/redmi-note-17-pro-max-5g
+- name: Note 9 Pro 5G
+  source: https://wiki.lineageos.org/devices/gauguin/variant3/
+  versions:
+    source: https://wiki.lineageos.org/devices/gauguin/variant3/
+  aliases:
+  - redmi/note-9-pro-5g
+  - xiaomi/redmi-note-9-pro-5g
+  - redmi/redmi-note-9-pro-5g

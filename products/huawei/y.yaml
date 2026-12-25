@@ -64,6 +64,8 @@ aliases:
 - huawei/y618
 - huawei/y560-l01
 - huawei/y560-l03
+- huawei/y301a1
+- huawei/y301a2
 models:
 - name: Y MAX
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -437,3 +439,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/y618
+- name: Y301A1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y301a1
+- name: Y301A2
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/y301a2

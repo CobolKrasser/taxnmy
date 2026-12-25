@@ -10,6 +10,9 @@ aliases:
 - lg/x2-2019
 - lg/x4-2019
 - lg/x4-plus
+- lg/x-cam
+- lg/x-screen
+- lg/x-venture
 models:
 - name: X2 2019
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -32,3 +35,27 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/x4-plus
+- name: X cam
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  identifiers:
+  - cpe: cpe:2.3:h:lg:x_cam
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lg:x_cam&resultsPerPage=1
+  aliases:
+  - lg/x-cam
+- name: X Screen
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/x-screen
+- name: X Venture
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - lg/x-venture

@@ -10,6 +10,7 @@ aliases:
 - stylo/s49-cobalt
 - stylo/s49-eco
 - stylo/s49-mono
+- stylo/s49-poise
 models:
 - name: S49_Cobalt
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -32,3 +33,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - stylo/s49-mono
+- name: S49_POISE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - stylo/s49-poise

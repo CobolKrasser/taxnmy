@@ -9,6 +9,7 @@ versions:
 aliases:
 - realme/7-pro
 - realme/7i
+- realme/7-5g
 models:
 - name: 7 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -29,3 +30,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/7i
+- name: 7 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - realme/7-5g

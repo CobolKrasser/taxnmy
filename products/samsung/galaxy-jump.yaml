@@ -11,6 +11,7 @@ aliases:
 - samsung/galaxy-jump3
 - samsung/galaxy-jump4
 - samsung/galaxy-jump5
+- samsung/galaxy-m44-5g
 models:
 - name: Galaxy Jump (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -31,6 +32,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-jump3
+  - samsung/galaxy-m44-5g
+  second_source: https://endoflife.date/samsung-mobile
 - name: Galaxy Jump4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

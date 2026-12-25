@@ -26,6 +26,11 @@ aliases:
 - veidoo/t70
 - veidoo/t80
 - veidoo/t80-eea
+- veidoo/t30
+- veidoo/t30-eea
+- veidoo/veidoot30-eea
+- veidoo/t7
+- veidoo/t8
 models:
 - name: T20_Play
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -124,3 +129,26 @@ models:
   aliases:
   - veidoo/t80
   - veidoo/t80-eea
+- name: T30
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t30
+  - veidoo/t30-eea
+  - veidoo/veidoot30-eea
+- name: T7
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t7
+- name: VEIDOO_T8
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - veidoo/t8

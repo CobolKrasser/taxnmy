@@ -13,6 +13,7 @@ aliases:
 - spc/zeus-2-pro
 - spc/zeus-halo
 - spc/zeus-halo-eea
+- spc/zeus-4g
 models:
 - name: ZEUS 2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -44,3 +45,10 @@ models:
   aliases:
   - spc/zeus-halo
   - spc/zeus-halo-eea
+- name: ZEUS_4G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - spc/zeus-4g

@@ -193,6 +193,29 @@ aliases:
 - motorola-mobility/moto-g-stylus-5g-2024
 - motorola/moto-g-stylus-5g
 - motorola/moto-g-google-play-edition
+- motorola/moto-g-lte-2014
+- motorola/moto-g35-5g
+- motorola-mobility/moto-g35-5g
+- motorola/moto-g51-5g
+- motorola-mobility/moto-g51-5g
+- motorola/moto-g51
+- motorola/moto-g55-5g
+- motorola-mobility/moto-g55-5g
+- motorola/moto-g62-5g
+- motorola-mobility/moto-g62-5g
+- motorola/moto-g71-5g
+- motorola-mobility/moto-g71-5g
+- motorola/moto-g73-5g
+- motorola-mobility/moto-g73-5g
+- motorola/moto-g75-5g
+- motorola-mobility/moto-g75-5g
+- motorola/moto-g82-5g
+- motorola-mobility/moto-g82-5g
+- motorola/moto-g84-5g
+- motorola-mobility/motorola-moto-g84-5g
+- motorola/motorola-moto-g84-5g
+- motorola/moto-g85-5g
+- motorola-mobility/moto-g85-5g
 models:
 - name: Moto G (1st Gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -979,3 +1002,90 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - motorola/moto-g-google-play-edition
+- name: moto g LTE (2014)
+  source: https://wiki.lineageos.org/devices/thea/
+  versions:
+    assumed: true
+    listed: https://wiki.lineageos.org/devices/thea/
+  aliases:
+  - motorola/moto-g-lte-2014
+- name: Moto G35 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g35-5g
+  - motorola-mobility/moto-g35-5g
+- name: Moto G51 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g51-5g
+  - motorola-mobility/moto-g51-5g
+  - motorola/moto-g51
+- name: Moto G55 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g55-5g
+  - motorola-mobility/moto-g55-5g
+- name: Moto G62 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g62-5g
+  - motorola-mobility/moto-g62-5g
+- name: Moto G71 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g71-5g
+  - motorola-mobility/moto-g71-5g
+- name: Moto G73 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g73-5g
+  - motorola-mobility/moto-g73-5g
+- name: Moto G75 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g75-5g
+  - motorola-mobility/moto-g75-5g
+- name: Moto G82 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g82-5g
+  - motorola-mobility/moto-g82-5g
+- name: Moto G84 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g84-5g
+  - motorola-mobility/motorola-moto-g84-5g
+  - motorola/motorola-moto-g84-5g
+- name: Moto G85 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g85-5g
+  - motorola-mobility/moto-g85-5g
