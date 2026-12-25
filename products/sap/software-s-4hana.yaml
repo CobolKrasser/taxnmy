@@ -51,8 +51,10 @@ parts:
   source: https://www.cve.org/CVERecord?id=CVE-2025-42947
 - name: SAP Field Logistics
   source: https://www.cve.org/CVERecord?id=CVE-2025-31327
-- name: SAP Financial Service Claims Management
-  source: https://userapps.support.sap.com/sap/support/knowledge/en/3407803
+- name: Claims Management
+  source: https://api.sap.com/odata/1.0/catalog.svc/Files('e23a2629b66f472baa199ae722ee72dc.4.3.2020.17.19.31')/$value
+  aliases:
+  - sap/financial-service-claims-management
 - name: Financials - General Ledger
   source: https://www.cve.org/CVERecord?id=CVE-2026-0501
   aliases:

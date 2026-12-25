@@ -31,6 +31,6 @@ aliases:
 - vmware-tanzu/spring-security
 parts:
 - name: OAuth2 Authorization Server module
-  source: https://spring.io/security/cve-2026-59354
+  source: https://www.cve.org/CVERecord?id=CVE-2026-59354
   aliases:
   - broadcom/spring-security-oauth2-authorization-server-module
