@@ -17,16 +17,8 @@ aliases:
 - siemens/siplus-hmi-ktp400-basic
 - siemens/siplus-hmi-ktp700-basic
 - siemens/siplus-hmi-ktp900-basic
+- siemens/simatic-hmi-ktp-mobile-panels
 models:
-- name: SIMATIC HMI KTP Mobile Panels KTP400F
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  identifiers:
-  - cpe: cpe:2.3:h:siemens:simatic_hmi_ktp_mobile_panels_ktp400f
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_hmi_ktp_mobile_panels_ktp400f&resultsPerPage=1
-  aliases:
-  - siemens/simatic-hmi-ktp-mobile-panels-ktp400f
 - name: SIMATIC HMI KTP1200 Basic
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
   versions:
@@ -100,3 +92,19 @@ models:
   aliases:
   - siemens/simatic-hmi-ktp900-basic
   - siemens/siplus-hmi-ktp900-basic
+- name: SIMATIC HMI KTP Mobile Panels
+  source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  versions:
+    source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:siemens:simatic_hmi_ktp_mobile_panels
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_hmi_ktp_mobile_panels&resultsPerPage=1
+  - cpe: cpe:2.3:h:siemens:simatic_hmi_ktp_mobile_panels_ktp400f
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_hmi_ktp_mobile_panels_ktp400f&resultsPerPage=1
+  aliases:
+  - siemens/simatic-hmi-ktp-mobile-panels
+  - siemens/simatic-hmi-ktp-mobile-panels-ktp400f
+  second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  alias_sources:
+  - alias: siemens/simatic-hmi-ktp-mobile-panels-ktp400f
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2021/icsa-21-131-11.json
