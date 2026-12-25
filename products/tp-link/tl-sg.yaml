@@ -16,7 +16,6 @@ aliases:
 - tp-link/tl-sg3452p-3-0
 - tp-link/tl-sg2008p
 - tp-link/tl-sg2210p
-- tp-link/tl-sg2452p
 models:
 - name: TL-SG108PE v5
   source: https://www.cve.org/CVERecord?id=CVE-2026-34127
@@ -57,9 +56,3 @@ models:
     source: https://openwrt.org/toh/tp-link/tl-sg2210p_v3
   aliases:
   - tp-link/tl-sg2210p
-- name: TL-SG2452P
-  source: https://openwrt.org/toh/tp-link/tl-sg2452p
-  versions:
-    source: https://openwrt.org/toh/tp-link/tl-sg2452p
-  aliases:
-  - tp-link/tl-sg2452p

@@ -94,8 +94,6 @@ aliases:
 - tp-link/archer-a5
 - tp-link/archer-a7
 - tp-link/archer-a9
-- tp-link/archer-ax21
-- tp-link/archer-ax23
 - tp-link/archer-be400
 - tp-link/archer-c1200
 - tp-link/archer-c20i
@@ -505,21 +503,6 @@ models:
     source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_a9_v6
   aliases:
   - tp-link/archer-a9
-- name: Archer AX21
-  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_ax21_v4
-  versions:
-    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_ax21_v4
-  identifiers:
-  - cpe: cpe:2.3:h:tp-link:archer_ax21
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:archer_ax21&resultsPerPage=1
-  aliases:
-  - tp-link/archer-ax21
-- name: Archer AX23
-  source: https://openwrt.org/toh/tp-link/archer_ax23_v1
-  versions:
-    source: https://openwrt.org/toh/tp-link/archer_ax23_v1
-  aliases:
-  - tp-link/archer-ax23
 - name: Archer BE400
   source: https://www.cve.org/CVERecord?id=CVE-2025-14631
   versions:
