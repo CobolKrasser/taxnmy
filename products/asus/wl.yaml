@@ -10,6 +10,18 @@ versions:
 aliases:
 - asus/wl-500g-deluxe
 - asus/wl-500g-premium
+- asus/wl-320ge
+- asus/wl-320gp
+- asus/wl-330ge
+- asus/wl-330n
+- asus/wl-330n3g
+- asus/wl-500b
+- asus/wl-500g
+- asus/wl-500w
+- asus/wl-520gu
+- asus/wl-550ge
+- asus/wl-600g
+- asus/wl-hdd2-5
 models:
 - name: WL-500g Deluxe
   source: https://openwrt.org/toh/asus/wl-500g_deluxe
@@ -25,3 +37,87 @@ models:
     listed: https://openwrt.org/toh/asus/wl-500gp
   aliases:
   - asus/wl-500g-premium
+- name: WL-320gE
+  source: https://openwrt.org/toh/asus/wl-320g
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/wl-320g
+  aliases:
+  - asus/wl-320ge
+- name: WL-320gP
+  source: https://openwrt.org/toh/asus/wl-320g
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/wl-320g
+  aliases:
+  - asus/wl-320gp
+- name: WL-330gE
+  source: https://openwrt.org/toh/hwdata/asus/asus_wl-330ge
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/asus/asus_wl-330ge
+  aliases:
+  - asus/wl-330ge
+- name: WL-330N
+  source: https://openwrt.org/toh/asus/wl-330n
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/wl-330n
+  aliases:
+  - asus/wl-330n
+- name: WL-330N3G
+  source: https://openwrt.org/toh/asus/wl-330n3g
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/wl-330n3g
+  aliases:
+  - asus/wl-330n3g
+- name: WL-500b
+  source: https://openwrt.org/toh/asus/wl500b
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/wl500b
+  aliases:
+  - asus/wl-500b
+- name: WL-500g
+  source: https://openwrt.org/toh/asus/wl500g
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/wl500g
+  aliases:
+  - asus/wl-500g
+- name: WL-500W
+  source: https://openwrt.org/toh/asus/wl-500w
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/wl-500w
+  aliases:
+  - asus/wl-500w
+- name: WL-520gU
+  source: https://openwrt.org/toh/asus/wl-520gu
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/wl-520gu
+  aliases:
+  - asus/wl-520gu
+- name: WL-550gE
+  source: https://openwrt.org/toh/asus/wl-550ge
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/wl-550ge
+  aliases:
+  - asus/wl-550ge
+- name: WL-600g
+  source: https://openwrt.org/toh/asus/wl600g
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/wl600g
+  aliases:
+  - asus/wl-600g
+- name: WL-HDD2.5
+  source: https://openwrt.org/toh/asus/wl-hdd2.5
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/wl-hdd2.5
+  aliases:
+  - asus/wl-hdd2-5

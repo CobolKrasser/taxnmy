@@ -11,6 +11,7 @@ aliases:
 - ecodim/eco-dim-05
 - ecodim/eco-dim-06-zgb
 - ecodim/eco-dim-13
+- ecodim/eco-dim-07-eco-dim-10
 models:
 - name: Eco-Dim.05
   source: https://www.zigbee2mqtt.io/devices/Eco-Dim.05.html
@@ -32,3 +33,9 @@ models:
     listed: https://www.zigbee2mqtt.io/devices/ECO-DIM.13.html
   aliases:
   - ecodim/eco-dim-13
+- name: Eco-Dim.07/Eco-Dim.10
+  source: https://www.zigbee2mqtt.io/devices/Eco-Dim.07_Eco-Dim.10.html
+  versions:
+    source: https://www.zigbee2mqtt.io/devices/Eco-Dim.07_Eco-Dim.10.html
+  aliases:
+  - ecodim/eco-dim-07-eco-dim-10

@@ -26,6 +26,12 @@ aliases:
 - tp-link/eap655-wall-v1
 - tp-link/omada-access-point-eap655-wall-v1-0
 - tp-link/eap660-hd
+- tp-link/eap120
+- tp-link/eap225
+- tp-link/eap245
+- tp-link/eap613
+- tp-link/eap680
+- tp-link/eap683
 models:
 - name: EAP225-Outdoor
   source: https://openwrt.org/toh/tp-link/eap225
@@ -123,3 +129,44 @@ models:
     source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap660_hd_v1
   aliases:
   - tp-link/eap660-hd
+- name: EAP120
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap120
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap120
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:eap120
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:eap120&resultsPerPage=1
+  aliases:
+  - tp-link/eap120
+- name: EAP225
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap225_v5
+  versions:
+    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap225_v5
+  aliases:
+  - tp-link/eap225
+- name: EAP245
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap245_v1
+  versions:
+    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap245_v1
+  aliases:
+  - tp-link/eap245
+- name: EAP613
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap613_v1
+  versions:
+    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap613_v1
+  aliases:
+  - tp-link/eap613
+- name: EAP680
+  source: https://openwrt.org/toh/tp-link/eap680_v1
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/eap680_v1
+  aliases:
+  - tp-link/eap680
+- name: EAP683
+  source: https://openwrt.org/toh/tp-link/eap683-lr
+  versions:
+    source: https://openwrt.org/toh/tp-link/eap683-lr
+  aliases:
+  - tp-link/eap683

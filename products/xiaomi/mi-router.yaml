@@ -16,6 +16,7 @@ aliases:
 - xiaomi/mi-router-ac2100
 - xiaomi/mi-router-cr6606
 - xiaomi/mi-router-cr6608
+- xiaomi/mi-router-cr6609
 models:
 - name: Mi Router 3 Pro
   source: https://openwrt.org/toh/xiaomi/mi_router_3_pro
@@ -67,3 +68,9 @@ models:
   - xiaomi/mi-router-cr6606
   - xiaomi/mi-router-cr6608
   second_source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_router_cr6608
+- name: Mi Router CR6609
+  source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_router_cr6609
+  versions:
+    source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_router_cr6609
+  aliases:
+  - xiaomi/mi-router-cr6609

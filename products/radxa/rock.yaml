@@ -18,6 +18,8 @@ aliases:
 - radxa/rock-5c
 - radxa/rock-5c-lite
 - radxa/rock-5t
+- radxa/rock-2
+- radxa/rock-5-itx-itx-plus
 models:
 - name: Rock 3A
   source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_3a
@@ -85,3 +87,15 @@ models:
     source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_5t
   aliases:
   - radxa/rock-5t
+- name: Rock 2
+  source: https://openwrt.org/toh/hwdata/radxa/radxa_2_f
+  versions:
+    source: https://openwrt.org/toh/hwdata/radxa/radxa_2_f
+  aliases:
+  - radxa/rock-2
+- name: ROCK 5 ITX/ITX+
+  source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_5_itx_itx
+  versions:
+    source: https://openwrt.org/toh/hwdata/radxa/radxa_rock_5_itx_itx
+  aliases:
+  - radxa/rock-5-itx-itx-plus

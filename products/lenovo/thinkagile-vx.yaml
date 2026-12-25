@@ -90,6 +90,10 @@ aliases:
 - lenovo/vx7531-certified-node-thinkagile-bios
 - lenovo/thinkagile-vx7820
 - lenovo/vx7820-thinkagile-xcc
+- lenovo/thinkagile-vx7320-n
+- lenovo/vx7320-n-thinkagile-xcc
+- lenovo/thinkagile-vx7520-n
+- lenovo/vx7520-n-thinkagile-xcc
 models:
 - name: ThinkAgile VX 1SE Certified Node
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -245,3 +249,17 @@ models:
   - lenovo/thinkagile-vx665-v3-integrated-system
   - lenovo/vx665-v3-integrated-system-thinkagile-xcc
   - lenovo/vx665-v3-integrated-system-thinkagile-bios
+- name: ThinkAgile VX7320 N
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx7320-n
+  - lenovo/vx7320-n-thinkagile-xcc
+- name: ThinkAgile VX7520 N
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-vx7520-n
+  - lenovo/vx7520-n-thinkagile-xcc

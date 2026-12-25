@@ -19,6 +19,30 @@ aliases:
 - lenovo/mx630-v3-integrated-system-thinkagile-bios
 - lenovo/thinkagile-mx650-v3-integrated-system
 - lenovo/mx650-v3-integrated-system-thinkagile-bios
+- lenovo/thinkagile-mx3330-f
+- lenovo/mx3330-f-all-flash-appliance-thinkagile-xcc
+- lenovo/mx3330-f-all-flash-appliance-thinkagile-bios
+- lenovo/thinkagile-mx3330-h
+- lenovo/mx3330-h-hybrid-appliance-thinkagile-xcc
+- lenovo/mx3330-h-hybrid-appliance-thinkagile-bios
+- lenovo/thinkagile-mx3331-f
+- lenovo/mx3331-f-all-flash-certified-node-thinkagile-xcc
+- lenovo/mx3331-f-all-flash-certified-node-thinkagile-bios
+- lenovo/thinkagile-mx3331-h
+- lenovo/mx3331-h-hybrid-certified-node-thinkagile-xcc
+- lenovo/mx3331-h-hybrid-certified-node-thinkagile-bios
+- lenovo/thinkagile-mx3530-f
+- lenovo/mx3530-f-all-flash-appliance-thinkagile-xcc
+- lenovo/mx3530-f-all-flash-appliance-thinkagile-bios
+- lenovo/thinkagile-mx3530-h
+- lenovo/mx3530-h-hybrid-appliance-thinkagile-xcc
+- lenovo/mx3530-h-hybrid-appliance-thinkagile-bios
+- lenovo/thinkagile-mx3531-f
+- lenovo/mx3531-f-all-flash-certified-node-thinkagile-xcc
+- lenovo/mx3531-f-all-flash-certified-node-thinkagile-bios
+- lenovo/thinkagile-mx3531-h
+- lenovo/mx3531-h-hybrid-certified-node-thinkagile-xcc
+- lenovo/mx3531-h-hybrid-certified-node-thinkagile-bios
 models:
 - name: ThinkAgile MX1020
   source: https://www.cve.org/CVERecord?id=CVE-2024-8059
@@ -47,3 +71,47 @@ models:
   - lenovo/mx650-v3-certified-node-thinkagile-bios
   - lenovo/thinkagile-mx650-v3-integrated-system
   - lenovo/mx650-v3-integrated-system-thinkagile-bios
+- name: ThinkAgile MX3330-F
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-mx3330-f
+  - lenovo/mx3330-f-all-flash-appliance-thinkagile-xcc
+  - lenovo/mx3330-f-all-flash-appliance-thinkagile-bios
+  - lenovo/thinkagile-mx3330-h
+  - lenovo/mx3330-h-hybrid-appliance-thinkagile-xcc
+  - lenovo/mx3330-h-hybrid-appliance-thinkagile-bios
+- name: ThinkAgile MX3331-F
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-mx3331-f
+  - lenovo/mx3331-f-all-flash-certified-node-thinkagile-xcc
+  - lenovo/mx3331-f-all-flash-certified-node-thinkagile-bios
+  - lenovo/thinkagile-mx3331-h
+  - lenovo/mx3331-h-hybrid-certified-node-thinkagile-xcc
+  - lenovo/mx3331-h-hybrid-certified-node-thinkagile-bios
+- name: ThinkAgile MX3530-F
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-mx3530-f
+  - lenovo/mx3530-f-all-flash-appliance-thinkagile-xcc
+  - lenovo/mx3530-f-all-flash-appliance-thinkagile-bios
+  - lenovo/thinkagile-mx3530-h
+  - lenovo/mx3530-h-hybrid-appliance-thinkagile-xcc
+  - lenovo/mx3530-h-hybrid-appliance-thinkagile-bios
+- name: ThinkAgile MX3531-F
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8059
+  aliases:
+  - lenovo/thinkagile-mx3531-f
+  - lenovo/mx3531-f-all-flash-certified-node-thinkagile-xcc
+  - lenovo/mx3531-f-all-flash-certified-node-thinkagile-bios
+  - lenovo/thinkagile-mx3531-h
+  - lenovo/mx3531-h-hybrid-certified-node-thinkagile-xcc
+  - lenovo/mx3531-h-hybrid-certified-node-thinkagile-bios

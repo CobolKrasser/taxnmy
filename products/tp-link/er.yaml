@@ -19,6 +19,18 @@ aliases:
 - tp-link/er7406-v1
 - tp-link/er7412-m2-v1
 - tp-link/er8411-v1
+- tp-link/er603wp-4g-outdoor-v1
+- tp-link/er701-5g-outdoor
+- tp-link/omada-gateway-er701-5g-outdoor
+- tp-link/er701-5g-outdoor-v1
+- tp-link/er703wp-4g-outdoor-v1
+- tp-link/er706w
+- tp-link/er706w-4g-v1
+- tp-link/er706w-4g-v2
+- tp-link/omada-gateway-er706w-4g-2-0
+- tp-link/er706wp-4g-v1
+- tp-link/er8411
+- tp-link/omada-gateway-er8411
 models:
 - name: ER605 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-19586
@@ -40,6 +52,11 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-19586
   aliases:
   - tp-link/er706w-v1
+  - tp-link/er706w
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:er706w
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:er706w&resultsPerPage=1
+  second_source: https://openwrt.org/toh/tp-link/fr365_v1
 - name: ER707-M2 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-19586
   versions:
@@ -78,3 +95,46 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-19586
   aliases:
   - tp-link/er8411-v1
+  - tp-link/er8411
+  - tp-link/omada-gateway-er8411
+  second_source: https://www.cve.org/CVERecord?id=CVE-2025-9290
+- name: ER603WP-4G-Outdoor v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-19586
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-19586
+  aliases:
+  - tp-link/er603wp-4g-outdoor-v1
+- name: ER701-5G-Outdoor v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-19586
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-19586
+  aliases:
+  - tp-link/er701-5g-outdoor-v1
+  - tp-link/er701-5g-outdoor
+  - tp-link/omada-gateway-er701-5g-outdoor
+  second_source: https://www.cve.org/CVERecord?id=CVE-2025-9290
+- name: ER703WP-4G-Outdoor v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-19586
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-19586
+  aliases:
+  - tp-link/er703wp-4g-outdoor-v1
+- name: ER706W-4G v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-9033
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-9033
+  aliases:
+  - tp-link/er706w-4g-v1
+- name: ER706W-4G v2
+  source: https://www.cve.org/CVERecord?id=CVE-2026-19586
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-19586
+  aliases:
+  - tp-link/er706w-4g-v2
+  - tp-link/omada-gateway-er706w-4g-2-0
+- name: ER706WP-4G v1
+  source: https://www.cve.org/CVERecord?id=CVE-2026-19586
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-19586
+  aliases:
+  - tp-link/er706wp-4g-v1

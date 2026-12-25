@@ -13,6 +13,24 @@ aliases:
 - zyxel/gs1900-48hpv2-firmware
 - zyxel/gs1900-hpv2
 - zyxel/gs1900-hpv2-firmware
+- zyxel/gs1900-10hp
+- zyxel/gs1900-10hp-firmware
+- zyxel/gs1900-16
+- zyxel/gs1900-16-firmware
+- zyxel/gs1900-24
+- zyxel/gs1900-24-firmware
+- zyxel/gs1900-24e
+- zyxel/gs1900-24e-firmware
+- zyxel/gs1900-24ep
+- zyxel/gs1900-24ep-firmware
+- zyxel/gs1900-24hp
+- zyxel/gs1900-48
+- zyxel/gs1900-48-firmware
+- zyxel/gs1900-48hp
+- zyxel/gs1900-8
+- zyxel/gs1900-8-firmware
+- zyxel/gs1900-8hp
+- zyxel/gs1900-8hp-firmware
 models:
 - name: GS1900-24HPv2
   source: https://www.cve.org/CVERecord?id=CVE-2026-7273
@@ -35,3 +53,102 @@ models:
   aliases:
   - zyxel/gs1900-hpv2
   - zyxel/gs1900-hpv2-firmware
+- name: GS1900-10HP
+  source: https://openwrt.org/toh/zyxel/gs1900-10hp
+  versions:
+    source: https://openwrt.org/toh/zyxel/gs1900-10hp
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:gs1900-10hp
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:gs1900-10hp&resultsPerPage=1
+  aliases:
+  - zyxel/gs1900-10hp
+  - zyxel/gs1900-10hp-firmware
+- name: GS1900-16
+  source: https://openwrt.org/toh/hwdata/zyxel/zyxel_gs1900-16
+  versions:
+    source: https://openwrt.org/toh/hwdata/zyxel/zyxel_gs1900-16
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:gs1900-16
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:gs1900-16&resultsPerPage=1
+  aliases:
+  - zyxel/gs1900-16
+  - zyxel/gs1900-16-firmware
+- name: GS1900-24
+  source: https://openwrt.org/toh/zyxel/gs1900-24
+  versions:
+    source: https://openwrt.org/toh/zyxel/gs1900-24
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:gs1900-24
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:gs1900-24&resultsPerPage=1
+  aliases:
+  - zyxel/gs1900-24
+  - zyxel/gs1900-24-firmware
+- name: GS1900-24E
+  source: https://openwrt.org/toh/hwdata/zyxel/zyxel_gs1900-24e
+  versions:
+    source: https://openwrt.org/toh/hwdata/zyxel/zyxel_gs1900-24e
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:gs1900-24e
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:gs1900-24e&resultsPerPage=1
+  aliases:
+  - zyxel/gs1900-24e
+  - zyxel/gs1900-24e-firmware
+- name: GS1900-24EP
+  source: https://openwrt.org/toh/zyxel/gs1900-24ep
+  versions:
+    source: https://openwrt.org/toh/zyxel/gs1900-24ep
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:gs1900-24ep
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:gs1900-24ep&resultsPerPage=1
+  aliases:
+  - zyxel/gs1900-24ep
+  - zyxel/gs1900-24ep-firmware
+- name: GS1900-24HP
+  source: https://openwrt.org/toh/hwdata/zyxel/zyxel_gs1900-24hp_v1
+  versions:
+    source: https://openwrt.org/toh/hwdata/zyxel/zyxel_gs1900-24hp_v1
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:gs1900-24hp
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:gs1900-24hp&resultsPerPage=1
+  aliases:
+  - zyxel/gs1900-24hp
+- name: GS1900-48
+  source: https://openwrt.org/toh/hwdata/zyxel/zyxel_gs1900-48
+  versions:
+    source: https://openwrt.org/toh/hwdata/zyxel/zyxel_gs1900-48
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:gs1900-48
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:gs1900-48&resultsPerPage=1
+  aliases:
+  - zyxel/gs1900-48
+  - zyxel/gs1900-48-firmware
+- name: GS1900-48HP
+  source: https://openwrt.org/toh/zyxel/gs1900-48hp_a1
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/zyxel/gs1900-48hp_a1
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:gs1900-48hp
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:gs1900-48hp&resultsPerPage=1
+  aliases:
+  - zyxel/gs1900-48hp
+- name: GS1900-8
+  source: https://openwrt.org/toh/zyxel/gs1900-8
+  versions:
+    source: https://openwrt.org/toh/zyxel/gs1900-8
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:gs1900-8
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:gs1900-8&resultsPerPage=1
+  aliases:
+  - zyxel/gs1900-8
+  - zyxel/gs1900-8-firmware
+- name: GS1900-8HP
+  source: https://openwrt.org/toh/zyxel/gs1900-8hp_v1
+  versions:
+    source: https://openwrt.org/toh/zyxel/gs1900-8hp_v1
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:gs1900-8hp
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:gs1900-8hp&resultsPerPage=1
+  aliases:
+  - zyxel/gs1900-8hp
+  - zyxel/gs1900-8hp-firmware
