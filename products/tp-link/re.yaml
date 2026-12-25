@@ -27,6 +27,15 @@ aliases:
 - tp-link/re550-v1
 - tp-link/re580d-v1
 - tp-link/re750c-v4
+- tp-link/re210
+- tp-link/re210-ac750
+- tp-link/re350
+- tp-link/re355
+- tp-link/re455
+- tp-link/re500
+- tp-link/re6000xd
+- tp-link/re650
+- tp-link/re700x
 models:
 - name: RE190 v5
   source: https://www.cve.org/CVERecord?id=CVE-2026-109506
@@ -143,3 +152,56 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-109506
   aliases:
   - tp-link/re750c-v4
+- name: RE210
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_re210_v1
+  versions:
+    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_re210_v1
+  aliases:
+  - tp-link/re210
+  - tp-link/re210-ac750
+- name: RE350
+  source: https://openwrt.org/toh/tp-link/re350_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/re350_v1
+  aliases:
+  - tp-link/re350
+- name: RE355
+  source: https://openwrt.org/toh/tp-link/re355_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/re355_v1
+  aliases:
+  - tp-link/re355
+- name: RE455
+  source: https://openwrt.org/toh/tp-link/re455_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/re455_v1
+  aliases:
+  - tp-link/re455
+- name: RE500
+  source: https://openwrt.org/toh/tp-link/re500_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/re500_v1
+  aliases:
+  - tp-link/re500
+- name: RE6000XD
+  source: https://openwrt.org/toh/tp-link/tp-link_re6000xd
+  versions:
+    source: https://openwrt.org/toh/tp-link/tp-link_re6000xd
+  aliases:
+  - tp-link/re6000xd
+- name: RE650
+  source: https://openwrt.org/toh/tp-link/re650_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/re650_v1
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:re650
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:re650&resultsPerPage=1
+  aliases:
+  - tp-link/re650
+- name: RE700X
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_re700x
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/tp-link/tp-link_re700x
+  aliases:
+  - tp-link/re700x

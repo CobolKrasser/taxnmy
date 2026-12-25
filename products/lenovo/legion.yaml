@@ -27,6 +27,8 @@ aliases:
 - lenovo/legion-9-16irx9-bios
 - lenovo/legion-y70
 - lenovo/legion-phone-y70-new-generation
+- lenovo/legion-slim-5-14aph8
+- lenovo/legion-slim-5-14aph8-bios
 models:
 - name: Legion 5 15AHP10
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
@@ -105,3 +107,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/legion-phone-y70-new-generation
+- name: Legion Slim 5 14APH8
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  aliases:
+  - lenovo/legion-slim-5-14aph8
+  - lenovo/legion-slim-5-14aph8-bios

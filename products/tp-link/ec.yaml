@@ -14,6 +14,7 @@ aliases:
 - tp-link/ec225-g5-br-v1-0
 - tp-link/ec225-g5-eu1-v1-0
 - tp-link/ec225-g5-us1-v1-0
+- tp-link/ec330-g5u
 models:
 - name: EC220-G5 v3
   source: https://www.cve.org/CVERecord?id=CVE-2025-30239
@@ -33,3 +34,9 @@ models:
   - tp-link/ec225-g5-br-v1-0
   - tp-link/ec225-g5-eu1-v1-0
   - tp-link/ec225-g5-us1-v1-0
+- name: EC330-G5u
+  source: https://openwrt.org/toh/tp-link/ec330-g5u_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/ec330-g5u_v1
+  aliases:
+  - tp-link/ec330-g5u

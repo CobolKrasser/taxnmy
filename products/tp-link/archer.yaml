@@ -91,6 +91,25 @@ aliases:
 - tp-link/archer-vr2600v
 - tp-link/archer-vx1800v-v1
 - tp-link/archer-c20-ac750
+- tp-link/archer-a5
+- tp-link/archer-a7
+- tp-link/archer-a9
+- tp-link/archer-be400
+- tp-link/archer-c1200
+- tp-link/archer-c20i
+- tp-link/archer-c25
+- tp-link/archer-c2600
+- tp-link/archer-c58
+- tp-link/archer-c59
+- tp-link/archer-c6u
+- tp-link/archer-c7r-wdr7500
+- tp-link/archer-c8
+- tp-link/archer-c9
+- tp-link/archer-d50
+- tp-link/archer-d7
+- tp-link/archer-re605x
+- tp-link/archer-vr2600
+- tp-link/archer-vr900v
 models:
 - name: Archer A6 v4
   source: https://www.cve.org/CVERecord?id=CVE-2026-9030
@@ -466,3 +485,130 @@ models:
     source: https://openwrt.org/toh/tp-link/archer_c20_v1
   aliases:
   - tp-link/archer-c20-ac750
+- name: Archer A5
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_a5_v6_ca_eu_ru
+  versions:
+    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_a5_v6_ca_eu_ru
+  aliases:
+  - tp-link/archer-a5
+- name: Archer A7
+  source: https://openwrt.org/toh/tp-link/archer_a7_v5
+  versions:
+    source: https://openwrt.org/toh/tp-link/archer_a7_v5
+  aliases:
+  - tp-link/archer-a7
+- name: Archer A9
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_a9_v6
+  versions:
+    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_a9_v6
+  aliases:
+  - tp-link/archer-a9
+- name: Archer BE400
+  source: https://www.cve.org/CVERecord?id=CVE-2025-14631
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-14631
+  aliases:
+  - tp-link/archer-be400
+- name: Archer C1200
+  source: https://openwrt.org/toh/tp-link/archer_c1200_v2
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/archer_c1200_v2
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:archer_c1200
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:archer_c1200&resultsPerPage=1
+  aliases:
+  - tp-link/archer-c1200
+- name: Archer C20i
+  source: https://openwrt.org/toh/tp-link/archer_c20i
+  versions:
+    source: https://openwrt.org/toh/tp-link/archer_c20i
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:archer_c20i
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:archer_c20i&resultsPerPage=1
+  aliases:
+  - tp-link/archer-c20i
+- name: Archer C25
+  source: https://openwrt.org/toh/tp-link/archer_c25_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/archer_c25_v1
+  aliases:
+  - tp-link/archer-c25
+- name: Archer C2600
+  source: https://openwrt.org/toh/tp-link/archer_c2600_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/archer_c2600_v1
+  aliases:
+  - tp-link/archer-c2600
+- name: Archer C58
+  source: https://openwrt.org/toh/tp-link/archer_c58_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/archer_c58_v1
+  aliases:
+  - tp-link/archer-c58
+- name: Archer C59
+  source: https://openwrt.org/toh/tp-link/archer_c59
+  versions:
+    source: https://openwrt.org/toh/tp-link/archer_c59
+  aliases:
+  - tp-link/archer-c59
+- name: Archer C6U
+  source: https://openwrt.org/toh/tp-link/archer_c6u_v1_eu
+  versions:
+    source: https://openwrt.org/toh/tp-link/archer_c6u_v1_eu
+  aliases:
+  - tp-link/archer-c6u
+- name: Archer C7R WDR7500
+  source: https://openwrt.org/toh/tp-link/archer-c5-c7-wdr7500
+  versions:
+    source: https://openwrt.org/toh/tp-link/archer-c5-c7-wdr7500
+  aliases:
+  - tp-link/archer-c7r-wdr7500
+- name: Archer C8
+  source: https://openwrt.org/toh/tp-link/archer-c8
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/archer-c8
+  aliases:
+  - tp-link/archer-c8
+- name: Archer C9
+  source: https://openwrt.org/toh/tp-link/archer-c9
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/archer-c9
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:archer_c9
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:archer_c9&resultsPerPage=1
+  aliases:
+  - tp-link/archer-c9
+- name: Archer D50
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_d50_v1
+  versions:
+    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_archer_d50_v1
+  aliases:
+  - tp-link/archer-d50
+- name: Archer D7
+  source: https://openwrt.org/toh/tp-link/archer_d7
+  versions:
+    source: https://openwrt.org/toh/tp-link/archer_d7
+  aliases:
+  - tp-link/archer-d7
+- name: Archer RE605X
+  source: https://www.cve.org/CVERecord?id=CVE-2025-15545
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-15545
+  aliases:
+  - tp-link/archer-re605x
+- name: Archer VR2600
+  source: https://openwrt.org/toh/tp-link/archer_vr2600_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/archer_vr2600_v1
+  aliases:
+  - tp-link/archer-vr2600
+- name: Archer VR900v
+  source: https://openwrt.org/toh/tp-link/archer_vr900v_1.0
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/archer_vr900v_1.0
+  aliases:
+  - tp-link/archer-vr900v

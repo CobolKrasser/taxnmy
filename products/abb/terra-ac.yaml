@@ -12,6 +12,8 @@ aliases:
 - abb/terra-ac-wallbox-mid-ce-terra-ac-mid
 - abb/terra-ac-ptb
 - abb/terra-ac-wallbox-mid-ce-terra-ac-ptb
+- abb/terra-ac-wallbox-ul32a
+- abb/terra-ac-wallbox-ul40-80a
 models:
 - name: Terra AC Juno CE
   source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
@@ -34,3 +36,15 @@ models:
   aliases:
   - abb/terra-ac-ptb
   - abb/terra-ac-wallbox-mid-ce-terra-ac-ptb
+- name: Terra AC wallbox (UL32A)
+  source: https://www.cve.org/CVERecord?id=CVE-2025-5517
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-5517
+  aliases:
+  - abb/terra-ac-wallbox-ul32a
+- name: Terra AC wallbox (UL40/80A)
+  source: https://www.cve.org/CVERecord?id=CVE-2025-5517
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-5517
+  aliases:
+  - abb/terra-ac-wallbox-ul40-80a
