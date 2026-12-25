@@ -29,7 +29,6 @@ aliases:
 - tp-link/eap120
 - tp-link/eap225
 - tp-link/eap245
-- tp-link/eap613
 - tp-link/eap680
 - tp-link/eap683
 models:
@@ -151,12 +150,6 @@ models:
     source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap245_v1
   aliases:
   - tp-link/eap245
-- name: EAP613
-  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap613_v1
-  versions:
-    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_eap613_v1
-  aliases:
-  - tp-link/eap613
 - name: EAP680
   source: https://openwrt.org/toh/tp-link/eap680_v1
   versions:

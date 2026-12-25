@@ -9,28 +9,22 @@ aliases:
 - netgear/r6400v2
 - netgear/r6700v3
 - netgear/r6020
-- netgear/r6080
 - netgear/r6100
 - netgear/r6120
 - netgear/r6200
 - netgear/r6220
 - netgear/r6230
 - netgear/r6250
-- netgear/r6260
 - netgear/r6300
 - netgear/r6350
 - netgear/r6400
 - netgear/r6700
-- netgear/r6700ax
 - netgear/r6800
 - netgear/r6850
-- netgear/r6900
 - netgear/r6900p
 - netgear/r7000
 - netgear/r7000p
-- netgear/r7200
 - netgear/r7300dst
-- netgear/r7450
 - netgear/r7500
 - netgear/r7800
 - netgear/r7900
@@ -61,15 +55,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:r6020&resultsPerPage=1
   aliases:
   - netgear/r6020
-- name: R6080
-  source: https://openwrt.org/toh/netgear/r6080
-  versions:
-    source: https://openwrt.org/toh/netgear/r6080
-  identifiers:
-  - cpe: cpe:2.3:h:netgear:r6080
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:r6080&resultsPerPage=1
-  aliases:
-  - netgear/r6080
 - name: R6100
   source: https://openwrt.org/toh/netgear/r6100
   versions:
@@ -119,15 +104,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:r6250&resultsPerPage=1
   aliases:
   - netgear/r6250
-- name: R6260
-  source: https://openwrt.org/toh/netgear/r6260
-  versions:
-    source: https://openwrt.org/toh/netgear/r6260
-  identifiers:
-  - cpe: cpe:2.3:h:netgear:r6260
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:r6260&resultsPerPage=1
-  aliases:
-  - netgear/r6260
 - name: R6300
   source: https://openwrt.org/toh/netgear/r6300_v1
   versions:
@@ -169,12 +145,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:r6700&resultsPerPage=1
   aliases:
   - netgear/r6700
-- name: R6700AX
-  source: https://www.cve.org/CVERecord?id=CVE-2026-11814
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-11814
-  aliases:
-  - netgear/r6700ax
 - name: R6800
   source: https://openwrt.org/toh/netgear/r6800
   versions:
@@ -184,21 +154,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:r6800&resultsPerPage=1
   aliases:
   - netgear/r6800
-- name: R6900
-  source: https://openwrt.org/toh/netgear/r6900_v2
-  versions:
-    source: https://openwrt.org/toh/netgear/r6900_v2
-  identifiers:
-  - cpe: cpe:2.3:h:netgear:r6900
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:r6900&resultsPerPage=1
-  aliases:
-  - netgear/r6900
-- name: R6900P
-  source: https://www.cve.org/CVERecord?id=CVE-2026-0417
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-0417
-  aliases:
-  - netgear/r6900p
 - name: R7000
   source: https://openwrt.org/toh/netgear/r7000
   versions:
@@ -214,30 +169,14 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2025-12945
   aliases:
   - netgear/r7000p
-- name: R7200
-  source: https://openwrt.org/toh/netgear/r7200_v1
-  versions:
-    source: https://openwrt.org/toh/netgear/r7200_v1
-  identifiers:
-  - cpe: cpe:2.3:h:netgear:r7200
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:r7200&resultsPerPage=1
-  aliases:
-  - netgear/r7200
+  - netgear/r6900p
+  second_source: https://www.cve.org/CVERecord?id=CVE-2026-0417
 - name: R7300DST
   source: https://www.cve.org/CVERecord?id=CVE-2026-107917
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-107917
   aliases:
   - netgear/r7300dst
-- name: R7450
-  source: https://openwrt.org/toh/hwdata/netgear/netgear_r7450
-  versions:
-    source: https://openwrt.org/toh/hwdata/netgear/netgear_r7450
-  identifiers:
-  - cpe: cpe:2.3:h:netgear:r7450
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:r7450&resultsPerPage=1
-  aliases:
-  - netgear/r7450
 - name: R7500
   source: https://openwrt.org/toh/netgear/r7500
   versions:
@@ -265,12 +204,6 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:r7900&resultsPerPage=1
   aliases:
   - netgear/r7900
-- name: R7960P
-  source: https://www.cve.org/CVERecord?id=CVE-2026-0417
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-0417
-  aliases:
-  - netgear/r7960p
 - name: R8000
   source: https://openwrt.org/toh/netgear/r8000
   versions:
@@ -289,6 +222,8 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:r8000p&resultsPerPage=1
   aliases:
   - netgear/r8000p
+  - netgear/r7960p
+  second_source: https://www.cve.org/CVERecord?id=CVE-2026-0417
 - name: R8500
   source: https://www.cve.org/CVERecord?id=CVE-2026-0417
   versions:

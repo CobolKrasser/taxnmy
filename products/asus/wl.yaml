@@ -11,7 +11,6 @@ aliases:
 - asus/wl-500g-deluxe
 - asus/wl-500g-premium
 - asus/wl-320ge
-- asus/wl-320gp
 - asus/wl-330ge
 - asus/wl-330n
 - asus/wl-330n3g
@@ -44,13 +43,6 @@ models:
     listed: https://openwrt.org/toh/asus/wl-320g
   aliases:
   - asus/wl-320ge
-- name: WL-320gP
-  source: https://openwrt.org/toh/asus/wl-320g
-  versions:
-    assumed: true
-    listed: https://openwrt.org/toh/asus/wl-320g
-  aliases:
-  - asus/wl-320gp
 - name: WL-330gE
   source: https://openwrt.org/toh/hwdata/asus/asus_wl-330ge
   versions:

@@ -21,29 +21,13 @@ aliases:
 - netgear/rax10
 - netgear/rax120
 - netgear/rax120v1
-- netgear/rax15
-- netgear/rax20
-- netgear/rax200
-- netgear/rax28
-- netgear/rax29
 - netgear/rax30
-- netgear/rax35
-- netgear/rax36s
-- netgear/rax38
 - netgear/rax40
-- netgear/rax41
-- netgear/rax42
-- netgear/rax43
-- netgear/rax45
-- netgear/rax48
-- netgear/rax49s
 - netgear/rax5
 - netgear/rax50
 - netgear/rax50s
-- netgear/rax54s
 - netgear/rax70
 - netgear/rax75
-- netgear/rax78
 - netgear/rax80
 models:
 - name: RAX10v2
@@ -124,102 +108,18 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-11814
   aliases:
   - netgear/rax10
-- name: RAX15
-  source: https://www.cve.org/CVERecord?id=CVE-2026-0418
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-0418
-  aliases:
-  - netgear/rax15
-- name: RAX20
-  source: https://www.cve.org/CVERecord?id=CVE-2026-0410
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-0410
-  aliases:
-  - netgear/rax20
-- name: RAX200
-  source: https://www.cve.org/CVERecord?id=CVE-2026-0418
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-0418
-  aliases:
-  - netgear/rax200
-- name: RAX28
-  source: https://www.cve.org/CVERecord?id=CVE-2026-11731
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-11731
-  aliases:
-  - netgear/rax28
-- name: RAX29
-  source: https://www.cve.org/CVERecord?id=CVE-2026-11731
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-11731
-  aliases:
-  - netgear/rax29
 - name: RAX30
   source: https://www.cve.org/CVERecord?id=CVE-2025-12943
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2025-12943
   aliases:
   - netgear/rax30
-- name: RAX35
-  source: https://www.cve.org/CVERecord?id=CVE-2026-0420
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-0420
-  aliases:
-  - netgear/rax35
-- name: RAX36S
-  source: https://www.cve.org/CVERecord?id=CVE-2026-11814
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-11814
-  aliases:
-  - netgear/rax36s
-- name: RAX38
-  source: https://www.cve.org/CVERecord?id=CVE-2026-0420
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-0420
-  aliases:
-  - netgear/rax38
 - name: RAX40
   source: https://www.cve.org/CVERecord?id=CVE-2026-0420
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0420
   aliases:
   - netgear/rax40
-- name: RAX41
-  source: https://www.cve.org/CVERecord?id=CVE-2025-12946
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-12946
-  aliases:
-  - netgear/rax41
-- name: RAX42
-  source: https://www.cve.org/CVERecord?id=CVE-2025-12946
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-12946
-  aliases:
-  - netgear/rax42
-- name: RAX43
-  source: https://www.cve.org/CVERecord?id=CVE-2025-12946
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-12946
-  aliases:
-  - netgear/rax43
-- name: RAX45
-  source: https://www.cve.org/CVERecord?id=CVE-2025-12946
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-12946
-  aliases:
-  - netgear/rax45
-- name: RAX48
-  source: https://www.cve.org/CVERecord?id=CVE-2026-0417
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-0417
-  aliases:
-  - netgear/rax48
-- name: RAX49S
-  source: https://www.cve.org/CVERecord?id=CVE-2025-12946
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-12946
-  aliases:
-  - netgear/rax49s
 - name: RAX5
   source: https://www.cve.org/CVERecord?id=CVE-2026-11732
   versions:
@@ -234,33 +134,16 @@ models:
   - netgear/rax50
   - netgear/rax50s
   second_source: https://www.cve.org/CVERecord?id=CVE-2026-0410
-- name: RAX54S
-  source: https://www.cve.org/CVERecord?id=CVE-2026-11733
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-11733
-  aliases:
-  - netgear/rax54s
 - name: RAX70
   source: https://www.cve.org/CVERecord?id=CVE-2026-11814
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-11814
   aliases:
   - netgear/rax70
-- name: RAX75
-  source: https://www.cve.org/CVERecord?id=CVE-2026-0418
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-0418
-  aliases:
-  - netgear/rax75
-- name: RAX78
-  source: https://www.cve.org/CVERecord?id=CVE-2026-9212
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-9212
-  aliases:
-  - netgear/rax78
 - name: RAX80
   source: https://www.cve.org/CVERecord?id=CVE-2026-0418
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-0418
   aliases:
   - netgear/rax80
+  - netgear/rax75
