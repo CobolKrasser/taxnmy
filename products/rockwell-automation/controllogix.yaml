@@ -15,6 +15,7 @@ aliases:
 - rockwell-automation/controllogix-5580-controllers
 - rockwell-automation/controllogix-5550-controllers
 - rockwell-automation/controllogix-5560-controllers
+- rockwell-automation/controllogix-5580-1756-l8z
 models:
 - name: ControlLogix 5570
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -47,6 +48,7 @@ models:
   aliases:
   - rockwell-automation/controllogix-5580
   - rockwell-automation/controllogix-5580-controllers
+  - rockwell-automation/controllogix-5580-1756-l8z
 - name: ControlLogix 5580 Process
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:

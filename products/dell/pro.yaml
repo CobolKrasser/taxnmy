@@ -41,6 +41,15 @@ aliases:
 - dell/pro-slim-plus-qbs1250
 - dell/pro-slim-plus-qbs1250-dell-pro-slim-qcs1250
 - dell/pro-slim-plus-qbs1250-pro-slim-qcs1250
+- dell/pro-micro-thin-client-q9m1260
+- dell/pro-rugged-10-tablet-ra00260
+- dell/pro-rugged-12-tablet-ra02260
+- dell/pro-rugged-10-tablets
+- dell/pro-rugged-12-tablet
+- dell/pro-rugged-13-extreme-pr713260
+- dell/pro-rugged-14-pr514260
+- dell/pro-rugged-13-ra13250
+- dell/pro-rugged-14-rb14250
 models:
 - name: Pro 13 Plus PB13255
   source: https://fwupd.org/lvfs/devices/com.dell.uefi002e46e7.firmware
@@ -223,3 +232,57 @@ models:
   - dell/pro-slim-plus-qbs1250
   - dell/pro-slim-plus-qbs1250-dell-pro-slim-qcs1250
   - dell/pro-slim-plus-qbs1250-pro-slim-qcs1250
+- name: Pro Micro Thin Client Q9M1260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefie20352a4.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie20352a4.firmware
+  identifiers:
+  - lvfs: e20352a4-a11a-4b46-add9-cecbc8824559
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie20352a4.firmware
+  aliases:
+  - dell/pro-micro-thin-client-q9m1260
+- name: Pro Rugged 10 Tablet RA00260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi1e87be7c.firmware
+  second_source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1e87be7c.firmware
+  identifiers:
+  - lvfs: 1e87be7c-f101-4872-885b-66ef9f03efce
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi1e87be7c.firmware
+  aliases:
+  - dell/pro-rugged-10-tablet-ra00260
+  - dell/pro-rugged-12-tablet-ra02260
+  - dell/pro-rugged-10-tablets
+  - dell/pro-rugged-12-tablet
+- name: Pro Rugged 13 Extreme PR713260
+  source: https://fwupd.org/lvfs/devices/com.dell.uefid6567c12.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid6567c12.firmware
+  identifiers:
+  - lvfs: d6567c12-3408-4238-8101-64c3a23f5c0b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefid6567c12.firmware
+  aliases:
+  - dell/pro-rugged-13-extreme-pr713260
+  - dell/pro-rugged-14-pr514260
+- name: Pro Rugged 13 RA13250
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi5fa2f2b1.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5fa2f2b1.firmware
+  identifiers:
+  - lvfs: 5fa2f2b1-89d3-401a-a13a-d071fff12f8e
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5fa2f2b1.firmware
+  - cpe: cpe:2.3:h:dell:pro_rugged_13_ra13250
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:pro_rugged_13_ra13250&resultsPerPage=1
+  aliases:
+  - dell/pro-rugged-13-ra13250
+- name: Pro Rugged 14 RB14250
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi3e9c666a.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi3e9c666a.firmware
+  identifiers:
+  - lvfs: 3e9c666a-eef9-42ae-a986-46bd0595dc35
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi3e9c666a.firmware
+  - cpe: cpe:2.3:h:dell:pro_rugged_14_rb14250
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:pro_rugged_14_rb14250&resultsPerPage=1
+  aliases:
+  - dell/pro-rugged-14-rb14250

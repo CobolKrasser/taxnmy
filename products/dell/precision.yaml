@@ -63,6 +63,11 @@ aliases:
 - dell/precision-7875-tower
 - dell/precision-7920-tower
 - dell/precision-7960-tower
+- dell/precision-7x30
+- dell/precision-7x40
+- dell/precision-7x50
+- dell/precision-e7x10
+- dell/precision-e7x20
 models:
 - name: Precision 3240 Compact
   source: https://fwupd.org/lvfs/devices/com.dell.uefi091104a6.firmware
@@ -495,3 +500,48 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:precision_7960_tower&resultsPerPage=1
   aliases:
   - dell/precision-7960-tower
+- name: Precision 7X30
+  source: https://fwupd.org/lvfs/devices/com.dell.uefidb72c932.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidb72c932.firmware
+  identifiers:
+  - lvfs: db72c932-b3c6-4640-b382-3f4619ab447b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefidb72c932.firmware
+  aliases:
+  - dell/precision-7x30
+- name: Precision 7X40
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi74992bad.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi74992bad.firmware
+  identifiers:
+  - lvfs: 74992bad-d49d-4f82-bb77-bbe865bea34e
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi74992bad.firmware
+  aliases:
+  - dell/precision-7x40
+- name: Precision 7X50
+  source: https://fwupd.org/lvfs/devices/com.dell.ueficd2d1a90.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.ueficd2d1a90.firmware
+  identifiers:
+  - lvfs: cd2d1a90-4e20-42fd-8e4a-4674177ac416
+    source: https://fwupd.org/lvfs/devices/com.dell.ueficd2d1a90.firmware
+  aliases:
+  - dell/precision-7x50
+- name: Precision E7X10
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi5b7ab884.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5b7ab884.firmware
+  identifiers:
+  - lvfs: 5b7ab884-7cf7-489d-ba15-460dffd64aba
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5b7ab884.firmware
+  aliases:
+  - dell/precision-e7x10
+- name: Precision E7X20
+  source: https://fwupd.org/lvfs/devices/com.dell.uefife771285.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefife771285.firmware
+  identifiers:
+  - lvfs: fe771285-6926-4d47-a0bc-0f6e2a71e3ad
+    source: https://fwupd.org/lvfs/devices/com.dell.uefife771285.firmware
+  aliases:
+  - dell/precision-e7x20

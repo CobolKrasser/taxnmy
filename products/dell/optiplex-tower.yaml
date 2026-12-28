@@ -15,6 +15,12 @@ aliases:
 - dell/optiplex-tower-7020
 - dell/optiplex-micro-7020
 - dell/optiplex-sff-7020
+- dell/optiplex-tower-plus-7010
+- dell/optiplex-micro-plus-7010
+- dell/optiplex-sff-plus-7010
+- dell/optiplex-tower-plus-7020
+- dell/optiplex-micro-plus-7020
+- dell/optiplex-sff-plus-7020
 models:
 - name: OptiPlex Tower 7010
   source: https://fwupd.org/lvfs/devices/com.dell.uefi4c9bb0f4.firmware
@@ -44,3 +50,27 @@ models:
   - dell/optiplex-tower-7020
   - dell/optiplex-micro-7020
   - dell/optiplex-sff-7020
+- name: OptiPlex Tower Plus 7010
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi5b31a4ce.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5b31a4ce.firmware
+  identifiers:
+  - lvfs: 5b31a4ce-e65a-4c06-bad4-75092605e26b
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi5b31a4ce.firmware
+  - cpe: cpe:2.3:h:dell:optiplex_tower_plus_7010
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:optiplex_tower_plus_7010&resultsPerPage=1
+  aliases:
+  - dell/optiplex-tower-plus-7010
+  - dell/optiplex-micro-plus-7010
+  - dell/optiplex-sff-plus-7010
+- name: OptiPlex Tower Plus 7020
+  source: https://fwupd.org/lvfs/devices/com.dell.uefib52dfdfe.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib52dfdfe.firmware
+  identifiers:
+  - lvfs: b52dfdfe-41af-4593-880a-718514f4d689
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib52dfdfe.firmware
+  aliases:
+  - dell/optiplex-tower-plus-7020
+  - dell/optiplex-micro-plus-7020
+  - dell/optiplex-sff-plus-7020

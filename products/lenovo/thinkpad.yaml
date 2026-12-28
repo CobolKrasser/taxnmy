@@ -382,6 +382,12 @@ aliases:
 - lenovo/thinkpad-stack-projector
 - lenovo/thinkpad-x1-yoga-6th-gen
 - lenovo/x1-yoga-6th-gen-type-20xy-20y0-laptop-thinkpad-bios
+- lenovo/thinkpad-l1415-gen-4-amd
+- lenovo/thinkpad-l14l15-gen3-amd
+- lenovo/l14-gen-3-type-21c5-21c6-laptops-thinkpad-bios
+- lenovo/thinkpad-thunderbolt-4
+- lenovo/thinkpad-thunderbolt-5-smart-dock-7500
+- lenovo/thinkpad-universal-usb-c
 models:
 - name: ThinkPad 11e Chromebook 3rd Gen
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -2519,3 +2525,65 @@ models:
   aliases:
   - lenovo/thinkpad-x1-yoga-6th-gen
   - lenovo/x1-yoga-6th-gen-type-20xy-20y0-laptop-thinkpad-bios
+- name: ThinkPad L1415 Gen 4 AMD
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR25ET.BIOS.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR25ET.BIOS.firmware
+  identifiers:
+  - lvfs: 50e45c69-6eba-4c28-b395-472e0ac3094a
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR25ET.BIOS.firmware
+  aliases:
+  - lenovo/thinkpad-l1415-gen-4-amd
+- name: ThinkPad L14L15 Gen3 AMD
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1YET.BIOS.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1YET.BIOS.firmware
+  identifiers:
+  - lvfs: 7d789c51-d050-4bda-875a-80224c0cb1ed
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR1YET.BIOS.firmware
+  aliases:
+  - lenovo/thinkpad-l14l15-gen3-amd
+  - lenovo/l14-gen-3-type-21c5-21c6-laptops-thinkpad-bios
+- name: ThinkPad Thunderbolt 4
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt4.dock.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt4.dock.firmware
+  identifiers:
+  - lvfs: 275e4695-9b4e-5263-835e-8681bec8cd1a
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt4.dock.firmware
+  - lvfs: ba3efaf3-4e18-5209-aa15-1401537203a3
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt4.dock.firmware
+  - lvfs: 22a00fce-a457-5115-92e5-03eaf4ec0464
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt4.dock.Rev3.firmware
+  - lvfs: 31c4bdee-24bb-5f35-ac12-c2c91c850fd4
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt4.dock.Rev3.firmware
+  - lvfs: 4097279c-ef84-58dc-9e12-4d01b1bee044
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt4.dock.Rev4.firmware
+  - lvfs: 589aaf7d-1df4-5d63-be12-c29c1ac97776
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt4.dock.Rev4.firmware
+  - lvfs: b5426670-b63f-51fd-a11d-c130f38022dd
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt4.dock.Rev3.firmware
+  - lvfs: ef11b0cd-1396-58f5-b4d6-7421d299d6ad
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt4.dock.Rev3.firmware
+  - lvfs: fe1be6a9-3027-5135-8e1b-737015e2b5dd
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt4.dock.Rev3.firmware
+  aliases:
+  - lenovo/thinkpad-thunderbolt-4
+- name: ThinkPad Thunderbolt-5-Smart-Dock-7500
+  source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt5.dock.7500.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt5.dock.7500.firmware
+  identifiers:
+  - lvfs: 657d6f7c-c212-53aa-b799-128f8ef4a31e
+    source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPad.Thunderbolt5.dock.7500.firmware
+  aliases:
+  - lenovo/thinkpad-thunderbolt-5-smart-dock-7500
+- name: ThinkPad Universal USB-C
+  source: https://fwupd.org/lvfs/devices/com.lenovo.usbcundk28.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.lenovo.usbcundk28.firmware
+  identifiers:
+  - lvfs: ca341c20-bb7b-572b-baf0-cd23cad99425
+    source: https://fwupd.org/lvfs/devices/com.lenovo.usbcundk28.firmware
+  aliases:
+  - lenovo/thinkpad-universal-usb-c

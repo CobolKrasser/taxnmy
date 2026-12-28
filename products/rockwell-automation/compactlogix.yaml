@@ -26,6 +26,7 @@ aliases:
 - rockwell-automation/compactlogix-5480-controllers
 - rockwell-automation/1768-compactlogix-controllers
 - rockwell-automation/compactlogix-l32e-and-l35e-controllers
+- rockwell-automation/compactlogix-5380-5069-l3z
 models:
 - name: CompactLogix 5370
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -78,6 +79,7 @@ models:
   aliases:
   - rockwell-automation/compactlogix-5380
   - rockwell-automation/compactlogix-5380-controllers
+  - rockwell-automation/compactlogix-5380-5069-l3z
 - name: CompactLogix 5380 Process
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:

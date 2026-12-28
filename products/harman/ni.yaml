@@ -13,6 +13,12 @@ aliases:
 - harman-international/ni-4100-256
 - harman/ni-3100-256-with-icsnet
 - harman-international/ni-3100-256-with-icsnet
+- harman/ni-3100
+- harman-international/ni-3100
+- harman/ni-3100-with-icsnet
+- harman-international/ni-3100-with-icsnet
+- harman/ni-4100
+- harman-international/ni-4100
 models:
 - name: NI-3100/256
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -23,6 +29,10 @@ models:
   - harman-international/ni-3100-256
   - harman/ni-3100-256-with-icsnet
   - harman-international/ni-3100-256-with-icsnet
+  - harman/ni-3100
+  - harman-international/ni-3100
+  - harman/ni-3100-with-icsnet
+  - harman-international/ni-3100-with-icsnet
 - name: NI-4100/256
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
@@ -30,3 +40,5 @@ models:
   aliases:
   - harman/ni-4100-256
   - harman-international/ni-4100-256
+  - harman/ni-4100
+  - harman-international/ni-4100

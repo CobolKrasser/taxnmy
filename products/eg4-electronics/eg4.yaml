@@ -10,6 +10,7 @@ aliases:
 - eg4-electronics/eg4-12kpv
 - eg4-electronics/eg4-6000xp
 - eg4-electronics/eg4-18kpv
+- eg4-electronics/eg4-gridboss
 models:
 - name: EG4 12000XP
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -30,3 +31,9 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - eg4-electronics/eg4-6000xp
+- name: EG4 GridBoss
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - eg4-electronics/eg4-gridboss

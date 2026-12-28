@@ -82,6 +82,8 @@ aliases:
 - dell/optiplex-7780-aio-china-hdd-protection
 - dell/optiplex-xe4
 - dell/optiplex-xe4-sff
+- dell/optiplex-7770-7470-aio
+- dell/optiplex-7770-7470-aio-china-hdd-protection
 models:
 - name: OptiPlex 3000
   source: https://fwupd.org/lvfs/devices/com.dell.uefibdaa7a9d.firmware
@@ -688,3 +690,13 @@ models:
   aliases:
   - dell/optiplex-xe4
   - dell/optiplex-xe4-sff
+- name: OptiPlex 7770_7470 AIO
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi349575b1.firmware
+  versions:
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi349575b1.firmware
+  identifiers:
+  - lvfs: b13b7af6-9eb2-4672-b0db-05e5bc77b2d5
+    source: https://fwupd.org/lvfs/devices/com.dell.uefib13b7af6.firmware
+  aliases:
+  - dell/optiplex-7770-7470-aio
+  - dell/optiplex-7770-7470-aio-china-hdd-protection
