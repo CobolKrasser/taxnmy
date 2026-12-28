@@ -23,31 +23,23 @@ models:
   aliases:
   - dell/optiplex-aio-7410
   - dell/optiplex-all-in-one-7410
+  - dell/optiplex-aio-plus-7410
+  - dell/optiplex-aio-7410-65w
+  - dell/optiplex-aio-7410-35w
+  identifiers:
+  - lvfs: e2097c5c-f2b4-4b83-992d-9417864b0022
+    source: https://fwupd.org/lvfs/devices/com.dell.uefie2097c5c.firmware
+  second_source: https://fwupd.org/lvfs/devices/com.dell.uefie2097c5c.firmware
 - name: OptiPlex AIO 7420
   source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   versions:
     source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   aliases:
   - dell/optiplex-aio-7420
-- name: OptiPlex AIO Plus 7410
-  source: https://fwupd.org/lvfs/devices/com.dell.uefie2097c5c.firmware
-  versions:
-    source: https://fwupd.org/lvfs/devices/com.dell.uefie2097c5c.firmware
-  identifiers:
-  - lvfs: e2097c5c-f2b4-4b83-992d-9417864b0022
-    source: https://fwupd.org/lvfs/devices/com.dell.uefie2097c5c.firmware
-  aliases:
-  - dell/optiplex-aio-plus-7410
-  - dell/optiplex-aio-7410-65w
-  - dell/optiplex-aio-7410-35w
-- name: OptiPlex AIO Plus 7420
-  source: https://fwupd.org/lvfs/devices/com.dell.uefi3a988588.firmware
-  versions:
-    source: https://fwupd.org/lvfs/devices/com.dell.uefi3a988588.firmware
-  identifiers:
-  - lvfs: 3a988588-49a8-4bea-8f42-a5b04b18efc4
-    source: https://fwupd.org/lvfs/devices/com.dell.uefi3a988588.firmware
-  aliases:
   - dell/optiplex-aio-plus-7420
   - dell/optiplex-aio-7420-65w
   - dell/optiplex-aio-7420-35w
+  identifiers:
+  - lvfs: 3a988588-49a8-4bea-8f42-a5b04b18efc4
+    source: https://fwupd.org/lvfs/devices/com.dell.uefi3a988588.firmware
+  second_source: https://fwupd.org/lvfs/devices/com.dell.uefi3a988588.firmware
