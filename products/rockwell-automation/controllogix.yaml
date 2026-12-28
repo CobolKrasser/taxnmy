@@ -15,6 +15,10 @@ aliases:
 - rockwell-automation/controllogix-5580-controllers
 - rockwell-automation/controllogix-5550-controllers
 - rockwell-automation/controllogix-5560-controllers
+- rockwell-automation/controllogix-5580-1756-l8z
+- rockwell-automation/controllogix-redundancy-enhanced-module
+- rockwell-automation/controllogix-redundancy-enhanced-module-catalog-1756-rm2
+- rockwell-automation/controllogix-redundancy-enhanced-module-catalog-1756-rm2xt
 models:
 - name: ControlLogix 5570
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -47,6 +51,7 @@ models:
   aliases:
   - rockwell-automation/controllogix-5580
   - rockwell-automation/controllogix-5580-controllers
+  - rockwell-automation/controllogix-5580-1756-l8z
 - name: ControlLogix 5580 Process
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:
@@ -77,3 +82,12 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - rockwell-automation/controllogix-5560-controllers
+- name: ControlLogix Redundancy Enhanced Module
+  source: https://www.cve.org/CVERecord?id=CVE-2025-14027
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2025-14027
+  aliases:
+  - rockwell-automation/controllogix-redundancy-enhanced-module
+  - rockwell-automation/controllogix-redundancy-enhanced-module-catalog-1756-rm2
+  - rockwell-automation/controllogix-redundancy-enhanced-module-catalog-1756-rm2xt
+  second_source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json

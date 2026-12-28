@@ -5,6 +5,9 @@ kind: device
 source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
 versions:
   source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:h:abb:terra_ac_wallbox_jp
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:abb:terra_ac_wallbox_jp&resultsPerPage=1
 aliases:
 - abb/terra-ac-juno-ce
 - abb/terra-ac-wallbox-mid-ce-terra-ac-juno-ce
@@ -14,6 +17,8 @@ aliases:
 - abb/terra-ac-wallbox-mid-ce-terra-ac-ptb
 - abb/terra-ac-wallbox-ul32a
 - abb/terra-ac-wallbox-ul40-80a
+- abb/terra-ac-wallbox
+- abb/terra-ac-wallbox-jp
 models:
 - name: Terra AC Juno CE
   source: https://psirt.abb.com/.well-known/csaf/provider-metadata.json

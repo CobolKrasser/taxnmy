@@ -5,11 +5,17 @@ kind: device
 source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 versions:
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+identifiers:
+- cpe: cpe:2.3:h:phoenixcontact:ilc1x1
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:ilc1x1&resultsPerPage=1
 aliases:
 - phoenix-contact/ilc-151-eth
 - phoenix-contact/ilc-191-eth-2tx
 - phoenix-contact/ilc-2050-bi-article-number-2403160
 - phoenix-contact/ilc-2050-bi-l-article-number-2404671
+- phoenix-contact/ilc-3xx
+- phoenix-contact/ilc-1x1
+- phoenix-contact/ilc-1xx-plcs
 models:
 - name: ILC 151 ETH
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -36,3 +42,12 @@ models:
   aliases:
   - phoenix-contact/ilc-2050-bi-article-number-2403160
   - phoenix-contact/ilc-2050-bi-l-article-number-2404671
+- name: ILC 3xx
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  identifiers:
+  - cpe: cpe:2.3:h:phoenixcontact:ilc_3xx
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:phoenixcontact:ilc_3xx&resultsPerPage=1
+  aliases:
+  - phoenix-contact/ilc-3xx

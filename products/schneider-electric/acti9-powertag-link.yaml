@@ -8,6 +8,8 @@ versions:
 aliases:
 - schneider-electric/acti9-powertag-link-c
 - schneider-electric/acti9-powertag-link-c-formerly-named-acti9-smartlink-el-d
+- schneider-electric/acti9-powertag-link-hd
+- schneider-electric/acti9-powertag-link-link-hd
 models:
 - name: Acti9 PowerTag Link C
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -21,3 +23,10 @@ models:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
   aliases:
   - schneider-electric/acti9-powertag-link-c-formerly-named-acti9-smartlink-el-d
+- name: Acti9 PowerTag Link / HD
+  source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  versions:
+    source: https://www.se.com/.well-known/csaf/provider-metadata.json
+  aliases:
+  - schneider-electric/acti9-powertag-link-hd
+  - schneider-electric/acti9-powertag-link-link-hd

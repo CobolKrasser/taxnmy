@@ -8,6 +8,12 @@ versions:
 aliases:
 - schneider-electric/modicon-momentum-ent
 - schneider-electric/modicon-momentum-mdi-cpu
+- schneider-electric/modicon-momentum-cpu
+- schneider-electric/modicon-momentum-unity
+- schneider-electric/modicon-momentum-unity-m1e-processor
+- schneider-electric/modicon-momentum-unity-m1e-processor-controller
+- schneider-electric/modicon-momentum-unity-m1e-processor-part-numbers-171cbu
+- schneider-electric/modicon-momentum-unity-m1e-processor-171cbu
 models:
 - name: Modicon Momentum ENT
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -21,3 +27,12 @@ models:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
   aliases:
   - schneider-electric/modicon-momentum-mdi-cpu
+  - schneider-electric/modicon-momentum-cpu
+  - schneider-electric/modicon-momentum-unity
+  - schneider-electric/modicon-momentum-unity-m1e-processor
+  - schneider-electric/modicon-momentum-unity-m1e-processor-controller
+  - schneider-electric/modicon-momentum-unity-m1e-processor-part-numbers-171cbu
+  - schneider-electric/modicon-momentum-unity-m1e-processor-171cbu
+  identifiers:
+  - cpe: cpe:2.3:h:schneider-electric:modicon_momentum_unity_m1e_processor
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:modicon_momentum_unity_m1e_processor&resultsPerPage=1

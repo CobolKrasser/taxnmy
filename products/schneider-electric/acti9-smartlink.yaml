@@ -10,6 +10,7 @@ aliases:
 - schneider-electric/acti9-smartlink-ip
 - schneider-electric/acti9-smartlink-si-b
 - schneider-electric/acti9-smartlink-si-d
+- schneider-electric/acti9-smartlink-el-b-a9xelc08
 models:
 - name: Acti9 Smartlink EL B
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -20,6 +21,7 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:schneider-electric:acti9_smartlink_el_b&resultsPerPage=1
   aliases:
   - schneider-electric/acti9-smartlink-el-b
+  - schneider-electric/acti9-smartlink-el-b-a9xelc08
 - name: Acti9 Smartlink IP
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:

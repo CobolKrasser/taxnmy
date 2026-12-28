@@ -11,6 +11,26 @@ identifiers:
 aliases:
 - hitachi-energy/afs-655
 - hitachi-energy/afs670v2
+- hitachi-energy/afs-660-b-c-s
+- hitachi-energy/afs-665-b-s
+- hitachi-energy/afs660-665c
+- hitachi-energy/afs660-665s
+- hitachi-energy/afs660-afs665
+- hitachi-energy/afs660-c
+- hitachi-energy/afs660-sr
+- hitachi-energy/afs665-b
+- hitachi-energy/afs665-sr
+- hitachi-energy/afs66x-b
+- hitachi-energy/afs66x-s
+- hitachi-energy/afs670
+- hitachi-energy/afs-670
+- hitachi-energy/afs670-675
+- hitachi-energy/afs675
+- hitachi-energy/afs-675
+- hitachi-energy/afs677
+- hitachi-energy/afs-677
+- hitachi-energy/afs67x
+- hitachi-energy/afs65x
 models:
 - name: AFS 655
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -24,3 +44,37 @@ models:
     source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   aliases:
   - hitachi-energy/afs670v2
+- name: AFS660/AFS665
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - hitachi-energy/afs660-afs665
+  - hitachi-energy/afs-660-b-c-s
+  - hitachi-energy/afs-665-b-s
+  - hitachi-energy/afs660-665c
+  - hitachi-energy/afs660-665s
+  - hitachi-energy/afs660-c
+  - hitachi-energy/afs665-b
+  - hitachi-energy/afs66x-b
+  - hitachi-energy/afs66x-s
+- name: AFS660-SR
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - hitachi-energy/afs660-sr
+  - hitachi-energy/afs665-sr
+- name: AFS67X
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - hitachi-energy/afs67x
+  - hitachi-energy/afs670
+  - hitachi-energy/afs-670
+  - hitachi-energy/afs670-675
+  - hitachi-energy/afs675
+  - hitachi-energy/afs-675
+  - hitachi-energy/afs677
+  - hitachi-energy/afs-677

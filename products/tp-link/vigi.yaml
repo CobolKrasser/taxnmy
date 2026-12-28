@@ -42,6 +42,31 @@ aliases:
 - tp-link/vigi-cx85-series-models-c385-c485
 - tp-link/vigi-cx85-series-c385-c485
 - tp-link/vigi-cx40-w-series-models-c340-w-c440-w-c540-w
+- tp-link/vigi-c540s-series-models-c540s-easycam-c540s
+- tp-link/vigi-c540s-easycam-c540s
+- tp-link/vigi-cx20-series-models-c320-c420
+- tp-link/vigi-cx20-series-c320-c420
+- tp-link/vigi-cx30-series-models-c230-c330-c430
+- tp-link/vigi-cx30-1-0-series-c230-1-0-c330-1-0-c430-1-0
+- tp-link/vigi-cx30-1-20-series-c230-1-20-c330-1-20-c430-1-20
+- tp-link/vigi-cx45-series-models-c345-c445
+- tp-link/vigi-cx45-series-c345-c445
+- tp-link/vigi-cx50-series-models-c350-c450
+- tp-link/vigi-cx50-series-c350-c450
+- tp-link/vigi-cx55-series-models-c355-c455
+- tp-link/vigi-cx55-series-c355-c455
+- tp-link/vigi-insight-sx25-series-models-s225-s325-s425
+- tp-link/vigi-insight-sx25-series-s225-s325-s425
+- tp-link/vigi-insight-sx45-series-models-s245-s345-s445
+- tp-link/vigi-insight-sx45-series-s245-s345-s445
+- tp-link/vigi-insight-sx45zi-series-models-s245zi-s345zi-s445zi
+- tp-link/vigi-insight-sx45zi-series-s245zi-s345zi-s445zi
+- tp-link/vigi-insight-sx55-series-models-s355-s455
+- tp-link/vigi-insight-sx55-series-s355-s455
+- tp-link/vigi-insight-sx85-series-models-s285-s385
+- tp-link/vigi-insight-sx85-series-s285-s385
+- tp-link/vigi-insight-sx85pi-series-models-s385pi-s485pi
+- tp-link/vigi-insight-sx85pi-series-s385pi-s485pi
 models:
 - name: VIGI C240 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-0629
@@ -164,4 +189,74 @@ models:
   - tp-link/vigi-cx85-series-models-c385-c485
   - tp-link/vigi-cx85-series-c385-c485
   - tp-link/vigi-c485-v1
+  - tp-link/vigi-insight-sx85-series-models-s285-s385
+  - tp-link/vigi-insight-sx85-series-s285-s385
   second_source: https://www.cve.org/CVERecord?id=CVE-2026-1457
+- name: VIGI C540S Series Models C540S, EasyCam C540S
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-c540s-series-models-c540s-easycam-c540s
+  - tp-link/vigi-c540s-easycam-c540s
+- name: VIGI Cx20 Series Models C320, C420
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-cx20-series-models-c320-c420
+  - tp-link/vigi-cx20-series-c320-c420
+- name: VIGI Cx30 Series Models C230 , C330 , C430
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-cx30-series-models-c230-c330-c430
+  - tp-link/vigi-cx30-1-0-series-c230-1-0-c330-1-0-c430-1-0
+  - tp-link/vigi-cx30-1-20-series-c230-1-20-c330-1-20-c430-1-20
+- name: VIGI Cx45 Series Models C345, C445
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-cx45-series-models-c345-c445
+  - tp-link/vigi-cx45-series-c345-c445
+  - tp-link/vigi-insight-sx45-series-models-s245-s345-s445
+  - tp-link/vigi-insight-sx45-series-s245-s345-s445
+- name: VIGI Cx50 Series Models C350, C450
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-cx50-series-models-c350-c450
+  - tp-link/vigi-cx50-series-c350-c450
+- name: VIGI Cx55 Series Models C355, C455
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-cx55-series-models-c355-c455
+  - tp-link/vigi-cx55-series-c355-c455
+  - tp-link/vigi-insight-sx55-series-models-s355-s455
+  - tp-link/vigi-insight-sx55-series-s355-s455
+- name: VIGI InSight Sx25 Series Models S225, S325, S425
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-insight-sx25-series-models-s225-s325-s425
+  - tp-link/vigi-insight-sx25-series-s225-s325-s425
+- name: VIGI InSight Sx45ZI Series Models S245ZI, S345ZI, S445ZI
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-insight-sx45zi-series-models-s245zi-s345zi-s445zi
+  - tp-link/vigi-insight-sx45zi-series-s245zi-s345zi-s445zi
+- name: VIGI InSight Sx85PI Series Models S385PI, S485PI
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  versions:
+    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
+  aliases:
+  - tp-link/vigi-insight-sx85pi-series-models-s385pi-s485pi
+  - tp-link/vigi-insight-sx85pi-series-s385pi-s485pi
