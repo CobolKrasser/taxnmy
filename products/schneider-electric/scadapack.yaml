@@ -16,7 +16,6 @@ aliases:
 - schneider-electric/scadapack-57x
 - schneider-electric/scadapack-32-rtu
 - schneider-electric/scadapack-57x-rtus
-- schneider-electric/scadapack-300e-series-rtus
 models:
 - name: SCADAPack 32
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
@@ -62,28 +61,3 @@ models:
   aliases:
   - schneider-electric/scadapack-57x
   - schneider-electric/scadapack-57x-rtus
-- name: SCADAPack 300E Series RTUs
-  source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  versions:
-    source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  identifiers:
-  - ordernumber: 312E
-    source: https://www.se.com/.well-known/csaf/2021/sevd-2021-313-01.json
-  - ordernumber: 313E
-    source: https://www.se.com/.well-known/csaf/2021/sevd-2021-313-01.json
-  - ordernumber: 314E
-    source: https://www.se.com/.well-known/csaf/2021/sevd-2021-313-01.json
-  - ordernumber: 330E
-    source: https://www.se.com/.well-known/csaf/2021/sevd-2021-313-01.json
-  - ordernumber: 333E
-    source: https://www.se.com/.well-known/csaf/2021/sevd-2021-313-01.json
-  - ordernumber: 334E
-    source: https://www.se.com/.well-known/csaf/2021/sevd-2021-313-01.json
-  - ordernumber: 337E
-    source: https://www.se.com/.well-known/csaf/2021/sevd-2021-313-01.json
-  - ordernumber: 350E
-    source: https://www.se.com/.well-known/csaf/2021/sevd-2021-313-01.json
-  - ordernumber: 357E
-    source: https://www.se.com/.well-known/csaf/2021/sevd-2021-313-01.json
-  aliases:
-  - schneider-electric/scadapack-300e-series-rtus

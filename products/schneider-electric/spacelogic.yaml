@@ -8,7 +8,6 @@ versions:
 aliases:
 - schneider-electric/spacelogic-as-b
 - schneider-electric/spacelogic-as-p
-- schneider-electric/spacelogic-c-bus-application-controller
 - schneider-electric/spacelogic-c-bus-home-controller
 models:
 - name: SpaceLogic AS-B
@@ -23,15 +22,6 @@ models:
     source: https://www.se.com/.well-known/csaf/provider-metadata.json
   aliases:
   - schneider-electric/spacelogic-as-p
-- name: SpaceLogic C-Bus Application Controller
-  source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  versions:
-    source: https://www.se.com/.well-known/csaf/provider-metadata.json
-  identifiers:
-  - ordernumber: 5500AC2
-    source: https://www.se.com/.well-known/csaf/2022/sevd-2022-165-06.json
-  aliases:
-  - schneider-electric/spacelogic-c-bus-application-controller
 - name: SpaceLogic C-Bus Home Controller
   source: https://www.se.com/.well-known/csaf/provider-metadata.json
   versions:

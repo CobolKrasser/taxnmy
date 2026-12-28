@@ -9,7 +9,6 @@ aliases:
 - geutebruck/g-cam-efd-2250
 - geutebruck/g-cam-efd-2250-part-na
 - geutebra1-4ck/g-cam-efd-2250-part-na
-- geutebruck/g-cam-eec-2xxx
 models:
 - name: G-Cam/EFD-2250
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
@@ -24,9 +23,3 @@ models:
   aliases:
   - geutebruck/g-cam-efd-2250-part-na
   - geutebra1-4ck/g-cam-efd-2250-part-na
-- name: G-Cam EEC-2xxx
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  aliases:
-  - geutebruck/g-cam-eec-2xxx
