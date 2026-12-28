@@ -34,43 +34,32 @@ models:
   identifiers:
   - cpe: cpe:2.3:h:rockwellautomation:compactlogix_5370
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5370&resultsPerPage=1
-  aliases:
-  - rockwell-automation/compactlogix-5370
-  - rockwell-automation/compactlogix-5370-controllers
-- name: CompactLogix 5370 L1
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  identifiers:
   - cpe: cpe:2.3:h:rockwellautomation:compactlogix_5370_l1
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5370_l1&resultsPerPage=1
-  aliases:
-  - rockwell-automation/compactlogix-5370-l1
-  - rockwell-automation/allen-bradley-compactlogix-5370-l1-controllers
-  - rockwell-automation/compactlogix-5370-l1-controllers
-- name: CompactLogix 5370 L2
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  identifiers:
   - cpe: cpe:2.3:h:rockwellautomation:compactlogix_5370_l2
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5370_l2&resultsPerPage=1
-  aliases:
-  - rockwell-automation/compactlogix-5370-l2
-  - rockwell-automation/allen-bradley-compactlogix-5370-l2-controllers
-  - rockwell-automation/compactlogix-5370-l2-controllers
-- name: CompactLogix 5370 L3
-  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  versions:
-    source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
-  identifiers:
   - cpe: cpe:2.3:h:rockwellautomation:compactlogix_5370_l3
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:rockwellautomation:compactlogix_5370_l3&resultsPerPage=1
   aliases:
+  - rockwell-automation/compactlogix-5370
+  - rockwell-automation/compactlogix-5370-controllers
+  - rockwell-automation/compactlogix-5370-l1
+  - rockwell-automation/allen-bradley-compactlogix-5370-l1-controllers
+  - rockwell-automation/compactlogix-5370-l1-controllers
+  - rockwell-automation/compactlogix-5370-l2
+  - rockwell-automation/allen-bradley-compactlogix-5370-l2-controllers
+  - rockwell-automation/compactlogix-5370-l2-controllers
   - rockwell-automation/compactlogix-5370-l3
   - rockwell-automation/allen-bradley-armor-compactlogix-5370-l3-controllers
   - rockwell-automation/allen-bradley-compactlogix-5370-l3-controllers
   - rockwell-automation/compactlogix-5370-l3-controllers
+  alias_sources:
+  - alias: rockwell-automation/compactlogix-5370-l1
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-167-04.json
+  - alias: rockwell-automation/compactlogix-5370-l2
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-167-04.json
+  - alias: rockwell-automation/compactlogix-5370-l3
+    source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-167-04.json
 - name: CompactLogix 5380
   source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
   versions:

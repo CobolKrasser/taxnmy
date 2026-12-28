@@ -6,6 +6,11 @@ source: https://www.cve.org/CVERecord?id=CVE-2026-35159
 second_source: https://fwupd.org/lvfs/devices/com.dell.uefi1db0a61a.firmware
 versions:
   source: https://www.cve.org/CVERecord?id=CVE-2026-35159
+identifiers:
+- lvfs: 1db0a61a-a8f0-4301-9d02-c7809463c59d
+  source: https://fwupd.org/lvfs/devices/com.dell.uefi1db0a61a.firmware
+- cpe: cpe:2.3:h:dell:pro_max_14
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:pro_max_14&resultsPerPage=1
 aliases:
 - dell/pro-max-14
 - dell/pro-max-16
@@ -22,19 +27,10 @@ aliases:
 - dell/pro-max-tower-t2-fct2250
 - dell/pro-max-with-gb10-fcm1253
 - dell/pro-max-with-gb10-fcm1253-tpm-fw-fw
+alias_sources:
+- alias: dell/pro-max-14
+  source: https://www.cve.org/CVERecord?id=CVE-2026-35159
 models:
-- name: Pro Max 14
-  source: https://fwupd.org/lvfs/devices/com.dell.uefi1db0a61a.firmware
-  versions:
-    source: https://fwupd.org/lvfs/devices/com.dell.uefi1db0a61a.firmware
-  identifiers:
-  - lvfs: 1db0a61a-a8f0-4301-9d02-c7809463c59d
-    source: https://fwupd.org/lvfs/devices/com.dell.uefi1db0a61a.firmware
-  - cpe: cpe:2.3:h:dell:pro_max_14
-    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:dell:pro_max_14&resultsPerPage=1
-  aliases:
-  - dell/pro-max-14
-  - dell/pro-max-16
 - name: Pro Max 14 MC14250
   source: https://www.cve.org/CVERecord?id=CVE-2026-35159
   versions:

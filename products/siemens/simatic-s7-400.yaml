@@ -8,6 +8,8 @@ versions:
 identifiers:
 - cpe: cpe:2.3:h:siemens:simatic_s7
   source: https://wid.cert-bund.de/.well-known/csaf/provider-metadata.json
+- cpe: cpe:2.3:h:siemens:simatic_s7_400_cpu
+  source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:siemens:simatic_s7_400_cpu&resultsPerPage=1
 aliases:
 - siemens/siemens-simatic-s7-400
 - siemens/simatic-s7-400-cpu-412-1-dp
@@ -35,6 +37,13 @@ aliases:
 - siemens/siplus-s7-400-cpu-416-3-pn-dp-v7-6ag1416-3es07-7ab0
 - siemens/simatic-s7-400-pn-dp-cpu-family-incl-siplus-variants
 - siemens/simatic-s7-400-pn-dp-v7-cpu-family-incl-siplus-variants
+- siemens/simatic-s7-400-cpu
+- siemens/simatic-s7-400-cpu-hardware-version-incl-siplus-variants
+alias_sources:
+- alias: siemens/simatic-s7-400-cpu
+  source: https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2018/icsa-18-137-03.json
+- alias: siemens/simatic-s7-400-cpu
+  source: https://www.cisa.gov/sites/default/files/csaf/provider-metadata.json
 models:
 - name: SIMATIC S7-400 CPU 412-1 DP
   source: https://cert-portal.siemens.com/productcert/csaf/provider-metadata.json
