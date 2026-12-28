@@ -86,7 +86,6 @@ aliases:
 - tp-link/archer-nx600-v3-0
 - tp-link/archer-re305-v1
 - tp-link/archer-re360-v1
-- tp-link/archer-re650-v1
 - tp-link/archer-vr2100-v1
 - tp-link/archer-vr2600v
 - tp-link/archer-vx1800v-v1
@@ -110,6 +109,7 @@ aliases:
 - tp-link/archer-re605x
 - tp-link/archer-vr2600
 - tp-link/archer-vr900v
+- tp-link/tl-wdr7500
 models:
 - name: Archer A6 v4
   source: https://www.cve.org/CVERecord?id=CVE-2026-9030
@@ -455,12 +455,6 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-3294
   aliases:
   - tp-link/archer-re360-v1
-- name: Archer RE650 v1
-  source: https://www.cve.org/CVERecord?id=CVE-2026-3294
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2026-3294
-  aliases:
-  - tp-link/archer-re650-v1
 - name: Archer VR2100 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-11834
   versions:
@@ -564,6 +558,8 @@ models:
     source: https://openwrt.org/toh/tp-link/archer-c5-c7-wdr7500
   aliases:
   - tp-link/archer-c7r-wdr7500
+  - tp-link/tl-wdr7500
+  second_source: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wdr7500_v3
 - name: Archer C8
   source: https://openwrt.org/toh/tp-link/archer-c8
   versions:

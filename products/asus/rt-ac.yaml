@@ -32,6 +32,9 @@ aliases:
 - asus/rt-ac85p
 - asus/rt-ac87u
 - asus/rt-ac88u
+- asus/rt-acrh12
+- asus/rt-acrh13
+- asus/rt-acrh17
 models:
 - name: RT-AC1300G Plus
   source: https://openwrt.org/toh/hwdata/asus/asus_rt-ac1300g-plus_v3
@@ -41,11 +44,14 @@ models:
   - asus/rt-ac1300g-plus
   - asus/rt-ac1300uhp
   - asus/rt-ac58u
+  - asus/rt-acrh13
   identifiers:
   - cpe: cpe:2.3:h:asus:rt-ac1300uhp
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-ac1300uhp&resultsPerPage=1
   - cpe: cpe:2.3:h:asus:rt-ac58u
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-ac58u&resultsPerPage=1
+  - cpe: cpe:2.3:h:asus:rt-acrh13
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-acrh13&resultsPerPage=1
   second_source: https://openwrt.org/toh/asus/rt-ac58u
 - name: RT-AC1500G Plus
   source: https://openwrt.org/toh/hwdata/asus/asus_rt-ac1500g-plus
@@ -56,15 +62,20 @@ models:
   - asus/rt-ac1500uhp
   - asus/rt-ac1200ge
   - asus/rt-ac59u
+  - asus/rt-acrh12
   second_source: https://openwrt.org/toh/hwdata/asus/asus_rt-ac1500uhp
   identifiers:
   - cpe: cpe:2.3:h:asus:rt-ac1200ge
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-ac1200ge&resultsPerPage=1
+  - cpe: cpe:2.3:h:asus:rt-acrh12
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-acrh12&resultsPerPage=1
   alias_sources:
   - alias: asus/rt-ac1200ge
     source: https://openwrt.org/toh/hwdata/asus/asus_rt-ac1200ge
   - alias: asus/rt-ac59u
     source: https://openwrt.org/toh/hwdata/asus/asus_rt-ac59u
+  - alias: asus/rt-acrh12
+    source: https://openwrt.org/toh/hwdata/asus/asus_rt-acrh12
 - name: RT-AC1200
   source: https://openwrt.org/toh/asus/rt-ac1200
   versions:
@@ -95,6 +106,11 @@ models:
     source: https://openwrt.org/toh/hwdata/asus/asus_rt-ac42u
   aliases:
   - asus/rt-ac42u
+  - asus/rt-acrh17
+  identifiers:
+  - cpe: cpe:2.3:h:asus:rt-acrh17
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-acrh17&resultsPerPage=1
+  second_source: https://openwrt.org/toh/hwdata/asus/asus_rt-acrh17
 - name: RT-AC51U
   source: https://openwrt.org/toh/asus/rt-ac51u
   versions:
