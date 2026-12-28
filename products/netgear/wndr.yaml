@@ -8,6 +8,16 @@ versions:
 aliases:
 - netgear/wndr4300sw
 - netgear/wndr4300tn
+- netgear/wndr3300
+- netgear/wndr3400
+- netgear/wndr3700
+- netgear/wndr37av
+- netgear/wndr3800
+- netgear/wndr4000
+- netgear/wndr4300
+- netgear/wndr4500
+- netgear/wndr4700
+- netgear/wndr4720
 models:
 - name: WNDR4300SW
   source: https://openwrt.org/toh/netgear/wndr4300
@@ -21,3 +31,69 @@ models:
     source: https://openwrt.org/toh/netgear/wndr4300
   aliases:
   - netgear/wndr4300tn
+- name: WNDR3300
+  source: https://openwrt.org/toh/netgear/wndr3300_v1
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/netgear/wndr3300_v1
+  identifiers:
+  - cpe: cpe:2.3:h:netgear:wndr3300
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:wndr3300&resultsPerPage=1
+  aliases:
+  - netgear/wndr3300
+- name: WNDR3400
+  source: https://openwrt.org/toh/netgear/wndr3400
+  versions:
+    source: https://openwrt.org/toh/netgear/wndr3400
+  identifiers:
+  - cpe: cpe:2.3:h:netgear:wndr3400
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:wndr3400&resultsPerPage=1
+  aliases:
+  - netgear/wndr3400
+- name: WNDR3700
+  source: https://openwrt.org/toh/netgear/wndr3700
+  versions:
+    source: https://openwrt.org/toh/netgear/wndr3700
+  aliases:
+  - netgear/wndr3700
+  - netgear/wndr37av
+- name: WNDR3800
+  source: https://openwrt.org/toh/netgear/wndr3800
+  versions:
+    source: https://openwrt.org/toh/netgear/wndr3800
+  identifiers:
+  - cpe: cpe:2.3:h:netgear:wndr3800
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:wndr3800&resultsPerPage=1
+  aliases:
+  - netgear/wndr3800
+- name: WNDR4000
+  source: https://openwrt.org/toh/netgear/wndr4000
+  versions:
+    source: https://openwrt.org/toh/netgear/wndr4000
+  aliases:
+  - netgear/wndr4000
+- name: WNDR4300
+  source: https://openwrt.org/toh/netgear/wndr4300
+  versions:
+    source: https://openwrt.org/toh/netgear/wndr4300
+  aliases:
+  - netgear/wndr4300
+- name: WNDR4500
+  source: https://openwrt.org/toh/netgear/wndr4500
+  versions:
+    source: https://openwrt.org/toh/netgear/wndr4500_v3
+  identifiers:
+  - cpe: cpe:2.3:h:netgear:wndr4500
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:wndr4500&resultsPerPage=1
+  aliases:
+  - netgear/wndr4500
+- name: WNDR4700
+  source: https://openwrt.org/toh/netgear/wndr4700
+  versions:
+    source: https://openwrt.org/toh/netgear/wndr4700
+  identifiers:
+  - cpe: cpe:2.3:h:netgear:wndr4700
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:netgear:wndr4700&resultsPerPage=1
+  aliases:
+  - netgear/wndr4700
+  - netgear/wndr4720

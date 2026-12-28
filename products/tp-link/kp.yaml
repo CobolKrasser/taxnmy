@@ -15,6 +15,7 @@ aliases:
 - tp-link/kp400-v3
 - tp-link/kp401-v1
 - tp-link/kp405-v1
+- tp-link/kp115
 models:
 - name: KP115 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-108473
@@ -22,6 +23,8 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-108473
   aliases:
   - tp-link/kp115-v1
+  - tp-link/kp115
+  second_source: https://www.cve.org/CVERecord?id=CVE-2026-76784
 - name: KP200 v3
   source: https://www.cve.org/CVERecord?id=CVE-2026-108473
   versions:

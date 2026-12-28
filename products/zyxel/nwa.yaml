@@ -12,6 +12,19 @@ aliases:
 - zyxel/nwa50ax-pro
 - zyxel/nwa50ax-pro-firmware
 - zyxel/nwa90ax-pro
+- zyxel/nwa1100-n
+- zyxel/nwa1100-n-firmware
+- zyxel/nwa1100-nh
+- zyxel/nwa110ax
+- zyxel/nwa110ax-firmware
+- zyxel/nwa1121-ni
+- zyxel/nwa1123-ac
+- zyxel/nwa1123-ni
+- zyxel/nwa210ax
+- zyxel/nwa50ax
+- zyxel/nwa50ax-firmware
+- zyxel/nwa55axe
+- zyxel/nwa90ax
 models:
 - name: NWA1123ACv3
   source: https://www.cve.org/CVERecord?id=CVE-2024-7261
@@ -33,3 +46,94 @@ models:
     source: https://openwrt.org/toh/zyxel/nwa50ax_pro
   aliases:
   - zyxel/nwa90ax-pro
+- name: NWA1100-N
+  source: https://www.cve.org/CVERecord?id=CVE-2024-8234
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2024-8234
+  aliases:
+  - zyxel/nwa1100-n
+  - zyxel/nwa1100-n-firmware
+- name: NWA1100-NH
+  source: https://openwrt.org/toh/hwdata/zyxel/zyxel_nwa1100-nh
+  versions:
+    source: https://openwrt.org/toh/hwdata/zyxel/zyxel_nwa1100-nh
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:nwa1100-nh
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nwa1100-nh&resultsPerPage=1
+  aliases:
+  - zyxel/nwa1100-nh
+- name: NWA110AX
+  source: https://openwrt.org/toh/zyxel/nwa110ax
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/zyxel/nwa110ax
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:nwa110ax
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nwa110ax&resultsPerPage=1
+  aliases:
+  - zyxel/nwa110ax
+  - zyxel/nwa110ax-firmware
+- name: NWA1121-NI
+  source: https://openwrt.org/toh/hwdata/zyxel/zyxel_nwa1121-ni
+  versions:
+    source: https://openwrt.org/toh/hwdata/zyxel/zyxel_nwa1121-ni
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:nwa1121-ni
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nwa1121-ni&resultsPerPage=1
+  aliases:
+  - zyxel/nwa1121-ni
+- name: NWA1123-AC
+  source: https://openwrt.org/toh/zyxel/nwa1123-ac
+  versions:
+    source: https://openwrt.org/toh/zyxel/nwa1123-ac
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:nwa1123-ac
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nwa1123-ac&resultsPerPage=1
+  aliases:
+  - zyxel/nwa1123-ac
+- name: NWA1123-NI
+  source: https://openwrt.org/toh/hwdata/zyxel/zyxel_nwa1123-ni
+  versions:
+    source: https://openwrt.org/toh/hwdata/zyxel/zyxel_nwa1123-ni
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:nwa1123-ni
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nwa1123-ni&resultsPerPage=1
+  aliases:
+  - zyxel/nwa1123-ni
+- name: NWA210AX
+  source: https://openwrt.org/toh/zyxel/nwa210ax
+  versions:
+    source: https://openwrt.org/toh/zyxel/nwa210ax
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:nwa210ax
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nwa210ax&resultsPerPage=1
+  aliases:
+  - zyxel/nwa210ax
+- name: NWA50AX
+  source: https://openwrt.org/toh/zyxel/nwa50ax
+  versions:
+    source: https://openwrt.org/toh/zyxel/nwa50ax
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:nwa50ax
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nwa50ax&resultsPerPage=1
+  aliases:
+  - zyxel/nwa50ax
+  - zyxel/nwa50ax-firmware
+- name: NWA55AXE
+  source: https://openwrt.org/toh/zyxel/nwa55axe
+  versions:
+    source: https://openwrt.org/toh/zyxel/nwa55axe
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:nwa55axe
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nwa55axe&resultsPerPage=1
+  aliases:
+  - zyxel/nwa55axe
+- name: NWA90AX
+  source: https://openwrt.org/toh/zyxel/nwa50ax
+  versions:
+    source: https://openwrt.org/toh/zyxel/nwa50ax
+  identifiers:
+  - cpe: cpe:2.3:h:zyxel:nwa90ax
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:zyxel:nwa90ax&resultsPerPage=1
+  aliases:
+  - zyxel/nwa90ax

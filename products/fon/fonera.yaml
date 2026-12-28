@@ -11,6 +11,7 @@ aliases:
 - fon/fonera-2-0g
 - fon/fonera-2-0n
 - fon/fonera-plus
+- fon/fonera-simpl-japan-fon2601
 models:
 - name: Fonera 2.0g
   source: https://openwrt.org/toh/fon/fonera2
@@ -32,3 +33,9 @@ models:
     listed: https://openwrt.org/toh/fon/fonera2
   aliases:
   - fon/fonera-plus
+- name: Fonera simpl Japan FON2601
+  source: https://openwrt.org/toh/hwdata/fon/fon_fon2601
+  versions:
+    source: https://openwrt.org/toh/hwdata/fon/fon_fon2601
+  aliases:
+  - fon/fonera-simpl-japan-fon2601

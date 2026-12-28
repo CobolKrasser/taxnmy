@@ -21,6 +21,7 @@ aliases:
 - tuya/ts0726-multi-1-gang
 - tuya/ts0726-multi-3-gang
 - tuya/ts0726-multi-4-gang
+- tuya/ts0726-switch-4g-2s
 models:
 - name: TS0726_1_gang
   source: https://www.zigbee2mqtt.io/devices/TS0726_1_gang.html
@@ -113,3 +114,10 @@ models:
     listed: https://www.zigbee2mqtt.io/devices/TS0726_multi_4_gang.html
   aliases:
   - tuya/ts0726-multi-4-gang
+- name: TS0726_switch_4g_2s
+  source: https://www.zigbee2mqtt.io/devices/TS0726_switch_4g_2s.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/TS0726_switch_4g_2s.html
+  aliases:
+  - tuya/ts0726-switch-4g-2s

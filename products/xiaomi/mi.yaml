@@ -63,6 +63,8 @@ aliases:
 - xiaomi/telebee
 - xiaomi/mi-10-lite-5g
 - xiaomi/mi-10i-5g
+- xiaomi/mi-wifi-mini
+- xiaomi/mi-wifi-range-extender-ac1200-ra75
 models:
 - name: Mi 10
   source: https://wiki.lineageos.org/devices/umi/
@@ -383,3 +385,15 @@ models:
     listed: https://wiki.lineageos.org/devices/monet/
   aliases:
   - xiaomi/mi-10-lite-5g
+- name: Mi WiFi Mini
+  source: https://openwrt.org/toh/xiaomi/miwifi_mini
+  versions:
+    source: https://openwrt.org/toh/xiaomi/miwifi_mini
+  aliases:
+  - xiaomi/mi-wifi-mini
+- name: Mi WiFi Range Extender AC1200 RA75
+  source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_wifi_range_extender_ac1200_ra75
+  versions:
+    source: https://openwrt.org/toh/hwdata/xiaomi/xiaomi_mi_wifi_range_extender_ac1200_ra75
+  aliases:
+  - xiaomi/mi-wifi-range-extender-ac1200-ra75

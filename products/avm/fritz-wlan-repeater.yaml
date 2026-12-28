@@ -10,6 +10,7 @@ aliases:
 - avm/fritz-wlan-repeater-1750e
 - avm/fritz-wlan-repeater-300e
 - avm/fritz-wlan-repeater-450e
+- avm/fritz-wlan-repeater-dvb-c
 models:
 - name: FRITZ!WLAN Repeater 1750E
   source: https://openwrt.org/toh/avm/avm_fritz_wlan_repeater_1750e
@@ -29,3 +30,9 @@ models:
     source: https://openwrt.org/toh/avm/avm_fritz_wlan_repeater_450e
   aliases:
   - avm/fritz-wlan-repeater-450e
+- name: FRITZ!WLAN Repeater DVB-C
+  source: https://openwrt.org/toh/avm/avm_fritz_wlan_repeater_dvb-c
+  versions:
+    source: https://openwrt.org/toh/avm/avm_fritz_wlan_repeater_dvb-c
+  aliases:
+  - avm/fritz-wlan-repeater-dvb-c

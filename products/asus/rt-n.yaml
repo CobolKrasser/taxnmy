@@ -11,6 +11,25 @@ aliases:
 - asus/rt-n10-plus
 - asus/rt-n12-plus
 - asus/rt-n12-vp
+- asus/rt-n10
+- asus/rt-n10p
+- asus/rt-n10u
+- asus/rt-n11p
+- asus/rt-n12
+- asus/rt-n12e
+- asus/rt-n12hp
+- asus/rt-n13u
+- asus/rt-n14u
+- asus/rt-n14uhp
+- asus/rt-n15
+- asus/rt-n15u
+- asus/rt-n16
+- asus/rt-n18u
+- asus/rt-n53
+- asus/rt-n56u
+- asus/rt-n65u
+- asus/rt-n66u
+- asus/rt-n66w
 models:
 - name: RT-N10+
   source: https://openwrt.org/toh/asus/rt-n10plus
@@ -29,9 +48,149 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n12\+&resultsPerPage=1
   aliases:
   - asus/rt-n12-plus
+  - asus/rt-n11p
+  second_source: https://openwrt.org/toh/hwdata/asus/asus_rt-n11p_a1
 - name: RT-N12 VP
   source: https://openwrt.org/toh/asus/rt-n12_vp_b1
   versions:
     source: https://openwrt.org/toh/asus/rt-n12_vp_b1
   aliases:
   - asus/rt-n12-vp
+- name: RT-N10
+  source: https://openwrt.org/toh/hwdata/asus/asus_rt-n10_a1
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/asus/asus_rt-n10_a1
+  aliases:
+  - asus/rt-n10
+- name: RT-N10P
+  source: https://openwrt.org/toh/asus/rt-n10p
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/rt-n10p
+  aliases:
+  - asus/rt-n10p
+- name: RT-N10U
+  source: https://openwrt.org/toh/asus/rt-n10u
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/rt-n10u
+  identifiers:
+  - cpe: cpe:2.3:h:asus:rt-n10u
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n10u&resultsPerPage=1
+  aliases:
+  - asus/rt-n10u
+- name: RT-N12
+  source: https://openwrt.org/toh/asus/rt-n12_a1
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/rt-n12_a1
+  aliases:
+  - asus/rt-n12
+- name: RT-N12E
+  source: https://openwrt.org/toh/hwdata/asus/asus_rt-n12e_b1
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/asus/asus_rt-n12e_b1
+  identifiers:
+  - cpe: cpe:2.3:h:asus:rt-n12e
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n12e&resultsPerPage=1
+  aliases:
+  - asus/rt-n12e
+- name: RT-N12HP
+  source: https://openwrt.org/toh/hwdata/asus/asus_rt-n12hp
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/asus/asus_rt-n12hp
+  identifiers:
+  - cpe: cpe:2.3:h:asus:rt-n12hp
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n12hp&resultsPerPage=1
+  aliases:
+  - asus/rt-n12hp
+- name: RT-N13U
+  source: https://openwrt.org/toh/asus/rt-n13u
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/rt-n13u
+  aliases:
+  - asus/rt-n13u
+- name: RT-N14U
+  source: https://openwrt.org/toh/asus/rt-n14u
+  versions:
+    source: https://openwrt.org/toh/asus/rt-n14u
+  aliases:
+  - asus/rt-n14u
+- name: RT-N14UHP
+  source: https://openwrt.org/toh/hwdata/asus/asus_rt-n14uhp
+  versions:
+    source: https://openwrt.org/toh/hwdata/asus/asus_rt-n14uhp
+  identifiers:
+  - cpe: cpe:2.3:h:asus:rt-n14uhp
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n14uhp&resultsPerPage=1
+  aliases:
+  - asus/rt-n14uhp
+- name: RT-N15
+  source: https://openwrt.org/toh/asus/rt-n15
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/rt-n15
+  aliases:
+  - asus/rt-n15
+- name: RT-N15U
+  source: https://openwrt.org/toh/asus/rt-n15u
+  versions:
+    source: https://openwrt.org/toh/asus/rt-n15u
+  identifiers:
+  - cpe: cpe:2.3:h:asus:rt-n15u
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n15u&resultsPerPage=1
+  aliases:
+  - asus/rt-n15u
+- name: RT-N16
+  source: https://openwrt.org/toh/asus/rt-n16
+  versions:
+    source: https://openwrt.org/toh/asus/rt-n16
+  aliases:
+  - asus/rt-n16
+- name: RT-N18U
+  source: https://openwrt.org/toh/asus/rt-n18u
+  versions:
+    source: https://openwrt.org/toh/asus/rt-n18u
+  identifiers:
+  - cpe: cpe:2.3:h:asus:rt-n18u
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n18u&resultsPerPage=1
+  aliases:
+  - asus/rt-n18u
+- name: RT-N53
+  source: https://openwrt.org/toh/asus/rt-n53
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/asus/rt-n53
+  identifiers:
+  - cpe: cpe:2.3:h:asus:rt-n53
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n53&resultsPerPage=1
+  aliases:
+  - asus/rt-n53
+- name: RT-N56U
+  source: https://openwrt.org/toh/asus/rt-n56u
+  versions:
+    source: https://openwrt.org/toh/asus/rt-n56u
+  aliases:
+  - asus/rt-n56u
+- name: RT-N65U
+  source: https://openwrt.org/toh/hwdata/asus/asus_rt-n65u
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/asus/asus_rt-n65u
+  aliases:
+  - asus/rt-n65u
+- name: RT-N66U
+  source: https://openwrt.org/toh/asus/rt-n66u
+  versions:
+    source: https://openwrt.org/toh/asus/rt-n66u
+  aliases:
+  - asus/rt-n66u
+  - asus/rt-n66w
+  identifiers:
+  - cpe: cpe:2.3:h:asus:rt-n66w
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:asus:rt-n66w&resultsPerPage=1
+  second_source: https://openwrt.org/toh/hwdata/asus/asus_rt-n66w

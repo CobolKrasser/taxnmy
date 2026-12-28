@@ -12,6 +12,7 @@ aliases:
 - cudy/wr3000p
 - cudy/wr3000s
 - cudy/wr3000u
+- cudy/wr1000
 models:
 - name: WR3000E
   source: https://openwrt.org/toh/cudy/wr3000e
@@ -43,3 +44,9 @@ models:
     source: https://openwrt.org/toh/hwdata/cudy/cudy_wr3000u_v1
   aliases:
   - cudy/wr3000u
+- name: WR1000
+  source: https://openwrt.org/toh/hwdata/cudy/cudy_wr1000_v1
+  versions:
+    source: https://openwrt.org/toh/hwdata/cudy/cudy_wr1000_v1
+  aliases:
+  - cudy/wr1000

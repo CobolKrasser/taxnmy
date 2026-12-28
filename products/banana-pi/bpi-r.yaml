@@ -17,6 +17,18 @@ aliases:
 - banana-pi/bpi-r1
 - lamobo/banana-pi-bpi-r1
 - banana-pi/banana-pi-bpi-r1
+- banana-pi/bpi-r2
+- sinovoip/banana-pi-bpi-r2
+- banana-pi/banana-pi-bpi-r2
+- banana-pi/bpi-r3
+- sinovoip/banana-pi-bpi-r3
+- banana-pi/banana-pi-bpi-r3
+- banana-pi/bpi-r4
+- sinovoip/banana-pi-bpi-r4
+- banana-pi/banana-pi-bpi-r4
+- banana-pi/bpi-r64
+- sinovoip/banana-pi-bpi-r64
+- banana-pi/banana-pi-bpi-r64
 models:
 - name: BPi-R3 Mini
   source: https://openwrt.org/toh/sinovoip/bananapi_bpi_r3_mini
@@ -43,3 +55,35 @@ models:
   - banana-pi/bpi-r1
   - lamobo/banana-pi-bpi-r1
   - banana-pi/banana-pi-bpi-r1
+- name: BPi-R2
+  source: https://openwrt.org/toh/sinovoip/banana_pi_r2
+  versions:
+    source: https://openwrt.org/toh/sinovoip/banana_pi_r2
+  aliases:
+  - banana-pi/bpi-r2
+  - sinovoip/banana-pi-bpi-r2
+  - banana-pi/banana-pi-bpi-r2
+- name: BPi-R3
+  source: https://openwrt.org/toh/sinovoip/bananapi_bpi-r3
+  versions:
+    source: https://openwrt.org/toh/sinovoip/bananapi_bpi-r3
+  aliases:
+  - banana-pi/bpi-r3
+  - sinovoip/banana-pi-bpi-r3
+  - banana-pi/banana-pi-bpi-r3
+- name: BPI-R4
+  source: https://openwrt.org/toh/hwdata/sinovoip/sinovoip_bananapi_bpi-r4_lite
+  versions:
+    source: https://openwrt.org/toh/hwdata/sinovoip/sinovoip_bananapi_bpi-r4_lite
+  aliases:
+  - banana-pi/bpi-r4
+  - sinovoip/banana-pi-bpi-r4
+  - banana-pi/banana-pi-bpi-r4
+- name: BPi-R64
+  source: https://openwrt.org/toh/sinovoip/bananapi_bpi-r64_v1.1
+  versions:
+    source: https://openwrt.org/toh/sinovoip/bananapi_bpi-r64_v1.1
+  aliases:
+  - banana-pi/bpi-r64
+  - sinovoip/banana-pi-bpi-r64
+  - banana-pi/banana-pi-bpi-r64

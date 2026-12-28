@@ -9,6 +9,7 @@ versions:
 aliases:
 - western-digital/my-net-n600
 - western-digital/my-net-n750
+- western-digital/my-net-wi-fi-range-extender
 models:
 - name: My Net N600
   source: https://openwrt.org/toh/western_digital/n600
@@ -32,3 +33,10 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:wdc:my_net_n750&resultsPerPage=1
   aliases:
   - western-digital/my-net-n750
+- name: My Net Wi-Fi Range Extender
+  source: https://openwrt.org/toh/western_digital/my_net_wi-fi_range_extender
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/western_digital/my_net_wi-fi_range_extender
+  aliases:
+  - western-digital/my-net-wi-fi-range-extender

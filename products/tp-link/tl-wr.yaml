@@ -22,6 +22,24 @@ aliases:
 - tp-link/tl-wr902ac-v4
 - tp-link/tl-wr940n-v6
 - tp-link/tl-wr949n-v3
+- tp-link/tl-wr1041n-nd
+- tp-link/tl-wr1043n
+- tp-link/tl-wr1043nd
+- tp-link/tl-wr2543nd
+- tp-link/tl-wr703n
+- tp-link/tl-wr710n
+- tp-link/tl-wr720n
+- tp-link/tl-wr740n
+- tp-link/tl-wr741nd
+- tp-link/tl-wr743nd
+- tp-link/tl-wr810n
+- tp-link/tl-wr841hp
+- tp-link/tl-wr842n
+- tp-link/tl-wr843nd
+- tp-link/tl-wr849n
+- tp-link/tl-wr941hp
+- tp-link/tl-wr941nd
+- tp-link/tl-wr942n
 models:
 - name: TL-WR802N v4
   source: https://www.cve.org/CVERecord?id=CVE-2026-3227
@@ -103,3 +121,136 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2025-53711
   aliases:
   - tp-link/tl-wr949n-v3
+- name: TL-WR1041N/ND
+  source: https://openwrt.org/toh/tp-link/tl-wr1041n
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/tl-wr1041n
+  aliases:
+  - tp-link/tl-wr1041n-nd
+- name: TL-WR1043N
+  source: https://openwrt.org/toh/tp-link/tl-wr1043nd
+  versions:
+    source: https://openwrt.org/toh/tp-link/tl-wr1043nd
+  aliases:
+  - tp-link/tl-wr1043n
+- name: TL-WR1043ND
+  source: https://openwrt.org/toh/tp-link/tl-wr1043nd
+  versions:
+    source: https://openwrt.org/toh/tp-link/tl-wr1043nd
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:tl-wr1043nd
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:tl-wr1043nd&resultsPerPage=1
+  aliases:
+  - tp-link/tl-wr1043nd
+- name: TL-WR2543ND
+  source: https://openwrt.org/toh/tp-link/tl-wr2543nd
+  versions:
+    source: https://openwrt.org/toh/tp-link/tl-wr2543nd
+  aliases:
+  - tp-link/tl-wr2543nd
+- name: TL-WR703N
+  source: https://openwrt.org/toh/tp-link/tl-wr703n
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/tl-wr703n
+  aliases:
+  - tp-link/tl-wr703n
+- name: TL-WR710N
+  source: https://openwrt.org/toh/tp-link/tl-wr710n
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/tl-wr710n
+  aliases:
+  - tp-link/tl-wr710n
+- name: TL-WR720N
+  source: https://openwrt.org/toh/tp-link/tl-wr720n
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/tl-wr720n
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:tl-wr720n
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:tl-wr720n&resultsPerPage=1
+  aliases:
+  - tp-link/tl-wr720n
+- name: TL-WR740N
+  source: https://openwrt.org/toh/tp-link/tl-wr740n
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/tl-wr740n
+  aliases:
+  - tp-link/tl-wr740n
+- name: TL-WR741ND
+  source: https://openwrt.org/toh/tp-link/tl-wr741nd
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/tl-wr741nd
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:tl-wr741nd
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:tl-wr741nd&resultsPerPage=1
+  aliases:
+  - tp-link/tl-wr741nd
+- name: TL-WR743ND
+  source: https://openwrt.org/toh/tp-link/tl-wr743nd
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/tl-wr743nd
+  aliases:
+  - tp-link/tl-wr743nd
+- name: TL-WR810N
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr810n_v2
+  versions:
+    source: https://openwrt.org/toh/tp-link/tl-wr810n
+  aliases:
+  - tp-link/tl-wr810n
+- name: TL-WR841HP
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841hp_v2
+  versions:
+    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr841hp_v2
+  aliases:
+  - tp-link/tl-wr841hp
+- name: TL-WR842N
+  source: https://openwrt.org/toh/tp-link/tl-wr842nd
+  versions:
+    source: https://openwrt.org/toh/tp-link/tl-wr842nd
+  aliases:
+  - tp-link/tl-wr842n
+- name: TL-WR843ND
+  source: https://openwrt.org/toh/tp-link/tl-wr843nd
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/tl-wr843nd
+  aliases:
+  - tp-link/tl-wr843nd
+- name: TL-WR849N
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr849n_v4.0_br
+  versions:
+    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr849n_v4.0_br
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:tl-wr849n
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:tl-wr849n&resultsPerPage=1
+  aliases:
+  - tp-link/tl-wr849n
+- name: TL-WR941HP
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr941hp_v1
+  versions:
+    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr941hp_v1
+  aliases:
+  - tp-link/tl-wr941hp
+- name: TL-WR941ND
+  source: https://openwrt.org/toh/tp-link/tl-wr941nd
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/tl-wr941nd
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:tl-wr941nd
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:tl-wr941nd&resultsPerPage=1
+  aliases:
+  - tp-link/tl-wr941nd
+- name: TL-WR942N
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr942n_v1
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/tp-link/tp-link_tl-wr942n_v1
+  aliases:
+  - tp-link/tl-wr942n

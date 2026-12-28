@@ -12,6 +12,20 @@ aliases:
 - aqara/wxkg02lm-rev2
 - aqara/wxkg03lm-rev1
 - aqara/wxkg03lm-rev2
+- aqara/wxkg04lm
+- aqara/wxkg05lm
+- aqara/wxkg06lm
+- aqara/wxkg07lm
+- aqara/wxkg11lm
+- aqara/wxkg12lm
+- aqara/wxkg13lm
+- aqara/wxkg14lm
+- aqara/wxkg15lm
+- aqara/wxkg16lm
+- aqara/wxkg17lm
+- aqara/wxkg20lm
+- aqara/wxkg21lm
+- aqara/wxkg22lm
 models:
 - name: WXKG02LM_rev1
   source: https://www.zigbee2mqtt.io/devices/WXKG02LM_rev1.html
@@ -41,3 +55,98 @@ models:
     listed: https://www.zigbee2mqtt.io/devices/WXKG03LM_rev2.html
   aliases:
   - aqara/wxkg03lm-rev2
+- name: WXKG04LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG04LM.html
+  versions:
+    source: https://www.zigbee2mqtt.io/devices/WXKG04LM.html
+  aliases:
+  - aqara/wxkg04lm
+- name: WXKG05LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG05LM.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG05LM.html
+  aliases:
+  - aqara/wxkg05lm
+- name: WXKG06LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG06LM.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG06LM.html
+  aliases:
+  - aqara/wxkg06lm
+- name: WXKG07LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG07LM.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG07LM.html
+  aliases:
+  - aqara/wxkg07lm
+- name: WXKG11LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG11LM.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG11LM.html
+  aliases:
+  - aqara/wxkg11lm
+- name: WXKG12LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG12LM.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG12LM.html
+  aliases:
+  - aqara/wxkg12lm
+- name: WXKG13LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG13LM.html
+  versions:
+    source: https://www.zigbee2mqtt.io/devices/WXKG13LM.html
+  aliases:
+  - aqara/wxkg13lm
+- name: WXKG14LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG14LM.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG14LM.html
+  aliases:
+  - aqara/wxkg14lm
+- name: WXKG15LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG15LM.html
+  versions:
+    source: https://www.zigbee2mqtt.io/devices/WXKG15LM.html
+  aliases:
+  - aqara/wxkg15lm
+- name: WXKG16LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG16LM.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG16LM.html
+  aliases:
+  - aqara/wxkg16lm
+- name: WXKG17LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG17LM.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG17LM.html
+  aliases:
+  - aqara/wxkg17lm
+- name: WXKG20LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG20LM.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG20LM.html
+  aliases:
+  - aqara/wxkg20lm
+- name: WXKG21LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG21LM.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG21LM.html
+  aliases:
+  - aqara/wxkg21lm
+- name: WXKG22LM
+  source: https://www.zigbee2mqtt.io/devices/WXKG22LM.html
+  versions:
+    assumed: true
+    listed: https://www.zigbee2mqtt.io/devices/WXKG22LM.html
+  aliases:
+  - aqara/wxkg22lm

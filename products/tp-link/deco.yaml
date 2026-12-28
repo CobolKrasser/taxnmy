@@ -17,6 +17,10 @@ aliases:
 - tp-link/deco-m5-v1
 - tp-link/deco-m5-deco-m5-v1
 - tp-link/deco-m9-plus-v2
+- tp-link/deco-m4r
+- tp-link/deco-s4
+- tp-link/deco-x50-poe
+- tp-link/deco-x80-5g
 models:
 - name: Deco BE11000 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-17176
@@ -63,3 +67,28 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-17176
   aliases:
   - tp-link/deco-m9-plus-v2
+- name: Deco M4R
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_deco_m4r_v4
+  versions:
+    source: https://openwrt.org/toh/hwdata/tp-link/tp-link_deco_m4r_v4
+  aliases:
+  - tp-link/deco-m4r
+- name: Deco S4
+  source: https://openwrt.org/toh/tp-link/deco_s4
+  versions:
+    source: https://openwrt.org/toh/tp-link/deco_s4
+  aliases:
+  - tp-link/deco-s4
+- name: Deco X50-POE
+  source: https://openwrt.org/toh/hwdata/tp-link/tp-link_x50-poe_v2
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/hwdata/tp-link/tp-link_x50-poe_v2
+  aliases:
+  - tp-link/deco-x50-poe
+- name: Deco X80-5G
+  source: https://openwrt.org/toh/tp-link/deco_x80-5g_v1
+  versions:
+    source: https://openwrt.org/toh/tp-link/deco_x80-5g_v1
+  aliases:
+  - tp-link/deco-x80-5g

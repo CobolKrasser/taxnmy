@@ -13,6 +13,7 @@ aliases:
 - tp-link/ep40a
 - tp-link/ep40a-v1
 - tp-link/ep40m
+- tp-link/ep10
 models:
 - name: EP10 v1
   source: https://www.cve.org/CVERecord?id=CVE-2026-108473
@@ -20,6 +21,8 @@ models:
     source: https://www.cve.org/CVERecord?id=CVE-2026-108473
   aliases:
   - tp-link/ep10-v1
+  - tp-link/ep10
+  second_source: https://www.cve.org/CVERecord?id=CVE-2026-76784
 - name: EP25 v2
   source: https://www.cve.org/CVERecord?id=CVE-2026-76784
   versions:

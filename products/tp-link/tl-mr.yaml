@@ -19,6 +19,10 @@ aliases:
 - tp-link/tl-mr6400-v7-0
 - tp-link/tl-mr6400-v8
 - tp-link/tl-mr6400-v8-0
+- tp-link/tl-mr3020
+- tp-link/tl-mr3040
+- tp-link/tl-mr3220
+- tp-link/tl-mr3420
 models:
 - name: TL-MR100 v3
   source: https://www.cve.org/CVERecord?id=CVE-2026-12339
@@ -57,3 +61,35 @@ models:
   aliases:
   - tp-link/tl-mr6400-v8
   - tp-link/tl-mr6400-v8-0
+- name: TL-MR3020
+  source: https://openwrt.org/toh/tp-link/tl-mr3020
+  versions:
+    source: https://openwrt.org/toh/tp-link/tl-mr3020_v3
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:tl-mr3020
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:tl-mr3020&resultsPerPage=1
+  aliases:
+  - tp-link/tl-mr3020
+- name: TL-MR3040
+  source: https://openwrt.org/toh/tp-link/tl-mr3040
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/tl-mr3040
+  aliases:
+  - tp-link/tl-mr3040
+- name: TL-MR3220
+  source: https://openwrt.org/toh/tp-link/tl-mr3220
+  versions:
+    assumed: true
+    listed: https://openwrt.org/toh/tp-link/tl-mr3220
+  identifiers:
+  - cpe: cpe:2.3:h:tp-link:tl-mr3220
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:tl-mr3220&resultsPerPage=1
+  aliases:
+  - tp-link/tl-mr3220
+- name: TL-MR3420
+  source: https://openwrt.org/toh/tp-link/tl-mr3420
+  versions:
+    source: https://openwrt.org/toh/tp-link/tl-mr3420_v5
+  aliases:
+  - tp-link/tl-mr3420

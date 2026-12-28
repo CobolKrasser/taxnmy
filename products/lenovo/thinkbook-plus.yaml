@@ -10,6 +10,8 @@ aliases:
 - lenovo/thinkbook-plus-g4-iru-bios
 - lenovo/thinkbook-plus-g6-rollable
 - lenovo/thinkbook-plus-g6-rollable-bios
+- lenovo/thinkbook-plus-g5-tab-and-station
+- lenovo/thinkbook-plus-g5-tab-and-thinkbook-plus-g5-station-bios
 models:
 - name: ThinkBook Plus G4 IRU
   source: https://www.cve.org/CVERecord?id=CVE-2026-10587
@@ -25,3 +27,10 @@ models:
   aliases:
   - lenovo/thinkbook-plus-g6-rollable
   - lenovo/thinkbook-plus-g6-rollable-bios
+- name: ThinkBook Plus G5 Tab & Station
+  source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  versions:
+    source: https://www.cve.org/CVERecord?id=CVE-2026-10587
+  aliases:
+  - lenovo/thinkbook-plus-g5-tab-and-station
+  - lenovo/thinkbook-plus-g5-tab-and-thinkbook-plus-g5-station-bios
