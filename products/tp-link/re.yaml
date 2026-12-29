@@ -36,6 +36,7 @@ aliases:
 - tp-link/re6000xd
 - tp-link/re650
 - tp-link/re700x
+- tp-link/archer-re650-v1
 models:
 - name: RE190 v5
   source: https://www.cve.org/CVERecord?id=CVE-2026-109506
@@ -198,6 +199,8 @@ models:
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:tp-link:re650&resultsPerPage=1
   aliases:
   - tp-link/re650
+  - tp-link/archer-re650-v1
+  second_source: https://www.cve.org/CVERecord?id=CVE-2026-3294
 - name: RE700X
   source: https://openwrt.org/toh/hwdata/tp-link/tp-link_re700x
   versions:

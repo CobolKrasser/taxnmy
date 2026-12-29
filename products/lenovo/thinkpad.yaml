@@ -2020,6 +2020,11 @@ models:
   - lenovo/thinkpad-x1-yoga-gen-6
   - lenovo/thinkpad-x1-carbon-9th
   - lenovo/thinkpad-x1-yoga-6th
+  - lenovo/thinkpad-x1-yoga-6th-gen
+  - lenovo/x1-yoga-6th-gen-type-20xy-20y0-laptop-thinkpad-bios
+  alias_sources:
+  - alias: lenovo/thinkpad-x1-yoga-6th-gen
+    source: https://www.cve.org/CVERecord?id=CVE-2025-10237
 - name: ThinkPad X1 Extreme 4th Gen
   source: https://www.cve.org/CVERecord?id=CVE-2025-10237
   versions:
@@ -2518,13 +2523,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lenovo/thinkpad-stack-projector
-- name: ThinkPad X1 Yoga 6th Gen
-  source: https://www.cve.org/CVERecord?id=CVE-2025-10237
-  versions:
-    source: https://www.cve.org/CVERecord?id=CVE-2025-10237
-  aliases:
-  - lenovo/thinkpad-x1-yoga-6th-gen
-  - lenovo/x1-yoga-6th-gen-type-20xy-20y0-laptop-thinkpad-bios
 - name: ThinkPad L1415 Gen 4 AMD
   source: https://fwupd.org/lvfs/devices/com.lenovo.ThinkPadR25ET.BIOS.firmware
   versions:
