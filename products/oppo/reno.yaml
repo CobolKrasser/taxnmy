@@ -101,6 +101,8 @@ aliases:
 - oppo/reno10-pro-plus-5g
 - oppo/reno12-5g
 - oppo/reno8-pro-5g
+- oppo/reno7-5g
+- oppo/reno7-5g-find-x5-lite
 models:
 - name: Reno (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -654,3 +656,11 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - oppo/reno8-pro-5g
+- name: Reno7 5G/Find X5 Lite
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - oppo/reno7-5g-find-x5-lite
+  - oppo/reno7-5g

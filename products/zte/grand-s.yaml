@@ -9,12 +9,15 @@ versions:
 aliases:
 - zte/grand-s-flex
 - zte/grand-s-ii
+- zte/v988
 models:
 - name: Grand S (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/v988
 - name: Grand S Flex
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

@@ -60,6 +60,10 @@ aliases:
 - tecno/camon-30-pro-5g
 - tecno/camon-40-premier-5g
 - tecno/camon-slim-5g
+- tecno/camon-40-5g
+- tecno/camon-40-pro-5g
+- tecno/camon-50-pro-5g
+- tecno/camon-50-ultra-5g
 models:
 - name: CAMON 11
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -420,3 +424,19 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tecno/camon-slim-5g
+- name: CAMON 40 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/camon-40-pro-5g
+  - tecno/camon-40-5g
+- name: CAMON 50 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tecno/camon-50-pro-5g
+  - tecno/camon-50-ultra-5g

@@ -247,6 +247,12 @@ aliases:
 - redmi/note-9-pro-5g
 - xiaomi/redmi-note-9-pro-5g
 - redmi/redmi-note-9-pro-5g
+- redmi/note-11-5g
+- xiaomi/redmi-note-11-5g
+- redmi/redmi-note-11-5g
+- redmi/note-11t-5g
+- xiaomi/redmi-note-11t-5g
+- redmi/redmi-note-11t-5g
 models:
 - name: Note 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -890,3 +896,15 @@ models:
   - redmi/note-9-pro-5g
   - xiaomi/redmi-note-9-pro-5g
   - redmi/redmi-note-9-pro-5g
+- name: Note 11 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/note-11-5g
+  - xiaomi/redmi-note-11-5g
+  - redmi/redmi-note-11-5g
+  - redmi/note-11t-5g
+  - xiaomi/redmi-note-11t-5g
+  - redmi/redmi-note-11t-5g

@@ -115,6 +115,16 @@ aliases:
 - samsung/galaxy-a53-5g-uw
 - samsung/galaxy-a73-5g
 - samsung/galaxy-a90-5g
+- samsung/galaxy-a-quantum
+- samsung/galaxy-a06-5g
+- samsung/galaxy-a07-5g
+- samsung/galaxy-a13-5g
+- samsung/galaxy-a42-5g
+- samsung/galaxy-f06-5g
+- samsung/galaxy-f70e-5g
+- samsung/galaxy-m06-5g
+- samsung/galaxy-m13-5g
+- samsung/galaxy-m17e-5g
 models:
 - name: Galaxy A01
   source: https://endoflife.date/samsung-mobile
@@ -876,3 +886,44 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-a90-5g
+- name: Galaxy A Quantum
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a-quantum
+- name: Galaxy A06 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a06-5g
+  - samsung/galaxy-f06-5g
+  - samsung/galaxy-m06-5g
+- name: Galaxy A07 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a07-5g
+  - samsung/galaxy-f70e-5g
+  - samsung/galaxy-m17e-5g
+- name: Galaxy A13 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a13-5g
+  - samsung/galaxy-m13-5g
+- name: Galaxy A42 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-a42-5g

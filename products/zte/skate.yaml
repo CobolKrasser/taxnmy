@@ -9,12 +9,19 @@ versions:
 aliases:
 - zte/skate-pro
 - zte/skate4-3-h
+- zte/base-lutea-2
+- zte/monte-carlo
+- zte/v960
 models:
 - name: Skate (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
     assumed: true
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - zte/base-lutea-2
+  - zte/monte-carlo
+  - zte/v960
 - name: Skate Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

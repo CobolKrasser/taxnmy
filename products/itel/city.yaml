@@ -12,6 +12,7 @@ aliases:
 - itel/city-200s
 - itel/city100
 - itel/city-300-5g
+- itel/city-200-200s
 models:
 - name: CITY 200
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -34,6 +35,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/city-200s
+  - itel/city-200-200s
 - name: City100
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

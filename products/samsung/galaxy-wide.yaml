@@ -14,6 +14,10 @@ aliases:
 - samsung/galaxy-wide7
 - samsung/galaxy-wide8
 - samsung/galaxy-wide9
+- samsung/galaxy-f15-5g
+- samsung/galaxy-f42-5g
+- samsung/galaxy-m15-5g
+- samsung/galaxy-m17-5g
 models:
 - name: Galaxy Wide (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -48,6 +52,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-wide5
+  - samsung/galaxy-f42-5g
+  second_source: https://endoflife.date/samsung-mobile
 - name: Galaxy Wide7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -55,6 +61,9 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-wide7
+  - samsung/galaxy-f15-5g
+  - samsung/galaxy-m15-5g
+  second_source: https://endoflife.date/samsung-mobile
 - name: Galaxy Wide8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -69,3 +78,5 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-wide9
+  - samsung/galaxy-m17-5g
+  second_source: https://endoflife.date/samsung-mobile

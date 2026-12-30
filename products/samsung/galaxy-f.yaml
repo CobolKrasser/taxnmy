@@ -21,6 +21,7 @@ aliases:
 - samsung/galaxy-f41
 - samsung/galaxy-f62
 - samsung/galaxy-f52-5g
+- samsung/galaxy-f70-5g
 models:
 - name: Galaxy F02s
   source: https://endoflife.date/samsung-mobile
@@ -116,3 +117,10 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-f52-5g
+- name: Galaxy F70 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - samsung/galaxy-f70-5g

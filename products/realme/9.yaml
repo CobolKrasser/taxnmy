@@ -10,6 +10,8 @@ aliases:
 - realme/9-pro-plus
 - realme/9i
 - realme/9-5g-speed-edition
+- realme/9-pro-5g
+- realme/9pro-5g
 models:
 - name: 9 (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -37,3 +39,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - realme/9-5g-speed-edition
+- name: 9 Pro 5G
+  source: https://wiki.lineageos.org/devices/oscar/
+  versions:
+    source: https://wiki.lineageos.org/devices/oscar/
+  aliases:
+  - realme/9-pro-5g
+  - realme/9pro-5g

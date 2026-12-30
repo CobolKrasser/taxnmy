@@ -43,6 +43,23 @@ aliases:
 - samsung/galaxy-m62
 - samsung/galaxy-m35-5g
 - samsung/galaxy-m52-5g
+- samsung/galaxy-c55-5g
+- samsung/galaxy-f14-5g
+- samsung/galaxy-f16-5g
+- samsung/galaxy-f34-5g
+- samsung/galaxy-f54-5g
+- samsung/galaxy-f55-5g
+- samsung/galaxy-f56-5g
+- samsung/galaxy-f70-pro-5g
+- samsung/galaxy-m14-5g
+- samsung/galaxy-m16-5g
+- samsung/galaxy-m34-5g
+- samsung/galaxy-m42-5g
+- samsung/galaxy-m47-5g
+- samsung/galaxy-m54-5g
+- samsung/galaxy-m55-5g
+- samsung/galaxy-m55s-5g
+- samsung/galaxy-m56-5g
 models:
 - name: Galaxy M Pro2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -289,3 +306,60 @@ models:
     source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-m52-5g
+- name: Galaxy M14 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-m14-5g
+  - samsung/galaxy-f14-5g
+- name: Galaxy M16 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-m16-5g
+  - samsung/galaxy-f16-5g
+- name: Galaxy M34 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-m34-5g
+  - samsung/galaxy-f34-5g
+- name: Galaxy M42 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-m42-5g
+- name: Galaxy M47 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-m47-5g
+  - samsung/galaxy-f70-pro-5g
+- name: Galaxy M54 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-m54-5g
+  - samsung/galaxy-f54-5g
+- name: Galaxy M55 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-m55-5g
+  - samsung/galaxy-c55-5g
+  - samsung/galaxy-f55-5g
+  - samsung/galaxy-m55s-5g
+- name: Galaxy M56 5G
+  source: https://endoflife.date/samsung-mobile
+  versions:
+    source: https://endoflife.date/samsung-mobile
+  aliases:
+  - samsung/galaxy-m56-5g
+  - samsung/galaxy-f56-5g

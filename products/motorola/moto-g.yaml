@@ -216,6 +216,35 @@ aliases:
 - motorola/motorola-moto-g84-5g
 - motorola/moto-g85-5g
 - motorola-mobility/moto-g85-5g
+- motorola/moto-g34-5g
+- motorola-mobility/moto-g34-5g
+- motorola/moto-g34
+- motorola/moto-g45-5g
+- motorola-mobility/moto-g45-5g
+- motorola/moto-g53-5g
+- motorola-mobility/moto-g53-5g
+- motorola/moto-g53
+- motorola/moto-g53j-5g
+- motorola-mobility/moto-g53j-5g
+- motorola/moto-g53s-5g
+- motorola-mobility/moto-g53s-5g
+- motorola/moto-g53y-5g
+- motorola-mobility/moto-g53y-5g
+- motorola/moto-g54-5g
+- motorola-mobility/moto-g54-5g
+- motorola/moto-g56-5g
+- motorola-mobility/moto-g56-5g
+- motorola/moto-g64-5g
+- motorola-mobility/moto-g64-5g
+- motorola/moto-g64y-5g
+- motorola-mobility/moto-g64y-5g
+- motorola/moto-g66y-5g
+- motorola/moto-g86-5g
+- motorola-mobility/moto-g86-5g
+- motorola/moto-g86-power-5g
+- motorola-mobility/moto-g86-power-5g
+- motorola/moto-g96-5g
+- motorola-mobility/moto-g96-5g
 models:
 - name: Moto G (1st Gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -1089,3 +1118,75 @@ models:
   aliases:
   - motorola/moto-g85-5g
   - motorola-mobility/moto-g85-5g
+- name: Moto G34 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g34-5g
+  - motorola-mobility/moto-g34-5g
+  - motorola/moto-g34
+- name: Moto G45 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  archived:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g45-5g
+  - motorola-mobility/moto-g45-5g
+- name: Moto G53 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g53-5g
+  - motorola-mobility/moto-g53-5g
+  - motorola/moto-g53
+  - motorola/moto-g53j-5g
+  - motorola-mobility/moto-g53j-5g
+  - motorola/moto-g53s-5g
+  - motorola-mobility/moto-g53s-5g
+  - motorola/moto-g53y-5g
+  - motorola-mobility/moto-g53y-5g
+- name: Moto G54 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g54-5g
+  - motorola-mobility/moto-g54-5g
+- name: Moto G56 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g56-5g
+  - motorola-mobility/moto-g56-5g
+  - motorola/moto-g66y-5g
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
+- name: Moto G64 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g64-5g
+  - motorola-mobility/moto-g64-5g
+  - motorola/moto-g64y-5g
+  - motorola-mobility/moto-g64y-5g
+- name: Moto G86 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g86-5g
+  - motorola-mobility/moto-g86-5g
+  - motorola/moto-g86-power-5g
+  - motorola-mobility/moto-g86-power-5g
+- name: Moto G96 5G
+  source: https://endoflife.date/motorola-mobility
+  versions:
+    source: https://endoflife.date/motorola-mobility
+  aliases:
+  - motorola/moto-g96-5g
+  - motorola-mobility/moto-g96-5g

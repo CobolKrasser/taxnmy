@@ -56,6 +56,7 @@ aliases:
 - lg/k10-lte
 - lg/k8-lte
 - lg/k4-lte
+- lg/x400
 models:
 - name: K10
   source: https://wiki.lineageos.org/devices/m216/
@@ -71,6 +72,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - lg/k10-2017
+  - lg/x400
+  identifiers:
+  - cpe: cpe:2.3:h:lg:x400
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lg:x400&resultsPerPage=1
 - name: K10 Power
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
