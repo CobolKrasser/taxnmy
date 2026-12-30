@@ -145,6 +145,7 @@ aliases:
 - alcatel/one-touch-979-hellokitty
 - alcatel/one-touch-991-orange
 - alcatel/one-touch-918m
+- alcatel/ot-918
 models:
 - name: ONE TOUCH 4005D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -476,13 +477,8 @@ models:
   - alcatel/one-touch-918n
   - alcatel/one-touch918n
   - alcatel/one-touch-918m
-- name: ONE TOUCH 918A
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - alcatel/one-touch-918a
+  - alcatel/ot-918
 - name: ONE TOUCH 918D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

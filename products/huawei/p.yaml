@@ -37,6 +37,7 @@ aliases:
 - huawei/p2-6011-orange
 - huawei/p6s-l04
 - huawei/p7-l09
+- huawei/p6s-u06
 models:
 - name: P10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -65,24 +66,12 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/p2
-- name: P2-0000
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
   - huawei/p2-0000
-- name: P2-6011
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  - huawei/p2-6011
+  - huawei/p2-6011-orange
   identifiers:
   - cpe: cpe:2.3:h:huawei:p2-6011
     source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:huawei:p2-6011&resultsPerPage=1
-  aliases:
-  - huawei/p2-6011
-  - huawei/p2-6011-orange
 - name: P20
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -135,6 +124,7 @@ models:
   aliases:
   - huawei/p6s
   - huawei/p6s-l04
+  - huawei/p6s-u06
 - name: P7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
