@@ -54,6 +54,10 @@ aliases:
 - huawei/u8655
 - huawei/u8850
 - huawei/u8860
+- huawei/sonic
+- huawei/turkcell-t20
+- huawei/gs02
+- huawei/pulse
 models:
 - name: U8350-51
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -74,6 +78,8 @@ models:
   - huawei/huaweiu8650
   - huawei/u8650
   - huawei/ideos-u8650
+  - huawei/sonic
+  - huawei/turkcell-t20
 - name: U8655-1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -122,6 +128,7 @@ models:
   aliases:
   - huawei/u8860-51
   - huawei/u8860
+  - huawei/gs02
 - name: U8950-1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -286,6 +293,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/u8220
+  - huawei/pulse
 - name: U8850
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

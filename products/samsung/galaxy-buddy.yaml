@@ -17,21 +17,30 @@ aliases:
 - samsung/galaxy-a22s-5g
 - samsung/galaxy-f17-5g
 - samsung/galaxy-m23-5g
+- samsung/galaxy-wide9
+- samsung/galaxy-m17-5g
+- samsung/galaxy-wide7
+- samsung/galaxy-f15-5g
+- samsung/galaxy-m15-5g
+- samsung/galaxy-wide5
+- samsung/galaxy-f42-5g
 models:
 - name: Galaxy Buddy (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-a22-5g
   - samsung/galaxy-a22s-5g
+  - samsung/galaxy-wide5
+  - samsung/galaxy-f42-5g
   second_source: https://endoflife.date/samsung-mobile
 - name: Galaxy Buddy2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-buddy2
   - samsung/galaxy-m23-5g
@@ -39,11 +48,13 @@ models:
 - name: Galaxy Buddy3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-buddy3
   - samsung/galaxy-a15-5g
+  - samsung/galaxy-wide7
+  - samsung/galaxy-f15-5g
+  - samsung/galaxy-m15-5g
   second_source: https://endoflife.date/samsung-mobile
 - name: Galaxy Buddy4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -55,10 +66,11 @@ models:
 - name: Galaxy Buddy5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-buddy5
   - samsung/galaxy-a17-5g
   - samsung/galaxy-f17-5g
+  - samsung/galaxy-wide9
+  - samsung/galaxy-m17-5g
   second_source: https://endoflife.date/samsung-mobile

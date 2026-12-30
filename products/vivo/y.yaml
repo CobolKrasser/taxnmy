@@ -174,6 +174,7 @@ aliases:
 - vivo/y50e-5g
 - vivo/y50m-5g
 - vivo/y50s-5g
+- vivo/g3
 models:
 - name: Y01A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -598,13 +599,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y36t
-- name: Y37+
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vivo/y37-plus
 - name: Y37 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -626,13 +620,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y37m
-- name: Y37t
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vivo/y37t
 - name: Y400
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -693,6 +680,9 @@ models:
   - vivo/y50-5g
   - vivo/y50e-5g
   - vivo/y50s-5g
+  - vivo/y37t
+  - vivo/y37-plus
+  - vivo/g3
 - name: Y51
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

@@ -29,8 +29,9 @@ models:
 - name: Galaxy Quantum3
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-quantum3
   - samsung/galaxy-m53-5g
@@ -38,8 +39,7 @@ models:
 - name: Galaxy Quantum4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-quantum4
   - samsung/galaxy-a54-5g
@@ -47,8 +47,7 @@ models:
 - name: Galaxy Quantum5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-quantum5
   - samsung/galaxy-a55-5g
@@ -56,8 +55,7 @@ models:
 - name: Galaxy Quantum6
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-quantum6
   - samsung/galaxy-a56-5g
@@ -65,8 +63,7 @@ models:
 - name: Galaxy Quantum7
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-quantum7
   - samsung/galaxy-a57-5g

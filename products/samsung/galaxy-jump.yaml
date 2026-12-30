@@ -18,12 +18,15 @@ aliases:
 - samsung/galaxy-m32-5g
 - samsung/galaxy-m33-5g
 - samsung/galaxy-m36-5g
+- samsung/galaxy-m47-5g
+- samsung/galaxy-f70-pro-5g
 models:
 - name: Galaxy Jump (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-a32-5g
   - samsung/galaxy-m32-5g
@@ -31,8 +34,9 @@ models:
 - name: Galaxy Jump2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
+  archived:
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-jump2
   - samsung/galaxy-m33-5g
@@ -49,8 +53,7 @@ models:
 - name: Galaxy Jump4
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-jump4
   - samsung/galaxy-f36-5g
@@ -59,9 +62,10 @@ models:
 - name: Galaxy Jump5
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+    source: https://endoflife.date/samsung-mobile
   aliases:
   - samsung/galaxy-jump5
   - samsung/galaxy-a27-5g
+  - samsung/galaxy-m47-5g
+  - samsung/galaxy-f70-pro-5g
   second_source: https://endoflife.date/samsung-mobile

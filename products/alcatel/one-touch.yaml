@@ -144,6 +144,7 @@ aliases:
 - alcatel/one-touch-979
 - alcatel/one-touch-979-hellokitty
 - alcatel/one-touch-991-orange
+- alcatel/one-touch-918m
 models:
 - name: ONE TOUCH 4005D
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -229,15 +230,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - alcatel/one-touch-5035d
-- name: ONE TOUCH 5036A
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - alcatel/one-touch-5036a
-  - alcatel/one-touch-5036d
-  - alcatel/one-touch-5036x
 - name: ONE TOUCH 5036F
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -254,6 +246,9 @@ models:
   - alcatel/one-touch-5037e
   - alcatel/one-touch-5037a
   - alcatel/one-touch-5037x
+  - alcatel/one-touch-5036a
+  - alcatel/one-touch-5036d
+  - alcatel/one-touch-5036x
 - name: ONE TOUCH 601
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -480,6 +475,7 @@ models:
   - alcatel/one-touch-918-orange
   - alcatel/one-touch-918n
   - alcatel/one-touch918n
+  - alcatel/one-touch-918m
 - name: ONE TOUCH 918A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
