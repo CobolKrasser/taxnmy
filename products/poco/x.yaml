@@ -52,6 +52,9 @@ aliases:
 - xiaomi/poco-x6-5g-india
 - xiaomi/poco-x6-5g
 - poco/poco-x6-5g
+- poco/x6-pro-5g
+- xiaomi/poco-x6-pro-5g
+- poco/poco-x6-pro-5g
 models:
 - name: X2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -176,3 +179,12 @@ models:
   - xiaomi/poco-x6-5g-india
   - xiaomi/poco-x6-5g
   - poco/poco-x6-5g
+- name: X6 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - poco/x6-pro-5g
+  - xiaomi/poco-x6-pro-5g
+  - poco/poco-x6-pro-5g

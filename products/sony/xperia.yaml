@@ -77,6 +77,8 @@ aliases:
 - sony/xperia-z5
 - sony/xperia-z-ultra
 - sony/xperia-z1
+- sony/xperia-tablet-z-wi-fi
+- sony/xperia-z5-compact
 models:
 - name: Xperia 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -351,6 +353,8 @@ models:
   aliases:
   - sony/xperia-tablet-z
   - sony/sgp312
+  - sony/xperia-tablet-z-wi-fi
+  second_source: https://wiki.lineageos.org/devices/pollux_windy/
 - name: Xperia Tipo
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -440,6 +444,8 @@ models:
     listed: https://wiki.lineageos.org/devices/sumire/
   aliases:
   - sony/xperia-z5
+  - sony/xperia-z5-compact
+  second_source: https://wiki.lineageos.org/devices/suzuran/
 - name: Xperia Z Ultra
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
