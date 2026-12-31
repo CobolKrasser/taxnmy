@@ -41,6 +41,7 @@ aliases:
 - tcl/tab-11-lte
 - tcl/tab10-lte-gen2
 - tcl/tab-8-wi-fi
+- tcl/tab-10l-lte-gen-3
 models:
 - name: TAB 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -250,3 +251,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/tab-kids
+- name: TAB 10L LTE Gen 3
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - tcl/tab-10l-lte-gen-3

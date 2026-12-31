@@ -67,6 +67,8 @@ aliases:
 - infinix/hot-30-5g
 - infinix/hot-60-5g
 - infinix/smart-5-smart-6
+- infinix/hot-3-lte
+- infinix/hot-50-5g
 models:
 - name: HOT (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -439,3 +441,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - infinix/hot-60-5g
+- name: HOT 3 LTE
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/hot-3-lte
+- name: HOT 50 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - infinix/hot-50-5g

@@ -30,6 +30,8 @@ aliases:
 - itel/p51
 - itel/p55
 - itel/p65
+- itel/p55-5g
+- itel/p65c
 models:
 - name: P13 Plus
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -192,3 +194,17 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - itel/p65
+- name: P55 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/p55-5g
+- name: P65C
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - itel/p65c
