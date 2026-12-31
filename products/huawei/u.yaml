@@ -60,6 +60,7 @@ aliases:
 - huawei/startrail-ii
 - huawei/turkcell-maxipro5
 - huawei/cht8000
+- huawei/ideos-y-200
 models:
 - name: U8350-51
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -95,6 +96,7 @@ models:
   - huawei/personal-u8655-51
   - huawei/u8655
   - huawei/startrail-ii
+  - huawei/ideos-y-200
 - name: U8666-1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -172,13 +174,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/u8186
-- name: U8230
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - huawei/u8230
 - name: U8520
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -286,6 +281,7 @@ models:
   - huawei/u8220
   - huawei/pulse
   - huawei/cht8000
+  - huawei/u8230
 - name: U8850
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
