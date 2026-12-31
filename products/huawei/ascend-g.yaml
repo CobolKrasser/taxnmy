@@ -12,6 +12,10 @@ aliases:
 - huawei/ascend-g510
 - huawei/ascend-g525
 - huawei/g510
+- huawei/u8815
+- huawei/u8815-51
+- huawei/personal-u8815-51
+- huawei/u8818
 models:
 - name: Ascend G 300
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -20,6 +24,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/ascend-g-300
+  - huawei/u8815
+  - huawei/u8815-51
+  - huawei/personal-u8815-51
+  - huawei/u8818
 - name: Ascend G 330
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

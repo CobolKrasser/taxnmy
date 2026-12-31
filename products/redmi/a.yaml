@@ -41,6 +41,12 @@ aliases:
 - redmi/a4-5g
 - xiaomi/redmi-a4-5g
 - redmi/redmi-a4-5g
+- redmi/15a-5g
+- xiaomi/redmi-15a-5g
+- redmi/redmi-15a-5g
+- redmi/a7-pro-5g
+- xiaomi/redmi-a7-pro-5g
+- redmi/redmi-a7-pro-5g
 models:
 - name: A1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -129,3 +135,15 @@ models:
   - redmi/a4-5g
   - xiaomi/redmi-a4-5g
   - redmi/redmi-a4-5g
+- name: A7 Pro 5G
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - redmi/a7-pro-5g
+  - xiaomi/redmi-a7-pro-5g
+  - redmi/redmi-a7-pro-5g
+  - redmi/15a-5g
+  - xiaomi/redmi-15a-5g
+  - redmi/redmi-15a-5g

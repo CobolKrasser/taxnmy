@@ -15,6 +15,7 @@ aliases:
 - lg/v60-thinq
 - lg/v60-thinq-5g
 - lg/v10
+- lg/v50
 models:
 - name: V20 PRO
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -42,6 +43,11 @@ models:
     listed: https://wiki.lineageos.org/devices/flashlmdd/
   aliases:
   - lg/v50-thinq
+  - lg/v50
+  identifiers:
+  - cpe: cpe:2.3:h:lg:v50
+    source: https://services.nvd.nist.gov/rest/json/cpes/2.0?cpeMatchString=cpe:2.3:h:lg:v50&resultsPerPage=1
+  second_source: https://storage.googleapis.com/play_public/supported_devices.csv
 - name: V60 ThinQ
   source: https://wiki.lineageos.org/devices/timelm/
   versions:

@@ -47,6 +47,7 @@ aliases:
 - htc/one-e9-dual-sim
 - htc/one-e9s-dual-sim
 - htc/one-me-dual-sim
+- htc/one-google-play-edition
 models:
 - name: One (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -283,3 +284,10 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - htc/one-me-dual-sim
+- name: One Google Play edition
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - htc/one-google-play-edition

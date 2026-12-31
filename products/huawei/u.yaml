@@ -12,7 +12,6 @@ aliases:
 - huawei/u8655-1
 - huawei/u8666-1
 - huawei/u8666-51
-- huawei/u8815-51
 - huawei/u8825-1
 - huawei/u8860-51
 - huawei/u8950-1
@@ -36,7 +35,6 @@ aliases:
 - huawei/u8681
 - huawei/u8687
 - huawei/u8812d
-- huawei/u8818
 - huawei/u8820
 - huawei/u8832d
 - huawei/u8836d
@@ -44,6 +42,25 @@ aliases:
 - huawei/u9000
 - huawei/u9508
 - huawei/u9510
+- huawei/007hw
+- huawei/huaweiu8650
+- huawei/u8650
+- huawei/ideos-u8650
+- huawei/personal-u8655-51
+- huawei/u8220
+- huawei/u8655
+- huawei/u8850
+- huawei/u8860
+- huawei/sonic
+- huawei/turkcell-t20
+- huawei/gs02
+- huawei/pulse
+- huawei/mtc-955
+- huawei/kyivstar-aqua
+- huawei/startrail-ii
+- huawei/turkcell-maxipro5
+- huawei/cht8000
+- huawei/ideos-y-200
 models:
 - name: U8350-51
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -61,6 +78,13 @@ models:
   - huawei/u8650-1
   - huawei/u8652-51
   - huawei/u8652
+  - huawei/huaweiu8650
+  - huawei/u8650
+  - huawei/ideos-u8650
+  - huawei/sonic
+  - huawei/turkcell-t20
+  - huawei/mtc-955
+  - huawei/kyivstar-aqua
 - name: U8655-1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -69,6 +93,10 @@ models:
   aliases:
   - huawei/u8655-1
   - huawei/u8655-51
+  - huawei/personal-u8655-51
+  - huawei/u8655
+  - huawei/startrail-ii
+  - huawei/ideos-y-200
 - name: U8666-1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -84,13 +112,6 @@ models:
   aliases:
   - huawei/u8666-51
   - huawei/u8666e-51
-- name: U8815-51
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - huawei/u8815-51
 - name: U8825-1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -105,6 +126,9 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/u8860-51
+  - huawei/u8860
+  - huawei/gs02
+  - huawei/turkcell-maxipro5
 - name: U8950-1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -150,13 +174,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/u8186
-- name: U8230
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - huawei/u8230
 - name: U8520
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -206,13 +223,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/u8812d
-- name: U8818
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - huawei/u8818
 - name: U8820
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -262,3 +272,21 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - huawei/u9510
+- name: U8220
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8220
+  - huawei/pulse
+  - huawei/cht8000
+  - huawei/u8230
+- name: U8850
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - huawei/u8850
+  - huawei/007hw

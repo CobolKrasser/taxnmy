@@ -167,6 +167,14 @@ aliases:
 - vivo/y56-5g
 - vivo/t2-5g
 - vivo/t4x-5g
+- vivo/t4-lite-5g
+- vivo/v2147
+- vivo/v2162
+- vivo/y50-5g
+- vivo/y50e-5g
+- vivo/y50m-5g
+- vivo/y50s-5g
+- vivo/g3
 models:
 - name: Y01A
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -304,6 +312,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y15c
+  - vivo/v2147
+  - vivo/v2162
 - name: Y15S
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -589,13 +599,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y36t
-- name: Y37+
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vivo/y37-plus
 - name: Y37 Pro
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -617,13 +620,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y37m
-- name: Y37t
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vivo/y37t
 - name: Y400
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -666,13 +662,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y500s
-- name: Y50c
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - vivo/y50c
 - name: Y50i
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -680,6 +669,14 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y50i
+  - vivo/y50-5g
+  - vivo/y50e-5g
+  - vivo/y50s-5g
+  - vivo/y37t
+  - vivo/y37-plus
+  - vivo/g3
+  - vivo/y50c
+  - vivo/y50m-5g
 - name: Y51
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -1109,6 +1106,7 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - vivo/y29s-5g
+  - vivo/t4-lite-5g
 - name: Y28s 5G
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

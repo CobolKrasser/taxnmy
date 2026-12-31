@@ -40,6 +40,7 @@ aliases:
 - tcl/tab-10s-4g
 - tcl/tab-11-lte
 - tcl/tab10-lte-gen2
+- tcl/tab-8-wi-fi
 models:
 - name: TAB 10
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -155,6 +156,8 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/tab-8
+  - tcl/tab-8-wi-fi
+  - tcl/tab-8-v
 - name: TAB 8 Gen2
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -190,13 +193,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - tcl/tab-8-se
-- name: TAB 8 V
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - tcl/tab-8-v
 - name: TAB A1
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:

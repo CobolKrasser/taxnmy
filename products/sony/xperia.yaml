@@ -75,6 +75,8 @@ aliases:
 - sony/xperia-z3
 - sony/xperia-z3-plus
 - sony/xperia-z5
+- sony/xperia-z-ultra
+- sony/xperia-z1
 models:
 - name: Xperia 8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -438,3 +440,17 @@ models:
     listed: https://wiki.lineageos.org/devices/sumire/
   aliases:
   - sony/xperia-z5
+- name: Xperia Z Ultra
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-z-ultra
+- name: Xperia Z1
+  source: https://storage.googleapis.com/play_public/supported_devices.csv
+  versions:
+    assumed: true
+    listed: https://storage.googleapis.com/play_public/supported_devices.csv
+  aliases:
+  - sony/xperia-z1

@@ -10,10 +10,7 @@ aliases:
 - samsung/galaxy-wide2
 - samsung/galaxy-wide3
 - samsung/galaxy-wide4
-- samsung/galaxy-wide5
-- samsung/galaxy-wide7
 - samsung/galaxy-wide8
-- samsung/galaxy-wide9
 models:
 - name: Galaxy Wide (1st gen)
   source: https://storage.googleapis.com/play_public/supported_devices.csv
@@ -41,20 +38,6 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-wide4
-- name: Galaxy Wide5
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - samsung/galaxy-wide5
-- name: Galaxy Wide7
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - samsung/galaxy-wide7
 - name: Galaxy Wide8
   source: https://storage.googleapis.com/play_public/supported_devices.csv
   versions:
@@ -62,10 +45,3 @@ models:
     listed: https://storage.googleapis.com/play_public/supported_devices.csv
   aliases:
   - samsung/galaxy-wide8
-- name: Galaxy Wide9
-  source: https://storage.googleapis.com/play_public/supported_devices.csv
-  versions:
-    assumed: true
-    listed: https://storage.googleapis.com/play_public/supported_devices.csv
-  aliases:
-  - samsung/galaxy-wide9
